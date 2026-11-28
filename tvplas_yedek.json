@@ -1,7 +1,179 @@
 {
- "guncel": "2026-11-28T12:03:14.855Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-11-28T20:12:02.680Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gh-17eyy5o",
+   "kat": "Kıbrıs",
+   "b": "Gönyeli-Alayköy'de 3 Yeni Kanalizasyon Projesi Hayata Geçirilecek",
+   "s": "Gönyeli-Alayköy Belediye Başkanı Hüseyin Amcaoğlu, kentin artan altyapı ihtiyacını karşılamak amacıyla yeni dönemde planlanan üç ayrı kanalizasyon projesini kamuoyuna duyurdu.",
+   "p": [
+    "Gönyeli-Alayköy Belediye Başkanı ve Ulusal Birlik Partisi (UBP) Belediye Başkan Adayı Hüseyin Amcaoğlu, kentin büyümesiyle ortaya çıkan altyapı gereksinimlerine yönelik yeni dönem projelerini paylaştı. Planlamaya göre bölgede Güney Ana Taşıyıcı Kanalizasyon Hattı'nın ikinci etabı, Gönyeli Hastane Yolu Bölgesi Kanalizasyon Projesi ve Kuzey Ana Taşıyıcı Kanalizasyon Hattı hayata geçirilecek.",
+    "İlk etabı daha önce tamamlanan Güney Ana Taşıyıcı Kanalizasyon Hattı'na yeni süreçte 867 metrelik bir ilave yapılacak. Bu ikinci etabın bitirilmesiyle birlikte güzergahtaki hattın toplam uzunluğu 3 bin 393 metreye çıkacak.",
+    "Bir diğer çalışma olan Gönyeli Hastane Yolu bölgesinde ise 1.275 metre uzunluğunda kanalizasyon hattı döşenmesi hedefleniyor. Yapılacak imalatla birlikte bölgedeki konut ve iş yerlerinin şebekeye entegre edilmesi ve altyapı sorunlarına kalıcı çözüm sağlanması amaçlanıyor.",
+    "Projelerin üçüncüsünü oluşturan Kuzey Ana Taşıyıcı Kanalizasyon Hattı'nın ise 3 bin 805 metre uzunluğunda inşa edilmesi öngörülüyor. Hattın, kentin genişleyen yerleşim bölgelerinin ihtiyaçlarını karşılayacağını belirten Amcaoğlu, “İmzamız belli, sözümüz net. Kentimizin görünmeyen ama en önemli yatırımlarından biri olan altyapıya yatırım yapmaya kararlılıkla devam edeceğiz” ifadelerini kullandı."
+   ],
+   "n": [
+    "Gelişen yerleşim alanlarının atık su altyapısı güçlendirilecek.",
+    "Hastane Yolu bölgesindeki konut ve ticari alanlar ana kanalizasyon şebekesine bağlanacak.",
+    "Kentin kuzey ve güney akslarındaki ana taşıyıcı hatlar genişletilerek uzun vadeli altyapı güvencesi sağlanacak."
+   ],
+   "t": "2026-11-28T17:49:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/10/7-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "17eyy5o"
+   ]
+  },
+  {
+   "id": "gh-1fvwrc4",
+   "kat": "Kıbrıs",
+   "b": "Cumhurbaşkanı Tufan Erhürman \"Gastro Show Girne\" Etkinliğinde",
+   "s": "Cumhurbaşkanı Tufan Erhürman, Girne'de gerçekleştirilen \"Gastro Show Girne\" etkinliğine katılım gösterdi.",
+   "p": [
+    "Cumhurbaşkanı Tufan Erhürman, Girne'de düzenlenen \"Gastro Show Girne\" isimli organizasyonda yer aldı.",
+    "Etkinliğe katılan Erhürman, program kapsamında alanda hazır bulundu.",
+    "\"Gastro Show Girne\" etkinliği, Cumhurbaşkanı Tufan Erhürman'ın katılımıyla sürdürüldü."
+   ],
+   "n": [
+    "Cumhurbaşkanı düzeyinde 'Gastro Show Girne' etkinliğine katılım gerçekleşti.",
+    "Girne'de yapılan organizasyonda resmi temas ve katılım sağlandı."
+   ],
+   "t": "2026-11-28T17:48:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.NiD2o8f2u2x0PUntEAUDpA&pid=News",
+   "gk": "Fotoğraf: Bağımsız Gazete",
+   "u": [
+    "1fvwrc4"
+   ]
+  },
+  {
+   "id": "gh-1j96jys",
+   "kat": "Kıbrıs",
+   "b": "Başbakan Ünal Üstel'den Erhan Arıklı'nın \"siyasi operasyon\" iddiasına yanıt",
+   "s": "Başbakan Ünal Üstel, eski Bayındırlık ve Ulaştırma Bakanı Erhan Arıklı'nın görevden alınmasını \"siyasi operasyon\" olarak nitelemesine tepki göstererek kamuoyuna yanıltıcı bilgiler verildiğini ifade etti.",
+   "p": [
+    "Ulusal Birlik Partisi (UBP) Genel Başkanı ve Başbakan Ünal Üstel, eski Bayındırlık ve Ulaştırma Bakanı Erhan Arıklı'nın görevden alınma süreci hakkındaki beyanlarına yönelik açıklamalarda bulundu. Üstel, Arıklı'nın televizyon programlarında ve basında yer alan iddialarına karşı kamuoyunu bilgilendirme gereği duyduğunu belirtti.",
+    "Açıklamasında 30 Ağustos'ta yaşanan elim kazanın ardından bir siyasi kriz çıktığını hatırlatan Başbakan Üstel, Arıklı'yı 3 Eylül'de bakanlık görevinden alma kararı verdiğini kaydetti. Üstel, Arıklı'nın söz konusu kararı \"siyasi operasyon\" şeklinde nitelendirerek kamuoyuna yanıltıcı bilgiler aktardığını savundu.",
+    "Erhan Arıklı'nın hükümette yaklaşık dört buçuk yıl boyunca Bayındırlık ve Ulaştırma Bakanlığı yaptığını belirten Üstel, bu zaman diliminde kendisiyle uzun süre mesai paylaştıklarını ve çok sayıda projede birlikte görev aldıklarını dile getirdi."
+   ],
+   "n": [
+    "Hükümetteki görevden alma kararının arka planına ve taraflar arasındaki görüş ayrılıklarına ışık tutuyor.",
+    "Eski bakanın \"siyasi operasyon\" suçlamasına karşı Başbakan düzeyinde yapılan doğrudan itirazı yansıtıyor."
+   ],
+   "t": "2026-11-28T17:37:05.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/11/post-1795887419-4901-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1j96jys"
+   ]
+  },
+  {
+   "id": "gh-efwom",
+   "kat": "Kıbrıs",
+   "b": "Zeki Çeler KTGB'yi ziyaret etti: \"23(B) maddesi kaldırılmalı\"",
+   "s": "TDP Genel Başkanı Zeki Çeler, Kıbrıs Türk Gazeteciler Birliği'ni ziyaret ederek basına yönelik sınırlamaların kabul edilemez olduğunu belirtti ve 23(B) maddesinin kaldırılmasını istedi.",
+   "p": [
+    "Toplumcu Demokrasi Partisi (TDP) Genel Başkanı Zeki Çeler, Kıbrıs Türk Gazeteciler Birliği (KTGB) Başkanı Ayşemden Akın ve yönetim kurulu üyeleriyle bir araya geldi.",
+    "Görüşmede basın özgürlüğünün kısıtlanamayacağını vurgulayan Çeler, mevzuatta yer alan 23(B) maddesinin yürürlükten kaldırılması gerektiğini ifade etti. Çeler, basına yönelik yeni yasal düzenlemelerin gazetecilerle iş birliği yapılarak hazırlanması çağrısında bulundu.",
+    "Ülke genelindeki usulsüzlük ve yolsuzluk iddialarının kamuoyuna duyurulmasında medyanın kritik bir görev üstlendiğini kaydeden Çeler, “Siz bunu yazmayacaksınız da kim yazacak? Siz bunları vatandaşa duyurmayacaksınız da kim duyuracak?” sözleriyle basının önemine dikkat çekti. Gazetecilerin kalemine müdahale edilmesine karşı olduklarını söyleyen Çeler, nitelikli ve özgür bir basın ortamı için gazetecilerle dayanışma içinde çalışacaklarını aktardı.",
+    "TDP'nin üçüncü parti olarak ülkedeki sorunların çözümünde anahtar bir rol oynamayı hedeflediğini dile getiren Çeler, gerek iktidarda gerekse muhalefette yer alsınlar halkın haklarını, demokrasi ilkelerini ve basın özgürlüğünü savunmayı sürdüreceklerini belirtti."
+   ],
+   "n": [
+    "Basın özgürlüğünü sınırladığı belirtilen 23(B) maddesinin iptali ve yeni düzenlemelerin meslek örgütleriyle yapılması talep ediliyor.",
+    "Yolsuzluk ve usulsüzlük iddialarının aydınlatılmasında gazetecilerin baskı görmeden görev yapabilmesinin önemi vurgulanıyor.",
+    "TDP, Meclis içindeki ve dışındaki süreçlerde basın özgürlüğü ile demokratik hakların korunmasında aktif rol alacağını bildiriyor."
+   ],
+   "t": "2026-11-28T17:07:54.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.n-MqQ2Btr9CTZIQE2pI3sQ&pid=News",
+   "gk": "Fotoğraf: Giynik Gazetesi",
+   "u": [
+    "efwom"
+   ]
+  },
+  {
+   "id": "gh-1s0zahj",
+   "kat": "Kıbrıs",
+   "b": "Dr. Paşaoğlu’ndan Girne Belediyesi’ne seçim yasakları ve ihale eleştirisi",
+   "s": "UBP Girne Belediye Başkan Adayı Dr. Bekir Paşaoğlu, Girne Belediyesi'nde seçim yasaklarının ihlal edildiğini, istihdam ve ihalelerde usulsüzlükler yapıldığını belirterek bütçe artışına rağmen hizmetlerin yetersiz kaldığını söyledi.",
+   "p": [
+    "Ulusal Birlik Partisi (UBP) Girne Belediye Başkan Adayı Dr. Bekir Paşaoğlu, katıldığı bir programda Girne Belediyesinin istihdam, ihale ve bütçe uygulamalarını eleştirdi. Seçime aylar kala belediyeye ve bağlı şirketlere 42 kişinin alındığını belirten Paşaoğlu, Yüksek Seçim Kurulunun ilan ettiği seçim yasaklarının başladığı 7 Ekim’den sonra da 2 kişinin işe alındığını açıkladı. Paşaoğlu, seçim yasakları sonrasındaki bu alımların tamamen yasal olmadığını ve yasa tanımazlığın göstergesi olduğunu ifade ederek, gençlerin ihtiyaç duyulan birimlerde işe alınmasına karşı olmadıklarını ancak yöntemin fırsat eşitliği ve şeffaflık ilkelerine aykırı olduğunu dile getirdi.",
+    "Belediyelerin mal ve hizmet alımlarını Kamu İhale Yasası’na bağlı yürütmek zorunda olduğunu hatırlatan Paşaoğlu, gözlemleri ve şikayetler doğrultusunda Girne’de belediye eliyle yapılan işlerde müteahhitlere ve taşeronlara fırsat eşitliği tanınmadığını, ihale duyurularının herkesin duyabileceği şekilde yapılmadığını kaydetti. Belediye işlerinin belli başlı firmalara verildiği yönünde şikayetler aldıklarını aktaran Paşaoğlu, seçilmeleri halinde tüm mal ve hizmet alımlarını Kamu İhale Yasası’nın öngördüğü şekilde açık ve şeffaf bir ihale yöntemiyle yapacaklarını vurguladı.",
+    "Seçim sürecinde dolaştıkları bölgelerden de şikayetler aldıklarını belirten Paşaoğlu, bazı belediye meclis üyelerinin Belediyeler Yasası’na aykırı şekilde belediyeye müteahhitlik ya da inşaatlarda taşeronluk hizmeti verdiğini söyledi. Belediyeler Yasası'na göre belediye başkanı, meclis üyeleri, üst düzey yöneticiler ve bunların birinci derece yakınlarının belediyeyle iş yapamayacağını hatırlatan Paşaoğlu, bir belediye meclis üyesine ait şirkete sürekli iş verildiği yönündeki şikayetin açıklığa kavuşturulması gerektiğini kaydetti.",
+    "Paşaoğlu, öz kaynak gelirleri ve devlet katkısından oluşan Girne Belediyesi gelirlerinin Aralık 2022’de o günkü kurla yaklaşık 10 milyon sterlin olduğunu hatırlattı. Hükümetin yasada yaptığı değişikliklerle belediye gelirlerinin ciddi biçimde arttığını, nüfus projeksiyonunun 33 bin 200’den 46 bine yükselmesiyle devlet katkısının yaklaşık yüzde 40 artarak 2026’da 46 milyon sterlin düzeyine ulaştığını belirtti. Paşaoğlu, \"Dört yılda 4,5 kat artan bu bütçe, Girne’ye ve köylerine yapılan hizmetlere aynı oranda yansıdı mı?\" sorusunu yöneltti."
+   ],
+   "n": [
+    "Yerel yönetimlerde seçim yasakları ve istihdam süreçlerinin şeffaflığına ışık tutmaktadır.",
+    "Kamu ihale süreçleri ve yasalara uygunluk konusundaki iddiaları kamuoyu bilgisine sunmaktadır.",
+    "Belediye bütçelerinin artış oranları ile kentsel hizmetlerin yeterliliği arasındaki dengeyi tartışmaya açmaktadır."
+   ],
+   "t": "2026-11-28T16:32:52.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/11/ff04f05e-6c39-4e64-806b-6c55ff1e59ab.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1s0zahj"
+   ]
+  },
+  {
+   "id": "gh-4dawnu",
+   "kat": "Kıbrıs",
+   "b": "Üstel: UBP'nin iktidar yürüyüşü Güzelyurt'tan başladı",
+   "s": "Başbakan Ünal Üstel, UBP Güzelyurt İlçe Başkanlığı tarafından düzenlenen korteje katılarak partililere hitap etti ve partinin yeniden iktidara geleceğini belirtti.",
+   "p": [
+    "Ulusal Birlik Partisi (UBP) tarafından yapılan yazılı açıklamaya göre Başbakan Ünal Üstel, yürüyüşün ardından UBP Güzelyurt İlçe Binası önünde partililere hitap etti. Üstel, Kuzey Kıbrıs Türk Cumhuriyeti'ni kuran ve yaşatma kararlılığında olan bir partinin genel başkanı ve Başbakanı olmaktan duyduğu gururu dile getirerek, UBP'nin iktidar yürüyüşünü Güzelyurt'tan başlattığını ifade etti.",
+    "Seçimlere az bir süre kaldığını hatırlatan Üstel, Güzelyurt'ta sergilenen birlik, beraberlik ve coşkunun siyasi bir önem taşıdığını belirtti. Güzelyurt'tan tüm ülkeye ve muhalefet partilerine seslenen Üstel, \"Tüm Kuzey Kıbrıs Türk Cumhuriyeti'ne ve bize her zaman kuşkuyla bakan muhalefet partilerine sesleniyorum. Güzelyurt'tan Ulusal Birlik Partisi'nin iktidar yürüyüşünün nasıl başladığını iyi görsünler. Ulusal Birlik Partisi yeniden iktidara geliyor\" ifadelerini kullandı.",
+    "Konuşmasında Güzelyurt'taki yatırımlara ve belediye hizmetlerine de değinen Başbakan Üstel, Belediye Başkanı Mahmut Özçınar'ın yeniden Güzelyurt halkına hizmet etmeye devam edeceğine inancını vurguladı. Güzelyurt Belediyesi'ne desteklerin süreceğini, bölge halkına verilen sözlerin tutulacağını ve yarım kalan projelerin tamamlanacağını kaydetti.",
+    "İstikrarın öneminin altını çizen Üstel, konuşmasını yürüyüşün Güzelyurt'a, UBP'ye ve ülkeye hayırlı olmasını dileyerek tamamladı. Üstel, \"Yolumuz açık, yürüyüşümüz kutlu olsun\" dedi."
+   ],
+   "n": [
+    "Başbakan Ünal Üstel'in Güzelyurt'taki kortej ve sonrasındaki açıklamaları, yaklaşan seçimler öncesinde UBP'nin stratejisi ve mesajları açısından önem taşıyor.",
+    "Güzelyurt'a yönelik yatırımlar, belediye hizmetleri ve yarım kalan projelerin tamamlanacağına dair verilen taahhütler bölge halkı için önem arz ediyor."
+   ],
+   "t": "2026-11-28T15:46:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/11/1795874793529ustel-guzelyurt-kortej-9.jpeg",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "4dawnu"
+   ]
+  },
+  {
+   "id": "gh-s3qgdl",
+   "kat": "Kıbrıs",
+   "b": "KKTC gazete manşetlerinde bugün nispetsiz detaylar",
+   "s": "KKTC günlük gazetelerinin bugünkü manşetleri ve öne çıkan başlıkları derlendi.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde yayımlanan günlük gazetelerin bugünkü manşetleri ve öne çıkan haberleri basın gündeminde yer aldı."
+   ],
+   "n": [
+    "KKTC'deki günlük gelişmelerin ve basın gündeminin takip edilmesini sağlar."
+   ],
+   "t": "2026-11-28T15:34:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2023/10/mansettttt.jpg",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "s3qgdl"
+   ]
+  },
+  {
+   "id": "gh-w0qszr",
+   "kat": "Kıbrıs",
+   "b": "Manisa'da vefat eden Kıbrıs gazisi son yolculuğuna uğurlandı",
+   "s": "Manisa'da yaşamını yitiren Kıbrıs gazisi, düzenlenen törenin ardından ebediyete uğurlandı.",
+   "p": [
+    "Manisa'da hayatını kaybeden Kıbrıs gazisi için son görev yerine getirildi. Vefatıyla sevenlerini üzen gazinin cenazesi son yolculuğuna uğurlandı.",
+    "Kıbrıs Barış Harekâtı gazisi olan merhum, kılınan cenaze namazı ve gerçekleştirilen törenle toprağa verildi.",
+    "Törende merhum gazinin yakınları ve vatandaşlar hazır bulunarak dualarla veda etti."
+   ],
+   "n": [
+    "Kıbrıs gazisinin Manisa'da son yolculuğuna uğurlandığını aktarıyor.",
+    "Ülke savunmasında yer almış kahraman gazilerin anılması bakımından önem arz ediyor."
+   ],
+   "t": "2026-11-28T15:33:48.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.2iQ2LKHxoo11KHsX4YyBHA&pid=News",
+   "gk": "Fotoğraf: Canlı Gaste",
+   "u": [
+    "w0qszr"
+   ]
+  },
   {
    "id": "gh-1f3gf1q",
    "kat": "Kıbrıs",
@@ -464,176 +636,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "10vjymd"
-   ]
-  },
-  {
-   "id": "gh-qlehyz",
-   "kat": "Kıbrıs",
-   "b": "Mehmet Aktunç'tan kadına yönelik şiddete karşı toplumsal duyarlılık çağrısı",
-   "s": "UBP Lefkoşa Türk Belediyesi Başkan Adayı Mehmet Aktunç, 25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü kapsamında şiddetin her türlüsüne karşı sessiz kalınmaması gerektiğini vurguladı.",
-   "p": [
-    "UBP Lefkoşa Türk Belediyesi Başkan Adayı Mehmet Aktunç, 25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü nedeniyle sosyal medya hesabı üzerinden bir video paylaştı. Aktunç, paylaştığı videoda kadına yönelik her türlü şiddete karşı toplumsal bir duyarlılık geliştirilmesi çağrısında bulundu.",
-    "Şiddetin yalnızca fiziksel eylemlerden ibaret olmadığını belirten Aktunç; aşağılama, değersizleştirme, özgürlüklerin kısıtlanması ile yalan ve aldatma yoluyla yapılan manipülasyonların da psikolojik şiddetin birer parçası olduğuna dikkat çekti.",
-    "Yaşanan olayları anlatanların değil, şiddeti uygulayanların utanması ve hesap vermesi gerektiğini ifade eden Aktunç, hiçbir kadının evinde, sokağında ya da hayatının herhangi bir alanında korkuyla yaşamak zorunda kalmaması gerektiğini dile getirdi.",
-    "Bir oğul, eş, baba ve her şeyden önce bir insan olarak tüm yol arkadaşlarıyla birlikte kadına yönelik şiddetin karşısında olduğunu kaydeden Aktunç, kadınların susturulmadan, suçlanmadan, özgürce ve onurlarıyla yaşamalarının bir ayrıcalık değil, en temel insan hakkı olduğunu vurguladı.",
-    "Şiddetin insanın bedeninin yanı sıra ruhunda, onurunda ve özgüveninde de derin yaralar açtığına işaret eden Aktunç, kadına yönelik şiddetin görmezden gelinmemesi, normalleştirilmemesi ve bu duruma karşı sessiz kalınmaması gerektiğini belirtti."
-   ],
-   "n": [
-    "Kadına yönelik şiddetin fiziksel boyutunun yanı sıra psikolojik boyutlarının da tanımlanması.",
-    "Kadınların özgür ve onurlu yaşamının temel bir insan hakkı olduğunun hatırlatılması.",
-    "Şiddetin normalleştirilmesine karşı toplumsal farkındalık oluşturma çabası."
-   ],
-   "t": "2026-11-25T18:18:59.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/11/post-1795630732-1608-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "qlehyz"
-   ]
-  },
-  {
-   "id": "gh-jhx3hl",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü Yürüyüşü Düzenlendi",
-   "s": "25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü kapsamında Lefkoşa'da yürüyüş gerçekleştiren gruplar, şiddeti önleyici etkili politikaların hayata geçirilmesini talep etti.",
-   "p": [
-    "Lefkoşa'da 25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü nedeniyle bir yürüyüş organize edildi. Kadın cinayeti kurbanlarının isimlerinin okunmasıyla başlayan etkinlikte, katılımcılar Kemal Şemiler Caddesi'ndeki Mor Çember'den Cumhuriyet Meclisi önüne kadar yürüdü. Yürüyüş boyunca kadına yönelik şiddeti protesto eden pankart ve dövizler taşındı.",
-    "Kuir Kıbrıs temsilcisi Meryem Tarkan, yürüyüşün yaşam hakkı elinden alınan, sesi susturulan ve şiddete maruz kalan kadınları unutmamak, hayatta olanları yalnız bırakmamak ve özgür bir gelecek kurmak için yapıldığını belirtti. 25 Kasım'ın Dominik Cumhuriyeti'ndeki Mirabal kardeşlerin anısına kabul edildiğini hatırlatan Tarkan, \"Şiddete alışmayacağız, sessiz kalmayacağız, unutmayacağız\" ifadelerini kullandı.",
-    "Baraka Kültür Merkezi temsilcisi İncilay Gök, \"Susmuyoruz, Korkmuyoruz, İtaat Etmiyoruz\" başlıklı ortak bildiriyi okuyarak dayanışma mesajı verdi. Gök, mevcut düzenin kadınları, çocukları, emekçileri ve LGBTİ+ bireyleri hedef aldığını; sendikasız ve güvencesiz çalışan kadınların taciz, mobbing ve şiddete maruz kaldığını savundu.",
-    "TOCED Yasası kapsamındaki Kadına Karşı Şiddete Müdahale Şubeleri'ne her yıl ortalama 800 kadının başvurduğunu belirten Gök, ekonomik sorunlar ve güvenlik endişeleri nedeniyle birçok kadının şikayetçi olmadan aynı evde yaşamaya devam ettiğini söyledi. Gök, bu birimin vakalarda etkisiz kaldığını ve korunma talep eden kadınların mağdur olduğunu ifade etti.",
-    "Kadının yaşam biçimine, kıyafetine, söz hakkına ve bedenine müdahalenin şiddetin ilk adımı olduğunu vurgulayan Gök, cezalandırmanın tek başına yeterli olmadığını belirtti. İstanbul Sözleşmesi ve Toplumsal Cinsiyet Eşitliği Dairesi'nin önemine değinen Gök, hükümetin sistem kurma iradesinin olmadığını ve bütçede yeterli pay ayrılmadığını öne sürdü.",
-    "Şiddeti önlemek için kamusal kreşler, etüt merkezleri, yaşlı bakım merkezleri, aşevleri ve çamaşırhaneler açılması talep edildi. Ayrıca, kadın cinayeti şüphelilerine yönelik teminat kurallarının ağırlaştırılması ve tüm şüpheli kadın ölümlerinin etkin şekilde soruşturulması istendi. Yürüyüş; Alevi Kültür Merkezi, Baraka Kültür Merkezi, Kuir Kıbrıs Derneği, KTOEÖS, çeşitli sendikalar ve siyasi örgütlerden oluşan 25 Kasım Organizasyon Komitesi tarafından düzenlendi."
-   ],
-   "n": [
-    "Kadına yönelik şiddetle mücadelede sadece cezaların değil, önleyici sosyal politikaların ve kamusal destek mekanizmalarının gerekliliği vurgulanıyor.",
-    "Ekonomik bağımsızlık ve güvenlik eksikliğinin, şiddet gören kadınların şikayetçi olmasını engelleyen temel faktörler olduğu dikkat çekiliyor.",
-    "Kadın haklarının korunması için İstanbul Sözleşmesi gibi standartların uygulanması ve bütçeden yeterli pay ayrılması gerektiği hatırlatılıyor."
-   ],
-   "t": "2026-11-25T18:11:11.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/11/kadina-yonelik-siddete-karsi-uluslararasi-mucadele-gunu-dolayisiyla-yuruyus-duzenlendi.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "jhx3hl"
-   ]
-  },
-  {
-   "id": "gh-zrrgc4",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da kadına yönelik şiddete karşı yürüyüş düzenlendi",
-   "s": "Lefkoşa'da 25 Kasım kapsamında kadına yönelik şiddete karşı \"Susmuyoruz, korkmuyoruz, itaat etmiyoruz\" sloganıyla bir yürüyüş gerçekleştirildi.",
-   "p": [
-    "Lefkoşa'da kadına yönelik şiddete karşı bir yürüyüş hayata geçirildi. Katılımcılar etkinlikte kadına yönelik şiddeti protesto etti. Yürüyüşte \"Susmuyoruz, korkmuyoruz, itaat etmiyoruz\" sloganları atıldı."
-   ],
-   "n": [
-    "Kadına yönelik şiddet konusundaki toplumsal farkındalığı artırması beklenmektedir.",
-    "Şiddet karşıtı ortak tepkinin sokaktaki yansımasını göstermektedir."
-   ],
-   "t": "2026-11-25T18:08:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.w8pIZ3FW_oFhZgaTDvGTwA&pid=News",
-   "gk": "Fotoğraf: Kıbrıs Postası",
-   "u": [
-    "zrrgc4"
-   ]
-  },
-  {
-   "id": "gh-1a5pnp0",
-   "kat": "Kıbrıs",
-   "b": "KKTC'deki faciada 28 can gitti direktör sorumluluk almadı",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde 28 kişinin hayatını kaybettiği facianın ardından direktör sorumluluk almazken, olayla ilgili dikkat çeken detaylar ortaya çıktı.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'nde meydana gelen ve 28 kişinin yaşamını yitirdiği büyük facianın ardından soruşturma ve hukuki süreçler devam ediyor. Yaşanan felaketin sorumlularından biri olarak gösterilen direktörün yaşananlardan dolayı sorumluluk almadığı belirtildi."
-   ],
-   "n": [
-    "28 kişinin hayatını kaybettiği facianın sorumluluk boyutunu gözler önüne seriyor.",
-    "Adalet arayışı sürecindeki yeni detayları ve tanıklıkları aktarıyor."
-   ],
-   "t": "2026-11-25T17:56:06.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.sdsVj4hjyJkZ72kWLEKsRw&pid=News",
-   "gk": "Fotoğraf: Takvim",
-   "u": [
-    "1a5pnp0"
-   ]
-  },
-  {
-   "id": "gh-3nzhpb",
-   "kat": "Kıbrıs",
-   "b": "Üstel: Halk kopyacılara değil, UBP'ye oy verecek",
-   "s": "Seçim kampanyasında gündemi belirlediklerini belirten Üstel, muhalefet partilerinin kendi çalışmalarını bırakıp UBP projelerini kopyaladığını savundu.",
-   "p": [
-    "Seçim kampanyasında gündemi belirleyen partinin UBP olduğunu savunan Üstel, diğer siyasi partilerin kendi çalışmalarını bir kenara bırakarak UBP'nin açıkladığı projelere yöneldiğini ifade etti. \"Biz ne söylüyorsak onlar da aynısını söylemeye çalışıyor\" diyen Üstel, muhalefetin özgün proje üretmekte yetersiz kaldığını dile getirdi.",
-    "Üstel, UBP'nin projelerine başlangıçta karşı çıkanların bugün aynı önerileri gündeme getirdiğini, hatta partisinin vizyon kitapçığındaki görsellerin dahi taklit edildiğini öne sürdü. Muhalefetin seçim kampanyalarının başarısız olduğunu savunan Üstel, rakiplerinin UBP'nin projelerine yönelmesini siyasi çaresizlik olarak değerlendirdi. Açıklamasında hangi projelerin hangi partiler tarafından kopyalandığına ilişkin somut bir karşılaştırma ise paylaşılmadı.",
-    "UBP'nin projeleri hayata geçirecek deneyim ve iradeye sahip olduğunu vurgulayan Üstel, seçimlerin ardından açıkladıkları yatırımları gerçekleştireceklerini belirtti. \"Halkımız kopyacılara değil, aslına oy verecek\" diyen Üstel, açıklamasını \"Herkes konuşur, UBP yapar\" sözleriyle noktaladı. Seçimler yaklaşırken iktidar ile muhalefet arasında projelerin sahipliği konusundaki tartışmalar sürerken, partilerin vaatlerinin uygulanabilirliği ve geçmiş icraatları seçmen değerlendirmesinde önem taşıyor."
-   ],
-   "n": [
-    "Seçim sürecinde partiler arası proje tartışmalarının ve iddialarının boyutunu göstermektedir.",
-    "İktidar kanadının muhalefetin seçim stratejilerine yönelik eleştirilerini ve siyasi yaklaşımını ortaya koymaktadır."
-   ],
-   "t": "2026-11-25T17:44:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/11/sumeyye/5-69.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "3nzhpb"
-   ]
-  },
-  {
-   "id": "gh-bn5r8i",
-   "kat": "Kıbrıs",
-   "b": "Girne'de elektrik kesintisi yaşanacak",
-   "s": "Girne bölgesinde planlı veya arıza kaynaklı bir elektrik kesintisi meydana geldi.",
-   "p": [
-    "Girne genelinde elektrik kesintisi yaşandığı bildirildi."
-   ],
-   "n": [
-    "Bölge sakinlerinin elektrik kesintisinden etkilenmemek veya önlem almak için bilgilendirilmesi önem taşımaktadır.",
-    "Kesintinin detayları ve ne zaman sona ereceği konusunda güncel duyuruların takip edilmesi gerekmektedir."
-   ],
-   "t": "2026-11-25T17:43:02.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.26r7ksPiyT7hn8lfZMQCjA&pid=News",
-   "gk": "Fotoğraf: Mağusa Haber Ajansı",
-   "u": [
-    "bn5r8i"
-   ]
-  },
-  {
-   "id": "gh-9v3lfz",
-   "kat": "Kıbrıs",
-   "b": "Atatürk Spor Kompleksi'nde çevre düzenlemesi sürüyor",
-   "s": "Spor Dairesi Müdürlüğü, Lefkoşa Atatürk Spor Kompleksi'nde çevre düzenleme ve yenileme çalışmalarına devam ediyor.",
-   "p": [
-    "Spor Dairesi Müdürlüğü tarafından Lefkoşa Atatürk Spor Kompleksi'nde başlatılan çevre düzenleme ve yenileme çalışmaları aralıksız sürdürülüyor.",
-    "Spor Dairesi Müdürü Ersan Karataş, devam eden çalışmaları yerinde incelemek amacıyla kompleksi ziyaret etti.",
-    "Ziyaret sırasında yetkililerden ve çalışanlardan yürütülen faaliyetler hakkında bilgi alan Karataş, kompleks genelindeki düzenlemelerin yanı sıra diğer bölgelerde de bakım, onarım ve yenileme çalışmalarının sürdüğünü belirtti."
-   ],
-   "n": [
-    "Spor tesislerinin güncel durumunun yerinde denetlenmesini sağlar.",
-    "Kompleksteki yenileme çalışmalarının ilerleyişi hakkında bilgi verir."
-   ],
-   "t": "2026-11-25T17:32:53.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/11/SAHA.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "9v3lfz"
-   ]
-  },
-  {
-   "id": "gh-bg1mq0",
-   "kat": "Kıbrıs",
-   "b": "Esentepe'de Ceyhun Kırok'a meşaleli karşılama",
-   "s": "Çatalköy-Esentepe Belediye Başkanı ve başkan adayı Ceyhun Kırok, seçim çalışmaları kapsamında ziyaret ettiği Esentepe'de gençler tarafından meşalelerle karşılandı.",
-   "p": [
-    "Çatalköy-Esentepe Belediye Başkanı ve başkan adayı Ceyhun Kırok, 6 Aralık'ta gerçekleştirilecek yerel seçimler öncesinde bölge ziyaretlerini sürdürüyor.",
-    "Seçim çalışmaları çerçevesinde akşam saatlerinde Esentepe'ye giden Kırok, burada bölge halkıyla bir araya geldi.",
-    "Ziyaret sırasında Esentepeli gençler, belediye başkanını karşılamak için bir araya gelerek ellerinde meşaleler yaktı.",
-    "Gençler, yaktıkları meşaleler eşliğinde Ceyhun Kırok'u büyük bir coşkuyla selamladı."
-   ],
-   "n": [
-    "6 Aralık yerel seçimleri öncesinde kampanya sürecinin devam etmesi.",
-    "Belediye Başkanı Ceyhun Kırok'un bölge gençleriyle kurduğu etkileşim."
-   ],
-   "t": "2026-11-25T17:29:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/11/ceyhun-kirok-mesalelerle-karsilandi1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "bg1mq0"
    ]
   }
  ]
