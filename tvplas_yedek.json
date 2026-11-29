@@ -1,7 +1,31 @@
 {
- "guncel": "2026-11-29T08:32:07.687Z",
+ "guncel": "2026-11-29T08:38:32.224Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1ysikn2",
+   "kat": "Güney",
+   "b": "Kalp hastalıklarının teşhisinde yeni dönem: Kan testiyle miyokard analizi",
+   "s": "ABD'deki Mass General Brigham Kardiyoloji ve Damar Enstitüsü'nden bilim insanları, kan örneği analiziyle kalp kasındaki değişimleri gözlemleyebilen yeni bir yöntem geliştirdi.",
+   "p": [
+    "Amerika Birleşik Devletleri'ndeki Mass General Brigham Kardiyoloji ve Damar Enstitüsü'nde görevli bilim insanları, kalp hastalıklarının araştırılmasında yeni ve cerrahi müdahale gerektirmeyen bir yöntemin önünü açtı. Araştırmacılar, hastaların kan örneklerini analiz ederek kalp kası hücrelerinde meydana gelen değişimler hakkında bilgi edinmeyi sağlayan bir teknik geliştirdi. Söz konusu araştırmanın sonuçları, Cell adlı bilimsel dergide yayımlandı.",
+    "Çalışmanın merkezinde, kalp kası hücreleri tarafından salınan ve kan dolaşımına karışan mikroskobik hücre dışı veziküller yer alıyor. Bu veziküller, proteinler ve RNA molekülleri gibi çeşitli yapıları taşıma özelliğine sahip. Bilim insanları, bu veziküllerin içeriğini analiz ederek, söz konusu hücrelerin faaliyetlerini ve durumlarını inceleme imkânı buluyor.",
+    "Araştırmacılar, POPDC2 ve CHRNE adı verilen iki moleküler belirleyici tespit etti. Bu belirleyiciler, kalp kası hücrelerinden kaynaklanan veziküllerin kandan izole edilmesi sürecinde kullanıldı. Kalp yetmezliği olan hastalar ve miyokard enfarktüsü geçirmiş bireylerden alınan örneklerin analizinde, bu hastalıklara özgü farklı moleküler özellikler saptandı.",
+    "Ayrıca, ekstrakorporeal dolaşım (kalp-akciğer pompası) kullanılan kalp ameliyatları sırasında ve sonrasında yapılan analizler sayesinde, kalp kası hücrelerinin maruz kaldığı stresle bağlantılı değişimler kaydedildi. Kalp dokusundan örnek almanın cerrahi bir işlem gerektirdiği göz önüne alındığında, kalbe yönelik bir \"sıvı biyopsi\" geliştirme ihtimali büyük önem taşıyor.",
+    "Araştırmanın ilerleyen aşamalarında, bu yeni yöntemin hastaların tedaviye verdikleri yanıtları değerlendirmek, farklı kalp ve damar hastalığı türlerini birbirinden ayırmak ve hastalıkların seyrini öngörmek için kullanılıp kullanılamayacağı incelenecek. Mevcut aşamada teknoloji henüz araştırma evresinde olup, günlük klinik uygulamalarda kullanılabilir bir tanı testi niteliği taşımıyor."
+   ],
+   "n": [
+    "Kalp dokusundan biyopsi alma gibi invaziv ve riskli yöntemlere alternatif, cerrahi müdahale gerektirmeyen bir tanı yöntemi sunuyor.",
+    "Kalp yetmezliği ve enfarktüs gibi ciddi hastalıkların moleküler düzeyde daha erken ve spesifik olarak ayırt edilmesine olanak tanıyor.",
+    "Tedavi süreçlerinin takibinde ve hastalıkların gelecekteki seyrinin tahmin edilmesinde yeni bir klinik perspektif oluşturuyor."
+   ],
+   "t": "2026-11-29T08:32:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/kardia-viopsia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ysikn2"
+   ]
+  },
   {
    "id": "gn-dr6jou",
    "kat": "Güney",
@@ -46,6 +70,30 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-65gbi6"
+   ]
+  },
+  {
+   "id": "gn-1cncu9g",
+   "kat": "Güney",
+   "b": "Lefkoşa'da polisten kaçan sürücü yakalandı",
+   "s": "Lefkoşa'da plakasız aracıyla polisin 'dur' ihtarına uymayarak kaçan 23 yaşındaki şahıs, kovalamaca sonucu yakalandı. Araçta çok sayıda çalıntı olduğundan şüphelenilen inşaat malzemesi ele geçirildi.",
+   "p": [
+    "Lefkoşa'da 29 Kasım 2026 Cumartesi günü meydana gelen olayda, 23 yaşındaki bir şahıs polis tarafından gözaltına alındı. Özel Terörle Mücadele Birimi ekipleri, sabah saat 11:00 sularında Lefkoşa bölgesinde plakasız ve dışarıya doğru demir borular sarkan bir aracı fark etti.",
+    "Polis ekiplerinin dur ihtarına uymayan sürücü, hızını artırarak tehlikeli ve dikkatsiz bir şekilde araç sürmeye başladı. Kısa süreli bir kovalamacanın ardından araç durdurularak etkisiz hale getirildi.",
+    "Yapılan kontrollerde, 23 yaşındaki sürücünün ehliyeti, sigortası ve araç ruhsatı olmadığı tespit edildi. Ayrıca aracın resmi kayıtlarda 'hareketsiz' (trafikten çekilmiş) statüsünde olduğu belirlendi.",
+    "Araç içerisinde yapılan aramada, inşaatlarda kullanılan 35 adet demir boru ve iskele tabanı ele geçirildi. Söz konusu malzemelerin yasal sahipliğine dair yeterli açıklama yapamayan şahıs, yasa dışı mülkiyet bulundurma suçundan tutuklandı.",
+    "Polis tarafından yapılan ileri soruşturmada, şahsın 29 ve 30 Eylül 2026 tarihlerinde polise bildirilen motosiklet hırsızlığı vakalarıyla bağlantılı olduğu ve hakkında tutuklama emri bulunduğu ortaya çıktı.",
+    "Mevcut tutuklama emirleri uyarınca yeniden gözaltına alınan şahsın, tutukluluk talebiyle Lefkoşa Bölge Mahkemesi'ne çıkarılması bekleniyor. Olayla ilgili soruşturma Lakatamya Polis Karakolu tarafından yürütülmeye devam ediyor."
+   ],
+   "n": [
+    "Trafikte plakasız ve tehlikeli araç kullanımının güvenlik riskleri.",
+    "Çalıntı mal bulundurma ve geçmiş suç kayıtlarının adli süreçteki etkisi."
+   ],
+   "t": "2026-11-29T07:08:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/567516/astynomia_peripoliko_lemessos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1cncu9g"
    ]
   },
   {
@@ -123,6 +171,28 @@
    ]
   },
   {
+   "id": "gn-a6yh9d",
+   "kat": "Güney",
+   "b": "ELAM'da seçim süreci tamamlandı: Üç başkan yardımcısı belirlendi",
+   "s": "Güney Kıbrıs'ta faaliyet gösteren ELAM, gerçekleştirdiği iç seçimle üç yeni başkan yardımcısını belirledi. Seçime katılım oranı yüzde 28,77 seviyesinde kaldı.",
+   "p": [
+    "Ulusal Halk Cephesi (ELAM), gerçekleştirdiği ülke çapındaki iç seçim süreciyle üç başkan yardımcısını belirledi. Toplam yedi adayın yarıştığı seçimler sonucunda parti yönetimi şekillendi.",
+    "Yapılan oylama sonucunda Linos Papayannis 761 oy alarak birinci başkan yardımcısı seçildi. İkinci başkan yardımcılığı görevine 631 oy ile Stilianos Nearhu getirilirken, üçüncü başkan yardımcısı ise 546 oy alan İoannis Oskis oldu.",
+    "ELAM tarafından yapılan resmi açıklamada, seçim sürecine dair katılım verileri de paylaşıldı. Partinin oy kullanma hakkına sahip 3 bin 212 üyesinden sadece 924'ü sandık başına gitti.",
+    "Gerçekleşen iç seçimlerdeki katılım oranı yüzde 28,77 olarak kaydedildi. Seçim sonuçları, adayların aldıkları oy sayılarına göre sıralanarak kamuoyuyla paylaşıldı."
+   ],
+   "n": [
+    "ELAM'ın parti içi hiyerarşisinde yaşanan değişiklikler, Güney Kıbrıs siyasetindeki dengelerin takibi açısından önem taşıyor.",
+    "Seçimlere katılım oranının yüzde 30'un altında kalması, parti tabanındaki hareketliliğin ve siyasi katılım düzeyinin bir göstergesi olarak değerlendiriliyor."
+   ],
+   "t": "2026-11-29T06:53:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/567515/elam_antiproedri.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-a6yh9d"
+   ]
+  },
+  {
    "id": "gn-n0kzr0",
    "kat": "Güney",
    "b": "Sosyal medyada tehlikeli akım: Ergenler uzamak için kanser ilacı arıyor",
@@ -195,6 +265,30 @@
    ]
   },
   {
+   "id": "gn-14qpo51",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece operasyonu: Dört gözaltı ve yoğun denetimler",
+   "s": "Güney Kıbrıs genelinde asayişi sağlamak ve suçları önlemek amacıyla düzenlenen gece operasyonlarında dört kişi gözaltına alındı, yüzlerce araç ve kişi denetlendi.",
+   "p": [
+    "Güney Kıbrıs genelinde emniyet güçleri, gece boyunca kentsel bölgelerin kritik noktalarında organize devriyeler gerçekleştirerek yoğun bir faaliyet yürüttü. Operasyonların temel amacının ciddi suç eylemlerini önlemek, kamu düzenini sağlamak ve halkın güvenlik duygusunu artırmak olduğu belirtildi.",
+    "Gerçekleştirilen önleyici polis operasyonları sonucunda dört kişi gözaltına alındı. Söz konusu şahısların yasa dışı mal bulundurma, Güney Kıbrıs topraklarında yasa dışı ikamet etme ve alkollü araç kullanımı kontrolünde numune vermeyi reddetme gibi suçlardan tutuklandığı açıklandı.",
+    "Gece boyunca devam eden denetimler kapsamında 748 araç durduruldu ve bu araçlarda bulunan 958 kişi kontrol edildi. Ayrıca suç teşkil eden durumlarla mücadele etmek amacıyla 35 iş yeri denetlendi ve bu kontroller sonucunda 30 ayrı şikayet kayda geçirildi.",
+    "Trafik denetimleri sırasında çeşitli ihlaller nedeniyle 239 ceza kesilirken, yedi trafik suçu vakası hakkında soruşturma başlatıldı. Polis incelemeleri çerçevesinde 14 araca ise el konuldu.",
+    "Trafik ihlallerine yönelik yapılan şikayetlerin 132'sini hız sınırının aşılması oluşturdu. Alkollü araç kullanımına yönelik 594 sürücü kontrol edilirken, 24 sürücü hakkında işlem yapıldı; uyuşturucu etkisi altında araç kullanımına yönelik yapılan iki test ise negatif sonuç verdi.",
+    "Suçun önlenmesi ve bastırılmasına yönelik polis operasyonlarının günlük olarak devam edeceği vurgulandı. Vatandaşların korunması ve kamu düzeninin güvence altına alınması amacıyla artırılmış polis varlığı, hedeflenmiş kontroller ve operasyonel eylemlerin süreceği ifade edildi."
+   ],
+   "n": [
+    "Güney Kıbrıs genelinde trafik güvenliği ve asayişin sağlanması adına yürütülen denetimlerin kapsamı hakkında bilgi vermektedir.",
+    "Sürücülerin alkol ve hız kurallarına uyumu ile yasa dışı ikamet eden kişilere yönelik yapılan operasyonların sonuçlarını içermektedir."
+   ],
+   "t": "2026-11-29T05:22:43.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/09/astinomia-highway-1.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-14qpo51"
+   ]
+  },
+  {
    "id": "gn-1baazqh",
    "kat": "Güney",
    "b": "Çin mobil oyunlarda liderliği alırken Güney Kıbrıs ve Avrupa yeni stratejiler arıyor",
@@ -237,6 +331,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-11itb4"
+   ]
+  },
+  {
+   "id": "gn-1i9l3ld",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 'Botoks partileri' ve kaçak estetik uygulamalar endişe yaratıyor",
+   "s": "Güney Kıbrıs'ta evlerde düzenlenen ve denetimsiz olan 'Botoks partileri', sağlık riskleri ve kaçak ürün kullanımı nedeniyle ciddi tartışmalara yol açtı.",
+   "p": [
+    "Güney Kıbrıs'ta yakın zamanda genç bir kadın, ev ortamında düzenlenen bir 'Botoks partisi' sırasında dudaklarına yapılan hyaluronik asit enjeksiyonuna karşı alerjik reaksiyon göstererek hastaneye kaldırıldı. Bu olay, güzellik uygulamalarının gayriresmi yollarla yayılmasına dair kamuoyunda büyük bir endişe dalgası yarattı. Söz konusu partiler genellikle özel evlerde, denetimden uzak ve geçici mekanlarda gerçekleştiriliyor.",
+    "Kaçak ürün ticaretine yönelik operasyonlar da dikkat çekiyor. Ekim ayı sonunda Larnaka Havalimanı'nda bir Yunan doktor, valizinde menşei belirsiz çok miktarda botoks ürünü ve anestezi ilacıyla yakalandı. Ürünlerin üzerinde Yunanca veya İngilizce talimat bulunmaması, ilaçların standartlara uygunluğu konusunda soru işaretleri doğurdu. 12 Kasım'da ise Metehan (Ayios Dhometios) sınır kapısında bir Kıbrıslı Türk, beraberinde 399 şişe botoks ile yakalanarak gözaltına alındı.",
+    "Kıbrıs Tabipler Birliği, botoks enjeksiyonlarının tıbbi bir müdahale olduğunu ve sadece yetkili hekimler tarafından, lisanslı tıbbi ortamlarda yapılması gerektiğini vurguladı. İlaç Hizmetleri'nden Panos Mitidis, hastaneye kaldırılan kadınla ilgili olayın polis tarafından soruşturulduğunu ve sahte ürünlerin tespiti halinde yasal işlemlerin uygulanacağını belirtti. Ancak yasal düzenlemeler, özel konutları denetim yetkisinin dışında bıraktığı için bu partilerin takibi zorlaşıyor.",
+    "Lefkoşa'da estetik tıp alanında çalışan Dr. Diana Vulkanesku, botoks partilerine karşı sert uyarılarda bulundu. Dr. Vulkanesku, botulinum toksininin bir ilaç olduğunu ve sadece eğitimli doktorlar tarafından, soğuk zincir korunarak uygulanması gerektiğini ifade etti. Uzman olmayan kişilerce yapılan uygulamaların ciddi sağlık riskleri taşıdığını belirten doktor, kendi kliniğinde tüm ürünleri resmi distribütörlerden temin ettiğini ve bireysel tedavi planları uyguladığını kaydetti.",
+    "Güzellik Uzmanları Birliği ise bu tür yasa dışı uygulamaların 'estetik merkezi' olarak adlandırılmasına tepki gösterdi. Birlik, bu tür geçici mekanların estetik uzmanlığıyla ilişkilendirilmesinin yanlış olduğunu ve enjeksiyon işlemlerinin güzellik uzmanlarının görev tanımında yer almadığını açıkladı. Polis yetkilileri ise henüz doğrudan bir 'Botoks partisi' şikayeti almadıklarını ancak kaçak enjekte edilebilir ürünlerin ithalatında genel bir artış gözlemlediklerini bildirdi.",
+    "İlaç Hizmetleri Müdürü Elena Panayiotopulu, sosyal medya üzerinden reklamı yapılan estetik prosedürlerin takibinin zor olduğunu belirtti. İlaç Hizmetleri'nin temel görevinin ürünlerin lisanslı olup olmadığını belirlemek olduğunu ifade eden Panayiotopulu, gümrük birimiyle koordineli çalışarak şüpheli durumlarda bagaj kontrolleri ve el koyma işlemlerinin gerçekleştirildiğini dile getirdi."
+   ],
+   "n": [
+    "Denetimsiz ortamlarda yapılan tıbbi müdahalelerin ciddi alerjik reaksiyon ve sağlık riskleri taşıması.",
+    "Kaçak ve menşei belirsiz ilaçların piyasaya sürülmesinin halk sağlığını tehdit etmesi.",
+    "Yasal boşluklar nedeniyle özel konutlarda düzenlenen estetik uygulamaların denetim dışı kalması."
+   ],
+   "t": "2026-11-29T02:25:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/feature-johanna-main-Botox-parties-are-typically-held-in-makeshift-spaces-in-peoples-private-homes.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1i9l3ld"
    ]
   },
   {
