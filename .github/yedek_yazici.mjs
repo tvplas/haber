@@ -2,7 +2,8 @@
 // Asıl yazıcı Hetzner sunucusundadır (/haber/tvplas_tum.json). O durursa (son yazdığı Kıbrıs haberi 90 dakikadan eski ve
 // akışta daha yeni haber varsa) bu betik yazılmamış Kıbrıs haberlerini kaynağından okur, yapay zekâ ile TVplas Haber
 // formatında (Google Gemini API, depo sırrı GEMINI_API_KEY) yeniden yazar ve tvplas_yedek.json'a koyar. Portal bu dosyayı sunucunun yazılarıyla birlikte okur.
-// Kullanım: node .github/yedek_yazici.mjs tvplas_yedek.json   (DENEME=1: 2 haber yazar, günlüğe döker, dosyaya yazmaz)
+// 2026-11-29: Güney menüsünün haberlerini de yazar (Rum basını RSS akışları, aşağıda GUNEY_KAYNAK).
+// Kullanım: node .github/yedek_yazici.mjs tvplas_yedek.json   (DENEME=1: 1 Kıbrıs + 1 Güney haberi yazar, günlüğe döker, dosyaya yazmaz)
 import fs from "node:fs";
 
 const API = "https://script.google.com/macros/s/AKfycbxB5rIkSgfjGzjRGLnAyvz72DFYdCCpEc2PtzZo5xxS65w5SrEeNZltzILxQG7FUetUIg/exec";
@@ -10,7 +11,18 @@ const SUNUCU = "https://2-29-142-134.sslip.io/haber/tvplas_tum.json";
 // 2026-11-25: GitHub Models 30 Temmuz 2026'da kapandı; yazıcı sunucudaki gibi Google Gemini API'sini kullanır (depo sırrı GEMINI_API_KEY)
 const MODELLER = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it"];
 const KIBRIS_TUR = new Set(["Haber sitesi", "Arama"]);
-const DURMA_DK = 90, TUR_BASINA = 8, SAKLA_GUN = 3, EN_COK = 150;
+const DURMA_DK = 90, TUR_BASINA = 6, SAKLA_GUN = 3, EN_COK = 220;
+// 2026-11-29 kullanıcı: "güney haberleri çıkmıyor" -> Güney menüsünün kaynağı (In-Cyprus vb.) Google sunucularına 403 veriyor,
+// sunucudaki yazıcı da Güney için hiç yazı üretmiyor. Bu betik Rum basınının RSS akışlarını doğrudan okur, yalnızca Güney Kıbrıs
+// haberlerini alır, Türkçeye çevirip TVplas formatında yazar (kat: "Güney"). Sunucu çalışsa da çalışmasa da her turda çalışır.
+const GUNEY_TUR = 5, GUNEY_SAAT = 24;
+const GUNEY_KAYNAK = [
+  { ad: "Cyprus Mail", url: "https://cyprus-mail.com/feed/", al: k => k.some(c => /^Cyprus (News|Business News)$/i.test(c)) },
+  { ad: "Phileleftheros", url: "https://www.philenews.com/feed/", al: k => k.some(c => /ΑΣΤΥΝΟΜΙΚΑ|ΚΥΠΡ|ΠΟΛΙΤΙΚΗ|ΚΟΙΝΩΝΙΑ|ΟΙΚΟΝΟΜΙΑ|ΥΓΕΙΑ/.test(c)) && !k.some(c => /ΑΠΟΨΕΙΣ|ΑΡΘΡΑ|ΠΑΡΕΜΒΑΣΕΙΣ|Ελεύθερες Γνώμες|ΔΙΕΘΝΗ/.test(c)) },
+  { ad: "Alpha News", url: "https://www.alphanews.live/feed/", al: k => k.includes("Κύπρος") && !k.some(c => /Απόψεις|Ανάλυση|Podcast/.test(c)) },
+  { ad: "Politis", url: "https://politis.com.cy/feed/", al: k => k.some(c => /Κόμματα|Αστυνομικ|Κοινωνία|Κυπριακό|Πολιτική|Παιδεία|Υγεία|Οικονομία|Επαρχίες/.test(c)) }
+];
+const SON_DAKIKA = 15;   // bir turda yeni yazıya bu kadar dakikadan sonra başlanmaz (iş 25 dakikada kesilir)
 const DOSYA = process.argv[2] || "tvplas_yedek.json";
 const DENEME = !!process.env.DENEME;
 const TOKEN = process.env.GEMINI_API_KEY;
@@ -77,9 +89,19 @@ Kurallar:
 - Metni kopyalama, kendi cümlelerinle yeniden yaz. Doğrudan alıntılar tırnak içinde aynen kalabilir.
 - Başlık (b): en çok 100 karakter, normal yazımla (tamamı büyük harf değil), tıklama tuzağı olmadan.
 - Spot (s): haberin özünü veren 1-2 cümle.
-- Paragraflar (p): haberin bütün ayrıntılarını veren 3-6 paragraf; kaynaktaki önemli ayrıntıların hiçbirini atlama.
+- Paragraflar (p): haberin bütün ayrıntılarını veren 4-7 paragraf, her paragraf 2-4 cümle. Kaynaktaki her olguyu, sayıyı, adı,
+  açıklamayı ve alıntıyı aktar; kısaltma ve özetleme yapma. Haber doyurucu ve eksiksiz olmalı (kaynak yeterince uzunsa toplam en az 1500 harf),
+  ama uzatmak için kaynakta olmayan bilgi ekleme.
 - Neden önemli? (n): haberin okur için önemini anlatan 2-3 kısa madde.
 Yalnızca şu biçimde JSON ver: {"b":"...","s":"...","p":["..."],"n":["..."]}`;
+
+// Güney: kaynak Rum basınıdır (Yunanca ya da İngilizce); haber Türkçeye çevrilerek Kıbrıs Türk basınının kullandığı adlarla yazılır
+const GUNEY_EK = `
+Bu haber Güney Kıbrıs'taki Rum basınından alınmıştır; kaynak Yunanca ya da İngilizce olabilir. Haberi eksiksiz biçimde Türkçeye çevirerek yaz.
+- Kıbrıs Türk basınının kullandığı adları kullan: "Kıbrıs Cumhuriyeti/Cyprus/Κύπρος" hükûmeti için "Rum Yönetimi", ülke için "Güney Kıbrıs";
+  Rum lider için "Rum Yönetimi Başkanı" (ör. Nikos Hristodulidis), bakanlar için "Rum ... Bakanı"; Rum milletvekilleri için "Rum Temsilciler Meclisi".
+- Yer adlarının Türkçesini yaz: Limasol, Larnaka, Baf, Lefkoşa'nın güneyi, Ayia Napa, Pafos yerine Baf, Lemesos yerine Limasol.
+- Rum kişi adlarını Türkçe okunuşuyla yaz (ör. Christodoulides → Hristodulidis).`;
 
 class SinirAsildi extends Error {}
 
@@ -96,26 +118,32 @@ function jsonBul(s) {
 
 const bekle = ms => new Promise(r => setTimeout(r, ms));
 
-async function yaz(h, metin) {
+// Bu turda sınırına takılan ya da bulunamayan model bir daha denenmez (her haberde boşuna beklenmesin)
+const OLU = new Set();
+
+async function yaz(h, metin, ek = "") {
   const kullanici = "Başlık: " + h.b + "\nTarih: " + h.t + "\n\nHaber metni:\n" + metin;
+  const sistem = SISTEM + ek;
   let son, sinir = 0;
   for (const model of MODELLER) {
+    if (OLU.has(model)) { sinir++; continue; }
     // Gemma modelleri sistem talimatını ve JSON kipini desteklemez: talimat isteğin başına eklenir
     const gemma = model.startsWith("gemma");
     for (let deneme = 1; deneme <= 2; deneme++) {
       let r, govde;
       try {
         r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
-          method: "POST", signal: AbortSignal.timeout(120000),
+          method: "POST", signal: AbortSignal.timeout(150000),
           headers: { "x-goog-api-key": TOKEN, "Content-Type": "application/json" },
           body: JSON.stringify({
-            ...(gemma ? {} : { systemInstruction: { parts: [{ text: SISTEM }] } }),
-            contents: [{ role: "user", parts: [{ text: (gemma ? SISTEM + "\n\n" : "") + kullanici }] }],
+            ...(gemma ? {} : { systemInstruction: { parts: [{ text: sistem }] } }),
+            contents: [{ role: "user", parts: [{ text: (gemma ? sistem + "\n\n" : "") + kullanici }] }],
             generationConfig: { temperature: 0.3, ...(gemma ? {} : { responseMimeType: "application/json" }) } })
         });
         govde = await r.text();
       } catch (e) { son = new Error(model + ": " + e.message); console.log("    " + son.message); break; }
-      if (r.status === 429) { sinir++; son = new Error(model + " sınırı: " + govde.slice(0, 200).replace(/\s+/g, " ")); console.log("    " + son.message); break; }
+      if (r.status === 429) { sinir++; OLU.add(model); son = new Error(model + " sınırı: " + govde.slice(0, 200).replace(/\s+/g, " ")); console.log("    " + son.message); break; }
+      if (r.status === 404) { sinir++; OLU.add(model); son = new Error(model + " bulunamadı"); console.log("    " + son.message); break; }
       if (r.status >= 500 && deneme < 2) { console.log("    " + model + " → " + r.status + ", 15 sn sonra yeniden"); await bekle(15000); continue; }
       if (!r.ok) { son = new Error(model + " → " + r.status + " " + govde.slice(0, 200).replace(/\s+/g, " ")); console.log("    " + son.message); break; }
       let x;
@@ -131,6 +159,55 @@ async function yaz(h, metin) {
   // bütün modeller sınırdaysa bu tur durur (sonraki haberler de yazılamaz)
   if (sinir === MODELLER.length) throw new SinirAsildi(son.message);
   throw son;
+}
+
+// ---- Güney: Rum basınının RSS akışları ----
+const UA = { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36", "Accept-Language": "el-GR,el;q=0.9,en;q=0.8" };
+const cdata = s => (s || "").replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, "$1");
+const etiket = (x, ad) => cdata((x.match(new RegExp("<" + ad + "(?:\\s[^>]*)?>([\\s\\S]*?)</" + ad + ">", "i")) || [])[1] || "");
+const htmlParagraf = html => {
+  html = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<figure[\s\S]*?<\/figure>/gi, "");
+  let p = [...html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map(m => temizle(m[1])).filter(t => t.length >= 25 && !COP.test(t));
+  if (!p.length) p = [temizle(html)].filter(t => t.length >= 25);
+  let toplam = 0;
+  return p.filter(t => (toplam += t.length) <= 7000);
+};
+
+async function guneyAkis() {
+  const sinir = new Date(Date.now() - GUNEY_SAAT * 3600000).toISOString();
+  const kaynaklar = await Promise.all(GUNEY_KAYNAK.map(async k => {
+    try {
+      const xml = await (await getir(k.url, 20000, { headers: UA })).text();
+      const ogeler = [...xml.matchAll(/<item[\s>][\s\S]*?<\/item>/gi)].map(m => m[0]).map(x => {
+        const kat = [...x.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/gi)].map(m => coz(cdata(m[1])).trim());
+        const tarih = new Date(etiket(x, "pubDate") || etiket(x, "dc:date"));
+        const icerik = etiket(x, "content:encoded");
+        const foto = (x.match(/<enclosure[^>]+url=["']\s*([^"']+)/i) || x.match(/<media:content[^>]+url=["']\s*([^"']+)/i) || icerik.match(/<img[^>]+src=["']([^"']+)/i) || [])[1] || "";
+        return { b: temizle(coz(etiket(x, "title"))), l: temizle(etiket(x, "link")), t: isNaN(tarih) ? "" : tarih.toISOString(), kat,
+          icerik, ozet: temizle(etiket(x, "description")), g: coz(foto.trim()), k: k.ad };
+      }).filter(h => h.b && /^https?:/i.test(h.l) && h.t >= sinir && k.al(h.kat));
+      console.log("  Güney kaynağı", k.ad + ":", ogeler.length, "haber");
+      return ogeler;
+    } catch (e) { console.log("  Güney kaynağı", k.ad, "okunamadı:", e.message); return []; }
+  }));
+  // kaynaklar sırayla harmanlanır (her turda tek kaynağın haberleri dolmasın), her kaynakta en yeniler önce
+  kaynaklar.forEach(l => l.sort((a, b) => b.t.localeCompare(a.t)));
+  const sira = [];
+  for (let i = 0; kaynaklar.some(l => i < l.length); i++) for (const l of kaynaklar) if (i < l.length) sira.push(l[i]);
+  return sira;
+}
+
+async function guneyMetni(h) {
+  let p = htmlParagraf(h.icerik || ""), foto = h.g;
+  if (p.join(" ").length < 400) {
+    try {
+      const s = sayfaOku(await (await getir(h.l, 20000, { headers: UA })).text());
+      if (s.p.join(" ").length > p.join(" ").length) p = s.p;
+      foto = foto || s.foto;
+    } catch (e) { console.log("  kaynak okunamadı:", e.message); }
+  }
+  if (p.join(" ").length < h.ozet.length) p = [h.ozet];
+  return { metin: p.join("\n\n"), foto };
 }
 
 async function main() {
@@ -152,14 +229,38 @@ async function main() {
   let liste = (eski.haberler || []).filter(x => (x.t || "") >= sinir && !(x.u || []).some(k => sunucuKapsar.has(k)));
   const yazilan = new Set(liste.flatMap(x => x.u || []));
 
-  const adaylar = DENEME ? ham.slice(0, 2)
+  const adaylar = DENEME ? ham.slice(0, 1)
     : !durdu ? []
     : ham.filter(h => (h.t || "") > sonSunucu && !sunucuKapsar.has(kimlik(h)) && !yazilan.has(kimlik(h))).slice(0, TUR_BASINA);
-  console.log("yazılacak:", adaylar.length);
+  console.log("yazılacak Kıbrıs:", adaylar.length);
 
   const yeni = [];
   let model = eski.model || "";
+  const vakitVar = () => Date.now() - simdi < SON_DAKIKA * 60000;
+
+  // Güney (Rum basını): sunucu bu menüye yazmadığı için her turda
+  const guneyAday = (await guneyAkis()).filter(h => !yazilan.has("gn-" + kimlik(h))).slice(0, DENEME ? 1 : GUNEY_TUR);
+  console.log("yazılacak Güney:", guneyAday.length);
+  for (const h of guneyAday) {
+    if (!vakitVar()) { console.log("süre doldu, kalanlar sonraki turda"); break; }
+    console.log("• Güney", h.t, h.k, h.b);
+    try {
+      const { metin, foto } = await guneyMetni(h);
+      if (metin.length < 150) { console.log("  ✗ metin çok kısa"); continue; }
+      const y = await yaz(h, metin, GUNEY_EK);
+      model = y.model;
+      const id = "gn-" + kimlik(h), g = foto || "";
+      yeni.push({ id, kat: "Güney", b: y.b, s: y.s, p: y.p, n: y.n, t: h.t, g, gk: g ? "Fotoğraf: " + h.k : "", u: [id] });
+      yazilan.add(id);
+      console.log("  ✓", y.b, "(" + [y.s, ...y.p].join(" ").length + " harf, " + y.model + ")");
+    } catch (e) {
+      console.log("  ✗", e.message);
+      if (e instanceof SinirAsildi) break;
+    }
+  }
+
   for (const h of adaylar) {
+    if (!vakitVar()) { console.log("süre doldu, kalanlar sonraki turda"); break; }
     console.log("•", h.t, h.b);
     try {
       const { metin, foto } = await kaynakMetni(h);
