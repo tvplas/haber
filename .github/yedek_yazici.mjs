@@ -9,7 +9,8 @@ import fs from "node:fs";
 const API = "https://script.google.com/macros/s/AKfycbxB5rIkSgfjGzjRGLnAyvz72DFYdCCpEc2PtzZo5xxS65w5SrEeNZltzILxQG7FUetUIg/exec";
 const SUNUCU = "https://2-29-142-134.sslip.io/haber/tvplas_tum.json";
 // 2026-11-25: GitHub Models 30 Temmuz 2026'da kapandı; yazıcı sunucudaki gibi Google Gemini API'sini kullanır (depo sırrı GEMINI_API_KEY)
-const MODELLER = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-flash-lite-latest", "gemma-4-31b-it"];
+// 2026-11-29: kotası dolan ya da yoğun olan modelin yerine sıradaki denenir (sunucunun kullandığı gemini-3.1-flash-lite dahil)
+const MODELLER = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemma-4-31b-it"];
 const KIBRIS_TUR = new Set(["Haber sitesi", "Arama"]);
 const DURMA_DK = 90, TUR_BASINA = 6, SAKLA_GUN = 3, EN_COK = 220;
 // 2026-11-29 kullanıcı: "güney haberleri çıkmıyor" -> Güney menüsünün kaynağı (In-Cyprus vb.) Google sunucularına 403 veriyor,
@@ -129,7 +130,7 @@ async function yaz(h, metin, ek = "") {
     if (OLU.has(model)) { sinir++; continue; }
     // Gemma modelleri sistem talimatını ve JSON kipini desteklemez: talimat isteğin başına eklenir
     const gemma = model.startsWith("gemma");
-    for (let deneme = 1; deneme <= 2; deneme++) {
+    for (let deneme = 1; deneme <= 3; deneme++) {
       let r, govde;
       try {
         r = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent", {
@@ -138,13 +139,13 @@ async function yaz(h, metin, ek = "") {
           body: JSON.stringify({
             ...(gemma ? {} : { systemInstruction: { parts: [{ text: sistem }] } }),
             contents: [{ role: "user", parts: [{ text: (gemma ? sistem + "\n\n" : "") + kullanici }] }],
-            generationConfig: { temperature: 0.3, ...(gemma ? {} : { responseMimeType: "application/json" }) } })
+            generationConfig: { temperature: 0.3, maxOutputTokens: 8192, ...(gemma ? {} : { responseMimeType: "application/json" }) } })
         });
         govde = await r.text();
       } catch (e) { son = new Error(model + ": " + e.message); console.log("    " + son.message); break; }
       if (r.status === 429) { sinir++; OLU.add(model); son = new Error(model + " sınırı: " + govde.slice(0, 200).replace(/\s+/g, " ")); console.log("    " + son.message); break; }
       if (r.status === 404) { sinir++; OLU.add(model); son = new Error(model + " bulunamadı"); console.log("    " + son.message); break; }
-      if (r.status >= 500 && deneme < 2) { console.log("    " + model + " → " + r.status + ", 15 sn sonra yeniden"); await bekle(15000); continue; }
+      if (r.status >= 500 && deneme < 3) { console.log("    " + model + " → " + r.status + ", " + (deneme * 20) + " sn sonra yeniden"); await bekle(deneme * 20000); continue; }
       if (!r.ok) { son = new Error(model + " → " + r.status + " " + govde.slice(0, 200).replace(/\s+/g, " ")); console.log("    " + son.message); break; }
       let x;
       try {
