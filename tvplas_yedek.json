@@ -1,7 +1,54 @@
 {
- "guncel": "2026-11-29T08:38:32.224Z",
+ "guncel": "2026-11-29T08:52:51.572Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-7h3bvl",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece denetimleri: 4 gözaltı ve 239 trafik cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen gece operasyonlarında çok sayıda sürücüye ceza kesilirken, çeşitli suçlardan 4 kişi gözaltına alındı.",
+   "p": [
+    "Güney Kıbrıs'ta polis ekipleri tarafından Cumartesi gecesi boyunca gerçekleştirilen kapsamlı denetimlerde toplam 239 kişiye trafik cezası uygulandı. Yapılan kontrollerde hız sınırını aşan 132 sürücü tespit edilerek haklarında işlem başlatıldı.",
+    "Gece boyu süren operasyonlarda 4 kişi çeşitli suçlamalarla gözaltına alındı. Gözaltına alınan şahısların yasa dışı mülk bulundurma, Güney Kıbrıs'ta kaçak ikamet etme ve alkollü araç kullanma testi sırasında nefes örneği vermeyi reddetme suçlarından tutuklandığı bildirildi.",
+    "Polis ekipleri denetimler kapsamında toplam 748 aracı durdurarak kontrol etti. Yapılan kontrollerde 958 kişinin kimlik ve yasal durum sorgulaması gerçekleştirildi.",
+    "Trafik kurallarını ihlal eden 14 araca el konularak trafikten men edildi. Ayrıca 7 farklı trafik vakasıyla ilgili soruşturma süreci devam ediyor.",
+    "Alkol denetimleri kapsamında 594 sürücü teste tabi tutuldu. Yapılan testler sonucunda alkollü olduğu belirlenen 24 sürücüye cezai işlem uygulandı."
+   ],
+   "n": [
+    "Trafik güvenliğini tehdit eden hız ve alkollü sürüş ihlallerinin boyutunu gözler önüne seriyor.",
+    "Güney Kıbrıs genelinde kolluk kuvvetlerinin gece denetimlerini artırdığına dair önemli bir gösterge oluşturuyor."
+   ],
+   "t": "2026-11-29T08:46:09.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/police2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-7h3bvl"
+   ]
+  },
+  {
+   "id": "gn-vbcgz2",
+   "kat": "Güney",
+   "b": "Argos fırtınası Güney Kıbrıs'ta etkili olacak",
+   "s": "Meteoroloji Dairesi, Argos fırtınasının beraberinde getireceği şiddetli yağışlar ve dolu yağışı için uyarıda bulundu.",
+   "p": [
+    "Güney Kıbrıs, pazartesi gününden itibaren Argos adı verilen fırtınanın etkisi altına girecek. Meteoroloji Dairesi tarafından yapılan açıklamada, bölgede şiddetli ve uzun süreli sağanak yağışların beklendiği belirtildi.",
+    "Hafta sonu itibarıyla etkisini göstermeye başlayan yağışlar, pazar günü adanın doğu kesimlerinde başladı. Argos fırtınasının, Mora Yarımadası'nın güneyinden doğuya doğru ilerlediği ve fırtına sırasında rüzgarların daha da güçleneceği ifade edildi.",
+    "Pazar günü hava genel olarak çok bulutlu seyrederken, yerel yağışlar ve münferit fırtınalar görüldü. Meteorolojik tahminlere göre, gün içerisinde dolu yağışı yaşanması da kuvvetli bir ihtimal olarak değerlendiriliyor.",
+    "Hava sıcaklıkları pazar günü Lefkoşa'da 21, Limasol ve Larnaka'da 23, Trodos'ta ise 14 derece olarak ölçüldü. Gece saatlerinde ise sıcaklıkların Lefkoşa'da 11, Limasol ve Larnaka'da 13, Baf'ta 15 ve Trodos'ta 6 dereceye kadar düşmesi bekleniyor.",
+    "Argos fırtınasının etkilerinin hafta başında da sürmesi öngörülüyor. Salı ve çarşamba günleri havanın çok bulutlu olmaya devam edeceği, aralıklı yağışların ve münferit fırtınaların etkili olacağı bildirildi."
+   ],
+   "n": [
+    "Şiddetli yağışlar ve dolu riski nedeniyle ulaşımda aksamalar yaşanabilir.",
+    "Fırtınanın beraberinde getireceği kuvvetli rüzgarlar, dış mekanlardaki eşyalar ve altyapı için risk oluşturabilir.",
+    "Meteorolojik uyarılar, vatandaşların olumsuz hava koşullarına karşı hazırlıklı olmasını gerektiriyor."
+   ],
+   "t": "2026-11-29T08:39:50.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/storm-over-Nicosia.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-vbcgz2"
+   ]
+  },
   {
    "id": "gn-1ysikn2",
    "kat": "Güney",
@@ -403,6 +450,31 @@
    ]
   },
   {
+   "id": "gn-1hnkmlo",
+   "kat": "Güney",
+   "b": "Disy'nin 2028 başkanlık adayı Averof Neofitu oldu",
+   "s": "Güney Kıbrıs'ın en büyük siyasi partisi Disy, yapılan ön seçimlerin ardından 2028 başkanlık seçimleri için eski lideri Averof Neofitu'yu resmen aday gösterdi.",
+   "p": [
+    "Güney Kıbrıs'ta faaliyet gösteren Disy, Cumartesi günü gerçekleştirdiği ön seçimlerin ardından 2028 başkanlık seçimleri için adayını belirledi. Partinin eski lideri Averof Neofitu, rakibi milletvekili Yorgos Pamboridis'i geride bırakarak partinin en yüksek siyasi makam için adayı oldu.",
+    "Seçim sonuçları, Lefkoşa'da bulunan ve bulunduğu sokak nedeniyle 'Pindarou' olarak anılan Disy genel merkezinde açıklandı. Toplam 14 bin 509 oyun kullanıldığı seçimde Neofitu, oyların yüzde 71'inden fazlasını alarak önemli bir zafer elde etti; rakibi Pamboridis ise oyların yüzde 29'una yakınını alabildi.",
+    "Zafer konuşmasında demokrasinin ve partinin kurucusu Glafkos Kliridis'in mirasının kazandığını vurgulayan Neofitu, solculara, merkezcilere ve sosyalistlere seslenerek kampanyasına destek çağrısında bulundu. 'Bölünmüş bir ülkede yaşıyoruz ve sosyal adaletsizliklerle karşı karşıyayız' diyen Neofitu, en büyük rakiplerinin siyasi rakipler değil, Kıbrıs sorunu ve halkın günlük problemleri olduğunu belirtti.",
+    "Neofitu, rakibi Pamboridis'i yanında görmek istediğini ifade etse de, Pamboridis destek sözü vermekten kaçınarak sadece başarı dilemekle yetindi. 2028 seçimleri, 2023 seçimlerinde üçüncü olan Neofitu'nun ikinci başkanlık denemesi olacak. O dönemde seçimi, bağımsız aday olarak yarışan ve Disy'nin desteğini almadan kazanan Nikos Hristodulidis kazanmıştı.",
+    "Neofitu, Eylül ayında yaptığı bir açıklamada, Birleşmiş Milletler Genel Kurulu haftasında Kıbrıs sorununda ilerleme kaydedilmemesi durumunda aday olacağını duyurmuştu. Hiçbir ilerleme sağlanamaması üzerine adaylık sürecini başlatan Neofitu, bu süreçte parti içindeki birlik ve bütünlüğü korumak adına adaylıktan çekilen mevcut lider Annita Dimitriyu'nun da önünü açmış oldu.",
+    "Kampanya boyunca Kıbrıs sorununda daha uzlaşmacı bir tavır sergileyen Neofitu, mevcut Rum Yönetimi Başkanı Hristodulidis'i müzakere yapmamakla eleştirdi. Ayrıca, Rusya'ya yönelik enerji yaptırımlarının, artan enerji fiyatları nedeniyle Avrupa tarafından yeniden gözden geçirilmesi gerektiğini savundu.",
+    "Diğer aday adayı Pamboridis ise kampanya sürecinde hükümetin dış politikasına sert eleştiriler getirdi. Pamboridis, özellikle İsrailli emlak geliştiricisi Simon Aykut'un serbest bırakılması üzerinden hükümeti eleştirerek, dış politikada başka ülkelere bağımlı bir tutum sergilenmemesi gerektiğini savundu."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın en büyük siyasi partisinin 2028 seçim stratejisini ve adayını belirlemesi, bölgedeki siyasi dengelerin yeniden şekillenmesi açısından önem taşıyor.",
+    "Adayın Kıbrıs sorunu ve dış politikaya dair sunduğu yeni perspektifler, adadaki çözüm arayışları ve uluslararası ilişkiler üzerinde etkili olabilir."
+   ],
+   "t": "2026-11-28T18:27:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/BEST.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1hnkmlo"
+   ]
+  },
+  {
    "id": "gh-17eyy5o",
    "kat": "Kıbrıs",
    "b": "Gönyeli-Alayköy'de 3 Yeni Kanalizasyon Projesi Hayata Geçirilecek",
@@ -511,6 +583,54 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "1s0zahj"
+   ]
+  },
+  {
+   "id": "gn-14tlndv",
+   "kat": "Güney",
+   "b": "DİSİ'nin 2028 başkanlık adayını belirlemek için sandık başına gidildi",
+   "s": "Güney Kıbrıs'ta DİSİ üyeleri, 2028 başkanlık seçimlerinde partiyi temsil edecek adayı belirlemek üzere oy kullandı.",
+   "p": [
+    "Güney Kıbrıs'ta DİSİ üyeleri, 2028 başkanlık seçimlerinde partinin adayını belirlemek amacıyla Cumartesi günü sandık başına gitti. 15 binden fazla parti üyesi, adaylık sürecinde tercihlerini yansıtmak için oy verme merkezlerine akın etti.",
+    "Partinin başkanlık adaylığı için eski parti lideri Averof Neofitu ile mevcut milletvekili Yorgos Pamboridis yarışıyor. Seçim sonuçlarının, Lefkoşa'daki DİSİ genel merkezinde Cumartesi akşamı saat 20.00 civarında açıklanması bekleniyor.",
+    "Oy verme merkezleri hem Güney Kıbrıs genelinde hem de yurt dışında sabah saat 09.00'da kapılarını açtı. Gün boyu süren oy verme işlemi, akşam saat 18.00 itibarıyla sona erdi ve ardından sandıklar açılarak oy sayımına geçildi.",
+    "Politis'in verilerine göre, saat 17.50 itibarıyla 48 bin 899 kayıtlı seçmenden 15 bin 15'i oy kullandı. Bu oran, toplam seçmen sayısının yüzde 31'ine tekabül ediyor.",
+    "Geçmiş seçimlerle kıyaslandığında katılım oranlarında farklılıklar gözlemlendi. 2023 yılında yapılan seçimlerde DİSİ başkanını belirlemek için yüzde 41, başkan yardımcılıkları için ise yüzde 34 oranında katılım sağlanmıştı.",
+    "Cumartesi günü gerçekleştirilen seçimlerde en yüksek katılım yüzde 36 ile Baf bölgesinde kaydedildi. Baf'ı yüzde 34 ile Gazimağusa, yüzde 31 ile Lefkoşa, yüzde 30 ile Larnaka, yüzde 27 ile Limasol ve yüzde 18 ile yurt dışındaki seçmenler takip etti."
+   ],
+   "n": [
+    "DİSİ'nin 2028 başkanlık seçimleri için belirleyeceği aday, Güney Kıbrıs'ın siyasi geleceği ve ana muhalefetin stratejisi açısından kritik bir rol oynayacak.",
+    "Seçimlere katılım oranları, parti tabanının mevcut adaylara olan ilgisini ve DİSİ'nin önümüzdeki dönemdeki siyasi motivasyonunu göstermesi bakımından önem taşıyor."
+   ],
+   "t": "2026-11-28T16:18:42.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/poling-station.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-14tlndv"
+   ]
+  },
+  {
+   "id": "gn-rkb3tc",
+   "kat": "Güney",
+   "b": "Limasol'da motosiklet ve elektrikli scooter hırsızlığına karışan 20 yaşındaki şüpheli tutuklandı",
+   "s": "Limasol'da gerçekleşen hırsızlık ve gasp olaylarıyla bağlantılı olduğu tespit edilen 20 yaşındaki bir şahıs, polis ekiplerinin denetimi sırasında yakalandı.",
+   "p": [
+    "Limasol'da meydana gelen hırsızlık ve gasp olaylarına ilişkin yürütülen soruşturma kapsamında 20 yaşındaki bir erkek şahıs gözaltına alındı. Şüphelinin, bölgede gerçekleştirilen bir motosiklet hırsızlığı ile bir elektrikli scooter çalınması olaylarıyla bağlantılı olduğu belirtildi.",
+    "Polis tarafından yapılan açıklamaya göre, ilk olayda 9 ile 10 Ekim tarihleri arasında Limasol'da bir motosiklet çalındı. İkinci olay ise 21 Kasım tarihinde Limasol Marina bölgesinde gerçekleşti ve bu kez bir elektrikli scooter hedef alındı.",
+    "Soruşturma dosyasına giren bir diğer olay ise 29 Ekim tarihinde Ayia Zoni bölgesinde yaşandı. 20 yaşındaki bir mağdur, motosikletiyle seyir halindeyken yaya olarak yaklaşan iki kişinin bıçaklı saldırısına uğradığını ve hem parasının hem de aracının gasp edildiğini bildirdi.",
+    "Limasol bisikletli polis ekipleri, Cuma günü saat 21.30 sularında şüpheliyi fark ederek durdurdu. Yapılan kimlik kontrolünün ardından şahıs, sorgulanmak üzere gözaltına alındı.",
+    "Sorgusu sırasında 20 yaşındaki şüpheli, elektrikli scooter ve iki motosikletin çalınması olaylarını gerçekleştirdiğini itiraf etti. İtirafın ardından şahıs hakkında tutuklama emri çıkarıldı ve yasal süreç başlatıldı.",
+    "Olayla bağlantılı olarak daha önce 23 Kasım tarihinde 29 yaşındaki başka bir şüpheli daha tutuklanmıştı. Mahkeme emriyle gözaltında tutulan 29 yaşındaki şahsın ardından, 20 yaşındaki şüphelinin de dahil olduğu soruşturma çok yönlü olarak devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki hırsızlık ve gasp olaylarının aydınlatılması kamu güvenliği açısından önem arz ediyor.",
+    "Şüphelilerin yakalanması, Limasol'daki benzer suçların önlenmesi adına kritik bir gelişme olarak değerlendiriliyor."
+   ],
+   "t": "2026-11-28T15:55:12.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/09/handcuffs-05.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-rkb3tc"
    ]
   },
   {
