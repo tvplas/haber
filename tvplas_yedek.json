@@ -1,7 +1,80 @@
 {
- "guncel": "2026-11-29T07:55:47.699Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-11-29T08:19:43.259Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-dr6jou",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs genelinde geniş çaplı polis operasyonu: 4 gözaltı ve 239 trafik cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen kapsamlı asayiş ve trafik denetimlerinde 4 kişi tutuklandı, 239 trafik kuralı ihlali tespit edildi.",
+   "p": [
+    "Güney Kıbrıs genelinde 29 Kasım akşamı gerçekleştirilen kapsamlı polis operasyonlarında çeşitli suçlardan 4 kişi tutuklandı. Operasyonlar, kentsel bölgelerdeki kilit noktalarda organize devriyelerle yürütülerek suçun önlenmesi, kamu düzeninin sağlanması ve vatandaşların güvenlik duygusunun pekiştirilmesi hedeflendi.",
+    "Yapılan denetimler kapsamında toplam 748 araç durdurularak kontrol edildi ve bu araçlarda bulunan 958 kişinin kimlik sorgulaması yapıldı. Ayrıca 35 farklı iş yeri denetlendi; bu denetimler sonucunda 30 ayrı suç duyurusunda bulunuldu.",
+    "Trafik ekiplerinin yürüttüğü kontrollerde toplam 239 trafik kuralı ihlali rapor edildi ve 7 ayrı trafik olayı soruşturma altına alındı. Denetimler sırasında kurallara aykırı bulunan 14 araca ise el konuldu.",
+    "Trafik cezalarının 132'si hız sınırının aşılması nedeniyle kesildi. Alkol denetimleri kapsamında 594 sürücü kontrol edilirken, alkollü araç kullandığı tespit edilen 24 sürücü hakkında işlem yapıldı. Ayrıca iki sürücüye uyuşturucu madde testi uygulandı ve sonuçlar negatif çıktı.",
+    "Tutuklanan şahısların yasa dışı mal bulundurma, Güney Kıbrıs topraklarında yasa dışı ikamet etme ve alkollü araç kullanırken alkol testi vermeyi reddetme gibi suçlardan gözaltına alındığı belirtildi. Polis yetkilileri, suçun önlenmesi ve kamu düzeninin korunması amacıyla bu tür operasyonların günlük olarak devam edeceğini vurguladı."
+   ],
+   "n": [
+    "Güney Kıbrıs genelindeki güvenlik seviyesinin ve trafik denetimlerinin yoğunluğunu göstermesi açısından önemlidir.",
+    "Sürücülerin hız limitlerine ve alkollü araç kullanma yasaklarına uyum düzeyini ortaya koymaktadır.",
+    "Kamu düzenini sağlama noktasında polisin operasyonel faaliyetlerinin kapsamı hakkında bilgi vermektedir."
+   ],
+   "t": "2026-11-29T07:51:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/567522/peripoliko_1.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-dr6jou"
+   ]
+  },
+  {
+   "id": "gn-1kkwqec",
+   "kat": "Güney",
+   "b": "Lefkoşa'nın güneyinde polisten kaçmaya çalışan 23 yaşındaki zanlı yakalandı",
+   "s": "Lefkoşa'nın güneyinde polisin dur ihtarına uymayarak kaçmaya çalışan 23 yaşındaki bir şahıs kovalamaca sonucu yakalanarak gözaltına alındı. Zanlının motosiklet hırsızlıklarından arandığı ve aracında inşaat iskelesi malzemeleri taşıdığı belirlendi.",
+   "p": [
+    "Lefkoşa'nın güneyinde dün sabah saatlerinde hareketli anlar yaşandı. Özel Terörle Mücadele Birimi ekipleri, bölgedeki bir yolda devriye görevi yürüttükleri sırada saat 11.00 sıralarında şüpheli bir aracı fark etti. Aracın plakasının bulunmadığı ve bagajından dışarıya demir boruların taştığı görüldü.",
+    "Polis ekipleri şüpheli aracı durdurmak amacıyla sürücüye 'dur' işaretinde bulundu. Ancak polisin uyarısına uymayan sürücü, gaza basarak olay yerinden kaçmaya çalıştı. Dikkatsiz ve tehlikeli bir şekilde araç kullanan zanlı, polis ekiplerinin takibi sonucu yol üzerinde kıstırılarak durduruldu.",
+    "Aracı durduran polis ekipleri sürücünün kimliğini kontrol ettiğinde şahsın 23 yaşında olduğunu belirledi. Yapılan ilk incelemelerde zanlının sürüş ehliyetsiz, sigortasız ve seyrüsefer ruhsatsız araç kullandığı tespit edildi. Ayrıca kullanılan aracın resmi kayıtlarda 'trafikten çekilmiş/hareketsiz' olarak bildirildiği ortaya çıktı.",
+    "Otomobilde gerçekleştirilen aramada, inşaatlarda kullanılan toplam 35 adet demir boru ile iskele tabanlığı ele geçirildi. 23 yaşındaki sürücünün bu malzemelerin yasal mülkiyeti konusunda polise makul ve tatmin edici bir açıklama yapamaması üzerine, 'yasa dışı mal tasarrufu' suçüstü suçu kapsamında hakkında tutuklama işlemi yapıldı.",
+    "Zanlının kimlik bilgilerine yönelik yapılan derinlemesine soruşturmada, şahsın başka suçlardan da arandığı belirlendi. 23 yaşındaki zanlı aleyhinde, polise 29 ve 30 Eylül 2026 tarihlerinde şikayet edilen motosiklet hırsızlığı olaylarıyla bağlantılı mahkeme tutuklama emirlerinin bulunduğu tespit edildi ve bu kapsamda yeniden tutuklandı.",
+    "Hakkında çok sayıda trafik suçu, yasa dışı mal tasarrufu ve hırsızlık suçlaması bulunan zanlının, hakkında tutukluluk emri alınması amacıyla bugün Lefkoşa Kaza Mahkemesi'ne çıkarılması bekleniyor. Olayla ilgili soruşturmayı Lakadamya Polis Karakolu yürütüyor."
+   ],
+   "n": [
+    "Polisin dur ihtarına uymayarak tehlikeli araç kullanan ve aranan bir zanlı yakalanarak adalet önüne çıkarıldı.",
+    "Şahsın motosiklet hırsızlığı suçlamalarının yanı sıra çalıntı olduğundan şüphelenilen inşaat malzemeleriyle yakalandığı görüldü.",
+    "Trafikten men edilmiş, ehliyetsiz ve sigortasız araç kullanımı gibi kamu güvenliğini tehdit eden unsurların önüne geçildi."
+   ],
+   "t": "2026-11-29T07:05:05.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/10/xeiropedes.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1kkwqec"
+   ]
+  },
+  {
+   "id": "gn-167vcu2",
+   "kat": "Güney",
+   "b": "Lefkoşa'da polisten kaçmaya çalışan 23 yaşındaki şahıs yakalandı",
+   "s": "Lefkoşa'da polisin dur ihtarına uymayarak kaçmaya çalışan 23 yaşındaki bir sürücü, aracında bulunan çalıntı şüpheli malzemeler ve hakkında bulunan yakalama kararları nedeniyle gözaltına alındı.",
+   "p": [
+    "Lefkoşa'da polis ekipleri, motosiklet hırsızlığı, yasa dışı mal bulundurma ve çeşitli trafik suçlarıyla bağlantılı olduğu belirlenen 23 yaşındaki bir şahsı dün tutukladı. Olay, sabah saat 11:00 sularında Özel Terörle Mücadele Birimi üyelerinin Lefkoşa bölgesindeki bir yolda devriye gezdiği sırada gerçekleşti.",
+    "Polis ekipleri, üzerinde herhangi bir tescil plakası bulunmayan ve dışarıya doğru demir boruların sarktığı bir aracı fark etti. Ekiplerin dur ihtarına uymayan sürücü, aracıyla hızlanarak dikkatsiz ve tehlikeli bir şekilde kaçmaya çalıştı. Kovalamaca, sürücünün yolun bir noktasında durdurulmasıyla sona erdi.",
+    "Yapılan kimlik kontrolünde, sürücünün 23 yaşında olduğu ve aracı ehliyetsiz, sigortasız ve ruhsatsız bir şekilde kullandığı tespit edildi. Ayrıca, söz konusu aracın trafikten çekilmiş ve hareketsiz olarak kayıtlı olduğu belirlendi.",
+    "Araçta yapılan aramada, inşaatlarda kullanılan 35 adet demir boru ve iskele ayağı ele geçirildi. Bu malzemelerin yasal sahipliğine dair yeterli açıklama yapamayan 23 yaşındaki şahıs, yasa dışı mal bulundurma suçundan suçüstü yakalandı.",
+    "Şahsın geçmiş kayıtları incelendiğinde, 29 ve 30 Eylül 2026 tarihlerinde polise bildirilen motosiklet hırsızlığı vakalarıyla ilgili hakkında mahkeme tarafından çıkarılmış yakalama kararları olduğu ortaya çıktı. Bu kararlar uyarınca şahıs yeniden tutuklandı.",
+    "Gözaltına alınan şahsın, tutukluluk emri talebiyle bugün Lefkoşa Bölge Mahkemesi'ne çıkarılması bekleniyor. Olayla ilgili soruşturma Lakatamya Polis Karakolu tarafından sürdürülüyor."
+   ],
+   "n": [
+    "Trafikte plakasız ve tehlikeli araç kullanan şahısların tespiti, kamu güvenliği açısından kritik önem taşımaktadır.",
+    "Hırsızlık suçlarından aranan şahısların yakalanması, bölgedeki suç oranlarının düşürülmesi ve adaletin sağlanması adına büyük bir adım teşkil etmektedir."
+   ],
+   "t": "2026-11-29T07:03:08.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/335316406_xl-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-167vcu2"
+   ]
+  },
   {
    "id": "gn-sxrmh8",
    "kat": "Güney",
@@ -49,6 +122,26 @@
    "gk": "Fotoğraf: Topuz Gazetesi",
    "u": [
     "uzjqr4"
+   ]
+  },
+  {
+   "id": "gn-1baazqh",
+   "kat": "Güney",
+   "b": "Çin mobil oyunlarda liderliği alırken Güney Kıbrıs ve Avrupa yeni stratejiler arıyor",
+   "s": "Dünya çapında en çok kazanan mobil oyunlarda Çinli yayıncıların pazar payı yüzde 40'a ulaşırken, Güney Kıbrıs ve Avrupa'daki oyun şirketleri değişen rekabet ortamına uyum sağlamaya çalışıyor.",
+   "p": [
+    "Mobil oyun dünyasında Çin, Amerika Birleşik Devletleri karşısında belirgin bir üstünlük kurarak ücretsiz indirilen oyunları milyarlarca dolarlık dev bir sektöre dönüştürdü. Sensor Tower verilerine göre, 2026 yılının ortası itibarıyla dünyanın en çok kazanan 100 mobil oyununun ürettiği gelirin yüzde 40'ı Çinli yayıncılara ait olurken, Amerikalı yayıncıların payı yüzde 16,5 seviyesinde kaldı. Yalnızca iki yıl önce neredeyse eşit düzeyde olan bu iki ülke arasındaki fark, Çinli geliştiricilerin oyuncuları indirme sonrasında para harcamaya ikna etme başarısıyla açıldı. Amerikan pazarında Çin yapımı oyunlar, hiç para harcamayan kullanıcılar da dahil edildiğinde aktif kullanıcı başına üç ayda ortalama 47 dolar gelir sağlarken, Amerikan oyunlarında bu rakam 8 dolarda kaldı.",
+    "Çin merkezli teknoloji devi Tencent tarafından geliştirilen ve on yılı aşkın süredir popülerliğini koruyan Honor of Kings, 2026'nın ilk altı ayında yaklaşık 1 milyar dolar gelir elde etti. Niko Partners verilerine göre oyunun çıkışından bu yana toplam geliri 30 milyar doları aştı. Benzer şekilde Whiteout Survival gibi başarılı yapımlar, düzenli güncellemeler, yeni karakterler, ödüller ve isteğe bağlı satın alma seçenekleriyle oyuncuları yıllar boyunca sistemde tutmayı başarıyor. Yaklaşık 680 milyon kişilik devasa bir iç pazarda fikirlerini test etme imkanı bulan Çinli geliştiriciler, küresel pazarda da hakimiyet kuruyor. ABD pazarında en çok kazanan 100 mobil oyun içindeki Çin payı son on yılda yüzde 8'den yüzde 18'in üzerine çıkarken, Amerikan yayıncıların kendi evlerindeki payı yaklaşık yüzde 40'tan yüzde 30'un altına geriledi. Ayrıca dünyanın lider 100 oyunu arasında Çinli yayıncıların oyun sayısı 21'den 40'a yükselirken, ABD menşeili oyun sayısı 22'den 13'e düştü.",
+    "Asya merkezli şirketlerin bu yükselişi Avrupa'da da yankı buluyor. Finlandiya merkezli olup Angry Birds'ü yaratan Rovio Entertainment ile Clash of Clans ve Clash Royale'in yapımcısı Supercell sektörün öncüleri arasında yer alsa da Supercell'in çoğunluk hissesi 2016'dan beri Tencent'in elinde bulunuyor. Supercell Üst Yöneticisi Ilkka Paananen, 2020 yılından bu yana dünya çapında piyasaya sürülen yaklaşık 53 bin mobil oyundan yalnızca 22 tanesinin 1 milyar doları aşan gelir üretebildiğine dikkat çekti. Bu 22 oyundan 20'sinin Çin, Japonya ve Güney Kore'deki geliştiricilere ait olduğunu belirten Paananen, sadece Türkiye merkezli Dream Games'in Royal Match'i ile Scopely'nin Monopoly Go oyununun Batı kaynaklı olduğunu vurguladı. Paananen, Batı dünyasındaki geliştiricilerin tamamen yeni deneyimler yaratmak yerine mevcut formülleri iyileştirmeye odaklandığını belirterek, \"Biz Batı'dakiler aynaya bakmalıyız\" ifadelerini kullandı.",
+    "Avrupa Görsel-İşitsel Gözlemevi verilerine göre, 35 Avrupa bölgesinde video oyunlarına yapılan harcamalar 2025 yılında 27,7 milyar avroya ulaşarak on yıl önceki seviyesini neredeyse ikiye katladı. Bu harcamaların 11,2 milyar avro ile yüzde 40,3'ünü mobil oyunlar oluştururken, konsollar yüzde 36,5, kişisel bilgisayar oyunları ise yüzde 21,9 pay aldı. İngiltere 5,93 milyar avro ile Avrupa'nın en büyük oyun pazarı olmayı sürdürürken, onu 5,67 milyar avro ile Almanya ve 4,12 milyar avro ile Fransa izledi. Dikkat çekici bir diğer veri ise harcamaların dağılımında görüldü; oyun içi satın almalar ve indirilebilir içerikler 16,2 milyar avro ile toplam harcamanın yüzde 58,3'ünü oluştururken, kutulu fiziksel oyun satışları yalnızca yüzde 5,2'de kaldı.",
+    "Küresel sektörde yaşanan bu dönüşüm, uluslararası oyun şirketlerinin giderek büyüyen bir teknoloji ekosistemi oluşturduğu Güney Kıbrıs'ı da doğrudan ilgilendiriyor. Lefkoşa'nın güneyinde ve Limasol'da faaliyet gösteren firmalar küresel pazara hitap ediyor. Lefkoşa'nın güneyinde genel merkezi bulunan ve World of Tanks ile World of Warships oyunlarıyla tanınan Wargaming ile Limasol'da kurulu, Nasdaq'ta işlem gören ve Hero Wars serisini bünyesinde barındıran GDEV bu şirketler arasında yer alıyor. Kıbrıs Oyun Yapımcıları Derneği tarafından Ağustos ayında yayımlanan ilk sektör raporuna göre, adada 415 oyun şirketi faaliyet gösteriyor ve bu işletmelerle bağlantılı dünya çapındaki oyun gelirlerinin 2025 yılında yaklaşık 3,2 milyar avroya ulaştığı tahmin ediliyor. Sektörde 4 bin 300'den fazla kişinin çalıştığını kaydeden dernek, şirketlerin yüzde 82,7'sinin mobil oyun alanında faaliyet yürüttüğünü belirledi."
+   ],
+   "n": [],
+   "t": "2026-11-29T05:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/mobile-games-gaming-game.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1baazqh"
    ]
   },
   {
