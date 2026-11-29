@@ -1,6 +1,6 @@
 {
- "guncel": "2026-11-29T08:19:43.259Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-11-29T08:32:07.687Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-dr6jou",
@@ -24,6 +24,28 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-dr6jou"
+   ]
+  },
+  {
+   "id": "gn-65gbi6",
+   "kat": "Güney",
+   "b": "EDEK Baf İlçe Komitesi'nde yeni başkan Panayotis Vorkas oldu",
+   "s": "EDEK'in Baf'ta gerçekleştirdiği ilçe konferansında yeni yönetim belirlendi; Panayotis Vorkas başkanlık görevine getirildi.",
+   "p": [
+    "EDEK, 28 Kasım Cumartesi günü gerçekleştirdiği İlçe Konferansı ile Baf İlçe Komitesi'nin yeni yönetimini belirledi. Toplam 607 parti üyesinin katılımıyla düzenlenen seçim süreci sonucunda yeni isimler görevlerine başladı.",
+    "Başkanlık yarışında Panayotis Vorkas, 406 oy ve yüzde 69,28'lik bir oranla seçimi kazandı. Rakibi Vasos Dimitriyu ise 180 oy alarak yüzde 30,72 oranında kaldı.",
+    "İlçe komitesinin başkan vekilliği görevine ise Andreas Diyoyenis getirildi. Diyoyenis, 322 oy ve yüzde 57,40'lık bir destek alırken, rakibi Filippos Filippu 239 oy ve yüzde 42,60 oranında oy topladı.",
+    "Örgütlenme sekreterliği görevine ise Evdokia Lazaru seçildi. Lazaru, 394 oy ve yüzde 71,25'lik bir oranla seçimi tamamlarken, rakibi Stelios Haralambus 159 oy ve yüzde 28,75 oranında kaldı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki siyasi partilerden biri olan EDEK'in Baf bölgesindeki teşkilatlanma yapısının güncellenmesi.",
+    "Bölgesel düzeyde parti içi demokrasi süreçlerinin ve yeni yönetim kadrolarının belirlenmesi."
+   ],
+   "t": "2026-11-29T07:41:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/567520/edek_pafos_panagioths_borkas.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-65gbi6"
    ]
   },
   {
@@ -101,27 +123,75 @@
    ]
   },
   {
-   "id": "gh-uzjqr4",
-   "kat": "Kıbrıs",
-   "b": "Serhatköy Yolunda Çarpıp Kaçan Sürücü Aranıyor",
-   "s": "Lefkoşa-Güzelyurt Anayolu'nda yol kenarına park eden bir vatandaşa çarpan sürücü, olay yerinden kaçtı. Yaralı vatandaş hastaneye kaldırılırken, polis ekipleri firari sürücüyü yakalamak için çalışma başlattı.",
+   "id": "gn-n0kzr0",
+   "kat": "Güney",
+   "b": "Sosyal medyada tehlikeli akım: Ergenler uzamak için kanser ilacı arıyor",
+   "s": "Lefkoşa Üniversitesi'nden Prof. Dr. Hristos Petru, ergenlerin boy uzatmak amacıyla kanser tedavisinde kullanılan bir ilacı kötüye kullanma eğilimine karşı uyarılarda bulundu.",
    "p": [
-    "Lefkoşa-Güzelyurt Anayolu üzerinde, Serhatköy dönüş kavşağı yakınlarında bir trafik kazası meydana geldi. Güzelyurt istikametinde seyreden bir sürücü, kavşağı yaklaşık bir kilometre geçtikten sonra aracını yolun sol tarafına park ederek araçtan indi.",
-    "Yol kenarında bulunan vatandaşa, arkadan gelen başka bir araç çarptı. Çarpışmanın ardından sürücü, durmaksızın olay yerinden uzaklaşarak kaçtı.",
-    "Kazanın bildirilmesi üzerine bölgeye hızla 112 Acil Sağlık ekipleri sevk edildi. Yaralanan vatandaş, olay yerinde yapılan ilk müdahalenin ardından ambulansla Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi'ne sevk edildi.",
-    "Güzelyurt Polis Müdürlüğüne bağlı trafik ekipleri, kazanın gerçekleştiği alanda detaylı bir inceleme yürüttü. Ekipler, olay yerinden kaçan sürücünün kimliğini ve kullandığı aracın plakasını tespit etmek için çalışmalarını sürdürüyor.",
-    "Yetkililer, kazayla ilgili herhangi bir bilgiye sahip olan veya araç kamerası kayıtları bulunan vatandaşların polise başvurmasının büyük önem taşıdığını belirtti. Polisin olayla ilgili başlattığı geniş çaplı soruşturma devam ediyor."
+    "Lefkoşa Üniversitesi Sağlık Bilimleri Bölümü Eczacılık Profesörü Hristos Petru, bir ilacın onaylanmış tedavi endikasyonları dışında kullanılmasının yarattığı büyük risklere dikkat çekti. Erdafitinib adlı ilacın 2024 yılında Avrupa'da yetişkinlerde belirli bir ürotelyal kanser türünün tedavisi için onaylandığını belirten Petru, ilacın bazı ergenlerde kanser tedavisi dışı kullanımlarında yan etki olarak boy uzamasının gözlemlendiğini ifade etti.",
+    "Profesör Petru, ilacın etki mekanizmasının normalde kemik büyümesini sınırlayan bir süreci baskıladığını açıkladı. Avrupa İlaç Ajansı tarafından değerlendirilen bu yan etkinin iyi belgelenmiş verilerle desteklendiğini kaydeden Petru, bu durumun kesinlikle 'normal bir büyüme' olarak kabul edilemeyeceğini vurguladı. Uzman, bu sürecin ciddi iskelet bozukluklarını beraberinde getirebileceği konusunda uyardı.",
+    "İlacın kullanımı nedeniyle kemiklerin anormal gelişimi sonucu bazı çocukların komplikasyonları gidermek için cerrahi müdahalelere ihtiyaç duyduğunu belirten Petru, 'Bazı kemikler ve boy uzayabilir ancak başka sorunlar ortaya çıkar' dedi. Ayrıca bu ilacın kanda kalsiyum artışı, göz hastalıkları ve böbrek sorunları gibi ciddi sağlık problemlerine yol açabileceğini belirten profesör, ilacın sağlıklı ergenler için onaylanmış bir tedavi seçeneği olmadığını ve reçete edilemeyeceğini net bir şekilde ifade etti.",
+    "Gençlerin dış görünüşlerini değiştirmek veya performans artırmak için ilaçlara yönelme eğiliminden duyduğu endişeyi dile getiren Petru, bu durumun sadece yasa dışı maddelerle sınırlı olmadığını belirtti. Anabolik steroidler ve DEHB (Dikkat Eksikliği ve Hiperaktivite Bozukluğu) ilaçlarının yorgunlukla mücadele etmek için kötüye kullanıldığını örnek gösteren uzman, gençlerin bu maddeleri internet gibi denetimsiz kaynaklardan temin etmesinin sahte içerik ve bilinmeyen bileşen risklerini de beraberinde getirdiğini söyledi.",
+    "Avrupa Uyuşturucu Ajansı'nın verilerine atıfta bulunan Petru, Güney Kıbrıs'taki öğrencilerin yeni maddeleri deneme oranının Avrupa ortalamasının iki katı olduğunu açıkladı. Ebeveynleri sosyal medyadaki hızlı değişim vaatlerine karşı dikkatli olmaya çağıran Petru, büyüme ve boy uzatma gibi süreçlerin mutlaka doktor gözetiminde ve tıbbi değerlendirme ile yapılması gerektiğini vurguladı."
    ],
    "n": [
-    "Firari sürücünün yakalanması için araç kamerası görüntülerine ihtiyaç duyulması.",
-    "Trafik güvenliği ve çarpıp kaçma olaylarının takibi açısından vakanın kritik olması.",
-    "Yol kenarında park etmenin ve trafik kurallarına uymanın hayati önemini göstermesi."
+    "Sosyal medya üzerinden yayılan yanlış sağlık bilgileri ve ilaçların kötüye kullanımı, ergenlerin iskelet sisteminde kalıcı hasarlara yol açabilir.",
+    "Kanser tedavisinde kullanılan güçlü ilaçların, onaylanmamış amaçlarla kullanımı hayati organlarda ciddi yan etkilere ve cerrahi müdahale gerektiren komplikasyonlara neden olmaktadır.",
+    "Güney Kıbrıs'taki gençlerin madde deneme oranlarının Avrupa ortalamasının üzerinde olması, ailelerin ve eğitim kurumlarının bu konuda daha bilinçli olması gerektiğini ortaya koymaktadır."
    ],
-   "t": "2026-11-29T06:20:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/11/firari-surucu.jpg",
-   "gk": "Fotoğraf: Topuz Gazetesi",
+   "t": "2026-11-29T06:30:34.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/efivoi-tik-tok-antikarkiniko-farmako-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
    "u": [
-    "uzjqr4"
+    "gn-n0kzr0"
+   ]
+  },
+  {
+   "id": "gn-1acmq9f",
+   "kat": "Güney",
+   "b": "Limasol'da bıçaklı soygun dehşeti: 26 yaşındaki genç yaralandı",
+   "s": "Limasol'un Mesa Yitonia bölgesinde motosikletli iki gence saldıran üç kişi, bıçakla bir kişiyi yaralayarak eşyalarını gasp etti.",
+   "p": [
+    "Limasol'da iki 26 yaşındaki gence yönelik gerçekleştirilen soygun girişimi, bölge polisi tarafından soruşturulmaya başlandı. Olay, dün gece saat 21.30 sularında meydana geldi.",
+    "İki genç, motosikletleriyle Mesa Yitonia bölgesinde seyir halindeyken yanlarına bir otomobil yaklaştı. Otomobili durduran sürücü ve araçtan inen üç kişi, gençlerin önünü keserek para talebinde bulundu.",
+    "Saldırganlardan yüzü maskeli olan birinin, 26 yaşındaki gençlerden birine bıçakla saldırdığı belirtildi. Bıçaklı saldırı sonucunda genç, yüzünden yaralandı.",
+    "Saldırganlar, gençlerin motosiklet kasklarını ve motosikletin anahtarını alarak olay yerinden hızla uzaklaştı. Olayın ardından bölgeye intikal eden polis ekipleri, gerekli incelemeleri başlattı.",
+    "Yaralanan 26 yaşındaki genç, Limasol Genel Hastanesi'ne kaldırıldı. Yapılan muayenede gencin sol üst göz kapağında kesik olduğu tespit edildi; gerekli tıbbi müdahalenin ardından taburcu edildi.",
+    "Limasol Adli Soruşturma Birimi (TAE), olayla ilgili geniş çaplı soruşturmasını sürdürüyor."
+   ],
+   "n": [
+    "Bölgede artan şiddet içerikli gasp olaylarına karşı güvenlik endişelerini artırmaktadır.",
+    "Motosiklet sürücülerine yönelik yapılan bu saldırı, gece saatlerinde trafikteki güvenlik risklerini gözler önüne sermektedir."
+   ],
+   "t": "2026-11-29T06:25:06.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/05/astinomia-peripoliko-arxeio.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1acmq9f"
+   ]
+  },
+  {
+   "id": "gn-1a4o2oe",
+   "kat": "Güney",
+   "b": "Limasol'da iki kardeşe sokak ortasında bıçaklı gasp saldırısı",
+   "s": "Limasol'da motosikletle seyir halindeki iki kardeş, araçtan inen üç kişinin bıçaklı ve gasplı saldırısına uğradı.",
+   "p": [
+    "Güney Kıbrıs'ın Limasol kentinde, 26 yaşındaki iki kardeşe yönelik gerçekleştirilen soygun ve saldırı olayıyla ilgili polis geniş çaplı bir soruşturma başlattı. Dün akşam saat 21.30 sıralarında meydana gelen olayda, iki kardeş sokak ortasında dehşet anları yaşadı.",
+    "Yapılan şikayete göre, geçici oturum izniyle Limasol'da ikamet eden iki kardeş, Mesa Yitonia bölgesinde motosiklet üzerinde bulundukları esnada yanlarına bir araç yanaştı. Aracın sürücüsü durduktan sonra içerisinden üç şahıs indi ve iki kardeşe saldırarak zorla para talebinde bulundu.",
+    "Saldırganlardan kapüşonlu olan biri, 26 yaşındaki gençlerden birine bıçakla saldırarak yüzünden yaraladı. Zanlılar, iki kardeşin başlarındaki motosiklet kasklarını ve motosikletin anahtarını gasp ettikten sonra hızla olay yerinden kaçtı.",
+    "Olayın bildirilmesi üzerine polis ekipleri inceleme yapmak üzere bölgeye gitti. Yüzünden bıçak darbesi alan yaralı genç ise ambulansla Limasol Genel Hastanesi'ne sevk edildi.",
+    "Hastanede yapılan muayenede, yaralı gencin sol üst göz kapağında yırtık şeklinde bir yara bulunduğu tespit edildi. Tedavisi tamamlanan genç, müdahalenin ardından taburcu edildi.",
+    "Mağdur kardeşler ifadelerinde, kendilerine saldıran ve gasp eden üç zanlının olay sırasında Arapça konuştuğunu belirtti. Limasol Adli Soruşturma Şubesi ekipleri şüphelilerin tespit edilip yakalanması için soruşturmasını sürdürüyor."
+   ],
+   "n": [
+    "Limasol'da sokak ortasında gerçekleşen bu şiddet eylemi, kentteki asayiş ve güvenlik kaygılarını yeniden gündeme getirdi.",
+    "Motosiklet sürücülerinin trafikte hedef alındığı saldırıda, şüphelilerin yakalanması için bölgedeki polis soruşturması sürüyor."
+   ],
+   "t": "2026-11-29T06:21:38.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/thief-knife-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1a4o2oe"
    ]
   },
   {
@@ -145,55 +215,28 @@
    ]
   },
   {
-   "id": "gh-vlxcrs",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da Narkotik Operasyonu: 60 Gram Uyuşturucu Ele Geçirildi",
-   "s": "Lefkoşa'da bir eve düzenlenen narkotik operasyonunda satışa hazır 33 paket uyuşturucu madde bulundu ve bir kişi tutuklandı.",
+   "id": "gn-11itb4",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta şirketler yüksek kâr ediyor ancak yatırımda Avrupa sonuncusu",
+   "s": "Eurostat verilerine göre Güney Kıbrıs'taki şirketler AB genelinde en yüksek kâr paylarından birine sahip olmasına rağmen, üretimlerini yatırıma dönüştürme konusunda üye devletler arasında en alt sırada yer alıyor.",
    "p": [
-    "Lefkoşa'da gerçekleştirilen bir narkotik operasyonu sonucunda, satışa hazır halde 33 paket içerisinde yaklaşık 60 gram hintkeneviri türü uyuşturucu olduğuna inanılan madde ele geçirildi. Olayla bağlantılı olarak gözaltına alınan M.A. (K-28), mahkemeye sevk edildi.",
-    "Mahkeme tarafından zanlı için 3 günlük ek tutukluluk süresi verildi. Narkotik ve Kaçakçılığı Önleme Müdürlüğü'nde görevli polis memuru, operasyonun 27 Kasım 2026 tarihinde saat 13.00 ile 13.50 arasında gerçekleştiğini bildirdi.",
-    "Polis ekipleri, mahkeme emriyle zanlının Lefkoşa'daki ikametgâhında detaylı bir arama yürüttü. Aramalar sırasında evin salon bölümünde bulunan zanlıya ait bir sırt çantası incelendi.",
-    "Söz konusu sırt çantasının içerisinde, dışı folyoya içi ise beyaz tuvalet kâğıdına sarılmış 26 adet satışa hazır paket tespit edildi. Bu paketlerin içinde yaklaşık 30 gram hintkeneviri türü uyuşturucu olduğuna inanılan madde bulundu.",
-    "Aynı sırt çantasında yapılan incelemelerde, iki adet vakumlu poşet içerisinde toz hâlinde yaklaşık 20 gram uyuşturucu olduğuna inanılan maddeye daha ulaşıldı.",
-    "Zanlının yatak odasındaki komodin çekmecesinde yapılan aramada ise çıtçıtlı şeffaf naylonlar içinde, folyoya ve beyaz tuvalet kâğıdına sarılı 5 paket daha ele geçirildi. Bu paketlerde yaklaşık 10 gram hintkeneviri türü uyuşturucu olduğuna inanılan madde olduğu belirlendi.",
-    "Soruşturmanın devam ettiğini vurgulayan polis memuru, zanlının tutukluluk halinin devam etmesini talep etti. Mahkeme, yürütülen soruşturma kapsamında zanlının 3 gün daha tutuklu kalmasına karar verdi."
+    "Eurostat tarafından yayımlanan yeni veriler, Güney Kıbrıs ekonomisindeki çarpıcı bir çelişkiyi gözler önüne serdi. 2025 yılında Güney Kıbrıs'taki finans dışı şirketlerin kâr payı yüzde 44,5 ile Avrupa Birliği'nde altıncı en yüksek seviyeye ulaşırken, yatırım oranı yüzde 14 ile tüm üye devletler arasında en düşük seviyede kaldı.",
+    "Kâr payı, şirketlerin yarattığı değerin iş gücünden ziyade sermayeye giden kısmını ifade ediyor ve brüt faaliyet fazlasına dayanıyor. Güney Kıbrıs'ın yüzde 44,48'lik kâr payı oranı, yüzde 39,8 olan AB ortalamasının ve yüzde 39,2 olan Euro bölgesi ortalamasının üzerinde seyrediyor. Bu oranla ada; İtalya, Almanya, İspanya ve Fransa gibi büyük Avrupa ekonomilerini geride bırakıyor.",
+    "Güney Kıbrıs'ın vergi verileri ise tablonun bir başka boyutunu oluşturuyor. 2025 yılında finans dışı şirketlerin ödediği gelir ve servet vergileri, brüt katma değerlerinin yüzde 13,6'sına denk geldi. Bu oran, yüzde 4,9 olan Avrupa ortalamasının neredeyse üç katı olup, Güney Kıbrıs'ı AB'de şirketlerin gelir ve servet vergisi yükünün katma değere oranının en yüksek olduğu ülke konumuna getirdi.",
+    "Yatırım oranındaki düşüklük ise dikkat çekici bir diğer bulgu olarak öne çıkıyor. Güney Kıbrıs'ta şirketler, katma değerlerinin yalnızca yüzde 14'ünü binalar, makineler, ekipman, yazılım ve fikri mülkiyet gibi sabit varlıklara yatırdı. Bu oran, yüzde 22,8 olan AB ortalamasının oldukça altında kalırken, 2024'teki yüzde 16 ve 2023'teki yüzde 18,3'lük seviyelerden de bir gerilemeye işaret ediyor.",
+    "Avrupa Komisyonu, Güney Kıbrıs'ın üretken yatırımlarındaki zayıflıkları; alternatif finansmana erişimin kısıtlı olması, sermaye piyasalarının gelişmemiş olması ve düşük özel sektör Ar-Ge harcamaları olarak tanımlıyor. Komisyon, araştırma ve inovasyona daha fazla yatırım yapılmasını, banka dışı finansmana erişimin iyileştirilmesini ve üniversiteler ile iş dünyası arasındaki iş birliğinin güçlendirilmesini tavsiye ediyor.",
+    "Finansal tablolara göre Güney Kıbrıs'taki finans dışı şirketler, 2025 yılında yaklaşık 2,55 milyar Euro tutarında net borçlanma dengesi kaydetti. Bu durum, sektörün tasarruflarının yatırım ve diğer sermaye işlemlerini karşılamaya yetmediği anlamına geliyor. Güney Kıbrıs Ticaret ve Sanayi Odası (Keve) de bu bağlamda Avrupa fonlarına erişimin kolaylaştırılması ve daha etkin finansman araçları geliştirilmesi çağrısında bulunuyor."
    ],
    "n": [
-    "Lefkoşa'da uyuşturucu ticaretine yönelik etkili bir operasyon gerçekleştirildi.",
-    "Satışa hazır halde paketlenmiş uyuşturucu maddelerin piyasaya sürülmesi engellendi.",
-    "Yasa dışı madde ticaretiyle mücadele kapsamında adli süreç başlatıldı."
+    "Şirketlerin yüksek kâr etmesine rağmen yatırım yapmaması, ekonominin uzun vadeli büyüme potansiyelini ve verimliliğini tehdit ediyor.",
+    "Yüksek vergi yükü ve düşük yatırım oranı, Güney Kıbrıs'ın uluslararası şirketler için cazibesini koruma kapasitesini sorgulatıyor.",
+    "Üretken yatırımların eksikliği, ülkenin teknoloji ve altyapı gibi alanlarda rekabet gücünü zayıflatıyor."
    ],
-   "t": "2026-11-28T22:12:37.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2026/11/satisa-hazir-33-paket_0be4c.jpg",
-   "gk": "Fotoğraf: Diyalog",
+   "t": "2026-11-29T04:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/12/euro-cash-money-coins-banking-savings-investment.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
    "u": [
-    "vlxcrs"
-   ]
-  },
-  {
-   "id": "gh-1k2gdne",
-   "kat": "Kıbrıs",
-   "b": "Demirhan'da Uyuşturucu Operasyonu: Kaçmaya Çalışan 3 Zanlı Yakalandı",
-   "s": "Demirhan'da düzenlenen uyuşturucu operasyonunda polisten kaçarken kaza yapan üç şüpheli, çeşitli miktarlarda uyuşturucu madde ve ekipmanla birlikte yakalandı.",
-   "p": [
-    "Demirhan'da polis ekiplerinin gerçekleştirdiği operasyonda uyuşturucu madde ve kullanımına yönelik malzemeler ele geçirildi. Operasyon kapsamında M.A. (E-24), S.K. (E-28) ve Y.B. (K-32) isimli şahıslar yakalanarak gözaltına alındı. Zanlıların polis ekiplerini fark ettikleri anda kaçmaya çalıştıkları ve bu sırada trafik kazası yaptıkları açıklandı.",
-    "Mahkemeye sevk edilen zanlılar hakkında 7 gün ek süre kararı verilirken, duruşma sırasında olayın ayrıntıları aktarıldı. Polis ekipleri, 24 Kasım 2026 tarihinde şüphelilerin kullanımındaki araçta uyuşturucu madde bulunduğuna dair bir ihbar aldıklarını belirtti. Aynı gün saat 17.20 sıralarında zanlıların Demirhan Dağ yolunda seyir halinde olduklarının tespit edilmesi üzerine olay yerine gidildi.",
-    "Narkotik ekiplerini gören zanlıların araçla kaçmaya çalıştıkları bildirildi. Bu kovalamaca esnasında şüphelilerin önlerinde seyreden başka bir araca çarparak kaza yaptıkları ve yaklaşık 20 metre daha ilerledikten sonra durabildikleri kaydedildi.",
-    "Kaza sonrası araçtan inerek yaya olarak kaçmaya çalışan zanlılar, polis ekipleri tarafından yakalandı. Yakalanan şahısların aracında yapılan aramalar sonucunda çeşitli uyuşturucu maddeler ve ekipmanlar ele geçirilerek emare altına alındı.",
-    "Yapılan aramada 40 adet sentetik cannabinoid türü uyuşturucu içerdiğine inanılan kağıt, 5 gram kokain ve 2 gram metamfetamin olduğuna inanılan madde ile bir adet hassas terazi bulundu. Ele geçirilen bu maddelerin analiz edilmek üzere gönderileceği açıklandı.",
-    "Soruşturmanın henüz yeni başladığını belirten polis, aranan emarelerin ve bir şahsın daha bulunduğunu ifade etti. Polis ekipleri, zanlıların ilk etapta 2 gün süreyle tutuklu kalmalarını talep etti.",
-    "Mahkeme, yapılan değerlendirmeler sonucunda üç zanlının 7 gün süreyle poliste tutuklu kalmasına emir verdi."
-   ],
-   "n": [
-    "Bölgedeki uyuşturucu madde ticareti ve kullanımına yönelik yürütülen mücadele kapsamında önemli miktarda madde ele geçirilmiştir.",
-    "Kaçmaya çalışan şüphelilerin yakalanmasıyla uyuşturucuyla mücadele operasyonlarında somut sonuçlar alınmıştır.",
-    "Yargı sürecinin başlamasıyla birlikte uyuşturucu ağının detaylarının ortaya çıkarılması hedeflenmektedir."
-   ],
-   "t": "2026-11-28T21:59:37.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2026/11/3_kisi_tutuklandi_h122669_2aeeb.jpg",
-   "gk": "Fotoğraf: Diyalog",
-   "u": [
-    "1k2gdne"
+    "gn-11itb4"
    ]
   },
   {
@@ -219,99 +262,6 @@
    ]
   },
   {
-   "id": "gh-1gr29er",
-   "kat": "Kıbrıs",
-   "b": "Başbakan Üstel'den Arıklı'ya 'gerekçeleri açıklayın' çağrısı",
-   "s": "Başbakan Ünal Üstel, görevden alınmasını 'siyasi operasyon' olarak nitelendiren Erhan Arıklı'ya, kendisine iletilen somut gerekçeleri kamuoyuyla paylaşması çağrısında bulundu.",
-   "p": [
-    "Ulusal Birlik Partisi (UBP) Genel Başkanı, Başbakan Ünal Üstel, Yeniden Doğuş Partisi (YDP) Genel Başkanı Erhan Arıklı’nın görevden alınmasına ilişkin açıklamalarına yazılı bir yanıt verdi. Üstel, Arıklı’nın yaklaşık dört buçuk yıl boyunca hükümetinde Bayındırlık ve Ulaştırma Bakanı olarak görev yaptığını ve bu süreçte birçok projede birlikte çalıştıklarını belirtti.",
-    "30 Ağustos’ta yaşanan kazanın ardından ortaya çıkan sürece değinen Üstel, kazanın doğrudan Arıklı’nın sorumluluk alanındaki bakanlığı ilgilendirdiğini ancak Arıklı’nın krizin ikinci gününde kriz masasını terk ettiğini söyledi. Bu tutumun kamuoyunda tepkiye neden olduğunu belirten Üstel, tepkilerin Arıklı’nın yanı sıra YDP’ye de yöneldiğini ve siyasi gerilimin derinleştiğini ifade etti.",
-    "Üstel, Arıklı’yı 3 Eylül’de görevden alırken, kararının somut gerekçelerini de bizzat anlattığını kaydetti. Arıklı’ya kamuoyu önünde çağrıda bulunan Üstel, görevden alınma kararını “siyasi operasyon” olarak nitelendiren Arıklı’nın, kendisine o gün iletilen gerekçeleri de kamuoyuyla paylaşması gerektiğini söyledi.",
-    "Öte yandan Başbakan Üstel, UBP Güzelyurt İlçe Başkanlığı tarafından düzenlenen korteje katıldı ve yürüyüşün ardından ilçe binası önünde partililere seslendi. Kuzey Kıbrıs Türk Cumhuriyeti’ni kuran ve yaşatma kararlılığında olan bir partinin genel başkanı ve Başbakanı olmaktan gurur duyduğunu ifade eden Üstel, UBP’nin iktidar yürüyüşünü Güzelyurt’tan başlattığını belirtti.",
-    "Seçimlere çok kısa bir süre kaldığını hatırlatan Üstel, Güzelyurt’ta birlik, beraberlik ve coşku ortaya konduğunu belirterek bunun siyasi önem taşıdığını vurguladı. Üstel konuşmasını, “Yolumuz açık, yürüyüşümüz kutlu olsun” sözleriyle tamamladı."
-   ],
-   "n": [
-    "Hükümet ortakları arasındaki krizin ve bakanlık görevinden alınma sürecinin arka planını aydınlatması açısından önem taşıyor.",
-    "Başbakan Üstel'in kazalar ve kriz yönetimi sonrasındaki sorumluluk ve hesap verebilirlik vurgusunu yansıtıyor.",
-    "Seçimler öncesinde iktidar partisinin Güzelyurt'taki birlik ve beraberlik mesajlarını kamuoyuna aktarıyor."
-   ],
-   "t": "2026-11-28T21:51:02.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2026/11/acik-ve-durust-olun_5d874.jpg",
-   "gk": "Fotoğraf: Diyalog",
-   "u": [
-    "1gr29er"
-   ]
-  },
-  {
-   "id": "gh-1e15zwb",
-   "kat": "Kıbrıs",
-   "b": "Hasan Sadıkoğlu İskele köylerini ziyaret ederek yeni dönem projelerini paylaştı",
-   "s": "İskele Belediye Başkanı ve UBP adayı Hasan Sadıkoğlu, dört köyü ziyaret ederek vatandaşlarla bir araya geldi ve yaklaşan seçim etkinliklerinin takvimini açıkladı.",
-   "p": [
-    "İskele Belediye Başkanı ve Ulusal Birlik Partisi (UBP) İskele Belediye Başkan adayı Hasan Sadıkoğlu, seçim çalışmaları çerçevesinde Topçuköy, Ardahan, Yarköy ve Turnalar köylerinde bölge sakinleriyle buluştu. Ziyaretler sırasında vatandaşların talep ve beklentilerini dinleyen Sadıkoğlu, görev süresince tamamlanan çalışmalar ile gelecek dönemde hayata geçirilmesi hedeflenen projeleri aktardı. Sadıkoğlu, 6 Aralık gecesi zafer kutlaması yapacaklarını ifade etti.",
-    "İskele Belediyesi'nin merkezle birlikte toplam 21 köye hizmet sunduğunu kaydeden Sadıkoğlu, her köyün kendileri için ayrı bir değer taşıdığını dile getirdi. Belediyecilik anlayışının sadece proje geliştirmekle sınırlı olmadığını belirten Sadıkoğlu, vatandaşların kapısını çalmanın, ihtiyaçlarını yerinde tespit etmenin ve her zaman yanlarında bulunmanın önem taşıdığını vurguladı.",
-    "Seçim takvimine ilişkin detayları da paylaşan Sadıkoğlu, 30 Kasım Pazartesi günü saat 17.00’de İskele Belediyesi Kapalı Pazar Yeri’nde geniş katılımlı bir miting gerçekleştireceklerini bildirdi. İskele merkezi ve 21 köyden katılımcıların yer alacağı bu mitingde yeni döneme dair vizyon, hedef ve projelerin kamuoyuna açıklanacağı belirtildi. Seçim çalışmalarının final etkinliğinin ise 4 Aralık Cuma günü yapılacak büyük konvoy ile tamamlanacağı duyuruldu."
-   ],
-   "n": [
-    "İskele Belediye Başkanlığı yarışı kapsamında adayların kırsal bölgelerdeki temasları ve yeni dönem taahhütleri aktarılmaktadır.",
-    "Bölgedeki yerel seçim takvimine ilişkin miting ve konvoy gibi önemli etkinliklerin tarihleri kamuoyuyla paylaşılmıştır."
-   ],
-   "t": "2026-11-28T21:49:46.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2026/11/yeni-donemi-anlatti_2266f.jpg",
-   "gk": "Fotoğraf: Diyalog",
-   "u": [
-    "1e15zwb"
-   ]
-  },
-  {
-   "id": "gh-vcbui8",
-   "kat": "Kıbrıs",
-   "b": "CTP Lideri Sıla Usar İncirli'den Toplumsal Barış ve Dayanışma Mesajı",
-   "s": "CTP Genel Başkanı Sıla Usar İncirli, İskele'de düzenlenen mitingde yeni dönemde sağlık, eğitim ve ekonomide etkin adımlar atacaklarını belirterek toplumsal barış vurgusu yaptı.",
-   "p": [
-    "CTP Genel Başkanı Sıla Usar İncirli, İskele'deki Ecevit Meydanı'nda gerçekleştirilen büyük buluşmada değişim ve yeni bir gelecek mesajları verdi. Mitinge milletvekilleri, belediye meclis üyeleri, adaylar, bazı belediye başkanları, partililer ve çok sayıda yurttaş katılarak yeni dönem için tek yürek oldu.",
-    "Konuşmasında partinin tarihsel yolculuğuna değinen İncirli, “56 yıldır bu yolu yürüyoruz ve hiçbir güç bizi durduramayacak. Biz bu yolu yürürken eşitlik, adalet, emek, özgürlük ve barış için yürüyoruz” ifadelerini kullandı. 7 Aralık sonrası dönemin çocuklar, gençler, yaşlılar ve tüm ülke sakinleri için kardeşlik bağlarının en güçlü olduğu zaman dilimi olacağını açıkladı.",
-    "Ülkedeki eşitsizlik ve adaletsizliklere karşı Kıbrıs Türk halkının daha fazla bütünleştiğini belirten İncirli, devletin görevinin ayrıcalık dağıtmak değil, herkese eşit hizmet sunmak olduğunu vurguladı. Siyasi görüş, kimlik, köken, inanç veya yaşam biçimi fark etmeksizin her yurttaşın eşit haklara sahip olduğu ve kamu kaynaklarının toplumun ortak yararına kullanıldığı bir hükümet kuracaklarını söyledi.",
-    "Yeni dönem politikaları kapsamında sağlık, eğitim, bakım hizmetleri ve ekonomi alanlarında etkin adımlar atılacağını açıklayan İncirli, gençlerin kendi ülkelerinde hayatlarını kurabilmeleri için gerekli imkanların sağlanacağını belirtti. Dürüst bir hükümet kurma hedefiyle kamu yönetiminin iyileştirileceğini, bürokrasinin sadeleştirilip hızlandırılacağını ve kamu desteklerinin açık hedef, süre ve ölçülebilir sonuçlara bağlanacağını ifade etti.",
-    "Kıbrıs Türk halkının uluslararası arenada hak ettiği konuma gelmesi için yürütülen mücadeleye değinen Sıla Usar İncirli, “Biz Kıbrıs Türk halkının dünyayla buluşmasını istiyoruz. Biz Kıbrıs Türk gençlerinin sportif faaliyetlerle, sanatsal faaliyetlerle, ticaretle dünyayla buluşmasını istiyoruz” dedi. Ayrıca karma evliliklerden doğan çocukların ve tüm vatandaşların haklarının savunulmaya devam edileceğini ve Cumhurbaşkanı ile iş birliği içinde çalışacaklarını ekledi.",
-    "Mitingde söz alan CTP İskele Belediye Başkan adayı Sermet Nereli, liyakat, sevgi, saygı, eşitlik ve adaletin esas alındığı bir yönetim anlayışının önemine dikkat çekti. İskele'de değişimin başladığını kaydeden Nereli, bölgenin sorunlarını ortak çaba ve akılla çözerek “Yepyeni bir İskele’yi birlikte inşa edeceğiz” şeklinde konuştu.",
-    "CTP Mehmetçik-Büyükkonuk Belediye Başkan adayı Cemil Sarıçizmeli ise seçim çalışmalarının sonuçlar kesinleşene kadar kararlılıkla sürmesi gerektiğini vurguladı. Yolsuzluklarla mücadele edeceklerini belirten Sarıçizmeli, “Yılmak yok, dinlenmek yok, bıkmak yok” diyerek sürecin takipçisi olacaklarını ifade etti."
-   ],
-   "n": [
-    "CTP'nin yeni dönemde sağlık, eğitim ve ekonomi alanındaki yönetim vizyonunun ortaya konması.",
-    "Kamu yönetiminde liyakat, şeffaflık ve bürokrasinin sadeleştirilmesi hedeflerinin açıklanması.",
-    "Toplumsal barış, eşit haklar ve uluslararası temsil konularındaki stratejilerin paylaşılması."
-   ],
-   "t": "2026-11-28T21:48:30.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2026/11/baglar-guclu-olacak_8640b.jpg",
-   "gk": "Fotoğraf: Diyalog",
-   "u": [
-    "vcbui8"
-   ]
-  },
-  {
-   "id": "gh-1mpvpts",
-   "kat": "Kıbrıs",
-   "b": "Doğan Türk Birliği sahasında Esentepe'yi 4-1 mağlup etti",
-   "s": "AKSA Süper Lig'in 12. haftasında Doğan Türk Birliği, konuk ettiği Esentepe'yi geriden gelerek 4-1 yendi.",
-   "p": [
-    "AKSA Süper Lig’in 12. haftasında Doğan Türk Birliği ile Esentepe, Girne 20 Temmuz Mete Adanır Stadı’nda karşı karşıya geldi. Mücadeleyi hakemler Tufan Çerçioğlu, Hakan Gök ve Rıdvan Çetinkaya yönetti.",
-    "Karşılaşmaya hızlı başlayan Esentepe, 13. dakikada kazandığı penaltı vuruşunu Semih'in gole çevirmesiyle skoru 1-0 yaptı. Ev sahibi ekip bu gole 30. dakikada penaltıdan Mühittin ile yanıt verdi ve ilk yarı 1-1'lik eşitlikle sona erdi.",
-    "İkinci devrede oyundaki üstünlüğü ele alan Doğan Türk Birliği, 49. dakikada Kenan'ın kaydettiği golle 2-1 öne geçti. Maçın 80. dakikasında bir kez daha sahneye çıkan Mühittin, kendisinin ikinci takımının ise üçüncü golünü atarak farkı ikiye çıkardı.",
-    "Mücadelenin 89. dakikasında Erhun skoru belirleyen golü kaydetti ve Doğan Türk Birliği sahadan 4-1 galibiyetle ayrıldı."
-   ],
-   "n": [
-    "Doğan Türk Birliği aldığı bu galibiyetle zirve mücadelesini sürdürdü.",
-    "Maçta atılan goller ve penaltılar mücadelenin gidişatını belirledi."
-   ],
-   "t": "2026-11-28T21:38:51.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/11/post-1795901919-8658-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1mpvpts"
-   ]
-  },
-  {
    "id": "gh-10k3l20",
    "kat": "Kıbrıs",
    "b": "Küçük Kaymaklı'da teknik direktör Özgü Bayraktar ile yollar ayrıldı",
@@ -331,30 +281,6 @@
    "gk": "Fotoğraf: Haber Kıbrıs",
    "u": [
     "10k3l20"
-   ]
-  },
-  {
-   "id": "gh-11lbyv7",
-   "kat": "Kıbrıs",
-   "b": "Alsancak Yeşilova ve Karşıyaka Bölge Derbisinde Berabere Kaldı",
-   "s": "AKSA Süper Lig'in 12. haftasında karşı karşıya gelen Alsancak Yeşilova ile Karşıyaka, Alsancak Mustafa Hidayet Çağlar Stadı'ndaki mücadeleyi 2-2'lik skorla tamamladı.",
-   "p": [
-    "AKSA Süper Lig'in 12. haftasında bölge derbisi heyecanı yaşandı. Alsancak Mustafa Hidayet Çağlar Stadı'nda oynanan karşılaşmada Alsancak Yeşilova ile Karşıyaka karşı karşıya geldi. Mücadeleyi hakem Şakir Azizoğlu yönetirken, ona Merve Ateş ve Hasan Baldan yardımcı oldu.",
-    "Karşılaşmanın ilk yarısında 35. dakikada Mehmet Fatih Parlak'ın kaydettiği golle Alsancak Yeşilova 1-0 öne geçti. İkinci yarıya geçildikten sonra 50. dakikada Kande sahneye çıkarak Karşıyaka adına beraberlik golünü attı.",
-    "Ev sahibi ekip, 65. dakikada Mert Nurel'in golüyle yeniden üstünlüğü ele geçirdi. Ancak maçın son anlarında, 90+8. dakikada Aykut Kıratlı'nın kendi kalesine attığı golle Karşıyaka skoru 2-2'ye getirdi.",
-    "Mücadelede Alsancak Yeşilova; Aykut Kıratlı, Cemal Yaşınses, Burak Alsan, Al Ameen, Eyyüp Öztep, Mert Nurel, Arda Ateş, Abdullah Çomunoğlu, Mehmet Fatih Parlak, Fıdelıs ve Bıll Osman ile sahaya çıktı. Karşıyaka ise İrfan Özbay, Süleyman Batuk, Isaac, Doğukan Altuntaş, Ali Recaioğlu, Lasme, Ababacar Sarr, Mehmet Gürpınar, Fırat Emre Batıhan, İlker İnceler ve Kande'den oluşan kadrosuyla mücadele etti.",
-    "Alınan sonucun ardından Alsancak Yeşilova puanını 12'ye yükseltirken, Karşıyaka ise toplamda 20 puana ulaştı."
-   ],
-   "n": [
-    "Bölge derbisi olması nedeniyle iki takım için de kritik bir mücadeleydi.",
-    "Maçın son saniyesinde gelen kendi kalesi golü, sonucun değişmesine neden oldu.",
-    "Puan tablosunda takımların konumlarını etkileyen bir sonuç alındı."
-   ],
-   "t": "2026-11-28T20:29:38.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/11/post-1795897771-8399-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "11lbyv7"
    ]
   },
   {
@@ -466,28 +392,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "1s0zahj"
-   ]
-  },
-  {
-   "id": "gh-4dawnu",
-   "kat": "Kıbrıs",
-   "b": "Üstel: UBP'nin iktidar yürüyüşü Güzelyurt'tan başladı",
-   "s": "Başbakan Ünal Üstel, UBP Güzelyurt İlçe Başkanlığı tarafından düzenlenen korteje katılarak partililere hitap etti ve partinin yeniden iktidara geleceğini belirtti.",
-   "p": [
-    "Ulusal Birlik Partisi (UBP) tarafından yapılan yazılı açıklamaya göre Başbakan Ünal Üstel, yürüyüşün ardından UBP Güzelyurt İlçe Binası önünde partililere hitap etti. Üstel, Kuzey Kıbrıs Türk Cumhuriyeti'ni kuran ve yaşatma kararlılığında olan bir partinin genel başkanı ve Başbakanı olmaktan duyduğu gururu dile getirerek, UBP'nin iktidar yürüyüşünü Güzelyurt'tan başlattığını ifade etti.",
-    "Seçimlere az bir süre kaldığını hatırlatan Üstel, Güzelyurt'ta sergilenen birlik, beraberlik ve coşkunun siyasi bir önem taşıdığını belirtti. Güzelyurt'tan tüm ülkeye ve muhalefet partilerine seslenen Üstel, \"Tüm Kuzey Kıbrıs Türk Cumhuriyeti'ne ve bize her zaman kuşkuyla bakan muhalefet partilerine sesleniyorum. Güzelyurt'tan Ulusal Birlik Partisi'nin iktidar yürüyüşünün nasıl başladığını iyi görsünler. Ulusal Birlik Partisi yeniden iktidara geliyor\" ifadelerini kullandı.",
-    "Konuşmasında Güzelyurt'taki yatırımlara ve belediye hizmetlerine de değinen Başbakan Üstel, Belediye Başkanı Mahmut Özçınar'ın yeniden Güzelyurt halkına hizmet etmeye devam edeceğine inancını vurguladı. Güzelyurt Belediyesi'ne desteklerin süreceğini, bölge halkına verilen sözlerin tutulacağını ve yarım kalan projelerin tamamlanacağını kaydetti.",
-    "İstikrarın öneminin altını çizen Üstel, konuşmasını yürüyüşün Güzelyurt'a, UBP'ye ve ülkeye hayırlı olmasını dileyerek tamamladı. Üstel, \"Yolumuz açık, yürüyüşümüz kutlu olsun\" dedi."
-   ],
-   "n": [
-    "Başbakan Ünal Üstel'in Güzelyurt'taki kortej ve sonrasındaki açıklamaları, yaklaşan seçimler öncesinde UBP'nin stratejisi ve mesajları açısından önem taşıyor.",
-    "Güzelyurt'a yönelik yatırımlar, belediye hizmetleri ve yarım kalan projelerin tamamlanacağına dair verilen taahhütler bölge halkı için önem arz ediyor."
-   ],
-   "t": "2026-11-28T15:46:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/11/1795874793529ustel-guzelyurt-kortej-9.jpeg",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "4dawnu"
    ]
   },
   {
