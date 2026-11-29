@@ -745,7 +745,7 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
     <a class="paylas" target="_blank" rel="noopener">Facebook'ta paylaş</a>
   </div>
 </dialog>
-<footer><img class="tv-alt" src="tvplas_logo.png" alt="" width="759" height="156">Haberler TVplas Haber tarafından derlenip yazılmaktadır. Fotoğraflar künyelerinde belirtilen sahiplerine aittir; köşe yazıları yazarlarınındır.</footer>
+<footer><img class="tv-alt" src="tvplas_logo.png" alt="" width="759" height="156">Haberler TVplas Haber tarafından derlenip yazılmaktadır. Fotoğraflar künyelerinde belirtilen sahiplerine aittir; köşe yazıları yazarlarınındır. UK haberleri GOV.UK kaynaklıdır (Open Government Licence v3.0).</footer>
 <script>
 const API = "https://script.google.com/macros/s/AKfycbxB5rIkSgfjGzjRGLnAyvz72DFYdCCpEc2PtzZo5xxS65w5SrEeNZltzILxQG7FUetUIg/exec";
 const KAPAK_MODU = new URLSearchParams(location.search).has("kapakcek");   // 2026-11-21: manşet kapağı çeken GitHub görevi (ziyaret sayılmaz, manşet kendiliğinden dönmez, Paylaş düğmesi çıkmaz)
@@ -1979,9 +1979,8 @@ function ciz() {
   // 2026-11-19: KAPALI. Facebook kutusu bu sayfa için paylaşımları yüklemiyor (hata 1357032). Sayfanın son paylaşımı da
   // Şubat 2026 tarihli ve Kıbrıs haberi değil. Açmak için FB_KUTU_ACIK = true.
   if (FB_KUTU_ACIK && !q && bolum === "Kıbrıs") kartlar.unshift(fbKutuYap());
-  // 2026-11-19 UK: Open Government Licence kaynak gösterilmesini şart koşar
-  if (!q && bolum === "UK" && kartlar.length) kartlar.unshift(el("div", "bolum-baslik",
-    "🇬🇧 UK · İngiltere hükümetinin resmî haberleri, Türkçeleştirildi · Kaynak: GOV.UK (Open Government Licence v3.0)"));
+  // 2026-11-29 kullanıcı: UK menüsünün başındaki "🇬🇧 UK · İngiltere hükümetinin resmî haberleri..." yazısı kaldırıldı;
+  // Open Government Licence kaynak gösterilmesini şart koştuğu için kaynak notu sayfa altındaki künyede (footer)
   liste.replaceChildren(...(kartlar.length ? kartlar
     : [el("div", "durum", q ? "Aramaya uyan haber yok." : "Bu bölümde şu an haber yok.")]));
   if (FB_KUTU_ACIK && !q && bolum === "Kıbrıs") fbKutuDoldur();
