@@ -1,13 +1,19 @@
-# Yedek yazıcı: sunucudaki TVplas Haber yazıcısı durursa Kıbrıs haberlerini Google Gemini API ile (depo sırrı GEMINI_API_KEY) TVplas Haber formatında yazar
-# (tvplas_yedek.json). Sunucu çalışırken hiçbir şey yazmaz, commit atmaz. Betik: .github/yedek_yazici.mjs
+# Yedek yazıcı: sunucudaki TVplas Haber yazıcısı durursa Kıbrıs haberlerini Google Gemini API ile (depo sırrı GEMINI_API_KEY) TVplas Haber
+# formatında yazar (tvplas_yedek.json). 2026-11-29: Güney menüsünün (Rum basını) haberlerini her turda yazar; sunucu bu menüye yazmıyor.
+# Betik: .github/yedek_yazici.mjs
+# GitHub'ın zamanlanmış görevleri saatlerce gecikiyor (20 dakikalık görev 6-8 saatte bir çalışıyordu); bu yüzden görev,
+# 15 dakikada bir dışarıdan başlatılan "Manşet kapakları" görevi bitince de çalışır.
 name: Yedek yazıcı
 on:
   schedule:
     - cron: "7,27,47 * * * *"   # 20 dakikada bir
+  workflow_run:
+    workflows: ["Manşet kapakları"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       deneme:
-        description: "Deneme: 2 haber yaz, günlüğe dök, kaydetme"
+        description: "Deneme: 1 Kıbrıs + 1 Güney haberi yaz, günlüğe dök, kaydetme"
         type: boolean
         default: false
 permissions:
@@ -18,7 +24,7 @@ concurrency:
 jobs:
   yaz:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
