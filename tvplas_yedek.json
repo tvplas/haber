@@ -1,7 +1,54 @@
 {
- "guncel": "2026-11-29T09:00:59.501Z",
+ "guncel": "2026-11-29T09:09:55.080Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-19eznr6",
+   "kat": "Güney",
+   "b": "Lumbya'da eski belediye binasına kundaklama girişimi",
+   "s": "Güney Kıbrıs'ın Lumbya köyünde, eski belediye binasının girişinde kıyafetler ateşe verildi. Olayın, daha önce tehdit edilen Belediye Başkan Yardımcısı Pantelis Ksinisteris ile bağlantılı olup olmadığı araştırılıyor.",
+   "p": [
+    "Lumbya'da bulunan eski köy meclisi binasında 28 Kasım Cumartesi gecesi saat 22:30 sularında bir kundaklama girişimi yaşandı. Kimliği belirsiz kişi veya kişiler, binanın giriş kapısının önüne bir yığın kıyafet bırakarak ateşe verdi.",
+    "Yangın, alevler binaya tamamen yayılmadan önce bölgedeki bir vatandaş tarafından fark edilerek söndürüldü. Olay sonucunda binanın giriş kısmında maddi hasar meydana geldiği bildirildi.",
+    "Lumbya Belediye Başkan Yardımcısı Pantelis Ksinisteris, olayın ardından Pera Horio Nisou Polis Karakolu'na giderek resmi şikayette bulundu. Polis ekipleri, faillerin kimliğini tespit etmek amacıyla geniş çaplı bir soruşturma başlattı.",
+    "Ksinisteris, sosyal medya hesabı üzerinden yaptığı paylaşımda, yangına müdahale ederek büyümesini engelleyen Konstantis Kulurudias'a teşekkür etti. Paylaşımında, \"Lumbya eski köy meclisi binasına 20 dakika önce kundaklama girişimi oldu. Yangını yayılmadan söndüren Konstantis Kulurudias'a teşekkürler\" ifadelerini kullandı.",
+    "Olayın yaklaşık iki hafta öncesinde, Pantelis Ksinisteris'in hedef alındığı bir başka gelişme yaşanmıştı. Kimliği belirsiz kişiler, Lumbya'daki duvarlara Ksinisteris'e yönelik hakaret içerikli yazılar, ölüm tehditleri ve EOKA-B yanlısı sloganlar yazmıştı.",
+    "Belediye Başkan Yardımcısı Ksinisteris, daha önceki tehditlerin, Lumbya-Lurucina geçiş noktasının açılmasına yönelik sergilediği tutumla bağlantılı olduğunu ifade etmişti. Yetkililer, son yaşanan kundaklama girişimi ile geçmişteki tehditler arasında doğrudan bir bağ olup olmadığının henüz doğrulanmadığını belirtti."
+   ],
+   "n": [
+    "Yerel bir yöneticinin hedef alınması ve kamu binasına saldırılması bölgedeki güvenlik endişelerini artırdı.",
+    "Siyasi görüşler ve sınır kapısı açılması gibi hassas konuların şiddet eylemlerine dönüşme riski dikkat çekiyor."
+   ],
+   "t": "2026-11-29T09:01:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/567547/lympia.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-19eznr6"
+   ]
+  },
+  {
+   "id": "gn-1ih0uf7",
+   "kat": "Güney",
+   "b": "Limbia'daki eski köy meclisi binasında kundaklama girişimi",
+   "s": "Limbia'da bulunan eski köy meclisi binasının girişine bırakılan kıyafetlerin ateşe verilmesi sonucu maddi hasar meydana geldi.",
+   "p": [
+    "Güney Kıbrıs'ın Limbia bölgesinde bulunan eski köy meclisi binasında 28 Kasım Cumartesi akşamı saat 22.30 sularında bir kundaklama girişimi yaşandı. Olayın fark edilmesinin ardından bölgedeki güvenlik birimleri harekete geçti.",
+    "Limbia Belediye Başkan Yardımcısı, yaşanan olayla ilgili olarak Pera Horio Nisou Polis Karakolu'na giderek resmi şikayette bulundu. Polis ekipleri, şikayet üzerine olay yerinde incelemelerde bulunarak soruşturma başlattı.",
+    "Yapılan ilk tespitlere göre, kimliği belirsiz kişi veya kişiler binanın giriş kapısının önüne bir yığın kıyafet bıraktı. Şüpheliler, kapının önüne yığdıkları bu kıyafetleri ateşe vererek binaya zarar vermeye çalıştı.",
+    "Çıkan yangın, büyümeden zamanında müdahale edilerek söndürüldü. Ancak yangının etkisiyle binanın giriş kısmında maddi hasar meydana geldiği bildirildi.",
+    "Polis ekipleri, olayı gerçekleştiren faillerin kimliklerini tespit etmek ve yakalamak amacıyla geniş çaplı bir soruşturma yürütüyor."
+   ],
+   "n": [
+    "Kamu binasına yönelik gerçekleştirilen bu saldırı, bölgedeki güvenlik zafiyeti tartışmalarını yeniden gündeme getirdi.",
+    "Olayın faillerinin tespiti için yürütülen soruşturma, bölge halkı tarafından yakından takip ediliyor."
+   ],
+   "t": "2026-11-29T08:59:28.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/lympia-emprismos2.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ih0uf7"
+   ]
+  },
   {
    "id": "gn-nto8z3",
    "kat": "Güney",
@@ -23,6 +70,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-nto8z3"
+   ]
+  },
+  {
+   "id": "gn-1shc17i",
+   "kat": "Güney",
+   "b": "Limbia'da kundaklama girişimi: Eski köy meclisi binasının önünde kıyafetler ateşe verildi",
+   "s": "Limbia'da bulunan eski köy meclisi binasının girişinde kimliği belirsiz kişiler tarafından kıyafetler ateşe verildi. Olayla ilgili polis soruşturma başlattı.",
+   "p": [
+    "Güney Kıbrıs'ın Limbia bölgesinde bulunan eski köy meclisi binasında bir kundaklama girişimi yaşandı. Cumartesi akşamı meydana gelen olay, bölge sakinleri arasında endişeye yol açtı.",
+    "Polise yapılan şikayete göre, saat 22.30 sularında kimliği belirsiz kişi veya kişiler, binanın kapısına bıraktıkları kıyafetleri ateşe verdi. Olayın fark edilmesi üzerine durum derhal yetkililere bildirildi.",
+    "Olaydan yaklaşık yarım saat sonra Limbia Belediye Başkan Yardımcısı Pantelis Ksinisteris, Pera Horio Nisou Polis Karakolu'na giderek resmi şikayette bulundu. Polis ekipleri, kundaklama girişiminin detaylarını aydınlatmak için çalışma başlattı.",
+    "Çıkan yangın, alevler binanın diğer bölümlerine sıçramadan önce zamanında müdahale edilerek söndürüldü. Binada ciddi bir hasar meydana gelmeden kontrol altına alınan yangın, olası bir facianın önüne geçti.",
+    "Limbia Belediye Başkan Yardımcısı Pantelis Ksinisteris, sosyal medya üzerinden yaptığı paylaşımda, yangına anında ve kararlı bir şekilde müdahale eden Konstandis Kulurudias'a kamuoyu önünde teşekkürlerini iletti.",
+    "Güvenlik güçleri, olayın gerçekleştiği koşulları ve fail ya da faillerin kimliklerini tespit etmek amacıyla kapsamlı bir soruşturma yürütmeye devam ediyor."
+   ],
+   "n": [
+    "Kamu binalarına yönelik saldırıların bölgedeki güvenlik algısını zayıflatması.",
+    "Kundaklama girişimlerinin can ve mal güvenliği açısından oluşturduğu ciddi riskler.",
+    "Vatandaşların hızlı müdahalesinin olası bir felaketi önlemedeki kritik rolü."
+   ],
+   "t": "2026-11-29T08:52:52.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/942a5ebf-c124-4115-9ecf-b3c1b7b73eaf.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1shc17i"
    ]
   },
   {
