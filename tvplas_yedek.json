@@ -1,7 +1,30 @@
 {
- "guncel": "2026-11-30T12:08:10.305Z",
+ "guncel": "2026-11-30T12:22:16.184Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1c7ov25",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta kötü hava koşulları elektrik kesintilerine yol açtı",
+   "s": "Olumsuz hava şartları nedeniyle Limasol ve Gazimağusa bölgelerinde elektrik kesintileri yaşanırken, Rum Elektrik Kurumu (AHK) ekipleri arızaları gidermek için teyakkuza geçti.",
+   "p": [
+    "Güney Kıbrıs genelinde etkili olan kötü hava koşulları, elektrik şebekesinde aksamalara neden oldu. Rum Elektrik Kurumu (AHK) ekipleri, meydana gelen arızaları onarmak ve kesintileri gidermek amacıyla sahada çalışmalarını sürdürüyor.",
+    "Limasol bölgesindeki Kolossi, Trahoni ve Asomatos köylerinde saat 14.00 civarında elektrik kesintisi yaşandı. Bölgede meydana gelen arızanın giderilmesi için ekiplerin yaklaşık iki saatlik bir çalışma yürütmesi öngörülüyor.",
+    "Gün içerisinde daha erken saatlerde ise Gazimağusa bölgesinde orta gerilim hattında bir arıza meydana geldi. Bu arıza nedeniyle bölgedeki bazı yerleşim yerlerinde elektrik kesintisi yaşanırken, enerjinin kısa süre içerisinde yeniden verilmesi bekleniyor.",
+    "AHK Basın Sözcüsü Hristina Papadopulu, kurumun tüm teknik ekiplerinin ve çağrı merkezinin teyakkuz halinde olduğunu belirtti. Papadopulu, meteorolojik veriler doğrultusunda yayınlanan turuncu alarm uyarısı nedeniyle olası yeni arızalara anında müdahale etmek için hazır beklediklerini ifade etti."
+   ],
+   "n": [
+    "Kötü hava koşullarının altyapı üzerindeki olumsuz etkileri hakkında bilgilendirme sağlar.",
+    "Elektrik kesintisi yaşanan bölgelerdeki vatandaşların durumdan haberdar olmasını sağlar.",
+    "Rum Elektrik Kurumu'nun acil durum müdahale hazırlığı hakkında güncel bilgi sunar."
+   ],
+   "t": "2026-11-30T12:02:56.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/07/aik.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1c7ov25"
+   ]
+  },
   {
    "id": "gn-11l12se",
    "kat": "Güney",
@@ -5163,29 +5186,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1bla4wx"
-   ]
-  },
-  {
-   "id": "gn-1iko842",
-   "kat": "Güney",
-   "b": "Argos Fırtınası Mağusa bölgesini vurdu: Dolu ve sel yolları göle çevirdi",
-   "s": "Argos Fırtınası'nın ilk etkileriyle birlikte Mağusa bölgesinde şiddetli dolu ve sel baskınları meydana gelirken, itfaiye ekipleri çok sayıda olaya müdahale etti.",
-   "p": [
-    "Argos Fırtınası'nın ilk etkilerinin adaya ulaşmasıyla pazar günü Mağusa bölgesinde şiddetli dolu ve su baskınları etkili oldu. Bölgede meydana gelen olumsuz hava şartları nedeniyle itfaiye ekipleri yaklaşık 17 farklı olaya müdahale etmek zorunda kaldı.",
-    "Şiddetli sağanak yağışın çevre yolları su altında bıraktığı anlar bölge sakinleri tarafından cep telefonlarıyla kaydedildi. Oluşan su birikintileri ve taşkınlar nedeniyle trafikte ve günlük yaşamda aksamalar yaşandı.",
-    "Artan ihbarlar üzerine Mağusa'dan itfaiye ekipleri sevk edilirken, sivil savunma birimlerine de durum bildirildi ve ekiplerini yönlendirmesi istendi. Müdahale çalışmalarına gönüllü kuruluşlar da destek sağladı.",
-    "SupportCy gönüllü grubu olay yerine bir araç ve üç su tahliye pompası ile intikal ederken, Blue Heart ekibi de bir araç ve bir tahliye pompası göndererek su baskınlarına müdahale etti.",
-    "Meteoroloji Dairesi, dengesiz ve değişken hava dalgasının ada genelinde kademeli olarak yayılacağını, birçok bölgede yerel yağışlar ile tekil fırtınaların görüleceğini duyurdu. Mora Yarımadası'ndan güneydoğuya doğru ilerleyen Argos Fırtınası'nın Kıbrıs'ı etkisi altına almasıyla hava koşullarının yarından itibaren daha da kötüleşmesi bekleniyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın doğu kesimlerinde başlayan fırtına, şiddetli dolu ve sel riskine karşı tedbir alınmasını gerektiriyor.",
-    "Meteoroloji yetkilileri olumsuz hava dalgasının yarından itibaren tüm ada genelinde derinleşeceği konusunda uyarıda bulunuyor."
-   ],
-   "t": "2026-11-29T11:30:20.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-132639.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1iko842"
    ]
   }
  ]
