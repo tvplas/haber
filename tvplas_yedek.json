@@ -1,7 +1,103 @@
 {
- "guncel": "2026-11-30T20:21:04.027Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-11-30T20:56:09.041Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1in2r06",
+   "kat": "Güney",
+   "b": "CTP lideri Sıla Usar İncirli seçim öncesi vaatlerini yineledi",
+   "s": "Pazar günü yapılacak genel seçimler öncesinde CTP lideri Sıla Usar İncirli, halkın beklentilerini karşılayacak bir yönetim sözü vererek yeni bir dönemin başlayacağını vurguladı.",
+   "p": [
+    "CTP lideri Sıla Usar İncirli, Pazar günü gerçekleştirilecek genel seçimlerin ardından kurulacak yeni hükümetin başında yer almasının muhtemel görünmesiyle birlikte, seçmenlerin beklentilerini karşılayacağına dair taahhütte bulundu. Yenidüzen gazetesine açıklamalarda bulunan İncirli, \"Halkın beklentilerini karşılamakta başarısız olmayacağız. Kuracağımız hükümet kimseyi hayal kırıklığına uğratmayacak\" ifadelerini kullandı. İncirli, toplumun yaşam kalitesini artırmak için ilk günden itibaren çalışmalara başlayacaklarını ve parti programları doğrultusunda çabalarını iki katına çıkaracaklarını belirtti.",
+    "Pazar günkü seçimi bir \"referandum\" olarak nitelendiren İncirli, halkın sadece ülkeyi kimin yöneteceğine değil, aynı zamanda ülkenin nasıl yönetilmesini istediğine de karar vereceğini ifade etti. Toplumun yolsuzluk, usulsüzlük, adaletsizlik ve sahtekarlıkla yönetilen bir ülke istemediğini vurgulayan İncirli, \"Halk, liyakat, adalet ve eşitlik temelinde veriye dayalı kararlar alan bir hükümet istiyor\" dedi. Seçimlerden çok iyi bir sonuçla çıkacaklarına inandığını belirten İncirli, başarının sadece CTP'nin değil, halkın olacağını ve 7 Aralık sabahından itibaren yeni bir dönemin başlayacağını dile getirdi.",
+    "Geçtiğimiz hafta seçim beyannamesini açıklayan İncirli, temel tüketim maddelerinde katma değer vergisini sıfırlama, bağımsız bir yolsuzlukla mücadele kurumu oluşturma, göç kontrollerini sıkılaştırma ve erkeklerin askerlik süresini kısaltmak için bedelli askerlik sistemini hayata geçirme sözü verdi. Bunun bir vaat listesi değil, sağlam bir yönetim planı olduğunu belirten İncirli, görev süreleri boyunca yasaların Avrupa Birliği ile uyumlaştırılması ve kurumların AB'ye hazırlanması konusunda ciddi bir çaba göstereceklerini kaydetti. Anketler, merkez sol CTP'nin mecliste çoğunluğu kazanarak tek başına hükümet kurabileceğine işaret ediyor.",
+    "Seçim kampanyasının diğer tarafında ise mevcut Başbakan ve UBP lideri Ünal Üstel yer alıyor. Üstel, geçtiğimiz hafta yeniden seçilmesi halinde Maraş'taki güvensiz binaların yıkılacağını vaat etti. Bu açıklamasına gelen tepkiler üzerine Pazartesi günü geri adım atmayan Üstel, \"Maraş ve Gazimağusa'da atılan her adım kalkınma ve ilerleme içindir\" diyerek, Kuzey Kıbrıs Türk Cumhuriyeti topraklarının her karışının Türk toprağı olduğunu savundu. Üstel, kendi egemen toprakları üzerinde karar alma yetkisinin sadece kendilerine ait olduğunu vurguladı.",
+    "Üstel ayrıca, Gazimağusa'nın surlar içindeki bölgesinin kuzeyinde yer alan ve şu anda askeri kışla olarak kullanılan bir alanı, Doğu Akdeniz Üniversitesi ile iş birliği içinde halka açma sözü vermişti. CTP ise en son 2018-2019 yılları arasında, Tufan Erhürman liderliğinde HP, TDP ve DP ile kurulan dörtlü koalisyon hükümetinde görev almıştı. Pazar günü yapılacak seçimler, tek başına iktidar hedefleyen CTP ile mevcut iktidar ortağı UBP arasında kritik bir rekabete sahne olacak."
+   ],
+   "n": [
+    "Seçim sonuçları, Kuzey Kıbrıs'ın önümüzdeki dönemdeki iç siyasi yapısını ve AB uyum sürecini doğrudan etkileyecek.",
+    "Maraş bölgesiyle ilgili vaatler, bölgedeki mülkiyet ve imar politikalarının geleceği açısından önem taşıyor.",
+    "CTP'nin tek başına iktidar olma potansiyeli, uzun süredir koalisyonlarla yönetilen bölge siyasetinde bir kırılma noktası yaratabilir."
+   ],
+   "t": "2026-11-30T20:45:05.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/sila2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1in2r06"
+   ]
+  },
+  {
+   "id": "gh-zunha9",
+   "kat": "Kıbrıs",
+   "b": "Bozkurt: Mağusa'nın Altyapı Sorunları Yağmur Yağmadan Çözülmeli",
+   "s": "Gazimağusa'nın geleceğine dair vizyonunu paylaşan Bozkurt, kentin altyapı problemlerinin önceden tespit edilerek çözülmesi gerektiğini vurguladı.",
+   "p": [
+    "Kentin altyapı sorunlarının her yağmur yağdığında yeniden gündeme gelmesinin kabul edilebilir olmadığını belirten Bozkurt, sorunlar ortaya çıktıktan sonra çözüm arayan değil, sorunları önceden tespit eden ve gerekli yatırımları zamanında gerçekleştiren bir belediyecilik anlayışını benimsediklerini vurguladı.",
+    "Belediyeciliğin yalnızca günlük hizmetlerin yerine getirilmesinden ibaret olmadığını ifade eden Bozkurt, Gazimağusa’nın uzun vadeli bir vizyonla yönetilmesi gerektiğini dile getirdi. Temel belediyecilik hizmetlerinin eksiksiz yerine getirilmesinin yanı sıra kentin ekonomik, sosyal ve kültürel gelişimine katkı sağlayacak, gelecek nesillere miras bırakılabilecek kalıcı eserlerin önemine dikkat çekti.",
+    "Gazimağusa’nın sahip olduğu potansiyelin doğru planlama ve etkin kaynak yönetimiyle değerlendirilmesi gerektiğini belirten Bozkurt, kentin bugünkü sorunlarına çözüm üretilirken gelecekteki ihtiyaçlarının da göz önünde bulundurulmasının önemine işaret etti. Kent yönetiminde planlı gelişimin esas alınması gerektiğini ifade eden Bozkurt, altyapıdan ulaşıma, sosyal yaşam alanlarından çevre düzenlemelerine kadar pek çok alanda Gazimağusa’nın bütününü kapsayan bir yaklaşım ortaya koyduklarını belirtti.",
+    "Mimarlık mesleğinin ve yıllara dayanan iş tecrübesinin planlama, proje geliştirme ve uygulama konusunda kendisine önemli bir birikim kazandırdığını belirten Bozkurt, hazırlanan projelerin hayata geçirilmesi konusunda kararlı olduğunu ifade etti. Bir projenin tasarım aşamasından finansmanına, uygulanmasından tamamlanmasına kadar geçen sürecin mesleki deneyiminin önemli bir parçası olduğunu anlatan Bozkurt, bu birikimini Gazimağusa Belediyesi’nin yönetimine taşımayı hedeflediğini kaydetti.",
+    "Gazimağusa için ortaya koyduğu projelerin yalnızca birer seçim vaadi değil, aynı zamanda birer taahhüt niteliğinde olduğunu belirten Bozkurt, kentin ihtiyaçlarına yönelik bütünlüklü bir dönüşüm hedeflediklerini kaydetti. Belediyenin mali olanakları, yatırım kapasitesi ve kentin öncelikleri dikkate alınarak hazırlanan projelerin, Gazimağusa’nın geleceğine ilişkin vizyonunun somut adımlarını oluşturduğunu ifade etti.",
+    "Sosyal konuttan trafik sorununa, gençlere yönelik yatırımlardan yeni yeşil alanlara kadar geniş bir yelpazede hazırlanan projelere değinen Bozkurt, Gazimağusa’nın yaşam kalitesinin yükseltilmesinin önemini vurguladı. Baykal Mahallesi sakinleriyle sohbet eden ve vatandaşların görüşlerini dinleyen Bozkurt, ‘Adım Adım Mağusa’ mahalle buluşmalarını seçim gününe kadar sürdürecek."
+   ],
+   "n": [
+    "Gazimağusa'nın kronik altyapı sorunlarına karşı reaktif değil, proaktif bir belediyecilik yaklaşımının önerilmesi.",
+    "Kentin gelişimi için mimari ve teknik uzmanlığa dayalı, planlı bir yönetim vizyonunun ortaya konması.",
+    "Sosyal konut, trafik ve gençlik yatırımları gibi somut taahhütlerle yaşam kalitesinin artırılmasının hedeflenmesi."
+   ],
+   "t": "2026-11-30T20:35:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/whatsapp-image-2026-11-30-at-221242.jpeg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "zunha9"
+   ]
+  },
+  {
+   "id": "gn-zomgi3",
+   "kat": "Güney",
+   "b": "Stilyanos davası: Trajedi öncesi duyulmayan çığlıklar ve ihmaller",
+   "s": "14 yaşındaki Stilyanos'un intihar girişimiyle ilgili ihbarı görmezden gelen polis çavuşuna hapis cezası verildi.",
+   "p": [
+    "Güney Kıbrıs'ta 14 yaşındaki Stilyanos'un hayatını kaybetmesiyle sonuçlanan trajik olay öncesinde, polise ulaşan hayati bir ihbarı sümen altı eden polis çavuşu hakkındaki dava karara bağlandı. Mahkeme, görevini ihmal eden 58 yaşındaki çavuşa üç yıl ertelemeli üç ay hapis cezası verdi.",
+    "Olay, 13 Mayıs 2019 tarihinde Pera Horio Nisou Polis Karakolu'nda görevli çavuşun telefonuna gelen bir ihbarla başladı. Ayia Varvara Ortaokulu'nda görevli bir öğretmen, 14 yaşındaki Stilyanos'un babasına ait av tüfeğiyle kendine zarar vermeye çalıştığını polise bildirdi.",
+    "İhbarın ciddiyetine rağmen çavuş, durumu sadece görevli sosyal hizmet uzmanına bildirmekle yetindi. Olayla ilgili herhangi bir soruşturma başlatmayan, ailenin evine gitmeyen ve vardiya değişiminde meslektaşlarına tüfekle ilgili detayı aktarmayan çavuş, hayati bir ihmale imza attı.",
+    "Mahkeme sürecinde, sanığın babanın tüfeği güvenli bir yerde tutup tutmadığını veya ruhsatın geçerli olup olmadığını kontrol etmediği belirtildi. Ayrıca, 14 yaşındaki çocuğun silaha erişiminin devam edip etmediğinin araştırılmadığı vurgulandı.",
+    "58 yaşındaki sanık, görev ihmali suçlamasını kabul etti. Mahkeme, suçun ciddiyeti nedeniyle hapis cezasının uygun olduğunu belirtirken; sanığın kötü niyetinin olmaması, pişmanlığı, disiplin soruşturması riski, işini kaybetme ihtimali ve engelli oğlunun sağlık sorunlarını hafifletici neden olarak değerlendirdi.",
+    "Stilyanos'un ölümüyle ilgili diğer hukuki süreçler ise devam ediyor. Çocuğun ebeveynleri ve Sosyal Refah Hizmetleri görevlilerinin yargılandığı ayrı bir dava sürerken, daha önce iki sosyal hizmet görevlisi hakkında da ertelemeli hapis cezaları verilmişti."
+   ],
+   "n": [
+    "Kamu görevlilerinin ihmallerinin trajik sonuçlarını gözler önüne sermektedir.",
+    "Çocuk koruma mekanizmalarındaki aksaklıkların hukuki yansımalarını göstermektedir.",
+    "Silah bulundurma ve denetim süreçlerindeki güvenlik açıklarına dikkat çekmektedir."
+   ],
+   "t": "2026-11-30T20:11:41.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/Screenshot-2026-11-30-185156.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-zomgi3"
+   ]
+  },
+  {
+   "id": "gn-i8t7bk",
+   "kat": "Güney",
+   "b": "Argos alçak basıncı Trodos'a ilk karı getirdi",
+   "s": "Argos adı verilen olumsuz hava koşullarının etkisiyle Trodos dağının zirvesinde kar yağışı kaydedildi ve bölgede kış manzarası oluştu.",
+   "p": [
+    "Argos olumsuz hava dalgasının etkisiyle Trodos zirvesinde kar yağışı süreci yaşanıyor. Yaşanan bu hava muhalefeti bölgeye tam anlamıyla kış havası getirdi.",
+    "Kitasweather tarafından Trodos Kayak Merkezi'nden paylaşılan görüntülerde, bölgedeki arazinin karla kaplanmaya başladığı net bir şekilde görüldü.",
+    "Yapılan açıklamaya göre, kar yağışı için elverişli olmayan atmosferik şartlara rağmen, meteorolojik olayların şiddeti ve kapsamı sıcaklıkta geçici bir düşüşe yol açtı. Bu durumun neticesinde ise bölgede kar yağışı ve kar örtüsü oluşumu gözlemlendi.",
+    "Yaşanan bu olumsuz hava koşulları dolayısıyla Salı günü sabaha karşı saat 03.00'e kadar geçerli olacak turuncu alarm uyarısı bulunduğu hatırlatıldı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta kış mevsiminin ilk kar yağışının Trodos dağlarına düşmesiyle birlikte meteorolojik gelişmelerin yakından takip edilmesini gerektirir.",
+    "Bölgede etkisini sürdüren olumsuz hava şartları ve yürürlükte olan turuncu uyarı nedeniyle vatandaşların dikkatli olması önem taşır."
+   ],
+   "t": "2026-11-30T20:07:26.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/Screenshot-2026-11-30-220420.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-i8t7bk"
+   ]
+  },
   {
    "id": "gh-1b581e1",
    "kat": "Kıbrıs",
@@ -5095,101 +5191,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-10imnoh"
-   ]
-  },
-  {
-   "id": "gn-3b20sd",
-   "kat": "Güney",
-   "b": "Eurobank'tan 18,47 milyon euroluk hisse geri alımı",
-   "s": "Eurobank, devam eden hisse geri alım programı kapsamında 23-27 Kasım tarihleri arasında 4 milyondan fazla hissesini geri satın aldı.",
-   "p": [
-    "Eurobank, Atina Borsası'nda yürüttüğü hisse geri alım programı çerçevesinde 27 Kasım ile biten hafta içerisinde 4 milyonu aşkın hissesini geri topladı. Banka, bu işlemler için toplamda 18,47 milyon euro tutarında bir harcama gerçekleştirdiğini açıkladı.",
-    "Pazartesi günü yapılan resmi açıklamaya göre, 23 Kasım ile 27 Kasım tarihleri arasında toplam 4.015.434 adet hisse satın alındı. Söz konusu hisselerin ortalama alım fiyatı ise hisse başına 4,6004 euro olarak kaydedildi. İşlemler, Atina Borsası üyesi olan Eurobank Equities Single Member Investment Firm aracılığıyla gerçekleştirildi.",
-    "Haftalık süreçteki en yoğun alım işlemi 25 Kasım tarihinde yaşandı. Bu tarihte Eurobank, 4,76 milyon euro karşılığında 1.056.878 adet hisseyi portföyüne kattı. 23 Kasım'da ise 52.999 adet hisse, hisse başına ortalama 4,6667 euro fiyatla 247.328,90 euro bedelle alındı.",
-    "İşlemler 24 Kasım'da 945.114 adet hissenin 4,4 milyon euroya, hisse başına ortalama 4,6580 euro fiyatla alınmasıyla devam etti. 25 Kasım'da ortalama alım fiyatı 4,5065 euroya gerilerken, işlemler hisse başına 4,4110 ile 4,6430 euro aralığında gerçekleşti.",
-    "Haftanın geri kalanında, 26 Kasım günü 4,44 milyon euro karşılığında 969.210 adet hisse, ortalama 4,5835 euro fiyatla satın alındı. Raporlama döneminin son günü olan 27 Kasım'da ise 991.233 adet hisse, ortalama 4,6586 euro fiyatla ve 4,62 milyon euro toplam bedelle geri alındı. Beş işlem günü boyunca yapılan toplam harcama 18.472.693,77 euroya ulaştı.",
-    "Söz konusu geri alımlar, 28 Nisan 2026 tarihinde düzenlenen yıllık genel kurul toplantısında hissedarlar tarafından onaylanan program kapsamında yürütülüyor. Program, 4548/2018 sayılı Yunan yasasının 49. maddesi uyarınca 29 Nisan 2026 tarihli yönetim kurulu kararıyla yetkilendirilmişti. Eurobank, programın başlangıcını ilk olarak 10 Haziran 2026 tarihinde duyurmuştu. Yapılan son işlemlerin ardından bankanın elinde bulunan kendi hisselerinin toplam sayısı 41.767.532'ye yükseldi."
-   ],
-   "n": [
-    "Hisse geri alım programları, genellikle şirketin kendi hisselerinin değerinin düşük olduğu görüşünü yansıtır ve hissedarlar için bir güven göstergesi olarak kabul edilir.",
-    "Banka tarafından gerçekleştirilen bu büyük ölçekli alımlar, Eurobank'ın sermaye yapısı ve piyasa değeri üzerindeki doğrudan etkileri nedeniyle yatırımcılar tarafından yakından takip edilmektedir."
-   ],
-   "t": "2026-11-30T09:27:30.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/3-Eurobank-Ltd_Headquarters_Main-Entrance.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-3b20sd"
-   ]
-  },
-  {
-   "id": "gn-538a4r",
-   "kat": "Güney",
-   "b": "Mısır'ın doğal gaz üretimindeki düşüşe rağmen yatırım cazibesi sürüyor",
-   "s": "Mısır, yerel üretimindeki azalmaya karşın Güney Kıbrıs ve İsrail'den gelen gaz tedarikiyle enerji güvenliğini sağlamaya çalışırken, yabancı yatırımcılar için stratejik önemini koruyor.",
-   "p": [
-    "Mısır, yerel doğal gaz üretiminde yaşanan önemli düşüşe rağmen yabancı yatırımcılar için cazip bir merkez olmaya devam ediyor. Mısır eski Petrol Bakanı Tarek El Molla, ülkenin enerji güvenliğini güçlendirmek adına sondaj faaliyetlerinin yoğunlaştırılması, yeni yatakların değerlendirilmesi ve Güney Kıbrıs ile İsrail'den yapılan ithalat ile yerel üretim arasında bir denge kurulmasının şart olduğunu belirtti.",
-    "Ortak Veri Kuruluşları Girişimi (JODI) verilerine göre, Mısır'ın doğal gaz üretimi eylül ayında yıllık bazda yüzde 12,5'lik bir düşüşle 3,09 milyar metreküpe geriledi. Bu rakam, 2021 yılının eylül ayına kıyasla yüzde 49'luk bir düşüşe işaret ediyor. 2015-2024 yılları arasında Petrol Bakanı olarak görev yapan ve şu anda Mısır Temsilciler Meclisi Enerji Komisyonu Başkanı olan El Molla, bu düşüşün temel nedenini 2022 sonrası yaşanan ekonomik zorluklara bağladı.",
-    "El Molla, uluslararası emtia fiyatlarındaki artış ve ABD'deki faiz yükselişlerinin Mısır ekonomisinden sermaye çıkışına yol açtığını ve dolar likiditesini kısıtladığını ifade etti. Döviz eksikliği nedeniyle hükümetin yabancı enerji şirketlerine olan ödemelerini zamanında yapamadığını belirten El Molla, şirketlerin bu süreçte yatırım harcamalarını sadece mevcut tesislerin bakımına odakladığını açıkladı. Haziran ayında hükümetin enerji şirketlerine olan borçlarını tamamen ödediğini hatırlatan El Molla, bu gelişmenin üretimdeki düşüş hızını yavaşlatacağını öngörüyor.",
-    "Mısır'ın yaklaşık 110 milyonluk nüfusu, jeolojik potansiyeli ve Avrupa pazarına yakınlığı, yatırımcı ilgisini canlı tutan temel unsurlar olmaya devam ediyor. Abu Dabi'de düzenlenen ADIPEC enerji fuarında şirket yetkilileriyle görüştüğünü belirten El Molla, yatırım fırsatlarının değerlendirilmeye devam edildiğini vurguladı. Ayrıca, enerji güvenliği için güneş ve rüzgar enerjisine yatırımların hızlandırılması gerektiğini belirten eski bakan, elektrik iletim hatlarındaki yüzde 20'lik kayıp oranının düşürülmesi için altyapı modernizasyonunun kritik olduğunu belirtti.",
-    "Güney Kıbrıs ve İsrail'den gelen doğal gaz tedarikinin Mısır'ın kaynak çeşitliliği için önemli olduğunu belirten El Molla, ancak bu durumun yerel üretimi artırma motivasyonunu azaltmaması gerektiği konusunda uyardı. Mısır'ın sadece bir transit merkezi olmaması gerektiğini savunan El Molla, ülkenin kendi LNG ihracat kapasitesini koruyarak kendi gazını da dünya pazarlarına sunması gerektiğini ifade etti. ABD Jeolojik Araştırmalar Kurumu'nun (USGS) 2020 tarihli raporuna göre Doğu Akdeniz'de 286,2 trilyon fit küp keşfedilmemiş teknik olarak çıkarılabilir doğal gaz kaynağı bulunduğunu hatırlatan El Molla, yeni keşifler için araştırma faaliyetlerinin hızlandırılması gerektiğini belirtti."
-   ],
-   "n": [
-    "Mısır'ın enerji stratejisi, Güney Kıbrıs ve İsrail'den gelen gazın bölgesel bir merkez olarak işlenmesi açısından kritik öneme sahip.",
-    "Doğu Akdeniz'deki doğal gaz arama ve üretim süreçlerinin, bölgedeki enerji arz güvenliği üzerindeki etkilerini ortaya koyuyor.",
-    "Mısır'ın ekonomik toparlanma süreci ve enerji altyapısına yönelik yatırımları, bölgedeki enerji piyasalarının geleceğini doğrudan etkiliyor."
-   ],
-   "t": "2026-11-30T09:25:25.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/fysiko-aerio34-mak.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-538a4r"
-   ]
-  },
-  {
-   "id": "gn-1g3ysv",
-   "kat": "Güney",
-   "b": "Averof Neofitu, Apostolos Andreas Manastırı'ndaki anma törenine katıldı",
-   "s": "DİSİ başkan adayı Averof Neofitu, parti ön seçimlerini kazanmasının ardından ilk halka açık ziyaretini Karpaz'daki Apostolos Andreas Manastırı'na gerçekleştirdi.",
-   "p": [
-    "DİSİ başkan adayı Averof Neofitu, partisinde gerçekleştirilen ön seçimleri kazanmasının ardından ilk kez kamuoyu önüne çıktı. Neofitu, Apostolos Andreas Manastırı'nın isim günü kutlamaları kapsamında Pazartesi günü düzenlenen törenlere katılım sağladı.",
-    "Karpaz bölgesindeki Dipkarpaz yakınlarında bulunan manastırda düzenlenen anma gününde, çok sayıda Kıbrıslı Rum ve Kıbrıslı Türk bir araya geldi. Dini törende Rum Yönetimi'ni temsilen Kıbrıslı Rum müzakereci Menelaos Menelaou hazır bulundu.",
-    "Cumartesi gecesi DİSİ ön seçimlerinden zaferle ayrılan Neofitu, kuzeyden döndükten sonra bugün öğleden sonra parti yönetimiyle bir araya gelecek. Söz konusu toplantı, parti lideri Annita Dimitriyu tarafından seçim zaferinin hemen ardından duyurulmuştu.",
-    "Normal şartlarda Pazar günü yapılması planlanan bu görüşme, bir gün sonraya ertelenmişti. Neofitu, seçim kampanyasının merkezine Kıbrıs sorununu yerleştirerek, çözüm sürecindeki ilerleme eksikliğini defalarca eleştirdi ve \"yeniden birleşmiş bir Kıbrıs\" inşa etmek istediğini ifade etti.",
-    "Apostolos Andreas Manastırı, tarihsel olarak Kıbrıslı Rum toplumu için en önemli dini merkezlerden biri olma özelliğini taşıyor. Geleneksel anlatılara göre, Aziz Andreas'ın Kudüs'e giderken gemisinin rotasından çıkıp kıyıdaki kayalıklara çarpması sonucu bu bölgeye ulaştığına inanılıyor.",
-    "Tarihi kaynaklar, 12. yüzyılda bölgede müstahkem bir manastırın varlığına işaret ediyor. İsaak Komnenos'un, Aslan Yürekli Richard'a teslimiyetini bu noktada müzakere ettiği rivayet ediliyor. Manastırın ana kilisesi 18. yüzyıla tarihlenirken, bugünkü manastır binaları yaklaşık bir asır sonra tamamlanmıştır."
-   ],
-   "n": [
-    "DİSİ'nin yeni başkan adayının Kıbrıs sorununa yönelik izleyeceği stratejinin ipuçlarını vermesi açısından önem taşıyor.",
-    "Karpaz bölgesindeki dini bir merkezde düzenlenen etkinliğin, toplumlar arası etkileşim ve siyasi mesajlar açısından sembolik bir değeri bulunuyor."
-   ],
-   "t": "2026-11-30T09:21:26.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/Averof-Apostolos-jm.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1g3ysv"
-   ]
-  },
-  {
-   "id": "gn-aiemem",
-   "kat": "Güney",
-   "b": "Larnaka bölgesinde şiddetli yağış: Sahil yolu trafiğe kapatıldı",
-   "s": "Larnaka'nın güneyindeki bölgelerde etkili olan şiddetli yağışlar ulaşımı olumsuz etkilerken, Pervolia-Kivisili-Mazoto sahil yolunun bir bölümü trafiğe kapatıldı.",
-   "p": [
-    "Larnaka bölgesinde 30 Kasım 2026 tarihinde saat 11.00 sularında başlayan şiddetli yağışlar, bölgedeki karayolu ağında ciddi aksamalara yol açtı. Olumsuz hava koşulları nedeniyle sürücüler yollarda ilerlemekte güçlük çekiyor.",
-    "Dromolaksia, Pervolia, Mazoto, Kivisili, Tersefanu ve Zigi bölgelerindeki geniş karayolu ağında görüş mesafesi yağış nedeniyle oldukça kısıtlı durumda. Bazı noktalarda biriken sular ve yol yüzeyindeki kayganlık, trafik güvenliğini tehlikeye atıyor.",
-    "Kivisili bölgesinde, Pervolia-Kivisili-Mazoto sahil yolunun bir kısmı, bir derenin taşması sonucu her iki yönde de trafiğe kapatıldı. Yetkililer, ulaşımını sağlamak isteyen vatandaşların alternatif olarak Mazoto-Kiti-Pervolia yolunu kullanmaları gerektiğini belirtti.",
-    "Polis ekipleri, bölgedeki sürücüleri ve karayolunu kullanan vatandaşları dikkatli olmaları konusunda uyardı. Sürücülerin hızlarını düşürmeleri ve trafik işaretlerine uymaları hayati önem taşıyor.",
-    "Yapılan bu bilgilendirme, haberin yayınlandığı an itibarıyla karayolu ağındaki durumu yansıtmaktadır. Hava koşullarının değişken yapısı nedeniyle yol durumunun ilerleyen saatlerde değişebileceği hatırlatıldı."
-   ],
-   "n": [
-    "Bölgedeki sel ve su birikintisi riskine karşı sürücülerin can güvenliğini korumak.",
-    "Trafiğe kapatılan yollar hakkında güncel bilgi vererek alternatif güzergahlara yönlendirmek."
-   ],
-   "t": "2026-11-30T09:13:27.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/Screenshot-2026-11-30-111206.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-aiemem"
    ]
   }
  ]
