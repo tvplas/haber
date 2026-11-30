@@ -1,7 +1,31 @@
 {
- "guncel": "2026-11-30T13:53:57.471Z",
+ "guncel": "2026-11-30T14:12:35.804Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-13nn6df",
+   "kat": "Güney",
+   "b": "Güney Kıbrıslı tasarruf sahipleri Avrupa piyasasında neden geride kalıyor?",
+   "s": "Güney Kıbrıs'ta hanehalkı mevduat faizleri Euro Bölgesi ortalamasının oldukça altında kalırken, finansal okuryazarlık oranındaki düşüklük ve yerel bankalara olan bağımlılık tasarruf sahiplerinin kazancını eritiyor.",
+   "p": [
+    "Avrupa Birliği genelinde tek bir tasarruf piyasası bulunmasına rağmen, Güney Kıbrıslı tasarruf sahipleri Euro Bölgesi'ndeki en düşük getirilerden birini elde ediyor. Limasol merkezli bir tasarruf platformu olan PickTheBank, insanların neden yerel bankalarının dışına çıkmadığını araştırmak için sokaklara indi. Amsterdam'daki bir tasarruf sahibi kendi faiz oranını ve alternatiflerini net bir şekilde ifade edebilirken, Limasol'da bu soru genellikle belirsiz bir omuz silkme veya sessizlikle karşılanıyor.",
+    "Avrupa Merkez Bankası (ECB) verilerine göre, Eylül 2026'da Güney Kıbrıs'ta bir yıla kadar vadeli yeni hanehalkı mevduatlarının ortalama faiz oranı yüzde 1,62 iken, Euro Bölgesi genelinde bu oran yüzde 2,33 seviyesindeydi. Vadesiz hesaplardaki para ise hiçbir getiri sağlamıyor; Güney Kıbrıs'ta hanehalkı gecelik mevduatları yüzde 0,00, ihbarlı veya tasarruf hesapları ise sadece yüzde 0,04 faiz getiriyor. PickTheBank kurucu ortağı ve CEO'su Alexander Gromov, AB tasarruf piyasasının yaklaşık 10 trilyon euro olduğunu ve kişi başı ortalama 30 bin euro tasarruf bulunduğunu belirterek, bu bakiyelerin yarısının atıl durumda olduğunu ve kararların fiyattan ziyade ataletle alındığını ifade ediyor.",
+    "Euro Bölgesi teknik olarak banka mevduatları için tek bir piyasa olsa da, aynı ürünün fiyatı ülkeden ülkeye büyük farklılıklar gösteriyor. Eylül 2026'da bir yıllık yeni bir mevduat İtalya'da ortalama yüzde 2,91, Finlandiya'da yüzde 2,82 ve Hollanda'da yüzde 2,65 getiri sağlarken, Güney Kıbrıs yüzde 1,62 ile Euro Bölgesi'ndeki en düşük beşinci oran oldu. Gromov, birçok bankanın yasal olarak mümkün olmasına rağmen diğer AB ülkelerinden gelen müşterilerle çalışmaya hazır olmadığını, yerelleştirilmiş destek, web siteleri ve dil bariyerleri gibi engellerin tasarruf sahiplerini yerel bankalara hapsettiğini belirtiyor.",
+    "Güney Kıbrıs Merkez Bankası (CBC), mevduat faizlerinin düşüklüğünü bankaların elindeki aşırı likiditeye ve iç pazarın küçüklüğüne bağlıyor. Eylül 2026 itibarıyla Güney Kıbrıs'taki bankaların likidite karşılama oranı yüzde 305 iken, AB medyanı yüzde 182 seviyesinde bulunuyor. Ayrıca, 2023 Flash Eurobarometer verilerine göre Güney Kıbrıs, Romanya ile birlikte finansal okuryazarlık puanı en düşük olan ülkeler arasında yer alıyor. CBC Başkanı Hristodulos Patsalidis, ülkedeki finansal okuryazarlık eksikliğine dikkat çekerek okullarda zorunlu eğitim verilmesi gerektiğini savunuyor.",
+    "PickTheBank'in ECB verilerine dayanarak yaptığı analize göre, Güney Kıbrıslı bir hanehalkının bankadaki bir eurosu yıllık yaklaşık yüzde 0,6 getiri sağlıyor. Eylül 2026'da PickTheBank, Limasol Marina, MYMALL ve Gladstonos Caddesi'nde 20-70 yaş arası 30 kişiyle görüşmeler gerçekleştirdi. Katılımcıların çoğu tasarruflarını yerel bankalarda tutarken, neredeyse hiçbiri AB genelindeki diğer vadeli mevduat seçeneklerini değerlendirmemişti. Platform, sorunun finansal yetenek eksikliğinden ziyade, bu ürünlere erişim ve güven eksikliği olduğunu vurguluyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki mevduat faizlerinin Euro Bölgesi ortalamasının altında kalması, hanehalkı birikimlerinin enflasyon karşısında erimesine neden oluyor.",
+    "Düşük finansal okuryazarlık ve bankalara duyulan güvensizlik, tasarruf sahiplerinin daha yüksek getirili AB içi alternatifleri değerlendirmesini engelliyor.",
+    "Bankaların aşırı likiditeye sahip olması, yerel piyasada rekabeti azaltarak tasarruf sahiplerinin aleyhine bir tablo oluşturuyor."
+   ],
+   "t": "2026-11-30T13:50:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/pickthebank_featured_700x700.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-13nn6df"
+   ]
+  },
   {
    "id": "gn-30whqu",
    "kat": "Güney",
@@ -119,6 +143,104 @@
    ]
   },
   {
+   "id": "gn-z2qhqd",
+   "kat": "Güney",
+   "b": "Rum Meclisi'nde kronik hastalığı olan çalışanlara yönelik ayrımcılık iddiaları",
+   "s": "Rum Temsilciler Meclisi İnsan Hakları Komitesi, kronik ve görünmez hastalığı olan çalışanların iş yerinde maruz kaldığı mobbing ve temel kolaylıkların reddedilmesi iddialarını görüştü.",
+   "p": [
+    "Rum Temsilciler Meclisi İnsan Hakları Komitesi'nde, kronik ve görünmez hastalığı olan çalışanların yaşadığı sorunlar gündeme geldi. Cuma günü yapılan toplantıda, çalışanların iş yerinde mobbinge maruz kaldığı, sağlık durumlarının sorgulandığı, kötü muamele gördüğü ve tuvalete erişim veya park yeri gibi en temel kolaylıkların dahi reddedildiği yönünde çarpıcı tanıklıklar paylaşıldı.",
+    "Komite toplantısı, başta multipl skleroz hastaları olmak üzere kronik veya görünmez engeli olan bireylerin iş yerindeki haklarının korunması ve makul düzenlemelerin etkin uygulanması amacıyla, ALMA milletvekili Litsa Drusiotu'nun önerisiyle başlatıldı. Görüşmelerde, mevcut yasal düzenlemelerin uygulanmasındaki eksiklikler ve kronik hastaların istihdamına yönelik teşvik planının, bütçenin tükenmesi nedeniyle geçen Mayıs ayından bu yana durdurulmuş olması dikkat çekti.",
+    "Komite Başkanı ve AKEL milletvekili Hristos Hristofidis, kronik hastalığı olan bireylerin genellikle oldukça verimli çalışanlar olduğunu belirterek, tıbbi nedenlerle talep edilen makul düzenlemelerin iş kalitesini olumsuz etkilemediğini vurguladı. Hristofidis, devletin eşitlik ve adalet temelinde hareket etmesi gerektiğini ifade ederek, ilgili bakanlıkların temsilcilerini eksiklikler ve politikalar konusunda hesap vermeye çağıracaklarını belirtti.",
+    "DISY milletvekili Dimos Yeorgiadis ise, kronik hastaların profesyonel gelişimlerinin desteklenmesi gerektiğini vurguladı. Finlandiya'daki kısmi hastalık ödeneği sistemini örnek gösteren Yeorgiadis, Güney Kıbrıs'ta da benzer bir modelin uygulanıp uygulanamayacağını sorguladı ve çalışanların kişisel verilerinin korunarak, gereğinden fazla tıbbi bilgi ifşa etmeden haklarını arayabilmeleri gerektiğini dile getirdi.",
+    "Konunun gündeme getirilmesinden sorumlu milletvekili Litsa Drusiotu, teşvik planının bütçe yetersizliği gerekçesiyle sonlandırılmasını eleştirdi. Drusiotu, \"Bütçe tükendi ancak ne hastaların ihtiyaçları ne de devletin yükümlülükleri bitti\" diyerek, hükümeti teşvik planını derhal yeniden yürürlüğe koymaya çağırdı. Ayrıca, sadece işe alım teşviklerinin yeterli olmadığını, özellikle çalışma hayatı sırasında hastalık teşhisi konulan bireylerin iş yerinde tutulmasının da hayati önem taşıdığını belirtti."
+   ],
+   "n": [
+    "Kronik hastalığı olan bireylerin iş yerindeki temel haklarına erişim sorunlarını ve maruz kaldıkları ayrımcılığı gözler önüne seriyor.",
+    "Devletin istihdam teşviklerini durdurmasının, engelli ve kronik hasta bireylerin çalışma hayatına katılımı üzerindeki olumsuz etkilerini ortaya koyuyor.",
+    "İş yerinde makul düzenlemeler ve kişisel verilerin korunması gibi çalışma hayatını ilgilendiren yasal düzenleme ihtiyaçlarına dikkat çekiyor."
+   ],
+   "t": "2026-11-30T13:37:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/568122/aorates_anaphries.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-z2qhqd"
+   ]
+  },
+  {
+   "id": "gh-1okt4xg",
+   "kat": "Kıbrıs",
+   "b": "Hasan Sadıkoğlu'ndan bot hesap tepkisi: İskele'nin gerçekleri algı operasyonlarından üstündür",
+   "s": "İskele Belediye Başkanı ve Başkan Adayı Hasan Sadıkoğlu, sosyal medyadaki yapay etkileşimlerin sahadaki gerçek tabloyu değiştiremeyeceğini vurguladı.",
+   "p": [
+    "İskele Belediye Başkanı ve Başkan Adayı Hasan Sadıkoğlu, son dönemde sosyal medya platformlarında artış gösteren bot hesaplar, sahte yorumlar ve yapay etkileşimler hakkında önemli açıklamalarda bulundu. Sadıkoğlu, dijital ortamda oluşturulmaya çalışılan algıların İskele'nin sahadaki gerçekleriyle örtüşmediğini belirterek, \"Bizi algı operasyonları değil, İskele'nin gerçekleri yönlendirir\" mesajını verdi.",
+    "Sosyal medya üzerinden yürütülen bu tür çalışmaları eleştiren Sadıkoğlu, haktan, hukuktan ve adaletten bahseden çevrelerin geçmişte karşı çıktıkları yöntemlere başvurmalarının büyük bir çelişki olduğunu ifade etti. \"Daha önce eleştirdikleri bir yöntemin bugün kendileri tarafından kullanılması, savundukları değerlerle bağdaşmıyor\" diyen Sadıkoğlu, yapay rakamların vatandaşın gerçek iradesini yansıtmadığını belirtti.",
+    "12 yıldır İskele ve çevresindeki köylerde vatandaşlarla doğrudan temas halinde olduklarını hatırlatan Sadıkoğlu, çalışmalarını Ağıllar'dan Yarköy'e kadar 21 köyü kapsayacak şekilde sürdürdüklerini dile getirdi. Sosyal medyadaki paylaşımlardan ziyade sahadaki icraatların belirleyici olduğunu vurgulayan Sadıkoğlu, \"Kimin ne söylediğini değil, kimin ne yaptığını insanımız biliyor\" şeklinde konuştu.",
+    "Gerçeklerin sözlerle değil, yaşanmışlıklarla ortaya çıktığını savunan Sadıkoğlu, yapay kalabalıklara değil, gerçek gönüllere güvendiklerini ifade etti. İskele'de vatandaşlarla kurdukları doğrudan iletişime ve yıllara dayanan hizmet tecrübesine dikkat çeken Başkan, \"Güvenle geleceğe, tecrübeyle ileriye\" diyerek İskele'nin geleceği için çalışmalarına devam edeceklerini belirtti."
+   ],
+   "n": [
+    "Yerel seçim sürecinde dijital manipülasyonların seçmen üzerindeki etkisini ve adayların bu duruma bakış açısını gözler önüne seriyor.",
+    "Siyasetçilerin sosyal medya kullanımı ve sahadaki gerçeklik arasındaki farkı anlamak adına önemli bir örnek teşkil ediyor."
+   ],
+   "t": "2026-11-30T13:37:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/05/hasansadikoglu-2.jpg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "1okt4xg"
+   ]
+  },
+  {
+   "id": "gn-1dr1ne8",
+   "kat": "Güney",
+   "b": "Çinli elektrikli araç üreticisi XPENG Güney Kıbrıs pazarına giriş yaptı",
+   "s": "Çinli teknoloji odaklı elektrikli araç üreticisi XPENG, PMT Laiko Automotive Ltd ile yaptığı anlaşma ile Güney Kıbrıs pazarına adım attı.",
+   "p": [
+    "Güney Kıbrıs merkezli PMT Laiko Automotive Ltd, Çinli elektrikli araç üreticisi XPENG'in resmi ithalatçısı ve distribütörü olarak atandı. Şirket, yapay zeka destekli akıllı elektrikli araç serisini yerel pazara sunmaya hazırlanıyor.",
+    "İki şirket, Lefkoşa'da düzenlenen resmi imza töreninin ardından Pazartesi günü stratejik dağıtım ortaklığını duyurdu. Yapılan açıklamada, bu anlaşmanın XPENG'in uluslararası genişleme stratejisi ve Güney Kıbrıs'ta akıllı elektrikli mobilite gelişimi için önemli bir adım olduğu belirtildi.",
+    "Anlaşma kapsamında PMT Laiko Automotive, otomotiv sektöründeki uzmanlığını ve ticari ağını kullanarak XPENG markasının Güney Kıbrıs'taki tanıtımını ve gelişimini yönetecek. Şirket ayrıca markanın yerel varlığını oluşturmaktan, müşterilere uzman desteği sağlamaktan ve satış sonrası hizmetleri sunmaktan sorumlu olacak.",
+    "2014 yılında kurulan XPENG, Çin'in önde gelen akıllı elektrikli araç üreticilerinden biri haline geldi ve şirket duyurusuna göre faaliyetlerini 79 ülkeye genişletti. Üretici, bugüne kadar araştırma ve geliştirmeye yaklaşık 1,3 milyar avro yatırım yaparken, dünya genelinde bir milyondan fazla araç satışı gerçekleştirdi.",
+    "PMT Laiko Automotive, P.M. Tseriotis Ltd ve Laiko Group'un ortak girişimi olarak faaliyet gösteriyor. P.M. Tseriotis, uluslararası otomotiv markalarının ithalatı ve dağıtımında onlarca yıllık deneyime sahipken, Laiko Group ticari uzmanlığıyla markanın yerel pazarda geliştirilmesine katkı sağlıyor.",
+    "XPENG, kendisini yapay zeka destekli elektrikli araçların tasarımı, geliştirilmesi, üretimi ve satışı üzerine odaklanmış bir Çinli akıllı mobilite şirketi olarak tanımlıyor. Guangzhou merkezli şirket; Pekin, Şanghay, Silikon Vadisi ve Amsterdam'da ofisleri bulunan, kendi gelişmiş sürücü destek sistemlerini (ADAS) ve araç işletim sistemlerini geliştiren bir teknoloji kuruluşu olarak faaliyetlerini sürdürüyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta elektrikli araç seçeneklerinin artması ve teknoloji odaklı yeni bir markanın pazara girmesi.",
+    "Yerel otomotiv sektöründe faaliyet gösteren iki büyük grubun iş birliğiyle satış sonrası hizmet ağının genişlemesi."
+   ],
+   "t": "2026-11-30T13:36:09.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/PMT-Laiko-Automotive-Ltd-signing-ceremony.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1dr1ne8"
+   ]
+  },
+  {
+   "id": "gh-1xodznf",
+   "kat": "Kıbrıs",
+   "b": "Hasan Çakmak’a Amerika’da fahri doktora ünvanı verildi",
+   "s": "Uluslararası ödüllü Kıbrıslı yazar Hasan Çakmak, Florida merkezli University of American Atlantic tarafından Kültürel Diplomasi ve Uluslararası İletişim Bilimleri alanında doktora ile onurlandırıldı.",
+   "p": [
+    "Uluslararası birçok edebiyat ödülünün sahibi olan Kıbrıslı yazar Hasan Çakmak, Amerika’nın Florida şehrinde doktora ünvanı ile ödüllendirildi.",
+    "Hasan Çakmak, dünyanın pek çok ülkesinde sürdürdüğü kültür sanat faaliyetleri dolayısıyla University of American Atlantic tarafından bu unvana layık görüldü.",
+    "University of American Atlantic, Kültürel Diplomasi ve Uluslararası İletişim Bilimleri alanında Hasan Çakmak’a fahri doktora verme kararını resmi olarak aldı.",
+    "Amerikan Atlantik Üniversitesi senatosu tarafından alınan bu özel karar yazar Hasan Çakmak’a tebliğ edildi.",
+    "Üniversite, yazarın dünya genelindeki çalışmalarını yakından izleyerek Kültürel Diplomasi ve Uluslararası İletişim Bilimleri alanında senato kararıyla doktora diplomasını onayladı. Bu diploma, Amerika Birleşik Devletleri diploma sorgulama hizmeti (USDIS) HB-1245015 koduyla kayda geçirildi.",
+    "Hasan Çakmak’a geçmiş yıllarda da Azerbaycan’daki tüm üniversitelerin bağlı bulunduğu Elm ve Tehsil Merkezi tarafından Profesörlük unvanı verilmişti.",
+    "Öte yandan Hasan Çakmak, Amerikan Atlantik Üniversitesi bünyesinde geçtiğimiz günlerde jürili ve sertifikalı olarak Yaratıcı Yazarlık, Gazetecilik ve Dijital Medya Uzmanlığı branşlarında çalışmalar gerçekleştirdi.",
+    "Geçtiğimiz ay Çekya’nın başkenti Prag’da bulunan Ulusal Kütüphane’de kitaplarını imzalayan yazar, bu ay ise Kuzey Kıbrıs’ta faaliyet gösteren 4 ayrı üniversitede konferans verdi. Ayrıca Kıbrıs Kültürü konulu söyleşilere katılarak okurları için kitaplarını imzaladı.",
+    "Hasan Çakmak, gelecek ay Yunanistan’ın başkenti Atina’da gerçekleştirilecek olan uluslararası kültür sanat etkinliğinde yer alacak."
+   ],
+   "n": [
+    "Kıbrıslı bir yazarın uluslararası alanda kültürel diplomasi ve iletişim alanında doktora ile onurlandırılmasını göstermesi açısından önemlidir.",
+    "Dünya genelinde yürütülen kültür ve sanat çalışmalarının akademik düzeyde karşılık bulduğunu belgelemesi bakımından dikkat çekicidir.",
+    "Yazarın Prag, Kuzey Kıbrıs ve Atina gibi farklı coğrafyalarda sürdürdüğü yoğun uluslararası akademik ve kültürel faaliyetlerin bir halkasını oluşturmaktadır."
+   ],
+   "t": "2026-11-30T13:36:00.000Z",
+   "g": "https://d.yeniduzen.com/news/154827.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "1xodznf"
+   ]
+  },
+  {
    "id": "gn-gmjhym",
    "kat": "Güney",
    "b": "Kronik hastaların iş yerindeki zorlu mücadelesi: Mobbing ve işten çıkarılma korkusu",
@@ -162,6 +284,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-q6zlf4"
+   ]
+  },
+  {
+   "id": "gh-84v01f",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de bir haftalık bilanço: 12 yangında 3 milyon 461 bin TL hasar",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde son bir hafta içerisinde meydana gelen 12 farklı yangın olayı, ciddi maddi kayıplara yol açtı.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti genelinde son yedi gün içerisinde toplam 12 yangın vakası kaydedildi. İtfaiye ekiplerinin müdahale ettiği bu olaylar sonucunda ortaya çıkan toplam maddi hasar miktarı 3 milyon 461 bin TL olarak belirlendi.",
+    "Yangınların çıkış nedenleri ve etkilediği bölgelerle ilgili detaylı incelemeler sürdürülürken, bir hafta gibi kısa bir sürede meydana gelen bu kadar çok sayıda yangın olayı dikkat çekti. Yetkililer, söz konusu yangınların bilançosunun oldukça yüksek olduğunu vurguladı.",
+    "Meydana gelen yangınların toplam maliyeti olan 3 milyon 461 bin TL, ülke ekonomisi ve mülk sahipleri üzerinde önemli bir yük oluşturdu. İtfaiye birimleri, yangınların kontrol altına alınması ve söndürülmesi sürecinde yoğun bir çalışma yürüttü.",
+    "Yaşanan bu yangın olayları, ülkede yangın güvenliği ve önleyici tedbirlerin önemini bir kez daha gündeme getirdi. İlgili birimler, vatandaşları yangın risklerine karşı daha dikkatli olmaları konusunda uyardı."
+   ],
+   "n": [
+    "Bir hafta içerisinde meydana gelen 12 yangın, bölgedeki yangın güvenliği risklerinin arttığını göstermektedir.",
+    "3 milyon 461 bin TL'lik maddi hasar, hem bireysel mülk sahipleri hem de ülke ekonomisi açısından ciddi bir kayıptır.",
+    "Yangınların sıklığı, alınması gereken önleyici tedbirlerin ve halkın bilinçlendirilmesinin hayati önem taşıdığını ortaya koymaktadır."
+   ],
+   "t": "2026-11-30T13:31:54.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/11/d0e682db-5e5f-4452-9cd6-db1de3e57c99.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "84v01f"
    ]
   },
   {
@@ -213,6 +358,98 @@
    ]
   },
   {
+   "id": "gh-bf7jpx",
+   "kat": "Kıbrıs",
+   "b": "Üstel: Kendi egemenlik alanımızda kimseden izin almayız",
+   "s": "Üstel, Gazimağusa Vizyon 2033 Projesi'ni eleştiren Rum basınını ve Rum liderliğini sert bir dille eleştirerek, Kuzey Kıbrıs Türk Cumhuriyeti'nin egemenlik haklarını vurguladı.",
+   "p": [
+    "Üstel yaptığı açıklamada, ortaya koydukları vizyonun halkın geleceğini güvence altına almak olduğunu belirtti. Rum basınında yer alan değerlendirmelere değinen Üstel, Güney Kıbrıs Rum Yönetimi Başkanı Nikos Hristodulidis’e yakın olduğunu belirttiği Fileleftheros gazetesinin başyazısında kullanılan ifadelerin, Rum tarafının projeden duyduğu rahatsızlığın göstergesi olduğunu savundu.",
+    "Gazetenin, Gazimağusa Vizyon 2033 Projesi’ni Rum mülklerine yönelik bir gasp planı olarak nitelendirmesine tepki gösteren Üstel, söz konusu yaklaşımın gerçekleri tersyüz ettiğini ifade etti. Üstel, “Bizim ortaya koyduğumuz vizyon, Kıbrıs Türk halkının geleceğini güvence altına almaktır. Maraş ve Gazimağusa’da atılacak her adım, kalkınma ve gelişme içindir. Kuzey Kıbrıs Türk Cumhuriyeti’nin her karış toprağı Türk toprağıdır. Kendi egemenlik alanımızda karar yetkisi yalnızca bize aittir” dedi.",
+    "Kıbrıs Rum liderliğine de çağrıda bulunan Üstel, Kıbrıs Türk halkının gelişmesini ve kalkınmasını engellemeye çalışmak yerine nefret söylemlerine son verilmesi gerektiğini belirtti. Rum komandoların Türklere yönelik attığı sloganların kabul edilemez olduğunu kaydeden Üstel, söz konusu görüntüleri şiddetle kınadığını ifade etti.",
+    "Güney Kıbrıs Rum Yönetimi Çalışma ve Sosyal Sigortalar Bakanı Marinos Mousiouttas’ın EOKA etkinliğinde yaptığı konuşmaya da tepki gösteren Üstel, Mousiouttas’ın Girne, Mağusa ve Güzelyurt’a ilişkin açıklamalarının tarihi gerçeklerden uzak olduğunu savundu. Mousiouttas’ın Girne’de dalgalanan Türk bayraklarını “yabancı bayraklar” olarak nitelendirmesini eleştiren Üstel, açıklamasını tamamladı.",
+    "Üstel açıklamasını şu sözlerle bitirdi: “Girne’de, Mağusa’da ve Güzelyurt’ta Türk bayrağı dalgalanmaya devam edecek. Ezan sesi kesilmeyecektir. Bu topraklarda Türk varlığı, bayrağı ve sesi sonsuza dek kalıcıdır. Bu böyle bilinsin.”"
+   ],
+   "n": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nin egemenlik hakları ve yetki sınırları konusundaki resmî duruşu ortaya koymaktadır.",
+    "Rum kesiminin projelere ve Türk varlığına yönelik yaklaşımlarına karşı verilen siyasi yanıtları içermektedir."
+   ],
+   "t": "2026-11-30T13:30:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2025/12/ustel-sekil2.jpg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "bf7jpx"
+   ]
+  },
+  {
+   "id": "gh-m2zsb1",
+   "kat": "Kıbrıs",
+   "b": "Üstel'den beş yıllık istihdam planı: Kamuda 4 bin 700, özel sektörde 50 binin üzerinde yeni iş",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti Başbakanı Üstel, önümüzdeki beş yıllık dönem için yeni istihdam hedeflerini ve ekonomik büyüme vizyonunu açıkladı.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nin son beş yıllık mali ve ekonomik verilerini değerlendiren Üstel, bu süreçte gayrisafi millî hasılayı yaklaşık beş katına çıkardıklarını belirtti. Geçtiğimiz beş yılda 44 bin kişinin istihdam edildiğini ve 10 bine yakın yeni şirketin kurulduğunu ifade eden Üstel, asgari ücretin 1.504 dolara, 10/1 baremindeki memur maaşının ise 650 dolardan 2.802 dolara yükseldiğini vurguladı.",
+    "Yeni dönemde Gazimağusa Turizm Alanı ve Kıbrıs Tech Siber Ada gibi vizyon projelerin hayata geçirileceğini duyuran Üstel; yeni hastaneler, eğitim ve altyapı tesisleri ile tarım ve hayvancılık yatırımlarının planlandığını açıkladı. Ayrıca Kıbrıs Türk Hava Yolları projesinin hayata geçirileceğini, yeni sanayi bölgeleri, liman, marina, spor ve kültür alanlarında büyük projelerin başlatılacağını belirtti.",
+    "Yapılacak yatırımlar ve yapısal düzenlemelerle önümüzdeki beş yıl içerisinde kamuda yaklaşık 4 bin 700 kişiye, özel sektörde ise 50 binin üzerinde kişiye yeni iş imkânı sağlanacağını kaydeden Üstel, ekonominin büyüklüğünü bugünkü düzeyinin en az beş katına çıkararak 2 trilyon liraya ulaştırmayı hedeflediklerini ifade etti.",
+    "Muhalefet partisi CTP'yi eleştiren Üstel, CTP'nin ekonomik yol haritası ve istihdam programı konusunda tutarlı bir açıklama yapmadığını savundu. CTP iktidarının ekonomik kaos yaratabileceğini öne süren Üstel, çalışanların ve iş dünyasının geçmiş tecrübeler nedeniyle endişe duyduğunu iddia etti.",
+    "Halkın istikrarın devamını hedeflediğini belirten Üstel, Ulusal Birlik Partisi olarak ülkeye hizmet etmeye devam edeceklerini dile getirdi. Önümüzdeki beş yılın kalkınma, iş, aş ve istihdam dönemi olacağını vurgulayan Üstel, halkın projelerine ve planlarına güven duyduğuna inandığını sözlerine ekledi."
+   ],
+   "n": [
+    "Önümüzdeki beş yıl için kamu ve özel sektördeki toplam istihdam hedeflerini ortaya koymaktadır.",
+    "Hükümetin öncelik vereceği büyük ölçekli altyapı ve teknoloji projeleri hakkında bilgi vermektedir.",
+    "Ülkenin ekonomik büyüme hedefleri ve gelecek vizyonu hakkında resmi bir projeksiyon sunmaktadır."
+   ],
+   "t": "2026-11-30T13:28:53.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/11/abc4c45c-7d83-486d-9545-865124686fc7.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "m2zsb1"
+   ]
+  },
+  {
+   "id": "gh-onz85m",
+   "kat": "Kıbrıs",
+   "b": "Bağımsızlık Yolu'ndan Alevi Kültür Merkezi'ne ziyaret",
+   "s": "Bağımsızlık Yolu Genel Sekreteri Cansu N. Nazlı ve beraberindeki heyet, Alevi Kültür Merkezi'ni ziyaret ederek seçim politikalarını paylaştı.",
+   "p": [
+    "Bağımsızlık Yolu Genel Sekreteri ve Lefkoşa Milletvekili adayı Cansu N. Nazlı, beraberindeki heyetle birlikte Alevi Kültür Merkezi Başkanı İbrahim Sezikli ve dernek üyelerini ziyaret etti. Gerçekleştirilen ziyarette taraflar karşılıklı görüş alışverişinde bulundu.",
+    "Görüşme sırasında Bağımsızlık Yolu heyeti, partinin yürüttüğü güncel çalışmalar ve seçim sürecine dair izledikleri politikalar hakkında detaylı bilgiler verdi. Heyet, “İdare Etme, İrade Koy!” sloganıyla hazırlanan seçim broşürünü de dernek başkanı İbrahim Sezikli ve dernek üyelerine takdim etti.",
+    "Bağımsızlık Yolu, laiklik, inanç ve vicdan özgürlüğü, ayrımcılıkla mücadele ve toplumsal eşitlik gibi konuları temel politikaları arasında konumlandırıyor. Alevi Kültür Merkezi ile yapılan görüşmede bu ilkeler çerçevesinde zorunlu din dersleri, ücretsiz kamusal eğitim ve sağlık hakkı gibi başlıklar ele alındı.",
+    "Toplantıda ayrıca emekçilerin karşı karşıya kaldığı ekonomik ve sosyal sorunlar, kadınların özgürleşmesi ve Kıbrıs sorununda federal çözüm konularındaki görüşler paylaşıldı. Parti, toplumun farklı kesimlerini temsil eden sivil toplum kuruluşlarıyla temaslarını sürdürüyor.",
+    "Seçim çalışmaları kapsamında özel sektörde sendikalaşma, kamuculuk, kadınların özgürleşmesi, ekolojik mücadele, servet vergisi ve Kıbrıs sorununda federal çözüm gibi başlıkları kamuoyuyla paylaşan Bağımsızlık Yolu, sendikalar, meslek odaları, dernekler ve demokratik kitle örgütlerine yönelik ziyaretlerine devam ediyor."
+   ],
+   "n": [
+    "Siyasi partilerin seçim öncesi sivil toplum kuruluşlarıyla kurduğu diyalog, toplumun farklı kesimlerinin taleplerinin siyasete yansıması açısından önem taşıyor.",
+    "Laiklik, eğitimde fırsat eşitliği ve sendikalaşma gibi temel haklar üzerine yürütülen tartışmalar, seçmenlerin tercihlerini belirlemede kritik bir rol oynuyor."
+   ],
+   "t": "2026-11-30T13:28:31.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.HGEikIopLIp446uWQNFGPA&pid=News",
+   "gk": "Fotoğraf: Haber Kıbrıs",
+   "u": [
+    "onz85m"
+   ]
+  },
+  {
+   "id": "gn-dr566h",
+   "kat": "Güney",
+   "b": "Limasol'da trafik kazası: Bir yaya araç çarpması sonucu yaralandı",
+   "s": "Limasol'un Molo bölgesinde meydana gelen trafik kazasında bir yaya, kendisine çarpan araç nedeniyle hastaneye kaldırıldı.",
+   "p": [
+    "Limasol bölgesinde bugün, 30 Kasım 2026 Pazartesi günü öğle saatlerinde bir trafik kazası meydana geldi. Molo bölgesinde gerçekleşen olayda, bir araç yaya halindeki bir kadına çarptı.",
+    "Kazanın ardından olay yerine derhal sağlık ekipleri ve ambulans sevk edildi. Çarpmanın etkisiyle yaralanan kadın, sağlık görevlilerinin ilk müdahalesinin ardından Limasol Genel Hastanesi'ne nakledildi.",
+    "Polis ekipleri, kazanın meydana geldiği bölgeye ulaşarak incelemelerde bulundu. Olayın nasıl gerçekleştiğine dair detaylı soruşturma başlatıldı.",
+    "Yetkililer, kazanın oluşumuna neden olan koşulların belirlenmesi amacıyla yürütülen incelemelerin devam ettiğini bildirdi."
+   ],
+   "n": [
+    "Bölgedeki trafik güvenliği ve yaya geçişleri konusundaki risklere dikkat çekmektedir.",
+    "Sürücülerin ve yayaların yoğun bölgelerde daha dikkatli olması gerektiğini hatırlatmaktadır."
+   ],
+   "t": "2026-11-30T13:25:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/568115/asthenoforo.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-dr566h"
+   ]
+  },
+  {
    "id": "gn-6teccu",
    "kat": "Güney",
    "b": "Limasol'da araç bir yayaya çarptı: Yaralı kadın hastaneye kaldırıldı",
@@ -257,6 +494,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-o2xg0s"
+   ]
+  },
+  {
+   "id": "gn-594h1w",
+   "kat": "Güney",
+   "b": "Adli Tıp Kurumu için bakanlıklar arası toplantı",
+   "s": "Rum Adalet Bakanı Kostas Fitiris, artan ihtiyaçlar ve yaşanan olaylar nedeniyle Adli Tıp Kurumu'nun işleyişinin yeniden değerlendirileceğini açıkladı.",
+   "p": [
+    "Rum Adalet Bakanı Kostas Fitiris, Pazartesi günü yaptığı açıklamada, Adli Tıp Kurumu'nun çalışma yönteminin yeniden gözden geçirilmesi gerektiğini vurguladı. Artan ihtiyaçlar ve son dönemde kaydedilen vakalar ışığında bu adımın zorunlu olduğunu belirten Fitiris, kurumun işleyişinde değişikliğe gidilebileceğinin sinyalini verdi.",
+    "Fitiris, Sağlık Bakanı ile birlikte bakanlıklar arası bir toplantı gerçekleştireceklerini ifade etti. Bu toplantıda, Adalet Bakanlığı'nın ortaya çıkan sorunların çözümüne nasıl katkı sağlayabileceği ve Adli Tıp Kurumu ile polis teşkilatı arasındaki ilişkilerin yeniden düzenlenmesi ihtimali ele alınacak.",
+    "Limasol'dan 17 yaşındaki bir gencin hayatını kaybetmesinin ardından Adli Tıp Kurumu'ndaki sorunların gündeme gelmesi üzerine bir gazetecinin sorusunu yanıtlayan Fitiris, toplumun değişen ihtiyaçlarına dikkat çekti. Tüm alanlarda artan vaka sayılarının, mevcut verilerin ve işleyiş biçiminin yeniden değerlendirilmesini zorunlu kıldığını belirtti.",
+    "Bakan Fitiris, temel hedeflerinin güçleri birleştirmek ve mevcut koşullar altında en iyi çözümü bulmak olduğunu dile getirdi. Adalet Bakanlığı'nın Adli Tıp Kurumu'na nasıl destek verebileceği ve kurumun polis ile olan ilişkilerinin nasıl iyileştirileceği konularının Sağlık Bakanı ile detaylıca görüşüleceğini kaydetti.",
+    "Herhangi bir değişikliğin gerekli görülmesi durumunda, bu sürecin Sağlık Bakanlığı ile tam bir iş birliği içerisinde yürütüleceğini sözlerine ekledi. Fitiris, bu açıklamaları Kofinou'da düzenlenen İtfaiye Teşkilatı'na ait 'Promitheas 2026' tatbikatı sırasında yaptı."
+   ],
+   "n": [
+    "Adli Tıp Kurumu'nun işleyişindeki olası değişiklikler, yargı süreçlerinin hızlanmasını ve adli vakaların daha etkin çözülmesini doğrudan etkileyebilir.",
+    "Polis ve Adli Tıp arasındaki ilişkilerin yeniden düzenlenmesi, soruşturmaların daha şeffaf ve koordineli yürütülmesine katkı sağlayabilir."
+   ],
+   "t": "2026-11-30T13:14:26.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/atrodikastiki.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-594h1w"
    ]
   },
   {
@@ -4940,264 +5200,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1f8nuia"
-   ]
-  },
-  {
-   "id": "gh-1wjih6q",
-   "kat": "Kıbrıs",
-   "b": "Gönyeli–Alayköy için yeni sosyal yaşam alanı: Tepe Park Projesi",
-   "s": "Gönyeli–Alayköy Belediye Başkanı Hüseyin Amcaoğlu, spor ve sosyal aktiviteleri bir araya getirecek Tepe Park Projesi'ni kamuoyuyla paylaştı.",
-   "p": [
-    "Gönyeli–Alayköy Belediye Başkanı ve UBP Belediye Başkan Adayı Hüseyin Amcaoğlu, önümüzdeki dönemde hayata geçirmeyi hedeflediği Tepe Park Projesi'nin detaylarını açıkladı. Yeni yaşam alanı, bölge halkının sosyal ihtiyaçlarına yanıt verecek şekilde tasarlandı.",
-    "Proje kapsamında spor tutkunları için geniş imkanlar sunuluyor. Alanda kapalı futbol, basketbol, tenis ve padel sahalarının yanı sıra bocce sahası, yürüyüş ve koşu parkurları yer alacak.",
-    "Doğa ile iç içe bir tasarım benimseyen projede, mevcut ağaçların korunmasına özen gösterilecek. Park içerisinde çocuk oyun alanları, piknik ve dinlenme noktaları gibi ailelerin vakit geçirebileceği bölümler bulunacak.",
-    "Sosyal yaşamı desteklemek amacıyla açık hava sineması, kafe ve restoran gibi işletmeler de projeye dahil edildi. Ayrıca ziyaretçilerin ulaşımını kolaylaştırmak adına otopark düzenlemeleri de yapılacak.",
-    "Hüseyin Amcaoğlu, Tepe Park'ı sporun, doğanın ve sosyal yaşamın buluştuğu yeni bir merkez olarak kente kazandırmayı hedeflediklerini ifade etti."
-   ],
-   "n": [
-    "Bölge halkı için modern ve çok amaçlı bir sosyal alan oluşturulması hedefleniyor.",
-    "Spor altyapısının geliştirilmesiyle vatandaşlara daha fazla fiziksel aktivite imkanı sunuluyor.",
-    "Doğayı koruyan bir yaklaşımla kentsel yaşam kalitesinin artırılması amaçlanıyor."
-   ],
-   "t": "2026-11-29T18:17:02.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/11/post-1795976209-1087-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1wjih6q"
-   ]
-  },
-  {
-   "id": "gh-15knb33",
-   "kat": "Kıbrıs",
-   "b": "Mehmet Kale Kişi'den seçim süreci açıklaması: Söz de karar da halkımızındır",
-   "s": "Cumhuriyetçi Türk Partisi Genel Sekreteri Mehmet Kale Kişi, 6 Aralık seçimleri öncesinde yaşanan manipülasyon girişimlerine tepki göstererek halkın iradesine vurgu yaptı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Sekreteri Mehmet Kale Kişi, 6 Aralık tarihinde düzenlenecek genel ve yerel seçimler öncesinde sosyal medya platformları üzerinden önemli bir değerlendirmede bulundu. Seçim sürecinin son haftasına girildiği bu günlerde, partisine ve adaylarına yönelik çeşitli saldırılar ile manipülasyon girişimlerinin arttığına dikkat çekti.",
-    "Kişi, gerçek dışı iddialar üzerinden yürütülen siyasi propagandanın demokratik seçim ortamına ciddi zararlar verdiğini savundu. Özellikle son günlerde parti sözcülerinin yaptığı açıklamaların kasıtlı olarak bağlamından koparıldığını belirten Kişi, bazı yayın organları aracılığıyla kamuoyunda yanlış bir algı oluşturulmaya çalışıldığını ifade etti.",
-    "Halkın birlik ve dayanışmasını bozmayı hedefleyen söylemlere karşı olduklarını vurgulayan CTP Genel Sekreteri, seçimlerin özgür iradenin sandığa tam anlamıyla yansıyacağı bir ortamda gerçekleşmesi gerektiğini belirtti. Şeffaflık, hesap verebilirlik ve temiz siyaset ilkelerine bağlılıklarını yineleyen Kişi, partinin kadrolarına ve ülkenin geleceği için hazırlanan programa tam güven duyduklarını dile getirdi.",
-    "Seçim sürecinin son haftasının demokratik bir olgunluk içerisinde geçirilmesinin tüm siyasi aktörlerin ortak sorumluluğu olduğunu hatırlatan Kişi, halkın sağduyusuna inandıklarını ifade etti. Seçim çalışmalarını aynı sorumluluk ve kararlılıkla sürdüreceklerini belirten Kişi, açıklamasını “6 Aralık'ta söz de karar da halkımızındır. Yeni bir dönemin eşiğinde, geleceğe umutla bakıyoruz” ifadeleriyle noktaladı."
-   ],
-   "n": [
-    "Seçim sürecinde yaşanan manipülasyon iddiaları, siyasi rekabetin etik sınırlarını ve demokratik ortamın korunması gerekliliğini gözler önüne seriyor.",
-    "CTP Genel Sekreteri'nin açıklamaları, seçmenlerin sandığa gitmeden önce siyasi partilerin maruz kaldığı dezenformasyon süreçlerini anlaması açısından önem taşıyor."
-   ],
-   "t": "2026-11-29T18:16:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/10/gorsel-2026-10-11-131134094.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "15knb33"
-   ]
-  },
-  {
-   "id": "gh-xwtfde",
-   "kat": "Kıbrıs",
-   "b": "Gönyeli-Alayköy'de yeni yaşam alanı: Tepe Park projesi",
-   "s": "Gönyeli-Alayköy Belediyesi, spor, doğa ve sosyal yaşamı birleştirecek Tepe Park projesini hayata geçirmeye hazırlanıyor.",
-   "p": [
-    "Gönyeli-Alayköy Belediyesi, bölge halkının kullanımına sunulacak yeni bir yaşam alanı için düğmeye bastı. Spor, doğa ve sosyal yaşamı tek bir çatı altında toplamayı hedefleyen Tepe Park projesi, kentin sosyal dokusuna önemli bir katkı sağlamayı amaçlıyor.",
-    "Proje kapsamında spor tutkunları için geniş imkanlar sunuluyor. Üzeri kapalı futbol, basketbol, tenis ve padel sahalarının yanı sıra bocce sahası, yürüyüş ve koşu parkurlarının inşa edilmesi planlanıyor.",
-    "Çevresel sürdürülebilirlik ilkesiyle hareket edilen projede, mevcut ağaçların ve doğal bitki örtüsünün korunmasına büyük önem veriliyor. Bu doğrultuda iklim dostu yeşil alanlar, çocuk oyun parkları, piknik ve dinlenme alanları tasarlanıyor.",
-    "Sosyal olanakları genişletmeyi hedefleyen Tepe Park bünyesinde açık hava sineması, sosyal etkinlik alanları, kafe ve restoranlar yer alacak. Ayrıca ziyaretçilerin konforu için kapsamlı otopark düzenlemeleri de hayata geçirilecek.",
-    "Belediye Başkanı H.A., yeni dönemde sporun, doğanın ve sosyal yaşamın buluşacağı Tepe Park’ı kente kazandırmayı hedeflediklerini ifade etti. Başkan H.A., projeye dair açıklamasını “İmzamız belli, sözümüz net!” sloganıyla noktaladı."
-   ],
-   "n": [
-    "Bölge halkı için modern ve çok amaçlı bir sosyal yaşam alanı oluşturulması hedefleniyor.",
-    "Doğal dokunun korunarak spor ve eğlence imkanlarının artırılması amaçlanıyor.",
-    "Belediyenin yeni dönem vizyonunu yansıtan önemli bir kentsel dönüşüm projesi olma özelliği taşıyor."
-   ],
-   "t": "2026-11-29T17:51:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/11/sumeyye/7-55.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "xwtfde"
-   ]
-  },
-  {
-   "id": "gh-1xqg2ro",
-   "kat": "Kıbrıs",
-   "b": "Türk ve KKTC SAT timleri İstanbul'da ortak eğitim için bir araya geldi",
-   "s": "Mavi Vatan'daki güvenlik iş birliğini güçlendirmek amacıyla Türk ve Kuzey Kıbrıs Türk Cumhuriyeti SAT timleri İstanbul'da ortak bir çalışma gerçekleştirdi.",
-   "p": [
-    "Mavi Vatan'daki stratejik çıkarların korunması ve güvenlik kapasitesinin artırılması hedefiyle önemli bir adım atıldı. Türkiye ve Kuzey Kıbrıs Türk Cumhuriyeti'ne (KKTC) bağlı Sualtı Taarruz (SAT) timleri, İstanbul'da düzenlenen ortak bir program kapsamında buluştu.",
-    "29 Kasım 2026 tarihinde gerçekleşen bu buluşma, iki ülkenin deniz kuvvetleri arasındaki koordinasyonun geliştirilmesini amaçlıyor. İstanbul'da bir araya gelen seçkin birlikler, operasyonel yeteneklerini ve ortak hareket etme kabiliyetlerini test etme fırsatı buldu.",
-    "Eğitim ve tatbikat faaliyetlerini içeren bu iş birliği, bölgedeki güvenlik dengelerinin korunması açısından kritik bir öneme sahip. SAT timleri, deniz güvenliği ve özel operasyonlar konusunda tecrübe paylaşımında bulunarak ortak stratejiler üzerinde çalıştı.",
-    "Gerçekleştirilen bu ortak faaliyet, Türkiye ve KKTC arasındaki askeri dayanışmanın en somut göstergelerinden biri olarak değerlendiriliyor. İki ülkenin deniz unsurları, Mavi Vatan'daki hak ve menfaatlerin savunulması konusunda kararlılık mesajı verdi."
-   ],
-   "n": [
-    "Doğu Akdeniz'deki güvenlik iş birliğinin operasyonel seviyeye taşınmasını sağlar.",
-    "Türkiye ve KKTC arasındaki askeri koordinasyonun ve ortak savunma kapasitesinin güçlendiğini gösterir.",
-    "Mavi Vatan'daki stratejik çıkarların korunmasına yönelik kararlılığı pekiştirir."
-   ],
-   "t": "2026-11-29T17:44:46.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.fsdIyRPY2dnxQDhzlamxcg&pid=News",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "1xqg2ro"
-   ]
-  },
-  {
-   "id": "gn-dcvob1",
-   "kat": "Güney",
-   "b": "Otizm Derneği'nden sahte e-posta uyarısı: Paylaşmayın",
-   "s": "Güney Kıbrıs Otizmli Bireyler Derneği, kimliği belirsiz kişilerce gönderilen ve asılsız iddialar içeren e-postalara karşı kamuoyunu uyardı.",
-   "p": [
-    "Güney Kıbrıs Otizmli Bireyler Derneği, kimliği belirsiz bir gönderici tarafından dolaşıma sokulan ve içerisinde gerçeği yansıtmayan, yanlış ve karalayıcı ifadeler barındıran e-postalar hakkında resmi bir uyarı yayımladı. 29 Kasım 2026 tarihli yazılı açıklamada, derneğin yönetim kurulu, söz konusu iletilerin bu amaçla özel olarak oluşturulmuş e-posta adresleri üzerinden çok sayıda kişiye ulaştırıldığını belirtti.",
-    "Dernek yönetimi, bu iletilerin yönetim kurulu üyelerini, derneğin kendisini, hizmet alan bireyleri ve ailelerini hedef alan asılsız bilgiler içerdiğini vurguladı. Göndericinin ismini gizli tutması ve herhangi bir unvan belirtmemesi, iletilerin güvenilirliğini ve arkasındaki niyetleri sorgulanır hale getiriyor. Dernek, bu tür içeriklerin büyük çoğunluğunun gerçek dışı olduğunu veya çarpıtıldığını ifade etti.",
-    "Açıklamada, e-postaların yönetim kurulu üyeleri ve dernekten hizmet alan bireylerin özel hayatına dair kişisel verileri, hiçbir yasal dayanak veya rıza olmaksızın içerdiği belirtildi. Bu durumun, bireylerin özel hayatın gizliliği hakkını ihlal ettiği ve özellikle otizmli bireyler gibi hassas grupları hedef alması nedeniyle büyük bir endişe kaynağı olduğu kaydedildi.",
-    "Dernek, söz konusu mesajları alan kişilerden bu içerikleri paylaşmamalarını, yayımlamamalarını ve herhangi bir değerlendirme yapmadan önce mutlaka dernek ile iletişime geçerek bilgileri doğrulamalarını istedi. Alıcıların, kurum içi prosedürlerine uygun olarak bu iletileri silmeleri tavsiye edildi.",
-    "Yönetim kurulu, bu eylemi gerçekleştirenlerin tespit edilmesi ve sorumluların hesap vermesi için gerekli tüm yasal yollara başvurulacağını duyurdu. Dernek, konuyla ilgili şeffaf bilgi sağlamak ve gerçek verileri paylaşmak adına her türlü soruya yanıt vermeye hazır olduğunu belirtti."
-   ],
-   "n": [
-    "Kişisel verilerin korunması ve özel hayatın gizliliği ilkelerinin ihlal edilmesine karşı toplumsal farkındalık yaratılması.",
-    "Dezenformasyon içerikli mesajların yayılmasını engelleyerek, hassas grupların ve sivil toplum kuruluşlarının itibarının korunması."
-   ],
-   "t": "2026-11-29T17:18:37.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/aftismos131946.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-dcvob1"
-   ]
-  },
-  {
-   "id": "gn-11plg7f",
-   "kat": "Güney",
-   "b": "Otizm Derneği'ne yönelik karalayıcı e-postalara karşı yasal süreç başlatılıyor",
-   "s": "Güney Kıbrıs'taki Otizmli Bireyler Derneği, kimliği belirsiz kişilerce gönderilen ve asılsız iddialar içeren toplu e-postalara karşı yasal işlem başlatacağını duyurdu.",
-   "p": [
-    "Güney Kıbrıs'ta faaliyet gösteren Otizmli Bireyler Derneği, kimliği belirsiz bir kişi veya kişiler tarafından gönderilen ve derneğin yönetim kurulu hakkında 'asılsız, yanlış ve karalayıcı' ifadeler içeren toplu e-postalar konusunda bir uyarı yayımladı. 29 Kasım 2026 tarihli açıklamada, söz konusu iletilerin bu amaçla özel olarak oluşturulmuş e-posta adresleri üzerinden çok sayıda kişiye ulaştırıldığı belirtildi.",
-    "Dernek yönetimi, iletilerin yönetim kurulu üyelerini, derneğin kendisini, hizmet alan bireyleri ve ailelerini hedef alan asılsız iddialar içerdiğini vurguladı. Göndericinin kimliğini, unvanını veya hareket motivasyonunu belirtmediği, bu nedenle iletilerin güvenilirliğinin teyit edilemediği ifade edildi. Dernek, iletilerdeki bilgilerin büyük çoğunluğunun gerçek dışı olduğunu veya çarpıtıldığını kaydetti.",
-    "Açıklamada, e-postaların içerisinde yönetim kurulu üyeleri ve dernekten hizmet alan kişilere ait özel bilgilerin ve kişisel verilerin, sahiplerinin rızası olmaksızın paylaşıldığına dikkat çekildi. Dernek, bu durumun kişisel verilerin korunması ve özel hayatın gizliliği hakkını ihlal ettiğini, özellikle otizmli bireyler gibi hassas gruplar söz konusu olduğunda bu durumun daha ciddi bir boyuta ulaştığını belirtti.",
-    "Dernek yönetimi, iletilerin alıcılarına bu mesajları paylaşmamaları, yayınlamamaları ve doğruluğunu teyit etmeden herhangi bir işlem yapmamaları çağrısında bulundu. Mesajların silinmesi tavsiye edilirken, derneğin her türlü veriyi açıklığa kavuşturmak için hazır olduğu ifade edildi.",
-    "Yönetim kurulu, yaşanan bu olayla ilgili olarak tüm yasal haklarını saklı tuttuğunu ve sorumluların tespit edilerek hesap sorulması amacıyla gerekli yasal süreçleri başlatacağını duyurdu."
-   ],
-   "n": [
-    "Kişisel verilerin korunması ve özel hayatın gizliliği ilkesinin ihlal edilmesi, toplumun tüm kesimleri için ciddi bir güvenlik riski oluşturmaktadır.",
-    "Asılsız iddialar ve karalama kampanyaları, hassas gruplara hizmet veren sivil toplum kuruluşlarının güvenilirliğine ve toplumsal desteğine zarar verebilmektedir."
-   ],
-   "t": "2026-11-29T17:10:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/567709/email.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-11plg7f"
-   ]
-  },
-  {
-   "id": "gn-18zwkns",
-   "kat": "Güney",
-   "b": "Nikos Tornaritis'in Avrupa Konseyi'ndeki çalışmaları kitaplaştırıldı",
-   "s": "Nikos Tornaritis'in 2020-2026 yılları arasında Avrupa Konseyi Parlamenter Meclisi'ndeki faaliyetlerini konu alan bir kitap yayımlandı.",
-   "p": [
-    "Nikos Tornaritis'in meslektaşları, kendisinin 2020-2026 yılları arasında Avrupa Konseyi Parlamenter Meclisi'ndeki (AKPM) Kıbrıs heyeti başkanlığı dönemindeki çalışmalarını ve izlediği yolu bir kitapta topladı. Bu sürpriz çalışma, Tornaritis'in siyasi kariyerindeki önemli bir döneme ışık tutuyor.",
-    "Avrupa Konseyi Parlamenter Meclisi Kıbrıs heyeti sekreteri Gavriella Marangu, kitabın Tornaritis'in 'parlamenter diplomasinin ne anlama geldiğini ve küçük, sıkıntılı vatanımız için ne kadar önemli olduğunu' kanıtladığını belirtti. Marangu, Tornaritis'in 'yüksek bir sorumluluk duygusuyla, Kıbrıs'ın önemli avantajlarını öne çıkaran, Avrupa'nın dört bir yanından ve farklı siyasi çevrelerden insanlarla iletişim köprüleri ve dostluk ilişkileri kuran girişimlerde bulunduğunu' ifade etti.",
-    "Tornaritis, AKPM çalışmalarına ilk kez Ocak 2020'de, Kıbrıs heyetinin yeni üyelerinin güven mektuplarının onaylanmasının ardından heyet başkanı olarak katıldı. Görevine başlamasıyla birlikte Avrupa Halk Partisi'nin siyasi grubuna dahil olan Tornaritis, Ekim 2024'ten itibaren bu grubun başkan yardımcılığı görevini üstlendi. Ayrıca Haziran 2025'te Avrupa Konseyi Parlamenter Meclisi Başkan Yardımcısı olarak seçilerek önemli sorumluluklar aldı.",
-    "Tornaritis, Meclis bünyesindeki çeşitli komitelerde üye olarak görev yaptı. Bu komiteler arasında; Avrupa Konseyi üye devletlerinin yükümlülük ve taahhütlerinin izlenmesine ilişkin komite, Karma Komite, Siyasi İşler ve Demokrasi Komitesi, Göç, Mülteciler ve Yerinden Edilmiş Kişiler Komitesi, Eşitlik ve Ayrımcılıkla Mücadele Komitesi ile Kültür, Bilim ve Medya Komitesi yer alıyor.",
-    "Tornaritis'in AKPM'deki Yunan heyeti üyeleriyle ilişkileri güçlendirme konusundaki katkıları da dikkat çekiciydi. Yunan heyetiyle sürekli bir iş birliği ve bilgi alışverişi içinde olan Tornaritis, evrensel Helenizm ile ilgili konuların öne çıkarılmasını ve tanıtılmasını amaçlayan her türlü girişimi tutkuyla destekledi."
-   ],
-   "n": [
-    "Kıbrıs'ın Avrupa Konseyi'ndeki diplomatik faaliyetlerinin ve temsil düzeyinin anlaşılmasına katkı sağlar.",
-    "Parlamenter diplomasinin küçük devletlerin dış politikalarındaki rolünü somut örneklerle ortaya koyar.",
-    "Kıbrıs ve Yunanistan heyetleri arasındaki iş birliği süreçlerinin tarihsel bir kaydını sunar."
-   ],
-   "t": "2026-11-29T16:49:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/567682/nikos_tornaritis_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-18zwkns"
-   ]
-  },
-  {
-   "id": "gh-1uiu11x",
-   "kat": "Kıbrıs",
-   "b": "Atletizmde salon seçme yarışları için geri sayım başladı",
-   "s": "KKTC Atletizm Federasyonu tarafından düzenlenen Salon Seçme Yarışları, 2-3 Aralık tarihlerinde Atatürk Stadı'nda gerçekleştirilecek.",
-   "p": [
-    "Atletizm branşında yeni sezonun heyecanı, hafta içerisinde düzenlenecek olan Salon Seçme Yarışları ile start alıyor. KKTC Atletizm Federasyonu'nun organizasyonunda gerçekleştirilecek olan etkinlik, sporculara yeni sezonda kendilerini gösterme fırsatı sunacak.",
-    "Yarışlar, 2-3 Aralık tarihlerinde Atatürk Stadı'nda yapılacak. Her iki gün de saat 14.00'te başlayacak olan müsabakalar, atletlerin performanslarını sergileyeceği bir platform oluşturacak.",
-    "Organizasyonun temel amacı, sporcuların Türkiye'de düzenlenecek olan salon yarışlarına katılımını sağlamak. Atletler, ocak ve şubat aylarında Türkiye'nin farklı şehirlerinde çeşitli yaş gruplarında organize edilecek yarışlara gidebilmek adına belirlenen barajları geçmeye çalışacaklar.",
-    "Geçtiğimiz sezon düzenlenen seçme yarışlarında barajı aşmayı başaran sporcular, Türkiye'deki salon yarışlarında yer alma hakkı kazanmıştı. O dönemde elde edilen dereceler, atletizm camiasında büyük bir sevinçle karşılanmıştı."
-   ],
-   "n": [
-    "Sporcuların Türkiye'deki ulusal yarışlara katılımı için gerekli baraj derecelerini belirlemesi açısından kritik bir öneme sahip.",
-    "Yeni sezonun ilk resmi müsabakası olması nedeniyle atletlerin form durumlarının görülmesi adına önemli bir sınav niteliği taşıyor."
-   ],
-   "t": "2026-11-29T16:16:12.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/11/ATLETIZM.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "1uiu11x"
-   ]
-  },
-  {
-   "id": "gn-2v5gl",
-   "kat": "Güney",
-   "b": "Lefkoşa'da Noel coşkusu: Başkentte ışıklandırma töreniyle şenlik başladı",
-   "s": "Lefkoşa'nın kalbi Özgürlük Meydanı'nda gerçekleştirilen görkemli Noel ağacı ışıklandırma töreniyle yeni yıl kutlamaları resmen başladı.",
-   "p": [
-    "Lefkoşa'nın merkezi, yılın en büyülü dönemini karşılamak üzere hazırlanan ışıl ışıl Noel dekorasyonuyla bambaşka bir görünüme kavuştu. Başkent, yeni yılın gelişini kutlamak için düzenlenen etkinliklerle şenlikli bir atmosfere büründü.",
-    "Gecenin en önemli anı, Özgürlük Meydanı'nda gerçekleştirilen büyük Noel ağacı ışıklandırma töreni oldu. Lefkoşa Belediyesi tarafından organize edilen etkinliğe katılan çok sayıda çocuk ve yetişkin, meydanda oluşturulan bayram havasının tadını çıkardı.",
-    "Geri sayımın ardından yakılan Noel ışıkları, meydanı aydınlatarak başkentteki kutlamaların resmi başlangıcını simgeledi. Işıklandırma töreni, meydanı devasa ve parlak bir kutlama alanına dönüştürdü.",
-    "Kutlamalar günün erken saatlerinde Lefkoşa sokaklarında başladı. Şehir merkezine taşınan iki ayrı Noel korteji, Noel Baba figürleri, amigo kızlar, bando takımları ve Noel melodileri seslendiren çocukların katılımıyla renkli görüntülere sahne oldu.",
-    "Özgürlük Meydanı'nın alt katmanında ise 45 katılımcının yer aldığı bir Noel pazarı kuruldu. Pazar alanında el yapımı ürünler, hediye seçenekleri, yaratıcı atölye çalışmaları, oyun alanları ve geleneksel bayram lezzetleri ziyaretçilerin beğenisine sunuldu.",
-    "Gecenin müzik bölümünde ise sahneye Petros İakovidis çıktı. İakovidis, 15 kişilik müzik grubuyla birlikte sahne alarak sevilen şarkılarını seslendirdi ve katılımcılara unutulmaz bir konser deneyimi yaşattı."
-   ],
-   "n": [
-    "Lefkoşa'daki sosyal yaşamın ve yerel ekonominin canlanmasına katkı sağlayan büyük ölçekli bir etkinliktir.",
-    "Başkentteki Noel kutlamalarının başlangıcını ve bölgedeki şenlik takvimini duyurması açısından önem taşır."
-   ],
-   "t": "2026-11-29T16:07:44.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/xmass-dentro-leukosia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-2v5gl"
-   ]
-  },
-  {
-   "id": "gh-10t06o1",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de tapu ve kadastro hizmetlerinde dijital dönüşüm başlıyor",
-   "s": "KKTC Başbakanı Ünal Üstel, Türkiye'nin desteğiyle hayata geçirilen TAKBİS, MEGSİS ve Webtapu sistemlerinin devreye alınacağını duyurdu.",
-   "p": [
-    "KKTC Başbakanı Ünal Üstel, tapu ve kadastro hizmetlerinde dijital dönüşüm sürecine ilişkin yazılı bir açıklama yaptı. Türkiye Cumhurbaşkanlığı'nın desteği ve Cumhurbaşkanlığı Yardımcılığı Kıbrıs İşleri Koordinatörlüğü'nün koordinasyonunda yürütülen proje; Türkiye Tapu ve Kadastro Genel Müdürlüğü, KKTC İçişleri Bakanlığı ile Tapu ve Kadastro Dairesi'nin ortak çalışmasıyla tamamlandı. Üstel, bu süreçte tapu kayıtlarının tutulmasından vatandaşların hizmetlere erişimine kadar tüm aşamaların yeniden ele alındığını belirtti.",
-    "KKTC'nin idari yapısına ve mevzuatına uygun olarak geliştirilen Tapu ve Kadastro Bilgi Sistemi (TAKBİS) hizmete alınıyor. Bu sistemle tüm tapu kaza amirliklerinde işlemler aynı standartlarda yürütülecek, mülkiyet kayıtları dijital ortamda güvenli bir şekilde yönetilecek ve kurumsal denetim güçlendirilecek. Mekansal Gayrimenkul Sistemi (MEGSİS) ile taşınmazların tapu kayıtları ve harita üzerindeki konumları tek bir sistemde birleştirilirken, Parsel Sorgu Sistemi sayesinde vatandaşlar taşınmazlarının konumunu dijital ortamda görüntüleyebilecek.",
-    "WebTapu sistemi ile vatandaşların tapu hizmetlerine dijital erişimi kolaylaştırılacak ve yabancıların KKTC'deki taşınmaz edinimine ilişkin kayıt süreçleri de dijital ortama taşınacak. 'Your Key KKTC' portalı üzerinden taşınmaz edinimiyle ilgili mevzuat ve işlemler hakkında altı dilde bilgilendirme sağlanacak. Ayrıca taşınmaz hareketleri ve mülkiyet verileri analiz edilerek, ülkenin ihtiyaçlarına uygun politikalar geliştirilmesi hedefleniyor.",
-    "Yeni sisteme geçiş çalışmaları nedeniyle önümüzdeki salı ve çarşamba günleri tapu kaza amirliklerinde işlem yapılamayacak. Üstel, 'Perşembe sabahı tüm tapu kaza amirliklerimizde yeni sistem üzerinden hizmet vermeye başlıyoruz' açıklamasında bulundu. Teknik ekiplerin 7 gün 24 saat görev yapacağını belirten Başbakan, Türkiye Tapu ve Kadastro Genel Müdürlüğü personelinin 31 Aralık 2026'ya kadar KKTC'deki tüm tapu kaza amirliklerinde görev alarak yerinde destek vereceğini ifade etti.",
-    "Yaklaşık 20 ay süren çalışmalar kapsamında Türkiye ile KKTC arasında teknoloji transferinin yanı sıra bilgi, tecrübe ve kurumsal birikim paylaşımı gerçekleştirildi. Projenin KKTC'nin kendi verilerini yönetme ve teknik altyapısını geliştirme kapasitesini güçlendireceğini vurgulayan Üstel, başta Cumhurbaşkanı Recep Tayyip Erdoğan olmak üzere projeye katkı sağlayan tüm kurum ve personele teşekkür etti. Üstel, 'Türkiye Cumhuriyeti ile Kuzey Kıbrıs Türk Cumhuriyeti arasındaki iş birliğinin kalıcı bir eserini daha halkımızın hizmetine sunuyoruz. 20 ay önce bir hedef vardı. Bugün ortak bir eser var. Ülkemize ve halkımıza hayırlı olsun' ifadelerini kullandı."
-   ],
-   "n": [
-    "Tapu ve kadastro işlemlerinde dijitalleşme sağlanarak bürokratik süreçler hızlandırılacak ve vatandaşın erişimi kolaylaşacak.",
-    "Mülkiyet verilerinin dijital ortamda güvenli bir şekilde yönetilmesi ve analiz edilmesi, ülkenin gayrimenkul politikalarının daha sağlıklı oluşturulmasına katkı sağlayacak.",
-    "Türkiye ile KKTC arasındaki teknoloji transferi ve kurumsal iş birliği, KKTC'nin teknik altyapı kapasitesini kalıcı olarak güçlendirecek."
-   ],
-   "t": "2026-11-29T16:03:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.2mrKpGuvlTzqSf2ixr9S0g&pid=News",
-   "gk": "Fotoğraf: AKŞAM",
-   "u": [
-    "10t06o1"
-   ]
-  },
-  {
-   "id": "gh-a84hmw",
-   "kat": "Kıbrıs",
-   "b": "KKTC tapu ve kadastro hizmetlerinde dijital dönem başlıyor",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde Türkiye'nin desteğiyle yürütülen 20 aylık çalışma sonucunda tapu işlemleri dijital ortama taşınıyor.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Başbakanı Ünal Üstel, tapu ve kadastro hizmetlerinde dijital dönüşümün tamamlandığını duyurdu. Türkiye Cumhurbaşkanlığı'nın desteği ve Cumhurbaşkanı Yardımcılığı Kıbrıs İşleri Koordinatörlüğü'nün koordinasyonunda yürütülen proje; Türkiye Tapu ve Kadastro Genel Müdürlüğü, KKTC İçişleri Bakanlığı ve Tapu ve Kadastro Dairesi'nin 20 aylık ortak çalışmasıyla hayata geçirildi.",
-    "Yeni dönemde KKTC'nin idari yapısına uygun olarak geliştirilen Tapu ve Kadastro Bilgi Sistemi (TAKBİS) devreye alınıyor. Bu sistemle birlikte tüm tapu kaza amirliklerinde işlemler standart hale getirilecek, mülkiyet kayıtları dijital ortamda güvenli bir şekilde yönetilecek ve kurumsal denetim mekanizmaları güçlendirilecek. Ayrıca Mekansal Gayrimenkul Sistemi (MEGSİS) ile taşınmazların tapu kayıtları ve harita üzerindeki konumları tek bir sistemde birleştirilecek.",
-    "Vatandaşlar, Parsel Sorgu Sistemi sayesinde taşınmazlarının konumunu dijital ortamda görüntüleyebilecek. \"WebTapu\" sistemi ile tapu hizmetlerine erişim kolaylaştırılırken, yabancıların taşınmaz edinim süreçleri de dijital ortama taşınıyor. \"Your Key KKTC\" portalı üzerinden ise taşınmaz edinimine dair mevzuat ve işlemler altı farklı dilde kullanıcılara sunulacak; mülkiyet verileri analiz edilerek ülkenin ihtiyaçlarına yönelik politikalar geliştirilecek.",
-    "Dijital sisteme geçiş süreci nedeniyle önümüzdeki salı ve çarşamba günleri tapu kaza amirliklerinde işlem yapılamayacak. Başbakan Üstel, \"Perşembe sabahı tüm tapu kaza amirliklerimizde yeni sistem üzerinden hizmet vermeye başlıyoruz\" açıklamasında bulundu. Geçiş sürecinde teknik ekipler 7 gün 24 saat esasıyla görev yapacak.",
-    "Türkiye Tapu ve Kadastro Genel Müdürlüğü personeli, 31 Aralık 2026 tarihine kadar KKTC'deki tüm tapu kaza amirliklerinde bulunarak yerel çalışanlara yerinde destek sağlayacak. Projenin teknoloji transferi ve kurumsal birikim paylaşımı açısından önemine değinen Üstel, bu girişimin KKTC'nin kendi verilerini yönetme kapasitesini artıracağını belirtti.",
-    "Başbakan Üstel, projeye katkılarından dolayı başta Cumhurbaşkanı Recep Tayyip Erdoğan olmak üzere tüm kurum ve personele teşekkürlerini iletti. Üstel, \"Türkiye Cumhuriyeti ile Kuzey Kıbrıs Türk Cumhuriyeti arasındaki iş birliğinin kalıcı bir eserini daha halkımızın hizmetine sunuyoruz. 20 ay önce bir hedef vardı. Bugün ortak bir eser var. Ülkemize ve halkımıza hayırlı olsun\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Tapu işlemlerinin dijitalleşmesiyle bürokratik süreçler hızlanacak ve vatandaşların hizmete erişimi kolaylaşacak.",
-    "Mülkiyet verilerinin dijital ortamda güvenli şekilde tutulması, kurumsal denetimi artırarak şeffaflığı sağlayacak.",
-    "Parsel Sorgu Sistemi ve \"Your Key KKTC\" portalı gibi araçlar, taşınmaz hareketlerinin daha sağlıklı analiz edilmesine olanak tanıyacak."
-   ],
-   "t": "2026-11-29T16:01:32.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.XiDyQCVZBfCfC7jIqQArag&pid=News",
-   "gk": "Fotoğraf: Sabah",
-   "u": [
-    "a84hmw"
    ]
   }
  ]
