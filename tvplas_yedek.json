@@ -1,7 +1,30 @@
 {
- "guncel": "2026-11-30T06:22:22.956Z",
+ "guncel": "2026-11-30T06:35:05.891Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1k5mshx",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 2,5 yaşındaki çocuğun idrarında uyuşturucu madde tespit edildi",
+   "s": "Gazimağusa'da 2,5 yaşındaki bir erkek çocuk, halsizlik ve uyku hali şikayetiyle hastaneye kaldırıldı; yapılan testlerde çocuğun idrarında kenevir türevlerine rastlandı.",
+   "p": [
+    "Olay, 29 Kasım 2026 Pazar günü sabaha karşı polise ulaşan bir ihbarla ortaya çıktı. Bir önceki akşam, 2,5 yaşındaki erkek çocuk, aşırı halsizlik ve uyku hali şikayetleriyle ebeveynleri tarafından ambulansla Gazimağusa Genel Hastanesi'ne götürüldü.",
+    "Hastanede gerçekleştirilen tıbbi tetkikler sonucunda, küçük çocuğun idrarında kenevir türevleri tespit edildi. Sağlık durumunun takibi amacıyla Lefkoşa'daki Makarios Hastanesi'ne sevk edilen çocuğun durumunun stabil olduğu bildirildi.",
+    "Soruşturma kapsamında Gazimağusa Polis Müdürlüğü'ne bağlı ekipler, anne ve baba hakkında tutuklama emri çıkardı. 32 yaşındaki anne polis tarafından gözaltına alınırken, babanın ise halen arandığı açıklandı.",
+    "Polis ekipleri, ailenin ikamet ettiği evde detaylı bir arama gerçekleştirdi ancak herhangi bir suç unsuruna rastlanmadı. Gözaltına alınan 32 yaşındaki annenin, soruşturma işlemleri çerçevesinde tutukluluk talebiyle bugün mahkemeye çıkarılması bekleniyor.",
+    "Olayın ardından 2,5 yaşındaki çocuk, Sosyal Refah Hizmetleri'nin koruması altına alındı. Gazimağusa Polis Müdürlüğü, çocuğun vücuduna bu maddelerin nasıl girdiğini ve olayın gerçekleştiği koşulları aydınlatmak için soruşturmayı sürdürüyor."
+   ],
+   "n": [
+    "Küçük yaştaki çocukların uyuşturucu maddelere maruz kalmasıyla ilgili ciddi bir ihmal vakasını ortaya koymaktadır.",
+    "Ebeveynlerin çocuklarının güvenliği konusundaki sorumlulukları ve yasal süreçlerin işleyişi açısından dikkat çekici bir örnektir."
+   ],
+   "t": "2026-11-30T06:33:56.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/02/AdobeStock_paidia-nosokomeio-astheneia-scaled.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1k5mshx"
+   ]
+  },
   {
    "id": "gh-z2sf1w",
    "kat": "Kıbrıs",
@@ -23,6 +46,29 @@
    "gk": "Fotoğraf: Yenidüzen",
    "u": [
     "z2sf1w"
+   ]
+  },
+  {
+   "id": "gn-pea30f",
+   "kat": "Güney",
+   "b": "Kokkinohorya bölgesinde patates tarlaları dolu yağışından zarar gördü",
+   "s": "Güney Kıbrıs'ın Kokkinohorya bölgesinde etkili olan dolu ve şiddetli yağışlar, Ocak ayı ortasında hasat edilmesi planlanan patates tarlalarında büyük hasara yol açtı.",
+   "p": [
+    "Güney Kıbrıs'ın Kokkinohorya bölgesinde Pazar günü meydana gelen dolu ve şiddetli yağışlar, tarımsal üretime ciddi zarar verdi. Tarım Örgütleri Birliği (PEK) Genel Sekreteri Hristos Papapetru, bölgedeki bazı patates tarlalarında tam hasar meydana geldiğini açıkladı.",
+    "Hasar gören tarlaların Ocak ayı ortasında hasat edilmesinin planlandığı belirtildi. Hali hazırda hasat aşamasında olan patates tarlalarında ise ciddi bir sorun beklenmediği ifade edildi.",
+    "Hristos Papapetru, dolu yağışının ardından hasarın gerçek boyutunun belirlenmesi için birkaç gün beklenmesi gerektiğini vurguladı. Uzman görüşlerine atıfta bulunan Papapetru, dolu etkisinin güneşli günlerin ardından daha net ortaya çıktığını ve bugünkü tespitlerin yanıltıcı olabileceğini belirtti.",
+    "Patates ve diğer açık alan sebze üretiminde koruma önlemlerinin oldukça zor olduğunu ifade eden Papapetru, don olaylarında üreticilerin sulama yaparak ürünlerini kurtarmaya çalıştığını hatırlattı. Açık alan tarımının, dolu gibi hava olaylarına karşı savunmasız kaldığına dikkat çekildi.",
+    "Dağlık bölgelerdeki ağaçlık alanlarda ise durumun farklı olduğunu belirten Papapetru, hükümet destekli projelerle dolu ve yağmur önleyici ağların yanı sıra agrivoltaik sistemlerin kurulumunda ilerleme kaydedildiğini söyledi. Bu sistemlerin hem üretimi hem de çiftçinin gelirini korumada önemli bir rol oynadığı ifade edildi."
+   ],
+   "n": [
+    "Bölgedeki patates üretiminin zarar görmesi, yerel gıda arzı ve fiyatlar üzerinde etkili olabilir.",
+    "İklim değişikliğiyle artan aşırı hava olaylarının, tarımsal sigorta ve koruma sistemlerinin önemini artırdığını göstermektedir."
+   ],
+   "t": "2026-11-30T06:22:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/567856/patates.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-pea30f"
    ]
   },
   {
@@ -93,30 +139,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-12ap97"
-   ]
-  },
-  {
-   "id": "gh-q4vx3e",
-   "kat": "Kıbrıs",
-   "b": "YSK'dan seçim öncesi önemli hatırlatma: Sönük mühürler geçerli sayılacak",
-   "s": "Yüksek Seçim Kurulu, 6 Aralık'ta düzenlenecek seçimler öncesinde oy pusulalarındaki mühürlerin geçerlilik kriterlerini açıkladı.",
-   "p": [
-    "Yüksek Seçim Kurulu (YSK), 6 Aralık tarihinde gerçekleştirilecek Milletvekilliği ve Yerel Kuruluş Organları Genel Seçimleri için oy kullanma sürecine dair kritik hatırlatmalarda bulundu. Kurul tarafından yayımlanan 26 numaralı duyuruda, seçmenlerin oylarının geçersiz sayılmaması adına dikkat etmesi gereken hususlar detaylandırıldı.",
-    "5/1976 sayılı Seçim ve Halkoylaması Yasası’nın 100’üncü maddesinin 1’inci ve 2’inci fıkraları çerçevesinde, Belediye Başkanlığı ve Muhtarlık seçimlerinde oy kullanacak seçmenlerin, pusulada tercih ettikleri adaya ait bölüme kendilerine verilen “EVET” mührünü basmaları gerektiği belirtildi. Seçmenlerin bu işlemi yaparken yasal düzenlemelere uygun hareket etmeleri önem taşıyor.",
-    "Milletvekilliği ve Belediye Meclis Üyeliği seçimlerinde ise 5/1976 sayılı Seçim ve Halkoylaması Yasası’nın 101’inci maddesinin 1’inci fıkrasının (A) ve (B) bendleri esas alınıyor. Bu seçimlerde seçmenler, birleşik oy pusulası üzerinde tercih ettikleri siyasal partinin adı ve ambleminin altında bulunan kare içine “EVET” mührünü basarak oylarını kullanacaklar.",
-    "YSK, mührün basımına dair teknik detaylara da açıklık getirdi. Mührün hangi partiye verildiğinin belirgin olması ve başka bir siyasal partinin alanına veya aday listelerine taşmaması şartıyla, karenin kenar çizgilerini aşması ya da parti ambleminin üzerine basılması durumunda oyun geçerli kabul edileceği ifade edildi.",
-    "Kurul, 68/2006 sayılı kararı uyarınca, “EVET” mührünün sönük görünmesi veya oy pusulasının katlanması nedeniyle kağıt üzerinde yansıma yapması gibi durumlarda da seçmenin iradesinin net olduğu sürece oyun geçerli sayılacağını vurguladı."
-   ],
-   "n": [
-    "Seçmenlerin oy pusulalarını kullanırken dikkat etmesi gereken teknik detayları öğrenerek oylarının geçersiz sayılmasını engeller.",
-    "Mühür basımıyla ilgili olası tereddütleri gidererek seçim günü yaşanabilecek karışıklıkların önüne geçer.",
-    "Yasal düzenlemeler ışığında oyun geçerlilik kriterlerini netleştirerek demokratik iradenin doğru yansımasını sağlar."
-   ],
-   "t": "2026-11-30T06:01:52.000Z",
-   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/11/ozgur_gazete_kibris_ysk_6_aralik_genel_secimler_duyuru_2.png",
-   "gk": "Fotoğraf: Özgür Gazete",
-   "u": [
-    "q4vx3e"
    ]
   },
   {
