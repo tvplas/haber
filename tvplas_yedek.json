@@ -1,7 +1,51 @@
 {
- "guncel": "2026-11-30T19:51:44.121Z",
+ "guncel": "2026-11-30T20:07:51.264Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1v1skfl",
+   "kat": "Güney",
+   "b": "Argos fırtınası Güney Kıbrıs'ta etkili oluyor: Limasol, Larnaka ve Baf'ta elektrik kesintileri",
+   "s": "Argos adı verilen şiddetli hava koşulları Güney Kıbrıs genelinde etkisini sürdürürken, Limasol, Larnaka ve Baf bölgelerinde elektrik kesintileri yaşanıyor.",
+   "p": [
+    "Güney Kıbrıs'ta etkisini gösteren Argos fırtınası, yaşamı olumsuz yönde etkilemeye devam ediyor. Şiddetli yağışlar, fırtına ve kuvvetli rüzgarların neden olduğu olumsuz hava koşulları nedeniyle ülkenin çeşitli bölgelerinde elektrik enerjisi kesintileri meydana geldi.",
+    "Özellikle Limasol, Larnaka ve Baf bölgelerinde elektrik dağıtımında ciddi aksaklıklar yaşandığı bildirildi. Argos fırtınasının yarattığı şiddetli hava olayları, elektrik şebekelerinde arızalara yol açarak birçok yerleşim yerinin karanlıkta kalmasına neden oldu.",
+    "Yetkililer, fırtınanın ada genelindeki etkisinin sürdüğünü ve şiddetli yağışlar ile fırtınanın elektrik hatlarına zarar verdiğini belirtti. Ekiplerin kesintilerin yaşandığı bölgelerde çalışmalarını sürdürdüğü ifade edildi.",
+    "Argos fırtınasının beraberinde getirdiği olumsuz hava şartları, ada genelinde ulaşım ve altyapı üzerinde de baskı oluşturuyor. Vatandaşların şiddetli rüzgar ve yağışlara karşı tedbirli olmaları konusunda uyarılar yapılıyor."
+   ],
+   "n": [
+    "Argos fırtınasının yarattığı elektrik kesintileri, bölgedeki günlük yaşamı ve altyapı hizmetlerini doğrudan etkiliyor.",
+    "Şiddetli hava koşullarının devam etmesi, elektrik arızalarının giderilmesinde zorluklar yaşanabileceğine işaret ediyor."
+   ],
+   "t": "2026-11-30T19:55:12.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/10/black-out-diakopi-revma-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1v1skfl"
+   ]
+  },
+  {
+   "id": "gn-o465gj",
+   "kat": "Güney",
+   "b": "Trodos Dağı'na sezonun ilk karı düştü",
+   "s": "Güney Kıbrıs'ı etkisi altına alan olumsuz hava koşulları, Trodos Dağı'nın zirvesinde mevsimin ilk kar yağışını beraberinde getirdi.",
+   "p": [
+    "Aralık ayına girilmesiyle birlikte Güney Kıbrıs genelinde etkili olan kötü hava koşulları, Trodos Dağı'nın zirvesinde kendini gösterdi. Pazartesi akşam saatlerinde başlayan yağışlar, dağın en yüksek noktalarının kısa süreliğine beyaza bürünmesine yol açtı.",
+    "Kitasweather tarafından paylaşılan bilgilere göre, Trodos'taki kayak merkezinden kaydedilen görüntülerde kar yağışının devam ettiği gözlemlendi. Zirve bölgesi, mevsimin ilk karıyla birlikte geçici bir süreliğine beyaz bir örtüyle kaplandı.",
+    "Atmosferik koşulların kar yağışı için tam olarak elverişli olmamasına rağmen, hava olaylarının şiddeti ve geniş bir alana yayılması sıcaklıklarda ani bir düşüşe neden oldu. Bu durum, bölgede kar yağışının gerçekleşmesini ve kısa süreli bir kar tabakasının oluşmasını sağladı.",
+    "Trodos'taki bu ilk kar yağışı, adanın genelinde etkili olan şiddetli sağanak ve fırtınalı hava şartları sırasında meydana geldi. Meteoroloji Dairesi tarafından yayınlanan turuncu alarmın, Salı günü sabah saat 03:00'e kadar geçerliliğini koruduğu bildirildi."
+   ],
+   "n": [
+    "Bölgedeki hava durumu değişiklikleri ve ulaşım güvenliği hakkında bilgi sağlar.",
+    "Kış mevsiminin başlangıcıyla birlikte dağlık bölgelerdeki iklimsel hareketliliği özetler."
+   ],
+   "t": "2026-11-30T19:50:56.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/05/troodos-xionia-autokinita-kinisi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-o465gj"
+   ]
+  },
   {
    "id": "gn-42ot26",
    "kat": "Güney",
@@ -5146,55 +5190,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-k6qag9"
-   ]
-  },
-  {
-   "id": "gn-v2e5af",
-   "kat": "Güney",
-   "b": "Kronik böbrek hastalığı ve kardiyovasküler risk: 2026 Avrupa kılavuzları",
-   "s": "Avrupa Kardiyoloji Derneği (ESC), kardiyovasküler hastalıkları olan hastalarda kronik böbrek hastalığının erken teşhisine odaklanan yeni kılavuzlarını yayımladı.",
-   "p": [
-    "Avrupa Kardiyoloji Derneği (ESC), kardiyovasküler hastalıklar ile kronik böbrek hastalığının (KBH) bir arada görülmesi durumuna özel olarak odaklanan ilk kılavuzlarını yayımladı. Bu yeni rehber, her iki hastalık grubunun eş zamanlı yönetimi konusunda sağlık profesyonellerine kapsamlı bir yol haritası sunuyor.",
-    "Kılavuza göre, kardiyovasküler hastalığı olan tüm hastaların kronik böbrek hastalığı açısından taranması öneriliyor. Bu tarama süreci, tahmini glomerüler filtrasyon hızının (eGFR) hesaplanmasını ve albüminüri değerlendirmesini içeriyor (I/C önerisi). Böbrek fonksiyonunun belirlenmesi ve hastalığın evrelendirilmesi için kreatinin bazlı eGFR hesaplaması ile sabah idrar örneğinde idrar albümin-kreatinin oranının (uACR) ölçülmesi tavsiye ediliyor (I/A önerisi).",
-    "Hastalığın kronik olduğunun doğrulanması için ölçümlerin en az üç aylık bir süre zarfında tekrarlanması gerekiyor. Eğer göstergelerde beklenmedik bir kötüleşme gözlemlenirse, akut böbrek hasarı ihtimalini araştırmak amacıyla yeniden değerlendirmenin daha erken yapılması gerektiği vurgulanıyor.",
-    "eGFR değeri 30 mL/dak/1,73 m² ve üzerinde olan kronik böbrek hastaları için sistolik kan basıncı hedefinin, tolere edilebildiği sürece 120-129 mmHg aralığında tutulması öneriliyor (I/A önerisi). eGFR değeri 30 mL/dak/1,73 m²'nin altında olan hastalar için ise tedavi hedeflerinin kişiselleştirilmesi gerektiği belirtiliyor (I/C önerisi).",
-    "Böbrek yetmezliği ve kardiyovasküler olay riskini azaltmaya yönelik farmakolojik müdahaleler de kılavuzda detaylandırılıyor. Bununla birlikte, akut böbrek hasarı ve ciddi hiperkalemi riskleri nedeniyle anjiyotensin dönüştürücü enzim inhibitörü ile anjiyotensin II reseptör blokerinin eş zamanlı kullanımından kaçınılması gerektiği ifade ediliyor (III/A önerisi).",
-    "Kılavuzlar, ilaç tedavisinin böbrek fonksiyonuna göre ayarlanmasına, elektrolitlerin yakından takip edilmesine ve hastaların zamanında nefrolojik değerlendirmeye yönlendirilmesine büyük önem veriyor. Sağlık profesyonelleri, detaylı endikasyonlar ve takip protokolleri için kılavuzun tam metnine başvurabiliyor."
-   ],
-   "n": [
-    "Kardiyovasküler ve böbrek hastalıklarının eş zamanlı yönetiminde standart bir yaklaşım sunarak tedavi kalitesini artırıyor.",
-    "Erken teşhis ve doğru ilaç yönetimi ile ciddi komplikasyonların önüne geçilmesini hedefliyor.",
-    "Kişiselleştirilmiş tedavi hedefleriyle hastaların yaşam süresini ve kalitesini iyileştirmeyi amaçlıyor."
-   ],
-   "t": "2026-11-30T09:05:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/Kidney-Health-.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-v2e5af"
-   ]
-  },
-  {
-   "id": "gn-1jn9nzo",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta organize suçla mücadelede ilk veriler açıklandı",
-   "s": "Organize Suçlarla Mücadele Müdürlüğü'nün (DAOE) ilk faaliyet raporuna göre, 1,1 ton uyuşturucu ele geçirildi ve 1,2 milyon Euro'nun üzerinde mal varlığı donduruldu.",
-   "p": [
-    "Güney Kıbrıs'ta kurulan Organize Suçlarla Mücadele Müdürlüğü (DAOE), faaliyetlerinin ilk dönemine ilişkin verileri paylaştı. 2026 yılına ait DAOE ve Uyuşturucuyla Mücadele Birimi (YKAN) verilerine göre, yıl içerisinde 1,1 tonun üzerinde uyuşturucu madde ele geçirildi. Ayrıca, suç örgütlerinin finansal kaynaklarını hedef alan operasyonlar kapsamında 1,2 milyon Euro'yu aşan tutarda mal varlığı donduruldu.",
-    "Rum Yönetimi Adalet Bakanlığı tarafından yapılan açıklamada, Rum Yönetimi Başkanı Nikos Hristodulidis'in 2026 Yıllık Programı kapsamında duyurduğu DAOE'nin, devletin yeniden yapılandırılması ve vatandaş güvenliğinin sağlanması amacıyla hayata geçirildiği belirtildi. Müdürlüğün operasyonel sürece girmesiyle birlikte, suç örgütlerinin yasa dışı faaliyetlerini sürdürmelerini sağlayan ekonomik kaynakların kesilmesi temel bir strateji haline getirildi.",
-    "2026 yılında dondurulan mal varlıklarının değeri, 2020 yılından bu yana kaydedilen en yüksek seviyeye ulaştı. Bu rakam, 2025 yılının tamamına kıyasla yüzde 122'lik bir artışa işaret ediyor. Ayrıca 2026 yılındaki dondurma işlemleri, 2020'den bugüne kadar gerçekleştirilen toplam dondurma işlemlerinin yaklaşık yüzde 43'ünü oluşturuyor.",
-    "DAOE'nin faaliyetleri sadece uyuşturucu operasyonları ve mal varlığı dondurma ile sınırlı kalmadı; aynı zamanda birçok ciddi suç eyleminin önlenmesi ve şüphelilerin yakalanması da sağlandı. Müdürlüğün kurulması, Rum Polisi'nin organize suç ağlarını kapsamlı bir şekilde soruşturma ve etkisiz hale getirme konusundaki uzmanlaşmış operasyonel kapasitesini güçlendirdi.",
-    "Adalet ve Kamu Düzeni Bakanlığı tarafından yürütülen bu reform, Rum Polisi'nin yeniden düzenlenmesi ve modernizasyonu kapsamında gerçekleştirilen daha geniş çaplı bir hükümet planının parçasıdır. Operasyonel planlama, istihbaratın sistematik kullanımı ve birimler arası koordinasyonla desteklenmektedir.",
-    "Güney Kıbrıs makamları, suçla mücadele mekanizmalarının güçlendirilmesi, teknolojiden yararlanılması ve ulusal ile uluslararası düzeyde iş birliğinin artırılmasına yönelik çalışmaların süreceğini vurguladı. Temel hedefin, organize suçun merkezine inmek, insan hayatını korumak ve vatandaşların güvenlik duygusunu pekiştirmek olduğu ifade edildi."
-   ],
-   "n": [
-    "Organize suç örgütlerinin finansal kaynaklarının kesilmesi, yasa dışı faaliyetlerin sürdürülebilirliğini doğrudan etkilediği için kritik öneme sahiptir.",
-    "DAOE'nin operasyonel verileri, Güney Kıbrıs'taki güvenlik politikalarının etkinliği ve suçla mücadele kapasitesindeki değişimi anlamak açısından temel bir gösterge sunmaktadır."
-   ],
-   "t": "2026-11-30T09:02:44.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/astinomia-kataggelies-30.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1jn9nzo"
    ]
   }
  ]
