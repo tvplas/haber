@@ -1,7 +1,126 @@
 {
- "guncel": "2026-11-30T04:05:04.938Z",
+ "guncel": "2026-11-30T04:20:25.235Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-ajysv6",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta geniş çaplı polis denetimi: Bir gecede 8 gözaltı ve 271 trafik cezası",
+   "s": "Güney Kıbrıs genelinde düzenlenen kapsamlı asayiş ve trafik operasyonlarında 8 kişi tutuklanırken, 271 sürücüye çeşitli ihlallerden ceza kesildi.",
+   "p": [
+    "Güney Kıbrıs genelinde polis ekipleri, kamu düzenini sağlamak, ciddi suç eylemlerini önlemek ve halkın güvenlik duygusunu pekiştirmek amacıyla kentsel bölgelerin kritik noktalarında yoğunlaştırılmış devriye ve operasyonlar gerçekleştirdi. Gece boyunca süren bu önleyici faaliyetler, suçla mücadele kapsamında geniş bir alana yayıldı.",
+    "Operasyonların sonucunda toplam 8 kişi çeşitli suçlamalarla gözaltına alındı. Tutuklanan şahısların karıştığı suçlar arasında soygun, alkollü araç kullanımı ve Güney Kıbrıs topraklarında yasal olmayan şekilde ikamet etmek gibi çeşitli adli vakalar yer aldı.",
+    "Polis ekipleri gece boyunca gerçekleştirdikleri denetimlerde 444 aracı durdurarak kontrol etti ve bu araçlarda bulunan 581 kişinin kimlik sorgulamasını yaptı. Ayrıca, suç unsurlarının tespiti amacıyla 28 farklı iş yeri denetlendi; bu denetimler sonucunda bir işletme hakkında yasal işlem başlatıldı.",
+    "Trafik ekiplerinin yürüttüğü denetimlerde ise toplam 271 sürücüye çeşitli trafik ihlalleri nedeniyle ceza kesildi ve 10 ayrı trafik suçuyla ilgili soruşturma başlatıldı. Kesilen cezaların 152'si hız sınırının aşılmasıyla ilgili olurken, yapılan incelemeler neticesinde 8 araç trafikten men edilerek alıkonuldu.",
+    "Alkol denetimleri kapsamında 202 sürücü teste tabi tutuldu ve alkollü araç kullandığı tespit edilen 2 sürücü hakkında yasal işlem yapıldı. Polis yetkilileri, suçun önlenmesi ve kamu düzeninin korunması adına benzer operasyonların, artırılmış personel ve hedef odaklı denetimlerle günlük olarak devam edeceğini belirtti."
+   ],
+   "n": [
+    "Güney Kıbrıs genelindeki güvenlik seviyesinin ve polis denetimlerinin yoğunluğunu göstermesi açısından önem taşımaktadır.",
+    "Trafik kurallarına uyum ve yasal ikamet gibi konularda bölgedeki denetimlerin sıkılaştırıldığını ortaya koymaktadır."
+   ],
+   "t": "2026-11-30T04:18:42.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/maketa-astynomia-vrady.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-ajysv6"
+   ]
+  },
+  {
+   "id": "gn-1agtp49",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Argos fırtınası alarmı: Turuncu uyarı verildi",
+   "s": "Argos adı verilen hava sistemi Güney Kıbrıs genelinde etkili olmaya hazırlanıyor. Meteoroloji Dairesi, şiddetli yağış, fırtına ve dolu yağışı beklentisiyle turuncu uyarı yayımladı.",
+   "p": [
+    "Güney Kıbrıs, Argos adı verilen yeni bir hava sisteminin etkisi altına giriyor. Meteoroloji Dairesi, bölgede etkili olması beklenen şiddetli yağışlar, fırtınalar ve dolu yağışı nedeniyle turuncu alarm durumuna geçildiğini duyurdu. Yetkililer, hava olayları sırasında kuvvetli rüzgar hamlelerinin de görülebileceği konusunda uyarıda bulundu.",
+    "Turuncu uyarı, 30 Kasım günü saat 11:00 itibarıyla yürürlüğe girdi ve 1 Aralık Salı günü saat 03:00'e kadar geçerli olacak. Argos hava sisteminin öncelikle adanın batı kesimini etkilemeye başlayacağı, ardından kademeli olarak diğer bölgelere yayılacağı belirtildi. Yağış şiddetinin saatte 55 ile 70 milimetre arasında değişmesi bekleniyor.",
+    "Bugün hava durumu, parçalı bulutlu başlayıp zamanla yerini yerel yağışlara ve münferit fırtınalara bırakacak. Öğleden sonra ve akşam saatlerinde hava olaylarının bazı bölgelerde daha şiddetli veya uzun süreli olması öngörülüyor. Rüzgarların kuzeydoğudan güneydoğuya doğru eseceği, şiddetinin 3-4 Beaufort seviyesinde olacağı, yer yer ise 4-5 Beaufort'a kadar çıkabileceği ifade edildi.",
+    "Sıcaklıklar iç kesimlerde 20 derece, kıyı şeridinde 22 derece ve yüksek dağlık kesimlerde 10 derece civarında seyredecek. Gece saatlerinde ise sıcaklıklar iç kesimlerde 10 dereceye, kıyılarda 12 dereceye, dağlık bölgelerde ise 5 dereceye kadar düşecek. Gece boyunca yerel yağışların ve fırtınaların devam etmesi, denizin ise hafif dalgalı ile dalgalı bir seyir izlemesi bekleniyor.",
+    "Haftanın ilerleyen günlerinde de olumsuz hava koşulları etkisini sürdürecek. Salı, Çarşamba ve Perşembe günleri hava aralıklarla çok bulutlu olacak ve münferit yağışlar ile fırtınalar görülecek. Perşembe gününe kadar sıcaklıkların kademeli olarak düşeceği ve mevsim normallerinin altına gerileyeceği tahmin ediliyor."
+   ],
+   "n": [
+    "Turuncu uyarı, şiddetli yağış ve fırtına nedeniyle can ve mal güvenliği açısından dikkatli olunması gerektiğini gösteriyor.",
+    "Beklenen dolu yağışı ve fırtına, tarım alanları ve ulaşım üzerinde olumsuz etkiler yaratabilir.",
+    "Sıcaklıkların mevsim normallerinin altına düşecek olması, özellikle yüksek kesimlerde yaşayanlar için tedbir alınmasını gerektiriyor."
+   ],
+   "t": "2026-11-30T04:16:53.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/08/vroxi-autokinito.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1agtp49"
+   ]
+  },
+  {
+   "id": "gn-a46tya",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs kargo pazarında dengeler değişiyor: Posta Dairesi kan kaybediyor",
+   "s": "Güney Kıbrıs'ta uluslararası kargo trafiği 2025 yılında yüzde 42 oranında artarak 6 milyon gönderiye ulaşırken, özel kargo şirketleri pazar payını genişletiyor.",
+   "p": [
+    "Güney Kıbrıs'taki posta hizmetleri pazarında hızlı değişimler yaşanıyor. Özel kargo şirketleri rekabeti yeniden şekillendirirken, otomatik teslimat dolaplarının kullanımı yaygınlaşıyor. Bu süreçte Kıbrıs Posta Dairesi, evrensel hizmet gelirlerinde düşüş ve pazar payı kaybı gibi ciddi zorluklarla karşı karşıya kalıyor.",
+    "Elektronik Haberleşme ve Posta Düzenleme Dairesi (GERIET) tarafından yayımlanan 2025 yılı İstatistik Bülteni'ne göre, ülkeye gelen uluslararası kargo miktarı önemli bir artış gösterdi. 2024 yılında 4 milyon olan gelen kargo sayısı, 2025 yılında yüzde 42'lik bir artışla yaklaşık 6 milyon adede yükseldi.",
+    "Pazardaki bu büyüme özel şirketlerin lehine sonuçlar doğurdu. BOX NOW ve ACS gibi özel kargo firmaları pazar paylarını artırmayı başarırken, Kıbrıs Posta Dairesi'nin gelen gönderiler içerisindeki payı yüzde 5,5 seviyesine kadar geriledi.",
+    "Kıbrıs Posta Dairesi'nin yaşadığı zorluklar sadece pazar payı kaybıyla sınırlı kalmadı. Kurumun evrensel hizmet gelirlerinde yüzde 5,8 oranında bir azalma kaydedildi. Ayrıca, mektup teslimat performanslarının belirlenen hedeflerin oldukça altında kaldığı gözlemlendi."
+   ],
+   "n": [
+    "Kargo trafiğindeki artışa rağmen kamu posta hizmetlerinin verimlilik ve pazar payı kaybı yaşaması, kamu kurumlarının dijitalleşme ve rekabet süreçlerine uyum sorununu gözler önüne seriyor.",
+    "Özel şirketlerin ve otomatik teslimat sistemlerinin yükselişi, tüketicilerin kargo hizmetlerinde hız ve erişilebilirlik beklentilerinin değiştiğini gösteriyor."
+   ],
+   "t": "2026-11-30T04:15:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/567803/takhidromia_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-a46tya"
+   ]
+  },
+  {
+   "id": "gn-nhl0js",
+   "kat": "Güney",
+   "b": "Kıbrıs sorunu için üçlü zirve duyurusu bu hafta bekleniyor",
+   "s": "Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in, Kıbrıs sorunu üzerine üçlü bir zirve düzenlenmesi için bu hafta taraflarla iletişime geçmesi bekleniyor.",
+   "p": [
+    "Rum Yönetimi Başkanı Nikos Hristodulidis'in Amerika Birleşik Devletleri'nde bulunduğu bir sırada, Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in kendisini üçlü bir zirve düzenlenmesi konusunda bilgilendirmesi bekleniyor. Tufan Erhürman ise bu süreçte kuzeyde gerçekleşecek olan seçimlerle meşgul durumda. Diplomatik çevreler, Guterres'in bu hafta içerisinde her iki tarafla da görüşerek üçlü zirvenin toplanması için gerekli adımları atacağını öngörüyor.",
+    "Guterres'in, üçlü zirvenin tarihi ve yapılacağı yerle ilgili resmi duyuruları da bu hafta içerisinde yapması ihtimal dahilinde görülüyor. Genel Sekreter'in planı, kuzeydeki seçimlerin tamamlanmasının hemen ardından Hristodulidis ve Erhürman ile bir araya gelmek yönünde. Bu zamanlamanın, seçim sonuçlarının süreç üzerindeki olası etkileriyle doğrudan bağlantılı olduğu değerlendiriliyor.",
+    "Kuzeydeki seçimlerde sol güçlerin, özellikle Cumhuriyetçi Türk Partisi'nin olası bir başarısı, Tufan Erhürman'ın elini güçlendirebilecek bir gelişme olarak görülüyor. Ancak Kıbrıs sorunuyla ilgili nihai kararların Ankara tarafından alındığı gerçeği, bu tür iç siyasi değişimlerin etkisini sınırlayabiliyor. Öte yandan, Guterres'in üçlü zirve çağrısının, çözüm sürecinde hareketlilik isteyen kesimler için bir motivasyon kaynağı olması bekleniyor.",
+    "Guterres'in sadece iki liderle üçlü bir zirveyle mi yetineceği, yoksa çok taraflı bir konferansa mı evrileceği ise merak konusu. Türk tarafı daha önce birçok kez çok taraflı bir konferansın Kıbrıs sorunu için daha uygun olduğunu Birleşmiş Milletler nezdinde dile getirmişti. Kuzeyde 6 Aralık Pazar günü gerçekleşecek seçimlerde 50 milletvekili ve yerel yöneticiler belirlenecek; 998 sandıkta 400 aday yarışacak.",
+    "Görev süresi sona ermek üzere olan Antonio Guterres, ayrılmadan önce Kıbrıs sorununda somut bir adım atmayı hedefliyor. Bu sırada Birleşmiş Milletler, yeni Genel Sekreter'i belirlemek için çalışmalarını sürdürüyor. Güvenlik Konseyi, 30 Kasım Pazartesi günü New York saatiyle 15.00'te (Kıbrıs saatiyle 22.00) onuncu gayriresmi oylamayı gerçekleştirecek.",
+    "20 Kasım'da yapılan dokuzuncu oylamada Kosta Rika'dan Rebeca Grynspan on olumlu oyla öne çıkmıştı. Ancak tüm adaylar, Güvenlik Konseyi'nin daimi üyelerinden en az birer olumsuz oy alarak süreçte zorluklarla karşılaştı. Yeni Genel Sekreter'in belirlenmesi süreci, Kıbrıs'taki diplomatik hareketliliğin arka planında kritik bir yer tutuyor."
+   ],
+   "n": [
+    "Birleşmiş Milletler'in Kıbrıs sorununda yeniden inisiyatif alarak tarafları üçlü bir zirvede buluşturma hazırlığı, çözüm sürecinin geleceği açısından kritik bir dönemece işaret ediyor.",
+    "Kuzeyde gerçekleşecek seçimlerin sonuçları ve bu sonuçların Ankara'nın Kıbrıs politikası üzerindeki yansımaları, yaklaşan üçlü zirvenin içeriğini ve kapsamını doğrudan etkileme potansiyeline sahip.",
+    "BM Genel Sekreteri'nin görev süresi dolmadan önce Kıbrıs'ta bir hareketlilik yaratma çabası, uluslararası toplumun adadaki statükoyu değiştirme konusundaki kararlılığını test ediyor."
+   ],
+   "t": "2026-11-30T04:15:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/Three-leaders-in-one-portrait-1.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-nhl0js"
+   ]
+  },
+  {
+   "id": "gn-qbewvw",
+   "kat": "Güney",
+   "b": "Sosyal medya ve çocukların korunması: Yaş sınırından fazlası gerekiyor",
+   "s": "Rum Yönetimi'nde sosyal medya kullanımı için yaş sınırı tartışılırken, uzmanlar sadece yasakların yeterli olmadığını, teknolojik denetim ve aile eğitiminin şart olduğunu vurguluyor.",
+   "p": [
+    "Rum Temsilciler Meclisi Kurumlar Komitesi Başkanı Dimitris Dimitriu ve akademisyen Elisavet Kiurti, sosyal medyada yaş sınırı getirilmesinin tek başına çözüm olmadığını, bu adımın teknolojik araçlar, aile ve çocuk eğitimi ile teknoloji şirketlerinin alacağı ek önlemlerle desteklenmesi gerektiğini belirtti. Bu değerlendirmeler, Dimitriu'nun çocukların kişisel verilerinin işlenmesine dair rıza yaşını yükseltmeyi öngören yasa önerisi ve hükümetin 15 yaş altı çocukların sosyal medya hesaplarını yasaklamayı hedefleyen yasa tasarısı üzerine yapılan kamu istişareleri sürecinde gündeme geldi.",
+    "Dimitriu, sadece bir rakamı değiştirerek yasa yapmanın yeterli olmayacağını vurgulayarak, ebeveynlerin internetteki riskler konusunda bilgilendirilmesinin önemine dikkat çekti. Dr. Kiurti ise kısıtlamaların başarısının sadece hesap sayısındaki düşüşle değil, çocukların güvenliğinin ve refahının ne kadar güçlendiğiyle ölçülmesi gerektiğini ifade etti. 2021-2022 okul yılına ait HBSC araştırmasına göre, Güney Kıbrıs'taki ergenlerin %13'ü sorunlu sosyal medya kullanımı sergilerken, %37'si yoğun kullanıcı olarak tanımlanıyor.",
+    "Hükümetin yasa tasarısı, 15 yaş altındaki çocukların ebeveyn izni olsa dahi sosyal medya hesabı açmasını yasaklamayı öngörüyor. Şirketlerin, gizliliğe saygı duyarak yaş doğrulama mekanizmaları kurması zorunlu tutulacak. Dimitriu'nun önerisi ise, çocukların kişisel verilerinin işlenmesine rıza gösterme yaşını 14'ten 16'ya çıkarmayı hedefliyor; ancak hükümet tasarısından farklı olarak, bu yaşın altında ebeveyn rızası ile işlem yapılmasına olanak tanıyor.",
+    "Avustralya'daki uygulama deneyimi, yasağın ardından 16 yaş altı çocukların sosyal medya hesabı sahipliğinin %52,4'ten %42,1'e düştüğünü gösteriyor. Ancak Dr. Kiurti, çocukların sosyal medyadan uzaklaşırken düzenlemeye tabi olmayan yapay zeka sohbet botlarına veya anonim çevrimiçi topluluklara yönelmesinin güvenlik risklerini ortadan kaldırmadığını savunuyor. Bu nedenle, devletin, teknoloji şirketlerinin, eğitim kurumlarının ve ailelerin sorumluluğu paylaşması gerektiği belirtiliyor.",
+    "Dimitriu, Yunanistan'daki 'KidsWallet' gibi dijital kimlik ve ebeveyn denetimi araçlarının kullanılmasını önerirken, Güney Kıbrıs'ın da 'Dijital Vatandaş' uygulaması üzerinden Avrupa Komisyonu ile ortak bir yaş doğrulama mekanizması üzerinde çalıştığını hatırlattı. Ebeveynlerin teknoloji konusunda eğitilmesinin, çocukların yasakları aşmasını engellemek için kritik olduğu vurgulanıyor. Ayrıca, Avrupa Komisyonu'nun Meta gibi şirketlerin 'sonsuz kaydırma' ve 'otomatik video oynatma' gibi özelliklerinin Dijital Hizmetler Yasası'nı ihlal edip etmediğine dair incelemeleri sürüyor.",
+    "Uzmanlar, kısıtlamaların ebeveyn ve çocuk arasındaki güven ilişkisini zedelememesi gerektiği konusunda uyarıyor. Dr. Kiurti, çocukların ekran süresine odaklanmak yerine, internette yaşadıkları deneyimler hakkında onlarla açık iletişim kurulmasını öneriyor. Son olarak, yapay zeka çağında çocukların eleştirel düşünme becerilerini geliştirmeleri, bilgiyi değerlendirmeleri ve kişisel verilerini korumayı öğrenmelerinin, yasaklardan daha önemli bir eğitim hedefi olduğu ifade ediliyor."
+   ],
+   "n": [
+    "Rum Yönetimi'nde çocukların dijital güvenliğini sağlamak amacıyla hazırlanan yasal düzenlemelerin kapsamı ve olası etkileri hakkında bilgi sağlar.",
+    "Sadece yaş sınırı getirmenin yeterli olmadığı, ebeveyn eğitimi ve teknolojik denetim mekanizmalarının önemi konusunda farkındalık yaratır.",
+    "Sosyal medya kullanımının çocuklar üzerindeki riskleri ve bu risklere karşı geliştirilen uluslararası çözüm modellerini özetler."
+   ],
+   "t": "2026-11-30T04:12:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/paidia-social-768x432-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-qbewvw"
+   ]
+  },
   {
    "id": "gn-114przs",
    "kat": "Güney",
