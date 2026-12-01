@@ -1,7 +1,107 @@
 {
- "guncel": "2026-12-01T02:34:36.831Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-01T04:10:01.930Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-19t0xrx",
+   "kat": "Güney",
+   "b": "Adalet Bakanlığı'ndan polislere ve itfaiyecilere spor genelgesi huzursuzluğu",
+   "s": "Güney Kıbrıs'ta Adalet Bakanlığı'nın spor faaliyetleriyle ilgili gönderdiği bir mektup, polis ve itfaiye teşkilatlarında huzursuzluğa yol açtı.",
+   "p": [
+    "Adalet Bakanlığı tarafından gönderilen ve profesyonel spor faaliyetleriyle ilgilenen kişileri kapsayan bir mektup, polis memurları ve itfaiyeciler arasında huzursuzluk yarattı. Söz konusu mektup, geçtiğimiz günlerde Adalet Bakanlığı Genel Müdürü tarafından Polis Genel Müdürü ile İtfaiye Teşkilatı Baş İtfaiye Çavuşu'na (Aρχιπύραρχο) gönderildi ve mesai saatleri dışında sporla uğraşan ve bu işten ücret alan üniformalıları konu aldı.",
+    "Mektup ayrıca bir genelge olarak da dolaşıma sokuldu ve uzun süredir sahip oldukları statüyü koruyan ilgili tüm personel bu sayede bilgilendirilerek tepki gösterdi. Etkilenen kişilerin aktardığına göre, sporla ilgili faaliyetlerde bulunmak üzere halihazırda lisans ve onay sahibi olmalarına rağmen, bu mektupla birlikte sanki bugüne kadar izin verilen durumun sonlandırılacağı mesajı veriliyor.",
+    "Elde edilen bilgilere göre, her iki kurumun liderlikleri mektuba yanıt vererek, bu işleri yapanların bunu tamamen kendi boş zamanlarında ve izin alarak gerçekleştirdiklerini vurguladılar. Konu yöneltilen Bakanlık ise, bu mektubun Bakanlar Kurulu'nun ikinci işlerin kontrol edilmesine yönelik kararı sonrasında gönderildiğini belirtti.",
+    "Bakanlık temsilcisi yatıştırıcı bir açıklama yaparak, mektup ile Polis Genel Müdürü ve Baş İtfaiye Çavuşu'na, sporda istihdam edilen kişilerden gerekli belgelerin talep edilmesi ve ardından başvuruların onaylanması gerektiğinin hatırlatıldığını ifade etti. Temsilci, nihai onayın Polis Genel Müdürü'nün olumlu tavsiyesiyle birlikte Rum Adalet Bakanı tarafından verildiğini de hatırlattı.",
+    "Şu anda aralarında futbolcu, antrenör, milli takımlarda görev alanlar, küçük spor kategorilerinde hakemler ve diğer spor faaliyetlerinde bulunanlar dahil olmak üzere çok sayıda polis memuru ve itfaiyeci, Kurumun onayıyla bu alanlarda faaliyet göstermektedir."
+   ],
+   "n": [
+    "Polis ve itfaiye teşkilatlarında çalışanların ek spor faaliyetlerinin hukuki statüsünü ve denetim süreçlerini etkilemektedir.",
+    "Bakanlık ile güvenlik ve kurtarma birimleri arasındaki idari yazışmaların ve ikinci iş düzenlemelerinin nasıl uygulandığını göstermektedir."
+   ],
+   "t": "2026-12-01T04:03:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/ipourgeiodikaiosinis.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-19t0xrx"
+   ]
+  },
+  {
+   "id": "gn-1mer5i2",
+   "kat": "Güney",
+   "b": "Baf'ta Eski Partnerine Şiddet Uygulayan Şahıs Hakkında Yeni Dava Açıldı",
+   "s": "Güney Kıbrıs'ın Baf kentinde, eski partnerine yönelik psikolojik şiddet ve tehdit suçlamalarıyla karşı karşıya olan 49 yaşındaki M.K. hakkında yeni bir dava açıldı.",
+   "p": [
+    "Baf'ta yaşayan 49 yaşındaki M.K., 11 Kasım 2026 tarihinden itibaren ciddi suçlamalar nedeniyle aranıyordu. Polis tarafından yapılan bildirimden 17 gün sonra yakalanan şahıs, geçtiğimiz Cumartesi günü çıkarıldığı mahkemece iki günlük gözaltı kararı verildi. Gözaltı süresinin sona ermesiyle birlikte şahıs hakkında resmi dava süreci başlatıldı.",
+    "Hazırlanan iddianamede, M.K.'nın eski partnerine yönelik psikolojik şiddet, ortak saldırı ve tehdit suçlarını içeren çift haneli sayıda suçlama yer alıyor. Baf Bölge Mahkemesi, savcılığın şahsın yargılama süreci tamamlanana kadar tutuklu kalması yönündeki talebi hakkında yarın karar verecek.",
+    "Duruşmada savcılık makamı ile sanık avukatı Aleksandros Aleksandru görüşlerini sundu. Savcılık, 49 yaşındaki şahsın aynı suçları tekrarlama riskinin bulunduğunu belirterek tutukluluk talebinde bulundu.",
+    "Avukat Aleksandru ise sürecin kötüye kullanıldığını iddia ederek müvekkilinin polise kendiliğinden teslim olduğunu belirtti. Polisin çift haneli sayıda ifade alacağını beyan ettiğini ancak bu durumun gerçeği yansıtmadığını savunan Aleksandru'nun itirazları sonrası mahkeme kararını yarına erteledi.",
+    "M.K.'nın daha önce, geçtiğimiz Ağustos ayında yine eski partnerine yönelik benzer suçlardan hüküm giydiği ortaya çıktı. Bu davada şahsa 12 ay hapis cezası verilmiş ve ceza üç yıl süreyle ertelenmişti.",
+    "Ağustos ayındaki davada şahıs; aile içi şiddet mevzuatını ihlal, psikolojik şiddet, tehdit, hakaret, mahkeme kararını uygulamama ve mahkemeye saygısızlık suçlamalarıyla karşı karşıya kalmıştı. Ayrıca 20 Ağustos'ta Baf'ın bir köyünde şahsın mülklerine yönelik, başka suçlamalar temelinde geniş kapsamlı bir polis operasyonu düzenlenmişti.",
+    "Şahsın geçmişinde ayrıca eski eşine yönelik şiddet uyguladığına dair bir mahkumiyeti daha bulunuyor. 2007 tarihli mahkeme kararına göre, eski eşinin karnına yumruk atarak dalak yırtılmasına neden olan M.K.; ağır bedensel zarar verme, aile içi şiddeti önleme yasasını ihlal ve hakaret suçlarından suçlu bulunmuştu."
+   ],
+   "n": [
+    "Şahsın sistematik olarak eski partnerlerine şiddet uygulama eğiliminde olması.",
+    "Daha önce ertelenmiş hapis cezası bulunmasına rağmen benzer suçları tekrarlaması.",
+    "Geçmişteki saldırıların ağır bedensel yaralanmalara yol açmış olması."
+   ],
+   "t": "2026-12-01T04:03:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astynomia-paphos1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1mer5i2"
+   ]
+  },
+  {
+   "id": "gn-rbkfhy",
+   "kat": "Güney",
+   "b": "Averof Neofytou'dan Rum Yönetimi Başkanı Hristodulidis'e Karşı Sert Strateji",
+   "s": "Demokratik Sinerji (DISY) liderliğiyle bir araya gelen Averof Neofytou, 2028 başkanlık seçimleri öncesinde Rum Yönetimi Başkanı Nikos Hristodulidis ve hükümetine karşı sert bir muhalefet yürütme kararı aldı.",
+   "p": [
+    "Averof Neofytou, Pindaros'ta Demokratik Sinerji (DISY) liderliğiyle bir toplantı gerçekleştirdi. Toplantının ana gündemi, Nikos Hristodulidis ve hükümetiyle olan bağların koparılarak parti içindeki kafa karışıklığının giderilmesi oldu. Neofytou, Rum Yönetimi Başkanı'na karşı sert bir tutum sergilenmesini ve Rum Temsilciler Meclisi aracılığıyla sıkı bir denetim mekanizması işletilmesini talep etti. Ayrıca, seçimlerden altı ay önce meclisin sağladığı imkanların kesilmesi gerektiği belirtildi.",
+    "Neofytou'nun belirlediği stratejinin ikinci aşaması, kamuoyuna yönelik açıklamalarda seçici davranmak üzerine kuruldu. Sık sık kamuoyuna çıkmaktan ve siyasi tartışmalara girmekten kaçınacağını belirten Neofytou, parti içi ön seçimlerde uyguladığı yöntemi sürdürecek. Bu kapsamda, vatandaşlarla doğrudan temas kurarak toplumun sorunlarını dinlemeyi, kayıt altına almayı ve çözümler üretmeyi hedefleyen günlük ziyaretler gerçekleştirecek.",
+    "Üçüncü adım olarak Neofytou, parti içindeki farklı görüşlere sahip isimlerle temas kuracak. Kendisini desteklemeyen veya George Pamporidis'in adaylığını savunan Nikos Anastasiades, Ioannis Kasoulides, George Pamporidis ve Harris Georgiades gibi önde gelen isimlerle iletişim kurması planlanıyor. Toplantının genel atmosferinin oldukça olumlu geçtiği ve Neofytou'nun 2028 başkanlık seçimleri yolunda iyimser olduğu ifade edildi.",
+    "Kendi ekibi tarafından yürütülen anketlerin, ilk turun başa baş geçeceğini gösterdiğini belirten Neofytou, 2023 seçimlerindeki durumuna dikkat çekti. O dönemde %6 ile başladığı süreci %26 ile tamamladığını hatırlatan Neofytou, şu an çok daha yüksek bir başlangıç noktasına sahip olduğunu savundu. Buna karşın, Rum Yönetimi Başkanı Nikos Hristodulidis'in hem başlangıç seviyesinin hem de 2023'teki ilk tur oranının çok daha düşük olduğu vurgulandı.",
+    "Seçim kampanyasının odak noktasının hayat pahalılığı, ekonomik zorluklar ve vatandaşların günlük yaşamda karşılaştığı sorunlar olacağı kararlaştırıldı. Neofytou'nun kendi özel ekibi bulunurken, parti kampanya sürecini DISY Başkan Yardımcısı Efthymios Diplaros yönetecek. İki ekip arasında koordinasyon ve iş birliği sağlanacak; ancak hükümet programının hazırlanması için henüz erken olduğu ve acele edilmeyeceği konusunda mutabık kalındı.",
+    "DISY Başkan Yardımcısı Efthymios Diplaros, toplantının tam bir uyum içinde geçtiğini belirterek, \"Hareketi'nin zamansız ilkeleri ve konumları hepimizin ortak referans noktasıdır ve doğal olarak hareket ettiğimiz çerçeveyi oluşturur. Bugünkü toplantı, Hareket liderliği ile aday arasındaki sürekli temasın başlangıcıdır\" dedi. Diplaros ayrıca, tam bir inanç ve kararlılıkla 2028 başkanlık seçimlerinin kazanılacağına inandıklarını ekledi.",
+    "DISY Başkan Yardımcısı Giannos Karousos ise sosyal medya üzerinden yaptığı paylaşımda, toplantı sonrası iyimserliğinin arttığını belirtti. Karousos, \"Birlik, inanç, kararlılık ve hareketimizin zamansız ilke ve değerlerine bağlılıkla, zafer ortak hedefiyle hep birlikte ilerliyoruz!\" ifadelerini kullandı. Toplantıya Annita Demetriou, Averof Neofytou, Efthymios Diplaros, Dimitris Demetriou, Savvia Orfanidou, Giannis Karousos, George Karoullas ve Chris Triantafyllides katıldı."
+   ],
+   "n": [
+    "Rum Yönetimi'ndeki iktidar ve ana muhalefet partisi arasındaki bağların kopma noktasına gelmesi.",
+    "2028 başkanlık seçimleri için erken stratejilerin belirlenmesi ve parti içi konsolidasyon çabaları.",
+    "Güney Kıbrıs'taki ekonomik kriz ve hayat pahalılığının siyasi gündemin merkezine yerleşmesi."
+   ],
+   "t": "2026-12-01T04:02:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/aver-1.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-rbkfhy"
+   ]
+  },
+  {
+   "id": "gn-1fndtyu",
+   "kat": "Güney",
+   "b": "ERB Asfalistiki'den iş kazalarını önleme ve risk yönetimi semineri",
+   "s": "ERB Asfalistiki, Lefkoşa'da düzenlediği eğitim seminerinde 50'den fazla işletme temsilcisiyle iş kazalarının önlenmesi ve risk yönetimi konularını ele aldı.",
+   "p": [
+    "Güney Kıbrıs'ın en büyük genel sigorta şirketi olan ve Eurobank Grubu'nun bir parçası olarak faaliyet gösteren ERB Asfalistiki, 19 Kasım tarihinde Lefkoşa'da kapsamlı bir eğitim semineri gerçekleştirdi. \"İş Kazaları – Önleme ve Risk Yönetiminin Katkısı\" başlığıyla düzenlenen etkinlik, ERB Kıbrıs'ın merkez ofisinde yapıldı. Seminere, ekonominin farklı sektörlerinden 50'yi aşkın işletme ve kurum temsilcisi ile yönetici katılım gösterdi.",
+    "Seminerin açılış konuşmasını gerçekleştiren ERB Asfalistiki Genel Müdürü Andreas C. Stilianu, katılımcıları selamlayarak şirketin müşterilerine sunduğu destek yaklaşımını detaylandırdı. Stilianu, \"ERB Asfalistiki, müşterilerini desteklemeye ve korumaya kararlıdır\" ifadelerini kullandı. Şirketin müşteri odaklı stratejisinin temel taşlarından birinin yenilikçi sigorta ürünlerinin yanı sıra yüksek kaliteli danışmanlık hizmetleri sağlamak olduğunu vurguladı.",
+    "Etkinlikte, iş sağlığı ve güvenliği alanında deneyimli uzmanlar, iş yerlerinde kaza önleme ve yönetim süreçlerine dair temel konuları masaya yatırdı. Sunumlarda, Güney Kıbrıs'taki iş güvenliğini düzenleyen yasal çerçeve, işverenlerin yükümlülükleri ve iş kazalarına ilişkin istatistiksel veriler katılımcılarla paylaşıldı. Ayrıca işletmelerin mesleki riskleri nasıl tespit edip yönetebilecekleri ve iş yerinde ruh sağlığı konuları da detaylıca tartışıldı.",
+    "Seminer kapsamında pratik uygulamalara ve somut örneklere özel bir vurgu yapıldı. Katılımcılara, iş yeri risklerinin etkin bir şekilde önlenmesi ve yönetilmesi konusunda rehberlik sağlandı. Programın kapanışı ise uygulamalı bir ilk yardım eğitimi ile gerçekleştirildi.",
+    "Seminerdeki sunumlar Giannos Kudunaris, George Skroumpelos ve Marios Kaisis tarafından yapıldı; bu isimler uzmanlıklarını tartışmalara katkı sağlamak amacıyla paylaştı. Şirket yönetimi, etkinliğin işletmeler ve kurumlar arasında bilgi paylaşımı ve fikir alışverişi için önemli bir fırsat sunduğunu belirtti.",
+    "ERB Asfalistiki, müşterilerinin yöneticilerine sigorta ve operasyonel riskler konusunda sürekli eğitim vermenin, şirketin temel çalışma felsefesinin bir parçası olduğunu ifade etti. Şirket, bu tür risklerin hem iş yerlerinin güvenliğini hem de operasyonların sürekliliğini etkileyebileceğini, bu nedenle farkındalık ve hazırlıklı olmanın şirketler için kritik öneme sahip olduğunu kaydetti."
+   ],
+   "n": [
+    "İşletmeler için yasal yükümlülükler ve iş güvenliği standartları hakkında güncel bilgiler sunulması.",
+    "İş yeri risklerinin yönetimi ve operasyonel sürekliliğin sağlanması konusunda stratejik rehberlik.",
+    "İş sağlığı ve güvenliği ile ruh sağlığı konularında pratik uygulama yöntemlerinin paylaşılması."
+   ],
+   "t": "2026-12-01T04:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/1-1-1-e1796051399309.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1fndtyu"
+   ]
+  },
   {
    "id": "gn-9duhkf",
    "kat": "Güney",
@@ -5088,101 +5188,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-171wvgi"
-   ]
-  },
-  {
-   "id": "gn-vz8hs6",
-   "kat": "Güney",
-   "b": "Sofiya Hristodulu Makri EDEK başkanlığı için adaylığını açıkladı",
-   "s": "EDEK'te başkanlık seçim süreci devam ederken, mevcut başkan Sofiya Hristodulu Makri yeniden aday olduğunu duyurdu; gözler ise Marios Hanidis'e çevrildi.",
-   "p": [
-    "Sofiya Hristodulu Makri, EDEK'in başkanlığına yeniden seçilmek amacıyla resmi adaylık başvurusunu gerçekleştirdi. Makri, geçtiğimiz aylarda başlattığı çalışmaları sürdürebilmek adına parti üyelerinden güven tazeleme talebinde bulundu.",
-    "EDEK'teki seçim süreci 12 ve 13 Aralık tarihlerinde yapılacak oylamalarla zirveye ulaşacak. Parti içindeki bu demokratik süreç, teşkilatın geleceği açısından kritik bir dönemeç olarak değerlendiriliyor.",
-    "Adaylık başvurusunun ardından bir açıklama yapan Makri, partinin açık ve demokratik bir sürecin son düzlüğüne girdiğini belirtti. Makri, son aylarda birlik, demokratik işleyiş, mali sürdürülebilirlik ve hesap verebilirlik alanlarında önemli adımlar attıklarını ifade etti.",
-    "Parti üyelerine seslenen Sofiya Hristodulu Makri, \"Bu çabaya devam edebilmemiz için EDEK üyelerinin güvenini istiyorum\" ifadelerini kullandı. Makri ayrıca, partinin kamuoyundaki varlığını güçlendirmenin ve vatandaşların günlük yaşamına dair somut öneriler sunmanın gerekliliğine vurgu yaptı.",
-    "Parti içindeki seçim hareketliliği sürerken, tüm dikkatler Marios Hanidis'e çevrilmiş durumda. Hanidis'in daha önce EDEK başkanlığı için aday olma ihtimalini açık bıraktığı hatırlatılıyor."
-   ],
-   "n": [
-    "Güney Kıbrıs siyasetindeki önemli partilerden biri olan EDEK'in liderlik yarışındaki değişim, bölgedeki siyasi dengeleri etkileyebilir.",
-    "Seçim sürecinin şeffaflığı ve partinin mali yapısına dair atılan adımlar, seçmen ve parti tabanı nezdinde belirleyici bir rol oynuyor."
-   ],
-   "t": "2026-11-30T10:10:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568015/sofia_xristodulidu_makrh_edek.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-vz8hs6"
-   ]
-  },
-  {
-   "id": "gn-o45tfl",
-   "kat": "Güney",
-   "b": "Rum Eğitim Bakanı Hristodulidis: Öğretmen atama sisteminde takvime sadık kalıyoruz",
-   "s": "Rum Eğitim, Spor ve Gençlik Bakanı Athina Mihailidu, öğretmen atama sistemiyle ilgili yasa tasarısının Aralık ayı başında Rum Temsilciler Meclisi'ne sunulacağını açıkladı.",
-   "p": [
-    "Rum Eğitim, Spor ve Gençlik Bakanı Athina Mihailidu, öğretmen atama sistemine ilişkin çalışmaların belirlenen takvim doğrultusunda ilerlediğini belirtti. Lefkoşa'daki Kikkos B Lisesi'ne gerçekleştirdiği ziyaretin ardından açıklamalarda bulunan Mihailidu, yasa tasarısının önümüzdeki hafta Bakanlar Kurulu'na sunulmasını, Aralık ayı başında ise Rum Temsilciler Meclisi'ne gönderilmesini hedeflediklerini ifade etti.",
-    "Eğitim örgütlerinin Rum Yönetimi Başkanı ile gerçekleştirdikleri görüşmenin ardından, yasa tasarısı üzerinde değişiklik yapılıp yapılmayacağı sorusunu yanıtlayan Mihailidu, sendikalara hukuki görüşü incelemeleri için hafta sonuna kadar süre tanıdıklarını ancak herhangi bir öneri almadıklarını belirtti. Bakan, \"Anlıyorum ki daha fazla zamana ihtiyaçları var. Biz kendi takvimimizi takip ediyoruz\" şeklinde konuştu.",
-    "Bakan Mihailidu, Meclis'teki görüşmeler sırasında yasa tasarısının temel felsefesini değiştirmemek kaydıyla bazı küçük değişikliklerin yapılabileceğini açık bıraktı. Sürecin şeffaf bir şekilde ilerlediğini vurgulayan Mihailidu, hedeflerinin öğretmen atama sistemindeki düzenlemeleri en kısa sürede yasalaştırmak olduğunu yineledi.",
-    "Okullardaki yangın güvenliği konusuna da değinen Mihailidu, göreve geldikleri ilk günden itibaren bu konuyu öncelikleri arasına aldıklarını belirtti. Okulların geçmişte binalar ve altyapıların yanı sıra yangın güvenliği sertifikasyonu konusunda da ihmal edildiğini kaydeden Bakan, şu anda okulların yarısından fazlasının gerekli yangın güvenliği belgelerine sahip olduğunu açıkladı.",
-    "Okullarda yangın güvenliği bilincini artırmak amacıyla İtfaiye Teşkilatı ile iş birliği yaptıklarını belirten Mihailidu, öğrencilerin bu konuda eğitilmesinin önemine dikkat çekti. Emekli itfaiyecilerin okullara giderek deneyimlerini öğrencilerle paylaşacağı yeni bir program başlattıklarını ifade eden Bakan, bu uygulamalı eğitim yönteminin öğrencilerin yangın güvenliği konusundaki tutumlarını geliştirmelerine yardımcı olacağını sözlerine ekledi."
-   ],
-   "n": [
-    "Öğretmen atama sistemindeki belirsizliklerin giderilmesi, eğitim sektöründeki personel planlaması açısından kritik önem taşıyor.",
-    "Okullardaki yangın güvenliği standartlarının yükseltilmesi, öğrencilerin ve eğitim personelinin can güvenliği için hayati bir adım olarak değerlendiriliyor."
-   ],
-   "t": "2026-11-30T10:06:18.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/10/EM-–-Awards_-10-scaled-e1787490838267.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-o45tfl"
-   ]
-  },
-  {
-   "id": "gn-94jeok",
-   "kat": "Güney",
-   "b": "Avrupa'da diyabetten obeziteye: GLP-1 ilaçlarının kullanımında yeni eğilimler",
-   "s": "Avrupa İlaç Ajansı'nın (EMA) yeni raporuna göre, Avrupa'da GLP-1 sınıfı ilaçların kullanımında obezite, Tip 2 diyabeti geride bırakarak ilk sıraya yerleşti.",
-   "p": [
-    "Avrupa İlaç Ajansı (EMA) tarafından 27 Kasım tarihinde yayımlanan 349 sayfalık kapsamlı rapor, Avrupa'daki reçeteleme alışkanlıklarında önemli bir değişime işaret ediyor. 2015-2025 yılları arasını kapsayan ve 1.616.163 hastanın verilerine dayanan çalışma, obezite tedavisinde kullanılan GLP-1 sınıfı ilaçların kullanım profilini ortaya koyuyor. Araştırma; Belçika, Hırvatistan, Danimarka, Finlandiya, Almanya, Hollanda, Norveç, İspanya, İsveç ve Birleşik Krallık olmak üzere on farklı Avrupa ülkesindeki 12 sağlık veri tabanından elde edilen bilgilerle hazırlandı.",
-    "Rapora göre, 2022 yılından itibaren birçok popülasyonda obezite, Tip 2 diyabeti geçerek bu ilaçların reçete edilmesindeki en yaygın neden haline geldi. Avrupa'daki düzenleyici kurumlar, bu ilaçlara yönelik artan talebin 2022'den sonra Avrupa pazarında yarattığı tedarik sorunlarını daha iyi anlamak amacıyla bu çalışmayı gerçekleştirdi. Bilim insanları, hastaların tedavi süreçlerinde, ilaç değiştirme sıklıklarında ve dozaj ayarlamalarında belirgin değişimler gözlemlediklerini belirtiyor.",
-    "Tedaviye başlayan hastaların demografik özellikleri incelendiğinde, başlangıç yaşının 52 ile 63 arasında değiştiği ve incelenen 12 veri tabanının dokuzunda kadınların çoğunluğu oluşturduğu görüldü. Hastaların büyük bir kısmında kardiyovasküler risk faktörleri ve lipid bozuklukları dikkat çekerken, en sık reçete edilen etken maddenin semaglutid olduğu belirlendi. Semaglutid kullanım oranları veri tabanlarına göre %32 ile %85 arasında değişirken, liraglutid %5 ile %30, dulaglutid ise %0,1 ile %38 oranlarında tercih edildi.",
-    "Araştırmada, diyabet veya obezite teşhisi bulunmayan kişilere yapılan reçetelemeler de mercek altına alındı. İncelenen veri tabanlarının çoğunda bu oran %14'ün altında kalsa da, bu durumun doğrudan estetik amaçlı kullanım veya onaysız endikasyonlar anlamına gelmediği vurgulandı. Bazı GLP-1 ilaçlarının, en az bir sağlık sorunu olan fazla kilolu bireylerde kilo yönetimi için onaylı olduğu ve veri tabanlarının tüm özel reçeteleri kapsamadığı hatırlatıldı.",
-    "2022 yılından itibaren hastalarda tedaviye devam etme süresinde azalma, ilaç değişikliği ve dozaj ayarlamalarında artış gözlemlendi. Bu değişimler, EMA'nın ilaç tedarikiyle ilgili uyarılar yayımladığı dönemle örtüşse de, ilaç eksikliklerinin tedavinin kesilmesindeki tek neden olduğu kanıtlanamadı. EMA, gerçek dünya verileri üzerinden GLP-1 ilaçlarının kullanımını izlemeye devam edeceğini ve cinsiyetler arası yan etki farklılıkları ile kardiyometabolik hastalık yükü üzerine yeni çalışmalar planladığını duyurdu. Güney Kıbrıs'ın dahil edilmediği bu araştırmada, ada genelindeki ilaç kullanımına dair herhangi bir veri yer almadı."
-   ],
-   "n": [
-    "Obezite tedavisinde kullanılan ilaçların kullanım eğilimlerinin ve hasta profillerinin Avrupa genelinde nasıl değiştiğini anlamak açısından kritik veriler sunmaktadır.",
-    "İlaç tedarik sorunları ile tedaviye uyum arasındaki ilişkinin bilimsel verilerle ortaya konulması, sağlık politikaları açısından önem taşımaktadır."
-   ],
-   "t": "2026-11-30T10:02:43.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/71407ebc-ed7d-4156-aa73-a31dfcd9d372.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-94jeok"
-   ]
-  },
-  {
-   "id": "gn-1lft9j5",
-   "kat": "Güney",
-   "b": "Stylianos Constantinou davasında polis çavuşuna hapis cezası",
-   "s": "14 yaşındaki Stylianos Constantinou'nun intiharıyla ilgili davada, ihmali bulunan 58 yaşındaki polis çavuşu üç ay hapis cezasına çarptırıldı.",
-   "p": [
-    "Lefkoşa Bölge Mahkemesi, 2019 yılının Eylül ayında 14 yaşındayken yaşamına son veren Stylianos Constantinou'nun intiharı öncesinde, çocuğun babasına ait av tüfeğine erişimini araştırmayan 58 yaşındaki bir polis çavuşu hakkında kararını açıkladı. Söz konusu polis çavuşu, 15 Ekim tarihinde görevini ihmal ettiği suçlamasını kabul etmişti. Mahkeme, sanığa üç yıl ertelemeli üç ay hapis cezası verilmesine hükmetti.",
-    "Mahkemeye sunulan bilgilere göre, Ayia Varvara Ortaokulu yönetimi, 13 Mayıs 2019 tarihinde Pera Chorio Nisou polis karakolunu arayarak durumu bildirdi. Stylianos, bir öğretmenine iki gün önce babasının av tüfeğiyle intihar girişiminde bulunduğunu itiraf etmişti. Öğretmen, sosyal hizmetler birimine telefonla ulaşamayınca durumu polise haber vermek zorunda kaldı.",
-    "Olay günü nöbetçi amir olan polis çavuşu, kendisine iletilen bilgiyi görevli sosyal hizmet uzmanına aktaracağını belirtti. Yaklaşık iki saat sonra sosyal hizmet uzmanı, öğretmeni arayarak polisin kendisini bilgilendirdiğini teyit etti. Uzman, çocuğun annesinin aileye ait av tüfeklerinin kilitli olduğunu ve çocuğun artık onlara ulaşamayacağını iddia ettiğini aktardı.",
-    "Savcılık makamı, polis çavuşunun kendi başına bir soruşturma yürütmesi gerektiğini vurguladı. Çavuşun ailenin evini ziyaret etmediği, hatta bir astına durumu kontrol etmesi için talimat vermediği belirtildi. Ayrıca savcılık, çavuşun bir sonraki nöbet ekibine olayı üstünkörü anlattığını ve tüfek detayını gizlediğini, bu nedenle görevi devralan memurun herhangi bir işlem yapamadığını ifade etti.",
-    "Sanık avukatı Elias Stefanou, müvekkilinin eylemini 'ciddi bir muhakeme hatası' olarak nitelendirerek, bunun kasıtlı bir görevi kötüye kullanma olmadığını savundu. Stefanou, çavuşun durumu hemen sosyal hizmetlere bildirdiğini ve riskin ortadan kalktığına dair yanlış bir inanca kapıldığını belirtti. Avukat ayrıca, bu ihmalin dört ay sonra gerçekleşen ölümle doğrudan bir bağlantısı olmadığını iddia etti.",
-    "Savunma tarafı, sanığın suçunu kabul etmesini, 1995 yılından beri süren temiz sicilini ve ailesinin tek geçim kaynağı olmasını hafifletici neden olarak sundu. Ayrıca, sanığın işini kaybetmesine yol açabilecek disiplin soruşturması ihtimali de mahkemeye hatırlatıldı. Sanık, delillerin ve tanıkların çakışması nedeniyle diğer sanıklardan ayrı olarak yargılandı.",
-    "Stylianos Constantinou davasında, aralarında polis memurları ve sosyal hizmet görevlilerinin de bulunduğu toplam 11 sanık yargılanıyor. Sanıklar; fiziksel ve zihinsel istismardan ihmale kadar uzanan çeşitli suçlamalarla karşı karşıya bulunuyor. Davanın geri kalan sanıklarının yargılanmasına 7 Aralık tarihinde devam edilecek."
-   ],
-   "n": [
-    "Çocuk koruma mekanizmalarındaki ihmallerin hukuki sonuçlarını gözler önüne seriyor.",
-    "Kamu görevlilerinin çocuk güvenliği konusundaki sorumluluklarının sınırlarını belirliyor.",
-    "Stylianos Constantinou davasındaki geniş kapsamlı yargı sürecinin bir parçası olması nedeniyle önem taşıyor."
-   ],
-   "t": "2026-11-30T10:02:23.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/nicosia-district-court.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1lft9j5"
    ]
   }
  ]
