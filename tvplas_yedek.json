@@ -1,7 +1,57 @@
 {
- "guncel": "2026-12-01T05:58:28.622Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-01T06:20:06.307Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-8vo0ko",
+   "kat": "Güney",
+   "b": "Kakopetria'daki Hırsızlık Olaylarıyla İlgili Bir Kişi Gözaltına Alındı",
+   "s": "Güney Kıbrıs'ın Kakopetria bölgesinde Ekim ayında gerçekleşen hırsızlık olaylarıyla ilgili 49 yaşındaki bir şüpheli yakalandı.",
+   "p": [
+    "Güney Kıbrıs'ın Kakopetria bölgesinde yaşanan hırsızlık vakalarıyla ilgili yürütülen polis soruşturmasında yeni bir gelişme yaşandı. Pazartesi günü gerçekleştirilen operasyon neticesinde, olaylarla bağlantılı olduğu değerlendirilen 49 yaşındaki bir erkek şüpheli yakalanarak gözaltına alındı.",
+    "Yakalanan şahsın, Ekim ayının 7'si ile 11'i tarihleri arasında Kakopetria'da meydana gelen bir dizi hırsızlık ve yağma olayına karıştığı tespit edildi. Söz konusu tarihler arasında gerçekleşen suç faaliyetleri nedeniyle şüphelinin gözaltına alındığı bildirildi.",
+    "Polis tarafından yapılan resmi açıklamalarda, hırsızlık olayları sırasında evlerden çeşitli ev eşyalarının çalındığı bilgisi verildi. Ayrıca evlerde bulunan diğer çeşitli eşyaların da çalınanlar arasında yer aldığı kaydedildi.",
+    "Gözaltına alınan 49 yaşındaki şahıs, emniyetteki işlemlerinin tamamlanmasının ardından adli makamlara sevk edilecek. Şüphelinin, Salı günü Lefkoşa bölge mahkemesine çıkarılacağı açıklandı.",
+    "Lefkoşa'daki mahkemeye sevk edilecek olan şahıs hakkında tutuklama kararı talep edileceği belirtildi. Mahkeme süreciyle birlikte şüphelinin tutukluluk durumu kesinleşmiş olacak."
+   ],
+   "n": [
+    "Bölgedeki hırsızlık vakalarının aydınlatılması ve güvenliğin sağlanması.",
+    "Suç şüphelilerinin yakalanarak yargı sürecine teslim edilmesi.",
+    "Ev eşyalarının çalındığı olaylarla ilgili adaletin tesisi."
+   ],
+   "t": "2026-12-01T05:55:31.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/07/burglar-4194213_1280.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-8vo0ko"
+   ]
+  },
+  {
+   "id": "gn-sm5k42",
+   "kat": "Güney",
+   "b": "Rum Sağlık Sigortası Sistemi'nde Migren İlacı Tedarik Sorunu Yaşanıyor",
+   "s": "Güney Kıbrıs'taki Rum Sağlık Sigortası Sistemi (Gesy) kapsamında kullanılan bir migren ilacının belirli bir ambalajında eksiklik yaşandığı bildirildi. Hastaların tedaviye devam edebilmesi için doktorların yeni reçeteler düzenlemesi gerekiyor.",
+   "p": [
+    "Rum Sağlık Sigortası Sistemi (Gesy) üzerinden migren tedavisi gören hastaların kullandığı belirli bir ilaçta tedarik sorunu ortaya çıktı. Sağlık Sigortası Kuruluşu tarafından yapılan bilgilendirmede, söz konusu ilacın sekizli paketlerinin stoklarda bulunmadığı belirtildi.",
+    "Eksikliği yaşanan ilaç, 75 mg dozunda rimegepant etken maddesini içeren farmasötik bir üründür. Ancak kurum, aynı ilacın ikili paketlerinin stoklarının yeterli düzeyde olduğunu ve mevcut olduğunu açıkladı.",
+    "Sağlık Sigortası Kuruluşu'nun doktorlara gönderdiği duyuruda, sekizli paketlerin yeni stoklarının 2027 yılının Ocak ayı sonunda gelmesinin beklendiği ifade edildi. Bu süre zarfında hastaların mağdur olmaması için belirli önlemler alındı.",
+    "Hastaların kesintisiz hizmet alabilmesi için tedavi eden doktorların müdahalesi zorunlu hale geldi. Gesy'nin bilişim sisteminin, eczanelerde bir ambalaj türünün doğrudan diğeriyle değiştirilmesine izin vermemesi nedeniyle bu işlem gerekiyor.",
+    "Sağlık Sigortası Kuruluşu, tedavi eden hekimlerin hastalar adına yeni ön onay talepleri iletmelerini ve buna uygun yeni reçeteler oluşturmalarını talep etti. Bu prosedür, hastaların ilaç tedarik sürecinin aksamadan devam etmesi için kritik önem taşıyor.",
+    "Sekizli ambalaj için reçetesi bulunan ancak eczanelerde bu ürünü bulamayan hastaların, gerekli düzenlemelerin yapılması amacıyla vakit kaybetmeden doktorlarıyla irtibata geçmeleri gerektiği hatırlatıldı.",
+    "Yapılan işlemin bir ilaç veya etken madde değişikliği olmadığı, sadece ambalaj değişikliği olduğu vurgulandı. Rum Sağlık Sigortası Sistemi, küçük ambalajların şu an hemen temin edilebildiğini ve tedavinin bu şekilde sürdürülebileceğini bildirdi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta migren hastalarının ilaç erişiminde geçici bir aksama yaşanması.",
+    "Sistem kısıtlamaları nedeniyle hastaların ve doktorların ek bürokratik işlemler yapma zorunluluğu.",
+    "İlacın büyük ambalajlarının tedarikinin 2027 yılına kadar sarkması."
+   ],
+   "t": "2026-12-01T05:55:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/gesy-farmaka-5.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-sm5k42"
+   ]
+  },
   {
    "id": "gn-1evy7et",
    "kat": "Güney",
@@ -5153,52 +5203,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-serv67"
-   ]
-  },
-  {
-   "id": "gn-1i8zo0m",
-   "kat": "Güney",
-   "b": "Cyta 2028 yılından itibaren elektrik satmaya başlayacak",
-   "s": "Güney Kıbrıs'ın telekomünikasyon kurumu Cyta, 2028 yılından itibaren hane halklarına ve küçük işletmelere elektrik enerjisi tedarik etmeyi planlıyor.",
-   "p": [
-    "Cyta Başkanı Maria Çiakka, Rum Temsilciler Meclisi Ekonomi Komitesi'nde kurumun 2027 bütçesinin görüşüldüğü toplantıda önemli açıklamalarda bulundu. Çiakka, kurumun 2028 yılından itibaren elektrik enerjisi satışı yapmaya başlamayı hedeflediğini ve gelecek yıl bu doğrultuda gerekli enerji kaynaklarını temin etmek için çalışmaların başlatılacağını belirtti.",
-    "Sunulacak hizmetin özellikle kendi fotovoltaik sistemlerini kurma imkanı olmayan kesimleri hedeflediğini ifade eden Çiakka, apartman dairelerinde yaşayan ailelerin, genç çiftlerin ve küçük ölçekli işletmelerin bu hizmetten yararlanacağını kaydetti. Kurumun enerji tedariki için hibrit bir model üzerinde çalıştığını belirten Çiakka, bu modelin kendi projelerini geliştirmeyi, mevcut tesisleri satın almayı, özel üreticilerle iş birliği yapmayı ve elektrik piyasasından alım yapmayı kapsadığını açıkladı.",
-    "Cyta Başkanı, elektrik piyasasına giriş sürecinde Rum Elektrik Kurumu (AHK) ile iş birliği yapma ihtimalini de dışlamadı. Elektrik alanındaki tüm yatırımların uzman danışmanlar tarafından detaylı bir şekilde incelendiğini vurgulayan Çiakka, stratejik adımların bu doğrultuda atılacağını ifade etti.",
-    "Toplantıda Güney Kıbrıs'taki yüksek enerji maliyetlerinin, veri merkezlerine (data centers) yurt dışından müşteri çekme konusunda caydırıcı bir faktör olduğu da dile getirildi. Çiakka, diğer ülkelerdeki işletmelerin verilerini Güney Kıbrıs'ta barındırmaya ilgi gösterdiğini ancak yüksek enerji fiyatlarının rekabet gücünü sınırladığını belirtti. Cyta'nın halihazırda dört veri merkezi bulunduğunu ve özel sektör ile kamu kurumlarına veri barındırma hizmeti sunduğunu hatırlatan Çiakka, bu hizmetlerin ulusal güvenlik ve veri koruma gereklilikleriyle bağlantılı olduğunu vurguladı.",
-    "Cyta'nın 2027 bütçesi, kurumun dijital dönüşüm, siber güvenlik, ağ geliştirme ve yapay zekanın sorumlu kullanımı gibi alanlara odaklanan stratejik yönelimini yansıtıyor. 2027 yılı için toplam harcamaların 627,4 milyon Euro, sermaye harcamalarının 115,8 milyon Euro ve yatırımların 70 milyon Euro olması öngörülüyor. Kurumun gelirlerinin 478,5 milyon Euro seviyesine ulaşması ve vergi öncesi 40,1 milyon Euro tutarında bir fazlalık elde edilmesi hedefleniyor."
-   ],
-   "n": [
-    "Cyta'nın elektrik piyasasına girmesi, tüketiciler için yeni bir tedarikçi seçeneği ve rekabet ortamı yaratabilir.",
-    "Yüksek enerji maliyetlerinin dijital altyapı yatırımları ve veri merkezi işletmeciliği üzerindeki etkisi, Güney Kıbrıs'ın teknoloji sektörü için kritik bir gündem maddesi olmaya devam ediyor."
-   ],
-   "t": "2026-11-30T11:15:47.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/04/fotovoltaika_ID_1379094.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1i8zo0m"
-   ]
-  },
-  {
-   "id": "gn-q2vc8k",
-   "kat": "Güney",
-   "b": "Aziz Andreas Yortusu: Güney Kıbrıs'ta 65 bin kişi isim gününü kutluyor",
-   "s": "Aziz Andreas'ın anıldığı 30 Kasım tarihinde, Güney Kıbrıs genelinde yaklaşık 65 bin kişi isim gününü kutlamanın sevincini yaşıyor.",
-   "p": [
-    "Güney Kıbrıs'ta bugün, Aziz Andreas'ın yortusu vesilesiyle geniş çaplı kutlamalar gerçekleştiriliyor. İstatistiklere göre, ada genelinde toplam 65 bin kişi bugün isim gününü kutluyor.",
-    "Konuyla ilgili Alpha Enimerosi programına açıklamalarda bulunan ilahiyatçı Theodoros Kiriaku, kutlama yapanların demografik dağılımına dair verileri paylaştı. Kiriaku, Güney Kıbrıs'ta yaklaşık 40 bin erkek ve 25 bin kadının bugün isim günü olduğunu belirtti.",
-    "İlahiyatçı Kiriaku, bu ismin yaygınlığına dair geleneksel bir bakış açısı sunarak, ailelerin çocuklarını vaftiz ettirirken onları Aziz Andreas'a adadıklarını ifade etti. Kiriaku, \"Çocuklarını vaftiz ettirmeye gittiklerinde onu Aziz Andreas'a adarlardı ve bu yüzden çocuğa Andreas ismini vermeyi doğal karşılarlardı\" şeklinde konuştu.",
-    "Aziz Andreas'a yapılan adaklarla ilgili soruları da yanıtlayan Kiriaku, bu ziyaretlerin diğer kutsal mekanlara yapılan ziyaretlerden farklı bir anlam taşıdığını vurguladı. Aziz Andreas'ın Kıbrıslılar için her zaman arzulanan bir destinasyon olmaya devam edeceğini belirten Kiriaku, bölgenin statüsüne dikkat çekti.",
-    "Kiriaku, \"Aziz Andreas, ister özgür olsun ister işgal altında bulunsun, Kıbrıslılar için her zaman arzulanan bir yer olmaya devam edecektir. Özellikle işgal altındayken, yapılan adağın önemi özgür olduğu zamankinden çok daha büyük bir anlam kazanmaktadır\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki yaygın isim gelenekleri ve toplumsal hafızadaki yeri hakkında bilgi sunar.",
-    "Aziz Andreas Manastırı'nın Kıbrıslı Rumlar için taşıdığı dini ve kültürel önemi vurgular."
-   ],
-   "t": "2026-11-30T11:13:09.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/937495152_1479927497684064_1584412106834174355_n.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-q2vc8k"
    ]
   }
  ]
