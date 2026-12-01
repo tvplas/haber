@@ -1,7 +1,129 @@
 {
- "guncel": "2026-12-01T06:38:09.868Z",
+ "guncel": "2026-12-01T07:13:26.058Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-3z8e6c",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece operasyonları: Dört gözaltı ve 102 trafik cezası",
+   "s": "Polis ekipleri tarafından gece boyunca gerçekleştirilen operasyonlarda dört kişi gözaltına alınırken, çok sayıda trafik kuralı ihlali tespit edildi.",
+   "p": [
+    "Güney Kıbrıs genelinde güvenlik güçleri tarafından gece saatlerinde suçla mücadele ve trafik güvenliğini artırmak amacıyla kapsamlı operasyonlar düzenlendi. Yapılan bu operasyonlar kapsamında çeşitli suçlara karıştıkları tespit edilen dört kişi polis tarafından gözaltına alındı. Gözaltına alınan şahısların alkollü araç kullanımı ve yasadışı mülk bulundurma gibi suçlamalarla karşı karşıya olduğu bildirildi.",
+    "Denetimler sırasında polis ekipleri toplamda 278 aracı durdurarak kontrol etti. Bu araçlarda bulunan 355 sürücü ve yolcunun kimlik ve durum sorgulamaları gerçekleştirildi. Yapılan kontroller neticesinde çeşitli suç ve ihlallerden dolayı toplam 102 rapor tutuldu.",
+    "Trafik denetimlerinde sürücülerin hız sınırlarına ve trafik kurallarına uyup uymadığı titizlikle incelendi. Gerçekleştirilen bu kontrollerde 34 sürücüye aşırı hız yapmaktan ceza kesildi. Ayrıca bir sürücünün de alkollü bir şekilde direksiyon başına geçtiği tespit edilerek hakkında yasal işlem yapıldı.",
+    "Emniyet güçleri sadece trafikte değil, aynı zamanda belirlenen adreslerde de denetimler gerçekleştirdi. Bu kapsamda toplam 18 farklı iş yeri ve konut basılarak arandı. Yapılan bu baskınlar sonucunda ilgili mevzuata aykırı durumlar tespit edilerek bir işletme hakkında rapor düzenlendi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta trafik güvenliğini tehdit eden unsurların ve suç oranlarının azaltılması açısından gece denetimlerinin kararlılıkla sürdürüldüğünü gösterir.",
+    "Alkol ve hız gibi kazaya sebep olabilecek kritik ihlallere karşı polisin sıkı denetimler uyguladığını ortaya koyar."
+   ],
+   "t": "2026-12-01T06:52:17.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/police-speeding-radar-4.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-3z8e6c"
+   ]
+  },
+  {
+   "id": "gh-1ywkyof",
+   "kat": "Kıbrıs",
+   "b": "Yunanistan Dışişleri ve Adalet Bakanlıklarına Siber Saldırı Düzenlendi",
+   "s": "Yunanistan'da Dışişleri ve Adalet Bakanlıklarını hedef alan siber saldırılar sonrası Başbakan Kiryakos Miçotakis başkanlığında güvenlik toplantısı yapıldı.",
+   "p": [
+    "Başbakan Kiryakos Miçotakis, dün sabah Maksimos Sarayı’ndaki Başbakanlık Konutu’nda siber saldırı tehditlerini değerlendirmek üzere bir toplantı gerçekleştirdi. Görüşmede siber saldırıların kaynağına dair bilgiler ve uluslararası veriler incelenirken, kurumlar arası iş birliği yöntemleri ele alındı.",
+    "Hükümet Sözcüsü Pavlos Marinakis, söz konusu toplantının önceden planlanmış olağan bir görüşme olduğunu ifade etti. Marinakis, toplantının Dışişleri Bakanlığı ve Adalet Bakanlığına yönelik siber saldırılarla ilgili olduğunu doğrulamadı ve Ulusal Siber Güvenlik Kurumundan aldığı bilgiler doğrultusunda endişe verici bir durumun olmadığını belirtti.",
+    "Dışişleri Bakanlığına yakın kaynaklar, zaman zaman siber saldırı girişimlerinin yaşandığını doğruladı. Bu girişimlerin yalnızca gizlilik derecesi bulunmayan elektronik posta sistemini hedef aldığı ve gizli olmayan belgelere sızma amacı taşıdığı için yüksek önem arz etmediği açıklandı.",
+    "Gizlilik derecesine sahip belgelerin ise çok yüksek güvenlikli ve farklı bir sistem üzerinden iletildiği kaydedildi. Maksimos Sarayı’ndaki toplantıya hakim kaynaklar, ilgili kurumlarla iş birliği içinde tüm önlemlerin alındığını ve bakanlığın gizli sisteminin tamamen koruma altında olduğunu vurguladı.",
+    "Yapılan incelemeler sonucunda siber saldırıların yurt dışındaki internet protokolü (IP) adreslerinden gerçekleştirildiği belirlendi. Saldırıların hangi ülkeden yapıldığı henüz tespit edilemezken, teorik olarak herhangi bir yerden gerçekleştirilmiş olabileceği ifade edildi.",
+    "Yetkililer, siber saldırıların artış eğiliminde olduğunu ve kritik altyapılar ile hassas süreçleri tehdit edebileceğini belirtti. Başbakan Miçotakis, Fortune Greece Initiative kapsamında genç girişimcilerle yaptığı söyleşide, ülkenin bu tehlikelere karşı korunması için katetmesi gereken bir yol olduğunu kabul etti.",
+    "Sınamaların küresel ölçekte olduğunu belirten Miçotakis, kritik altyapıların devlet kurumlarının yanı sıra bankaları ve elektrik şebekelerini de kapsadığını söyledi. Miçotakis, “Ne yazık ki gördüğümüz üzere süpermarketlerin buzdolapları bile buna dahil” diyerek özel sektörle iş birliğinin önemine değindi ve siber güvenlik hizmetlerinin Yunan şirketlerinden tedarik edilmesi gerektiğini vurguladı."
+   ],
+   "n": [
+    "Devlet kurumlarının dijital güvenliğinin ve kritik altyapıların korunmasının önemini ortaya koyuyor.",
+    "Siber saldırıların sadece devlet kurumlarını değil, bankalar ve enerji şebekeleri gibi sivil alanları da tehdit ettiğini gösteriyor.",
+    "Siber güvenlikte yerli tedarik ve özel sektör iş birliğinin stratejik bir ihtiyaç haline geldiğini kanıtlıyor."
+   ],
+   "t": "2026-12-01T06:31:20.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796106666-9278-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1ywkyof"
+   ]
+  },
+  {
+   "id": "gn-1w11abw",
+   "kat": "Güney",
+   "b": "Rum Yönetimi Başkanı Hristodulidis: BM Genel Sekreteri Kıbrıs Görüşmeleri İçin Yol Arıyor",
+   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, BM Genel Sekreteri Antonio Guterres'in Kıbrıs sorununun çözümü için müzakerelerin nasıl yeniden başlatılabileceğini belirlemek amacıyla New York'ta üçlü bir toplantı düzenlediğini açıkladı.",
+   "p": [
+    "New York'ta basın mensuplarına açıklamalarda bulunan Rum Yönetimi Başkanı Nikos Hristodulidis, kendisi, BM Genel Sekreteri Antonio Guterres ve Kıbrıs Türk lideri Tufan Erhurman arasında gerçekleştirilen üçlü toplantının \"çok olumlu bir gelişme\" olduğunu belirtti. Toplantının temel amacının, Kıbrıs'ta bir çözüm için müzakerelerin nasıl yeniden başlatılabileceğini belirlemek olduğunu vurguladı.",
+    "Rum tarafının bu toplantıya tek bir beklentiyle yaklaştığını ifade eden Hristodulidis, amacın müzakerelerin yeniden başlatılmasının ilan edileceği genişletilmiş bir konferansa doğru ilerlemek için gerekli koşulların oluşturulması olduğunu söyledi. Öte yandan Rum Yönetimi Başkanı, Kıbrıs Türk lideri Tufan Erhurman'ın sunduğu teklifin bir \"oyun değiştirici\" olduğu yönündeki iddiasını reddetti.",
+    "Görev süresi yıl sonunda dolacak olan Antonio Guterres'in önemli bir miras bıraktığını kaydeden Hristodulidis, Genel Sekreter'in somut adımlarla müzakerelerin yeniden başlatılmasına olan bağlılığını gösterdiğini belirtti. Rum Yönetimi Başkanı, bu sürecin Birleşmiş Milletler bünyesindeki mevcut süreçler dikkate alınarak kritik bir dönemeçte yürütüldüğünü ekledi.",
+    "Bir sonraki toplantı gerçekleşene kadar BM'nin başında yeni bir genel sekreterin olabileceğine değinen Hristodulidis, Guterres'in toplantıyı düzenleme temelinin BM Güvenlik Konseyi kararları olduğunu hatırlattı. Bu kararların hem mevcut genel sekreter hem de halefi için bağlayıcı olduğunu belirten Hristodulidis, bu görüşün Güvenlik Konseyi daimi üyeleri tarafından da paylaşıldığını ifade etti.",
+    "New York'a Kıbrıs meselesinin özünü tartışmak için geldiğini söyleyen Hristodulidis, Genel Sekreter'in de aynı yaklaşımı benimsediğine inandığını dile getirdi. Kıbrıs meselesinin özünün müzakerelerin yeniden başlatılması olduğunu vurgulayan Hristodulidis, Genel Sekreter'in kendilerini New York ziyareti sonrası ortaya çıkan sonuçlar doğrultusunda davet ettiğini belirtti.",
+    "Toplantının temel hedefinin tekrar altını çizerek belirten Rum Yönetimi Başkanı, öncelikli amacın Kıbrıs meselesinin özü ve müzakerelerin nasıl yeniden başlatılabileceği konusunun ele alınması olduğunu yineledi."
+   ],
+   "n": [
+    "BM Genel Sekreteri'nin görev süresi dolmadan önce müzakereleri canlandırma girişimi, çözüm süreci için kritik bir adım olarak görülüyor.",
+    "Rum Yönetimi ve Kıbrıs Türk liderinin BM çatısı altında bir araya gelmesi, diplomatik hareketliliğin arttığını gösteriyor.",
+    "Toplantının BM Güvenlik Konseyi kararlarına dayandırılması, sürecin uluslararası hukuki çerçevede yürütüldüğünü vurguluyor."
+   ],
+   "t": "2026-12-01T06:29:26.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/chris-gut-1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1w11abw"
+   ]
+  },
+  {
+   "id": "gh-1w0fcvl",
+   "kat": "Kıbrıs",
+   "b": "BM Genel Sekreteri Guterres, KKTC ve GKRY Liderleriyle New York'ta Görüşecek",
+   "s": "BM Genel Sekreteri Antonio Guterres, 10 Aralık tarihinde New York'ta KKTC Cumhurbaşkanı Tufan Erhürman ve GKRY lideri Nikos Hristodulidis ile üçlü bir toplantı gerçekleştirecek.",
+   "p": [
+    "Birleşmiş Milletler Genel Sekreter Sözcüsü Stephane Dujarric, düzenlediği günlük basın toplantısında önemli bir duyuru yaptı. Dujarric, aralık ayı içerisinde New York'ta yapılması planlanan üçlü bir görüşmeye ilişkin detayları paylaştı.",
+    "Yapılan açıklamaya göre, BM Genel Sekreteri Antonio Guterres'in öncülüğünde bir buluşma organize edildi. Söz konusu diplomatik toplantının 10 Aralık tarihinde gerçekleştirileceği bildirildi.",
+    "Görüşmenin yeri olarak New York kentinde bulunan Birleşmiş Milletler binası belirlendi. Toplantı, BM Genel Sekreteri'nin koordinasyonunda aynı mekanda yapılacak.",
+    "Üçlü görüşmenin katılımcıları arasında Kuzey Kıbrıs Türk Cumhuriyeti Cumhurbaşkanı Tufan Erhürman yer alacak. Toplantıya ayrıca Güney Kıbrıs Rum Yönetimi lideri Nikos Hristodulidis de katılım sağlayacak."
+   ],
+   "n": [
+    "Kıbrıs meselesine yönelik üst düzey diplomatik temasların sürdürülmesi.",
+    "BM Genel Sekreteri'nin ara buluculuk rolüyle liderleri bir araya getirmesi.",
+    "KKTC ve GKRY liderlerinin New York'ta resmi bir görüşme gerçekleştirecek olması."
+   ],
+   "t": "2026-12-01T06:20:06.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.JXOis73qFStFPiBAlNyjtg&pid=News",
+   "gk": "Fotoğraf: Haberler",
+   "u": [
+    "1w0fcvl"
+   ]
+  },
+  {
+   "id": "gn-z4zaxx",
+   "kat": "Güney",
+   "b": "Argos Fırtınası Güney Kıbrıs'ta Ulaşımı ve Elektriği Olumsuz Etkiledi",
+   "s": "Güney Kıbrıs'ı etkisi altına alan Argos fırtınası nedeniyle uçuşlarda aksamalar yaşanırken, birçok bölgede elektrik kesintileri meydana geldi ve yüksek kesimlerde ilk kar yağışları görüldü.",
+   "p": [
+    "Argos fırtınası, beraberinde şiddetli yağışlar, fırtınalar, suyla dolan yollar ve yüksek zirvelerde ilk kar yağışlarını getirdi. Gece boyunca etkisini sürdüren yoğun yağışlar ve fırtınalar, dağlık bölgelerin en yüksek noktalarında kar tanelerinin görülmesine neden oldu.",
+    "Polis tarafından yapılan açıklamada, Salı sabahı itibarıyla ana yollarda ciddi bir sorun yaşanmadığı belirtildi. Ancak sürücüler, son saatlerdeki yoğun yağışlar nedeniyle yolların ıslak ve kaygan olabileceği, bazı noktalarda su birikintileri oluşabileceği konusunda uyarıldı. Ayrıca, yol çalışmaları devam eden bölgelerde trafiğin etkilenebileceği hatırlatıldı.",
+    "Güney Kıbrıs'ın birçok bölgesinde elektrik kesintileri yaşandı. Baf bölgesinde dün akşam saat 21.00'den gece yarısına kadar Lemonas, Letymbou, Kallepeia, Houlou, Polemi, Tsada, Stroumpi ve Koili olmak üzere sekiz topluluk elektriksiz kaldı. Daha önce ise Polis Hrisohus ve Akamas belediyesi bölgelerindeki topluluklarda da kesintiler meydana gelmişti.",
+    "Olumsuz hava koşulları nedeniyle uçuşlarda gecikmeler ve rota değişiklikleri yaşandı. Beyrut'tan Larnaka'ya gitmesi planlanan uçuş ile Polonya'dan gelen bir uçuş Baf Havalimanı'na iniş yapmak zorunda kaldı. Manchester'dan Güney Kıbrıs'a gelmesi beklenen bir uçuş ise adadaki şiddetli hava olayları sebebiyle Rodos'a yönlendirildi.",
+    "İtfaiye Sözcüsü Andreas Kettis, ada genelinde ciddi hasar meydana gelmeyen toplam 23 olay yaşandığını ve durumun önceki fırtınalara kıyasla daha sorunsuz ilerlediğini belirtti. Müdahale edilen olayların çoğunlukla suyla dolan yollar, binalardan su tahliyesi, devrilen ağaçlar ve kopan elektrik hatlarıyla ilgili olduğu aktarıldı.",
+    "Olayların ağırlıklı olarak Larnaka'da yoğunlaştığı, ardından Mağusa ve Limasol'da görüldüğü, Baf'ta ise tek bir ağaç devrilme vakası yaşandığı bildirildi. Larnaka EOA Başkanı Andreas Hadjicharaolampous, şehirde özellikle 7-8 noktada yollarda su birikintileri oluştuğunu ve EOA ekiplerinin müdahale için hazır beklediğini ifade etti.",
+    "Sivil Savunma birimleri de Pazar gününden itibaren artırılmış teyakkuz durumuna geçti. Kuvvet Sözcüsü Hara Lazarou, tüm bölgelerde arama ve kurtarma ekiplerinin hazırda bekletildiğini ancak herhangi bir ciddi olayla karşılaşılmadığını açıkladı."
+   ],
+   "n": [
+    "Argos fırtınasının Güney Kıbrıs'taki altyapı, ulaşım ve enerji hatları üzerindeki etkileri görülüyor.",
+    "Hava koşullarının uçuş rotalarını değiştirmesi uluslararası ulaşımı etkiledi.",
+    "Kış mevsiminin gelişiyle birlikte yüksek bölgelerde ilk kar yağışlarının kaydedilmesi dikkat çekiyor."
+   ],
+   "t": "2026-12-01T06:19:11.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/argos-011220-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-z4zaxx"
+   ]
+  },
   {
    "id": "gn-1u6qchr",
    "kat": "Güney",
@@ -98,6 +220,32 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-m4xesv"
+   ]
+  },
+  {
+   "id": "gh-f08ybu",
+   "kat": "Kıbrıs",
+   "b": "Kuzey Kıbrıs'ta Aralık Ayı Serin Hava ile Başladı",
+   "s": "1 Aralık 2026 Salı günü Kuzey Kıbrıs genelinde parçalı ve az bulutlu bir hava hakim olurken, sıcaklıkların düşmesi bekleniyor.",
+   "p": [
+    "Kuzey Kıbrıs genelinde 1 Aralık 2026 Salı günü için hava tahminleri parçalı ve az bulutlu bir gökyüzüne işaret ediyor. Gün boyunca hava sıcaklıklarının 16 ile 17 derece arasında seyredeceği öngörülürken, gece saatlerinde ise sıcaklıkların 11 ile 15 dereceye düşeceği tahmin ediliyor.",
+    "Lefkoşa'da gökyüzü parçalı ve az bulutlu olacak. Sabah saatlerinde sıcaklık 10 derece, hissedilen sıcaklık ise 9 derece olarak kaydedilirken, gündüz 16 ve gece 11 derece sıcaklık bekleniyor. Şehirdeki nem oranı ise yüzde 100 seviyesine ulaştı.",
+    "Gazimağusa'da parçalı bulutlu bir hava hakim olacak. Sabah sıcaklığının 16, hissedilen sıcaklığın ise 15 derece olduğu kentte, gündüz sıcaklığının 17, gece sıcaklığının ise 14 derece olması bekleniyor. Nem oranı burada yüzde 82 olarak belirlendi.",
+    "Girne'de parçalı bulutlu bir hava durumu öngörülüyor. Sabah saatlerinde sıcaklık 11, hissedilen sıcaklık ise 10 derece olarak ölçülürken, gündüz 17 ve gece 15 derece sıcaklık bekleniyor. Bölgedeki nem oranı yüzde 84 olarak kaydedildi.",
+    "Güzelyurt'ta parçalı bulutlu bir gökyüzü hakim olacak. Sabah saatlerinde sıcaklık 13 derece olarak ölçülürken, gündüz 17 ve gece 14 derece sıcaklık bekleniyor. Kentteki nem oranı yüzde 89 olarak açıklandı.",
+    "İskele'de ise parçalı ve az bulutlu bir hava bekleniyor. Sabah sıcaklığının 13 derece olduğu bölgede, gündüz 17 ve gece 12 derece sıcaklık tahmin ediliyor. Nem oranının ise yüzde 93 olduğu bildirildi.",
+    "Saat 07.00 itibarıyla alınan verilere göre rüzgârın en kuvvetli estiği yer Girne olurken, burada hız saatte 30 kilometreye ulaştı. Diğer bölgelerde rüzgâr hızı Güzelyurt'ta 11, Gazimağusa'da 7, Lefkoşa'da 6 ve İskele'de 4 kilometre olarak kaydedildi."
+   ],
+   "n": [
+    "Aralık ayının başlangıcıyla birlikte sıcaklıkların düşmesi günlük yaşamı etkileyebilir.",
+    "Yüksek nem oranları ve rüzgâr hızları bölgelere göre farklılık göstermektedir.",
+    "Hava sıcaklıklarındaki değişimler kıyafet seçimi ve dış mekan aktiviteleri için önem taşımaktadır."
+   ],
+   "t": "2026-12-01T06:11:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/kktc-1-aralik-hava-durumu.jpg",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "f08ybu"
    ]
   },
   {
@@ -5066,149 +5214,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1c7ov25"
-   ]
-  },
-  {
-   "id": "gn-11l12se",
-   "kat": "Güney",
-   "b": "Takma diş kullanımı: Doğru temizlik yöntemleri ve dikkat edilmesi gerekenler",
-   "s": "Takma diş kullanan bireylerin ağız ve diş sağlığını korumak için günlük bakım rutinlerine dikkat etmeleri, olası enfeksiyon ve tahrişleri önlemek adına büyük önem taşıyor.",
-   "p": [
-    "Takma diş kullanımı, günlük ağız hijyeni ihtiyacını ortadan kaldırmaz. Aksine, hem takma dişlerin kendisinin hem de ağız boşluğundaki dokuların sistematik bir bakıma ihtiyacı vardır. Takma dişlerin yüzeyinde zamanla yemek artıkları, mikroorganizmalar ve mikrobiyal plaklar birikebilir. Yetersiz temizlik ise ağız kokusuna, diş etlerinde tahrişe ve mantar enfeksiyonlarının gelişmesine yol açabilir.",
-    "Temizlik işlemi sırasında takma dişin düşüp kırılma riskini en aza indirmek için katlanmış bir havlunun üzerinde veya su dolu bir lavabonun üzerinde tutulması önerilir. Çoğu durumda, ağız içindeki dokuların dinlenmesi için takma dişlerin gece yatmadan önce çıkarılması tavsiye edilir. Takma dişler, diş hekiminin talimatlarına uygun olarak, genellikle suyun içinde veya kullanılan malzemenin türüne göre özel bir solüsyonda muhafaza edilmelidir.",
-    "Temizlik sırasında dikkat edilmesi gereken en önemli noktalardan biri, sıcak su kullanımından kaçınmaktır; çünkü sıcak su takma dişin deforme olmasına neden olabilir. Ayrıca, sıradan çamaşır suyu veya diğer ev tipi temizlik maddelerinin kullanımı kesinlikle önerilmemektedir. Bu tür kimyasallar takma dişin yapısına zarar verebilir.",
-    "Doğal dişler bulunmasa dahi diş etleri, dil ve damak bölgesi her gün yumuşak bir diş fırçası ile temizlenmelidir. Kısmi takma diş kullanan bireylerin, mevcut doğal dişlerini florürlü diş macunu ile fırçalamaya devam etmeleri gerekmektedir. Bu rutin, ağız sağlığının korunması için hayati bir öneme sahiptir.",
-    "Zaman içerisinde diş etlerinde ve çene kemiklerinde meydana gelen değişimler, takma dişin uyumunu etkileyebilir. Ağrı, yaralar, kanama, çiğneme güçlüğü veya takma dişin yerinden oynaması gibi durumlar, vakit kaybetmeden bir diş hekimine başvurmayı gerektirir. Uyum sorunu yaşayan takma dişlerin evde bireysel yöntemlerle onarılmaya veya değiştirilmeye çalışılmaması gerekir.",
-    "Doğal dişi olmayan bireyler için bile düzenli diş hekimi kontrolleri vazgeçilmezdir. Diş hekimi, takma dişin durumunu ve ağız dokularının sağlığını periyodik olarak değerlendirerek gerekli önlemleri alabilir."
-   ],
-   "n": [
-    "Takma dişlerin yanlış temizlenmesi sonucu oluşabilecek mantar enfeksiyonları ve diş eti tahrişleri hakkında kullanıcıları bilgilendirir.",
-    "Takma dişlerin ömrünü uzatmak ve ağız sağlığını korumak için evde yapılabilecek doğru bakım yöntemlerini açıklar.",
-    "Hangi durumlarda profesyonel diş hekimi desteği alınması gerektiği konusunda kritik uyarılar içerir."
-   ],
-   "t": "2026-11-30T12:02:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/dontia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-11l12se"
-   ]
-  },
-  {
-   "id": "gn-uw1aye",
-   "kat": "Güney",
-   "b": "EDEK'te başkanlık seçimi: Sofia Hristodulu Makri tek aday olarak kaldı",
-   "s": "Güney Kıbrıs'ta EDEK partisinin başkanlık seçimlerinde Sofia Hristodulu Makri rakipsiz kalırken, Marios Hannidis üye kayıtlarında usulsüzlük yapıldığı iddiasıyla adaylıktan çekildi.",
-   "p": [
-    "Güney Kıbrıs'ta faaliyet gösteren EDEK partisinde başkanlık yarışı, adaylık sürecinin tamamlanmasıyla netleşti. Mevcut başkan Sofia Hristodulu Makri, başka bir aday çıkmaması nedeniyle yeniden başkanlığa seçildi.",
-    "Partinin başkanlığına aday olmayı planlayan Marios Hannidis ise son anda karar değiştirerek adaylık başvurusunda bulunmadı. Hannidis, bir radyo programına yaptığı açıklamada, parti üye kayıtlarında tahrifat yapıldığını öne sürerek süreci protesto etti.",
-    "EDEK'in 13 Aralık tarihinde gerçekleştireceği Seçim Kongresi'nde, başkanlık dışındaki diğer yönetim kademeleri için oylama yapılacak. Kongre sürecinde iki başkan yardımcılığı pozisyonu için toplam iki aday yarışacak.",
-    "Sofia Hristodulu Makri, iç süreçlerin tamamlanmasıyla birlikte EDEK'in yeni bir döneme girdiğini belirtti. Makri, önceliklerinin siyasi projeler üretmek ve partinin yeni kolektif organlarını aktif hale getirmek olduğunu vurguladı.",
-    "Geçtiğimiz Eylül ayında başlatılan çalışmaların, Seçim Kongresi'nin ardından daha yoğun bir tempoyla devam edeceğini ifade eden Makri, parti içi birlikteliğin önemine dikkat çekti."
-   ],
-   "n": [
-    "Güney Kıbrıs siyasetinde önemli bir yere sahip olan EDEK'teki bu gelişme, partinin iç dengeleri ve gelecekteki siyasi stratejileri açısından belirleyici olacak.",
-    "Adaylıktan çekilen Marios Hannidis'in dile getirdiği üye kayıtlarında tahrifat iddiaları, parti içi demokrasi tartışmalarını yeniden gündeme taşıdı."
-   ],
-   "t": "2026-11-30T11:38:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568059/sofia_xristodulidu_makrh_edek.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-uw1aye"
-   ]
-  },
-  {
-   "id": "gn-10bpq35",
-   "kat": "Güney",
-   "b": "Stavros Dimosthenous cinayeti davasında arama emrinin yasallığı tartışılıyor",
-   "s": "Limasol Ağır Ceza Mahkemesi, Stavros Dimosthenous cinayeti davasında dördüncü sanığın evinde yapılan aramanın hukuka uygunluğunun incelenmesi için 'dava içinde dava' süreci başlatılmasına karar verdi.",
-   "p": [
-    "Limasol Ağır Ceza Mahkemesi, Stavros Dimosthenous cinayeti davasıyla ilgili kritik bir karara imza attı. Mahkeme, davanın dördüncü sanığının konutunda gerçekleştirilen arama emrinin icra koşullarının incelenmesi amacıyla 'dava içinde dava' (trial within a trial) usulünün uygulanmasına onay verdi. Söz konusu hukuki süreç 4 Aralık tarihinde başlayacak.",
-    "Duruşma sürecinin merkezinde, arama emrinin icra ediliş biçimi ve sanığın evinden el konulan delillerin, özellikle de cep telefonunun hukuki durumu yer alıyor. Kıdemli Devlet Avukatı Andreas Hacıkiru, iddia makamı adına yaptığı açıklamada, arama emrinin detaylı incelemesinin ardından, icra koşullarının mahkeme huzurunda sorgulanmasının yerinde olacağını belirtti.",
-    "Savunma tarafı ise itirazlarını iki temel eksene dayandırıyor. İlk olarak, arama emrinde belirtilen konut numarası ile aramanın yapıldığı evin numarasının farklı olduğu iddia ediliyor. Ayrıca savunma, sanığın arama yapılmasına veya evindeki eşyalara el konulmasına hiçbir şekilde rıza göstermediğini vurguladı.",
-    "İkinci eksende ise polis tarafından el konulan delillerin kapsamı sorgulanıyor. Savunma avukatı, arama emrinin sadece belirli kıyafetleri kapsadığını, ancak polisin cep telefonu, cüzdan, kartlar, nakit para ve evdeki güvenlik kameralarına da el koyduğunu ifade etti. Avukat, cep telefonuna el konulması için gerekli yasal yetkilendirmenin bulunmadığını ve bu durumun arama emri talebine eşlik eden yeminde yer almadığını savundu.",
-    "Dava içinde dava sürecinde, iddia makamından iki, savunma tarafından ise bir tanığın dinlenmesi bekleniyor. Bu süreç, aramanın nasıl gerçekleştiği ve delillerin hangi koşullarda toplandığına dair soru işaretlerini gidermeyi amaçlıyor.",
-    "Dava kapsamında Gürcistan asıllı 28 ve 31 yaşlarındaki üç sanık yargılanıyor. Sanıklar; tasarlayarak adam öldürme, suç işlemek için komplo kurma, cinayet işlemek için komplo kurma, ateşli silah ve patlayıcı madde tasarrufu ile kullanımı gibi ağır suçlamalarla karşı karşıya bulunuyor ve halen Merkezi Cezaevi'nde tutuklu bulunuyorlar."
-   ],
-   "n": [
-    "Arama emrinin usulsüzlüğü iddiası, elde edilen delillerin mahkemede geçersiz sayılmasına yol açabilir.",
-    "Dava içinde dava süreci, polis operasyonlarının hukuki sınırlarının belirlenmesi açısından emsal teşkil edebilir."
-   ],
-   "t": "2026-11-30T11:37:17.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/10/dimosthenous-kai-oxima.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-10bpq35"
-   ]
-  },
-  {
-   "id": "gn-lsbq0h",
-   "kat": "Güney",
-   "b": "Baf Belediyesi ile Neapolis Üniversitesi arasında iş birliği protokolü",
-   "s": "Baf Belediyesi ve Neapolis Üniversitesi, eğitim, araştırma ve mesleki gelişim alanlarında ortak projeler yürütmek amacıyla bir iş birliği protokolü imzaladı.",
-   "p": [
-    "Baf Belediyesi'nin '2BeConnected' girişimi ve Güney Kıbrıs'taki üniversitelerle iş birliğini geliştirme çabaları kapsamında, 26 Kasım 2026 tarihinde Baf Belediye Sarayı'nda önemli bir adım atıldı. Baf Belediyesi ile Neapolis Üniversitesi arasında eğitim, araştırma ve mesleki gelişim alanlarında ortak faaliyetler yürütülmesini hedefleyen bir iş birliği protokolü imzalandı.",
-    "Protokole, Neapolis Üniversitesi adına Toplumla Bağlantı ve EMERGE Avrupa Üniversiteler İttifakı'na Entegrasyondan Sorumlu Rektör Yardımcısı Dr. Marios Argiridis imza attı. Baf Belediyesi adına ise imzayı Belediye Başkan Vekili Angelos Onisiforu attı. Yapılan açıklamada, bu anlaşmanın üniversite eğitimi ile yerel yönetimin ihtiyaçlarını ve faaliyetlerini birbirine bağlayan bir çerçeve oluşturduğu belirtildi.",
-    "İş birliği kapsamında, üniversite öğrencilerinin belediye hizmet birimlerinde staj yapabilmelerine olanak tanınacak. Ayrıca, öğrencilerin bitirme tezlerini belediyenin işleyişiyle ilgili gerçek vaka çalışmaları ve konular üzerine hazırlamaları teşvik edilecek.",
-    "Taraflar, ortak eğitim, bilimsel ve mesleki etkinlikler düzenleme konusunda mutabık kaldı. Bunun yanı sıra, araştırma projelerinde iş birliği yapılması, bilgi ve uzmanlık paylaşımı ile iyi uygulama örneklerinin aktarılması kararlaştırıldı. Protokol ayrıca, üniversite öğrencileri ve mezunları için istihdam ve mesleki gelişim fırsatlarının desteklenmesini de kapsıyor.",
-    "Bu imza, Baf Belediyesi'nin '2BeConnected' girişimi aracılığıyla yürüttüğü daha geniş kapsamlı stratejik planın bir parçası olarak değerlendiriliyor. Belediye, bu girişimle akademik camia ile yerel yönetim arasındaki bağı güçlendirmeyi ve bilimsel bilgiyi yerel toplumun yararına kullanmayı hedefliyor.",
-    "Önümüzdeki dönemde, protokolde öngörülen faaliyetlerin koordinasyonu ve hayata geçirilmesi için taraflar arasında iletişim süreci devam edecek. Baf Belediyesi'nin diğer üniversitelerle de benzer iş birlikleri geliştirmek için çalışmalarını sürdüreceği ifade edildi."
-   ],
-   "n": [
-    "Üniversite öğrencilerinin yerel yönetim bünyesinde staj ve tez çalışmalarıyla iş hayatına hazırlanmalarına olanak tanıyor.",
-    "Akademik bilginin yerel yönetim hizmetlerine entegre edilerek belediyecilik faaliyetlerinin geliştirilmesi hedefleniyor.",
-    "Öğrenciler ve mezunlar için yeni istihdam ve mesleki gelişim kanalları açılıyor."
-   ],
-   "t": "2026-11-30T11:37:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568058/87f0da5c_c47b_4e8b_805a_f3d97fdcea51.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-lsbq0h"
-   ]
-  },
-  {
-   "id": "gn-1102ch0",
-   "kat": "Güney",
-   "b": "Sofiya Hristodulu Makri EDEK başkanlığına rakipsiz seçildi",
-   "s": "Güney Kıbrıs'ta faaliyet gösteren EDEK partisinde başkanlık seçimi süreci tamamlandı. Mevcut başkan Sofiya Hristodulu Makri, başka aday çıkmaması üzerine görevine yeniden seçildi.",
-   "p": [
-    "Güney Kıbrıs siyasetinde hareketli saatler yaşanırken, EDEK partisinde başkanlık koltuğu için beklenen gelişme yaşandı. Sofiya Hristodulu Makri, partinin başkanlık görevine yeniden seçilerek koltuğunu korudu.",
-    "Söz konusu gelişme, adaylık başvurularının sona erdiği 30 Kasım 2026 tarihinde, saat 13:00 itibarıyla kesinleşti. Hristodulu Makri, herhangi bir rakip aday çıkmaması nedeniyle normal dönem başkanlığı için yeniden görevlendirilmiş oldu.",
-    "Daha önceki süreçte Marios Hannidis'in de adaylık konusunda bir ilgisi olduğu kamuoyuna yansımıştı. Ancak Hannidis, son aşamada resmi bir adaylık başvurusunda bulunmama kararı aldı.",
-    "Partinin seçimli kurultayının 12 ve 13 Aralık tarihlerinde gerçekleştirilmesi planlanıyor. İki gün sürecek olan bu kurultayda, başkanlık seçimi için sandık kurulmayacak.",
-    "Kurultay kapsamında sandıklar yalnızca genel başkan vekilliği pozisyonu ve merkez komitedeki 28 üyelik için kurulacak. Delegeler, bu boş pozisyonlar için oylarını kullanacaklar."
-   ],
-   "n": [
-    "EDEK partisinin yönetim kadrosundaki belirsizliğin sona ermesi, Güney Kıbrıs siyasi dengeleri açısından önem taşıyor.",
-    "Parti içi seçim sürecinin rakipsiz tamamlanması, mevcut yönetimin parti içindeki gücünü ve konsolidasyonunu gösteriyor."
-   ],
-   "t": "2026-11-30T11:33:49.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/09/sofia.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1102ch0"
-   ]
-  },
-  {
-   "id": "gn-elnbqs",
-   "kat": "Güney",
-   "b": "Black Friday döneminde tüketicilerden şikayet yağdı",
-   "s": "Güney Kıbrıs'ta Black Friday indirimlerinde sahte fiyatlar, stok sorunları ve etiket oyunları tüketicilerin tepkisini çekti.",
-   "p": [
-    "Güney Kıbrıs'ta Black Friday dönemi boyunca Tüketiciler Derneği'ne ulaşan şikayetlerin sayısı çift haneli rakamlara ulaştı. Şikayetlerin büyük bir kısmı, ürünlerin indirim döneminden önce daha düşük fiyatlarla satıldığına dair iddiaları içeriyor. Ayrıca tüketiciler, ödemesini yaptıkları ürünlerin stokta bulunmaması ve raf fiyatı ile kasa fiyatı arasındaki farklılıklar nedeniyle mağdur olduklarını bildirdi.",
-    "Tüketiciler Derneği Hukuk Danışmanı Virjinia Hristu, birçok tüketicinin bu yıl alışveriş yapmak yerine bütçelerini uçak bileti almaya ayırdığını veya alışveriş merkezlerini ziyaret etseler dahi satın alma işlemi gerçekleştirmediklerini belirtti. Hristu, tüketicilerin ürün etiketlerindeki yapışkanları söktüklerinde, ürünlerin önceki günlerde daha ucuz olduğunu fark ettiklerini ifade etti. Bu durumun, 30 günlük referans fiyat kuralının ihlal edilmesinden kaynaklandığı değerlendiriliyor.",
-    "İnternet üzerinden yapılan alışverişlerde de ciddi sorunlar yaşandığı kaydedildi. Tüketiciler, parasını ödedikleri ürünlerin stokta olmadığını sonradan öğrenirken, bazı durumlarda işletmelerin uzun süre stoksuz ürün satmaya devam ettiği belirlendi. Hristu, bu durumu 'açık bir yanıltıcı uygulama' olarak nitelendirdi. Raf ve kasa fiyatı arasındaki farklar konusunda ise derneğin müdahalesiyle tüketicilere fazla ödedikleri tutarların iade edildiği açıklandı.",
-    "Güney Kıbrıs'ta Black Friday indirimlerinin Ekim ayı sonundan bu yana yaklaşık bir ay sürmesi, işletmelerin bir pazarlama aracı olarak kullandığı bir 'Kıbrıs özelliği' olarak değerlendiriliyor. Ülkede yasal bir indirim dönemi zorunluluğu bulunmaması, işletmelere esneklik sağlıyor. Ancak piyasanın küçük olması nedeniyle indirim oranları genellikle yüzde 30 ile yüzde 35 arasında kalıyor; sadece eski stoklarda bu oran yüzde 40'a çıkabiliyor.",
-    "Hristu, tüketicileri 'hayalet şirketler' konusunda uyararak, internette cazip fiyatlarla ürün sunan bu tür oluşumlardan alışveriş yapmanın riskli olduğunu ve para iadesi almanın neredeyse imkansız olduğunu vurguladı. Tüketicilere, ilgilendikleri ürünlerin fiyat değişimlerini en az 30 gün önceden takip etmeleri tavsiye edildi. Ayrıca, satış sonrası hizmet sunmayan veya şikayetlere yanıt vermeyen işletmelere karşı dikkatli olunması gerektiği belirtildi."
-   ],
-   "n": [
-    "Tüketicilerin indirim dönemlerinde yanıltıcı fiyat uygulamalarına karşı bilinçli olması ve 30 günlük fiyat takibi yapması önem taşıyor.",
-    "İnternet alışverişlerinde güvenilir olmayan 'hayalet şirketlere' karşı dikkatli olunması, maddi kayıpların önlenmesi açısından kritik bir rol oynuyor."
-   ],
-   "t": "2026-11-30T11:32:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568056/black_friday_shopping.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-elnbqs"
    ]
   }
  ]
