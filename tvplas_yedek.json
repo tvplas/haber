@@ -1,7 +1,82 @@
 {
- "guncel": "2026-12-01T04:20:47.203Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-01T04:46:55.137Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1nfwb20",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Genelinde Gece Operasyonları: 4 Gözaltı ve 102 Trafik Cezası",
+   "s": "Rum polisi, Güney Kıbrıs genelinde kamu düzenini sağlamak ve suçları önlemek amacıyla gerçekleştirdiği gece operasyonlarında çok sayıda denetim yaptı. Operasyonlar sonucunda dört kişi gözaltına alınırken, trafik kurallarını ihlal eden çok sayıda sürücüye işlem yapıldı.",
+   "p": [
+    "Rum polisi, geçtiğimiz gece Güney Kıbrıs genelinde geniş kapsamlı bir güvenlik operasyonu gerçekleştirdi. Şehir merkezlerindeki kritik noktalarda organize devriyeler atan ekipler, ciddi suçların önlenmesini ve kamu düzeninin korunmasını hedefledi. Bu çalışmalarla aynı zamanda vatandaşların güvenlik hissinin artırılması amaçlandı.",
+    "Yürütülen önleyici polis operasyonları neticesinde toplam dört kişi gözaltına alındı. Gözaltına alınan şahısların alkollü araç kullanma ve yasadışı mülkiyet edinme suçlamalarıyla karşı karşıya olduğu belirtildi.",
+    "Gece boyunca sürdürülen denetimler kapsamında toplam 278 araç durdurularak kontrol edildi. Bu araçlarda bulunan 355 kişi üzerinde kimlik ve güvenlik incelemeleri yapıldı. Ayrıca, suç faaliyetlerini engellemek amacıyla 18 farklı işletme denetlendi ve bu kontroller sonucunda bir adet şikâyet dosyası oluşturuldu.",
+    "Trafik denetimlerinde ise yoğun bir çalışma yürütüldü ve çeşitli trafik ihlalleri nedeniyle 102 kişiye idari işlem yapıldı. Bunun yanı sıra, trafik kurallarının ihlal edildiğine dair 20 farklı olayla ilgili soruşturma başlatıldı.",
+    "Kesilen trafik cezalarının 34'ü hız sınırını aşan sürücülere verildi. Polis ekipleri tarafından gerçekleştirilen incelemeler sonucunda ayrıca 2 araç trafikten men edilerek muhafaza altına alındı.",
+    "Operasyonlar sırasında alkol kontrol noktaları kurularak toplam 126 sürücüye alkol testi uygulandı. Yapılan testler sonucunda bir sürücünün yasal sınırın üzerinde alkollü olduğu tespit edilerek hakkında işlem yapıldı.",
+    "Suçların önlenmesi ve bastırılmasına yönelik polis operasyonlarının her gün devam edeceği bildirildi. Artırılmış polis varlığı, hedef odaklı denetimler ve hızlı operasyonel müdahalelerle vatandaşların korunması ve kamu düzeninin tesisi sağlanmaya çalışılıyor."
+   ],
+   "n": [
+    "Güney Kıbrıs genelinde güvenlik önlemlerinin artırılması.",
+    "Trafik güvenliği ve alkollü araç kullanımına karşı yürütülen sıkı denetimler.",
+    "Kamu düzenini sağlamaya yönelik önleyici polis faaliyetlerinin sürekliliği."
+   ],
+   "t": "2026-12-01T04:32:48.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astinomia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1nfwb20"
+   ]
+  },
+  {
+   "id": "gn-1uxu0nm",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Emeklilik Reformu Tehlikede: 7 Aralık Toplantısı Kritik Önem Taşıyor",
+   "s": "Güney Kıbrıs'ta emeklilik reformunun 1 Ocak 2027'de yürürlüğe girmesi zorlaşırken, gözler 7 Aralık'ta yapılacak olan Çalışma Danışma Kurulu toplantısına çevrildi.",
+   "p": [
+    "Güney Kıbrıs'ta emeklilik reformu süreci, temel meselelerin henüz çözüme kavuşturulamaması ve takvimin daralması nedeniyle kritik bir aşamaya girdi. Reformun hayata geçirilmesi noktasında yaşanan belirsizlikler, sürecin geleceğini tehlikeye atmış durumda.",
+    "Bu kapsamda, Çalışma Danışma Kurulu'nun yapacağı kritik toplantı 7 Aralık tarihine ertelendi. Toplantının ertelenmesiyle birlikte, reformun 1 Ocak 2027 tarihinde yürürlüğe girmesi hedefinin artık oldukça zor olduğu öngörülüyor.",
+    "Sendikal örgütler, yüzeysel değişiklikler yerine daha esaslı bir reform yapılması ve sürecin daha geniş bir toplumsal uzlaşıyla yürütülmesi gerektiğini savunuyor. Sendikaların gündemindeki en önemli maddelerden biri, düşük emekli maaşı alan kişilere yönelik desteklerin artırılmasıdır.",
+    "Sendikalar ayrıca, emeklilik yaşının 63 olarak belirlenmesi ve dul maaşına ilişkin düzenlemelerin yapılması gibi konuların hala askıda olduğunu belirtiyor. Bunun yanı sıra, tüm çalışanları kapsayan genel bir Tedbir Fonu'nun oluşturulması yönünde taleplerini sürdürüyorlar.",
+    "İşverenler ise süreçle ilgili olarak resmi bir hukuki görüşün gelmesini beklediklerini dile getiriyor. İşveren tarafı, katı düzenlemeler yerine teşvik mekanizmalarıyla desteklenen gönüllü düzenlemelerin uygulanmasını destekliyor.",
+    "Reformun uygulanma tarihine yönelik baskılar artarken, 7 Aralık'taki toplantının sonuçları belirleyici bir rol oynayacak. Çözülemeyen temel uyuşmazlıklar, reform sürecinin hedeflenen tarihlerde tamamlanamaması riskini beraberinde getiriyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki emeklilik sisteminin geleceğini ve uygulama tarihini belirleyecek olması.",
+    "Emeklilik yaşı ve düşük maaşlı emeklilere yönelik desteklerin netleşecek olması.",
+    "Sendikalar ve işverenler arasındaki uzlaşmazlıkların sosyal güvenlik sistemini etkileme potansiyeli."
+   ],
+   "t": "2026-12-01T04:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/568336/pension_resized.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1uxu0nm"
+   ]
+  },
+  {
+   "id": "gn-y39bmc",
+   "kat": "Güney",
+   "b": "Baf'ın Pegeia bölgesinde park halindeki araç yangında tamamen kül oldu",
+   "s": "Güney Kıbrıs'ın Baf şehrine bağlı Pegeia bölgesinde gece saatlerinde meydana gelen yangında park halindeki bir otomobil tamamen yanarak kullanılamaz hale geldi.",
+   "p": [
+    "Güney Kıbrıs'ın Baf şehrinde yer alan Pegeia bölgesinde, gece saatlerinde bir araç yangını meydana geldi. Olayın, sabah karşı saat 02.40 sularında gerçekleştiği bildirildi.",
+    "Yangın, bölgede park halinde bulunan bir otomobilde başladı. Alevlerin kısa sürede tüm aracı sardığı belirtildi.",
+    "İhbar üzerine olay yerine intikal eden İtfaiye Teşkilatı ekipleri yangına müdahalede bulundu. Ekiplerin çalışması sonucunda yangın kontrol altına alınarak söndürüldü.",
+    "Yangın sonrası yapılan incelemelerde, otomobilin tamamen yanarak kül olduğu tespit edildi. Araçta herhangi bir parçanın kurtarılamadığı ve tamamen tahrip olduğu kaydedildi.",
+    "Olayla ilgili olarak Baf Suç Araştırma Departmanı (TAE) tarafından soruşturma başlatıldı. Yetkililer, yangının çıkış nedenini belirlemek amacıyla detaylı incelemeler yürütüyor.",
+    "Baf TAE ekipleri, Pegeia Polis Karakolu ile koordineli bir şekilde çalışmaya devam ediyor. Olayla ilgili araştırmaların sürdüğü bildirildi."
+   ],
+   "n": [
+    "Baf bölgesinde meydana gelen maddi hasarlı yangın olayının detaylarının ortaya çıkarılması.",
+    "Yangının çıkış sebebinin belirlenmesi için yürütülen adli soruşturmanın takibi."
+   ],
+   "t": "2026-12-01T04:23:23.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/b_fotia-oxima.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-y39bmc"
+   ]
+  },
   {
    "id": "gn-1cq0ahh",
    "kat": "Güney",
@@ -5116,80 +5191,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1w53sqk"
-   ]
-  },
-  {
-   "id": "gn-1hjmmyk",
-   "kat": "Güney",
-   "b": "Oyun ve Kumarhane Otoritesi Başkanı Tsangarides İçişleri Bakanlığı'na atandı",
-   "s": "Oyun ve Kumarhane Otoritesi'ndeki görev süresi dolan Haris Tsangarides, İçişleri Bakanlığı Daimi Sekreterliği görevine getirildi.",
-   "p": [
-    "Oyun ve Kumarhane Otoritesi'ndeki görev süresini pazartesi günü tamamlayan Haris Tsangarides, salı günü itibarıyla İçişleri Bakanlığı'nın yeni daimi sekreteri olarak göreve başlayacak. Kamu Hizmeti Komisyonu tarafından yapılan atama, Rum Yönetimi Bakanlar Kurulu tarafından da onaylandı.",
-    "Kurumun sürekliliğini sağlamak amacıyla, Oyun ve Kumarhane Otoritesi yönetim kurulu, uyum ve lisanslama birimi başkanı Konstantinos Hrisostomidis'i aynı tarihten itibaren geçerli olmak üzere icra direktörü yardımcısı olarak önerdi.",
-    "Haris Tsangarides, Aralık 2021'de görevinden ayrılan Nick Tofiluk'un ardından Temmuz 2022'de bu görevi devralmıştı. Tsangarides, görevde bulunduğu süre boyunca kurumun yönetiminde kritik bir rol üstlendi.",
-    "Tsangarides'in görev süresi boyunca otorite, Limasol'da inşa edilen Avrupa'nın en büyük entegre kumarhane tesisinin lisanslama süreçlerini koordine etti. Bu proje, bölgedeki oyun sektörü açısından önemli bir dönüm noktası olarak kaydedildi.",
-    "Kurumun son yıllık raporuna göre, otoriteden elde edilen doğrudan devlet geliri 41 milyon Euro seviyesine ulaştı. 2018 ile 2025 yılları arasındaki toplam doğrudan katkı ise 166,4 milyon Euro olarak gerçekleşti.",
-    "Sektördeki büyüme lisans sayılarına da yansıdı. Oyunla ilgili lisanslar son bir yıl içerisinde iki katına çıkarak 2024 yılındaki 222 seviyesinden 2025 yılında 448'e yükseldi."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki oyun ve kumarhane sektörünün denetim mekanizmasında üst düzey bir yönetim değişikliği yaşandı.",
-    "Sektörün devlet gelirlerine sağladığı katkı ve lisans sayılarındaki hızlı artış, bu atamanın ekonomi yönetimi açısından önemini ortaya koyuyor."
-   ],
-   "t": "2026-11-30T10:26:39.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/2411-ΔΤ-Αποχώρηση-Χάρη-Τσαγγαρίδη2.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1hjmmyk"
-   ]
-  },
-  {
-   "id": "gn-1gh7ho1",
-   "kat": "Güney",
-   "b": "Binlerce kişi Apostolos Andreas Manastırı'nda buluştu",
-   "s": "Güney Kıbrıs'ın dört bir yanından gelen binlerce kişi, Dipkarpaz'daki Apostolos Andreas Manastırı'nda düzenlenen dini törene katılarak büyük bir duygusal yoğunluk yaşadı.",
-   "p": [
-    "Dipkarpaz'da bulunan Apostolos Andreas Manastırı, bu yıl da Ortodoksların büyük yortusu vesilesiyle binlerce ziyaretçiye ev sahipliği yaptı. Sabah saatlerinde katılımın düşük olacağına dair yaşanan endişelere rağmen, günün ilerleyen saatlerinde adanın dört bir yanından gelen binlerce inanan, adanın en doğu ucuna akın etti.",
-    "Manastırı ziyaret edenler arasında bulunan DISY'nin Rum Yönetimi Başkan Adayı Averof Neofitu, kutsal mekanda yaptığı açıklamada, \"Apostolos Andreas'ın bu kutsal ve hac mekanında, bölünmüş vatanımızın işgal orduları ve yabancı garantörler olmaksızın özgürleşmesi ve yeniden birleşmesi için tüm gücümüzle mücadele etme taahhüdümüzü yeniliyoruz\" ifadelerini kullandı.",
-    "Dipkarpaz Muhtarı Mihalis Mikelli Panteli, sabah saatlerindeki durgunluğun ardından bölgeye 12 otobüs dolusu insanın ulaşmasının beklendiğini belirtti. Panteli, \"Apostolos Andreas bizi bir kez daha burada buluşturdu, lütfuna sığınarak ibadet etmemizi sağladı. Herkes çok duygusal, insanlar büyük bir heyecan yaşıyor\" şeklinde konuştu.",
-    "Manastırın restorasyon çalışmaları hakkında da bilgi veren Muhtar Panteli, küçük kiliseyi kapsayan ikinci aşamanın ve manastır çevresindeki binaların onarımının tamamlandığını açıkladı. Şu anda manastırın dış çevresini kapsayacak olan üçüncü aşamanın planlanması ve başlatılması bekleniyor.",
-    "Panteli ayrıca, 52 yıldır manastırın bekçiliğini yapan Peder Zaharias'a atıfta bulunarak, bugünkü ibadet ortamının onun çabaları sayesinde mümkün olduğunu vurguladı. Barış ve uzlaşı mesajı veren Muhtar, \"Apostolos Andreas Manastırı, Kıbrıs halklarını, yani Kıbrıslı Rumları ve Kıbrıslı Türkleri birleştiren bir yerdir\" dedi.",
-    "Ziyaretçiler ise duygularını \"İlk kez geliyorum, hislerimi tarif edemiyorum, içimde büyük bir heyecan var\", \"Hayalimi gerçekleştirdim, buraya gelmek bir büyü gibi\" ve \"Maalesef buraya turist gibi geliyoruz, bu çok üzücü. Topraklarımızın özgürleşmesini umuyoruz\" sözleriyle dile getirdi."
-   ],
-   "n": [
-    "Haber, Apostolos Andreas Manastırı'ndaki dini etkinliklerin Kıbrıslı Rumlar için taşıdığı manevi ve siyasi önemi yansıtmaktadır.",
-    "Restorasyon süreci ve bölgedeki güncel gelişmeler hakkında resmi yetkililerden alınan bilgiler, manastırın statüsüne dair güncel durumu özetlemektedir.",
-    "Siyasi figürlerin açıklamaları, adadaki çözüm beklentileri ve toplumsal barış mesajları açısından önem arz etmektedir."
-   ],
-   "t": "2026-11-30T10:25:36.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/LIVE-U-2-KATEXOMENA-DANIILIDIS-IAKOVOS-DILOSI-AVEROF10.51.23-AM11-30-2026_frame_18302.jpeg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1gh7ho1"
-   ]
-  },
-  {
-   "id": "gn-1ejeorl",
-   "kat": "Güney",
-   "b": "Bank of Cyprus CEO'sundan ekonomik büyüme için reform çağrısı",
-   "s": "Bank of Cyprus CEO'su Panikos Hristodulidis, Güney Kıbrıs'ın ekonomik başarısını koruması için yapısal reformlara, nüfus artışına ve teknolojik dönüşüme odaklanması gerektiğini vurguladı.",
-   "p": [
-    "Bank of Cyprus CEO'su Panikos Hristodulidis, Lefkoşa'daki Hilton Oteli'nde düzenlenen 10. Bank of Cyprus İş Liderleri Zirvesi'nde konuştu. Hristodulidis, Güney Kıbrıs'ın ekonomik toparlanmasını sürdürebilmesi için yapısal zayıflıkların giderilmesi, uluslararası işletmelerin ve nitelikli iş gücünün çekilmesi, enerji güvenliğinin artırılması ve teknolojinin benimsenmesi gerektiğini ifade etti. Ülkenin önümüzdeki on yılda rekabetçi kalabilmesi için verimlilik, altyapı ve uluslararası yatırım çekme kapasitesine odaklanan kararların bugünden alınması gerektiğini belirtti.",
-    "Hristodulidis, Güney Kıbrıs için 1,5 milyonluk daha iddialı bir nüfus hedefi konulması gerektiğini savundu. Gerekli altyapı ve kamu hizmetleriyle desteklenen daha büyük bir nüfusun, önemli ekonomik faydalar sağlayabileceğini dile getirdi. 2017 yılındaki ilk zirveye katılan yedi önemli iş liderinin de yer aldığı etkinlikte, son on yılda yaşanan finansal krizden çıkış, teknolojik gelişmeler ve yerel işletmelerin büyümesi gibi konular değerlendirildi.",
-    "Bank of Cyprus'un kendi dönüşümüne de değinen Hristodulidis, bankanın finansal krizin sonuçlarıyla mücadele edip güveni yeniden tesis ederek daha dirençli ve modern bir kurum haline geldiğini anlattı. Takipteki kredilerin azaltılması, sermaye pozisyonunun güçlendirilmesi ve sürdürülebilir kârlılığa dönüşün büyük bir dönüşüm olduğunu vurguladı. Bankanın yıllık yaklaşık 500 milyon euro kâr elde ettiğini, mevduatların arttığını ve temettü dağıtabilecek güçlü bir sermaye yapısına ulaştığını belirtti.",
-    "Başarının kalıcı olmadığını hatırlatan Hristodulidis, \"Bugünün başarısı yarının başarısını garanti etmez\" diyerek, Güney Kıbrıs'ın rehavete kapılmadan rekabet gücünü artırmaya odaklanması gerektiğini söyledi. Moody's gibi kuruluşların değerlendirmelerine atıfta bulunarak, uluslararası şirketlerin ve çalışanların Güney Kıbrıs için önemine dikkat çekti. Koşulların kötüleşmesi durumunda bu yatırımcıların kolayca ülkeden ayrılabileceği uyarısında bulundu.",
-    "Hristodulidis, Güney Kıbrıs'ın cazip kalabilmesi için enerji temini, su arzı ve yeterli eğitim gibi pratik sorunların çözülmesi gerektiğini ifade etti. Ayrıca, yurt dışından işçi alımı prosedürlerinin basitleştirilmesi ve yargı sisteminin hızı ile etkinliği konusundaki endişelerin giderilmesi çağrısında bulundu. Sorumluluğun sadece devlete ait olmadığını, iş dünyasının da yatırımlar ve teknoloji kullanımıyla değişime hazır olması gerektiğini vurguladı.",
-    "Gelecek on yılda finansal kurumları ayıran en önemli faktörün teknoloji olacağını belirten Hristodulidis, yapay zekanın bankacılık hizmetlerinde giderek daha fazla rol oynayacağını öngördü. Bank of Cyprus'un Kıbrıs toplumundaki köklerine bağlı kalarak, uluslararası ve dijital bir iş ortamında müşterilerine daha kapsamlı finansal hizmetler sunan bir yapıya dönüşeceğini ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın ekonomik istikrarı ve gelecekteki büyüme potansiyeli için atılması gereken yapısal reformları özetlemektedir.",
-    "Nüfus artışı, altyapı yatırımları ve iş gücü piyasasının uluslararasılaşması gibi kritik ekonomik hedeflere dair vizyon sunmaktadır.",
-    "Bankacılık sektörünün dijitalleşme ve yapay zeka ile nasıl bir dönüşüm geçireceğine dair stratejik bir bakış açısı sağlamaktadır."
-   ],
-   "t": "2026-11-30T10:25:32.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/Panicos-Nicolaou.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1ejeorl"
    ]
   }
  ]
