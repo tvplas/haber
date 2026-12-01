@@ -1,7 +1,126 @@
 {
- "guncel": "2026-12-01T07:48:33.081Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-01T08:22:58.808Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1ttbynr",
+   "kat": "Güney",
+   "b": "İki buçuk yaşındaki çocuğun idrarında uyuşturucu bulundu: Anne ve baba hakkında soruşturma",
+   "s": "Güney Kıbrıs'ta idrarında kenevir türevlerine rastlanan 2,5 yaşındaki çocuk hastaneye kaldırıldı, anne ve baba gözaltına alındı.",
+   "p": [
+    "Güney Kıbrıs'ta 2,5 yaşındaki bir erkek çocuğunun idrarında kenevir türevlerine rastlanması üzerine başlatılan soruşturma derinleşiyor. Makarios Hastanesi'nde tedavi altına alınan çocuğun babası olan 31 yaşındaki Kongo uyruklu şahıs, Paralimni'deki Mağusa Bölge Mahkemesi'ne çıkarılacak.",
+    "Çocuğun 32 yaşındaki annesi ve babası; çocuğu tehlikeye atmak, ihmalkar ve düşüncesiz davranışlar sergilemek, aile içi şiddet ve uyuşturucu madde bulundurmakla suçlanıyor. Ayrıca baba, Güney Kıbrıs topraklarında yasa dışı olarak ikamet ettiği gerekçesiyle yasa dışı kalış suçuyla da karşı karşıya bulunuyor.",
+    "Olayın nasıl gerçekleştiği henüz gizemini korurken, sekiz gün tutuklu kalacak olan anne, polise verdiği sözlü ifadede çocuğun keneviri halka açık bir alanda bulup tükettiğini öne sürdü. Ancak annenin bu iddiası, soruşturmayı yürüten yetkililer tarafından inandırıcı bulunmuyor.",
+    "Polis ekipleri, çocuğun Derinya'daki evlerinde bulunan uyuşturucu maddeleri ebeveynlerinin dikkatsizliği sonucu tüketmiş olabileceği veya uyuşturucu kullanımının çocuğun yanında gerçekleşmiş olabileceği ihtimalleri üzerinde duruyor. Bu senaryolar en güçlü ihtimaller olarak değerlendirilse de henüz kesin bir bulguya ulaşılamadı ve şüphelilerin gün içerisinde tekrar sorgulanması bekleniyor.",
+    "Olay, Pazar günü sabaha karşı polise gelen bir ihbarla ortaya çıktı. Bir önceki akşam aşırı halsizlik ve uyku hali şikayetiyle ebeveynleri tarafından ambulansla Mağusa Genel Hastanesi'ne götürülen çocuğun yapılan tetkiklerinde idrarında kenevir türevlerine rastlandığı belirlendi.",
+    "Mağusa'daki ilk müdahalenin ardından Lefkoşa'daki Makarios Hastanesi'ne sevk edilen çocuğun sağlık durumunun stabil olduğu bildirildi. Küçük çocuk, olay sonrası Sosyal Refah Hizmetleri'nin koruması altına alındı."
+   ],
+   "n": [
+    "Çocuk ihmali ve istismarı vakalarının ciddiyetini gözler önüne sermesi.",
+    "Ebeveynlerin uyuşturucu kullanımı ve bulundurmasının çocuk sağlığı üzerindeki hayati riskleri.",
+    "Sosyal hizmetlerin çocuk koruma süreçlerinin işleyişi."
+   ],
+   "t": "2026-12-01T08:05:40.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/08/podi_moro_shutterstock_14.7.25.j.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ttbynr"
+   ]
+  },
+  {
+   "id": "gn-6d6027",
+   "kat": "Güney",
+   "b": "Limasol'da Argos fırtınası sınavı: Sel önleme projeleri başarıyla çalıştı",
+   "s": "Limasol'da etkili olan Argos fırtınası sırasında hayata geçirilen sel önleme projeleri, şiddetli yağışlara rağmen şehirde büyük bir su baskını yaşanmasını engelledi.",
+   "p": [
+    "Limasol'da etkili olan Argos fırtınası, şehrin altyapısının dayanıklılığını test etti. Limasol EOA Genel Müdürü Sokrates Metaksas, şiddetli yağışlara rağmen şehirde ciddi bir sel felaketi yaşanmadığını ve sel önleme projelerinin görevini başarıyla yerine getirdiğini açıkladı.",
+    "Metaksas, son yılların en yoğun yağışlarından birinin yaşandığını belirterek, \"Limasol yağışın şiddetine dayandı ve her şey saat gibi çalıştı\" ifadesini kullandı. Şehrin altyapısının bu yoğun yağış karşısında ayakta kaldığını vurgulayan Metaksas, yağmur sularının sorunsuz bir şekilde nehirlere veya denize yönlendirildiğini belirtti.",
+    "EOA ekipleri, olumsuz hava koşullarının başladığı Pazartesi akşamından itibaren teyakkuza geçirildi. Ekipler, yağmur sularının akışını engellememesi için önceden ızgaraların ve kanalların temizlenmesini sağladı. Alınan bu tedbirler sayesinde ekiplerin sahada ekstra bir müdahalede bulunmasına gerek kalmadı.",
+    "Sokrates Metaksas, Limasol'un genelinde ve şehir merkezinde hayata geçirilen iki büyük sel önleme projesinin 2024 yılı içerisinde tamamlanarak teslim edildiğini hatırlattı. Bu projeler, eski SALA ve Limasol bölgesindeki belediyelerin, şehri yıllardır mağdur eden sel baskınlarına karşı yürüttüğü çalışmaların bir parçasıydı.",
+    "Yapılan yatırımların meyvesini verdiğini ifade eden Metaksas, Limasol'un altyapısının şiddetli hava olaylarına karşı direnç gösterdiğini yineledi. Şehrin sel sularından korunması adına atılan adımların, Argos fırtınası gibi zorlu bir sınavı başarıyla geçtiği kaydedildi."
+   ],
+   "n": [
+    "Limasol'daki altyapı yatırımlarının şiddetli hava olaylarına karşı etkinliğini kanıtlaması.",
+    "Şehir merkezindeki sel riskinin, tamamlanan projelerle minimize edildiğinin görülmesi."
+   ],
+   "t": "2026-12-01T08:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/568461/antiplimmirika_ergha_lemesos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-6d6027"
+   ]
+  },
+  {
+   "id": "gn-bk3v1u",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Aralık ayı bale ve sahne sanatlarıyla şenleniyor",
+   "s": "Aralık ayı boyunca Güney Kıbrıs'ın dört bir yanında sergilenecek bale gösterileri, buz şovları ve tiyatro prodüksiyonları izleyicilere renkli bir kış takvimi sunuyor.",
+   "p": [
+    "Güney Kıbrıs'ta Aralık ayı, kültürel etkinlikler, dansçılar, oyuncular ve müzisyenlerin sahnelediği göz alıcı performanslarla dolu bir döneme sahne oluyor. Bu ay boyunca her yaştan izleyiciye hitap eden çok sayıda kış balesi ve festival prodüksiyonu, bölgenin kültürel ajandasını zenginleştiriyor.",
+    "İlk olarak, hem yetişkinleri hem de çocukları büyülemeye hazırlanan İngilizce tiyatro ve sirk gösterisi 'Alice Harikalar Diyarında Buz Üzerinde' ilk kez Güney Kıbrıs'a geliyor. Gösteri, 4 Aralık'ta Larnaka'daki G. Lycourgos Tiyatrosu'nda, 5 Aralık'ta Lefkoşa Belediye Tiyatrosu'nda, 6 Aralık'ta Limasol'daki Pattihio Tiyatrosu'nda ve son olarak 7 Aralık'ta Baf'taki Markideio Tiyatrosu'nda sahnelenecek. İzleyicileri artistik buz pateni, hava akrobasisi ve masal kahramanlarının büyüleyici kostümleri bekliyor.",
+    "Hafta sonunda ise Antoine de Saint-Exupéry’nin efsanevi eseri 'Küçük Prens Buz Üzerinde' ile Lefkoşa ve Limasol'a taşınıyor. 5 ve 6 Aralık tarihlerinde gerçekleşecek gösterilerde; orijinal müzikler, buz akrobatları, LED kostümler ve dostluğun sırrını, sevginin özünü ve hayatın anlamını arayan bir çocuğun hikayesi izleyiciyle buluşacak.",
+    "Limasol, 5 Aralık saat 18.00'de Pattihio Tiyatrosu'nda uluslararası sanatçıların ve İmparatorluk Rus Akademisi'nin katılımıyla gerçekleşecek 'Fındıkkıran Süiti' bale prodüksiyonuna ev sahipliği yapacak. Pyotr İlyiç Çaykovski'nin büyüleyici müzikleri eşliğinde sahnelenecek bu eser, Clara'nın düşler, merak ve dans dolu büyülü yolculuğunu konu alıyor.",
+    "Aralık ayının ilerleyen günlerinde, Bolşoy Tiyatrosu ve Hollanda Ulusal Balesi'nin yıldızları, Celebrity Gala kapsamında bir araya geliyor. 12 ve 13 Aralık'ta Limasol'daki Pattihio Tiyatrosu'nda sahnelenecek 'Fındıkkıran ve Arkadaşları' adlı yapım, Çaykovski'nin en sevilen başyapıtlarını uluslararası bale dansçılarının performanslarıyla birleştirerek tüm aile için teatral bir şölen sunacak.",
+    "Son olarak, Lefkoşa Gençlik Balesi'nin geleneksel kış etkinliği 19 ve 20 Aralık tarihlerinde Lefkoşa Belediye Tiyatrosu'nda gerçekleşecek. 'Büyük Bale Galası'nda La Bayadère, La Esmeralda ve Kuğu Gölü gibi üç ünlü klasik baleden bölümler, Lefkoşa Gençlik Balesi dansçıları ve organizasyonun üyesi olan seçkin dans okullarından gelen öğrenciler tarafından sahnelenecek. Gecelerde ayrıca, bale sanatına duyulan sevgiyi kutlayan seçkin uluslararası konuk sanatçılar da sahne alacak."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki sanatseverler için Aralık ayı boyunca devam edecek olan uluslararası düzeydeki bale ve buz şovlarının tarih ve mekan bilgilerini içerir.",
+    "Lefkoşa, Limasol, Larnaka ve Baf gibi merkezlerde düzenlenecek etkinlikler, bölgedeki kültürel hareketliliği ve tatil dönemi programlarını takip etmek isteyenler için rehber niteliğindedir."
+   ],
+   "t": "2026-12-01T07:53:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/nutcracker-suite-copy.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-bk3v1u"
+   ]
+  },
+  {
+   "id": "gn-bdzbmv",
+   "kat": "Güney",
+   "b": "Rum Çalışma Bakanı Musiuttas'tan kayıt dışı istihdam yasası için yeni adımlar",
+   "s": "Rum Çalışma Bakanı Marinos Musiuttas, kayıt dışı istihdamla ilgili tartışmalı yasa tasarısını meclisten geçirmek için borçlu listesini milletvekilleriyle paylaşmayı ve cezalarda indirime gitmeyi kabul etti.",
+   "p": [
+    "Rum Çalışma Bakanı Marinos Musiuttas, kayıt dışı istihdamla ilgili tartışmalı yasa tasarısını meclisten geçirmek amacıyla siyasi partilerle bir uzlaşı zemini arıyor. Tasarı, Haziran 2017'den bu yana biriken toplam 73 milyon Euro'luk borç yükünü hafifletmeyi hedefliyor. Mevcut durumda 706 borçlu, her gün gecikme başına uygulanan 50 Euro'luk ek ücretler nedeniyle ciddi bir mali yükle karşı karşıya bulunuyor.",
+    "Musiuttas, Rum Temsilciler Meclisi Çalışma Komitesi'ndeki görüşmelerde, borçların silinmesinden faydalanacak olan işveren ve kendi hesabına çalışanların isim listesini milletvekillerine sunacak. Haftalardır talep edilen bu listenin paylaşılması, Bakanlığın önemli bir geri adımı olarak değerlendiriliyor. Kişisel verilerin korunması yasası gereği, bu liste 'gizli' ibaresiyle komite üyelerine teslim edilecek.",
+    "Bakanlığın sunduğu yeni formüle göre, borçlulara 6 aylık bir ödeme süresi tanınacak. Bu süre zarfında borçlular, sadece idari para cezasının iki katına kadar olan tutarı ödeyerek yükümlülüklerini yerine getirebilecekler. Eğer bu süre içinde ödeme yapılmazsa, borçlular tüm ceza miktarını ödemek zorunda kalacak ve haklarında yasal süreç başlatılacak.",
+    "Yasa tasarısına eklenen dört yeni düzenleme ile günlük 50 Euro'luk gecikme cezası kaldırılıyor. Ayrıca, idari para cezasının iki katından fazla ödeme yapmış olan 12 kişiye, toplam 53 bin 300 Euro'luk iade yapılması öngörülüyor. Tasarıda, halihazırda mahkemesi devam eden veya sonuçlanmış davaların nasıl ele alınacağına dair hükümler de yer alıyor.",
+    "Rum Çalışma Bakanlığı, revize edilen tasarının şu anda Hukuk Dairesi tarafından incelendiğini belirtti. DİKO ve ALMA dışındaki tüm partilerin daha önce bloke ettiği tasarının, bu yeni düzenlemelerle kabul görmesi bekleniyor. Hükümet yetkilileri, yasal süreçlerin uzun sürmesi nedeniyle devletin alacaklarını tahsil edememe riskine karşı bu uzlaşının kritik olduğunu vurguluyor."
+   ],
+   "n": [
+    "Kayıt dışı istihdam cezalarının yeniden yapılandırılması, Güney Kıbrıs'taki işletmelerin mali yükümlülüklerini doğrudan etkiliyor.",
+    "Devletin tahsil edemediği milyonlarca Euro'luk alacakların, yasal düzenlemelerle ekonomiye kazandırılması hedefleniyor.",
+    "Siyasi partiler ve hükümet arasındaki bu uzlaşı süreci, iş dünyasındaki yasal yaptırımların gelecekteki işleyişine dair önemli bir emsal teşkil ediyor."
+   ],
+   "t": "2026-12-01T07:50:45.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/marinos-mousiouttas-e1794854758622.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-bdzbmv"
+   ]
+  },
+  {
+   "id": "gn-l5aljt",
+   "kat": "Güney",
+   "b": "Argos Fırtınası Mağusa Bölgesindeki Patates Tarlalarına Zarar Verdi",
+   "s": "Güney Kıbrıs'ı etkisi altına alan Argos fırtınası, Mağusa bölgesindeki patates ekili alanlarda dolu ve su baskınları nedeniyle hasara yol açtı.",
+   "p": [
+    "Güney Kıbrıs'ın Mağusa bölgesinde yer alan patates tarlaları, Argos fırtınasının yol açtığı olumsuz hava koşulları nedeniyle ciddi hasar gördü. Bölgeyi etkisi altına alan sert hava şartları ekili arazilere zarar verdi.",
+    "Pazar günü patates ürünleri dolu yağışıyla vurulurken, pazartesi ve salı günleri devam eden şiddetli yağışlar tarlaları su altında bıraktı. Meydana gelen su baskınları tarlalardaki hasarın boyutunu daha da artırdı.",
+    "Patates üreticileri temsilcisi ve koordinasyon komitesi başkanı Andreas Karyos konuya ilişkin açıklamalarda bulundu. Karyos; Ksifago, Liopetri, Sotira, Paralimni, Derinya, Frenaros ve Vrisules bölgelerindeki arazilerde hasar tespit edildiğini bildirdi.",
+    "Frenaros ve Derinya bölgelerinde yaşanan taşkınların ekili alanlarda ilave zarara yol açtığını belirten Karyos, sürecin olumsuz etkilerine dikkat çekti. Bununla birlikte Karyos, yaşanan olumsuzluklara rağmen yağışların genel anlamda tarımsal ekinler için faydalı olduğunu da sözlerine ekledi."
+   ],
+   "n": [
+    "Mağusa bölgesindeki yedi farklı yerleşim yerinde patates tarlaları dolu ve taşkınlardan etkilendi.",
+    "Su baskınları Frenaros ve Derinya'daki arazilerde hasarın boyutunu artırdı.",
+    "Üretici temsilcileri, fırtına zararına karşın yağışların genel tarımsal üretim için fayda sağladığını belirtti."
+   ],
+   "t": "2026-12-01T07:45:59.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2020/01/flooded-pots-field.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-l5aljt"
+   ]
+  },
   {
    "id": "gn-14bju0j",
    "kat": "Güney",
@@ -144,31 +263,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1w11abw"
-   ]
-  },
-  {
-   "id": "gh-1wz3ot3",
-   "kat": "Kıbrıs",
-   "b": "Meteoroloji Dairesi 1-7 Aralık haftalık hava tahmin raporunu yayımladı",
-   "s": "Meteoroloji Dairesi'nin raporuna göre bugün ülke genelinde alçak basınç sisteminin etkisiyle gök gürültülü sağanak yağışlar bekleniyor.",
-   "p": [
-    "Meteoroloji Dairesi, 1-7 Aralık 2026 tarihlerini kapsayan haftalık hava tahmin raporunu kamuoyuyla paylaştı. Hazırlanan raporla birlikte önümüzdeki günlerin hava durumu detaylandırıldı.",
-    "Bugün ülke genelinin alçak basınç sistemi ve buna bağlı olarak gelişen cephe sisteminin etkisi altında kalacağı öngörülüyor. Bu sistem nedeniyle havanın parçalı ve çok bulutlu bir seyir izlemesi bekleniyor.",
-    "Gökyüzündeki bulutlanmanın yanı sıra sağanak veya gök gürültülü sağanak yağışların etkili olacağı tahmin ediliyor. Yağışların gün içerisinde farklı bölgelerde görülmesi bekleniyor.",
-    "Gün içindeki en yüksek hava sıcaklıklarının iç kesimlerde ve sahillerde 18-21 derece arasında olacağı belirtildi. Dağlık bölgelerde ise sıcaklıkların 13-16 derece dolaylarında seyretmesi öngörülüyor.",
-    "Gece saatlerinde hava sıcaklıklarının daha düşük seviyelere ineceği tahmin ediliyor. İç kesimler ile dağlık bölgelerde en düşük sıcaklıkların 7-10 derece arasında olması bekleniyor.",
-    "Sahil bölgelerinde ise gece sıcaklıklarının 11-14 derece arasında seyredeceği öngörülüyor. Rüzgârın kuzey ve doğu yönlerden orta kuvvette eseceği tahmin ediliyor."
-   ],
-   "n": [
-    "Yağışlar nedeniyle alınacak önlemlerin belirlenmesi.",
-    "Gece sıcaklıklarındaki düşüşe karşı hazırlıklı olunması.",
-    "Haftalık hava durumu planlamasının yapılması."
-   ],
-   "t": "2026-12-01T06:28:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2024/12/resim-2024-12-17-121409396.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1wz3ot3"
    ]
   },
   {
@@ -5126,100 +5220,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-ghkg62"
-   ]
-  },
-  {
-   "id": "gn-1pe3ozi",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta eylül ayı turizm gelirleri 554,1 milyon euroya ulaştı",
-   "s": "Güney Kıbrıs'ta eylül ayında turizm gelirleri yıllık bazda yüzde 10,8 artış gösterirken, yılın ilk dokuz ayındaki toplam gelirlerde yüzde 3,3'lük bir düşüş kaydedildi.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi tarafından açıklanan Yolcu Anketi sonuçlarına göre, eylül ayında turizm gelirleri 554,1 milyon euro seviyesine yükseldi. Geçtiğimiz yılın aynı ayında bu rakam 499,9 milyon euro olarak kaydedilmişti; bu veriler eylül ayında yıllık bazda yüzde 10,8 oranında bir artış yaşandığını ortaya koyuyor.",
-    "Yılın genel performansına bakıldığında ise tablo farklılık gösteriyor. Ocak-Eylül 2026 dönemini kapsayan dokuz aylık süreçte toplam turizm gelirleri 2,87 milyar euro olarak gerçekleşti. Geçen yılın aynı döneminde 2,97 milyar euro olan gelirler, bu yıl yüzde 3,3 oranında bir azalma kaydetti.",
-    "Turist başına yapılan ortalama harcamalarda da yukarı yönlü bir seyir gözlemlendi. İstatistik Servisi verilerine göre, eylül 2026'da turist başına düşen harcama 953,84 euroya ulaştı. 2025 yılının aynı ayında bu miktar 876,01 euro seviyesindeydi ve bu durum harcamalarda yüzde 8,9'luk bir artışa işaret ediyor.",
-    "Birleşik Krallık, eylül ayında toplam turist gelişlerinin yüzde 31,7'sini oluşturarak Güney Kıbrıs'ın en büyük turizm pazarı olma özelliğini korudu. İngiliz turistlerin günlük ortalama harcaması ise 125,53 euro olarak hesaplandı.",
-    "İsrail, yüzde 18,1'lik pay ile turizmde ikinci sırada yer aldı. İsrailli turistler, günlük ortalama 191,39 euro harcama ile Güney Kıbrıs'ın en büyük üç turizm pazarı arasında en yüksek günlük harcamayı yapan grup oldu.",
-    "Listenin üçüncü sırasında ise yüzde 7,2'lik pay ile Polonya yer aldı. Polonyalı turistlerin kişi başı günlük ortalama harcaması ise 100,10 euro olarak kayıtlara geçti."
-   ],
-   "n": [
-    "Turizm gelirlerindeki aylık artışın, yılın ilk dokuz ayındaki genel düşüşü telafi edip edemeyeceği konusunda sektör için önemli bir gösterge sunuyor.",
-    "Ülke ekonomisi için kritik öneme sahip olan turizm pazarındaki harcama eğilimleri ve turist profili hakkında güncel veriler sağlıyor."
-   ],
-   "t": "2026-11-30T12:44:04.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/03/tourismos.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1pe3ozi"
-   ]
-  },
-  {
-   "id": "gn-wghky6",
-   "kat": "Güney",
-   "b": "Kötü hava koşulları nedeniyle elektrik kesintileri yaşanıyor",
-   "s": "Güney Kıbrıs'ta etkili olan şiddetli fırtına elektrik şebekesinde arızalara yol açtı. Rum Elektrik Kurumu (AHK) ekipleri kesintileri gidermek için sahada çalışmalarını sürdürüyor.",
-   "p": [
-    "Güney Kıbrıs genelinde etkisini gösteren olumsuz hava koşulları, elektrik dağıtım şebekesinde çeşitli aksaklıklara neden oldu. Rum Elektrik Kurumu (AHK) bünyesindeki teknik ekipler, meydana gelen arızaları gidermek ve enerji akışını yeniden sağlamak amacıyla teyakkuza geçti.",
-    "AHK Basın Sözcüsü Hristina Papadopulu, konuyla ilgili yaptığı açıklamada, Mağusa bölgesinde yaşanan elektrik arızasının giderildiğini belirtti. Limasol bölgesindeki kesintiler için ise ekiplerin çalışmalarının devam ettiğini ve arızanın yaklaşık iki saat içerisinde giderilmesinin öngörüldüğünü ifade etti.",
-    "Papadopulu, saat 14:20 itibarıyla Baf bölgesinde de yeni bir arıza meydana geldiğini duyurdu. Bu kesintiden Afrodit Hamamları, Poli Hrisohus, Prodromi, Neo Horio ve Druşa bölgelerinin etkilendiği belirtildi. Baf'taki arızaların giderilmesi için de yaklaşık iki saatlik bir sürenin gerekeceği tahmin ediliyor.",
-    "Yaşanan elektrik kesintilerinin temel nedeninin kötü hava koşulları ve bölgede etkili olan şiddetli rüzgarlar olduğu açıklandı. AHK, meteorolojik uyarılar doğrultusunda tüm teknik ekiplerini hazır durumda bekletiyor.",
-    "Turuncu alarm seviyesinin yürürlükte olması nedeniyle AHK, olası yeni arızalara karşı önlemlerini artırdı. Kurum, vatandaşlardan gelen çağrıları daha hızlı yanıtlayabilmek adına telefon merkezindeki personel sayısını da takviye etti."
-   ],
-   "n": [
-    "Olumsuz hava koşullarının altyapı üzerindeki etkileri hakkında güncel bilgi sağlar.",
-    "Elektrik kesintisi yaşanan bölgelerdeki vatandaşlar için arıza giderme süreleri hakkında bilgilendirme yapar.",
-    "Rum Elektrik Kurumu'nun acil durum müdahale kapasitesi ve hazırlıkları hakkında detay sunar."
-   ],
-   "t": "2026-11-30T12:44:03.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/02/ahk.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-wghky6"
-   ]
-  },
-  {
-   "id": "gn-frupe",
-   "kat": "Güney",
-   "b": "Ulusal Zehir Danışma Merkezi 1 Ocak'tan itibaren 24 saat kesintisiz hizmet vermeye başlayacak",
-   "s": "Güney Kıbrıs'ta Ulusal Zehir Merkezi, 1 Ocak 2027 tarihinden itibaren haftanın yedi günü 24 saat boyunca uzman rehberlik hizmeti sunacak. Vatandaşlar ve sağlık profesyonelleri acil durumlarda 1401 numaralı hattı arayabilecek.",
-   "p": [
-    "Bir çocuğun yanlışlıkla ilaç yutması, bir yetişkinin iş yerinde tehlikeli kimyasallara maruz kalması veya yaşlı bir bireyin ilaçlarını yanlış dozda alması gibi olaylar anlık tehlikeler yaratabilir. Bu gibi durumlarda kişilerin veya yakınlarının ilk ve belki de en kritik dakikalarda nasıl hareket etmesi gerektiği büyük önem taşımaktadır. 1 Ocak 2027 tarihinden itibaren bu soruların yanıtı, günün veya gecenin herhangi bir saatinde 1401 telefon hattının diğer ucunda yer alacak. Kıbrıs'ta ilk kez Ulusal Zehir Merkezi, haftanın yedi günü 24 saat esasına göre faaliyete geçerek hem vatandaşlara hem de sağlık profesyonelerine uzman rehberlik sağlayacak.",
-    "Bu önemli gelişme, Ulusal Ambulans Hizmeti Yasası'nın uygulanması kapsamında hayata geçirilmektedir. Rum Sağlık Bakanlığı, mevcut tüm Kıbrıs'ı kapsayan 1401 telefon numarasını muhafaza ederek hizmetin kapsamını genişletme yönünde adımlar atmaktadır. Vatandaşlar olası bir zehirlenme durumunda ya da ilaçlar, evsel kimyasallar ve bitki koruma ürünleri gibi maddelere maruz kalındığında merkezle iletişim kurabilecek. Bu sayede yapılması gereken müdahaleler konusunda uzman talimatları alabilecekler."
-   ],
-   "n": [
-    "Zehirlenme vakalarında ilk dakikalarda doğru müdahalenin hayat kurtarıcı olması",
-    "1401 numaralı hattın 7 gün 24 saat kesintisiz olarak ulaşılabilir kılınması",
-    "Hem vatandaşlar hem de sağlık çalışanları için uzman desteği sağlaması"
-   ],
-   "t": "2026-11-30T12:41:53.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/dilitiriaseis-ousies.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-frupe"
-   ]
-  },
-  {
-   "id": "gn-1e1yi7t",
-   "kat": "Güney",
-   "b": "Cyta'dan 2027 yılı için 627 milyon euroluk bütçe planı",
-   "s": "Güney Kıbrıs'ın kamu telekomünikasyon kurumu Cyta, 2027 yılı bütçesinde altyapı, enerji ve yapay zeka yatırımlarına 70 milyon euro ayırdı.",
-   "p": [
-    "Cyta, 2027 yılı bütçesini onay için Rum Temsilciler Meclisi'ne sundu. Toplam 627,4 milyon euro olarak belirlenen bütçe içerisinde 115,8 milyon euroluk sermaye harcaması ve 70 milyon euroluk planlı yatırım kalemi yer alıyor. Kurum, bu bütçeyle telekomünikasyon altyapısı, veri merkezleri, enerji ve yapay zeka alanlarında genişlemeyi hedefliyor.",
-    "Bütçe sunumunu gerçekleştiren Cyta Yönetim Kurulu Başkanı Maria Çakka, kurumun finansal gücünün stratejik yatırımları kendi öz kaynaklarıyla finanse etmesine olanak tanıdığını belirtti. Çakka, bu süreçte kurumun finansal bağımsızlığının korunduğunu ve ekonomik faaliyetlerin sürdürülebilir bir şekilde desteklendiğini ifade etti. Kurumun 478,5 milyon euro gelir elde etmesi ve vergi öncesi 40,1 milyon euro kâr açıklaması öngörülüyor.",
-    "Yatırım öncelikleri arasında telekomünikasyon ağlarının geliştirilmesi, siber güvenlik ve dijital dönüşümü destekleyen teknolojik çözümler bulunuyor. Cyta, mevcut altyapısını ve teknik kapasitesini kullanarak veri merkezleri ile uluslararası bağlantı alanlarında daha etkin olmayı planlıyor. Ayrıca, yapay zekanın sorumlu bir şekilde benimsenmesi ve bu teknolojinin gelecekteki gelişim fırsatları arasında konumlandırılması hedefleniyor.",
-    "Stratejik önceliklerden bir diğeri ise elektrik piyasasına giriş hazırlıkları olarak açıklandı. Bütçe duyurusunda bu girişin ticari düzenlemeleri veya takvimi hakkında detaylı bilgi verilmedi. Bununla birlikte, kurumun bilgi birikimini ve deneyimini kullanarak Güney Kıbrıs'ın dijital ve yeşil dönüşümüne katkı sağlamayı amaçladığı vurgulandı.",
-    "Maria Çakka, yatırımların zamanında hayata geçirilmesinin, uygun denetim ve hesap verebilirlik ilkeleriyle yürütülmesinin önemine dikkat çekti. Sorumlu finansal yönetim ve şeffaflığın kurumun temel prensipleri olduğunu belirten Çakka, Cyta'nın yerel işletmelerle iş birliği, istihdama destek, vergi ödemeleri ve devlete sağlanan temettüler yoluyla ekonomiye katkı sunmaya devam edeceğini ifade etti.",
-    "Kurum ayrıca, toplumun genelinde teknolojiye eşit erişimi teşvik etme ve dijital becerileri güçlendirme konusundaki sosyal sorumluluk çalışmalarına da değindi. Cyta'nın 2027 bütçesi, hem kamu hem de özel sektörün değişen ihtiyaçlarına yanıt vererek ülkenin ekonomik ve teknolojik ilerlemesini desteklemeyi amaçlıyor."
-   ],
-   "n": [
-    "Cyta'nın elektrik piyasasına girmeye hazırlanması, Güney Kıbrıs enerji sektöründe rekabetin artabileceğine işaret ediyor.",
-    "Kurumun 70 milyon euroluk yatırım planı, dijital altyapı ve yapay zeka alanlarında teknolojik dönüşümü hızlandırmayı hedefliyor.",
-    "Kamu kurumunun finansal bağımsızlığını koruyarak devlete temettü ve vergi sağlaması, ekonomi üzerindeki doğrudan etkisini gösteriyor."
-   ],
-   "t": "2026-11-30T12:37:59.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/CYTA-3.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1e1yi7t"
    ]
   }
  ]
