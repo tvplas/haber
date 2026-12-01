@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-01T05:42:13.929Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-01T05:58:28.622Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1evy7et",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta ana yollarda trafik akışı normal seyrediyor",
+   "s": "Polis, yoğun yağışlar nedeniyle sürücüleri ıslak ve kaygan zeminlere karşı dikkatli olmaları konusunda uyardı.",
+   "p": [
+    "Güney Kıbrıs genelindeki ana yol ağlarında 1 Aralık 2026 Salı sabahı itibarıyla trafik akışının sorunsuz bir şekilde devam ettiği bildirildi. Polis tarafından yapılan açıklamada, ana arterlerde herhangi bir tıkanıklık veya ciddi bir aksaklık yaşanmadığı belirtildi.",
+    "Bölgede etkili olan yoğun yağışlar nedeniyle sürücülerin dikkatli olmaları gerektiği vurgulandı. Yağışların etkisiyle yol yüzeylerinin ıslak ve kaygan hale geldiği, bazı noktalarda ise su birikintileri oluşabileceği konusunda uyarı yapıldı.",
+    "Trafik akışının, devam eden yol çalışmaları bulunan bölgelerde yer yer etkilenebileceği kaydedildi. Sürücülerin bu tür çalışma alanlarında hızlarını düşürmeleri ve trafik işaretlerine riayet etmeleri istendi.",
+    "Polis, olası trafik kazalarının önüne geçmek amacıyla tüm sürücüleri Trafik Kanunu'na uymaya ve trafik levhalarına göre hareket etmeye çağırdı. Kurallara uyulmasının güvenli bir sürüş için kritik öneme sahip olduğu hatırlatıldı.",
+    "Yapılan bilgilendirmenin yayınlandığı an itibarıyla geçerli olduğu ifade edildi. Hava koşullarının değişken yapısı nedeniyle yol durumunun gün içerisinde değişebileceği göz önünde bulundurulmalıdır."
+   ],
+   "n": [
+    "Yoğun yağışların yarattığı kaygan zemin riski, sürücülerin kaza yapma ihtimalini artırıyor.",
+    "Yol çalışmalarının devam ettiği bölgelerde trafik akışının yavaşlaması, sürücülerin planlamalarını etkileyebilir.",
+    "Değişken hava koşulları, yol güvenliği konusunda anlık dikkat ve tedbir gerektiriyor."
+   ],
+   "t": "2026-12-01T05:39:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/568373/kykloforiako_autokinhtodromos_1.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1evy7et"
+   ]
+  },
+  {
+   "id": "gn-18xjfll",
+   "kat": "Güney",
+   "b": "Baf'ın Peyia bölgesinde park halindeki araç yandı",
+   "s": "Baf'ın Peyia beldesinde gece saatlerinde park halindeki bir otomobil çıkan yangın sonucu tamamen kullanılamaz hale geldi.",
+   "p": [
+    "Güney Kıbrıs'ın Baf bölgesine bağlı Peyia'da gece saatlerinde bir araç yangını meydana geldi. Salı günü saat 02.40 sularında park halindeki bir otomobilde henüz belirlenemeyen bir nedenle yangın çıktı.",
+    "Olayın bildirilmesi üzerine bölgeye itfaiye ekipleri sevk edildi. İtfaiye ekiplerinin müdahalesi sonucunda yangın kontrol altına alınarak söndürüldü.",
+    "Yangın sonucunda araçta büyük çaplı maddi hasar meydana geldi ve otomobil tamamen kullanılamaz hale geldi. Olayda herhangi bir yaralanma bildirilmedi.",
+    "Polis ekipleri, yangının çıkış nedenini belirlemek amacıyla olay yerinde incelemelerine başladı. Yangının kundaklama mı yoksa teknik bir arızadan mı kaynaklandığına dair soruşturma devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki güvenlik ve asayiş durumuna dair güncel bir gelişmedir.",
+    "Araç yangınlarının nedenlerine ilişkin yürütülen soruşturma süreci hakkında bilgi vermektedir."
+   ],
+   "t": "2026-12-01T05:38:24.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/04/car-fire.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-18xjfll"
+   ]
+  },
   {
    "id": "gn-1n5b23d",
    "kat": "Güney",
@@ -25,6 +71,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1n5b23d"
+   ]
+  },
+  {
+   "id": "gn-1ky81hm",
+   "kat": "Güney",
+   "b": "Kakopetria'da evlerden hırsızlık yapan 49 yaşındaki şahıs tutuklandı",
+   "s": "Güney Kıbrıs'ın Kakopetria bölgesinde çok sayıda eve girerek hırsızlık yaptığı tespit edilen 49 yaşındaki bir kişi polis tarafından gözaltına alındı.",
+   "p": [
+    "Güney Kıbrıs polisi, Kakopetria bölgesinde meydana gelen dört ayrı ev açma ve hırsızlık vakasıyla ilgili yürüttüğü soruşturma kapsamında 49 yaşındaki bir şahsı tutukladı. Söz konusu suçların 7 Ekim 2026 ile 11 Ekim 2026 tarihleri arasında işlendiği belirlendi.",
+    "Yapılan incelemelerde, hedef alınan evlerden çeşitli ev eşyaları ve farklı türde değerli nesnelerin çalındığı tespit edildi. Polis ekipleri, elde edilen bulgular ışığında 49 yaşındaki şüpheli hakkında mahkemeden tutuklama emri çıkardı.",
+    "Mahkeme kararı doğrultusunda gözaltına alınan şahıs, soruşturmanın sağlıklı bir şekilde yürütülebilmesi amacıyla tutuklu olarak cezaevine gönderildi. Şüphelinin emniyetteki işlemleri devam ediyor.",
+    "Tutuklanan şahsın, bugün Lefkoşa Kaza Mahkemesi huzuruna çıkarılması bekleniyor. Mahkemeden şüpheli hakkında tutukluluk emri talep edileceği bildirildi.",
+    "Olayla ilgili geniş çaplı soruşturma Güzelyurt Polis Müdürlüğü'ne bağlı Adli Şube (TAE) ekipleri tarafından sürdürülüyor. Ekiplerin bölgedeki incelemeleri devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki güvenlik zafiyetlerine karşı vatandaşların ev güvenliği konusunda daha dikkatli olması gerektiğini hatırlatıyor.",
+    "Polis teşkilatının hırsızlık suçlarına yönelik yürüttüğü operasyonel süreçlerin işleyişi hakkında bilgi veriyor."
+   ],
+   "t": "2026-12-01T05:18:34.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/kakopetria-astynomia-arxeio.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1ky81hm"
    ]
   },
   {
@@ -5130,78 +5199,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-q2vc8k"
-   ]
-  },
-  {
-   "id": "gn-vhdqop",
-   "kat": "Güney",
-   "b": "İki buçuk yaşındaki çocuğun idrarında uyuşturucu tespit edildi: Anne tutuklandı, baba aranıyor",
-   "s": "Gazimağusa'da iki buçuk yaşındaki bir erkek çocuğunun idrarında kenevir türevlerine rastlanması üzerine soruşturma başlatıldı. Anne gözaltına alınırken, 2024 yılından beri Güney Kıbrıs'ta yasadışı bulunan baba aranıyor.",
-   "p": [
-    "Gazimağusa Kaza Mahkemesi, idrarında kenevir türevleri tespit edilen iki buçuk yaşındaki bir erkek çocuğunun 32 yaşındaki annesi hakkında sekiz günlük tutukluluk emri verdi. Anne Pazar günü gözaltına alınırken, çocuğun babasının polis tarafından aranmasına devam ediliyor.",
-    "Gazimağusa Polis Müdürlüğü Adli Şube Sorumlusu Andreas Konstantinu, olayın Pazar günü sabah saat 04.00 sularında polise gelen bir ihbarla başladığını belirtti. Çocuğun aşırı uyku hali ve halsizlik şikayetiyle ebeveynleri tarafından çağrılan ambulansla Gazimağusa Devlet Hastanesi'ne kaldırıldığı ifade edildi.",
-    "Hastanede yapılan tıbbi tetkikler sonucunda çocuğun idrarında kenevir türevlerine rastlandı. Olayın ardından çocuk, gözetim altında tutulmak üzere Lefkoşa'daki Makarios Hastanesi'ne sevk edildi ve sağlık durumunun stabil olduğu bildirildi.",
-    "Soruşturma kapsamında her iki ebeveyn hakkında da tutuklama emri çıkarıldı. Anne Pazar günü öğleden sonra yakalanırken, baba halen firari durumda. Söz konusu kişilerin yabancı uyruklu olduğu ve babanın 2024 yılından bu yana Güney Kıbrıs'ta yasadışı olarak ikamet ettiği belirlendi.",
-    "Ailenin yaşadığı evde yapılan aramalarda ise herhangi bir suç unsuruna rastlanmadı. Çocuk şu an Sosyal Refah Hizmetleri'nin koruması altına alınmış durumda.",
-    "Gazimağusa Adli Şube ekipleri, çocuğun vücuduna bu maddelerin hangi koşullar altında girdiğini netleştirmek amacıyla yürüttüğü soruşturmayı sürdürüyor."
-   ],
-   "n": [
-    "Çocuk ihmali ve istismarı vakalarının ciddiyetini gözler önüne sermesi açısından önem taşıyor.",
-    "Güney Kıbrıs'taki yasadışı ikamet eden yabancı uyruklu bireylerle ilgili güvenlik ve denetim sorunlarını gündeme getiriyor.",
-    "Uyuşturucu maddelerin çocukların sağlığı üzerindeki tehlikeli etkilerine dair toplumsal farkındalık oluşturuyor."
-   ],
-   "t": "2026-11-30T11:04:31.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/05/meghan-thompson-S7AD-1ZKbzI-unsplash-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-vhdqop"
-   ]
-  },
-  {
-   "id": "gn-88wlxb",
-   "kat": "Güney",
-   "b": "DİSİ'de adaylık krizi: Karusos'tan 'ifşa' tehdidi, Diplaros'tan diyalog çağrısı",
-   "s": "Güney Kıbrıs'ta DİSİ yönetimi, başkanlık seçimlerinde Averof Neofitu'nun adaylığına karşı çıkan parti mensuplarına yönelik izlenecek yöntem konusunda ikiye bölündü.",
-   "p": [
-    "DİSİ yönetimi içerisinde yer alan iki üst düzey isim, partinin başkanlık seçimlerindeki resmi adayı Averof Neofitu'yu desteklemeyen parti mensuplarına yönelik nasıl bir tutum sergilenmesi gerektiği konusunda farklı görüşler ortaya koydu. DİSİ Başkan Yardımcısı Yannis Karusos, parti içindeki muhalifleri 'Truva atı' olarak nitelendirerek, Neofitu'nun adaylığını sabote etmeye çalışanları 'ifşa etme' (name and shame) yöntemiyle tehdit etti.",
-    "Karusos, Sigma kanalına yaptığı açıklamada, üst düzey parti yetkilileri için tabanın kararına saygı göstermek adına Averof Neofitu'yu desteklemekten başka bir seçenek bulunmadığını vurguladı. Karusos, 'çifte oynayan' kişiler için partiden ihraç talep edeceğini belirterek, bu yaptırımın sadece sıradan seçmenleri değil, doğrudan üst düzey parti yetkililerini kapsadığını net bir şekilde ifade etti.",
-    "Karusos'un bu sert çıkışına, DİSİ Başkan Vekili Efthimios Diplaros'tan yanıt gecikmedi. ANT1 kanalına konuşan Diplaros, parti içindeki birliğin tehditler veya ihraçlar yoluyla değil, anlayış ve diyalogla sağlanabileceğini savundu. Diplaros, farklı bir tercih yapmayı düşünen parti üyelerine karşı izlenmesi gereken doğru yolun dışlama değil, ikna süreci olduğunu belirtti.",
-    "Diplaros ayrıca, Yorgos Pamboridis'in Cumartesi akşamı yaptığı ve 'DİSİ'ye iyi şanslar' temennisini içeren açıklamasına da değindi. Pamboridis'in bu sözlerini bir arkadaşa ve dava arkadaşına iyi şanslar dilemek olarak yorumlayan Diplaros, 'Yorgos Pamboridis DİSİ'dedir' ifadesini kullandı. Diplaros, Pamboridis'in kısa bir süre öncesine kadar aynı parti çatısı altında adaylık mücadelesi verdiğini hatırlattı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın en büyük siyasi partilerinden biri olan DİSİ'deki iç çekişmeler, yaklaşan başkanlık seçimleri öncesinde parti disiplini ve birlik arayışının ne kadar kırılgan olduğunu gösteriyor.",
-    "Parti yönetimi arasındaki 'ihraç' ve 'diyalog' eksenli fikir ayrılığı, DİSİ'nin seçim sürecindeki stratejisini ve seçmen üzerindeki etkisini belirleyecek kritik bir faktör olarak öne çıkıyor."
-   ],
-   "t": "2026-11-30T10:59:17.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/diplaros-karousos-1.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-88wlxb"
-   ]
-  },
-  {
-   "id": "gn-1vz5zuu",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Başkanı Hristodulidis'in tanıklık çağrısı iptal edildi",
-   "s": "Lefkoşa Ceza Mahkemesi, kuzeydeki mülklerin gaspı davasında yargılanan Alman vatandaşı Ewa Isabella Kunzel'in davasında, Rum Yönetimi Başkanı Nikos Hristodulidis'e yapılan tanıklık çağrısını iptal etti.",
-   "p": [
-    "Lefkoşa Ceza Mahkemesi, Pazartesi günü aldığı kararla, Rum Yönetimi Başkanı Nikos Hristodulidis'in, kuzeydeki Rum mülklerinin gasp edilmesiyle suçlanan bir Alman kadının davasında tanık olarak dinlenmesi için yapılan çağrıyı iptal etti. Geçtiğimiz hafta tebliğ edilen çağrı, Hristodulidis'in 1 Aralık Salı günü mahkemede hazır bulunmasını gerektiriyordu. Ancak Yargıç Nikolas Georgiadis, tarafların başkanın kamuoyuna yaptığı açıklamaların mahkemeye nasıl sunulacağı konusunda uzlaşmaya varması üzerine bu kararı iptal etti.",
-    "Sanık Ewa Isabella Kunzel, sahte mülk işlemleri, mülk sahiplerinin rızası olmadan mülklerin hukuka aykırı kullanımı ve kara para aklama dahil olmak üzere toplam 46 ayrı suçlamayla karşı karşıya bulunuyor. Sanığın avukatı Sotiris Argiru, başkanın mahkemeye çağrılmasını talep ederek, bu tür davaların açılmasının bir hükümet politikası olduğunu ve meselenin sadece hukuki değil, siyasi bir boyut taşıdığını kanıtlamayı amaçlıyordu. Argiru, başkanın bizzat mahkemeye gelmesine gerek kalmaması için savcılığa başkanın açıklamalarını içeren üç video ve bir yazılı beyan sunduğunu belirtti.",
-    "Savcı Elli Papagapiou, başkanın bazı açıklamalarının İsrailli müteahhit Simon Aykut davasıyla ilgili olduğunu ifade etti. Papagapiou, başkanın ifadelerini parçalar halinde değil, bütünüyle toplayarak savunma tarafına ileteceğini kaydetti. Savcı ayrıca, Hristodulidis'in bu davada 'zorunlu bir tanık' statüsünde olmadığını vurguladı. Avukat Argiru ise kendisinin sadece mevcut davayla ilgili üç materyale odaklandığını belirterek, savcılığı eldeki delilleri büyük bir dosya yığını içinde boğmaya çalışmakla suçladı.",
-    "Mahkemede savunma tarafının adli bilişim uzmanı Aleksis Mavros da dinlendi. Mavros, polisin sanığın bilgisayarlarından ele geçirilen yaklaşık 16 milyon dosya arasından sadece 36 tanesini seçtiğini belirtti. Uzman, bu dosyaların Kunzel'in bizzat bu belgeleri oluşturduğuna veya bunlara eriştiğine dair doğrudan bir kanıt sunmadığını savundu. Mavros, Almanya'daki iki farklı noktada yapılan aramalarda bilgisayarlardan disklerin alındığını ve incelemeden önce özel yazışmaların çıkarılması talimatıyla Güney Kıbrıs'a gönderildiğini aktardı.",
-    "Adli bilişim laboratuvarlarının talimatları uyguladığını ancak farklı bir sıra izlediğini belirten Mavros, özel yazışmaların 10 milyondan fazla dosyadan oluşan tüm veri seti işlendikten sonra çıkarıldığını ifade etti. Müfettişlerin uzmanlardan arama işlemini tarih veya anahtar kelimelerle sınırlandırmasını istemediğini ve Alman yönergelerinde belirtilen olay yerinde ön inceleme prosedürünün uygulanmadığını vurguladı. Kunzel, Temmuz 2024'te Larnaka Havalimanı'nda tutuklandığından beri cezaevinde bulunuyor ve Eylül ayında yapılan son tahliye talebi de temyiz mahkemesi tarafından reddedildi.",
-    "Aynı mahkeme daha önce, sanığın bagajında yapılan aramanın anayasal haklarını ihlal ettiğine ve bu nedenle elde edilen delillerin kabul edilemez olduğuna hükmetmişti. Ancak mahkeme, Almanya'da delil toplamak için kullanılan Avrupa soruşturma emirlerinin hukuka uygun olarak düzenlendiğine karar vermişti."
-   ],
-   "n": [
-    "Kuzeydeki mülklerin kullanımıyla ilgili davalarda Rum yönetiminin siyasi tutumunun hukuki sürece etkisi tartışılıyor.",
-    "Dijital delillerin toplanması ve işlenmesi sürecindeki usulsüzlük iddiaları, benzer davaların geleceği açısından emsal teşkil edebilir.",
-    "Rum Yönetimi Başkanı'nın mahkemeye çağrılması, davanın sadece mülkiyet değil, siyasi bir politika meselesi olarak görülmesi açısından dikkat çekici bir gelişme oldu."
-   ],
-   "t": "2026-11-30T10:54:10.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/Christodoulides-EU-leaders-meet-for-informal-summit-on-artificial-intelligence-in-Dublin.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1vz5zuu"
    ]
   }
  ]
