@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-01T13:27:45.607Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-01T13:52:02.373Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
   {
    "id": "gn-uimaz7",
@@ -23,6 +23,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-uimaz7"
+   ]
+  },
+  {
+   "id": "gn-1hu9yaq",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 79 BMW aracı için acil Takata uyarısı",
+   "s": "Güney Kıbrıs'ta aralarında BMW markasının da bulunduğu 79 araç, tehlikeli Takata hava yastıkları nedeniyle acilen hizmet dışı bırakılıyor.",
+   "p": [
+    "Güney Kıbrıs'ta üretici firma kararıyla tehlikeli Takata hava yastıkları barındıran 79 adet BMW marka araç geri çağrıldı ve bu taşıtların sahiplerine derhal trafikte kullanılmamaları yönünde talimatlar verildi. Yaşanan bu durum üzerine Rum Yönetimi Ulaştırma, İletişim ve Bayındırlık Bakanlığına bağlı olan Tör Oδικών Μεταφορών (Tadım Otağı / Ulaşım Dairesi - TÖM) resmi bir açıklama yayımladı.",
+    "TÖM tarafından yapılan resmi bilgilendirmeye göre, ülkedeki resmi distribütör konumundaki Char. Pilakoutas Ltd şirketinden gelen son bilgiler doğrultusunda acil adımlar atıldı. İlgili devlet dairesi, söz konusu tehlikeli durumdan doğrudan etkilenen toplam 79 adet aracın teknik uygunluk sertifikalarını ve muayene belgelerini resmen iptal etti.",
+    "Araç sahiplerinin can güvenliğini tehdit eden bu ciddi problem sebebiyle, otomobil sahiplerinin acil bir şekilde harekete geçmesi istendi. Vatandaşların, resmi BMW dağıtıcısı olan Char. Pilakoutas Ltd firmasıyla ivedilikle irtibata geçerek gerekli olan talimatları almaları gerektiği vurgulandı.",
+    "Yapılan resmi duyurularla birlikte, tehlike arz eden bu araçların listesinin incelenmesi ve sürücülerin durumlarını kontrol etmesi istendi. Ulaşım Dairesi yetkilileri, listede adı geçmeyen bazı araçlar için de ilerleyen dönemlerde farklı takiplerin veya uyarıların olabileceğini hatırlattı."
+   ],
+   "n": [
+    "Patlama riski taşıyan Takata hava yastıkları sürücülerin ve yolcuların hayatını doğrudan tehlikeye atmaktadır.",
+    "Teknik uygunluk belgeleri iptal edilen araçların trafiğe çıkması yasal olarak yasaklanmıştır.",
+    "Araç sahiplerinin yetkili bayii ile iletişime geçerek gerekli güvenlik değişimlerini ivedilikle yaptırması gerekmektedir."
+   ],
+   "t": "2026-12-01T13:20:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/568683/takata2e16d0bafill_1600x900.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1hu9yaq"
    ]
   },
   {
@@ -72,6 +95,57 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1r3gsdu"
+   ]
+  },
+  {
+   "id": "gn-pvnhyp",
+   "kat": "Güney",
+   "b": "Legionella enfeksiyonuyla mücadele eden bebek 57 gün sonra taburcu edildi",
+   "s": "Güney Kıbrıs'taki Makarios Hastanesi'nde 57 gün boyunca yenidoğan yoğun bakım ünitesinde tedavi gören bebek, nadir görülen Legionella enfeksiyonunu yenerek taburcu oldu.",
+   "p": [
+    "Makarios Hastanesi'nde tedavi gören bir bebek, yenidoğan yoğun bakım ünitesinde (NICU) geçirdiği 57 günlük sürecin ardından Cuma günü taburcu edildi. Okypy tarafından yapılan açıklamada, bebeğin Legionella bakterisinin neden olduğu son derece nadir ve ağır bir enfeksiyona karşı başarılı bir tedavi gördüğü belirtildi.",
+    "Devlet sağlık hizmetleri organizasyonu, yenidoğan bebeğin ağır solunum yetmezliği geliştirdiğini bildirdi. Vakanın karmaşıklığının, tıbbi ekip için önemli zorluklar ortaya çıkardığı ifade edildi.",
+    "Okypy sözcüsü Haralambos Harilau, \"prematüre yenidoğanın iyileştikten sonra hastaneden taburcu edildiğini\" açıkladı. Bebek için erken dönemde hedeflenmiş antimikrobiyal ilaç kullanımı, özel solunum desteği ve inhale nitrik oksit (iNO) içeren kişiselleştirilmiş bir tedavi planı uygulandı.",
+    "Okypy, uzun süreli hastaneye yatışın ardından elde edilen başarılı sonucun, ünitenin klinik uzmanlığını ve personel arasındaki multidisipliner iş birliğinin etkinliğini kanıtladığını belirtti. Bu durumun, özellikle karmaşık ve kritik yenidoğan vakalarını yönetme yeteneğini yeniden teyit ettiği vurgulandı.",
+    "Söz konusu bebeğe Ekim ayı ortasında Lefkoşa'daki özel bir hastanede Lejyoner hastalığı teşhisi konulmuştu. Lefkoşa Polikliniği daha sonra yaptığı açıklamada, laboratuvar ve epidemiyolojik incelemelerin, su şebekesi ile Lejyoner hastalığı teşhisi konulan bebek vakası arasında herhangi bir bağlantı kanıtı bulamadığını bildirdi.",
+    "Lejyoner hastalığı, temel olarak solunum sistemini etkileyen ve zatürreye neden olan bakteriyel bir enfeksiyondur. Bakteri suda büyür ve esas olarak kontamine olmuş su damlacıklarının solunması yoluyla yayılır.",
+    "Hastalığın olası kaynakları arasında duşlar, musluklar, sıcak su sistemleri ve özellikle bakımlarının yetersiz yapıldığı büyük binalardaki soğutma kuleleri yer almaktadır."
+   ],
+   "n": [
+    "Nadir görülen ve ağır seyreden bir enfeksiyonun yenidoğan bir bebekte başarıyla tedavi edilmesi.",
+    "Yenidoğan yoğun bakım ünitelerindeki klinik uzmanlığın ve multidisipliner çalışmanın hayati önemi.",
+    "Lejyoner hastalığının yayılma yolları ve su sistemleri bakımının halk sağlığı açısından kritik rolü."
+   ],
+   "t": "2026-12-01T13:14:02.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/03/baby-infant.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-pvnhyp"
+   ]
+  },
+  {
+   "id": "gn-u0p4yu",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 2030 elektrik krizi kapıda: Dhekelia ve 34. Madde çözüm olabilir mi?",
+   "s": "Güney Kıbrıs, 2029 sonunda sona erecek çevresel muafiyetler nedeniyle 2030 yılından itibaren ciddi bir elektrik arz güvenliği sorunuyla karşı karşıya kalabilir.",
+   "p": [
+    "Güney Kıbrıs, Ocak 2030 itibarıyla ciddi bir elektrik arz güvenliği sorunuyla yüzleşmeye hazırlanıyor. Dhekelia ve Vasilikos santrallerindeki yaklaşık 720 MW'lık yaşlanan üretim kapasitesi, çevresel muafiyetlerin 2029 sonunda dolması nedeniyle devre dışı kalma riski taşıyor. Bu kapasitenin güvenilir alternatifler olmadan kaybedilmesi, ülkeyi yoğun talep dönemlerinde veya ekipman arızalarında elektrik kesintileriyle karşı karşıya bırakabilir.",
+    "Avrupa Birliği'nin endüstriyel emisyon kuralları kapsamındaki muafiyetlerin sona ermesi, geleneksel enerji üretiminin önemli bir kısmını devre dışı bırakacak. Güneş enerjisi ve bataryalar bu açığı bir nebze azaltabilse de, güneş enerjisi akşam saatlerinde arzı garanti edemiyor ve bataryalar uzun süreli düşük yenilenebilir enerji üretimi dönemlerini karşılayamıyor. Bu nedenle, yaz zirveleri ve aşırı hava koşulları gibi kritik saatlerde gerçek anlamda kullanılabilir kapasiteyi belirlemek için bağımsız bir yeterlilik değerlendirmesi yapılması gerekiyor.",
+    "Kıbrıs Elektrik Kurumu (EAC), Dhekelia için toplam 81 MW kapasiteli üç Siemens ünitesi tedarik etme sürecinde. Ancak 2028 ve 2029 yıllarına yayılması beklenen ekipman teslimatlarının yanı sıra, yakıt bağlantıları, elektrik işleri ve test süreçlerinin tamamlanması kritik önem taşıyor. Planlanan 160 MW'lık iki ek ünitenin ise henüz tedarik, finansman ve teslimat süreçleri netleşmediği için 2030 yılındaki arz açığını kapatıp kapatamayacağı belirsizliğini koruyor.",
+    "Rum yönetimi, piyasa yatırımlarının ihtiyaçları karşılayamadığı durumlarda ek elektrik kapasitesi sağlamak için 34. Madde'yi devreye sokacağını açıkladı. Ancak bu madde, AB'nin çevresel gerekliliklerini ortadan kaldırmıyor veya ekipman tedarik sürelerini kısaltmıyor. Büyük üretim ünitelerinin kurulumu yıllar sürebileceği için, acil durum alımları yüksek maliyetli yakıt ve uzun vadeli taahhütler nedeniyle tüketicilere daha pahalıya mal olabilir.",
+    "Uzmanlar, Dhekelia'daki bazı ünitelerin 2030-2031 yılları için acil durum rezervi olarak tutulmasını öneriyor. Bunun için AB nezdinde yasal bir zemin oluşturulması ve Avrupa Komisyonu ile erken görüşmelere başlanması şart. Şubat 2028'deki başkanlık seçimleri nedeniyle siyasi geçiş sürecinin yaşanacağı göz önüne alındığında, mevcut hükümetin depolama ve şebeke projelerini hızlandırarak alternatifleri şimdiden hazırlaması gerektiği vurgulanıyor.",
+    "2031 sonrasında sistemin temelden değişmesi bekleniyor; doğal gazın petrolün yerini alması ve yenilenebilir enerji ile ara bağlantıların artması öngörülüyor. Ancak bu durum, yedek kapasite ihtiyacını tamamen ortadan kaldırmıyor. 2030 için acil olarak alınan jeneratörlerin ilerleyen yıllarda atıl kalma riski bulunuyor. Bu nedenle, 2027-2035 dönemini kapsayan bağımsız bir ekonomik modelleme ile hem 2030'daki kesintileri önleyecek hem de uzun vadede en düşük maliyeti sağlayacak enerji karmasının belirlenmesi gerekiyor."
+   ],
+   "n": [
+    "2030 yılından itibaren yaşanabilecek olası elektrik kesintileri, hane halkı ve sanayi için ciddi bir enerji arz güvenliği riski oluşturuyor.",
+    "Acil durum alımlarının yüksek maliyetleri, tüketicilerin elektrik faturalarına ek yük olarak yansıma potansiyeli taşıyor.",
+    "Siyasi seçim takvimi ile enerji yatırımlarının çakışması, uzun vadeli planlamanın aksamasına ve enerji krizinin derinleşmesine neden olabilir."
+   ],
+   "t": "2026-12-01T13:13:13.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/comment-ellinas-The-ageing-generating-units-at-Dhekelia-power-plant-face-restrictions-from-January-2030.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-u0p4yu"
    ]
   },
   {
@@ -167,28 +241,6 @@
    ]
   },
   {
-   "id": "gh-1xqdjkc",
-   "kat": "Kıbrıs",
-   "b": "Çamlıbel-Girne ana yolunda trafik uyarısı: Çamurlu yağmur suları ve çakıllar tehlike saçıyor",
-   "s": "Sağanak yağışların etkili olduğu Çamlıbel-Girne ana yolunda, yola biriken çamurlu sular ve çakıllar nedeniyle sürücülere dikkatli olmaları çağrısı yapıldı.",
-   "p": [
-    "1 Aralık 2026 tarihinde Lefkoşa'da paylaşılan bilgilere göre, bölgede etkisini gösteren sağanak yağışlar ulaşımı olumsuz etkiledi. Çamlıbel-Girne ana yolunda yağışlar nedeniyle ciddi bir trafik riski oluştuğu bildirildi.",
-    "Yol yüzeyinde biriken çamurlu yağmur suları ve yola taşınan çakıllar, sürücüler için tehlikeli bir ortam yaratıyor. Bu durumun araçların yol tutuşunu zorlaştırdığı ve kaza riskini artırdığı belirtiliyor.",
-    "Polis ekipleri, söz konusu güzergâhı kullanacak olan sürücüleri yavaş seyretmeleri konusunda uyardı. Sürücülerin trafik güvenliğini sağlamak adına dikkatli olmaları gerektiği vurgulandı.",
-    "Bölgedeki olumsuz hava koşullarının devam etmesi nedeniyle, trafiğe çıkacak vatandaşların trafik işaret ve işaretçilerine uymaları büyük önem taşıyor. Yetkililer, özellikle virajlı bölgelerde hızın düşürülmesi gerektiğini hatırlatıyor."
-   ],
-   "n": [
-    "Güzergâhı kullanan sürücülerin kaza riskine karşı önlem almasını sağlar.",
-    "Yol üzerindeki çamur ve çakıl birikintilerinin yaratabileceği kayma tehlikesine karşı uyarıcı niteliktedir."
-   ],
-   "t": "2026-12-01T13:00:11.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/c44bc37e-70ac-46d7-a4c2-2c41fae9d6c8.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1xqdjkc"
-   ]
-  },
-  {
    "id": "gn-8fjzmd",
    "kat": "Güney",
    "b": "Pilakoutas: Yapay zeka ve otonom sürüş otomotiv sektörünü yeniden şekillendirecek",
@@ -239,31 +291,6 @@
    ]
   },
   {
-   "id": "gh-1n46e7v",
-   "kat": "Kıbrıs",
-   "b": "Dışişleri Bakanı Hakan Fidan Brüksel'de NATO toplantısına katılacak",
-   "s": "Dışişleri Bakanı Hakan Fidan, NATO Ankara Zirvesi sonrası müttefikler arasındaki ilk üst düzey temas için Brüksel'e gidiyor.",
-   "p": [
-    "Dışişleri Bakanı Hakan Fidan, yarın Belçika'nın başkenti Brüksel'de bulunan NATO Karargahı'nda gerçekleştirilecek olan NATO Dışişleri Bakanları Toplantısı'na iştirak edecek. Söz konusu toplantı, NATO Ankara Zirvesi'nin ardından müttefik ülkeler arasındaki ilk üst düzeyli diplomatik temas olma özelliğini taşıyor.",
-    "Toplantı kapsamında NATO Ankara Zirvesi'nde alınan kararların sonuçları detaylı bir şekilde gözden geçirilecek. Ayrıca Avrupa-Atlantik güvenliği ekseninde yaşanan güncel gelişmeler kapsamlı olarak değerlendirilecek ve Ukrayna'ya sağlanan desteğin devamlılığı hususunda fikir alışverişinde bulunulacak.",
-    "Bakan Fidan'ın Brüksel'deki temasları sırasında çeşitli ikili ve çok taraflı görüşmeler yapması planlanıyor. Bu görüşmelerin, ittifak üyeleri arasındaki iş birliğini pekiştirmesi hedefleniyor.",
-    "NATO Dışişleri Bakanları Toplantısı, iki ayrı oturum şeklinde icra edilecek. 32 NATO üyesi ülkenin dışişleri bakanlarının katılımıyla düzenlenecek olan Kuzey Atlantik Konseyi oturumunda, ittifakın temel öncelikleri masaya yatırılacak.",
-    "Toplantının ana gündem maddeleri arasında, özellikle Karadeniz bölgesi başta olmak üzere Avrupa-Atlantik güvenliğini doğrudan ilgilendiren son gelişmelerin yer alması bekleniyor. Bakanların bu başlıklar altında stratejik bir değerlendirme yapması öngörülüyor.",
-    "Müttefik ülkelerin dışişleri bakanları, Balkanlar'daki mevcut durumu da gündemlerine alacaklar. Ayrıca Orta Doğu bölgesi başta olmak üzere, ittifakın güney istikametindeki güvenlik tablosu da toplantıda detaylıca ele alınacak."
-   ],
-   "n": [
-    "NATO Ankara Zirvesi sonrası alınan kararların takibi ve uygulanması açısından kritik bir aşamayı temsil ediyor.",
-    "Karadeniz, Balkanlar ve Orta Doğu gibi Türkiye'yi doğrudan ilgilendiren bölgelerdeki güvenlik stratejilerinin belirlenmesinde rol oynuyor.",
-    "Ukrayna'ya yönelik destek politikalarının güncellenmesi ve müttefikler arası koordinasyonun sağlanması açısından önem arz ediyor."
-   ],
-   "t": "2026-12-01T12:57:18.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/6751153d-487d-48d1-a86f-6c4a02da5de5.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1n46e7v"
-   ]
-  },
-  {
    "id": "gn-1o5vzvg",
    "kat": "Güney",
    "b": "Kuzey Kıbrıs'ta olumsuz hava koşulları nedeniyle okullar tatil edildi",
@@ -308,6 +335,30 @@
    "gk": "Fotoğraf: Gündem Kıbrıs",
    "u": [
     "aal4ea"
+   ]
+  },
+  {
+   "id": "gn-k0hse4",
+   "kat": "Güney",
+   "b": "Avrupa Birliği'nin yeni bütçe teklifi için henüz somut bir plan yok",
+   "s": "Avrupa Birliği'nin 2028-2034 dönemini kapsayan uzun vadeli bütçesi üzerindeki müzakereler tıkanırken, yeni bir teklif sunulacağına dair resmi bir plan bulunmuyor.",
+   "p": [
+    "Rum Yönetimi Başkanlığı Basın Bürosu Direktörü Viktor Papadopulos, Avrupa Konseyi Başkanı Antonio Costa'nın Avrupa Birliği'nin yeni uzun vadeli bütçesine ilişkin üye devletlere herhangi bir yeni teklif sunma planı iletmediğini açıkladı. Papadopulos, Costa'nın 21 Kasım'da yayımladığı teklif üzerinden video konferanslar ve müzakereler yoluyla süreci devam ettireceğini belirtti. 2028 ile 2034 yılları arasını kapsayan çok yıllı mali çerçeveye dair bir Avrupa Konseyi sözcüsü ise, 17 Aralık'ta başlayacak zirve öncesinde 'müzakere kutusu' olarak adlandırılan yeni bir teklif hazırlığı iddialarını doğrulayamayacaklarını ifade etti.",
+    "Avrupa Birliği'nin 27 üye devletinin liderleri, bütçe konusunda bir anlaşmaya varmak için geçtiğimiz Perşembe gecesi kritik görüşmeler gerçekleştirdi. Costa'nın sunduğu mevcut teklif, Avrupa Komisyonu'nun geçen yılki orijinal önerisine kıyasla 198 milyar avronun üzerinde kesinti içeriyor. Bu teklifin, Avrupa'nın kuzey ve batısındaki daha zengin ülkeler ile güney ve doğusundaki bölgesel eşitsizlikleri azaltmayı hedefleyen 'uyum' politikalarına ve tarım fonlarına önem veren ülkeler arasında bir uzlaşma zemini oluşturması umuluyordu.",
+    "Ancak zirve, Avusturya, Belçika, Danimarka, Finlandiya, Almanya, Hollanda ve İsveç gibi 'tutumlu' ülkelerin liderlerinin, Costa'nın gece geç saatlerde düzenlediği küçük grup toplantılarını boykot etmesiyle gergin bir şekilde sona erdi. Bu ülkeler daha fazla bütçe kesintisi talep ederken, Finlandiya Başbakanı Petteri Orpo 250 milyar avroluk bir kesinti önerdi. Yunanistan Başbakanı Kiriakos Miçotakis, bu kesinti ısrarının devam etmesi halinde Draghi raporunun ve Avrupa'nın yüksek hedeflerinin 'tarihin çöp sepetine atılacağını' belirterek tepki gösterdi. Polonya Başbakanı Donald Tusk ise 'ucuz bir Avrupa'nın çok pahalı bir hataya dönüşebileceği' uyarısında bulundu.",
+    "Rum Yönetimi Başkanı Nikos Hristodulidis, zirve öncesinde yaptığı açıklamada Güney Kıbrıs'ın uyum politikalarını destekleyen ülkelerle aynı çizgide olduğunu vurguladı. Hristodulidis, bu politikaların Avrupa Birliği'nin vatandaşlarına sağladığı katma değeri gösterdiğini belirterek, stratejik özerklik sağlayan alanlara yatırım yapılması gerektiğini ifade etti. Liderlerin Aralık ayı sonuna kadar siyasi bir anlaşmaya varmasını umduğunu belirten Hristodulidis, Fransa Cumhurbaşkanı Emmanuel Macron'un Aralık ayından sonra müzakere yapmayacağını açıkça ifade ettiğini hatırlattı.",
+    "Fransa'da Nisan ayında yapılacak başkanlık seçimleri, bütçe görüşmeleri için kritik bir takvim oluşturuyor. Anketlerde önde giden aşırı sağcı aday Marine Le Pen, Avrupa'nın seçim öncesi bir anlaşma sağlama çabalarını eleştirerek, bunun Fransa'nın çıkarlarını savunmalarını engellemeye yönelik bir hamle olduğunu savundu. Le Pen'in olası bir zaferinin, Avrupa'nın bütçe müzakerelerinin seyrini tamamen değiştirebileceği ve çok daha küçük bir bütçeye doğru evrilebileceği değerlendiriliyor.",
+    "Anlaşma sağlansa dahi, Avrupa Parlamentosu'nun bu kesintilere karşı direnci devam ediyor. Avrupa Parlamentosu'ndaki en büyük grup olan Avrupa Halk Partisi'nden Rum milletvekili Mihalis Hacipantela, 200 milyar avroyu aşan kesintileri içeren bir bütçeyi reddetme niyetinde olduklarını belirtti. Bir diğer Rum milletvekili Lukas Furlas ise kişisel olarak 'kırmızı çizgilerinin' aşılması durumunda buna göre hareket edeceğini ifade etti. Avrupa Parlamentosu'ndaki 720 üyeden 451'ini temsil eden dört siyasi grup, ortak bir mektupla mevcut bütçe taslağını 'daha zayıf bir Avrupa Birliği için daha küçük bir bütçe' olarak nitelendirerek desteklemeyeceklerini duyurdu."
+   ],
+   "n": [
+    "Avrupa Birliği'nin 2028-2034 bütçesi, Güney Kıbrıs'ın da faydalandığı uyum politikaları ve tarım fonlarının geleceğini doğrudan etkiliyor.",
+    "Bütçe görüşmelerindeki tıkanıklık ve aşırı sağın yükselişi, Avrupa Birliği'nin stratejik yatırımları ve gelecekteki mali yapısı üzerinde belirsizlik yaratıyor."
+   ],
+   "t": "2026-12-01T12:52:35.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Christodoulides-Costa-in-Dublin-1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-k0hse4"
    ]
   },
   {
@@ -431,6 +482,32 @@
    ]
   },
   {
+   "id": "gh-131gg9i",
+   "kat": "Kıbrıs",
+   "b": "Lefkoşa'daki uyuşturucu operasyonunda zanlı ek süreyle mahkemede",
+   "s": "Kanunsuz uyuşturucu madde alma ve tasarruf suçlamasıyla tutuklanan M.A., soruşturmanın devam etmesi nedeniyle yeniden Lefkoşa'da mahkeme huzuruna çıkarıldı.",
+   "p": [
+    "Kanunsuz uyuşturucu madde alma ve tasarruf suçlamalarıyla tutuklanan M.A. isimli zanlı, yürütülen soruşturma çerçevesinde yeniden Lefkoşa'da mahkemeye sevk edildi. Duruşmada Narkotik ve Kaçakçılığı Önleme Müdürlüğünde görevli bir polis memuru iddiaları ve yürütülen işlemleri mahkemeye aktardı.",
+    "Polis memurunun verdiği ifadede, 27 Kasım 2026 tarihinde saat 13.00 ile 13.50 arasında zanlının Lefkoşa'daki ikametgâhında mahkeme emriyle arama gerçekleştirildiği belirtildi. Yapılan bu arama neticesinde evdeki deliller titizlikle kayıt altına alındı.",
+    "Evin salon kısmında bulunan ve zanlıya ait olduğu belirlenen sırt çantasında, satışa hazır vaziyette 26 paket içerisinde yaklaşık 30 gram Hint keneviri türü uyuşturucu olduğuna inanılan madde ele geçirildi. Aynı çanta içerisinde yer alan iki ayrı vakumlu poşette de yaklaşık 20 gram daha uyuşturucu olduğuna inanılan madde tespit edildi.",
+    "Zanlının yatak odasında gerçekleştirilen aramalarda ise komodin çekmecesinde beş ayrı paket halinde yaklaşık 10 gram uyuşturucu olduğuna inanılan maddeye ulaşıldı. Gerçekleştirilen tüm arama faaliyetleri sonucunda ele geçirilen toplam yaklaşık 60 gramlık madde polis tarafından emare olarak alındı.",
+    "Polis, zanlı hakkında daha evvel temin edilen üç günlük tutukluluk süresinde ele geçirilen maddelerin analiz edilmek üzere laboratuvara gönderildiğini bildirdi. Ayrıca maddelerin ambalajlarının parmak izi incelemesi yapılması amacıyla Kriminal Şubeye teslim edildiği mahkemeye aktarıldı.",
+    "Yürütülen soruşturmanın henüz tamamlanmadığı ve olayla bağlantılı olarak aranan bir şahsın daha bulunduğu bilgisi paylaşıldı. Bu gerekçelerle polis, zanlının sekiz gün daha süreyle polis tutukluluğunda kalmasını talep etti.",
+    "Mahkemede sunulan tüm şahadetleri değerlendiren Yargıç Gizem Erciyas, M.A.'nın soruşturmanın selameti açısından sekiz gün süreyle daha tutuklu kalmasına karar verdi."
+   ],
+   "n": [
+    "Uyuşturucu suçlarıyla mücadele kapsamındaki soruşturmaların şeffaflığı ve hukuki süreçleri açısından önem taşımaktadır.",
+    "Ev aramalarında ele geçirilen maddelerin miktar ve ambalaj detayları soruşturmanın seyrini doğrudan etkilemektedir.",
+    "Olayla bağlantılı aranan diğer şahsın tespiti için ek tutukluluk süresinin kritik bir rol oynadığını göstermektedir."
+   ],
+   "t": "2026-12-01T12:32:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/lefkosa-ym-1.jpg",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "131gg9i"
+   ]
+  },
+  {
    "id": "gn-s7hrno",
    "kat": "Güney",
    "b": "Kasulidis'ten Averof'a destek: İlk turda rakibimiz Hristodulidis",
@@ -503,6 +580,26 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-j1ebt4"
+   ]
+  },
+  {
+   "id": "gh-e8oqsr",
+   "kat": "Kıbrıs",
+   "b": "Çatalköy'de kaza trafiği durma noktasına getirdi",
+   "s": "Çatalköy'de Erdener Market önündeki trafik ışıklarında meydana gelen kaza ve sağanak yağış ulaşımı olumsuz etkiledi.",
+   "p": [
+    "1 Aralık 2026 tarihinde Çatalköy'de Erdener Market önündeki trafik ışıklarında bir trafik kazası meydana geldi. Yaşanan bu kaza, bölgede yoğun yağış nedeniyle zaten aksamakta olan ulaşımı daha da olumsuz yönde etkiledi. Kaza ve hava koşullarının birleşmesi sonucunda bölgede trafik akışı adeta durma noktasına geldi.",
+    "Çatalköy genelinde etkisini sürdüren sağanak yağış, trafikte halihazırda bir yoğunluk oluşmasına yol açmıştı. Bu olumsuz hava şartlarına Erdener Market önündeki trafik ışıklarında gerçekleşen kaza da eklenince sürücüler zor anlar yaşadı. Meydana gelen kaza nedeniyle ulaşımda ciddi aksamalar kaydedildi."
+   ],
+   "n": [
+    "Çatalköy bölgesindeki sürücülerin ulaşım planlamalarında bu aksamaları dikkate alması önem taşıyor.",
+    "Yoğun yağış ve kaza gibi faktörlerin trafikte yaratabileceği riskler hakkında farkındalık sağlıyor."
+   ],
+   "t": "2026-12-01T12:22:47.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796127763-5839-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "e8oqsr"
    ]
   },
   {
@@ -5138,99 +5235,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-uf1jna"
-   ]
-  },
-  {
-   "id": "gn-1uxxhva",
-   "kat": "Güney",
-   "b": "Averof Neofitu ve Anita Dimitriyu 2028 başkanlık seçimleri için koordinasyon sürecinde",
-   "s": "Demokratik Seferberlik Partisi (DİSİ) başkan adayı Averof Neofitu, parti lideri Anita Dimitriyu ve parti yönetimiyle seçim hazırlıklarını görüşmek üzere ilk toplantısını gerçekleştirdi.",
-   "p": [
-    "DİSİ'nin 2028 başkanlık seçimleri için adaylığını resmileştiren Averof Neofitu, adaylığının kesinleşmesinden iki gün sonra parti genel merkezinde temaslarına başladı. Neofitu, DİSİ Başkanı Anita Dimitriyu ile baş başa bir görüşme gerçekleştirdi ve ardından partinin üst düzey yönetimiyle genişletilmiş bir toplantıda bir araya geldi.",
-    "Görüşmenin ardından kısa bir açıklama yapan Neofitu, toplantıyı 'olağanüstü' olarak nitelendirdi. Edinilen bilgilere göre, taraflar DİSİ'nin temel siyasi ilke ve görüşlerinin, seçim sürecindeki ortak yol haritasının temelini oluşturacağı konusunda mutabık kaldı.",
-    "DİSİ Başkan Vekili Efthimios Diplaros, toplantı öncesinde yaptığı açıklamada, gündemdeki ana başlıkların seçim programının hazırlanması, Neofitu'nun siyasi özerklik derecesi ve kampanya stratejisi olduğunu belirtmişti. Diplaros, aday ile parti yönetimi arasındaki istişarelerin bir dizi toplantı şeklinde devam edeceğini ifade etti.",
-    "Seçim kampanyasının organizasyonu konusunda farklı modellerin değerlendirildiğini belirten Diplaros, 2008 seçimlerindeki Ioannis Kasulidis örneğine atıfta bulunarak, hem adayın hem de partinin ayrı seçim karargahları kurma ihtimalinin masada olduğunu açıkladı. Diplaros ayrıca, DİSİ'nin seçim ittifakları kurmak adına temel siyasi duruşundan taviz vermeyeceğinin altını çizdi.",
-    "Parti içindeki görüş ayrılıklarına da değinen Diplaros, Başkan Yardımcısı Yannis Karusos'un adaylığı baltalayabilecek isimlerin partiden ihraç edilebileceği yönündeki açıklamalarına karşılık, tehdit ve dışlama yerine diyalog yolunun benimsenmesi gerektiğini vurguladı. Şu aşamada taraflar arasında iş birliği modeline dair nihai bir karar açıklanmadı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın en büyük siyasi partilerinden biri olan DİSİ'nin 2028 seçim stratejisini belirlemesi, ülkedeki siyasi dengelerin şekillenmesi açısından kritik öneme sahip.",
-    "Aday ile parti yönetimi arasındaki koordinasyon süreci, DİSİ'nin seçim başarısı ve parti içi bütünlüğün korunması adına belirleyici olacak."
-   ],
-   "t": "2026-11-30T16:47:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568225/aberof_annita.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1uxxhva"
-   ]
-  },
-  {
-   "id": "gh-119bthv",
-   "kat": "Kıbrıs",
-   "b": "Mehmet Harmancı: Lefkoşalıların güveniyle yolumuza devam edeceğiz",
-   "s": "LTB Başkanı ve TDP adayı Mehmet Harmancı, başkentte devam eden projeleri ve yeni dönem hedeflerini paylaşarak Lefkoşalıların desteğiyle hizmetlere devam edeceklerini vurguladı.",
-   "p": [
-    "Lefkoşa Türk Belediyesi (LTB) Başkanı ve Toplumcu Demokrasi Partisi (TDP) LTB Başkan Adayı Mehmet Harmancı, başkentte hayata geçirilen, yapımı süren ve planlanan projelere ilişkin açıklamalarda bulundu. Bir televizyon programına konuk olan Harmancı, kent halkının desteği ve güveniyle Lefkoşa'yı yeniden ayağa kaldırdıklarını belirterek, yıllardır bekleyen projeleri hayata geçirmeye devam ettiklerini ifade etti. Belediye meclis üyesi adaylarından oluşan Lefkoşa Ekibi ile yeni döneme hazırlandıklarını belirten Harmancı, yerel ve genel seçimlerin bir arada yapılmasının, karma oyun kaldırılmasının ve milletvekillerinin ada genelinde çarşaf listeyle seçilecek olmasının sürece farklı bir boyut kazandırdığını dile getirdi.",
-    "Kanlıdere Rehabilitasyon ve Lineer Park Projesi'nin Lefkoşa için tarihi bir adım olduğunu vurgulayan Harmancı, 1980'li yıllarda iki toplumlu Lefkoşa Master Plan ekibi tarafından ortaya konan bu fikrin, uzun yıllar süren mücadele ve kararlı bir diplomasi sonucunda hayata geçtiğini belirtti. Projenin sel ve taşkın risklerini azaltmayı hedeflediğini söyleyen Harmancı, ilk etabı Haziran 2026'da tamamlanan projenin devamı için ihale sözleşmesinin imzalandığını ve çalışmaların kısa sürede başlayacağını açıkladı. Harmancı, \"Biz hayal satmıyoruz, gerçekler üzerinden konuşuyoruz\" diyerek ihaleyi yerli bir firmanın kazanmasının önemine dikkat çekti.",
-    "İleri yaştaki yurttaşlar için Aktif Yaşam Merkezi'ni hayata geçirmeyi planladıklarını açıklayan Harmancı, bu merkezde sağlık odası, kuaför, kişisel bakım odası, toplantı ve atölye salonları ile yoga, pilates ve egzersiz alanlarının bulunacağını belirtti. Surlariçi ve çevresindeki çalışmalara da değinen Harmancı, Zahra Burcu'ndan Cevizli Burcu'na kadar uzanan hendek boyunca yeşil yürüyüş ve bisiklet yolları oluşturulacağını, ayrıca Zahra modelini yaygınlaştırarak yeşil otoparklarla trafik yoğunluğunu azaltmayı hedeflediklerini ifade etti. \"Bizim anlayışımız geçmişi tüketmeden bugünü güzelleştirmektir\" diyen Harmancı, kültürel mirası gündelik yaşamın parçası haline getirmeyi amaçladıklarını vurguladı.",
-    "Yıllardır yarım kalan Lefkoşa Kültür ve Sanat Merkezi'nin yeniden düzenlenmesi çalışmalarının da sürdüğünü belirten Harmancı, projenin 2028 yılında tamamlanarak hizmete girmesinin öngörüldüğünü kaydetti. Ağustos ayında sözleşmesi imzalanan ve yapım çalışmaları iki aydır devam eden proje için üç hakediş ödemesi yapıldığını açıklayan Harmancı, yapıyı yaşayan bir kültür ve çağdaş sanat merkezine dönüştürdüklerini belirtti. Gençlere yönelik Sarayönü'nde kurulacak Lefkoşa Gençlik HUB projesinin sözleşmelerinin imzalandığını ifade eden Harmancı, merkezde kafe, toplantı odaları ve bağımsız çalışma alanlarının yer alacağını söyledi.",
-    "Uluslararası öğrencilerin kentle bağlarını güçlendirmek amacıyla Ortaköy'de yeni bir merkez hazırladıklarını belirten Harmancı, bu merkezle öğrencilerin dil desteği ve kamu hizmetlerine erişim ihtiyaçlarının karşılanacağını ve üniversitelerle ortak çalışmalar yürütüleceğini ifade etti. Harmancı, \"Bu öğrencilerin yalnızca Lefkoşa'da eğitim görmelerini değil, kenti sahiplenmelerini ve kent yaşamının bir parçası olmalarını istiyoruz\" dedi. Belediye meclis üyesi adaylarıyla birlikte yeni döneme yönelik hazırlıklarını sürdürdüklerini belirten Harmancı, \"Lefkoşalıların sevgisiyle, güveniyle, aynı heyecan ve kararlılıkla yine hep birlikte yolumuza devam edeceğiz\" mesajını verdi."
-   ],
-   "n": [
-    "Lefkoşa'nın kentsel dönüşüm sürecindeki devam eden projelerin takvimini ve hedeflerini ortaya koymaktadır.",
-    "Gençler, yaşlılar ve uluslararası öğrenciler gibi farklı toplumsal kesimlere yönelik planlanan sosyal merkezlerin detaylarını içermektedir.",
-    "Surlariçi ve tarihi dokunun korunmasına yönelik belediyenin gelecek vizyonunu yansıtmaktadır."
-   ],
-   "t": "2026-11-30T16:39:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/11/gorsel-2026-11-30-183931286.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "119bthv"
-   ]
-  },
-  {
-   "id": "gh-1use7a6",
-   "kat": "Kıbrıs",
-   "b": "Sıla Usar İncirli'den Lefkoşa Açık Pazarı'na ziyaret",
-   "s": "Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli, Lefkoşa Açık Pazarı'nda esnaf ve vatandaşlarla bir araya gelerek ekonomik sorunları dinledi.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, Lefkoşa Açık Pazarı'nı ziyaret ederek bölgedeki esnaf ve vatandaşlarla bir araya geldi. Gerçekleştirilen ziyarette ülkedeki ekonomik sıkıntılar, düşen alım gücü ve sürekli artan yaşam maliyetleri temel gündem maddelerini oluşturdu.",
-    "CTP tarafından yapılan açıklamaya göre, İncirli'ye bu ziyaret sırasında milletvekilleri, belediye meclis üyeleri, seçim adayları ve çok sayıda partili eşlik etti. Pazar alanındaki tezgâhları tek tek dolaşan İncirli, esnafın üretim ve satış süreçlerinde karşılaştığı ekonomik zorlukları ve taleplerini doğrudan dinleme fırsatı buldu.",
-    "Ziyaret esnasında vatandaşlarla da bir araya gelen İncirli, hayat pahalılığının günlük yaşama olan olumsuz etkileri üzerine görüş alışverişinde bulundu. CTP heyeti, pazar ziyareti kapsamında vatandaşlara çeşitli bildiri ve broşürler dağıtarak partinin ekonomik programı hakkında bilgilendirme yaptı.",
-    "İncirli, ziyaret sırasında partisinin ekonomik sorunlara yönelik hazırladığı çözüm önerilerini kamuoyuyla paylaştı. Artan yaşam maliyetlerine karşı kararlı bir mücadele yürüteceklerini ifade eden İncirli, vatandaşların üzerindeki ekonomik yükü hafifletmek için yoğun bir çalışma içerisinde olacaklarını belirtti.",
-    "Sıla Usar İncirli, açıklamalarında halkın yaşadığı ekonomik zorluklara dikkat çekerek, \"Halkı hayat pahalılığı altında ezdirmeyeceğiz\" vurgusunda bulundu. İncirli, partisinin bu konudaki kararlılığını yineleyerek çözüm odaklı bir yaklaşım sergileyeceklerini ifade etti."
-   ],
-   "n": [
-    "Ülkedeki ekonomik krizin ve artan yaşam maliyetlerinin vatandaşın günlük alım gücü üzerindeki etkilerini gözler önüne seriyor.",
-    "Ana muhalefet partisinin ekonomik sorunlara yönelik çözüm önerilerini ve halka verdiği taahhütleri içermesi açısından önem taşıyor."
-   ],
-   "t": "2026-11-30T16:31:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/11/sumeyye/3-79.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "1use7a6"
-   ]
-  },
-  {
-   "id": "gn-1igisbw",
-   "kat": "Güney",
-   "b": "Larnaka'da uyuşturucu operasyonu: 32 yaşındaki şahıs ağır ceza mahkemesine çıktı",
-   "s": "Larnaka'da düzenlenen operasyonda 926 gram kokain, yüklü miktarda nakit para ve uyuşturucu madde kullanımında kullanılan ekipmanlar ele geçirildi.",
-   "p": [
-    "Larnaka Daimi Ağır Ceza Mahkemesi'nde, 2 Kasım tarihinde tutuklanan 32 yaşındaki bir şahıs hakkında hazırlanan iddianame kabul edildi. Şahıs, uyuşturucu temini amacıyla kokain bulundurmak ve yasa dışı faaliyetlerden elde edilen gelirleri aklamakla suçlanıyor. Sanığın hakkındaki suçlamalara yanıt vereceği duruşma tarihi 19 Ocak 2027 olarak belirlendi; bu süre zarfında Kimya Laboratuvarı ve Genetik Enstitüsü'nden gelecek raporlar bekleniyor.",
-    "Polis ekiplerinin yürüttüğü operasyon, 2 Kasım Pazartesi günü Larnaka kırsalında gerçekleştirildi. Aracında durdurulan şahsın üzerinde yapılan ilk aramada, 100 gram ağırlığında iki paket kokain ve 16 adet maytap ele geçirildi. Ekipler, şahsın aracı ve çevresinde detaylı incelemelere devam etti.",
-    "Yapılan geniş çaplı aramalarda şahsın evinde ve yakınındaki açık arazide uyuşturucu maddeler ile suç unsuru teşkil eden materyaller bulundu. Ele geçirilenler arasında kokain, kenevir, kenevir reçinesi, hassas terazi ve öğütücü yer alıyor. Ayrıca, yasa dışı faaliyetlerden elde edildiği değerlendirilen 21 bin 100 Euro nakit paraya da el konuldu.",
-    "Operasyonun en dikkat çekici bulgusu, şahsın evinin yakınındaki açık bir alanda toprağa gömülü halde bulunan plastik bir kap oldu. Bu kap içerisinde 826 gram ağırlığında kokain ele geçirildi. Toplamda 926 gram kokaine ulaşan polis, dört adet cep telefonunu da delil olarak kayıt altına aldı.",
-    "Larnaka Narkotik ile Mücadele Birimi (YKAN) tarafından yürütülen soruşturma süreci devam ediyor. Sanığın yargılanma süreci, adli tıp ve laboratuvar sonuçlarının dosyaya eklenmesiyle 2027 yılının başında yeni bir aşamaya girecek."
-   ],
-   "n": [
-    "Uyuşturucu kaçakçılığı ve kara para aklama suçlarının bölgedeki yasa dışı faaliyetlerin boyutunu göstermesi açısından önem arz ediyor.",
-    "Ele geçirilen yüklü miktardaki uyuşturucu ve nakit para, emniyet güçlerinin bölgedeki uyuşturucu trafiğine yönelik mücadelesinin kapsamını ortaya koyuyor."
-   ],
-   "t": "2026-11-30T16:31:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568216/kokainh.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1igisbw"
    ]
   }
  ]
