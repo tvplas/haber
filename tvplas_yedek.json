@@ -1,7 +1,104 @@
 {
- "guncel": "2026-12-02T16:20:49.189Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-02T16:56:22.660Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-19qwgvo",
+   "kat": "Güney",
+   "b": "Mazo'da kurulacak mobil tuzdan arındırma tesisi tartışma yarattı",
+   "s": "Rum Temsilciler Meclisi Çevre Komitesi'nde, Mazo'da kurulması planlanan mobil tuzdan arındırma tesisi ve Kıbrıs Elektrik Kurumu'nun (AİK) görmezden gelinen teklifleri ele alındı.",
+   "p": [
+    "Rum Temsilciler Meclisi Çevre Komitesi'nin Çarşamba günü gerçekleştirdiği toplantıda, Mazo bölgesinde kurulması planlanan mobil tuzdan arındırma tesisi masaya yatırıldı. Çevre Dairesi ve Su Geliştirme Dairesi yetkililerinin proje süreci, yer seçimi ve suyun alınması ile tuzlu suyun deşarj noktalarına ilişkin verdiği bilgiler, komite üyelerini tatmin etmedi.",
+    "Bölgedeki çevreci örgütler, Mazo Köy Meclisi ve Mazo Sahilini Kurtarma İnisiyatif Grubu, projenin kıyı şeridine, deniz çayırlarına ve Posidonia bitki örtüsüne onarılamaz zararlar vereceği uyarısında bulundu. Eleştirilerde, Mazo'nun yer seçiminin teknik bir değerlendirmeden ziyade siyasi bir karar olduğu ve kamu hizmetlerinin bu karara göre şekillendirildiği iddia edildi.",
+    "Toplantıda, AİK'in Vasiliko'daki mevcut tesisin genişletilmesine yönelik sunduğu ve Mazo'daki projeden daha yüksek üretim kapasitesine sahip olan teklifinin neden dikkate alınmadığı sorgulandı. AİK temsilcileri, 2025 Haziran ve 2026 Ocak aylarında sundukları tekliflere hiçbir yanıt alamadıklarını belirterek, devletin kurumu görmezden geldiğini savundu. Milletvekilleri, AİK gibi uzmanlığa sahip bir yarı devlet kurumunun teklifinin cevapsız bırakılmasını eleştirdi.",
+    "Su Geliştirme Dairesi Müdürü İliana Tofa Hristidu ise Mazo'daki mobil tesisin AİK'in projelerine alternatif değil, tamamlayıcı olduğunu savundu. Hristidu, AİK'in teklifinin teknik, ekonomik ve yasal veriler açısından olgunlaşmamış olduğunu öne sürdü. Ayrıca, Mazo'nun dört farklı yer seçimi arasından tüm teknik ve çevresel kriterleri karşılayan tek bölge olduğunu iddia etti.",
+    "Projenin 92 milyon Euro'luk maliyetine ilişkin açıklama yapan Hristidu, bu rakamın inşaat maliyeti değil, yedi yıllık toplam işletme gideri tahmini olduğunu belirtti. Sözleşme sürecinin müzakere yoluyla tamamlandığını ifade eden yetkililer, projenin su sıkıntısı nedeniyle 'acil durum' kapsamında değerlendirildiğini vurguladı.",
+    "Komite Başkanı Linos Papayannis, siyasi kararların çevresel verilerin önüne geçip geçemeyeceğini sorgularken, Çevre Dairesi Müdür Yardımcısı Elena Stilianopulu, yasaların acil durumlarda bazı projeler için istisna tanınmasına olanak sağladığını savundu."
+   ],
+   "n": [
+    "Mazo bölgesindeki ekosistemin korunması ve kıyı erozyonu riskleri açısından projenin çevresel etkileri büyük önem taşıyor.",
+    "Yarı devlet kurumu olan AİK'in tekliflerinin devlet tarafından cevapsız bırakılması, kamu yönetimi ve şeffaflık tartışmalarını beraberinde getiriyor.",
+    "Güney Kıbrıs'ın su ihtiyacını karşılamaya yönelik atılan adımların maliyeti ve stratejik planlaması, kamu kaynaklarının kullanımı açısından kritik bir konu."
+   ],
+   "t": "2026-12-02T16:36:32.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/mazotos-new-diamartyria-3.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-19qwgvo"
+   ]
+  },
+  {
+   "id": "gn-uszxx",
+   "kat": "Güney",
+   "b": "Polisten hırsızlık şebekesine operasyon: Peruklar, jammer ve binlerce euro ele geçirildi",
+   "s": "Güney Kıbrıs'ta hırsızlık yaptığı öne sürülen altı Gürcü tutuklanırken, 500 bin euro değerinde çalıntı eşya ele geçirildi ve polis dörder kişiyi arıyor.",
+   "p": [
+    "Güvenlik kameralarının incelenmesi, araç kiralama araştırmaları ve lüks konut rezervasyonları, polisin altı Gürcü'den oluşan bir çetenin izini sürmesini sağlayan unsurlar oldu. Altı şüpheli salı günü tutuklandı ve mahkemeye çıkarılarak haklarında sekizer gün tutukluluk emirleri verildi.",
+    "Elde edilen soruşturma verilerine göre, şüphelilerin hırsızlık amacıyla adaya geldikleri anlaşılıyor. Olayla ilgili olarak çetenin eylemlerinin organizasyonunda merkezi bir rolü olduğu iddia edilen bir kişi daha aranırken, yetkililer diğer üç kişiyi de arıyor.",
+    "Araştırmaya ivme kazandıran unsur, aynı kişinin dört farklı hırsızlık olayının kamera görüntülerinde yer almasıydı. Müfettişler, görsel materyalleri değerlendirerek failler tarafından kullanıldığı iddia edilen ve Bulgaristan'dan bir kişinin bilgileriyle kiralanmış bir aracı tespit etmeyi başardılar. Soruşturma ilk olarak Limasol'ün Pyrgos bölgesindeki bir villaya, ardından da on kişilik rezervasyon yapılan Baf'ın Peyia bölgesindeki ikinci bir lüks konuta uzandı. Yapılan incelemede, yataklardaki yatak örtülerinin dağınık olması nedeniyle yedi yatak odasının tamamının kullanıldığı tespit edildi.",
+    "Villa gözetim altında tutulurken polis memurları, içeride aralarında erkeklerin de bulunduğu birçok kişinin bulunduğunu, bu kişilerin valizler taşıyarak sürekli girip çıktıklarını fark etti. Soruşturma verilerine göre şüpheliler, lüks konutları konaklama ve eylem üssü olarak kullanıyor ve buralardan Limasol'e giderek villa ile dairelerde soygunlar gerçekleştiriyorlardı.",
+    "Villada yapılan aramalarda çetenin faaliyetiyle bağlantılı olduğu değerlendirilen çok sayıda eşya ele geçirildi. Buluntular arasında mücevherler, lüks saatler, markalı çantalar, nakit para, hırsızlık aletleri, peruklar ve bir sinyal kesici cihaz yer alıyor."
+   ],
+   "n": [
+    "Çete üyelerinin lüks villaları üs olarak kullanarak Güney Kıbrıs genelinde hırsızlık yapması halkın güvenliği açısından tehlike oluşturuyor.",
+    "Ele geçirilen 500 bin euro değerindeki çalıntı mal varlığı ve çok sayıda suç aleti, organize suçların boyutlarını gözler önüne seriyor.",
+    "Polisin yürüttüğü kapsamlı soruşturma ve aranan diğer şüphelilerin yakalanması, suç ağının tamamen çökertilmesi için önem taşıyor."
+   ],
+   "t": "2026-12-02T16:24:27.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/WhatsApp-Image-202.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-uszxx"
+   ]
+  },
+  {
+   "id": "gn-13v8t28",
+   "kat": "Güney",
+   "b": "Avakoum manastırı davasında savunmadan vergi bulgularına itiraz",
+   "s": "Eski başrahip Nektarios'un avukatları, mahkemede vergi müfettişlerinin bulgularının yanlış ve keyfi olduğunu savundu.",
+   "p": [
+    "Avakoum manastırının eski başrahibinin avukatları, Çarşamba günü mahkemede yaptıkları açıklamada, vergi müfettişlerinin manastır için satın alınan yiyecek ve içecekleri yeniden satılan mallar gibi yanlış bir şekilde ele aldığını belirtti. Savunma avukatı Maria Kestoros, Nektarios'u savunarak, vergi dolandırıcılığı soruşturma birimi başkanı George Georgiou'ya, bir tedarikçiden satın alınan çoğu ürünün, özellikle de commandaria şarabının, manastır törenlerinde ikram olarak kullanıldığını ifade etti.",
+    "George Georgiou, Lefkoşa ceza mahkemesine yaptığı açıklamada, \"Defterlerdeki bilgi eksikliğine rağmen, mükellefe haksızlık etmeden elimizden gelenin en iyisini yapmaya çalıştık\" dedi. Kestoros ayrıca 454.978 euroluk rakama ve kullanılan vergi oranına itiraz ederek her ikisinin de \"yanlış ve hatalı\" olduğunu öne sürdü. Georgiou ise departmanın \"gerçeğe mümkün olduğunca yakın en iyi hesaplamayı\" yaptığını yanıtını verdi.",
+    "Avukat Kestoros, 5.192 euroluk meblağın arkasındaki kanıtın kaynağını tespit etmesini istedi. Georgiou, polisin, Tamassos piskoposluğunun, manastır binasının ve şekerleme atölyesinin adını verdi, ancak paranın tam olarak nereden elde edildiğini belirtmedi. Kestoros, departmanın Nektarios'u hiçbir zaman görüşlerini bildirmesi için davet etmediğini veya vergi beyannamesinden haberdar etmediğini, beyannamenin mükellefle ilgisi olmayan bir kişiye tebliğ edildiğini söyledi.",
+    "Georgiou ise yetkililerin Nektarios ve diğer kişilerden bilgi aradığını ancak herhangi bir yanıt almadığını belirtti. 20 Kasım'da mahkemede ifade veren Georgiou, departmanın 2018 ile 2024 yılları arasında makbuz verilmeyen 3.620.607 euroluk tahsilat tespit ettiğini açıklamıştı. Bir vergi sertifikasına göre manastır, 1 Eylül 2021 ile 31 Mart 2024 arasındaki dönem için masraflar ve faizler hariç 285.067,49 euro borçlu bulunuyor.",
+    "Müfettişler, beyan edilen tutarın önceden belirlendiği hazır bir Excel dosyası bulduklarını belirtti. Georgiou, \"Hangi miktarı koyacaklarına açıkça kendileri karar veriyorlardı\" diye konuştu. Nektarios ve görevden alınan diğer keşi Porphyrios, dolandırıcılık için komplo kurmak, sahtecilik, kara para aklamak ve yanlış vergi beyannamesi vermek gibi suçlamalarla karşı karşıya bulunuyor. Duruşma Perşembe günü saat 09.30'da yeniden başlayacak."
+   ],
+   "n": [
+    "Manastırın vergi yükümlülükleri ve mali kayıtlarındaki usulsüzlük iddiaları yargı sürecinin merkezinde yer alıyor.",
+    "Savunma ve iddia makamının vergi hesaplamaları ile delillerin kaynağı konusundaki anlaşmazlıkları davanın seyrini etkiliyor.",
+    "Görevden alınan din adamlarının karşı karşıya olduğu ciddi suçlamalar ve duruşmanın devam edecek olması kamuoyunun dikkatini çekiyor."
+   ],
+   "t": "2026-12-02T16:18:46.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/06/Osiou-Avakoum.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-13v8t28"
+   ]
+  },
+  {
+   "id": "gn-fmalvq",
+   "kat": "Güney",
+   "b": "ΠΑΣΥΞΕ: Ο τουρισμός είναι εθνική υπόθεση και απαιτείται κοινή στρατηγική",
+   "s": "Ο πρόεδρος του ΠΑΣΥΞΕ, Γιάννος Πανταζής, τόνισε την ανθεκτικότητα του τουριστικού κλάδου και έθεσε ως στόχο για το 2027 την επιστροφή στα επίπεδα του 2025.",
+   "p": [
+    "«Ο τουρισμός αποτελεί εθνική υπόθεση και η ευθύνη για το μέλλον του είναι κοινή». Αυτό το μήνυμα έστειλε ο Πρόεδρος του Παγκύπριου Συνδέσμου Ξενοδόχων (ΠΑΣΥΞΕ), Γιάννος Πανταζής, από το βήμα του 47ου Cyprus Hotel Summit & HORECA Expo, αναδεικνύοντας την ανάγκη συντονισμένης δράσης μεταξύ Πολιτείας και φορέων της τουριστικής βιομηχανίας. Το συνέδριο του ΠΑΣΥΞΕ πραγματοποιήθηκε την Τετάρτη, 2 Δεκεμβρίου 2026 στο Hilton Nicosia, με κεντρικό θέμα «Hospitality 2030: Reinvention, Resilience & Responsible Growth».",
+    "Τη σημασία και τη θεσμική βαρύτητα του Συνεδρίου ανέδειξε και η υψηλού επιπέδου εκπροσώπηση της Κυβέρνησης, με την παρουσία των Υπουργών Εξωτερικών, Εσωτερικών, Εργασίας και Κοινωνικών Ασφαλίσεων, και του Υφυπουργού Τουρισμού. Μέσα από ομιλίες και θεματικές συζητήσεις, καταξιωμένοι άνθρωποι του τομέα ανέλυσαν τις επιπτώσεις των γεωπολιτικών εξελίξεων στον τουρισμό, τις προοπτικές της αεροπορικής συνδεσιμότητας, τις νέες επενδυτικές και ταξιδιωτικές τάσεις, καθώς και τις δυνατότητες αξιοποίησης της Τεχνητής Νοημοσύνης στον ξενοδοχειακό κλάδο. Παράλληλα, στη HORECA Expo, οι εκθέτες παρουσίασαν καινοτόμα προϊόντα, τεχνολογίες και σύγχρονες λύσεις για τη φιλοξενία, ενώ στο πλαίσιο των Leaders in Hospitality Awards αναδείχθηκαν και επιβραβεύθηκαν πρόσωπα, οργανισμοί και επιχειρήσεις για τη συνεισφορά τους στον τουρισμό.",
+    "Ως κεντρικός ομιλητής στο συνέδριο, ο Πρόεδρος του ΠΑΣΥΞΕ προέβη σε αποτίμηση της χρονιάς, εξηγώντας πώς ανέτρεψε τους σχεδιασμούς στην ξενοδοχειακή βιομηχανία η κρίση που ξέσπασε στη Μέση Ανατολή τον περασμένο Μάρτιο. Ως θετικό στοιχείο, κράτησε ο κ. Πανταζής την ταχύτητα με την οποία προσαρμόστηκε ο τομέας στα νέα δεδομένα επιβεβαιώνοντας για ακόμη μία φορά την ανθεκτικότητά του. Αναφερόμενος στις προοπτικές για το 2027, ο Πρόεδρος του ΠΑΣΥΞΕ έθεσε ως ρεαλιστικό στόχο την επιστροφή στα επίπεδα του 2025. Ιδιαίτερη αναφορά έκανε στο υψηλό ενεργειακό κόστος, το οποίο επιβαρύνει τη λειτουργία των ξενοδοχείων και πλήττει την ανταγωνιστικότητα της Κύπρου έναντι άλλων τουριστικών προορισμών.",
+    "Ο κ. Πανταζής υπογράμμισε την ανάγκη λήψης μέτρων για τον περιορισμό του ενεργειακού κόστους, την ενίσχυση της διεθνούς προβολής της Κύπρου και την απλοποίηση των διαδικασιών αδειοδότησης, ώστε να διευκολυνθούν οι επενδύσεις και οι αναβαθμίσεις των ξενοδοχειακών μονάδων. Παράλληλα, στάθηκε ιδιαίτερα στη σημασία της στενότερης συνεργασίας με τις αεροπορικές εταιρείες και τους ταξιδιωτικούς πράκτορες, καθώς και της εντατικοποίησης των προσπαθειών για αεροπορικές συνδέσεις με τις Ηνωμένες Πολιτείες και την Ινδία. Προχωρώντας ένα βήμα πιο πέρα, αναφέρθηκε στη σημασία της διαμόρφωσης μιας κοινής στρατηγικής για την ανάπτυξη του τουρισμού και την αποτελεσματική διαχείριση των κρίσεων, επαναφέροντας την πρόταση του Συνδέσμου για τη σύσταση Εθνικού Συμβουλίου Διαχείρισης Στρατηγικής και Κρίσεων.",
+    "Στον δικό του χαιρετισμό στο συνέδριο, ο Υφυπουργός Τουρισμού, Κώστας Κουμής ανέφερε πως, ενώ η φετινή χρονιά αναμενόταν να ήταν ορόσημο για τον τουρισμό, εν τέλει σημαδεύτηκε από τη μεγαλύτερη τουριστική κρίση των τελευταίων ετών, με εξαίρεση την κρίση της πανδημίας. Επεσήμανε ότι παρά τις γεωπολιτικές εξελίξεις, ο τουριστικός τομέας κατάφερε να ανακάμψει επιβεβαιώνοντας για μια ακόμη φορά την ανθεκτικότητά του. Ο υπουργός Εξωτερικών, Κωνσταντίνος Κόμπος, ανέδειξε στη δική του παρέμβαση ότι διανύουμε μια περίοδο αβεβαιότητας με τη μία μεγάλη κρίση να διαδέχεται την άλλη, επηρεάζοντας ολόκληρο το φάσμα της οικονομίας, και ανέδειξε επίσης τις προοπτικές που διανοίγει για την Κύπρο η προοπτική ένταξής της στη ζώνη του Σένγκεν."
+   ],
+   "n": [
+    "Ο τουριστικός κλάδος αντιμετώπισε σοβιετικές προκλήσεις λόγω της κρίσης στη Μέση Ανατολή.",
+    "Τίθενται συγκεκριμένοι στόχοι για το ενεργειακό κόστος, τις αδειοδοτήσεις και την αεροπορική συνδεσιμότητα ενόψει του 2027.",
+    "Προτείνεται η δημιουργία Εθνικού Συμβουλίου Διαχείρισης Στρατηγικής και Κρίσεων για την προστασία του τουριστικού προϊόντος."
+   ],
+   "t": "2026-12-02T16:09:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/569362/img_0419.JPG",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-fmalvq"
+   ]
+  },
   {
    "id": "gn-1igapag",
    "kat": "Güney",
@@ -139,6 +236,30 @@
    ]
   },
   {
+   "id": "gh-1xkrclw",
+   "kat": "Kıbrıs",
+   "b": "TDP lideri Çeler: Günlük 34 milyon TL faiz ödeniyor",
+   "s": "Toplumcu Demokrasi Partisi Genel Başkanı Zeki Çeler, 6 Aralık seçimlerinin ardından ekonomik reformları hayata geçireceklerini belirterek devletin günlük 34 milyon TL borç faizi ödediğini vurguladı.",
+   "p": [
+    "Toplumcu Demokrasi Partisi (TDP) Genel Başkanı Zeki Çeler, 6 Aralık seçimlerinin ardından TDP’nin hükümet pazarlıklarının kilit partisi değil, siyasi istikrarın ve toplumsal sorunların çözümünün anahtarı olmayı hedeflediğini vurguladı. Çeler, Güne Dair programında Nazar Erişkin’in sorularını yanıtlayarak Türkiye ile ilişkilerden ekonomik reformlara kadar yeni döneme ilişkin hedeflerini açıkladı ve olası hükümet modellerini değerlendirdi.",
+    "Toplumcu Demokrasi Partisi’nin hükümet pazarlıklarında kilit parti değil, ülkenin sorunlarını çözecek anahtar parti olmayı hedeflediğini belirten Çeler, diğer siyasi partilerin geçmişteki hükümet deneyimlerini ve tutumlarını eleştirdi. Sol partilerin iktidara gelmesi halinde Türkiye ile ilişkilerin bozulacağı yönündeki iddiaları kesin bir dille reddeden Çeler, mevcut hükümet partilerinin bu konu üzerinden korku siyaseti yürüttüğünü savundu.",
+    "Çeler, altyapı yatırımları ve borçların yapılandırılması başta olmak üzere Türkiye ile ilişkilerin ve iş birliğinin kararlılıkla sürdürüleceğini ifade etti. Ekonomik tablonun ağırlığına dikkat çeken Çeler, devletin günlük 34 milyon TL borç faizi ödediğini belirterek İhtiyat Sandığı’na olan borcun da mutlaka ödenmesi gerektiğini vurguladı.",
+    "Kapsamlı bir vergi reformunu hayata geçireceklerini açıklayan TDP lideri, sektör bazlı taban ücret uygulamasına geçeceklerini ve teşvikler aracılığıyla sendikalaşmayı yaygınlaştıracaklarını kaydetti. Mevcut ekonomik koşullar göz önüne alındığında emeklilik yaşının düşürülmesinin şu an için mümkün olmadığını da sözlerine ekledi.",
+    "Seçim sonuçlarına ilişkin öngörülerini de paylaşan Çeler, Cumhuriyetçi Türk Partisi’nin seçimlerden birinci parti olarak çıkacağını ancak tek başına iktidar olamayacağını öngördü. Hükümet kurma olanağının doğması durumunda her iki partinin de karşılıklı olarak birbirlerinin birinci tercihi olacağını ifade etti."
+   ],
+   "n": [
+    "Devletin günlük 34 milyon TL borç faizi ödediği ve ekonomik tablonun ağırlığı kamuoyuna duyuruldu.",
+    "Vergi reformu, sektör bazlı taban ücret ve sendikalaşmanın teşvik edilmesi gibi ekonomik hedefler açıklandı.",
+    "6 Aralık seçimleri sonrasındaki olası siyasi senaryolar ve hükümet modelleri ele alındı."
+   ],
+   "t": "2026-12-02T15:31:03.000Z",
+   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/ozgur_gazete_kibris_zeki_celer_hukumet_secim_ctp.jpg",
+   "gk": "Fotoğraf: Özgür Gazete",
+   "u": [
+    "1xkrclw"
+   ]
+  },
+  {
    "id": "gn-46zwpz",
    "kat": "Güney",
    "b": "Dokuz ülkeden SAFE mekanizması için 12,1 milyar avroluk ek finansman talebi",
@@ -159,6 +280,52 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-46zwpz"
+   ]
+  },
+  {
+   "id": "gh-18vp205",
+   "kat": "Kıbrıs",
+   "b": "Girne'de su taşkınları nedeniyle iki okuldan 59 öğrenci tahliye edildi",
+   "s": "Sivil Savunma ekipleri, Girne'deki su taşkınları sebebiyle iki okulda mahsur kalan toplam 59 öğrenciyi güvenli bir şekilde tahliye ederek ailelerine teslim etti.",
+   "p": [
+    "Sivil Savunma Teşkilatı Başkanlığı tarafından yapılan resmi açıklamaya göre, bölgede yaşanan su taşkınları nedeniyle eğitim kurumlarında tahliye operasyonu gerçekleştirildi. Sivil Savunma ekipleri, 23 Nisan İlkokulu'nda bulunan öğrencilerin güvenliğini sağlamak için müdahalede bulundu. Bu kapsamda söz konusu ilkokuldan 43 öğrenci tahliye edildi.",
+    "Su taşkınlarından etkilenen bir diğer eğitim kurumu ise Girne Maarif Koleji oldu. Sivil Savunma ekipleri bu okulda da çalışmalarını sürdürerek 16 öğrenciyi güvenli bir şekilde dışarı çıkardı. Gerçekleştirilen operasyon sonucunda her iki okuldan toplam 59 öğrenci güvenli alanlara nakledildi.",
+    "Tahliye edilen bütün öğrenciler, Sivil Savunma Girne Bölge Müdürlüğü'ne götürüldü. Bölge Müdürlüğü'nde koruma altına alınan öğrenciler, burada ailelerine güvenli bir şekilde teslim edildi."
+   ],
+   "n": [
+    "Su taşkınları gibi acil durumlarda resmi kurumların hızlı müdahalesinin hayati önem taşıdığını göstermektedir.",
+    "Öğrencilerin güvenli bir şekilde tahliye edilerek ailelerine ulaştırılması sürecindeki koordinasyonu gözler önüne sermektedir."
+   ],
+   "t": "2026-12-02T15:22:52.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/3f27cfac-905a-411a-b0ae-aaa183275206.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "18vp205"
+   ]
+  },
+  {
+   "id": "gh-l5clqn",
+   "kat": "Kıbrıs",
+   "b": "Endonezya'nın Papua bölgesindeki bağımsızlık günü protestolarında 17 kişi hayatını kaybetti",
+   "s": "Endonezya'nın Papua bölgesinde 1 Aralık bağımsızlık günü protestolarının şiddet olaylarına dönüşmesiyle 17 kişi yaşamını yitirdi, olayla ilgili soruşturma başlatıldı.",
+   "p": [
+    "Endonezya'nın Papua bölgesinde 1 Aralık tarihi \"bağımsızlık günü\" olarak kabul ediliyor. Bu tarih dolayısıyla düzenlenen protestoların şiddet olaylarına dönüşmesi neticesinde 17 kişi hayatını kaybetti.",
+    "Papua Polis Sözcüsü Cahyo Sukarnio, bağımsızlık günü protestolarının şiddet olaylarına dönüştüğünü belirtti. Öfkeli kalabalığın evleri, dükkanları ve araçları ateşe verdiğini açıkladı.",
+    "Sözcü Sukarnio, olaylarda 17 kişinin yaşamını kaybettiğini bildirdi. Ayrıca yaşanan olaylara ilişkin soruşturma başlatıldığını duyurdu.",
+    "Söz konusu şiddet olaylarının, Endonezya askerlerinin ayrılıkçılara ait bir evi basması ve 5 ayrılıkçı silahlı grup üyesini öldürmesinin ardından gelmesi dikkati çekti.",
+    "Papua bölgesi, 1963 yılında Endonezya topraklarına katılmasına kadar Hollanda kontrolü altındaydı. Bu bölgede ayrılıkçı silahlı gruplar bağımsızlık yanlısı faaliyetler yürütüyor.",
+    "Endonezya hükümeti, 1969 referandumunda Papua halkının Endonezya çatısı altında kalmayı kabul etmesi nedeniyle bölgenin kendilerine ait olduğunu savunuyor. Ayrılıkçı ve bağımsızlık yanlısı gruplar ise Hollanda'nın kendi bayrağının yanında yerel bayrağın da çekilmesine izin verdiği 1 Aralık 1961'i ulusal kimliklerinin ve bağımsızlık iradelerinin tescillendiği gün olarak kabul ediyor.",
+    "Bölgede her yıl 1 Aralık'ta düzenlenen anma günlerinde, Endonezya güvenlik güçleriyle gerilim ve protestolar sıkça yaşanıyor."
+   ],
+   "n": [
+    "Papua bölgesindeki uzun soluklu bağımsızlık tartışmalarının ve güvenlik güçleriyle yaşanan gerilimlerin can kaybına yol açan son boyutunu gözler önüne seriyor.",
+    "Askeri operasyonlar ile sivil protestolar arasındaki tırmanan çatışma dinamiklerini anlamak açısından kritik bir gelişme sunuyor."
+   ],
+   "t": "2026-12-02T15:20:05.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796223411515neden-endonezya-dan-kimse-soz-etmiyor-621531-5.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "l5clqn"
    ]
   },
   {
@@ -5093,166 +5260,6 @@
    "gk": "Fotoğraf: Mersin Haber",
    "u": [
     "k5ih5v"
-   ]
-  },
-  {
-   "id": "gh-qtcn5r",
-   "kat": "Kıbrıs",
-   "b": "Levent Spor U14 liglerine çifte galibiyetle başladı",
-   "s": "Levent Koleji Spor Salonu'nda oynanan U14 Kız ve Erkek basketbol karşılaşmalarında Levent Spor, rakiplerini farklı skorlarla mağlup etti.",
-   "p": [
-    "Basketbol U14 Kız ve Erkek Ligleri, 1 Aralık 2026 tarihinde Levent Koleji Spor Salonu'nda gerçekleştirilen iki önemli karşılaşma ile start aldı. Levent Spor takımları, hem kızlar hem de erkekler kategorisinde sahaya çıkarak sezona iddialı bir giriş yaptı.",
-    "U14 Erkekler Ligi mücadelesinde Levent Spor, Base Basketball Kyrenia ile karşı karşıya geldi. Rakibi karşısında üstün bir oyun sergileyen Levent Spor, sahadan 100-38'lik farklı bir skorla galip ayrıldı.",
-    "Karşılaşmanın en dikkat çeken ismi ise Ali Kutalp oldu. Ali Kutalp, 16 sayı, 5 ribaund, 4 asist ve 12 top çalma istatistikleriyle oynarken, 23 verimlilik puanına ulaşarak maçın oyuncusu seçildi.",
-    "U14 Kızlar Ligi'nde ise Levent Spor, Akdeniz Spor Birliği ile kozlarını paylaştı. Rakibine oyunun her alanında üstünlük kuran Levent Spor, mücadeleyi 90-22 gibi net bir skorla kazandı.",
-    "Kızlar kategorisindeki maçın oyuncusu ise Aydan Çoban oldu. Aydan Çoban, 15 sayı, 5 ribaund, 3 asist ve 6 top çalma performansı sergileyerek 24 verimlilik puanı elde etti ve galibiyette önemli rol oynadı."
-   ],
-   "n": [
-    "Genç sporcuların gelişimini ve ligin rekabet düzeyini gözler önüne seriyor.",
-    "Levent Spor'un altyapıdaki güncel form durumunu ve oyuncu performanslarını yansıtıyor."
-   ],
-   "t": "2026-12-01T20:22:46.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796156553-6388-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "qtcn5r"
-   ]
-  },
-  {
-   "id": "gh-ps566z",
-   "kat": "Kıbrıs",
-   "b": "Renkli Kuşak sınavları tamamlandı",
-   "s": "Girne Avrasya Taekwondo Merkezi'nde düzenlenen Renkli Kuşak sınavlarında başarılı olan sporcular belirlendi. Terfi eden sporcular için ödül töreni Cuma günü gerçekleştirilecek.",
-   "p": [
-    "Girne Avrasya Taekwondo Merkezi'nde gerçekleştirilen Renkli Kuşak sınavları, sporcuların yoğun katılımıyla tamamlandı. Sınav süreci Federasyon Başkanı Senior Grand Master Eyüp Zafer Gökbilen, SM Öykü Ergin ve Teknik Komite üyeleri Ceyde Uçanir, Zehra Karip, Mustafa Özen ve Kadar Karlık'ın gözetiminde yürütüldü.",
-    "Sınavda başarılı olarak bir üst kuşağa geçmeye hak kazanan sporcuların terfi töreni, 4 Aralık 2026 Cuma günü saat 16.00'da yine Girne Avrasya Taekwondo Merkezi'nde düzenlenecek. Törende başarılı olan sporculara yeni kuşakları takdim edilecek.",
-    "8. Gıp Sarı Kuşak kategorisinde Kuzey Yeşil, Ali Mammadov, Selma Mammadov, Oğuz Arıcı, Emir Tuncay, Duru Omaçoğlu, Fatma Yoldaş, Selahattin Can Çiftçi ve Hasan Aldıç başarılı oldu. 7. Gıp Sarı Yeşil Kuşak sınavını ise Zeynep Öykü Bolat ve Wissal Lemhani başarıyla tamamladı.",
-    "6. Gıp Yeşil Kuşak kategorisinde Deniz Gabriel Tikveşli ve Ozkan Yusein terfi ederken, 5. Gıp Yeşil Mavi Kuşak kategorisinde Hasan Uygut başarılı oldu. 4. Gıp Mavi Kuşak sınavında ise Fatimah Akhtar, Emirhan Özer, Sapanta Buka, Avesta Buka, Rüzgar Taha Acu, Maksym Morenyck, Demir Alp Aslan ve Bilal Eftal Aydın kuşak almaya hak kazandı.",
-    "3. Gıp Mavi Kırmızı Kuşak kategorisinde Eylül Kaplan, Atabek Çarıyev, Bora Fuat Girişken, Gönül Özata Acu, Suden Özen, Meryem Naz Tezen, Hammad Shahid ve Fatma Akbulut başarılı bir performans sergiledi. 2. Gıp Kırmızı Kuşak kategorisinde Nilda Köylü, Arad Sajoudi Kalaki ve Doğu Göktürk Yeleğen, 1. Gıp Kırmızı Siyah Kuşak kategorisinde ise Elif Yaranoğlu terfi başarısı gösterdi."
-   ],
-   "n": [
-    "Sporcuların teknik gelişimlerinin resmi olarak tescillenmesini sağlar.",
-    "Kuşak terfi töreni, sporcuların motivasyonunu artırarak disiplinli çalışmayı teşvik eder."
-   ],
-   "t": "2026-12-01T20:20:51.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796156431-3691-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "ps566z"
-   ]
-  },
-  {
-   "id": "gh-1ptudh3",
-   "kat": "Kıbrıs",
-   "b": "Gençlik Gücü heyeti Cumhurbaşkanı Erhürman ile bir araya geldi",
-   "s": "China Bazaar Gençlik Gücü Türk Spor Kulübü yönetimi ve başarılı U8 takımı, Cumhurbaşkanı Tufan Erhürman tarafından kabul edildi.",
-   "p": [
-    "China Bazaar Gençlik Gücü Türk Spor Kulübü Başkanı Zeeb Choudhry ve beraberindeki heyet, Cumhurbaşkanı Tufan Erhürman’ı ziyaret etti. Gerçekleşen kabulde kulüp yönetimi ve teknik ekibin yanı sıra sporcu aileleri de yer aldı.",
-    "Ziyaretin ana gündem maddelerinden biri, Türkiye’de düzenlenen Altınordu Çocuk Festivali’nde ikincilik derecesi elde eden Akademimiz U8 Takımı oldu. Cumhurbaşkanı Erhürman, elde ettikleri bu önemli başarıdan dolayı genç sporcuları tek tek tebrik etti.",
-    "Kabul sırasında Cumhurbaşkanı Erhürman’a kulüp bünyesinde yürütülen güncel çalışmalar hakkında detaylı bilgiler verildi. Ziyarette Başkan Zeeb Choudhry’nin yanı sıra Kulüp Asbaşkanı Umut Öksüz, Genel Koordinatör Salih Işık ve antrenör Emrah Güler de hazır bulundu.",
-    "Etkinlik kapsamında, turnuvada kazanılan ikincilik kupası Cumhurbaşkanı Erhürman’a takdim edildi. Çocukların ailelerinin de katılımıyla gerçekleşen buluşma, hatıra fotoğraflarının çekilmesiyle devam etti.",
-    "Kulüp tarafından yapılan resmi açıklamada, Cumhurbaşkanı Tufan Erhürman’a nazik ev sahipliği ve güzel dilekleri için teşekkür edildi. Açıklamada, \"Çocuklarımızın başarısını takdir ederek bizleri kabul eden Cumhurbaşkanı Tufan Erhürman’a nazik ev sahipliği ve güzel dilekleri için teşekkür ederiz. Geleceğimiz olan çocuklarımızın başarılarıyla gurur duyuyor, onların gelişimi için çalışmalarımıza kararlılıkla devam ediyoruz\" ifadelerine yer verildi."
-   ],
-   "n": [
-    "Genç sporcuların uluslararası turnuvalardaki başarılarının devlet nezdinde takdir edilmesi, sporun teşvik edilmesi açısından önem taşıyor.",
-    "Kulüp yönetiminin devlet yetkilileriyle kurduğu iletişim, altyapı çalışmalarının ve gençlerin gelişim süreçlerinin desteklenmesi adına kritik bir rol oynuyor."
-   ],
-   "t": "2026-12-01T20:19:17.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796156335-5356-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1ptudh3"
-   ]
-  },
-  {
-   "id": "gh-17yxlzh",
-   "kat": "Kıbrıs",
-   "b": "Hitit Kıbrıs Kupası'nda iki maç ertelendi",
-   "s": "Olumsuz hava ve saha koşulları nedeniyle Hitit Kıbrıs Kupası'nda oynanması planlanan iki karşılaşma ileri bir tarihe ertelendi.",
-   "p": [
-    "1 Aralık 2026 tarihinde gerçekleşen duyuruya göre, Hitit Kıbrıs Kupası kapsamında oynanması planlanan iki müsabaka, bölgedeki olumsuz hava koşulları nedeniyle gerçekleştirilemedi.",
-    "Futbol oynamaya elverişsiz hale gelen hava ve saha şartları, turnuva takviminde değişikliğe gidilmesini zorunlu kıldı.",
-    "Alsancak Mustafa Hidayet Çağlar Stadı'nda yapılması planlanan Alsancak Yeşilova ile Mağusa Türk Gücü arasındaki mücadele, bu olumsuz koşullar gerekçe gösterilerek ertelendi.",
-    "Aynı şekilde Girne 20 Temmuz Mete Adanır Stadı'nda oynanması beklenen Doğan Türk Birliği ile Cihangir arasındaki karşılaşma da benzer nedenlerle ileri bir tarihe alındı.",
-    "Yetkililer, ertelenen bu iki müsabakanın hangi tarihlerde oynanacağına dair bilgilendirmenin ilerleyen günlerde yapılacağını açıkladı."
-   ],
-   "n": [
-    "Kupa takvimindeki aksamalar, takımların maç programlarını ve hazırlık süreçlerini doğrudan etkiliyor.",
-    "Olumsuz hava koşullarının spor müsabakaları üzerindeki engelleyici etkisi, lig ve kupa planlamalarında belirsizlik yaratıyor."
-   ],
-   "t": "2026-12-01T20:15:39.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796156128-6361-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "17yxlzh"
-   ]
-  },
-  {
-   "id": "gh-1szgyo8",
-   "kat": "Kıbrıs",
-   "b": "Münür Rahvancıoğlu'ndan seçim vaatlerine ve sağlık politikalarına eleştiri",
-   "s": "Bağımsızlık Yolu Milletvekili Adayı Münür Rahvancıoğlu, seçim dönemindeki gerçekçi olmayan vaatleri eleştirerek, partisinin sağlık ve çalışma hayatına dair farklılaşan görüşlerini paylaştı.",
-   "p": [
-    "Bağımsızlık Yolu (BY) Milletvekili Adayı Münür Rahvancıoğlu, katıldığı bir televizyon programında seçim vaatlerini, siyasi partilerin genel politikalarını ve çalışma hayatına dair yaklaşımlarını değerlendirdi. Rahvancıoğlu, seçim dönemlerinde ortaya atılan vaatlerin birçoğunun gerçeklikten uzak olduğunu savunarak partiler arasındaki ideolojik benzerliklere dikkat çekti.",
-    "Şehirlerde yaşanan su baskınları üzerinden seçim vaatlerini eleştiren Rahvancıoğlu, \"Hava bu şekilde olduğu zaman aza adayı, muhtar değil, seçim vaadi veriyor. Lefkoşa'ya deniz getirecek. Gerçi her yağmur yağdığında Lefkoşa'ya deniz gelir\" ifadelerini kullandı. Belediye başkanlarının belirli caddelerdeki sorunları çözdüklerini iddia etmelerine rağmen, her belediye sınırları içerisinde yağışlardan sonra su biriken bölgelerin varlığını koruduğunu belirtti.",
-    "Siyasi partilerin politikalarının birbirine benzediğini vurgulayan Rahvancıoğlu, katıldığı bir sağlık programında sekiz partiden yedisinin genel sağlık sigortasını hayata geçirme sözü verdiğini hatırlattı. Bağımsızlık Yolu olarak genel sağlık sigortasına karşı olduklarını belirten Rahvancıoğlu, bu uygulamanın sağlık hizmetlerinin piyasalaştırılması ve özelleştirilmesi anlamına geldiğini savundu. Türkiye'deki uygulamayı örnek gösteren Rahvancıoğlu, kamu kaynaklarının özel sağlık kuruluşlarına aktarılmasının olumsuz sonuçlar doğurduğunu ileri sürdü.",
-    "Sağlık alanındaki görüş ayrılıklarının eğitim ve çalışma hayatında da sürdüğünü ifade eden Rahvancıoğlu, özel sektörde sendikalaşma ve asgari ücret konularındaki net duruşlarını yineledi. Diğer partilerin bu konularda somut ifadeler kullanmadığını iddia eden Rahvancıoğlu, \"Biz asgari ücretin en düşük kamu maaşına eşitlenmesi diyoruz\" şeklinde konuştu.",
-    "Örgüt ziyaretlerinde seçici bir yaklaşım benimsediklerini belirten Rahvancıoğlu, Ticaret Odası ve İş Adamları Derneği gibi kuruluşları ziyaret etmediklerini açıkladı. \"Biz herkesi kucaklamadığımızı da söylüyoruz. Herkesin partisi olmadığımızı da söylüyoruz\" diyen Rahvancıoğlu, yalnızca geçmişte birlikte mücadele ettikleri ve gelecekte de ortak mücadele yürütebileceklerini düşündükleri örgütlerle görüşmeyi tercih ettiklerini sözlerine ekledi."
-   ],
-   "n": [
-    "Seçim dönemlerinde verilen vaatlerin gerçekçiliği konusunda seçmene eleştirel bir bakış açısı sunuyor.",
-    "Genel sağlık sigortası ve asgari ücret gibi toplumsal refahı doğrudan etkileyen konularda farklı siyasi görüşlerin netleşmesini sağlıyor.",
-    "Siyasi partilerin örgütlerle kurduğu ilişkiler ve temsil ettikleri kesimler hakkında bilgi veriyor."
-   ],
-   "t": "2026-12-01T20:12:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/10/munur-rahvancioglundan-milletvekili-maaslarina-tepki-450-bin-tl.webp",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1szgyo8"
-   ]
-  },
-  {
-   "id": "gn-17zmny3",
-   "kat": "Güney",
-   "b": "2,5 milyon euroluk Joker çekilişinin kazandıran numaraları belli oldu",
-   "s": "Güney Kıbrıs'ta büyük ikramiyenin devrettiği Joker oyununun 1 Aralık 2026 tarihli çekilişi gerçekleştirildi.",
-   "p": [
-    "Güney Kıbrıs'ta merakla beklenen Joker çekilişi, 1 Aralık 2026 Salı akşamı gerçekleştirildi. Birinci kategoride 2.500.000 euro tutarındaki büyük ikramiyeyi dağıtan çekiliş, şans oyunu tutkunları tarafından yakından takip edildi.",
-    "Yapılan resmi açıklamaya göre, çekilişte belirlenen şanslı numaralar 3, 10, 15, 27 ve 39 olarak kayıtlara geçti. Joker numarası ise 1 olarak belirlendi.",
-    "Büyük ikramiye heyecanı sürerken, daha önceki çekilişlere dair veriler de dikkat çekiyor. 29 Kasım 2026 tarihinde yapılan bir önceki çekilişte 2.300.000 euroluk ikramiye için numaralar belirlenmişti.",
-    "Ayrıca 30 Kasım 2026 tarihinde, Joker oyununda 5 bilen tek bir talihlinin çıktığı ve bu 'altın' biletin nerede oynandığına dair bilgiler kamuoyuna yansımıştı. Şans oyunları takipçileri, bu tür büyük ikramiyelerin dağıtıldığı merkezleri yakından izlemeye devam ediyor."
-   ],
-   "n": [
-    "Büyük ikramiye tutarının 2,5 milyon euroya ulaşması, oyunun popülaritesini ve katılımcı ilgisini artırıyor.",
-    "Çekiliş sonuçları, şans oyunlarına katılan vatandaşların ikramiye kazanıp kazanmadıklarını kontrol etmeleri açısından önem taşıyor."
-   ],
-   "t": "2026-12-01T20:05:24.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/03/tzoker.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-17zmny3"
-   ]
-  },
-  {
-   "id": "gn-6n4vw1",
-   "kat": "Güney",
-   "b": "Joker çekilişi sonuçları belli oldu: 2.500.000 Euro kazandıran numaralar",
-   "s": "Allwyn OPAP tarafından düzenlenen Joker çekilişinde büyük ikramiye için belirlenen şanslı numaralar açıklandı.",
-   "p": [
-    "Güney Kıbrıs'ta büyük bir heyecanla beklenen Joker çekilişi, 2 Aralık 2026 Salı akşamı gerçekleştirildi. Allwyn OPAP tarafından düzenlenen bu çekilişte, bir veya birden fazla talihlinin paylaşacağı toplam ikramiye tutarının en az 2.300.000 Euro olduğu duyuruldu.",
-    "Çekiliş sonucunda belirlenen şanslı numaralar 3, 10, 15, 27 ve 39 olarak açıklandı. Şans oyunları tutkunları, bu numaraların kendi kuponlarında yer alıp almadığını kontrol etmeye başladı.",
-    "Allwyn OPAP bünyesinde gerçekleştirilen Joker çekilişleri, düzenli bir takvim çerçevesinde her hafta Salı, Perşembe ve Pazar günleri yapılıyor. Çekilişlerin başlama saati ise yerel saatle 22.00 olarak belirlenmiş durumda.",
-    "Daha önceki çekilişlerde Güney Kıbrıs'ta 100.000 Euro değerinde bir biletin isabet ettiği bilgisi de kamuoyuyla paylaşılmıştı. Büyük ikramiye miktarı, devreden çekilişlerle birlikte 2.500.000 Euro seviyesine kadar yükselmiş bulunuyor."
-   ],
-   "n": [
-    "Çekiliş sonuçları, büyük ikramiyeyi kazanan talihli veya talihlilerin belirlenmesi açısından önem taşıyor.",
-    "Düzenli olarak gerçekleştirilen bu çekilişler, Güney Kıbrıs'taki şans oyunu takipçileri için ekonomik beklenti oluşturuyor."
-   ],
-   "t": "2026-12-01T20:05:15.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/08/tzoker.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-6n4vw1"
    ]
   }
  ]
