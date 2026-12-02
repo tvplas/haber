@@ -1,7 +1,59 @@
 {
- "guncel": "2026-12-02T16:56:22.660Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-02T17:34:06.129Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1mts4v7",
+   "kat": "Güney",
+   "b": "Kissonerga İlkokulu'nda Basketbol Sahasına Sundurma Yapılacak",
+   "s": "Güney Kıbrıs'taki Kissonerga İlkokulu'nun basketbol sahasına yapılacak sundurma projesi için 76 bin avroluk sözleşme imzalandı.",
+   "p": [
+    "Güney Kıbrıs'ın Kissonerga bölgesinde yer alan okul tesislerinin modernize edilmesi amacıyla başlatılan yeni bir proje, uygulama aşamasına gelmiş bulunuyor. Söz konusu çalışmanın temel hedefi, okul öğrencilerinin spor aktivitelerini çok daha güvenli ve gelişmiş koşullar altında gerçekleştirebilmelerine imkan tanımak.",
+    "Akamas Belediyesi tarafından paylaşılan bilgilere göre, Kissonerga İlkokulu bünyesinde bulunan basketbol sahasının üzerine bir koruma sundurması inşa edilmesi için gerekli olan resmi sözleşme, 2 Aralık 2026 Çarşamba günü imzalandı.",
+    "İlgili sözleşme, Akamas Okul Yönetim Kurulu Başkanı Andri Gavriel ile NA POLYVIOU METAL CONSTRUCTIONS LTD firmasını temsilen yüklenici Nikos Polyviou tarafından karşılıklı olarak imzalandı.",
+    "Gerçekleştirilecek olan projenin toplam maliyeti, Katma Değer Vergisi (KDV) hariç tutulduğunda 76 bin avro olarak belirlendi. Söz konusu işin ihalesi, SE.A.-KS-1/2026 referans numaralı yarışma çerçevesinde, e-Procurement elektronik kamu sözleşmeleri sistemi üzerinden gerçekleştirildi.",
+    "İnşaat çalışmalarının tamamlanmasıyla birlikte öğrenciler, hem spor faaliyetleri hem de diğer okul etkinlikleri için hava şartlarından etkilenmeyecekleri, korunaklı ve kapalı bir alana kavuşacaklar. Bu yeni yapı sayesinde, basketbol sahasının her türlü hava koşulunda çok daha konforlu ve güvenli bir şekilde kullanılması mümkün olacak.",
+    "Sundurmanın inşası, çocukların ve genel okul topluluğunun daha kaliteli bir eğitim ve sosyal ortamda bulunmasını hedefleyen genel okul altyapı geliştirme projelerinin bir parçası olarak yürütülüyor.",
+    "Akamas Belediyesi'nin konuyla ilgili yayımladığı resmi duyurunun sonunda, eğitim yatırımlarının önemine dikkat çekilerek \"Okullarımıza yatırım yapıyoruz, çocuklarımıza yatırım yapıyoruz!\" ifadesi kullanıldı."
+   ],
+   "n": [
+    "Öğrencilerin hava koşullarından etkilenmeden spor yapabilmesi sağlanacak.",
+    "Okul altyapısının modernizasyonu ile eğitim ve sosyal ortam iyileştirilecek.",
+    "Kamu ihale sistemleri aracılığıyla okul tesislerine yönelik somut yatırımlar gerçekleştiriliyor."
+   ],
+   "t": "2026-12-02T16:53:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/569384/fb_img_1796229836774.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1mts4v7"
+   ]
+  },
+  {
+   "id": "gn-1ah3k9j",
+   "kat": "Güney",
+   "b": "Strovolos'ta Kedileri Tuzakla Yakalayıp Uzaklaştıran Şahıs Hakkında Şikayetler",
+   "s": "Güney Kıbrıs'ın Strovolos bölgesinde en az 20 kedinin tuzaklarla yakalanarak uzaklaştırıldığı iddiaları, yetkililerin yürüttüğü soruşturmanın gidişatı hakkında soru işaretleri yarattı.",
+   "p": [
+    "Strovolos bölgesinde yaşayan vatandaşlar, sahipsiz kedilerin tuzaklarla yakalanıp keyfi olarak uzaklaştırılmasına ilişkin ciddi iddialarda bulundu. Resmi şikayetin üzerinden iki hafta geçmesine ve şüphelinin Hayvan Polisi'ne itirafta bulunduğu öne sürülmesine rağmen, kullanılan tuzağın henüz yetkililere teslim edilmediği belirtiliyor.",
+    "Konuyla ilgili ilk yazılı şikayet 17 Kasım tarihinde Hayvan Polisi, Veterinerlik Hizmetleri ve Strovolos Belediyesi'ne iletildi. Bölge sakinleri tarafından yapılan başvuruda, son bir yıl içerisinde en az 20 kedinin, sıklıkla ikişerli gruplar halinde aniden ortadan kaybolduğu ifade edildi.",
+    "16 Kasım'da Strovolos'ta yaşayanlar, yoğun miyavlama sesleri üzerine bir komşu evin bahçesinde bir kedinin tuzakla yakalanmış ve oldukça huzursuz bir durumda olduğunu fark etti. Kediyi yakalayan şahıs, kedilerin köpeğini rahatsız ettiği gerekçesiyle onları tuzakla yakalayıp uzak bölgelere götürerek orada terk ettiğini itiraf etti.",
+    "Mahalle sakinleri, son bir yılda yaşanan ani kayıpların bu şahısla bağlantılı olup olmadığı henüz kesinleşmese de hayvanların akıbeti konusunda derin endişe taşıyor. Kedilerin yiyecek ve suya erişimlerinin olup olmadığı veya hayatta kalmalarını tehlikeye atan koşullara maruz kalıp kalmadıkları bilinmiyor.",
+    "İkinci bir yazılı şikayette, 18 Kasım'da Hayvan Polisi'nden bir görevlinin şüphelinin evini ziyaret ettiği bilgisi yer aldı. Şahıs, polis memuruna kedileri yakalamak için tuzak kullandığını ve onları bölgeden uzaklaştırdığını kabul ederek, hayvanları bıraktığı yeri sakinlere göstereceğini söyledi.",
+    "Ancak şikayetçiler, şüphelinin ve eşinin hayvanların götürüldüğü yerle ilgili birbirleriyle çelişen bilgiler verdiğini öne sürdü. Ayrıca üç farklı evden sakinlerin yazılı başvurularına rağmen, yetkililer tarafından henüz ifadeye çağrılmadıkları belirtilerek tepki gösterildi.",
+    "Soruşturmanın seyri ve delil niteliğindeki tuzağın güvence altına alınmaması konusunda soru işaretleri sürerken, şüphelinin polise tuzağın artık kendisinde olmadığını söylediği öğrenildi. Şahsın bahçesinde yapılan aramada söz konusu tuzağa rastlanmadı."
+   ],
+   "n": [
+    "Hayvan hakları ihlalleri ve sahipsiz hayvanların güvenliği konusundaki ciddi iddiaları ortaya koyması.",
+    "Güney Kıbrıs'taki ilgili kurumların ve polisin olay karşısındaki yavaşlığına ve soruşturma yöntemlerine dikkat çekmesi.",
+    "Kayıp hayvanların akıbetinin belirsizliği ve benzer olayların tekrarlanma riski."
+   ],
+   "t": "2026-12-02T16:45:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/08/gates1.webp",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ah3k9j"
+   ]
+  },
   {
    "id": "gn-19qwgvo",
    "kat": "Güney",
@@ -326,6 +378,32 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "l5clqn"
+   ]
+  },
+  {
+   "id": "gh-19xmodr",
+   "kat": "Kıbrıs",
+   "b": "ABD Dışişleri Bakanı Rubio: Yapay Zekâ Destekli Siber Saldırılar 21. Yüzyılın Gerçeği",
+   "s": "Brüksel'deki NATO toplantısı kapsamında açıklamalarda bulunan ABD Dışişleri Bakanı Marco Rubio, siber tehditler, İran'ın durumu ve NATO'nun geleceğine dair kritik değerlendirmelerde bulundu.",
+   "p": [
+    "Brüksel'de düzenlenen NATO Dışişleri Bakanları Toplantısı sırasında basın mensuplarıyla bir araya gelen ABD Dışişleri Bakanı Marco Rubio, gündeme ilişkin soruları yanıtladı. Rubio, özellikle resmi kurumlara yönelik artan yapay zekâ destekli siber saldırıların artık “21. yüzyılın gerçeği” haline geldiğini ifade etti.",
+    "Çeşitli kurum ve kuruluşları hedef alan bu tür teknolojik saldırılara karşı teyakkuz halinde olduklarını belirten Rubio, herkesin bu konuda dikkatli olması gerektiğini vurguladı. Bakan, ABD Dışişleri Bakanlığının bu saldırıların hedefi olup olmadığına dair yöneltilen soruya ise herhangi bir yanıt vermedi.",
+    "İran ile olan gerilimlere değinen Rubio, İran ekonomisinin yıkıma uğradığını ve bu durumun tamamen kendi hatalarından kaynaklandığını savundu. ABD Başkanı Donald Trump'ın şu aşamada İran'a yönelik askeri bir eyleme ihtiyaç duymadığını aktaran Rubio, ABD ve müttefiklerinin bölgedeki varlığına yönelik ani tehditlere karşı her zaman karşılık verme haklarının saklı olduğunu belirtti.",
+    "Kongre'nin İran ile savaşın sona ermesi amacıyla fonları engelleme yönündeki girişimlerini \"tehlikeli\" olarak nitelendiren Rubio, bu durumun İran'a saldırma konusunda cesaret verebileceğini dile getirdi.",
+    "ABD'nin Avrupa'daki varlığında yaşanabilecek değişikliklerin oluşturacağı boşlukların nasıl telafi edileceği konusunda NATO müttefikleriyle görüşmeler yürüttüklerini söyleyen Rubio, bu süreçte herhangi bir sürprizle karşılaşılmayacağını ifade etti.",
+    "NATO'yu zayıflatmak değil, aksine modernleştirmek istediklerini ve bu süreçte aceleci davranmadıklarını belirten Rubio, ABD'nin NATO'dan çekilmeyeceğini kesin bir dille vurguladı.",
+    "Kuzey Kore ile ilişkiler hakkında da konuşan Rubio, Başkan Trump'ın imkânlar dahilinde lider Kim Jong-un ile görüşmeye istekli olduğunu ancak bu görüşme için \"can atmadığını\" sözleriyle aktardı."
+   ],
+   "n": [
+    "Yapay zekâ destekli siber saldırıların küresel bir güvenlik tehdidi olarak kabul edilmesi.",
+    "ABD'nin NATO içindeki konumu ve ittifakın modernizasyon sürecine dair verilen güvenceler.",
+    "İran ve Kuzey Kore ile olan diplomatik ve askeri dengelerin güncel durumu."
+   ],
+   "t": "2026-12-02T15:20:04.000Z",
+   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/abd-disisleri-bakani-yapay-zeka-destekli-siber-saldirilari-21-yuzyilin-gercegi-seklinde-niteledi.web.webp",
+   "gk": "Fotoğraf: Havadis",
+   "u": [
+    "19xmodr"
    ]
   },
   {
@@ -5190,76 +5268,6 @@
    "gk": "Fotoğraf: Star Kıbrıs",
    "u": [
     "ages6t"
-   ]
-  },
-  {
-   "id": "gn-95plof",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs fazla mesai oranlarında Avrupa'da ikinci sırada",
-   "s": "Eurostat verilerine göre Güney Kıbrıs, haftalık 45 saatin üzerinde çalışanların oranıyla Avrupa Birliği ülkeleri arasında Yunanistan'ın ardından ikinci sırada yer alıyor.",
-   "p": [
-    "Eurostat tarafından paylaşılan güncel veriler, Güney Kıbrıs'taki çalışanların mesai saatlerinin Avrupa Birliği ortalamasının oldukça üzerinde olduğunu ortaya koydu. Buna göre, Güney Kıbrıs'ta çalışanların yüzde 16,6'sı haftada 45 saatten fazla mesai yapıyor. Bu oranla ülke, yüzde 20,9 ile listenin başında yer alan Yunanistan'ın ardından Avrupa genelinde ikinci sırada bulunuyor. Avrupa Birliği genelindeki ortalama ise yüzde 10,8 seviyesinde seyrediyor.",
-    "Fazla mesai oranlarının yanı sıra, Güney Kıbrıs geçici sözleşmeli çalışma konusunda da dikkat çekici bir istatistiğe sahip. Ülke, yüzde 13,2'lik geçici sözleşmeli çalışan oranıyla Avrupa'da ikinci sırada yer alıyor. Avrupa Birliği ortalamasının yüzde 9,9 olduğu bu kategoride, yüzde 18,7 ile Hollanda ilk sırada bulunurken, İspanya ve Portekiz üçüncü ve dördüncü sıraları paylaşıyor.",
-    "Rapor, 25 ile 54 yaş arasındaki çalışan annelerin çalışma biçimlerine dair de önemli veriler sunuyor. Güney Kıbrıs'ta çocuk sahibi kadınların yüzde 31,7'si yarı zamanlı çalışmayı tercih ediyor. Almanya, Avusturya ve Hollanda gibi ülkelerde kadınların büyük bir çoğunluğu iş ve aile yaşamını dengelemek amacıyla bilinçli olarak azaltılmış çalışma saatlerini seçebiliyor.",
-    "Eurostat verilerine göre Güney Kıbrıs, Yunanistan, Danimarka ve Finlandiya, çocuklu kadınların yarı zamanlı çalışma oranının, çocuksuz kadınlara göre daha yüksek olmadığı Avrupa Birliği ülkeleri arasında yer alıyor. Güney Kıbrıs'ta erkek ve kadın çalışanların toplamı baz alındığında, azaltılmış çalışma saatleriyle görev yapanların oranı yüzde 7,7 olarak kaydedildi. Bu oran, yüzde 17,0 olan Avrupa Birliği ortalamasının oldukça altında kalıyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki çalışma saatlerinin Avrupa ortalamasının üzerinde olması, iş-yaşam dengesi tartışmalarını beraberinde getiriyor.",
-    "Geçici sözleşmeli çalışma oranlarının yüksekliği, iş gücü piyasasındaki istihdam yapısı ve güvence durumu hakkında önemli bir gösterge sunuyor.",
-    "Çocuklu kadınların yarı zamanlı çalışma tercihlerindeki farklılıklar, ülkedeki aile ve çalışma hayatı politikalarının Avrupa'daki diğer ülkelerle kıyaslanmasına olanak tanıyor."
-   ],
-   "t": "2026-12-01T20:47:36.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/israel-andrade-yi_9sivvt_s-unsplash__1_.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-95plof"
-   ]
-  },
-  {
-   "id": "gh-1hpel4u",
-   "kat": "Kıbrıs",
-   "b": "İzmitli Serhan Utku Kuzey Kıbrıs'ta hayatını kaybetti",
-   "s": "İzmitli olduğu öğrenilen Serhan Utku, Kuzey Kıbrıs Türk Cumhuriyeti'nde ölü olarak bulundu. Utku'nun cenaze töreniyle ilgili detaylar netleşti.",
-   "p": [
-    "Kocaeli'nin İzmit ilçesi nüfusuna kayıtlı olan Serhan Utku'dan acı haber geldi. Kuzey Kıbrıs Türk Cumhuriyeti'nde yaşamını sürdüren Utku'nun cansız bedeni, bölgedeki yetkililer tarafından yapılan incelemeler sonucunda bulundu.",
-    "Olayın duyulmasının ardından Serhan Utku'nun yakınları ve sevenleri büyük bir üzüntü yaşadı. Ölüm nedenine ilişkin resmi makamlar tarafından yürütülen soruşturma süreci devam ediyor.",
-    "Hayatını kaybeden Serhan Utku'nun cenaze programı da belli oldu. Cenazenin, gerekli işlemlerin tamamlanmasının ardından defnedileceği öğrenildi.",
-    "Serhan Utku'nun vefatı, İzmit'teki çevresinde ve tanıdıkları arasında derin bir üzüntüyle karşılandı. Cenaze törenine ilişkin detaylar, ailenin yapacağı açıklamalarla netlik kazanacak."
-   ],
-   "n": [
-    "İzmitli bir vatandaşın yurt dışında hayatını kaybetmesi bölge kamuoyunu yakından ilgilendiriyor.",
-    "Cenaze töreniyle ilgili bilgilerin paylaşılması, merhumun yakınları ve sevenleri için önem taşıyor."
-   ],
-   "t": "2026-12-01T20:47:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.MwLMDds-hZnTCT91s9AMLA&pid=News",
-   "gk": "Fotoğraf: Özgün Kocaeli Gazetesi",
-   "u": [
-    "1hpel4u"
-   ]
-  },
-  {
-   "id": "gh-k5ih5v",
-   "kat": "Kıbrıs",
-   "b": "Başbakan Ünal Üstel'den Gazimağusa Vizyon 2033 Projesi ve Egemenlik Vurgusu",
-   "s": "KKTC Başbakanı Ünal Üstel, Gazimağusa Vizyon 2033 Projesi'ne yönelik eleştirilere yanıt vererek, Kuzey Kıbrıs'ın her karış toprağının Türk toprağı olduğunu ve egemenlik haklarından ödün vermeyeceklerini belirtti.",
-   "p": [
-    "KKTC Başbakanı Ünal Üstel, Gazimağusa Vizyon 2033 Projesi ile ilgili olarak Güney Kıbrıs Rum Yönetimi'nden (GKRY) gelen eleştirilere karşı açıklamalarda bulundu. Üstel, projenin Rum tarafında ciddi bir endişe yarattığını ve bu durumun GKRY lideri Nikos Hristodulidis’e yakın bir gazetede yer alan başyazıda açıkça kendini gösterdiğini ifade etti.",
-    "İlgili gazetede yayımlanan yazıda, projenin Rum mülklerinin gaspedilmesine yönelik bir plan olduğu iddia edilmiş ve Rum yönetimine bu projeyi engelleme çağrısı yapılmıştı. Başbakan Üstel, bu tür ifadelerin gerçekleri çarpıttığını ve hadsiz bir yaklaşım sergilediğini vurguladı.",
-    "Gazimağusa Vizyon 2033 Projesi'nin temel hedefinin Kıbrıs Türk halkının geleceğini güvence altına almak olduğunu belirten Üstel, Maraş ve Gazimağusa'da atılacak her adımın kalkınma ve gelişmeyi amaçladığını ifade etti. Kuzey Kıbrıs Türk Cumhuriyeti’nin her karış toprağının Türk toprağı olduğunu söyleyen Üstel, atacakları adımlarda kimseye izin almayacaklarını belirterek, \"Kendi egemenlik alanımızda karar yetkisi yalnızca bize aittir\" dedi.",
-    "Rum liderliğinin Kıbrıs Türk halkının gelişimini engellemeye çalışmak yerine nefret söylemlerine son vermesi gerektiğini vurgulayan Üstel, sert uyarılarda bulundu. Özellikle Rum komandoların Türk halkına yönelik attığı sloganları ve Türk topraklarını hedef alan söylemleri şiddetle kınadığını belirtti.",
-    "GKRY Çalışma ve Sosyal Sigortalar Bakanı Marinos Mousiouttas’ın EOKA ile ilgili düzenlenen bir etkinlikte yaptığı açıklamalara da tepki gösteren Üstel, Mousiouttas’ın \"Girne, Mağusa ve Güzelyurt’ta özgür çanlar çalana kadar mücadele devam edecek\" sözlerini eleştirdi. Üstel, bu ifadelerin tarihi gerçeklerden tamamen kopuk bir akıl tutulması olduğunu değerlendirdi.",
-    "Türk varlığının ve bayrağının sonsuza dek kalıcı olduğunu vurgulayan Başbakan Üstel, kararlılığını şu sözlerle dile getirdi: \"Girne’de, Mağusa’da ve Güzelyurt’ta Türk bayrağı dalgalanmaya devam edecek. Ezan sesi kesilmeyecektir. Bu topraklarda Türk varlığı, bayrağı ve sesi sonsuza dek kalıcıdır.\""
-   ],
-   "n": [
-    "KKTC'nin egemenlik haklarının ve toprak bütünlüğünün uluslararası düzeyde vurgulanması.",
-    "Gazimağusa Vizyon 2033 Projesi'nin bölgedeki kalkınma ve stratejik önemi.",
-    "Kıbrıs'taki siyasi gerilimlerin ve karşılıklı diplomatik söylemlerin güncel durumu."
-   ],
-   "t": "2026-12-01T20:40:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.mnwjGvoVwUfGmmE-WLHigw&pid=News",
-   "gk": "Fotoğraf: Mersin Haber",
-   "u": [
-    "k5ih5v"
    ]
   }
  ]
