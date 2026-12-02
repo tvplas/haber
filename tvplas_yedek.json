@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-02T22:27:52.573Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-02T22:36:45.302Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-11o11fj",
+   "kat": "Kıbrıs",
+   "b": "Salon Seçme Yarışları olumsuz hava koşulları nedeniyle ertelendi",
+   "s": "KKTC Atletizm Federasyonu tarafından düzenlenmesi planlanan Salon Seçme Yarışları, kötü hava şartları sebebiyle ileri bir tarihe alındı.",
+   "p": [
+    "KKTC Atletizm Federasyonu, 2-3 Aralık 2026 tarihlerinde gerçekleştirilmesi planlanan Salon Seçme Yarışları'nın ertelendiğini duyurdu. Söz konusu karar, bölgede etkili olan yağışlı ve soğuk hava koşulları nedeniyle alındı.",
+    "Federasyon tarafından yapılan resmi açıklamada, yarışların yeni tarihinin 7-8 Aralık 2026 olarak belirlendiği ifade edildi. Etkinliğin, belirtilen tarihlerde saat 14.00 itibarıyla Atatürk Stadı’nda yapılacağı bildirildi.",
+    "Atletizm sezonunun ilk resmi organizasyonu olma özelliğini taşıyan Salon Seçme Yarışları, sporcular için büyük önem arz ediyor. Yarışlar, atletlerin performanslarını sergileyebilecekleri kritik bir platform niteliği taşıyor.",
+    "Bu seçmelerde başarılı olan atletler, Türkiye’de Ocak ve Şubat aylarında düzenlenecek olan salon yarışlarına katılmaya hak kazanacaklar. Sporcular, bu hedefe ulaşabilmek için pistte kıyasıya mücadele edecekler."
+   ],
+   "n": [
+    "Atletlerin Türkiye'deki salon yarışlarına katılımı için kritik bir eleme aşamasıdır.",
+    "Sezonun ilk resmi yarışı olması nedeniyle sporcuların form durumlarını görmeleri açısından önemlidir.",
+    "Hava muhalefeti nedeniyle değişen takvim, sporcuların hazırlık süreçlerini doğrudan etkilemektedir."
+   ],
+   "t": "2026-12-02T22:00:15.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796248806-3442-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "11o11fj"
+   ]
+  },
   {
    "id": "gh-a3bh90",
    "kat": "Kıbrıs",
@@ -24,6 +47,31 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "a3bh90"
+   ]
+  },
+  {
+   "id": "gh-1ywwjjx",
+   "kat": "Kıbrıs",
+   "b": "BTM 1. Lig'de zirve yarışı kızıştı",
+   "s": "BTM 1. Lig'de 5. ve 6. hafta mücadeleleri geride kalırken, Kırmızı Grup'ta Tuzlaspor, Beyaz Grup'ta ise T. Ersalıcı Tepebaşı liderlik koltuğuna oturdu.",
+   "p": [
+    "Bölgesel Terfi Müsabakaları (BTM) 1. Lig'de heyecan dolu bir hafta geride kaldı. Kırmızı Grup'ta 5. hafta, Beyaz Grup'ta ise 6. hafta maçları tamamlanırken, Tuzlaspor ve T. Ersalıcı Tepebaşı puan farkıyla gruplarında liderliğe yükselmeyi başardı.",
+    "Kırmızı Grup'ta alınan sonuçlara göre Dipkarpaz-Dörtyol mücadelesi 3-2, Alacan Group Türkmenköy-Hamitköy maçı 2-2, Kaplıca Karadeniz 61-Dika karşılaşması 3-1, Boğaziçi-Vadili maçı 1-0 ve Tuzlaspor-Evleksiz Üni. Güvercinlik mücadelesi 2-1 sonuçlandı. Beyaz Grup'ta ise Akdeniz-Ysabel Pınarbaşı 1-2, Yalova-Denizli 4-3, Ortaköy-Ağırdağ Boğaz 4-1, Çamlıbel-T. Ersalıcı Tepebaşı 1-6 ve Binatlı-Gaziveren 3-0 şeklinde sonuçlandı.",
+    "Puan durumunda Kırmızı Grup'ta 12 puanlı Tuzlaspor lider, 12 puanlı Boğaziçi ikinci, 10 puanlı Vadili ise üçüncü sırada yer alıyor. Beyaz Grup'ta ise 13 puanla T. Ersalıcı Tepebaşı zirvede bulunurken, 11 puanlı Girne Halk Evi ikinci, yine 11 puanlı Binatlı ise üçüncü sırada yer alıyor.",
+    "Gol krallığı yarışında Kırmızı Grup'ta 7 golle Hüseyin Aydıngönül (Vadili) ve Süleyman Bayır (Dörtyol) zirveyi paylaşıyor. Beyaz Grup'ta ise 7 golle Emre Turgut (Girne Halk Evi) ilk sırada yer alırken, onu 6 golle Hüseyin Sarro (Akdeniz) ve Oğuzhan Duran (T. Ersalıcı Tepebaşı) takip ediyor.",
+    "Ligde bir sonraki maçlar 4 Aralık Cuma günü saat 14.00'te başlayacak. Kırmızı Grup'ta Hamitköy-Dipkarpaz, Dika-Alacan Group Türkmenköy, Evleksiz Üni. Güvercinlik-Kaplıca Karadeniz 61, Dörtyol-Boğaziçi ve Vadili-Tuzlaspor karşılaşmaları oynanacak.",
+    "Beyaz Grup'ta ise 4 Aralık Cuma günü Gaziveren-Akdeniz, Ağırdağ Boğaz-Binatlı, T. Ersalıcı Tepebaşı-Girne Halk Evi, Denizli-Çamlıbel ve Ysabel Pınarbaşı-Yalova maçları yapılacak; Ortaköy ise haftayı bay geçecek."
+   ],
+   "n": [
+    "Ligdeki puan farklarının kapanmasıyla birlikte şampiyonluk yarışı kritik bir sürece girdi.",
+    "Gol krallığı yarışındaki rekabet, takımların hücum performanslarının ligin kaderini belirleyeceğini gösteriyor.",
+    "4 Aralık'ta oynanacak maçlar, liderlik koltuğundaki takımların yerini koruyup koruyamayacağını belirleyecek."
+   ],
+   "t": "2026-12-02T21:53:06.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796248377-9007-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1ywwjjx"
    ]
   },
   {
@@ -5259,54 +5307,6 @@
    "gk": "Fotoğraf: Havadis",
    "u": [
     "1eisr15"
-   ]
-  },
-  {
-   "id": "gn-o9h3q7",
-   "kat": "Güney",
-   "b": "Limasol'un Kellaki köyünde elektrikli ısıtıcı yangına yol açtı",
-   "s": "Limasol'a bağlı Kellaki köyündeki bir evde, elektrikli ısıtıcının neden olduğu yangın paniğe yol açtı. Olay sırasında evde kimsenin bulunmaması olası bir can kaybını önledi.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol bölgesinde bulunan Kellaki köyündeki bir konutta Salı günü öğleden sonra yangın çıktı. İtfaiye ekipleri, yangın ihbarının alınmasının ardından bölgeye hızla intikal ederek müdahalede bulundu.",
-    "İtfaiye birimlerine gelen bilgilere göre, yangın ihbarı saat 14.53'te yapıldı. İhbar üzerine harekete geçen Ayios Nikolaos ve Eftagonia kırsal itfaiye istasyonlarından toplam dört itfaiye aracı olay yerine sevk edildi.",
-    "Yapılan incelemeler sonucunda yangının evin oturma odasında başladığı tespit edildi. Alevlerin kısa sürede yayılmasıyla birlikte oturma odasındaki mobilyalar ciddi şekilde zarar gördü.",
-    "Yangının yarattığı yoğun duman ve yüksek ısı, evin geri kalan bölümlerini ve içeride bulunan bazı ekipmanları da olumsuz etkiledi. Ekiplerin müdahalesiyle yangın kontrol altına alınarak söndürüldü.",
-    "Olayın meydana geldiği sırada evde yaşayanların dışarıda olduğu ve evde kimsenin bulunmadığı belirlendi. Yangının, kanepeye yakın bir konumda unutulan elektrikli ısıtıcıdan kaynaklandığı açıklandı."
-   ],
-   "n": [
-    "Elektrikli ısıtıcıların evlerde yangın riskini artırdığına dair önemli bir uyarı niteliği taşıyor.",
-    "Evden ayrılırken elektrikli cihazların kontrol edilmesinin hayati önem taşıdığını hatırlatıyor."
-   ],
-   "t": "2026-12-02T06:08:20.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/12/pirosvestiki-ypiresia.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-o9h3q7"
-   ]
-  },
-  {
-   "id": "gn-pdmy5f",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs Sermaye Piyasası Kurulu'ndan yatırım şirketlerine sermaye ve likidite uyarısı",
-   "s": "Güney Kıbrıs Sermaye Piyasası Kurulu (CySEC), finansal açıklarını zamanında bildirmeyen ve gerekli düzeltmeleri yapmayan yatırım şirketlerini uyardı.",
-   "p": [
-    "Güney Kıbrıs Sermaye Piyasası Kurulu (CySEC), yatırım şirketlerine sermaye ve likidite izleme süreçlerini güçlendirmeleri konusunda ciddi bir uyarıda bulundu. Kurul, yaptığı denetimlerde finansal açıkların zamanında bildirilmediğini ve bu konuda gerekli düzeltici adımların atılmadığını tespit etti. Yayınlanan yeni genelgede, daha önceki hatırlatmalara rağmen birçok şirkette uyumsuzluk vakalarının ve önemli eksikliklerin devam ettiği vurgulandı.",
-    "Denetimler sonucunda, az sayıda Kıbrıs Yatırım Şirketi'nde (CIF) sürekli sermaye ve likidite açıkları olduğu belirlendi. Bazı şirketlerin, yasal gereklilikleri karşılayamadıklarını fark ettikleri an CySEC'i bilgilendirmedikleri saptandı. Birçok durumda şirketler, ihlalleri yalnızca rutin üç aylık mali raporları aracılığıyla açıkladı; bu da kurulun sorunlardan ancak raporlar sunulduktan sonra haberdar olmasına yol açtı.",
-    "Kurul, üç aylık raporlama dönemleri arasında meydana gelen bazı ihlallerin ise hiç bildirilmediğini belirtti. Tespit edilen sermaye ve likidite açıklarının büyük çoğunluğunun olağandışı piyasa koşullarından kaynaklanmadığı, aksine şirketlerin finansal durumlarını yetersiz izlemesinden, yasal gerekliliklerin yanlış anlaşılmasından veya geçici uyum görüntüsü yaratmaya yönelik işlemlerden kaynaklandığı ifade edildi. Ayrıca, şirketlerin risk yoğunlaşma limitlerini aşmaları durumunda da bildirim yapmadıkları tespit edildi.",
-    "CySEC, yatırım şirketlerinin sermaye, likidite ve yoğunlaşma risklerini gün boyu izlemek için etkili iç kontroller ve muhasebe prosedürleri sürdürmeleri gerektiğini hatırlattı. Şirketlerin, üst yönetimi ve yönetim kurullarını finansal gerekliliklerin ihlali veya potansiyel riskler konusunda gecikmeksizin bilgilendirmeleri zorunludur. Kurul, şirketlerden uyumu yeniden sağlamak için hızlı ve etkili düzeltici eylemler beklediğini vurguladı.",
-    "Bir şirket, sermaye veya likidite gerekliliklerini karşılayamadığını veya karşılayamayacağını anladığında, durumu gecikmeden detaylı bir bildirimle kurula iletmek zorundadır. Bu bildirim; ihlalin doğasını, nedenlerini, tarihini, alınan düzeltici önlemleri ve uyumun yeniden sağlanması için öngörülen zaman çizelgesini içermelidir. Söz konusu gereklilikler, AB Yatırım Şirketleri Tüzüğü (IFR) ve Güney Kıbrıs'ın 2021 tarihli Yatırım Şirketlerinin İhtiyati Denetimi Yasası kapsamında belirlenmiştir.",
-    "Genelgede, AB tüzüğünün 9, 11 ve 43. maddeleri ile yoğunlaşma limitlerine ilişkin 37 ve 38. maddelerine atıfta bulunuldu. CySEC, uyum süreçlerini izlemeye devam edeceğini ve tüm yatırım şirketlerinin finansal izleme, raporlama ve tırmandırma prosedürlerini gözden geçirmeleri gerektiğini belirtti. Kurul, ihtiyati gereklilikleri yerine getirmeyen şirketlerin 2021 yasası uyarınca denetim ve yaptırım yetkileriyle karşı karşıya kalabileceği konusunda uyardı."
-   ],
-   "n": [
-    "Yatırım şirketlerinin finansal istikrarının korunması, yatırımcıların güvenliği açısından kritik önem taşımaktadır.",
-    "Bildirim yükümlülüklerine uyulmaması, piyasa şeffaflığını zedeleyerek sistemik risklerin zamanında tespit edilmesini engellemektedir.",
-    "Kurulun denetimleri sıkılaştırması, Güney Kıbrıs finans piyasasında faaliyet gösteren şirketler için yasal uyum maliyetlerinin ve sorumluluklarının arttığını göstermektedir."
-   ],
-   "t": "2026-12-02T06:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/12/cysec.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-pdmy5f"
    ]
   }
  ]
