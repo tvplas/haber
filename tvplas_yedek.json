@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-02T21:52:54.388Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-02T22:27:52.573Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gh-a3bh90",
+   "kat": "Kıbrıs",
+   "b": "Mesarya, Türk Ocağı Karşısında Geri Dönerek Tur Atladı",
+   "s": "Hitit Kıbrıs Kupası 2. Tur mücadelesinde 4-1 geriye düşen Mesarya, etkileyici bir geri dönüşle maçı 5-4 kazanarak bir üst tura yükseldi.",
+   "p": [
+    "Hitit Kıbrıs Kupası 2. Tur kapsamında AKSA Birinci Lig temsilcisi Türk Ocağı ile AKSA Süper Lig ekibi Mesarya karşı karşıya geldi. Olumsuz hava şartları sebebiyle Girne, 20 Temmuz Mete Adanır Stadı'ndan Ağırdağ Boğaz Ahmet Dayı Stadı'na taşınan karşılaşmada toplam 9 gol kaydedildi.",
+    "Mücadeleye hızlı bir giriş yapan Türk Ocağı, 12. dakikada Emre Can Olur ve 20. dakikada Cevdet Güsel Alıcı'nın attığı gollerle skor avantajını 2-0'a taşıdı. Yenilen gollerin ardından toparlanma sağlayan Mesarya, 43. dakikada Diallo'nun golüyle farkı bire indirerek soyunma odasına 2-1 geride gitti.",
+    "İkinci yarının başlangıcında da ataklarını sürdüren Türk Ocağı, genç yetenek Miraç Çelik'in 53 ve 57. dakikalarda bulduğu gollerle skor üstünlüğünü 4-1'e çıkardı. Skorun açılmasına rağmen mücadeleyi bırakmayan Mesarya, 66. dakikada Kingsley'in kendi kalesine gönderdiği topla farkı 4-2'ye düşürdü.",
+    "Bu golle birlikte baskısını artıran konuk ekip, 74. dakikada Cemal Şevket Kurt ve 85. dakikada Diallo'nun golleriyle maçı 4-4'lük eşitliğe getirmeyi başardı. Maçın son anlarında, 90+8. dakikada Mesarya forması giyen Oğuzhan kırmızı kart görerek takımını 10 kişi bıraktı.",
+    "Normal süresi 4-4 beraberlikle sonuçlanan karşılaşma uzatma devrelerine taşındı. Eksik kalmasına rağmen direnç gösteren Mesarya, uzatmaların 104. dakikasında Abdullah Erol'un attığı golle öne geçerek skoru 4-5 yaptı.",
+    "Karşılaşmanın bu sonuçla sona ermesiyle birlikte, 4-1'den geri dönen Mesarya turu geçen taraf oldu."
+   ],
+   "n": [
+    "Mesarya'nın 4-1'den geri dönerek kazandığı maç, turnuvanın en dikkat çekici geri dönüşlerinden biri oldu.",
+    "AKSA Süper Lig ekibi Mesarya, zorlu şartlar altında turu geçerek yoluna devam etti."
+   ],
+   "t": "2026-12-02T21:55:42.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796248532-3258-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "a3bh90"
+   ]
+  },
   {
    "id": "gh-y2058",
    "kat": "Kıbrıs",
@@ -5283,26 +5307,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-pdmy5f"
-   ]
-  },
-  {
-   "id": "gn-1sd9m06",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs iş insanı Theodoros Aristodimou'ya veda ediyor",
-   "s": "Güney Kıbrıs ekonomisinin ve Baf bölgesinin kalkınmasındaki en önemli isimlerden biri olan iş insanı Theodoros Aristodimou, 75 yaşında hayata gözlerini yumdu.",
-   "p": [
-    "Baf ve tüm Güney Kıbrıs, geçen Cuma günü 75 yaşında hayatını kaybeden, Baf'ın ve Kıbrıs ekonomisinin kalkınmasının en sembolik temsilcilerinden biri olan Theodoros Aristodimou'ya son görevini yerine getiriyor. Aristo Developers'ın kurucusu ve yöneticisi olan iş insanının cenazesi, memleketi Statos-Agios Fotios'ta saat 14.00'te kaldırılacak. Ailesi, çelenk gönderilmesi yerine Kivotos ve Margarita Liasidou vakıflarının desteklenmesi için bağış yapılması çağrısında bulundu.",
-    "Theodoros Aristodimou'nun ölümünün ardından gün boyunca siyasi partiler, örgütler, meslek kuruluşları, Güney Kıbrıs'ın ekonomik ve iş dünyasının temsilcileri ile çeşitli kesimlerden taziye mesajları yayımlandı. Baf Belediyesi adına vekil Belediye Başkanı Angelos Onisiforou bir açıklama yaparak, Baf'ın büyük bir insanı uğurladığını belirtti."
-   ],
-   "n": [
-    "İş insanı Theodoros Aristodimou'nun vefatı, Güney Kıbrıs iş ve ekonomi dünyasında derin bir üzüntü yarattı.",
-    "Cenaze töreninde çelenk yerine yardım vakıflarına bağış çağrısı yapılması toplumsal dayanışmaya dikkat çekti."
-   ],
-   "t": "2026-12-02T05:49:39.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/b_aristodimou.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1sd9m06"
    ]
   }
  ]
