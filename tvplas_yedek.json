@@ -1,7 +1,131 @@
 {
- "guncel": "2026-12-02T14:48:17.698Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-02T15:00:43.811Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-16ag8jt",
+   "kat": "Güney",
+   "b": "Osios Avvakum davasında vergi bulguları ve ürünler tartışıldı",
+   "s": "Osios Avvakum davasının mali boyutu Lefkoşa Ağır Ceza Mahkemesi'nde görüşülmeye devam etti; savunma tarafı 454.978 euroluk vergi bulgularına ve ürünlerin yeniden satıldığı iddialarına itiraz etti.",
+   "p": [
+    "Lefkoşa Ağır Ceza Mahkemesi'nde, Vergi Dairesi Vergi Dolandırıcılığını Araştırma Birimi Başkanı ve iddia makamı tanığı Yorgos Yeorgiyu'nun çapraz sorgusunun sürdürülmesiyle, Osios Avvakum davasının mali boyutunun duruşmasına devam edildi. Bugünkü duruşmada, birinci sanık Nektarios'un savunmasını üstlenen avukat Maria Kestorou, vergi bulgularının bir kısmını sorgulayarak tanığın cross-examiantion'ını gerçekleştirdi.",
+    "Savunma avukatı öncelikle tanığın 5.192 euroluk meblağa ilişkin delillerin kesin menşeini belirlemesini talep etti. Tanrı ispat kaynağı olarak Polis'i, Tamasos Metropoliti'ni, Manastır arazilerini ve pastane atölyesini muhtemel kaynaklar olarak gösterdi ancak verilerin tam olarak nereden çekildiğini netleştiremedi.",
+    "Bunun ardından savunma avukatı, tanığa belirli bir pastaneden sipariş edilen ürünlerin yeniden satıldığına dair varılan sonucun keyfi olduğu iddiasını yöneltti. Aynı zamanda Vergi Dairesi'nin birinci sanığı görüşlerini ifade etmesi için çağırmadığını ve kendisini vergi beyannamesi konusunda bilgilendirmediğini kaydetti. Tanrı ise Vergi Dairesi'nin hem birinci sanıktan hem de diğer kişilerden bilgi almaya çalıştığını ancak yanıt alamadığını belirtti.",
+    "Savunma avukatı tarafında ise vergi beyannamesinin, vergi mükellefi olan kişiyle (sanık 1) hiçbir ilişkisi bulunmayan bir şahsa hatalı bir şekilde tebliğ edildiği öne sürüldü; Tamasos Metropoliti'nin hiçbir alakası olmayan bir mükellefe ait detayları bilmesinin mümkün olamayacağına dikkat çekildi. Ek olarak savunma, belirli bir tedarikçiden satın alınan sucuk ve komandarya şarabı gibi ürünlerin çoğunun yeniden satılmadığını, manastırın ayinleri için kullanıldığını savundu.",
+    "Avukat, \"Tedarikçilerden elde ettiğiniz bulguların hatalı ve tamamen keyfi olduğunu öne sürüyorum, çünkü ürünlerin büyük kısmının ikramlar için kullanıldığını hesaba katmadınız\" ifadelerini kullandı. Tanık buna karşılık, \"Defterlerdeki veri eksikliklerine rağmen, mükellefi haksızlığa uğratmadan elimizden gelenin en iyisini yapmaya çalıştık\" yanıtını verdi.",
+    "Çapraz sorgu esnasında Mahkeme Başkanı araya girerek, \"Bu tanıklığın hangi suçlamayla ilişkili olduğu Mahkeme tarafından anlaşılamadı. Mahkemenin bilgisi dahilinde olmayan başka suçlamalar mı var? Vergi tebliğinin tasdiki ihtilaflı bir husus mu?\" diye sordu. Savunma avukatı, \"Bunun, sanık 1'in karşı karşıya olduğu üç sahte beyan suçlamasıyla ilgili olduğunu fark ettim\" dedi.",
+    "Duruşma, tanığın birinci sanığın avukatı tarafından çapraz sorgusunun tamamlanması amacıyla yarın sabah saat 09.30'a ertelendi; akabinde ikinci sanığın avukatının tanığı sorgulamasına başlanacak. Davanın ana sanıklarının azledilen rahipler Nektarios ve Porfirios olduğu hatırlatılırken; sanıklar dolandırıcılık amaçlı komplo, sahtecilik ve sahte belge kullanımı, temsilci tarafından hırsızlık, yasadışı mal mülk bulundurma, yasadışı faaliyetlerden elde edilen gelirlerin yasallaştırılması, yargı sürecine müdahale ve sahte vergi beyannamesi sunma gibi suçlamalarla yargılanıyor."
+   ],
+   "n": [
+    "Osios Avvakum davasındaki mali usulsüzlük iddiaları ve vergi hesaplamaları hukuki sürece yön veriyor.",
+    "Savunma makamının vergi bulgularına ve tebligat usullerine itirazları davanın seyrini etkiliyor.",
+    "Duruşmalarda manastırın ticari faaliyetleri ile dini ihtiyaçları arasındaki sınır yargı konusu oluyor."
+   ],
+   "t": "2026-12-02T14:50:36.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2024/11/moni-avvakoum.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-16ag8jt"
+   ]
+  },
+  {
+   "id": "gn-1sl8k16",
+   "kat": "Güney",
+   "b": "Norovirüs kaynaklı gastroenterit: Belirtiler geçtikten sonra neden 48 saat evde kalmalıyız?",
+   "s": "Norovirüs enfeksiyonunda belirtilerin sona ermesi, virüsün bulaşıcılığının bittiği anlamına gelmiyor. Uzmanlar, güvenli dönüş için iyileşme sonrası 48 saatlik bir izolasyon süresi öneriyor.",
+   "p": [
+    "Kusma ve ishal gibi belirtilerin durması, kişinin kendini iyi hissetmesine ve işe ya da okula dönmeye hazır olmasına neden olsa da, norovirüs vakalarında bu durum yanıltıcı olabiliyor. Norovirüs, oldukça bulaşıcı bir akut gastroenterit nedeni olarak okullar, iş yerleri, hastaneler ve yaşlı bakım evlerinde hızla yayılabiliyor. Genellikle kış aylarıyla ilişkilendirilse de, yılın her döneminde her yaştan insanı etkileyebiliyor.",
+    "Virüsle temas edildikten sonra hastalık genellikle 12 ila 48 saat içinde aniden ortaya çıkıyor. En yaygın belirtiler arasında mide bulantısı, kusma, ishal ve karın ağrısı yer alırken; bazı vakalarda ateş, baş ağrısı ve kas ağrıları da görülebiliyor. Hastaların çoğu bir ila üç gün içinde özel bir tedaviye ihtiyaç duymadan iyileşebiliyor.",
+    "Amerikan Hastalık Kontrol ve Önleme Merkezleri (CDC) ve İngiliz Ulusal Sağlık Hizmeti (NHS) kılavuzlarına göre, işe, okula veya kreşe dönmeden önce son kusma veya ishal atağından sonra en az 48 saat geçmiş olması gerekiyor. Bu süre zarfında başkaları için yemek hazırlamaktan ve mümkünse savunmasız kişilere bakım vermekten kaçınılmalıdır. Özellikle gıda sektörü, okullar ve sağlık kurumlarında çalışanlar için bu kural büyük önem taşıyor.",
+    "Virüs, iyileşme sağlandıktan sonra bile dışkı yoluyla iki hafta veya daha uzun süre atılmaya devam edebiliyor. Bu nedenle el hijyeni günlük hayata dönüşte kritik bir rol oynuyor. Alkol bazlı el dezenfektanları norovirüse karşı yeterince etkili olmadığından, en az 20 saniye boyunca sabun ve suyla ellerin yıkanması temel koruma yöntemi olarak öne çıkıyor.",
+    "Tuvaletler, musluklar, kapı kolları ve kirlenmiş yüzeylerin temizliğine özel dikkat gösterilmesi gerekiyor. Kirlenen giysiler ve yatak takımları, kumaşın yapısı uygunsa 60 derece sıcaklıkta ayrı olarak yıkanmalıdır. Antibiyotikler viral bir enfeksiyon olan norovirüs üzerinde etkili değildir.",
+    "Hastalığın en önemli komplikasyonu olan sıvı kaybı, özellikle küçük çocuklar, yaşlılar ve kronik sağlık sorunu olanlar için risk oluşturuyor. Sık aralıklarla az miktarda sıvı alımı ve uygun hidrasyon çözümleri kaybı telafi etmeye yardımcı olabiliyor. Azalmış idrar çıkışı, ağız kuruluğu, baş dönmesi ve aşırı uyku hali dehidrasyon belirtileri arasında yer alıyor.",
+    "Hasta sıvı tutamadığında, dehidrasyon belirtileri gösterdiğinde, dışkıda kan gördüğünde veya belirtiler uzadığında tıbbi yardım alınmalıdır. Şiddetli ve ani karın ağrısı, zihin bulanıklığı veya bilinç kaybı gibi durumlarda acil değerlendirme şarttır. Yaklaşan tatil toplantıları ve aile yemekleri öncesinde, iyi hissetmenin virüsü bulaştırmadığınız anlamına gelmediğini unutmamak gerekiyor."
+   ],
+   "n": [
+    "Belirtiler geçse bile virüsün bulaşıcılığının devam ettiği konusunda toplumsal farkındalık sağlar.",
+    "Okul, iş yeri ve sosyal ortamlarda salgınların önlenmesi için 48 saatlik izolasyon kuralının önemini vurgular.",
+    "Dehidrasyon belirtilerini tanıyarak acil müdahale gerektiren durumları ayırt etmeye yardımcı olur."
+   ],
+   "t": "2026-12-02T14:50:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Nausea.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1sl8k16"
+   ]
+  },
+  {
+   "id": "gn-c3vusq",
+   "kat": "Güney",
+   "b": "Ayet Dometios'ta kaybolan 17 yaşındaki Suriyeli genç aranıyor",
+   "s": "Güney Kıbrıs'ın Ayet Dometios bölgesinde ikamet eden 17 yaşındaki Suriyeli Ziazed, 30 Kasım 2026 tarihinden bu yana kayıp durumda. Polis, genci görenlerin bilgi vermesini istiyor.",
+   "p": [
+    "Güney Kıbrıs'ın Lefkoşa kazasına bağlı Ayet Dometios bölgesinde yaşayan 17 yaşındaki Suriyeli Ziazed'den günlerdir haber alınamıyor. Genç, 30 Kasım 2026 tarihinden bu yana kaldığı ikametgahtan ayrılarak bir daha geri dönmedi. Polis birimleri, kayıp gencin bulunması için geniş çaplı arama çalışması başlattı.",
+    "Elde edilen eşkal bilgilerine göre 17 yaşındaki kayıp genç, ince bir vücut yapısına sahip bulunuyor. Yaklaşık 1,80 metre boyundaki Ziazed'in kısa siyah saçları, siyah gözleri ve hafif sakalı olduğu bildirildi. Yetkililer, genci gören veya eşkaline uyan birini fark eden vatandaşların polise başvurmasını talep etti.",
+    "Arama çalışmalarını sürdüren yetkililer, kayıp gencin yerinin tespit edilmesine yardımcı olabilecek herhangi bir bilgiye sahip olanların Lefkoşa Adli Soruşturma Departmanı ile iletişime geçmesini istedi. Vatandaşlar bu kapsamda 22-802222 numaralı telefonu arayabiliyor. Ayrıca en yakın Polis Karakolu veya 1460 numaralı Vatandaş Hattı üzerinden de ihbarda bulunulabiliyor."
+   ],
+   "n": [
+    "Kayıp bir gencin hayatından endişe duyulması nedeniyle kamuoyunun bilgilendirilmesi ve erken farkındalık yaratılması kritik önem taşır.",
+    "Polis birimlerinin vatandaşlardan acil ihbar talep etmesi, bu tür olaylarda toplumsal dayanışmanın ve iş birliğinin hayati rolünü ortaya koyar."
+   ],
+   "t": "2026-12-02T14:43:56.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/astinomia.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-c3vusq"
+   ]
+  },
+  {
+   "id": "gn-1a59gfv",
+   "kat": "Güney",
+   "b": "Σιουσιούκκος, κουμανταρία και φορολογική έρευνα στη δίκη Αββακούμ",
+   "s": "Güney Kıbrıs'taki Muvakkat Lefkoşa Ağır Ceza Mahkemesi'nde görülen Avvakum davasında, birinci sanık Nektarios'un avukatı vergi araştırmasının metodolojisini ve bulgularını sarstı.",
+   "p": [
+    "Muvakkat Lefkoşa Ağır Ceza Mahkemesi'nde Çarşamba günü Vergi Dairesi Vergi Dolandırıcılığı Araştırma Birimi Başkanı Giorgos Georgiou'nun tanık sıfatıyla çapraz sorgusuyla ekonomik boyutun duruşması devam etti. Birinci sanık Nektarios'un savunması adına tanığı sorgulayan avukat Maria Kestorou, vergi bulgularının bir kısmına itiraz etti.",
+    "Avukat Kestorou, tanıktan 5.192 euro tutarındaki kanıtların tam menşeini belirlemesini talep etti. Georgiou, kesin kaynağını belirtmeksizin muhtemel kaynaklar olarak Polisi, Tamasos Metropolitliğini, Manastır alanlarını ve şekerleme atölyesini gösterdi.",
+    "Savunma avukatı, belirli bir şekerleme dükkanından sipariş edilen ürünlerin yeniden satıldığı sonucuna keyfi olarak varıldığını iddia etti. Ayrıca Vergi Dairesi'nin birinci sanığı görüşlerini ifade etmesi için çağırmadığını ve vergi beyannamesi hakkında kendisine bilgi vermediğini belirtti.",
+    "Tanık, Vergi Dairesi'nin hem birinci sanıktan hem de diğer kişilerden bilgi edinmeye çalıştığını ancak yanıt alamadığını ifade etti. Savunma, vergi beyannamesinin vergi mükellefi ile hiçbir ilişkisi olmayan bir kişiye yanlışlıkla tebliğ edildiğini ve Tamasos Metropolitinin hiçbir ilişkisi olmayan bir mükellef hakkında bilgi bilemeyeceğini kaydetti.",
+    "Ayrıca belirli bir tedarikçiden satın alınan siusiukkos ve kumandarya gibi ürünlerin büyük kısmının yeniden satılmadığını, manastır ayinlerinde kullanıldığını ekledi. Duruşma başkanı, sorgulamanın vergi bildirimi tebligatına odaklandığını belirterek tanıklığın ilgili olup olmadığının henüz değerlendirilmediğini ifade etti.",
+    "Avukat, 454.978 euro ve vergi oranı hakkındaki bulguların yanlış ve hatalı olduğunu öne sürdü. Tanık ise mükellefi haksızlığa uğratmadan elimizden gelen en doğru hesaplamayı yapmaya çalıştıklarını yanıtını verdi.",
+    "Davanın temel sanıkları azledilen rahipler Nektarios ve Porfirios'tur. Sanıklar arasında dolandırıcılık amacıyla komplo kurma, sahtecilik ve sahte belge kullanımı, temsilci tarafından hırsızlık, yasadışı mal bulundurma, yasadışı faaliyetlerden elde edilen gelirlerin yasallaştırılması, yargı sürecine müdahale ve yanlış vergi beyannamesinde bulunma suçlamaları yer almaktadır. Sonraki duruşma Perşembe günü saat 09:30'da gerçekleştirilecektir."
+   ],
+   "n": [
+    "Vergi bulgularının ve metodolojinin mahkemede detaylıca tartışılması",
+    "Sanık avukatlarının vergi memurunun hesaplama yöntemlerine itirazları",
+    "Davanın ekonomik boyutuna dair hukuki sürecin ilerleyişi"
+   ],
+   "t": "2026-12-02T14:39:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/569326/abbakums.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1a59gfv"
+   ]
+  },
+  {
+   "id": "gn-pfpkhg",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'tan Avrupa Birliği'ne ilave savunma fonu başvurusu",
+   "s": "Güney Kıbrıs, Avrupa Birliği'nin Güvenlik İçin Avrupa Eylem Aracı kapsamında ikinci kez ek savunma fonu talep eden dokuz üye devletten biri oldu.",
+   "p": [
+    "Avrupa Komisyonu, Çarşamba günü yaptığı açıklamada, Güney Kıbrıs'ın blokun Güvenlik İçin Avrupa Eylem Aracı (Safe) savunma enstrümanı altında ikinci bir fon tahsisatı talep eden dokuz Avrupa Birliği üye devletinden biri olduğunu bildirdi. Komisyon, Çek Cumhuriyeti, Danimarka, Yunanistan, Macaristan, Litvanya, Romanya, Slovakya ve Slovenya ile birlikte Güney Kıbrıs'ın da toplamda 12,1 milyar avrodan fazla ek fon talep ettiğini ve planların geçerliliğini şu anda \"daha fazla değerlendirdiğini\" belirtti.",
+    "Talep edilen fonların dörtte biri, yani yaklaşık 3,2 milyar avroluk kısmı, komisyonun \"planlanan iş birliği, yatırımlar ve bağışlar\" dahil olmak üzere \"Ukrayna ile savunma iş birliği\" olarak tanımladığı alana tahsis edilecek. Komisyon, \"Komisyon şimdi alınan yatırım planlarının bu öncelik sırasına uygun olarak değerlendirilmesine devam edecek ve ilgilenen üye devletler için geçici tahsisata karar verecektir. Komisyon bu tahsisatlar hakkında iki hafta içinde bilgi verecektir\" açıklamasında bulundu.",
+    "Dokuz üye devlet, komisyonun ekim ayında Safe programı kapsamında başlangıçta tahsis edilen 150 milyar avroluk krediden 21,3 milyar avronun talep edilmediğini duyurmasının ardından ek fon başvurusunda bulundu. Komisyon o dönemde yaptığı açıklamada, üye devletlerin \"ihtiyaçları ve ulusal savunma öncelikleri doğrultusunda, Ukrayna ile iş birliğini güçlendirmek için bu ikinci çağrıdaki fonları kullanmaya teşvik edildiğini\" belirtti. Bu durumun, yatırım planlarına Ukrayna ile ortak tedarikin dahil edilmesi yoluyla öngörüldüğü ifade edildi.",
+    "Komisyon ayrıca, \"üye devletlerin hava ve füze savunma sistemleri, dronlar ve dron karşıtı sistemler ile mühimmat ve füzeler alanlarında Ukrayna'nın ve üye devletlerin silahlı kuvvetlerinin acil ihtiyaçlarına öncelik vermesi gerektiğini\" ekledi. Güney Kıbrıs'a Safe programının bir parçası olarak başlangıçta 1,2 milyar avronun biraz altında kredi tahsis edilmiş ve Haziran ayında 177,2 milyon avro tutarındaki ilk Safe programı ödemesini almıştı.",
+    "Avrupa Savunma Komiseri Andrius Kubilius o dönemde yaptığı açıklamada, fonun \"Avrupa'nın ortak güvenliğimizi ve savunmamızı güçlendirme taahhüdünü gösterdiğini\" ifade etmişti. Kubilius, \"Bu destek, Güney Kıbrıs'ın ihtiyaç duyduğu kabiliyetlere daha hızlı yatırım yapmasına yardımcı olurken, daha güçlü, daha dirençli ve daha bağlantılı bir savunma sanayiine yönelik ortak Avrupa hedeflerimize katkıda bulunacaktır. Safe; dayanışma, hazırlık ve üye devletlerin Avrupa'nın güvenliği için birlikte sonuç alabilmesini sağlamakla ilgilidir\" demişti.",
+    "Rum Savunma Bakanı Vasilis Palmas geçen yıl yaptığı açıklamada, fonun Milli Muhafız Ordusu'nun 2030 yılına kadar \"önceliklerini karşılamak\" üzere askeri teçhizat edinmesini sağlayacağını belirtmişti. Palmas, Safe programının \"Avrupa Birliği'nin eksikliklerini giderme ihtiyaçlarının önemli olduğu bir dönemde\" ve \"teçhizat programlarının ve ortak tedarik programlarının harekete geçirilmesinin acil hâle geldiği\" bir zamanda ortaya çıktığını eklemişti. Rum Bakan, \"Üye devletler tarafından yüksek teknoloji silah sistemlerinin ortak tedarikine yatırım yapılacak olan 150 milyar avronun, nihai hedefi özerklik, teknolojik hakimiyet ve direnç olan Avrupa savunması için yeni ve umut verici bir dönemin tetikleyicisi olması bekleniyor\" diye konuşmuştu."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın Safe programı çerçevesinde ikinci kez ek savunma fonu talep etmesi",
+    "Talep edilen fonların bir kısmının Ukrayna ile savunma iş birliğine ayrılacak olması",
+    "Milli Muhafız Ordusu'nun 2030 yılına kadarki askeri teçhizat ve önceliklerinin bu finansmanla şekillenecek olması"
+   ],
+   "t": "2026-12-02T14:37:10.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/02/firing-range.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-pfpkhg"
+   ]
+  },
   {
    "id": "gn-ybqejv",
    "kat": "Güney",
@@ -5100,124 +5224,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-122l2ux"
-   ]
-  },
-  {
-   "id": "gn-1jdabhq",
-   "kat": "Güney",
-   "b": "Ksilofagu'daki çocuk ölümleri davasında 'ara duruşma' süreci",
-   "s": "Güney Kıbrıs'ın Ksilofagu bölgesinde iki çocuğun araç içinde hayatını kaybetmesiyle ilgili davada, babanın ifadesinin sunulmasına savunma makamı tarafından itiraz edildi.",
-   "p": [
-    "Ksilofagu'da 28 Haziran 2026 tarihinde iki çocuğun bir araç içerisinde ölü bulunmasıyla sonuçlanan trajik olaya ilişkin dava süreci devam ediyor. Olayla ilgili olarak yargılanan baba, bugün Dikelya İngiliz Üsleri Mahkemesi'nde yeniden hakim karşısına çıktı.",
-    "Duruşma sırasında savunma makamı, sanığın tutuklanmasının hemen ardından verdiği ifadenin mahkemeye sunulmasına itiraz etti. Söz konusu ilk ifadenin, trajediden birkaç saat sonra, 29 Haziran günü gece yarısından kısa bir süre sonra alındığı belirtildi.",
-    "Bu itirazın değerlendirilmesi amacıyla 'dava içinde dava' (ara duruşma) süreci başlatıldı. Bugün gerçekleştirilen oturumda iddia makamı konuyla ilgili tanıklarını mahkemeye sundu.",
-    "İtirazın incelenmesine yarın, 2 Aralık Çarşamba günü saat 08.30'da devam edilecek. İngiltere'den gelen kıdemli bir yargıç tarafından görülen davanın yarınki oturumunda sürecin nasıl ilerleyeceği netleşecek.",
-    "Sanık baba, Ceza Kanunu'nun 210. maddesi uyarınca 'dikkatsiz ve tedbirsiz davranış sonucu ölüme sebebiyet vermek' ile suçlanıyor. İddianameye göre sanık, 28 Haziran 2026 tarihinde İngiliz Üsleri sınırları içerisinde iki küçük çocuğunun ölümüne neden olmakla itham ediliyor.",
-    "Söz konusu suçlama, her bir suç için dört yıla kadar hapis cezası, 2.500 sterlin para cezası veya her iki cezanın bir arada uygulanmasını öngörüyor."
-   ],
-   "n": [
-    "İngiliz Üsleri bölgesinde gerçekleşen ve kamuoyunda büyük yankı uyandıran çocuk ölümleri davasının hukuki seyri takip ediliyor.",
-    "Savunma makamının ifadeye yönelik itirazı, delillerin mahkemeye kabul edilebilirliği açısından kritik bir aşamayı temsil ediyor."
-   ],
-   "t": "2026-12-01T18:25:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568874/doc2026062910524315img_3558.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1jdabhq"
-   ]
-  },
-  {
-   "id": "gn-1f5t3rj",
-   "kat": "Güney",
-   "b": "TEPAK'tan yaşlılar için anlamlı dayanışma ve sevgi girişimi",
-   "s": "TEPAK'ta gerçekleştirilen anlamlı etkinlikte, Baf İlçe Muhtaçlar ve Refah Derneği'ne bağlı yaşlılara unutulmaz anlar yaşatıldı.",
-   "p": [
-    "Teknoloji ve İletişim Üniversitesi'nde (TEPAK) yaşlı bireyleri merkeze alan özel bir sevgi ve dayanışma girişimi hayata geçirildi. Baf İlçe Muhtaçlar ve Refah Derneği'ne üye olan yaşlılara, neşe, sıcaklık ve samimi bir insan teması dolu anlar sunuldu. Üniversite öğrencileri etkinlikte aktif görev alarak, yaşlılar için büyük bir tutku ve sevgiyle yemek pişirdiler. Bu özverili çalışma sayesinde son derece sıcak bir misafirperverlik ve yoldaşlık atmosferi oluşturuldu.",
-    "Baf İlçe Muhtaçlar ve Refah Derneği Başkanı Anti Leonidu Stroppu, TEPAK yönetimine, Dr. Annita Antoniadu'ya ve Dr. Antonis Theoharus'a duyduğu derin minnettarlığı dile getirdi. Misafirperverlik ve kusursuz organizasyon için teşekkür eden Stroppu, özellikle öğrencilerin gösterdiği ilgiye vurgu yaptı. Öğrencilerin sevgi, heves ve istekle yaşlılar için yemek hazırladığını belirten Stroppu, bu sayede yaşlılara eşsiz bir deneyim yaşatıldığını ifade etti. İnsanlar arası iletişim ve birliktelik sayesinde yaşlıların çok güzel zaman geçirme fırsatı bulduğunu kaydetti.",
-    "Stroppu ayrıca, etkinliğe katılarak somut destek veren Belediye Meclis Üyesi Antonis Hristodulou'ya da teşekkürlerini iletti. Yerel yönetimlerin yaşlıları ve hassas grupları destekleyen faaliyetlerde yer almasının önemine dikkat çekti. Bu tür girişimlerin, yaşlılara yönelik fedakârlığı, dayanışmayı ve saygıyı somut bir biçimde ortaya koyduğu için büyük bir değer taşıdığını vurguladı.",
-    "Etkinliğin, nesiller arasında iletişim köprüleri kurduğuna işaret edildi. Bu tür organizasyonların, yaşlıların toplumun önemli ve faal bir parçası olduğu duygusunu güçlendirdiği belirtildi. Dernek Başkanı, etkinliğin gerçekleşmesinde emeği geçen herkese teşekkürlerini ileterek konuşmasını tamamladı. Bu tarz insanlık ve yardım eylemlerinin kalıcı bir iz bıraktığını ifade etti.",
-    "Söz konusu faaliyetlerin yaşlılara çok değerli şeyler sunduğunun altı çizildi. Yaşlılara zaman, iletişim, gülümseme ve insan sıcaklığı armağan edildiği yinelendi."
-   ],
-   "n": [
-    "TEPAK'ta düzenlenen etkinlik, üniversite gençliği ile yaşlı vatandaşlar arasında güçlü bir dayanışma köprüsü kurdu.",
-    "Yerel yönetim temsilcilerinin ve öğrencilerin katılımı, toplumsal hassasiyetin ve kuşaklar arası bağların önemini gözler önüne serdi."
-   ],
-   "t": "2026-12-01T18:24:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568879/920793653_122273589872100065_5881244535870954781_n.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1f5t3rj"
-   ]
-  },
-  {
-   "id": "gh-uenjjy",
-   "kat": "Kıbrıs",
-   "b": "Cumhurbaşkanı Erhürman'dan Schengen süreci ve sınır geçişleri açıklaması",
-   "s": "Cumhurbaşkanı Tufan Erhürman, Güney Kıbrıs'ın Schengen sürecine dahil edilmesiyle ilgili olarak sınır kapılarındaki mevcut geçiş uygulamalarında bir değişiklik beklenmediğini duyurdu.",
-   "p": [
-    "Cumhurbaşkanı Tufan Erhürman, Güney Kıbrıs'ın Schengen bölgesine dahil olma süreciyle ilgili önemli değerlendirmelerde bulundu. Erhürman, Avrupa Birliği'nin Kıbrıs sorununu çözülmüş ve Güney Kıbrıs'ı diğer üye ülkelerle aynı statüde görerek Schengen konusunu gündeme taşımasını doğru bir yaklaşım olarak değerlendirmediklerini belirtti.",
-    "Vatandaşların haklarını koruma konusundaki kararlılıklarını vurgulayan Erhürman, göreve geldikleri ilk günden itibaren süreci Avrupa Birliği yetkilileri nezdinde titizlikle takip ettiklerini ifade etti. Bu kapsamda Avrupa Komisyonu tarafından görevlendirilen Hahn ve Fitto ile gerçekleştirilen görüşmelerde, Kıbrıs Türk tarafının endişeleri ve çözüm önerileri detaylı bir şekilde dile getirildi.",
-    "Cumhurbaşkanlığı Müsteşarı Mehmet Dana'nın Brüksel'e gerçekleştirdiği üç ayrı ziyaretin de bu sürecin en önemli gündem maddelerinden birini oluşturduğunu belirten Erhürman, diplomatik temasların yoğun bir şekilde sürdürüldüğünü kaydetti. Schengen sürecinin Avrupa Komisyonu aşamasının 1 Aralık 2026 tarihi itibarıyla tamamlandığı bilgisi paylaşıldı.",
-    "Komisyon adına yapılan resmi açıklamalara atıfta bulunan Cumhurbaşkanı Erhürman, \"Yeşil Hat Tüzüğü uygulaması (yani kapılardan geçişler) açısından halihazırda var olan uygulamadan farklı herhangi bir değişiklik öngörülmüyor\" ifadelerini kullandı. Bu açıklama, mevcut sınır geçiş düzeninin korunacağı yönünde bir güvence olarak değerlendirildi.",
-    "Sürecin henüz bütünüyle tamamlanmadığının altını çizen Erhürman, konunun takipçisi olmaya devam edeceklerini belirtti. Erhürman, \"Bugüne kadar olduğu gibi bundan sonra da yakından takip etmeye devam edeceğiz\" diyerek, vatandaşların haklarının korunması noktasındaki hassasiyetlerini yineledi."
-   ],
-   "n": [
-    "Sınır kapılarındaki geçiş prosedürlerinin değişmeyeceğinin teyit edilmesi, bölgedeki günlük yaşam ve ticaretin devamlılığı açısından kritik önem taşıyor.",
-    "Avrupa Birliği'nin Schengen süreciyle ilgili aldığı kararların, Kıbrıs'taki mevcut statükoyu nasıl etkileyeceğine dair resmi bir perspektif sunuyor."
-   ],
-   "t": "2026-12-01T18:21:15.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796149222-2151-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "uenjjy"
-   ]
-  },
-  {
-   "id": "gn-11x820a",
-   "kat": "Güney",
-   "b": "Argos fırtınası sonrası Limasol'un sel direnci vurgulandı",
-   "s": "Limasol Su ve Kanalizasyon İdaresi (EOAL), son beş yılda tamamlanan altyapı projelerinin kenti aşırı yağışlara karşı koruduğunu açıkladı.",
-   "p": [
-    "Güney Kıbrıs genelinde etkili olan 'Argos' adlı kötü hava koşulları ve şiddetli yağışlar, Limasol'un sel baskınlarına karşı gösterdiği direnci bir kez daha gözler önüne serdi. Limasol Su ve Kanalizasyon İdaresi (EOAL) tarafından yapılan açıklamada, kentin altyapı çalışmalarının başarısına dikkat çekildi.",
-    "Limasol, tarih boyunca yüzyıllar boyunca yıkıcı sel felaketleriyle karşı karşıya kalan bir kent olma özelliğini taşıyordu. EOAL, son beş yıl içerisinde hayata geçirilen büyük ölçekli sel önleme projelerinin, doğru planlamanın ve altyapı yatırımlarının hızlı bir şekilde uygulanmasının önemini kanıtladığını belirtti.",
-    "Tamamlanan bu projelerin, kentin büyük miktardaki yağmur suyunu yönetme kapasitesini önemli ölçüde artırdığı ifade edildi. Bu çalışmalar sayesinde sel riski sınırlandırılırken; insan hayatı, konutlar, işletmeler, özel mülkler ve kamu altyapısı koruma altına alındı.",
-    "EOAL, hızla gelişen ve büyüyen modern bir kentte, şehirleşme ve iklim değişikliğinin beraberinde getirdiği zorlukların giderek arttığını vurguladı. Bu bağlamda sel önleme altyapılarının, sürdürülebilir kalkınma, ekonomik faaliyetlerin devamlılığı, güvenlik ve vatandaşların yaşam kalitesi için temel bir gereklilik olduğu kaydedildi.",
-    "Açıklamanın sonunda, doğru planlama ve altyapı projelerinin hızlı bir şekilde hayata geçirilmesiyle Limasol'un sel felaketlerine karşı zırhlandırıldığı ve kentin geleceğe güvenle taşındığı ifade edildi."
-   ],
-   "n": [
-    "İklim değişikliği ve yoğun şehirleşmenin yarattığı sel risklerine karşı altyapı yatırımlarının kritik önemini ortaya koymaktadır.",
-    "Limasol'da son beş yılda uygulanan mühendislik çözümlerinin, doğal afetlerin etkilerini azaltmadaki başarısını belgelemektedir."
-   ],
-   "t": "2026-12-01T18:18:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568872/erga_ydatiko_lemesos_eoa_lemesu.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-11x820a"
-   ]
-  },
-  {
-   "id": "gn-1yhfe0c",
-   "kat": "Güney",
-   "b": "Thanasis Nicolaou davasında duruşma 10 Aralık'a ertelendi",
-   "s": "Er Thanasis Nicolaou'nun ölümüyle ilgili özel ceza davası, Hukuk Dairesi'nden beklenen belgelerin eksikliği nedeniyle 10 Aralık tarihine ertelendi.",
-   "p": [
-    "Güney Kıbrıs'ta askerlik görevini yaparken hayatını kaybeden Thanasis Nicolaou'nun ölümünden kimin sorumlu olduğuna dair yürütülen özel ceza davası, salı günü görülen duruşmada 10 Aralık tarihine ertelendi. Erteleme kararının temel gerekçesi, Hukuk Dairesi tarafından sunulan belgelerdeki eksiklikler ve fotoğraf negatiflerinin temin edilememesi olarak açıklandı.",
-    "Duruşma sırasında Başsavcılık ofisini temsil eden yetkili, Lania polis karakoluna ait soruşturma dosyasındaki raporları ve ifadeleri içeren bir USB belleği mahkemeye sundu. Söz konusu dijital materyal içerisinde, çeşitli ceza soruşturmacılarının bulguları, polis soruşturma raporları ve Hukuk Dairesi'nin elinde bulunan bazı fotoğraflar yer aldı. Ancak savunma tarafının ısrarla talep ettiği fotoğraf negatifleri ve bazı yazışmaların dosyada bulunmadığı belirtildi.",
-    "Başsavcılık temsilcisi, savunmanın tüm yazışmaların teslim edilmesi yönündeki talebini reddederek, bu belgelerin delil niteliği taşımadığını ve talebin çok kapsamlı ve belirsiz olduğunu savundu. Ayrıca, bazı materyallerin yasal ayrıcalık kapsamında korunduğunu ifade eden temsilci, polis raporları gibi bulguların genellikle sanıklara verilmediğini öne sürdü. Nicolaou ailesine daha önce çeşitli soruşturmacıların bulgularının zaten iletildiğini hatırlatan temsilci, bu belgelerin halihazırda mahkemeye sunulan otopsi dosyası kapsamında mevcut olduğunu vurguladı.",
-    "Savunma tarafı ise fotoğraf negatiflerinin ve söz konusu yazışmaların dosyaya kazandırılmasının zorunlu olduğunu yineledi. Mahkeme, bu konunun Hukuk Dairesi'nden bir temsilcinin yeminli ifadesiyle açıklığa kavuşturulması gerektiğine hükmederek, sunulan USB belleği Başsavcılık temsilcisine iade etti. Mahkeme heyeti, davanın hızlandırılması gerektiğini belirterek, duruşmaların Ocak 2027'de başlaması yönündeki talimatını yineledi.",
-    "26 yaşındaki er Thanasis Nicolaou, Eylül 2005'te Limasol yakınlarındaki Alassa köprüsünün altında ölü bulunmuştu. Ölümü başlangıçta intihar olarak kayıtlara geçse de, daha sonra yapılan incelemeler gencin boğularak öldürüldüğünü ortaya koymuş ve bu durum ilk polis soruşturması ile adli tıp incelemeleri üzerinde büyük bir şüphe yaratmıştı.",
-    "Dava kapsamında yargılanan beş sanık, daha önce suçsuz olduklarını beyan etmişti. Özel ceza davasında yargılanan isimler arasında adli tıp uzmanı Panikos Stavrianos, eski Limasol Emniyet Müdürü Andreas İatropulos, eski Limasol Cinayet Masası Şefi Nikos Sofokleus, eski Emniyet Müdür Yardımcısı Hristakis Natanael ve eski Platres polis karakolu amiri Hristakis Kapiliotis bulunuyor."
-   ],
-   "n": [
-    "Dava, Güney Kıbrıs'ta adli tıp ve polis soruşturmalarının güvenilirliğini sorgulatan en önemli vakalardan biri olma özelliğini taşıyor.",
-    "Nicolaou'nun ölümüne ilişkin süreç, devlet kurumlarının şeffaflığı ve adaletin tecellisi açısından kamuoyunda yakından takip ediliyor.",
-    "Mahkemenin 2027 yılına dair takvimi, davanın uzun yıllara yayılan hukuki sürecinin nihayete erdirilmesi açısından kritik bir aşamayı temsil ediyor."
-   ],
-   "t": "2026-12-01T18:14:09.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/05/feature-andria-Thanasis-Nicolaou.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1yhfe0c"
    ]
   }
  ]
