@@ -1,7 +1,104 @@
 {
- "guncel": "2026-12-02T14:08:30.944Z",
+ "guncel": "2026-12-02T14:33:57.861Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-19d7ist",
+   "kat": "Güney",
+   "b": "Hasta Temsilcisi Kliniklerin Erişilebilirliği Yasası İçin Harekete Geçilmesini İstedi",
+   "s": "Hasta ombudsmanı Marios Haralambidis, engelli bireylerin sağlık merkezlerine erişimini kolaylaştıracak yasa tasarısının Rum Sağlık Bakanlığı tarafından hızlandırılmasını talep etti.",
+   "p": [
+    "Hasta ombudsmanı Marios Haralambidis, Rum Sağlık Bakanı Neofitos Haralambidis'e bir mektup göndererek önemli bir çağrıda bulundu. Haralambidis, tıp ve diş hekimliği muayenehaneleri ile ayakta tedavi merkezlerinin engelli bireyler için erişilebilir olmasını zorunlu kılan yasa tasarısının hayata geçirilmesini istedi.",
+    "Söz konusu yasa tasarısı, 2024 yılında kamuoyu görüşüne açılmasına rağmen o tarihten bu yana beklemede bulunuyor. Hasta ombudsmanı, Rum Sağlık Bakanlığı'nın bu mevzuatı yeniden canlandırması ve onaylanması için Rum Temsilciler Meclisi'ne sunması gerektiğini vurguladı.",
+    "Perşembe günü kutlanacak olan Uluslararası Engelliler Günü öncesinde açıklamalarda bulunan Haralambidis, yaşanan gecikmelerin binlerce hastanın sağlık hizmetlerine eşit erişimini engellediği konusunda uyardı. Ombudsman, “Yasa geçmediği sürece, bakıma eşit erişim sadece kağıt üzerinde bir hak olarak kalmaya devam edecek” ifadelerini kullandı.",
+    "Mevcut durumda doktor muayenehaneleri, diş klinikleri ve ayakta tedavi merkezlerinin fiziksel alanları ve ekipmanları için herhangi bir asgari erişilebilirlik şartının bulunmadığına dikkat çekildi. Bu durumun, hastaların ayrımcılığa uğramadan sağlık hizmeti alma ve onurlu bir şekilde tedavi edilme haklarını olumsuz etkilediği belirtildi.",
+    "Önerilen yasa tasarısına göre, kamu ve özel kliniklerin işletme ruhsatlarının verilmesi veya yenilenmesi, tesislerin erişilebilir olmasına ve engelli ya da hareket kısıtlılığı olan kişiler için gerekli ekipmanlara sahip olmasına bağlanacak. Mevcut hizmet sağlayıcılara ise gerekli değişiklikleri yapmaları için belirli bir süre tanınacak ve uyum süreci denetlenecek.",
+    "Danışma süreci boyunca farklı görüşlerin ortaya çıktığını kabul eden Haralambidis, yasanın daha fazla gecikmeden Rum Temsilciler Meclisi'ne ulaşabilmesi için son bir görüşme turu düzenlenmesi çağrısında bulundu."
+   ],
+   "n": [
+    "Engelli bireylerin sağlık hizmetlerine erişimindeki fiziksel engellerin kaldırılması hedefleniyor.",
+    "Sağlık kuruluşlarının ruhsatlandırma süreçlerine erişilebilirlik kriterlerinin eklenmesi planlanıyor.",
+    "Hastaların ayrımcılığa uğramadan ve onurlarıyla tedavi edilme haklarının güvence altına alınması amaçlanıyor."
+   ],
+   "t": "2026-12-02T14:16:41.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/disability-disabled-wheelchair.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-19d7ist"
+   ]
+  },
+  {
+   "id": "gn-1ahsmbk",
+   "kat": "Güney",
+   "b": "Rum Eğitim Bakanı'ndan Gençlik Kurulu'ndaki Yeni Yapılandırma Savunması",
+   "s": "Rum Eğitim Bakanı Athena Mihailidu, Güney Kıbrıs Gençlik Kurulu (Onek) hakkındaki denetim raporu eleştirilerine yanıt vererek sorunların çoğunun çözüldüğünü belirtti.",
+   "p": [
+    "Rum Eğitim Bakanı Athena Mihailidu, Çarşamba günü Sayıştay'ın Güney Kıbrıs Gençlik Kurulu (Onek) ile ilgili eleştirilerine cevap verdi. Mihailidu, raporda dile getirilen sorunların büyük bir kısmının halihazırda çözüme kavuşturulduğunu vurguladı.",
+    "Onek'in bir sayfa açarak değiştiğini belirten Mihailidu, kurumda yeni bir yönetim kurulu olduğunu açıkladı. Bakan, bekleyen tüm meselelerin düzene sokulduğunu ve büyük çoğunluğunun uygulandığını ifade etti.",
+    "Yeni yönetim kurulu ile \"mükemmel bir iş birliği\" kurulduğunu ekleyen Mihailidu, sürece dair oldukça iyimser olduğunu dile getirdi. Sayıştay raporunun hem yeni yönetim kurulu hem de denetleyici makam olarak kendileri için daha iyi bir destek sağlamak adına temel bir araç olduğunu söyledi.",
+    "Öte yandan, Akel Milletvekili Hristos Hristofides, Onek çevresindeki tartışmalardan Rum Yönetimi Başkanı Nikos Hristodulidis'i sorumlu tuttu. Hristofides, 2023 yılından bu yana Rum Temsilciler Meclisi'nde, eğitim komitesinde ve kamuoyunda Hristodulidis'in başkanlık sarayında gençler için kurum dışı bir karar alma merkezi oluşturduğunu savundular.",
+    "Hristofides, siyasi değerlendirmelerine göre bu merkez aracılığıyla Güney Kıbrıs Gençlik Organizasyonu'nun manipüle edildiğini iddia etti. Onek'in yürütme direktör yardımcısının başkanlığa kısmi olarak görevlendirilmesinin bu düzenlemedeki kritik bir halka olduğunu belirtti.",
+    "Onek yönetim kurulunun kararlarını uygulaması gereken kişinin aynı zamanda aynı konularla ilgili başkanlık planlamasına hizmet ettiğini söyleyen Hristofides, kurumun Nisan 2021'den beri boş olan daimi direktörlük makamı nedeniyle haftada bir gün tek kıdemli görevlisinden mahrum kaldığını ekledi. Hristofides, yürütme direktör yardımcısının dahil olduğu skandalların, keyfiyetin ve görev aşımının kökeninin başkanlık kararlarına dayandığını savundu.",
+    "Çarşamba günü yayımlanan denetim raporunun mecliste dile getirilen şikayetleri haklı çıkardığını belirten Hristofides'in yanı sıra, Alma Milletvekili İrini Haralambides de Onek'i hukuka aykırı uygulamalar nedeniyle kınadı. Haralambides, şeffaflık ve fırsat eşitliği adına gelecekteki işe alımların yalnızca kamu ilanları ve sınavlar yoluyla yapılmasını talep ederek, \"Gençlerin, kapının parti kimliğiyle açıldığına dair başka bir derse ihtiyacı yok. Onların, kendi kurallarına uyan bir devlete ihtiyaçları var\" dedi."
+   ],
+   "n": [
+    "Rum Yönetimi'ndeki gençlik organizasyonunda yaşanan yönetimsel krizler ve yolsuzluk iddiaları gün yüzüne çıkıyor.",
+    "Siyasi partiler, kamu kurumlarının liyakat yerine siyasi bağlantılarla yönetildiği konusunda hükümete tepki gösteriyor.",
+    "Sayıştay raporları, kamu kurumlarındaki denetim eksikliklerini ve yönetim hatalarını belgeliyor."
+   ],
+   "t": "2026-12-02T14:14:09.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/Education-Minister-Athena-Michaelidou.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1ahsmbk"
+   ]
+  },
+  {
+   "id": "gn-1o7iye9",
+   "kat": "Güney",
+   "b": "AKEL Genel Sekreteri Stefanos Stefanu'dan 2028 başkanlık seçimleri açıklaması",
+   "s": "AKEL Genel Sekreteri Stefanos Stefanu, 2028 başkanlık seçimleri için parti olarak henüz isim tartışmadıklarını ve kendi kriterlerine göre hareket edeceklerini belirtti.",
+   "p": [
+    "AKEL Genel Sekreteri Stefanos Stefanu, son dönemde 2028 başkanlık seçimleri nedeniyle artan isim tartışmalarına ilişkin açıklamalarda bulundu. Parti olarak kendi olası aday listelerini dolaşımdaki isimlere göre değil, belirli kriterler çerçevesinde hazırlayacaklarını net bir şekilde ifade etti.",
+    "Yayımladığı bir video mesajla görüşlerini paylaşan Stefanu, \"Başkanlık seçimleri için isimler gelip geçiyor ve eminim ki önümüzdeki dönemde de isimler gelip gitmeye devam edecek. Ancak AKEL isim tartışması aşamasında değildir\" dedi.",
+    "Mevcut aşamada partinin kendi üyeleri, dostları ve ilerlemeci bir değişim ihtiyacını ortak bir programsal çerçevede paylaşan siyasi güçlerle istişare sürecinde bulunduğunu açıkladı. İsimler konusundaki müzakerelerin bu belirli istişare aşaması tamamlandıktan sonra başlayacağını vurguladı.",
+    "Stefanu, \"Ancak bizim listemiz, gelip giden isimlere dayanarak değil, kendi kriterlerimize dayanarak isimler içerecektir\" diye konuştu. AKEL'in geçmişten bu yana uyguladığı yöntemi izleyeceğini ve kararlarını partisinin tüzüğünde öngörülen süreçler yoluyla alacağını sözlerine ekledi."
+   ],
+   "n": [
+    "2028 başkanlık seçimleri öncesinde siyasi dengelerin ve olası ittifakların nasıl şekilleneceğine dair ipuçları barındırmaktadır.",
+    "AKEL'in aday belirleme sürecinde izleyeceği stratejiyi ve parti içi işleyiş kurallarını doğrudan ortaya koymaktadır."
+   ],
+   "t": "2026-12-02T14:14:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/569319/stefanos_stefanu_akel.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1o7iye9"
+   ]
+  },
+  {
+   "id": "gn-1jbi5bw",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta her 10 kişiden biri evini ısıtmakta zorlanıyor",
+   "s": "Eurostat verilerine göre, 2025 yılında Güney Kıbrıs nüfusunun yüzde 11,3'ü evini yeterli düzeyde ısıtamadığını belirtti.",
+   "p": [
+    "Eurostat tarafından yayımlanan güncel verilere göre, 2025 yılında Güney Kıbrıs'ta evini yeterli düzeyde ısıtamayan kişilerin oranı Avrupa Birliği ortalamasının üzerinde seyretti. Ülke nüfusunun yüzde 11,3'ü temel enerji ihtiyaçlarını karşılamakta zorluk yaşadığını ifade etti. Bu oran, yüzde 8,8 olan Avrupa Birliği ortalamasının belirgin şekilde üzerinde kalarak hane halklarının enerji maliyetleri karşısındaki kırılganlığını gözler önüne serdi.",
+    "Avrupa Birliği genelinde enerji yoksulluğu verileri incelendiğinde, 2025 yılında toplam nüfusun yüzde 8,8'inin evlerini yeterli sıcaklıkta tutamadığı görüldü. Güney Kıbrıs, bu alanda komşusu Yunanistan'ın genel ortalamasının altında kalsa da Avrupa Birliği ortalamasını geride bıraktı. Eurostat, Güney Kıbrıs'ı yüzölçümü nedeniyle tek bir istatistiksel bölge olarak değerlendirdiği için, ülke içindeki farklı bölgelere dair detaylı bir ayrım sunulmadı.",
+    "Yunanistan'da enerji yoksulluğu bölgesel bazda büyük farklılıklar gösterdi. Batı Yunanistan'da yaşayanların yüzde 30,4'ü ve İyon Adaları'nda yaşayanların yüzde 25,8'i ısınma sorunuyla karşı karşıya kaldı. Bu iki bölge, Avrupa Birliği genelindeki en yüksek oranlara sahip yerler olarak kayıtlara geçti. Ayrıca Attika'da yüzde 17,4, Girit'te yüzde 12,3, Orta Yunanistan'da yüzde 11,3 ve Mora Yarımadası'nda yüzde 21,2 oranında ısınma güçlüğü yaşandı.",
+    "Avrupa Birliği genelinde 21 farklı bölgede ısınma sorunu yaşayanların oranı yüzde 17,5 ve üzerinde seyretti. Bu bölgeler arasında İspanya'dan 7, Yunanistan'dan 5, Portekiz ve Bulgaristan'dan 3'er, İtalya'dan 2 ve Litvanya'dan 1 bölge yer aldı. Güney Avrupa bölgeleri, evlerini yeterli sıcaklıkta tutmakta en çok zorlanan yerler olarak listenin başında yer aldı.",
+    "Listenin diğer ucunda ise ısınma sorununun yüzde 2,5'in altında kaldığı 21 bölge bulunuyor. Belçika'dan 7, Finlandiya'dan 4, Almanya, İtalya ve Polonya'dan 2'şer, Çekya, Macaristan, İsveç ve Slovakya'dan ise 1'er bölge bu grupta yer aldı. Söz konusu veriler; hane halkı gelirleri, enerji maliyetleri ve konut koşulları gibi faktörlerin enerji yoksulluğu üzerindeki coğrafi etkisini net bir şekilde ortaya koydu.",
+    "Eurostat'ın raporunda Türkiye'ye dair veriler de yer aldı. Türkiye'de 2025 yılında evini yeterli düzeyde ısıtamayanların oranı yüzde 19,6 olarak kaydedildi. Bu oran, hem Avrupa Birliği ortalamasının hem de Güney Kıbrıs'taki verilerin oldukça üzerinde bir seviyeye işaret etti. Söz konusu gösterge, hane halklarının gerçek iç mekan sıcaklıklarından ziyade, ısınma maliyetlerini karşılama kapasitelerini ölçmektedir."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki hane halklarının enerji maliyetlerini karşılama konusundaki ekonomik zorluklarını ve Avrupa Birliği ortalamasıyla kıyaslamasını gösterir.",
+    "Enerji yoksulluğunun bölgesel dağılımını ve Güney Avrupa ülkelerinin bu konudaki genel durumunu anlamaya yardımcı olur."
+   ],
+   "t": "2026-12-02T14:13:01.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-3.05.09-PM.png",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1jbi5bw"
+   ]
+  },
   {
    "id": "gn-pjidhg",
    "kat": "Güney",
@@ -5117,97 +5214,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1xcxhoy"
-   ]
-  },
-  {
-   "id": "gn-1qlsi0n",
-   "kat": "Güney",
-   "b": "Limasol'daki tutukevinde yasaklı cep telefonu ele geçirildi",
-   "s": "Limasol Polis Müdürlüğü tutukevinde tutuklu bulunan bir şahsın üzerinde yapılan aramada cep telefonu bulundu.",
-   "p": [
-    "Limasol Polis Müdürlüğü'ne bağlı tutukevinde gerçekleştirilen bir arama sırasında, önemli bir gelişme yaşandı. Xiuruppa davası kapsamında tutuklu bulunan bir şahsın üzerinde, yasak olmasına rağmen cep telefonu olduğu tespit edildi.",
-    "Yetkililere ulaşan bir ihbarı değerlendiren güvenlik güçleri, tutukevinde kapsamlı bir arama operasyonu başlattı. Yapılan kontroller neticesinde, söz konusu tutuklunun üzerinde sakladığı cep telefonuna ulaşıldı.",
-    "Güvenlik görevlileri tarafından yapılan sorgulamada, tutuklu şahıs ele geçirilen cep telefonunun kendisine ait olduğunu itiraf etti. Şahsın telefonu tutukevine nasıl soktuğuna dair detaylı inceleme başlatıldı.",
-    "Olay yerinde el konulan cep telefonu, soruşturmayı yürüten Organize Suçlarla Mücadele Birimi (DAOE) ekiplerine teslim edildi. Ekiplerin konuyla ilgili başlattığı soruşturma süreci devam ediyor."
-   ],
-   "n": [
-    "Tutukevlerinde güvenlik zafiyetlerinin tespit edilmesi açısından önem taşımaktadır.",
-    "Devam eden bir dava sürecinde tutuklu bulunan şahısların dış dünyayla iletişiminin denetim altında tutulması hukuki süreç için kritiktir."
-   ],
-   "t": "2026-12-01T17:44:08.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/xiourouppa.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1qlsi0n"
-   ]
-  },
-  {
-   "id": "gh-tjhial",
-   "kat": "Kıbrıs",
-   "b": "Mağusa'da 4 aylık bebek hayatını kaybetti",
-   "s": "Gazimağusa'da bakıcısının gözetiminde bulunan 4 aylık Arthur Chisimdiri Chigazu, aniden rahatsızlanarak kaldırıldığı hastanede yaşamını yitirdi.",
-   "p": [
-    "Gazimağusa'da bugün yürek burkan bir olay yaşandı. Bakıcısının sorumluluğu altında bulunan 4 aylık Arthur Chisimdiri Chigazu, uyuduğu esnada aniden fenalaştı.",
-    "Polis tarafından yapılan resmi açıklamaya göre, olay bugün saat 15.00 sıralarında meydana geldi. Rahatsızlanan bebek, acil olarak Gazimağusa Devlet Hastanesi'ne sevk edildi.",
-    "Hastanede doktorlar tarafından yapılan tüm tıbbi müdahalelere rağmen küçük bebek kurtarılamadı. Arthur Chisimdiri Chigazu, hastanede yapılan tüm çabalara rağmen hayatını kaybetti.",
-    "Olayın ardından yetkililer tarafından soruşturma başlatıldı. Bebeğin kesin ölüm nedeninin, yapılacak otopsi işleminin ardından netlik kazanacağı belirtildi."
-   ],
-   "n": [
-    "Bakım altındaki bebeklerin güvenliği ve sağlık takibi konusundaki hassasiyeti hatırlatıyor.",
-    "Olayın adli boyutunun netleşmesi için otopsi sürecinin önemini vurguluyor."
-   ],
-   "t": "2026-12-01T17:43:00.000Z",
-   "g": "https://d.yeniduzen.com/news/90640.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "tjhial"
-   ]
-  },
-  {
-   "id": "gn-foeuvf",
-   "kat": "Güney",
-   "b": "Argos fırtınası Baf Havalimanı'na iniş yapacak uçağı vurdu",
-   "s": "Argos fırtınası nedeniyle Baf'a inemeyen ve yıldırım isabet eden uçak Rodos'a yönlendirildi.",
-   "p": [
-    "Güney Kıbrıs'ta etkili olan 'Argos' adlı kötü hava koşulları, Baf Havalimanı'na iniş yapmaya çalışan bir yolcu uçağında korku dolu anlar yaşanmasına neden oldu. Şiddetli rüzgar ve yoğun yağış nedeniyle pilot, iki kez iniş denemesinde bulunmasına rağmen başarılı olamadı. İkinci denemede uçağın oldukça alçaldığı ve yolcuların pisti görebildiği belirtildi.",
-    "Pilot, hava koşullarının iyileşmesini beklemek amacıyla uçağı Kıbrıs üzerinde turlamaya yönlendirdi. Ancak bu sırada uçak, yükselişe geçtiği esnada bir yıldırımın hedefi oldu. Uçakta bulunan ANT1 spor muhabiri Lukas Luka, yaşananları 'O anda, irtifa kazanırken uçak yıldırım çarptı. Yaklaşık on beş dakika boyunca uçak içerisinde panik yaşandı' sözleriyle aktardı.",
-    "Güvenli inişin mümkün olmaması üzerine uçak rotasını Rodos'a çevirdi ve Pazartesi akşamı saat 20:30 sularında buraya iniş yaptı. Lukas Luka, aynı bölgeye yönelen başka uçakların hava koşullarının düzelmesiyle iki saat sonra Kıbrıs'a döndüğünü, ancak kendi uçaklarına yıldırım isabet etmesi nedeniyle yolcuların geceyi Rodos'ta geçirmek zorunda kaldığını ve Salı günü Kıbrıs'a dönmelerinin beklendiğini ifade etti. Luka, pilotun ve mürettebatın yolcuların mağduriyetini azaltmak için gösterdiği çabayı takdirle karşıladı.",
-    "Öte yandan Hermes Airports tarafından yapılan açıklamada, Pazartesi akşamı Baf Havalimanı'na gelen dört uçuşta olumsuz hava koşulları nedeniyle küçük çaplı gecikmeler yaşandığı belirtildi. Kurum, bu dört uçağın herhangi bir iptal veya yönlendirme olmaksızın normal şekilde iniş yaptığını bildirdi. Bu açıklama, uçağın Rodos'a yönlendirilmesiyle ilgili tanıklıklarla farklılık gösterdi.",
-    "Havalimanı yetkilileri, hava koşullarını ve uçuş trafiğine olan etkilerini yakından takip ederek teyakkuz halini sürdürüyor."
-   ],
-   "n": [
-    "Argos fırtınasının havacılık üzerindeki doğrudan etkilerini ve uçuş güvenliği risklerini ortaya koymaktadır.",
-    "Baf Havalimanı'ndaki operasyonel süreçler ve hava muhalefeti durumunda uygulanan prosedürler hakkında bilgi vermektedir."
-   ],
-   "t": "2026-12-01T17:38:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568837/kataighida.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-foeuvf"
-   ]
-  },
-  {
-   "id": "gn-1kq714a",
-   "kat": "Güney",
-   "b": "Andreas Mavroyannis'e Selanik Aristoteles Üniversitesi'nden fahri doktora unvanı",
-   "s": "Birleşmiş Milletler Uluslararası Hukuk Komisyonu Başkanı ve Güney Kıbrıs'ın fahri büyükelçisi Andreas Mavroyannis, uluslararası hukuk ve Kıbrıs sorununa katkıları nedeniyle Selanik Aristoteles Üniversitesi Hukuk Fakültesi tarafından fahri doktor unvanına layık görüldü.",
-   "p": [
-    "Birleşmiş Milletler Uluslararası Hukuk Komisyonu Başkanı ve Güney Kıbrıs'ın fahri büyükelçisi Andreas Mavroyannis, 30 Kasım Pazartesi günü Selanik Aristoteles Üniversitesi (APTH) Hukuk Fakültesi tarafından fahri doktor unvanıyla onurlandırıldı. Üniversitenin tören salonunda gerçekleştirilen etkinliğe Yunanistan hükümet temsilcileri, akademik ve diplomatik çevreler ile Mavroyannis'in ailesi katıldı.",
-    "Mavroyannis'e bu unvan; uluslararası hukuk ve diplomasi alanındaki çalışmaları, Güney Kıbrıs'ın Avrupa Birliği'ne katılım sürecine sağladığı katkılar ve Kıbrıs sorununun çözümü için yürüttüğü uzun soluklu çabalar nedeniyle verildi. Törende APTH Rektörü Kiriakos Anastasiadis, Hukuk Fakültesi Dekanı Panayotis Glavinis ve Yunanistan Başbakanı Kiriakos Miçotakis'i temsilen Eğitim, Din ve Spor Bakan Yardımcısı Nikolaos Papaioannou birer konuşma yaptı.",
-    "Tören kapsamında, Hukuk Fakültesi Diplomatik Tarih Profesörü İoannis Stefanidis, Mavroyannis'in özgeçmişini ve başarılarını özetleyen bir takdim konuşması gerçekleştirdi. Ardından fakülte kararının okunmasıyla birlikte Mavroyannis'e cübbesi giydirildi ve kendisine fahri doktora nişanı ile anı plaketi takdim edildi.",
-    "Kendi mezun olduğu üniversite tarafından onurlandırılmanın kişisel ve mesleki kariyerinin zirvesi olduğunu belirten Mavroyannis, bu ödülü anne ve babasına, ayrıca merhum eşi Popi'ye ithaf etti. Selanik ile olan bağlarına değinen Mavroyannis, 1960'lı yıllardan bu yana ailesinin birçok ferdinin bu şehirde eğitim aldığını hatırlattı.",
-    "\"Hukuk inancı (opinio juris) ve sorumluluk etiği\" başlıklı konuşmasında uluslararası hukukun önemine vurgu yapan Mavroyannis, \"Küçük devletler için uluslararası hukuk bir lüks değil, güçlülerin keyfi uygulamalarına karşı tek koruma kalkanıdır\" ifadesini kullandı. 1974 yılındaki Türk müdahalesi, mültecilik ve kayıplar dramının kendi hayat yolunu şekillendirdiğini belirten Mavroyannis, siyasi görevlere talip olmasının bir kibir meselesi değil, Kıbrıs'ın özgürleşmesi ve yeniden birleşmesi çabasına hizmet etme arzusu olduğunu vurguladı.",
-    "Etkinlik, besteci Yorgos Andreou ve yorumcu Korina Legaki'nin, Mavroyannis'in seçtiği üç şarkıdan oluşan müzik dinletisiyle sona erdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın önde gelen diplomatlarından birinin uluslararası akademik düzeyde onurlandırılması.",
-    "Mavroyannis'in Kıbrıs sorunu ve uluslararası hukuk üzerine güncel değerlendirmelerini içermesi."
-   ],
-   "t": "2026-12-01T17:36:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568832/maurogiannhs_apth.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1kq714a"
    ]
   }
  ]
