@@ -1,7 +1,82 @@
 {
- "guncel": "2026-12-02T14:33:57.861Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-02T14:48:17.698Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-ybqejv",
+   "kat": "Güney",
+   "b": "Astromerit - Evrihu yolunda olumsuz hava koşulları uyarısı",
+   "s": "Şiddetli rüzgar ve yağmur nedeniyle Astromerit - Evrihu yolunda sürüş güvenliği tehlikeye girdi, yetkililer sürücüleri dikkatli olmaya çağırdı.",
+   "p": [
+    "Bölgede etkili olan olumsuz hava koşulları, Astromerit ile Evrihu arasındaki karayolunu tehlikeli bir hale getirdi. Yaşanan şiddetli yağışlar ve kuvvetli rüzgarlar, ulaşımda aksamalara ve risklere yol açtı.",
+    "Yetkililer, bu güzergahı kullanacak olan sürücülerin son derece dikkatli hareket etmesi gerektiğini bildirdi. Sürüş güvenliğini sağlamak adına düşük hızlarda sevilmesi önem arz ediyor."
+   ],
+   "n": [
+    "Sürücülerin olumsuz hava koşullarında kaza riskine karşı uyarılması",
+    "Yolculuk öncesi güzergahtaki tehlikelere dikkat çekilmesi"
+   ],
+   "t": "2026-12-02T14:33:22.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/vroxes.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-ybqejv"
+   ]
+  },
+  {
+   "id": "gn-94qudo",
+   "kat": "Güney",
+   "b": "Öğretmen atama sisteminin uzatılması söz konusu değil",
+   "s": "Rum Eğitim Bakanı Athena Michaelidou, mevcut öğretmen atama sisteminin uzatılmasının bir seçenek olmadığını belirterek bakanlığın öngörülen değişiklik takvimine bağlı kalacağını vurguladı.",
+   "p": [
+    "Rum Eğitim Bakanı Athena Michaelidou, çarşamba günü yaptığı açıklamada, mevcut öğretmen atama sisteminin süresini uzatmanın bir seçenek olmadığını belirtti ve bakanlığın önerilen değişiklikler için belirlenen takvime sıkı sıkıya bağlı kalacağını vurguladı.",
+    "Engelli çocukların eğitimiyle ilgili yasa tasarısı ve tüzükler üzerine Rum Temsilciler Meclisi eğitim komitesinde gerçekleştirilen görüşmenin ardından mecliste konuşan Michaelidou'ya, öğretmen sendikalarının gelecek haftaya kadar önerilerini sunması beklenirken atama takviminin korunup korunmayacağı soruldu.",
+    "Bakan Michaelidou, \"Sayın Başkan'ın da belirttiği gibi, olası düzeltmeler veya değişiklikler konusunda kendi yasal danışmanlarımız ve devletin Hukuk Dairesi ile inceleyebileceğimiz her türlü öneriye veya yasal tavsiyeye açığız\" dedi.",
+    "Bununla birlikte, kararların gelecek eğitim yılına hazırlık yapılabilmesi için mevcut okul yılı sona ermeden kesinleştirilmesi gerektiğinden takvimin değişmeden kalacağını vurguladı. Michaelidou, \"Herkese hatırlatmak isterim ki, bir sonraki okul yılının kadrolaması mevcut sistem olan geçici 50-50 sistemine dayanacaktır. Dolayısıyla bir sonraki okul yılı için kadrolama tehlikede değildir\" diye konuştu.",
+    "Bununla birlikte Michaelidou, bakanlığın yasa tasarısını önümüzdeki günlerde meclise sunmayı hedeflemesi nedeniyle son tarihlere uyulmasının çok önemli olduğunu ifade etti. Bakan, \"Her türlü değişiklik memnuniyetle karşılanır ve bakanlık her zaman iyileştirmeler getirebilecek önerilere açıktır\" diye ekledi.",
+    "Öğretmen sendikalarıyla bir toplantı ayarlanıp ayarlanmadığı sorulduğunda Michaelidou, henüz resmi olarak sunulmuş bir şey olmadığını ve bakanlığın buna göre karar vereceğini söyledi. Mevcut atama sisteminin uzatılması olasılığına ilişkin ise bakan kesin bir tutum sergiledi.",
+    "Michaelidou, \"Bizim için uzatma bir öneri bile değildir, bir seçenek dahi olamaz\" dedi ve ekledi: \"Bir uzatma, mevcut sorunları sadece kronikleştirir. 12 yıllık bir geçiş dönemini uzatmak artık hiç kimse için bir seçenek değildir.\""
+   ],
+   "n": [
+    "Mevcut öğretmen atama sisteminin süresinin uzatılmayacağı netleşti ve eğitim alanındaki reform takvimi kararlılıkla sürdürülüyor.",
+    "Gelecek eğitim yılının kadrolamasının mevcut geçici 50-50 sistemiyle yapılacağı ve bu durumun risk altında olmadığı açıklandı.",
+    "Bakanlık, yasa tasarısını önümüzdeki günlerde meclise sunmayı hedefliyor ve değişiklikler için öngörülen takvime sadık kalınıyor."
+   ],
+   "t": "2026-12-02T14:28:21.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/teachers-pres.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-94qudo"
+   ]
+  },
+  {
+   "id": "gn-ouumz8",
+   "kat": "Güney",
+   "b": "Alman sanığın davasında fındık faresi kafası ve cezaevi koşulları görüşüldü",
+   "s": "Güney Kıbrıs'ta E Kıbrıslıların mülklerinin gasp edilmesiyle suçlanan Alman bir sanığın cezaevindeki muamelesi ve yemeğinde fare başı bulduğu iddiası Lefkoşa Ağır Ceza Mahkemesi'nde ele alındı.",
+   "p": [
+    "Güney Kıbrıs'ta E Kıbrıslıların mülklerinin gasp edilmesiyle suçlanan Alman bir vatandaşının Merkez Cezaevleri'ndeki muamelesine ilişkin meseleler, Lefkoşa Ağır Ceza Mahkemesi'ndeki duruşmada ele alındı. Diğer hususların yanı sıra, Lefkosa Adli Soruşturma Departmanı (TAE) memuru bir polis memuru, sanığın yemekte fare başı bulunduğu yönündeki şikayetinin soruşturma sonuçlarına değindi.",
+    "Mahkeme, savunmanın soruşturma dosyasının ibraz edilmesine yönelik talebini reddetti ancak savunma ile Cezaevi Dairesi arasındaki, sanığın adil yargılanma hakkıyla ilişkilendirilen mektupların mahkemeye sunulmasına izin verdi. Soruşturmayı yürüten ve savunma tanığı olarak ifade veren Lefkoşa TAE polis memuru, Haziran 2025'te meydana gelen bir olayla ilgili Polise bir mektup ulaştığını belirtti. Bu olayda sanığın, Merkez Cezaevleri'ndeki yemeğinde bir fare başı tespit ettiğini iddia ederek korku ve tehdit hissine kapıldığını öne sürdüğü aktarıldı.",
+    "Polis memuru, sanığın cezaevi içinde iki kez ifade vermeyi reddettiğini, soruşturma kapsamında gardiyanların ifadelerinin alındığını ve kapalı devre kamera sisteminin incelendiğini, ön incelemede herhangi bir bulguya rastlanmadığını söyledi. 28 Ocak 2026 tarihinde avukatının talebi üzerine sanığın, cezaevi dışında, bir tercüman ve avukatının huzurunda yazılı ifade verdiği ifade edildi. Savunma avukatı Sotiris Argyrou'nun sorularını yanıtlayan tanık, yazılı ifadede sanığın cezaevi içinde ifade vermek istememesinin nedenleri olarak gözdağı ve tehditlere atıfta bulunduğunu doğruladı.",
+    "Soruşturmanın tamamlanmasının ardından dosyanın Hukuk Dairesi'ne iletildiği ve davanın polis niteliğinde olmadığı şeklinde sınıflandırıldığı kaydedildi. Avukat Argyrou, sanığın gördüğü muamele ve savunmasını hazırlamasının engellendiği iddiasıyla bağlantı kurarak soruşturma dosyasının mahkemeye sunulmasını talep etti. Savcılık makamı temsilcisi Elli Papagapiou ise şikayet ile yargılanan dava arasında bir ilinti bulunmadığını ve savunmanın adil yargılanma hakkını kendi iddialarını öne sürmek için kullandığını savunarak itirazda bulundu.",
+    "Talebi reddeden Ağır Ceza Mahkemesi Başkanı Nikolas Georgiadis, tanık çağrı kağıdının mahkeme talimatıyla düzenlenmediğini ve tanığın polisin eylemleri ile soruşturmanın sonucu hakkında zaten sözlü olarak bilgi verdiğini kaydetti. Soruşturma dosyasının veya içerisindeki belgelerin sunulmasının neye hizmet edeceğinin netleştirilmediğini ve içeriğin savunmanın hazırlanmasındaki engelleri nasıl ortaya koyacağının gösterilmediğini ekledi. Avukat Argyrou'nun ek sorularını yanıtlayan polis memuru, fare olayıyla ilgili iddia edilen tehdidin dayanaklandırılması için yeterli tanıklık bulunmadığını, sanığın diğer iddiaları için ise olası disiplin suçlarının soruşturulmasını önerdiğini belirtti.",
+    "Memur ayrıca, bir gardiyanın ifadesinde fare kafasına benzeyen bir nesne gördüğünü söylediğini ancak bu nesnenin güvenlik ve sağlık nedenleriyle Polise teslim edilemediğini kaydetti. Savcılığın çapraz sorgusunda tanık, sanığın ifadesine göre öğle yemeğini öğle saatlerinde teslim aldığını, hücresinde bıraktığını ve akşam yemeğini de aldıktan sonra ambalajı birkaç saat sonra açtığını belirtti.",
+    "Duruşma, 2 Aralık 2025 ile 1 Kasım 2026 tarihleri arasında Cezaevi Dairesi Müdür vekili olarak görev yapan Kıdemli Cezaevi Memuru Maria Siali'nin tanıklığıyla devam etti. Avukat Argyrou, hukuk bürosu ile Cezaevi Dairesi arasındaki bir dizi mektubun sunulmasını talep ederek avukatların sanığa erişimindeki engellere, sanığın aşağılayıcı muamele görmesine ve sağlık sorunlarına atıfta bulundu. Savcılığın her belgenin davanın konusuyla ilgisini kanıtlaması gerektiği yönündeki itirazına rağmen mahkeme, belgelerin ayrı ayrı incelenmesi gerektiğini belirtti.",
+    "Mahkeme, savcılığın itirazlarına rağmen sanığa tıbbi müstahzarların teslim edilmesine ilişkin mektupların sunulmasına izin verdi ve savunmanın amacının sanığın adil yargılanma hakkıyla bağlantılı olduğunu savunduğu muamele meselelerini mahkeme önüne koymak olduğunu ve bunların sürecin sonunda inceleneceğini kaydetti. Avukat Argyrou'nun yazılı yanıt almadığı mektuplara ilişkin atıflarına karşılık Siali, aynı konulardaki önceki yanıtları ve cezaevi görevlilerinin sanığı ve avukatını bilgilendirmesine dair kayıtları adres gösterdi.",
+    "Siali ayrıca, sanığın adı ve imzasını taşıyan, müstahzarların Kıbrıs'a nakledilmesindeki yardımlarla ilgili İngilizce bir teşekkür mektubundan söz etti. Avukat Argyrou, tanıka 25 Şubat 2025 tarihli bir mektup göstererek, savunmaya göre ilaçlarının teslim edilmemesi nedeniyle sanığın sağlık durumunun kötüleştiğinden bahsedildiğini belirtti. Siali bunun tıbbi müstahzarlar ve gıda takviyeleri olduğunu, Almanya'da reçete edilen ve Kıbrıs'ta bulunmayanların sanığın avukatları tarafından istisnai olarak teslim alındığını kaydetti.",
+    "Avukat Argyrou'nun, vekil müdür olarak göreve başlamasının ardından müstahzarların teslimatının neden durdurulduğuna ilişkin sorusuna tanık, hatırladığı kadarıyla reçete edilenlerin teslim edilmeye devam ettiğini, ilgili kararların Cezaevi Dairesi tarafından değil doktorlar tarafından alındığını yanıtladı. Daha önce savunma tanığı olarak ifade veren lisanslı bir çevirmen, sanığa tutuklanma gerekçelerini çevirdiğini ve sanığın İngilizce dilinde zorluklarla karşılaştığını tespit ettiğini belirtti. Çapraz sorgusunda sanıkla tüm görüşmelerini Almanca yaptığını, sonrasında kendisine çevirdiği tutuklanma gerekçelerine ilişkin belgeyi kesin olarak tanıyamadığını söyledi. Siali ise ifadesinde sanığın İngilizce olarak yazılı taleplerinin bulunduğunu ve cezaevinde İngilizce dersleri aldığını belirtti. Avukat Argyrou sanığın İngilizce bilgisinin temel seviyede (A2) olduğunu kaydederken, Siali eğitmenine yönlendirmede bulundu."
+   ],
+   "n": [
+    "Sanığın cezaevi koşullarına ve sağlığına ilişkin iddialarının adil yargılanma hakkı bağlamında mahkeme gündemine taşınması.",
+    "Cezaevinde yemekte yabancı madde bulunduğu iddiasına yönelik polis soruşturmasının detaylarının resmi olarak kayda geçmesi.",
+    "Savunma ile cezaevi yönetimi arasındaki yazışmaların ve ilaç tedarik süreçlerinin yargı sürecinde incelenmesi."
+   ],
+   "t": "2026-12-02T14:21:23.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/01/sfeterismos-germanida.webp",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-ouumz8"
+   ]
+  },
   {
    "id": "gn-19d7ist",
    "kat": "Güney",
@@ -25,6 +100,54 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-19d7ist"
+   ]
+  },
+  {
+   "id": "gn-1cqu528",
+   "kat": "Güney",
+   "b": "72 kilo Hint keneviri davasında dönüm noktası: 37 sanık suçları kabul etti",
+   "s": "Güney Kıbrıs'ta Mayıs 2020'de ele geçirilen 72 kilo Hint keneviriyle ilgili davada 37 yaşındaki sanık suçlamaları kabul etti, karar önümüzdeki hafta açıklanacak.",
+   "p": [
+    "Güney Kıbrıs'taki Merkezi Cezaevi'nde altı yılı aşkın süre geçiren ve İstinaf Mahkemesi'nin davanın yeniden görülmesine karar vermesinin ardından, 37 yaşındaki sanık 2 Aralık tarihinde Limasol Ağır Ceza Mahkemesi huzurunda hakkındaki suçlamaları kabul etti. Söz konusu dava, Mayıs 2020'de Limasol - Lefkoşa otoyolunda durdurulan bir araçta tespit edilen 72 kilo Hint kenevirini konu alıyor. Uyuşturucuların daha önce Zakatiki'deki bir depodan teslim alındığı belirlenmişti.",
+    "Sanık, uyuşturucu maddelerin tasarrufu ve tedarik amacıyla tasarrufu suçlamalarının yanı sıra, bu suçların işlenmesi amacıyla komplo kurma suçlamalarını da kabul etti.",
+    "Sanığın avukatı cezada hafifletici nedenler sunarken, sanığın derhal suçunu kabul etmesini, iş birliği yapmasını, sınırlı rolünü ve davanın arkasındaki beyin olarak tanımladığı bir diğer mahkûmun baskısı altında hareket etmiş olmasının dikkate alınması gerektiğini belirtti. Mahkeme, davanın cezanın açıklanması amacıyla önümüzdeki haftaya ertelenmesine karar verdi.",
+    "Hatırlanacağı üzere 37 yaşındaki sanık, 22 Ağustos 2022 tarihinde Limasol Ağır Ceza Mahkemesi tarafından aleyhindeki altı suçlamadan beşinden mahkûm edilmişti. Tedarik amacıyla tasarruf suçundan 18 yıl hapis cezasına çarptırılırken, kontrollü ilaç ithali suçundan ise dört yıl hapis cezası verilmişti.",
+    "İstinaf Mahkemesi ise söz konusu mahkûmiyet kararını ve cezaları iptal ederek, davanın Limasol Ağır Ceza Mahkemesi'nin farklı bir heyeti huzurunda yeniden görülmesine hükmetmişti."
+   ],
+   "n": [
+    "Uyuşturucu suçlarıyla ilgili yargı süreçlerinin ve istinaf kararlarının hukuki seyrini göstermesi açısından önem taşıyor.",
+    "Yargılamada sanığın iş birliği ve baskı altında olma gibi hafifletici sebeplerin ceza indirimindeki rolünü ortaya koyuyor.",
+    "Mayıs 2020'den bu yana devam eden büyük miktarlı uyuşturucu davasında nihai kararın yaklaşması bakımından dikkat çekiyor."
+   ],
+   "t": "2026-12-02T14:16:15.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/judge-rules.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1cqu528"
+   ]
+  },
+  {
+   "id": "gn-zbpp1c",
+   "kat": "Güney",
+   "b": "Sıcaklıklar 2 dereceye kadar düşüyor: Havada bizi neler bekliyor",
+   "s": "ARGOS hava sistemi zayıflarken bölgeyi alçak basınç etkilemeye devam ediyor, sıcaklıklar ise yüksek kesimlerde 2 dereceye kadar geriliyor.",
+   "p": [
+    "ARGOS hava sistemi zayıflayarak kuzeydoğu yönüne doğru kademeli olarak çekilirken, bölgede alçak basınç sistemi etkisini sürdürmeye devam ediyor. Meteorolojik verilere göre önümüzdeki günlerde hava koşullarında hareketlilik yaşanması bekleniyor.",
+    "Bu akşam hava parçalı bulutlu olacak ve münferit yağmurların yanı sıra fırtına olasılığı da göz ardı edilmiyor. Rüzgarlar genellikle kuzeybatı yönlerden 3 ila 4 Beaufort cinsinden hafif ila orta kuvvette esecek ve deniz hafif ile orta dalgalı olacak. Sıcaklık iç kesimlerde 9 dereceye, sahil şeridinde 11 civarına ve yüksek dağlık kesimlerde yerel olarak don olayının görüleceği 2 dereceye kadar düşecek.",
+    "Yarın hava zaman zaman çok bulutlu seyredecek ve aralıklı olarak yerel yağmurlar ile münferit fırtınalar bekleniyor. Trodos'un (Trodos) en yüksek zirvelerinde sulusepken veya kar yağışı görülebilir. Rüzgarlar batıdan kuzeybatıya dönerek 4 ila 5 Beaufort, zaman zaman yerel olarak 5 ila 6 Beaufort şiddetinde orta ila kuvvetli, hatta çok kuvvetli esecek. Sıcaklık iç kesimlerde ve sahil şeridinde 18 dereceye, yüksek dağlık kesimlerde ise 6 dereceye yükselecek.",
+    "Yarın gece batı kesimlerde artan bulutluluk, münferit yağmur ihtimalini beraberinde getiriyor. Rüzgarlar genellikle kuzeybatıdan kuzeydoğuya yönelerek 3 ila 4 Beaufort cinsinden hafif ila orta kuvvette esecek ve deniz hafif ile orta dalgalı bir görünüm arz edecek.",
+    "Cuma, Cumartesi ve Pazar günleri hava zaman zaman çok bulutlu olacak, aralıklı olarak münferit yağmurlar görülecek ve bir fırtına olasılığı da dışlanmıyor. Trodos'un en yüksek zirvelerinde yine sulusepken veya kar yağışı meydana gelmesi muhtemeldir. Hava sıcaklığı kademeli olarak hafif bir düşüş kaydederek ortalama iklim değerlerinin altında seyredecek."
+   ],
+   "n": [
+    "Hava sıcaklıklarının yüksek kesimlerde 2 dereceye kadar düşmesi ve don olayı beklenmesi nedeniyle yaşanabilecek olumsuzluklara karşı dikkatli olunması gerekiyor.",
+    "Trodos'un zirvelerinde görülebilecek sulusepken ve kar yağışı, yüksek kesimlerdeki ulaşımı ve sürüş güvenliğini etkileyebilir.",
+    "Sıcaklıkların mevsim normallerinin altına düşeceği bu dönemde, özellikle gece ve sabah saatlerinde tedbirli olunması önem taşıyor."
+   ],
+   "t": "2026-12-02T14:16:04.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/02/kairos-kryo-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-zbpp1c"
    ]
   },
   {
@@ -5095,125 +5218,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1yhfe0c"
-   ]
-  },
-  {
-   "id": "gn-1eb4t50",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs için sarı kodlu fırtına uyarısı",
-   "s": "Meteoroloji Dairesi, adanın güney ve doğu kıyıları için yerel fırtına beklentisiyle sarı kodlu uyarı yayımladı.",
-   "p": [
-    "Meteoroloji Dairesi, 1 Aralık Salı günü yaptığı açıklamada, adanın güney ve doğu kıyılarını etkisi altına alması beklenen münferit fırtınalar nedeniyle sarı kodlu bir hava durumu uyarısı yayımladı.",
-    "Söz konusu hava durumu uyarısının 1 Aralık Salı günü saat 22.00'de başlayacağı ve 2 Aralık Çarşamba günü saat 06.00'ya kadar geçerli olacağı duyuruldu.",
-    "Yetkililer, bölgede etkili olması beklenen münferit fırtınaların beraberinde dolu yağışı ve şiddetli rüzgarlar getirebileceği konusunda vatandaşları uyardı.",
-    "Yapılan tahminlere göre, fırtınanın etkili olduğu bölgelerde yerel yağış miktarının saatte 35 milimetreyi aşabileceği öngörülüyor.",
-    "Meteoroloji Dairesi, uyarı süresi boyunca vatandaşların olumsuz hava koşullarına karşı dikkatli ve tedbirli olmaları gerektiğini vurguladı."
-   ],
-   "n": [
-    "Güney ve doğu kıyılarında beklenen şiddetli yağışlar, ulaşımda aksamalara ve yerel su baskınlarına yol açabilir.",
-    "Dolu yağışı ve kuvvetli rüzgar riski, açık alandaki araçlar ve yapılar için potansiyel tehlike oluşturmaktadır."
-   ],
-   "t": "2026-12-01T18:13:05.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/cloud.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1eb4t50"
-   ]
-  },
-  {
-   "id": "gn-4s2zhr",
-   "kat": "Güney",
-   "b": "Larnaka'daki olaylarla ilgili ikinci sanığın tahliyesine onay",
-   "s": "Larnaka'da 17 Ocak'ta meydana gelen olaylarla ilgili yargılanan ikinci sanığın şartlı tahliyesine karar verildi, ancak sanık kefalet şartlarını yerine getirene kadar tutuklu kalacak.",
-   "p": [
-    "Larnaka Ağır Ceza Mahkemesi, 17 Ocak tarihinde kentte yaşanan olaylarla ilgili olarak yargılanan ikinci bir sanığın daha şartlı tahliye talebini onayladı. Mahkeme tarafından belirlenen tahliye şartları yerine getirilene kadar sanığın tutukluluk halinin devam edeceği açıklandı.",
-    "Dava kapsamında yaşları 20, 26, 26, 32, 33 ve 48 olan toplam altı kişi sanık olarak yargılanıyor. Ayrıca olaylarla bağlantılı olduğu düşünülen 26 ve 27 yaşlarındaki iki kişi için de arama çalışmalarının sürdüğü belirtildi.",
-    "Mahkeme tarafından sanık için belirlenen kefalet şartları arasında 5 bin euro nakit ödeme ve 50 bin euro değerinde muteber bir kefil gösterilmesi yer alıyor. Ayrıca sanığın düzenli olarak polis merkezine imza vermesi, seyahat belgelerini teslim etmesi ve isminin 'stop list'e eklenerek kuzeye geçişinin yasaklanması kararlaştırıldı.",
-    "Daha önceki duruşmalarda 48 yaşındaki sanık, kendisine yöneltilen suçlamaları reddetmişti. Sanıklardan dördünün Ürdün ve Filistin'den gelen tanınmış siyasi mülteciler olduğu, 48 yaşındaki sanığın ise Güney Kıbrıs vatandaşlığına sahip olduğu bilgisi paylaşıldı.",
-    "Sanıklar; ağır suç işlemek için komplo kurmak, ruhsatsız ateşli silah ve patlayıcı madde tasarrufu, gasp, tehditle mal talep etme, suç örgütüne üyelik ve ciddi bedensel zarara yol açan saldırı gibi çeşitli suçlamalarla karşı karşıya bulunuyor. Mahkeme, davanın duruşma tarihini 13 Ocak 2027 olarak belirledi."
-   ],
-   "n": [
-    "Larnaka'da yaşanan olayların hukuki süreci ve sanıkların yargılanma koşulları kamuoyu tarafından yakından takip ediliyor.",
-    "Dava, Güney Kıbrıs'taki mülteci statüsündeki bireylerin karıştığı suç iddiaları ve ağır ceza süreçleri açısından önem taşıyor."
-   ],
-   "t": "2026-12-01T18:10:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568866/fylakh_syllhpsh_keli.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-4s2zhr"
-   ]
-  },
-  {
-   "id": "gn-mp13se",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'tan Avrupa balıkçılık fonunun 4 milyar euroya çıkarılmasına destek",
-   "s": "Rum Yönetimi, 2028-2034 dönemi için Avrupa balıkçılık ve su ürünleri fonunun iki katına çıkarılmasını desteklerken, sektör temsilcilerinin görüşlerini almaya başladı.",
-   "p": [
-    "Güney Kıbrıs, 2028-2034 dönemini kapsayan yeni programlama süreci için Avrupa Birliği nezdinde girişimlerini başlattı. Rum Yönetimi, balıkçılık ve su ürünleri sektörüne ayrılan bütçenin 2 milyar eurodan 4 milyar euroya yükseltilmesi yönündeki öneriye tam destek verdiğini açıkladı.",
-    "Rum Tarım, Kırsal Kalkınma ve Çevre Bakanı Hristos Senekis, Skarinu'da düzenlenen bilgilendirme toplantısında konuya ilişkin açıklamalarda bulundu. Senekis, Avrupa Birliği fonlarının daha etkin kullanılabilmesi adına sektör profesyonellerinin ihtiyaçlarının belirlenmesi ve önceliklendirilmesi sürecinin başlatıldığını belirtti.",
-    "Bakan Senekis, balıkçılar ve su ürünleri yetiştiricileriyle bir araya gelerek, sektörün yaşadığı sorunların ve çözüm önerilerinin doğrudan paydaşlardan dinlenmesinin önemine vurgu yaptı. Toplantıda, balıkçılık stoklarının rasyonel yönetimi ve Ortak Balıkçılık Politikası kurallarının adil uygulanması için denetimlerin ve bilimsel veri toplama süreçlerinin finansmanının güçlendirilmesi gerektiği ifade edildi.",
-    "Balıkçılık ve Deniz Araştırmaları Dairesi yetkilisi Yannos Kiriaku ise sektör temsilcilerinden beklentilerini paylaştı. Bu kapsamda; temel sorunların kaydedilmesi, finansman önceliklerinin belirlenmesi, çevresel eylemler dahil olmak üzere yatırım ihtiyaçlarının ortaya konulması ve somut eylem planlarının sunulması talep edildi.",
-    "Sektör paydaşları, 31 Ocak 2027 tarihine kadar 'www.gov.cy/moa-dfmr-emfaf' internet adresi üzerinden erişilebilen elektronik anket aracılığıyla görüş ve önerilerini iletebilecek. Toplanan veriler, 2028-2034 Çok Yıllı Mali Çerçeve kapsamında Güney Kıbrıs'ın balıkçılık politikalarının şekillendirilmesinde temel teşkil edecek.",
-    "Bakan Senekis, bu süreci Avrupa Balıkçılık ve Okyanuslardan Sorumlu Komiser Kostas Kadis ile yakın iş birliği içinde yürüttüklerini belirtti. Amaçlarının, sektörün gerçek ihtiyaçlarına yanıt veren ve sürdürülebilir bir finansal çerçeve oluşturmak olduğunu ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın balıkçılık sektörüne ayrılan Avrupa Birliği fonlarının iki katına çıkarılması, yerel üreticilerin modernizasyon ve çevresel uyum süreçlerini doğrudan etkileyecek.",
-    "Sektör temsilcilerinin karar alma mekanizmalarına dahil edilmesi, bölgedeki balıkçılık politikalarının sahadaki gerçek ihtiyaçlara göre şekillenmesini sağlayacak.",
-    "Denetim ve bilimsel veri toplama faaliyetlerine ayrılacak ek bütçe, balıkçılık stoklarının korunması ve sürdürülebilir deniz yönetimi açısından kritik önem taşıyor."
-   ],
-   "t": "2026-12-01T18:08:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568863/psaras.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-mp13se"
-   ]
-  },
-  {
-   "id": "gn-1myi0j8",
-   "kat": "Güney",
-   "b": "Biobank.cy ile Genel Sağlık Sistemi arasındaki iş birliği güçlendirilecek",
-   "s": "Rum Sağlık Bakanı Neofitos Haralambidis, Kıbrıs Üniversitesi bünyesindeki Biobank.cy merkezini ziyaret ederek araştırma ve klinik uygulama arasındaki bağın kuvvetlendirilmesi gerektiğini vurguladı.",
-   "p": [
-    "Rum Sağlık Bakanı Neofitos Haralambidis, Salı günü gerçekleştirdiği ziyarette Kıbrıs Üniversitesi'ne bağlı Biobank.cy mükemmeliyet merkezi ile Güney Kıbrıs'ın Genel Sağlık Sistemi (Gesy) arasındaki ilişkilerin güçlendirilmesi konusunu ele aldı. Bakan Haralambidis, bu tür altyapıların sunduğu bilimsel bilgi ve kapasitelerin kullanılmasının önemine dikkat çekti.",
-    "Bakan Haralambidis, merkezin tesislerini, laboratuvarlarını ve çalışma alanlarını gezerek incelemelerde bulundu. Ziyaret sırasında kendisine merkezin yürüttüğü araştırma faaliyetleri, sahip olduğu laboratuvar ekipmanları, sunduğu uzmanlaşmış bilimsel ve tanısal hizmetler ile genomik ve hassas tıp alanındaki katkıları hakkında kapsamlı bilgiler verildi.",
-    "Görüşmelerde, Kıbrıs nüfusunun genomik haritalanmasını hedefleyen ve biyomedikal araştırma sonuçlarının hastalıkların önlenmesi, teşhisi ve tedavisinde kullanılmasını amaçlayan ulusal proje CYPROME (Kıbrıs İnsan Genomu Projesi) üzerinde özel olarak duruldu. Bakan Haralambidis, merkezin modern araştırma altyapısının hastalıkların erken teşhisi ve daha etkili tedavisi için yeni olanaklar yarattığını ifade etti.",
-    "Ziyaret kapsamında Bakan Haralambidis; merkez direktörü Katerina Strati, Kıbrıs Üniversitesi Rektörü Tasos Hristofidis, Tıp Fakültesi Dekanı Yorgos Hacigeorgiu ve merkezin bilimsel ve idari ekibiyle bir araya geldi. Merkez Direktörü Strati, Güney Kıbrıs'ın modern araştırma altyapısına, uzman insan kaynağına, laboratuvar donanımına ve değerli biyolojik örnek koleksiyonlarına sahip olduğunu vurguladı.",
-    "Strati, bu kapasitelerin mevcut sağlık yapılarını tamamlayacak şekilde sistematik olarak kullanılabileceğini ve net bir iş birliği çerçevesinde hastalara ve topluma ölçülebilir faydalar sağlayabileceğini savundu. Kıbrıs Üniversitesi adına konuşan Rektör Hristofidis ise ziyaretin, merkezin sağlık sektöründeki kurumsal yapılarla iş birliğini artırma ve bilimsel araştırmaları klinik uygulamalarla buluşturma çabalarının bir parçası olduğunu belirtti.",
-    "Rektör Hristofidis, merkezin temel amacının, Güney Kıbrıs'ta geliştirilen bilimsel bilgi ve araştırma altyapılarının kamu sağlığı için somut faydalara dönüştürülmesini sağlamak adına hükümetle sürekli bir diyalog sürdürmek olduğunu sözlerine ekledi."
-   ],
-   "n": [
-    "Genomik haritalama projesi sayesinde hastalıkların önlenmesi ve tedavisinde kişiselleştirilmiş tıp uygulamalarına geçiş hızlanabilir.",
-    "Araştırma merkezleri ile Genel Sağlık Sistemi arasındaki entegrasyon, sağlık hizmetlerinin kalitesini ve verimliliğini artırmayı hedefliyor."
-   ],
-   "t": "2026-12-01T18:04:31.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/biobank.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1myi0j8"
-   ]
-  },
-  {
-   "id": "gn-1xcxhoy",
-   "kat": "Güney",
-   "b": "Baf Belediyesi Çin'deki Küresel Belediye Başkanları Diyaloğu'na katıldı",
-   "s": "Baf Belediyesi, Çin'in Sincan Uygur Özerk Bölgesi'nde düzenlenen 'Küresel Belediye Başkanları Diyaloğu 2026' konferansında temsil edildi.",
-   "p": [
-    "Baf Belediyesi, 23-26 Kasım 2026 tarihleri arasında Çin Halk Cumhuriyeti'nin Sincan Uygur Özerk Bölgesi'nde gerçekleştirilen 'Küresel Belediye Başkanları Diyaloğu 2026 – Urumçi' başlıklı uluslararası konferansa katılım sağladı. Söz konusu katılım, bölge hükümetinin Dış İlişkiler Ofisi'nden gelen resmi davet üzerine gerçekleşti.",
-    "Baf Belediyesi'ni etkinlikte Dış İlişkiler ve Turizm Komitesi Başkanı ve Belediye Meclis Üyesi Mihalis Hacimitsis ile Belediye Meclis Üyesi Evklidis Ambrosiadis temsil etti. İkili, organizasyonun çalışmalarına aktif bir şekilde katılarak birer konuşma yaptı ve Baf yerel yönetiminin deneyimlerini uluslararası platformda paylaştı.",
-    "Bu yılki etkinlikte kentsel yönetimin modern zorlukları ve öncelikleri ele alındı. Özellikle inovasyon, sürdürülebilir kentsel kalkınma, kültürel iş birliği, sosyal uyum ve yeşil dönüşüm konularına odaklanıldı. Farklı ülkelerden gelen yerel yönetim temsilcileri, sürdürülebilir ve dirençli toplumlar oluşturma konusunda görüş alışverişinde bulunma fırsatı yakaladı.",
-    "Baf Belediyesi'nin bu uluslararası toplantıdaki varlığı, şehrin küresel forumlardaki görünürlüğünü artırmak adına önemli bir adım olarak değerlendirildi. Ayrıca, diğer ülkelerin yerel yönetim temsilcileriyle iletişim kanalları geliştirilerek ortak ilgi alanlarında gelecekteki iş birliği imkanları araştırıldı.",
-    "Belediyeden yapılan açıklamada, bu katılımın şehrin dışa açılma politikasıyla uyumlu olduğu belirtildi. Baf'ın uluslararası ilişkilerini genişletmeyi hedefleyen bu girişim, şehrin güçlü bir kültürel kimliğe, Avrupa odaklı bir vizyona ve modern bir kalkınma hedefine sahip olduğunun vurgulanmasını amaçlıyor."
-   ],
-   "n": [
-    "Baf'ın uluslararası arenada tanıtımı ve dış ilişkilerinin güçlendirilmesi açısından önemli bir diplomatik adım atıldı.",
-    "Sürdürülebilir kentsel kalkınma ve yeşil dönüşüm gibi küresel öncelikli konularda Baf'ın vizyonu paylaşıldı.",
-    "Farklı ülkelerle kurulan temaslar, gelecekteki olası yerel yönetim iş birliklerine zemin hazırladı."
-   ],
-   "t": "2026-12-01T17:49:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568853/9782d61e_9755_4f6a_baba_54685fbd9920.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1xcxhoy"
    ]
   }
  ]
