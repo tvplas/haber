@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-02T06:03:32.013Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-02T06:05:53.315Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-pdmy5f",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Sermaye Piyasası Kurulu'ndan yatırım şirketlerine sermaye ve likidite uyarısı",
+   "s": "Güney Kıbrıs Sermaye Piyasası Kurulu (CySEC), finansal açıklarını zamanında bildirmeyen ve gerekli düzeltmeleri yapmayan yatırım şirketlerini uyardı.",
+   "p": [
+    "Güney Kıbrıs Sermaye Piyasası Kurulu (CySEC), yatırım şirketlerine sermaye ve likidite izleme süreçlerini güçlendirmeleri konusunda ciddi bir uyarıda bulundu. Kurul, yaptığı denetimlerde finansal açıkların zamanında bildirilmediğini ve bu konuda gerekli düzeltici adımların atılmadığını tespit etti. Yayınlanan yeni genelgede, daha önceki hatırlatmalara rağmen birçok şirkette uyumsuzluk vakalarının ve önemli eksikliklerin devam ettiği vurgulandı.",
+    "Denetimler sonucunda, az sayıda Kıbrıs Yatırım Şirketi'nde (CIF) sürekli sermaye ve likidite açıkları olduğu belirlendi. Bazı şirketlerin, yasal gereklilikleri karşılayamadıklarını fark ettikleri an CySEC'i bilgilendirmedikleri saptandı. Birçok durumda şirketler, ihlalleri yalnızca rutin üç aylık mali raporları aracılığıyla açıkladı; bu da kurulun sorunlardan ancak raporlar sunulduktan sonra haberdar olmasına yol açtı.",
+    "Kurul, üç aylık raporlama dönemleri arasında meydana gelen bazı ihlallerin ise hiç bildirilmediğini belirtti. Tespit edilen sermaye ve likidite açıklarının büyük çoğunluğunun olağandışı piyasa koşullarından kaynaklanmadığı, aksine şirketlerin finansal durumlarını yetersiz izlemesinden, yasal gerekliliklerin yanlış anlaşılmasından veya geçici uyum görüntüsü yaratmaya yönelik işlemlerden kaynaklandığı ifade edildi. Ayrıca, şirketlerin risk yoğunlaşma limitlerini aşmaları durumunda da bildirim yapmadıkları tespit edildi.",
+    "CySEC, yatırım şirketlerinin sermaye, likidite ve yoğunlaşma risklerini gün boyu izlemek için etkili iç kontroller ve muhasebe prosedürleri sürdürmeleri gerektiğini hatırlattı. Şirketlerin, üst yönetimi ve yönetim kurullarını finansal gerekliliklerin ihlali veya potansiyel riskler konusunda gecikmeksizin bilgilendirmeleri zorunludur. Kurul, şirketlerden uyumu yeniden sağlamak için hızlı ve etkili düzeltici eylemler beklediğini vurguladı.",
+    "Bir şirket, sermaye veya likidite gerekliliklerini karşılayamadığını veya karşılayamayacağını anladığında, durumu gecikmeden detaylı bir bildirimle kurula iletmek zorundadır. Bu bildirim; ihlalin doğasını, nedenlerini, tarihini, alınan düzeltici önlemleri ve uyumun yeniden sağlanması için öngörülen zaman çizelgesini içermelidir. Söz konusu gereklilikler, AB Yatırım Şirketleri Tüzüğü (IFR) ve Güney Kıbrıs'ın 2021 tarihli Yatırım Şirketlerinin İhtiyati Denetimi Yasası kapsamında belirlenmiştir.",
+    "Genelgede, AB tüzüğünün 9, 11 ve 43. maddeleri ile yoğunlaşma limitlerine ilişkin 37 ve 38. maddelerine atıfta bulunuldu. CySEC, uyum süreçlerini izlemeye devam edeceğini ve tüm yatırım şirketlerinin finansal izleme, raporlama ve tırmandırma prosedürlerini gözden geçirmeleri gerektiğini belirtti. Kurul, ihtiyati gereklilikleri yerine getirmeyen şirketlerin 2021 yasası uyarınca denetim ve yaptırım yetkileriyle karşı karşıya kalabileceği konusunda uyardı."
+   ],
+   "n": [
+    "Yatırım şirketlerinin finansal istikrarının korunması, yatırımcıların güvenliği açısından kritik önem taşımaktadır.",
+    "Bildirim yükümlülüklerine uyulmaması, piyasa şeffaflığını zedeleyerek sistemik risklerin zamanında tespit edilmesini engellemektedir.",
+    "Kurulun denetimleri sıkılaştırması, Güney Kıbrıs finans piyasasında faaliyet gösteren şirketler için yasal uyum maliyetlerinin ve sorumluluklarının arttığını göstermektedir."
+   ],
+   "t": "2026-12-02T06:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/12/cysec.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-pdmy5f"
+   ]
+  },
   {
    "id": "gn-1sd9m06",
    "kat": "Güney",
@@ -162,6 +187,29 @@
    ]
   },
   {
+   "id": "gn-17yhpgr",
+   "kat": "Güney",
+   "b": "Limasol'da 23 yaşındaki gence saldırı davasında üçüncü tutuklama",
+   "s": "Limasol'da 23 yaşındaki bir gencin yaralandığı saldırı olayıyla ilgili yürütülen soruşturma kapsamında 20 yaşında bir şahıs daha gözaltına alındı.",
+   "p": [
+    "Limasol polisi, bir kişinin yaralanmasıyla sonuçlanan olayla ilgili yürüttüğü soruşturma kapsamında 20 yaşındaki bir genci tutukladı. Söz konusu şahıs, hakkında çıkarılan mahkeme emri doğrultusunda dün gece saatlerinde gözaltına alındı.",
+    "Limasol Polis Müdürlüğü'ne bağlı Adli Soruşturma Birimi (TAE) tarafından yürütülen derinlemesine incelemeler sonucunda, 20 yaşındaki şüphelinin olaya karıştığına dair delillere ulaşıldı. Ekipler, elde edilen bulgular ışığında şahsın tutuklanmasına karar verdi.",
+    "Olay, 29 Kasım tarihinde Limasol'da meydana geldi. 23 yaşındaki bir genç, henüz kimliği belirlenemeyen bir grup şahsın saldırısına uğradı. Saldırı sonucunda başından yaralanan genç, hastaneye kaldırıldı.",
+    "Soruşturma kapsamında daha önce de harekete geçen güvenlik güçleri, 29 Kasım günü 22 ve 23 yaşlarında iki kişiyi daha gözaltına almıştı. Bu iki şahsın olayla bağlantılı olarak tutukluluk hallerinin devam ettiği bildirildi.",
+    "Limasol Polis Müdürlüğü'ne bağlı Adli Soruşturma Birimi, saldırı olayının tüm detaylarını aydınlatmak amacıyla yürüttüğü çalışmalarını sürdürüyor. Olay yerinde yapılan incelemelerde bir balta ele geçirilmişti."
+   ],
+   "n": [
+    "Bölgede artan şiddet olaylarının güvenlik üzerindeki etkilerini gözler önüne seriyor.",
+    "Limasol'daki asayiş operasyonlarının ve soruşturma süreçlerinin güncel durumunu yansıtıyor."
+   ],
+   "t": "2026-12-02T05:21:45.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/astinomia-seo.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-17yhpgr"
+   ]
+  },
+  {
    "id": "gn-14js4lv",
    "kat": "Güney",
    "b": "Limasol'da 23 yaşındaki gence yönelik saldırıyla ilgili üçüncü tutuklama",
@@ -231,6 +279,31 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-75k6v3"
+   ]
+  },
+  {
+   "id": "gn-1jgoco2",
+   "kat": "Güney",
+   "b": "Dünya Sağlık Örgütü'nden soğuk havalara karşı 10 temel korunma önerisi",
+   "s": "Dünya Sağlık Örgütü, kış aylarında sağlığı korumak için sadece dışarıdaki giyime değil, iç mekan ısısı ve havalandırma gibi kritik faktörlere dikkat edilmesi gerektiğini vurguluyor.",
+   "p": [
+    "Soğuk havalardan korunmak, yalnızca evden çıkarken uygun kıyafetleri seçmekle sınırlı değildir. Kış ayları boyunca sağlığımızı korumak için iç mekanlardaki sıcaklık seviyesi, konutun ısıtılma yöntemi, havalandırma düzeni ve nemle mücadele gibi unsurlar da büyük önem taşımaktadır.",
+    "Dünya Sağlık Örgütü'nün Batı Pasifik Bölge Merkezi ve Kore Sağlığı Geliştirme Kurumu tarafından yayımlanan ortak bilgilendirme metninde, soğuk havanın sağlık üzerindeki olumsuz etkilerini önlemeye yönelik on temel tavsiye sunulmaktadır. Bu önerilerde özellikle yaşlılar, çocuklar ve kronik sağlık sorunları bulunan bireyler için daha dikkatli olunması gerektiğinin altı çizilmektedir.",
+    "Vücut ısısının 35 santigrat derecenin altına düşmesiyle ortaya çıkan hipotermi, ciddi bir sağlık riski oluşturmaktadır. Sürekli titreme, zihin bulanıklığı, olağan dışı yorgunluk, konuşma güçlüğü ve solunumun yavaşlaması, hipoterminin olası uyarıcı belirtileri arasında yer almaktadır.",
+    "Hipotermiden şüphelenilen durumlarda, kişinin derhal korunaklı ve sıcak bir ortama taşınması hayati önem taşımaktadır. Ayrıca ıslak kıyafetlerin kuru olanlarla değiştirilmesi ve vakit kaybetmeden acil tıbbi yardım alınması gerekmektedir.",
+    "Yakıtla çalışan ısıtma cihazlarının kullanımı sırasında özel bir dikkat gösterilmesi zorunludur. Bu cihazların bakımının yetersiz yapılması veya uygun şekilde havalandırılmaması, karbonmonoksit dahil olmak üzere tehlikeli kirleticilerin birikmesine yol açabilir.",
+    "Dış mekan kullanımı için tasarlanmış pişirme veya ısıtma ekipmanlarının ev içerisinde kesinlikle kullanılmaması gerektiği belirtilmektedir. Soğuktan korunmak, sadece yeterli ısınmayı değil, aynı zamanda konutun hava kalitesini bozmadan sıcak kalmasını sağlayacak doğru havalandırma yöntemlerini de kapsamaktadır."
+   ],
+   "n": [
+    "Hipotermi belirtilerini tanıyarak acil durumlarda doğru müdahale yöntemlerini öğrenmek hayat kurtarıcı olabilir.",
+    "Isıtma cihazlarının yanlış kullanımı sonucu oluşabilecek karbonmonoksit zehirlenmesi gibi ciddi risklere karşı önlem alınmasını sağlar.",
+    "Kış aylarında iç mekan hava kalitesini koruyarak solunum yolu sağlığını destekler."
+   ],
+   "t": "2026-12-02T05:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/xeimonas-kryo.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1jgoco2"
    ]
   },
   {
@@ -1032,6 +1105,28 @@
    ]
   },
   {
+   "id": "gh-agvbkv",
+   "kat": "Kıbrıs",
+   "b": "İncirli'den Erenköy Mücahitleri Derneği vurgusu",
+   "s": "Erenköy Mücahitleri Derneği üyeliği hakkında açıklamalarda bulunan İncirli, bu çatı altında bulunmaktan duyduğu memnuniyeti dile getirdi.",
+   "p": [
+    "Erenköy Mücahitleri Derneği ile ilgili değerlendirmelerde bulunan İncirli, dernek üyeliği konusundaki düşüncelerini paylaştı. İncirli, derneğin bir parçası olmanın kendisi için taşıdığı anlamı vurguladı.",
+    "İncirli, yaptığı açıklamada \"Erenköy Mücahitleri Derneği üyesi olmaktan gurur duyuyorum\" ifadelerini kullandı. Bu sözleriyle derneğe olan bağlılığını ve aidiyet duygusunu ifade etti.",
+    "Derneğin tarihsel misyonuna ve üyelerinin geçmişteki rollerine atıfta bulunan İncirli, bu yapının bir üyesi olmanın önemine dikkat çekti. Açıklamaları, dernek camiası içerisinde olumlu bir karşılık buldu.",
+    "1 Aralık 2026 tarihinde gerçekleşen bu açıklamalar, derneğin faaliyetlerine ve toplumsal hafızadaki yerine dair bir hatırlatma niteliği taşıdı. İncirli'nin bu çıkışı, dernek üyeleri arasındaki dayanışmayı pekiştiren bir mesaj olarak değerlendirildi."
+   ],
+   "n": [
+    "Erenköy Mücahitleri Derneği'nin toplumsal ve tarihsel önemi hakkında güncel bir bakış açısı sunuyor.",
+    "Dernek üyeliğinin bireysel ve kurumsal aidiyet açısından taşıdığı değerin altını çiziyor."
+   ],
+   "t": "2026-12-01T21:32:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.OzFaHPgghJJUA93DVTYGVw&pid=News",
+   "gk": "Fotoğraf: Star Kıbrıs",
+   "u": [
+    "agvbkv"
+   ]
+  },
+  {
    "id": "gn-aswgj0",
    "kat": "Güney",
    "b": "Rum Yönetimi Başkanı Hristodulidis'ten İngiliz üsleri ve NATO açıklaması",
@@ -1169,6 +1264,28 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-95plof"
+   ]
+  },
+  {
+   "id": "gh-1hpel4u",
+   "kat": "Kıbrıs",
+   "b": "İzmitli Serhan Utku Kuzey Kıbrıs'ta hayatını kaybetti",
+   "s": "İzmitli olduğu öğrenilen Serhan Utku, Kuzey Kıbrıs Türk Cumhuriyeti'nde ölü olarak bulundu. Utku'nun cenaze töreniyle ilgili detaylar netleşti.",
+   "p": [
+    "Kocaeli'nin İzmit ilçesi nüfusuna kayıtlı olan Serhan Utku'dan acı haber geldi. Kuzey Kıbrıs Türk Cumhuriyeti'nde yaşamını sürdüren Utku'nun cansız bedeni, bölgedeki yetkililer tarafından yapılan incelemeler sonucunda bulundu.",
+    "Olayın duyulmasının ardından Serhan Utku'nun yakınları ve sevenleri büyük bir üzüntü yaşadı. Ölüm nedenine ilişkin resmi makamlar tarafından yürütülen soruşturma süreci devam ediyor.",
+    "Hayatını kaybeden Serhan Utku'nun cenaze programı da belli oldu. Cenazenin, gerekli işlemlerin tamamlanmasının ardından defnedileceği öğrenildi.",
+    "Serhan Utku'nun vefatı, İzmit'teki çevresinde ve tanıdıkları arasında derin bir üzüntüyle karşılandı. Cenaze törenine ilişkin detaylar, ailenin yapacağı açıklamalarla netlik kazanacak."
+   ],
+   "n": [
+    "İzmitli bir vatandaşın yurt dışında hayatını kaybetmesi bölge kamuoyunu yakından ilgilendiriyor.",
+    "Cenaze töreniyle ilgili bilgilerin paylaşılması, merhumun yakınları ve sevenleri için önem taşıyor."
+   ],
+   "t": "2026-12-01T20:47:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.MwLMDds-hZnTCT91s9AMLA&pid=News",
+   "gk": "Fotoğraf: Özgün Kocaeli Gazetesi",
+   "u": [
+    "1hpel4u"
    ]
   },
   {
@@ -5074,123 +5191,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-11ynr0d"
-   ]
-  },
-  {
-   "id": "gn-1xqe65d",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta enflasyon kasım ayında yüzde 4,6'ya geriledi",
-   "s": "Güney Kıbrıs'ta enflasyon ekim ayındaki yüzde 5,4 seviyesinden kasım ayında yüzde 4,6'ya düşüş gösterdi, ancak Euro Bölgesi ortalamasının üzerinde kalmaya devam etti.",
-   "p": [
-    "Eurostat tarafından salı günü yayımlanan öncü verilere göre, Güney Kıbrıs'ta enflasyon oranında kasım ayında bir gerileme yaşandı. Ekim ayında yüzde 5,4 olan yıllık enflasyon, kasım ayı itibarıyla yüzde 4,6 seviyesine indi. Buna rağmen Güney Kıbrıs'taki enflasyon, Euro Bölgesi'ndeki genel enflasyon oranının üzerinde seyretmeye devam ediyor.",
-    "Yıllık bazdaki bu oran, enflasyonun yüzde 0,1 seviyesinde olduğu Kasım 2025 dönemine kıyasla oldukça yüksek bir seviyede bulunuyor. Aylık bazda yapılan değerlendirmelerde ise tüketici fiyatlarının Ekim 2026'ya göre kasım ayında yüzde 1,8 oranında azaldığı tahmin ediliyor.",
-    "Kasım ayındaki 0,8 puanlık düşüş, enflasyonda daha önce gözlemlenen artış veya istikrar döneminin ardından geldi. Uyumlaştırılmış Tüketici Fiyat Endeksi (HICP) verileri, Güney Kıbrıs'taki enflasyonun son altı aydaki seyrini yansıtırken, Euro Bölgesi genelinde de benzer bir düşüş eğilimi kaydedildi. Eurostat'ın öncü tahminlerine göre, Euro Bölgesi'nde ekim ayında yüzde 4 olan enflasyonun kasım ayında yüzde 3,7'ye gerilemesi bekleniyor.",
-    "Sektörel bazda incelendiğinde, enerji fiyatları bir önceki aya göre düşüş gösterse de yıllık bazda en yüksek artış oranına sahip kalem olmaya devam ediyor. Enerji fiyatlarındaki yıllık artış ekim ayında yüzde 21 iken, kasım ayında yüzde 18,1 seviyesine geriledi. Hizmet sektöründeki yıllık fiyat artış hızı ise yüzde 3,3'ten yüzde 3,1 seviyesine indi.",
-    "Enerji ve hizmetlerin aksine, gıda, alkollü içecekler ve tütün ürünlerinde fiyat artış hızı ivme kazandı. Bu kategorideki yıllık artış oranı ekim ayında yüzde 1,5 iken kasım ayında yüzde 1,7'ye yükseldi. Enerji dışı sanayi ürünlerinde ise yıllık fiyat artış hızı, bir önceki aya göre hafif bir düşüşle yüzde 1,2'den yüzde 1,1 seviyesine geriledi."
-   ],
-   "n": [
-    "Enflasyondaki düşüş eğilimi, hane halkının alım gücü üzerindeki baskının hafifleyebileceğine dair bir işaret olarak değerlendiriliyor.",
-    "Güney Kıbrıs'ın Euro Bölgesi ortalamasının üzerinde enflasyona sahip olması, bölgedeki ekonomik rekabetçilik ve yaşam maliyeti açısından önem taşıyor.",
-    "Enerji ve gıda fiyatlarındaki değişimler, tüketicilerin temel ihtiyaç maddelerine erişim maliyetlerini doğrudan etkilediği için yakından izleniyor."
-   ],
-   "t": "2026-12-01T11:53:42.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/02/PLITHORISMOS.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1xqe65d"
-   ]
-  },
-  {
-   "id": "gn-1c66l8e",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta perakende ticaret verilerinde güçlü artış",
-   "s": "Güney Kıbrıs'ta perakende ticaret hacmi ve değeri Ekim 2026'da önemli bir yükseliş kaydetti.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi tarafından açıklanan verilere göre, Ekim 2026 döneminde perakende ticaret cirosunda hem değer hem de hacim bazında kayda değer bir artış yaşandı. Söz konusu veriler, sektörün yılın son çeyreğine güçlü bir giriş yaptığını ortaya koydu.",
-    "Perakende Ticaret Ciro Değer Endeksi, 2025 yılının aynı ayına kıyasla Ekim 2026'da yıllık bazda yüzde 11,6 oranında bir artış gösterdi. Bu yükseliş, piyasadaki harcama eğilimlerinin değer bazında belirgin bir şekilde arttığına işaret ediyor.",
-    "Aynı dönemde Perakende Ticaret Ciro Hacim Endeksi de yukarı yönlü bir seyir izledi. Endeks, Ekim ayında bir önceki yılın aynı dönemine göre yüzde 7,9 oranında artış kaydederek satış hacmindeki büyümeyi teyit etti.",
-    "Perakende sektöründeki olumlu tablo, yılın ilk on aylık dönemini kapsayan verilerde de kendini gösterdi. Ocak-Ekim 2026 döneminde, ciro değeri 2025 yılının aynı dönemine göre yüzde 8,7 oranında yükseldi.",
-    "Yılın ilk on ayında ciro hacmi ise yüzde 6,7 oranında bir güçlenme sergiledi. Böylece Güney Kıbrıs perakende sektörü, 2026 yılının büyük bölümünde istikrarlı bir büyüme performansı ortaya koymuş oldu."
-   ],
-   "n": [
-    "Perakende sektöründeki büyüme, Güney Kıbrıs ekonomisinin genel gidişatı ve tüketici güveni hakkında önemli ipuçları sunuyor.",
-    "Satış hacmindeki artış, piyasadaki hareketliliğin ve hane halkı harcamalarındaki canlılığın bir göstergesi olarak değerlendiriliyor."
-   ],
-   "t": "2026-12-01T11:51:55.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/04/lianiko_emporio_1_ID_1086693.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1c66l8e"
-   ]
-  },
-  {
-   "id": "gn-1yfff7m",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta suç işleyen polislerin görevden uzaklaştırılması için yeni düzenleme",
-   "s": "Rum Adalet Bakanlığı, hapis cezası alan polislerin görevlerine geri dönmesini engellemek amacıyla disiplin yönetmeliğinde değişikliğe gidiyor.",
-   "p": [
-    "Rum Adalet Bakanlığı, disiplin yönetmeliklerinde önemli bir değişikliğe gitmeye hazırlanıyor. Hazırlanan yeni yasa tasarısı, ceza mahkemeleri tarafından hapis cezasına çarptırılan polis memurlarının, disiplin süreçlerinin tamamlanması beklenmeksizin görevden alınmasını veya zorunlu emekliye sevk edilmesini öngörüyor. Düzenleme, hapis cezasının ertelenmediği durumları kapsıyor.",
-    "Bu yasal değişikliğin gündeme gelmesinin temel nedeni, yakın zamanda ortaya çıkan bir vaka oldu. 2025 yılında göçmen kaçakçılığı suçundan iki yıl hapis cezasına çarptırılan bir polis memurunun, cezasını çektikten sonra disiplin soruşturması henüz sonuçlanmadığı için görevine geri döndüğü anlaşıldı. Bu durum, mevcut yasal boşluğun giderilmesi ihtiyacını gözler önüne serdi.",
-    "Kamuoyu istişaresine sunulan tasarı, 44 numaralı yönetmelikte değişiklik yapılmasını hedefliyor. Bu değişiklikle, hapis cezası alan bir polis memurunun görevden uzaklaştırılması zorunlu hale getirilecek. Bakanlık, bu adımla ciddi suçlardan hüküm giyen personel için disiplin yaptırımlarının güçlendirilmesini ve benzer olaylarda yeknesak bir uygulama sağlanmasını amaçlıyor.",
-    "Söz konusu vaka, 27 Eylül 2022 tarihinde Lefkoşa'nın güneyindeki Ayios Dometios bölgesinde gerçekleşti. Lefkoşa Ağır Ceza Mahkemesi tarafından 17 Mart 2025 tarihinde iki yıl hapis cezasına çarptırılan polis memurunun, maddi çıkar karşılığında altı üçüncü ülke vatandaşının Güney Kıbrıs'a girişine yardım ettiği tespit edildi. Şahsın, bu kişileri kendi aracıyla kuzeyden alarak Ayios Dometios geçiş noktasından güneye geçirdiği ve karşılığında 1.000 Euro aldığı belirlendi.",
-    "Yeni düzenleme sayesinde, bir polis memurunun hapis cezası alması durumunda, ayrı bir disiplin sürecinin sonuçlanması beklenmeden doğrudan meslekten ilişiğinin kesilmesi sağlanacak. Bakanlık, bu yolla kamu güvenliğini ve polis teşkilatının itibarını korumayı hedefliyor."
-   ],
-   "n": [
-    "Polis teşkilatındaki disiplin açıklarının kapatılması ve kamu güvenliğinin sağlanması açısından kritik bir adım.",
-    "Suç işleyen kamu görevlilerinin görevlerine geri dönmesini engelleyerek hukuka olan güveni pekiştirmeyi amaçlıyor."
-   ],
-   "t": "2026-12-01T11:51:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568621/arxhgio_astynomias.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1yfff7m"
-   ]
-  },
-  {
-   "id": "gh-19w0cdz",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da uyuşturucu operasyonu: Teminatla serbest kalmıştı, yeniden tutuklandı",
-   "s": "Lefkoşa'da düzenlenen operasyonda üzerinde ve evinde uyuşturucu madde bulunan Y.Y., daha önce de benzer suçlardan yargılandığı gerekçesiyle cezaevine gönderildi.",
-   "p": [
-    "Lefkoşa'da Narkotik ve Kaçakçılığı Önleme Müdürlüğü ekipleri tarafından gerçekleştirilen başarılı bir operasyonla Y.Y. isimli şahıs yeniden hakim karşısına çıkarıldı. Zanlının uyuşturucu madde tasarrufu suçlamasıyla tutuklanması, bölgedeki güvenlik önlemlerini bir kez daha gündeme getirdi.",
-    "Polis memuru Salih Öztuğ'un mahkemede verdiği bilgilere göre olay, 21 Kasım 2026 tarihinde saat 16.30 sularında Küçük Kaymaklı'da bulunan Bostancı Sokak üzerinde meydana geldi. Şüpheli hareketleri nedeniyle durdurulan zanlının üzerinde yapılan aramada, pantolon cebinde üç ayrı pakete sarılı yaklaşık 3 gram Hint keneviri türü uyuşturucu madde ele geçirildi.",
-    "Soruşturmayı derinleştiren ekipler, zanlının Bostancı Sokak'taki ikametgahında mahkeme emriyle detaylı bir arama gerçekleştirdi. Yapılan aramalarda, satışa hazır halde paketlenmiş 26 ayrı paket içerisinde yaklaşık 25 gram Hint keneviri ile üzerinde uyuşturucu kalıntısı bulunan bir adet hassas terazi bulundu.",
-    "Polis ekipleri, zanlının geçmiş suç kayıtlarına ilişkin önemli detayları mahkeme heyetiyle paylaştı. Y.Y.'nin daha önce eylül ayında İskele'de 26 gram Hint keneviri, Lefkoşa'da ise 5 gram Hint keneviri ve 9 gram kokain bulundurma suçlamalarıyla tutuklandığı ve o dönemde teminatla serbest bırakıldığı belirtildi.",
-    "Soruşturmanın tamamlandığını ifade eden polis, zanlının serbest kalması durumunda yeniden suç işleme potansiyeli taşıdığını vurgulayarak tutuklu yargılanmasını talep etti. Zanlının avukatı ise müvekkilinin gastronomi bölümü öğrencisi olduğunu belirterek, hassas terazinin bu amaçla kullanıldığını savundu. Ancak polis, terazinin üzerinde uyuşturucu madde kalıntısı tespit edildiğini hatırlattı.",
-    "Sunulan şahadetleri değerlendiren Yargıç Gizem Erciyas, zanlının iki ayı aşmamak kaydıyla cezaevine gönderilmesine karar verdi. Yargı süreci, zanlının geçmişteki benzer suçları ve mevcut deliller ışığında devam edecek."
-   ],
-   "n": [
-    "Zanlının daha önce benzer suçlardan teminatla serbest kalmış olmasına rağmen yeniden uyuşturucuyla yakalanması, yargı sürecindeki denetimlerin önemini ortaya koyuyor.",
-    "Ele geçirilen hassas terazi ve satışa hazır paketler, uyuşturucu ticaretinin boyutlarını göstermesi açısından kritik bir delil niteliği taşıyor.",
-    "Öğrenci statüsündeki bir şahsın uyuşturucu suçlarına karışması, genç nüfus arasındaki risk faktörlerine dikkat çekiyor."
-   ],
-   "t": "2026-12-01T11:48:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/teminatla-serbest-kalmisti.jpg",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "19w0cdz"
-   ]
-  },
-  {
-   "id": "gn-18sx7rk",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ekonomisi üçüncü çeyrekte yüzde 3,1 büyüdü",
-   "s": "Güney Kıbrıs ekonomisi 2026 yılının üçüncü çeyreğinde geçen yılın aynı dönemine göre yüzde 3,1 oranında büyüme kaydetti.",
-   "p": [
-    "Güney Kıbrıs İstatistik Dairesi tarafından Salı günü açıklanan verilere göre, ülke ekonomisi 2026 yılının üçüncü çeyreğinde 2025 yılının aynı dönemine kıyasla yüzde 3,1 oranında bir büyüme performansı sergiledi. Bu büyüme ivmesinde ticaret, finansal hizmetler, inşaat ve iletişim sektörlerinin temel itici güçler olduğu belirtildi.",
-    "Açıklanan verilerde, Gayrisafi Yurtiçi Hasıla'nın (GSYH) reel bazda, mevsimsel etkilerden ve iş günü farklılıklarından arındırılmış olarak 8,41 milyar Euro seviyesine ulaştığı kaydedildi. Söz konusu rakam, ekonominin yılın üçüncü çeyreğindeki toplam üretim hacmini ortaya koyuyor.",
-    "Ekonomik büyüme verileri bir önceki çeyrekle kıyaslandığında da artış eğiliminin sürdüğü görüldü. 2026 yılının ikinci çeyreğine göre yapılan karşılaştırmada, GSYH'nin yüzde 0,5 oranında artış gösterdiği ifade edildi.",
-    "Üretim yaklaşımıyla hesaplanan GSYH verileri, büyümenin temel olarak hangi alanlardan kaynaklandığını da netleştirdi. İstatistik Dairesi, pozitif büyüme oranının özellikle ticaret, finans, inşaat ve iletişim sektörlerindeki hareketlilikten kaynaklandığını vurguladı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın ekonomik büyüme hızının ve temel sektörlerdeki performansının takip edilmesi, bölge ekonomisinin genel gidişatı hakkında önemli veriler sunmaktadır.",
-    "GSYH'nin 8,41 milyar Euro seviyesine ulaşması, ülkenin üretim kapasitesi ve ekonomik istikrarı açısından kritik bir gösterge niteliği taşımaktadır."
-   ],
-   "t": "2026-12-01T11:45:27.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/03/economy.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-18sx7rk"
    ]
   }
  ]
