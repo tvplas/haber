@@ -1,7 +1,55 @@
 {
- "guncel": "2026-12-02T06:05:53.315Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-02T06:25:47.156Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gh-1eisr15",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de kamu borç stoğu sürdürülebilir mi?",
+   "s": "KKTC'de borçlanmanın amacı, yüksek faizleri ve kısa vade yapısı mevcut ekonomik yapı açısından sürdürülebilir bir nitelik taşımamaktadır.",
+   "p": [
+    "Modern dinamik ekonomilerde devletlerin iç borçlanma senedi ile borçlanması veya tahvil ihdas edip satması finans piyasalarının birer enstrümanıdır. KKTC'de borçlanmanın amacı, maliyeti ve vadesi, mevcut ekonomik yapı açısından sürdürülebilir değildir. Modern kamu maliyesinde devletlerin alt yapı yatırımlarını finanse etmek, piyasanın durgun olduğu zamanlarda piyasayı canlandırmak amacıyla gerek iç gerekse dış finansmana ihtiyaçları vardır.",
+    "İktisaden borçlanmanın ekonomik akla uygun olabilmesi için temel şart alınan borcun ekonomik büyümeye ve gelir yaratabilecek alanlara kanalize edilmesidir. İktisat bilimi böyle söyler. KKTC'de özellikle son zamanlarda hız kazanan borçlanmanın maaş ödemelerinde, buna bağlı olarak popülist cari bütçede kullanılması iktisat teorisinde ki borçlanma tanımına ters bir durumdur.",
+    "Bir borçlanmada en önemli unsur borçlanmanın ne için yapıldığıdır. KKTC devletinin yapmış olduğu iç borçlanmalar alt yapı, enerji, yol veya üretim alt yapısı gibi gerek devletin, gerek ekonominin gerekse insanların daha iyi yaşamaları için yapılan ve katma değer yaratacak yatırımlar olmayıp maaş ve sosyal transferlere yapılan harcamalar olduğu için borçlanmanın geri ödenebilme riskini de beraberinde getirmektedir. Çünkü borçlanmanın geri dönüşü yoktur.",
+    "KKTC'nin bütçe yapısında borçlanma sistemin ana yapısı olmuştur. Geçen kasım ayında kamu maaşlarını ödeyebilmek, sosyal yardım alan kişilere 10.000,00 TL verebilmek ve diğer cari transferleri yapabilmek için ayni gün 5 milyar Türk Lirası borçlanılmıştır. Bu durum mali açığın yapısal bir nitelik kazandığını gösteriyor. Borçlanma yüksek maliyette olmaktadır. Bu yapı ise ülkemizin içinde bulunduğu siyasi çözümsüzlüğün sonucu olarak uluslararası finans kuruluşlarından borçlanamayıp yüksek faizle KKTC'de ki bankacılık sisteminden borçlanmadır.",
+    "Yapılan borçlanma genellikle kısa vadede 40 gün ve yüzde 35-43 faiz bandında bir seyir izlemektedir. Kısa vadeden dolayı vadesi gelen borcun kapatılması ancak yeni bir borç alarak mümkün olmaktadır. Ödenen yüksek faizler ise bütçe yapısını ciddi anlamda bozmakta ve yatırımlara ayrılacak kaynakların daha da azalmasına sebep olmaktadır. 2027 yılı bütçesi içerisinde 11 milyar Türk Lirası faiz gideri olması borçlanma gereksiniminin devam edecek olmasının habercisidir.",
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nin gerek iç borçlanma senetleri gerekse tahvil ile borçlanması teorik olarak normal ve şuandaki borç AB Maastricht kriterlerinin de içerisindedir. Ancak borcun kullanım amacı, faizi ve vade yapısı sürdürülebilir değildir. Borçlanma mali sorunları çözen bir araç değildir. Gelecekten, peşinen harcama demektir. Bu borç stoku yalnızca dönemsel bir nakit yönetimi meselesi olmaktan çoktan çıkıp makroekonomik istikrarı doğrudan etkileyen yapısal bir soruna dönüşmüştür."
+   ],
+   "n": [
+    "Borçlanmanın yatırımlar yerine maaş ve cari harcamalara gitmesinin yarattığı riskler",
+    "Yüksek faiz ve kısa vadeli borçlanma döngüsünün bütçe üzerindeki baskısı",
+    "2027 bütçesindeki yüksek faiz giderlerinin gösterdiği borçlanma gereksinimi"
+   ],
+   "t": "2026-12-02T06:08:54.000Z",
+   "g": "https://www.havadiskibris.com/wp-content/uploads/2024/06/mahmut-sezinler.jpg",
+   "gk": "Fotoğraf: Havadis",
+   "u": [
+    "1eisr15"
+   ]
+  },
+  {
+   "id": "gn-o9h3q7",
+   "kat": "Güney",
+   "b": "Limasol'un Kellaki köyünde elektrikli ısıtıcı yangına yol açtı",
+   "s": "Limasol'a bağlı Kellaki köyündeki bir evde, elektrikli ısıtıcının neden olduğu yangın paniğe yol açtı. Olay sırasında evde kimsenin bulunmaması olası bir can kaybını önledi.",
+   "p": [
+    "Güney Kıbrıs'ın Limasol bölgesinde bulunan Kellaki köyündeki bir konutta Salı günü öğleden sonra yangın çıktı. İtfaiye ekipleri, yangın ihbarının alınmasının ardından bölgeye hızla intikal ederek müdahalede bulundu.",
+    "İtfaiye birimlerine gelen bilgilere göre, yangın ihbarı saat 14.53'te yapıldı. İhbar üzerine harekete geçen Ayios Nikolaos ve Eftagonia kırsal itfaiye istasyonlarından toplam dört itfaiye aracı olay yerine sevk edildi.",
+    "Yapılan incelemeler sonucunda yangının evin oturma odasında başladığı tespit edildi. Alevlerin kısa sürede yayılmasıyla birlikte oturma odasındaki mobilyalar ciddi şekilde zarar gördü.",
+    "Yangının yarattığı yoğun duman ve yüksek ısı, evin geri kalan bölümlerini ve içeride bulunan bazı ekipmanları da olumsuz etkiledi. Ekiplerin müdahalesiyle yangın kontrol altına alınarak söndürüldü.",
+    "Olayın meydana geldiği sırada evde yaşayanların dışarıda olduğu ve evde kimsenin bulunmadığı belirlendi. Yangının, kanepeye yakın bir konumda unutulan elektrikli ısıtıcıdan kaynaklandığı açıklandı."
+   ],
+   "n": [
+    "Elektrikli ısıtıcıların evlerde yangın riskini artırdığına dair önemli bir uyarı niteliği taşıyor.",
+    "Evden ayrılırken elektrikli cihazların kontrol edilmesinin hayati önem taşıdığını hatırlatıyor."
+   ],
+   "t": "2026-12-02T06:08:20.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/12/pirosvestiki-ypiresia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-o9h3q7"
+   ]
+  },
   {
    "id": "gn-pdmy5f",
    "kat": "Güney",
@@ -1148,6 +1196,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-aswgj0"
+   ]
+  },
+  {
+   "id": "gh-jh6g0w",
+   "kat": "Kıbrıs",
+   "b": "Girne Ordu Pazarı bölgesinde su taşkını",
+   "s": "Girne'nin Ordu Pazarı bölgesinde meydana gelen su taşmasına karşı belediye ekipleri müdahale çalışmalarını sürdürüyor.",
+   "p": [
+    "Girne'de Ordu Pazarı bölgesinde su taşkını meydana geldi. Yaşanan bu olumsuz durumun ardından belediye ekipleri bölgede çalışmalara başladı.",
+    "Ekiplerin menfezlerin temizlenmesi ve su taşmasının giderilmesi amacıyla çalışmalarını sürdürdüğü belirtildi. Taşkının etkilerinin ortadan kaldırılması için saha faaliyetleri devam ediyor.",
+    "Bölgede seyreden sürücülerin dikkatli olması istendi. Sürücülerin trafik işaret ve işaretçileri ile zabıta ekiplerinin yönlendirmelerine uymaları önemle rica edildi.",
+    "Belediye tarafından acil durum ve ihbarlar için iletişim numarası paylaşıldı. Vatandaşların olası acil durumlar için 0542 851 19 42 numaralı telefondan ulaşılabileceği bildirildi."
+   ],
+   "n": [
+    "Su taşkınının yaşandığı bölgede ulaşım ve trafik güvenliğinin sağlanması açısından sürücülerin uyarıları dikkate alması hayati önem taşımaktadır.",
+    "Belediyenin acil durum iletişim hattının paylaşılması, olası ihbarların ve taleplerin hızlı bir şekilde iletilmesini sağlamaktadır."
+   ],
+   "t": "2026-12-01T21:16:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.Ge_KZswKM4pNOXEw-wjBHw&pid=News",
+   "gk": "Fotoğraf: Kıbrıs Postası",
+   "u": [
+    "jh6g0w"
    ]
   },
   {
@@ -5118,79 +5188,6 @@
    "gk": "Fotoğraf: Özgür Gazete",
    "u": [
     "1a5ry46"
-   ]
-  },
-  {
-   "id": "gn-5rfxac",
-   "kat": "Güney",
-   "b": "Coffee Berry Almanya'daki yatırımı sonrası Fransa, Belçika ve Lüksemburg'a açılıyor",
-   "s": "2003 yılından bu yana kahve sektöründe faaliyet gösteren Coffee Berry, Almanya'daki ikinci şubesini açarak Avrupa'daki büyüme stratejisini hızlandırdı.",
-   "p": [
-    "Yunanistan merkezli GRAND S.A. şirketi tarafından geliştirilen Coffee Berry, uluslararası pazardaki varlığını güçlendirmeye devam ediyor. Şirketin büyüme planları doğrultusunda Almanya'daki ikinci mağazası, Leonberg'deki Leo-Center alışveriş merkezinde hizmete girdi.",
-    "Bu yeni yatırım, zincirin Alman pazarındaki konumunu sağlamlaştırmayı amaçlayan daha geniş kapsamlı bir uluslararası büyüme stratejisinin bir parçasıdır. Söz konusu strateji, mevcut pazarların güçlendirilmesinin yanı sıra yeni iş birliklerinin kurulmasını ve Fransa, Belçika ve Lüksemburg gibi yeni Avrupa pazarlarına giriş hazırlıklarını da kapsıyor.",
-    "Coffee Berry Kurucusu ve İcra Kurulu Başkanı Haris Griparis, Leonberg'deki mağazanın açılışından itibaren tüketicilerden gelen tepkilerin beklentilerin üzerinde olduğunu belirtti. Griparis, birçok müşterinin markayı Stuttgart'taki ilk mağazadan tanıdığını ve yeni konsepti büyük bir ilgiyle karşıladıklarını ifade etti.",
-    "Griparis, hedeflerinin estetik, karakter ve özel bir misafirperverlik deneyimini birleştiren bir alan yaratmak olduğunu vurguladı. Artisan Specialty Coffee odaklı ve sürekli gelişen ürün yelpazesiyle hareket ettiklerini belirten Griparis, Coffee Berry'nin bilgi birikimi, kalite ve inovasyona sistematik olarak yatırım yaparak hem Yunanistan'da hem de uluslararası alanda sektörde öncü bir rol oynamayı hedeflediğini dile getirdi.",
-    "Coffee Berry markasını yöneten GRAND S.A., 2003 yılından beri kahve sektöründe faaliyetlerini sürdürüyor. Şirket, Koropi'de 6.500 metrekarelik dikey entegre üretim ve depolama tesislerine sahip bulunuyor. Üç kıtada 230'dan fazla mağazası bulunan zincir, yaklaşık 2.500 kişiye istihdam sağlıyor."
-   ],
-   "n": [
-    "Coffee Berry'nin Avrupa'daki genişleme hamlesi, kahve zincirleri arasındaki uluslararası rekabetin seyrini etkileyebilir.",
-    "Şirketin Fransa, Belçika ve Lüksemburg pazarlarına girmeye hazırlanması, Avrupa genelinde yeni ticari fırsatların doğduğuna işaret ediyor."
-   ],
-   "t": "2026-12-01T11:58:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568624/coffee_berry.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-5rfxac"
-   ]
-  },
-  {
-   "id": "gn-1y97owm",
-   "kat": "Güney",
-   "b": "Kayıt dışı istihdam cezalarında silinme tartışması: Liste meclise sunuldu",
-   "s": "Rum Çalışma Bakanı Marinos Musiuttas, kayıt dışı istihdam nedeniyle biriken 64,3 milyon Euro tutarındaki cezaların silinmesini öngören listeyi Rum Temsilciler Meclisi'ne sundu.",
-   "p": [
-    "Rum Çalışma Bakanı Marinos Musiuttas, kayıt dışı istihdamdan kaynaklanan 64,3 milyon Euro tutarındaki cezaların silinmesini içeren listeyi, Rum Temsilciler Meclisi Çalışma Komitesi üyelerine teslim etti. Gizli olarak sınıflandırılan bu listede, borçlu işverenler ve kendi hesabına çalışanların isimleri yer alıyor. Bakan Musiuttas, listedeki borçluların yüzde 80 ile yüzde 85'inin şirketlerden, yüzde 15'inin ise gerçek kişilerden oluştuğunu belirtti.",
-    "Bakanın verdiği bilgilere göre, listede yer alan 11 şirket 100'er kişiyi istihdam ederken, diğer 600 şirket 1 ile 99 arasında çalışan barındırıyor. Musiuttas, cezaların silinmesi konusundaki ısrarını bir örnekle açıkladı: 2017 yılında 450 Euro ceza kesilen bir şirketin borcunun, faizlerle birlikte bugün 147.500 Euro'ya ulaştığını ifade etti. Bakan, bu uygulamanın işletmelere kolaylık sağlamaktan ziyade 'çalışma barışını' korumak amacıyla yapıldığını savundu.",
-    "Gerçek kişilerin yüzde 50'sinin Arap kökenli olduğunu ve muhtemelen Güney Kıbrıs'tan ayrılmış olabileceklerini belirten Musiuttas, borçluların büyük işletmeler değil, genellikle taşeron olarak faaliyet gösteren küçük ölçekli yapılar olduğunu vurguladı. Mevcut durumu bir 'delik' olarak nitelendiren Bakan, bu soruna bir engel getirilmesi gerektiğini söyledi. Bu kapsamda, borçluların ceza tutarının iki katını altı ay içinde ödemeleri halinde kalan borçlarının silinmesini öngören bir alternatif öneri sundu.",
-    "Siyasi partiler, Bakanlığın önerisi üzerinde değişiklik önergeleri hazırlamaya başladı. DİSİ Milletvekili Dimitris Dimitriyu, bundan sonrası için bir üst sınır getirilmesi gerektiğini savunarak, geçmişe dönük borçlar için cezanın üç katı kadar bir tavan belirlenmesini önerdi. Dimitriyu ayrıca, devlete kayıt dışı istihdam borcu olanların kamu ihalelerinden men edilmesini ve yabancı işçi çalıştırmalarının yasaklanmasını teklif etti.",
-    "Çalışma Komitesi Başkanı ve AKEL Milletvekili Yorgos Kukumas, cezaların silinmesine karşı çıkarak borçların taksitlendirilmesi yöntemini önerdi. ELAM Milletvekili Marios Pelekanos, yasaya uyum sağlamayanlar için doğrudan yaptırım uygulanmasını öngören hükümler eklenmesi gerektiğini belirtti. DİKO Milletvekili Andreas Apostolu ve ALMA Milletvekili Mihalis Paraskevas ise hükümetin önerisine ve DİSİ'nin sunduğu değişiklik tekliflerine destek verdiklerini açıkladı."
-   ],
-   "n": [
-    "Kayıt dışı istihdamla mücadelede devletin alacaklarını tahsil etme yöntemi ve işletmelere yönelik af politikalarının geleceği belirleniyor.",
-    "Önerilen yasal düzenlemeler, kamu ihaleleri ve yabancı işçi istihdamı gibi konularda işletmeler için yeni kısıtlamalar getirebilir.",
-    "Cezaların silinmesi veya taksitlendirilmesi tartışması, Güney Kıbrıs'taki çalışma barışı ve iş dünyasının yasal yükümlülükleri açısından kritik bir emsal teşkil ediyor."
-   ],
-   "t": "2026-12-01T11:57:57.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/06/adiloti-ergasia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1y97owm"
-   ]
-  },
-  {
-   "id": "gn-11ynr0d",
-   "kat": "Güney",
-   "b": "Uluslararası denizcilikte emisyon düzenlemesi 2027'ye sarkıyor",
-   "s": "Uluslararası Denizcilik Örgütü'nün emisyon fiyatlandırma mekanizmasına ilişkin anlaşma süreci, devam eden görüş ayrılıkları nedeniyle 2027 yılına ertelenme riskiyle karşı karşıya.",
-   "p": [
-    "Güney Kıbrıs denizcilik sektörü, küresel emisyon fiyatlandırma mekanizmasına dair uluslararası müzakerelerin 2027 öncesinde resmi bir anlaşmayla sonuçlanmasının düşük ihtimal olması nedeniyle yeni bir belirsizlik dönemiyle karşı karşıya. Uluslararası Denizcilik Örgütü (IMO), Londra'da düzenlenen Deniz Çevresini Koruma Komitesi'nin (MEPC) 85. oturumunu, Net Sıfır Çerçevesi'nin (NZF) kabulü için ayrılan gün de dahil olmak üzere 4 Aralık Cuma gününe kadar uzattı.",
-    "Revize edilen toplantı takvimi, komitenin hafta boyunca çalışmalarını sürdüreceğini ve çevresel düzenlemelere ilişkin çözülemeyen anlaşmazlıklara odaklanacağını doğruluyor. Delegelerden edinilen bilgilere göre, bu hafta resmi bir oylama beklenmiyor ve nihai kararın 2027 yılına kalması öngörülüyor. Hükümetlerin, çerçeve metninin içeriği üzerinde müzakerelere devam etmesi ve bir ön anlaşma veya revize edilmiş bir metin üzerinde çalışması bekleniyor.",
-    "Bu gelişme, IMO'nun Nisan 2025'te onaylanan çerçeveyi resmi olarak kabul etmek için Ekim 2025'te topladığı olağanüstü oturumu erteleme kararının ardından geldi. Nisan 2026'daki toplantıda hükümetlere değişiklik önerileri sunma hakkı tanınmış, Eylül ve Kasım aylarında iki teknik müzakere turu daha planlanmıştı. Ancak emisyonların nasıl fiyatlandırılacağı, gelirin kim tarafından toplanacağı ve nasıl dağıtılacağı konusundaki fikir ayrılıkları hala giderilemedi.",
-    "Güney Kıbrıs, Yunanistan, İtalya ve Malta, ticari açıdan uygulanabilir ve maliyet etkin küresel önlemler çağrısında bulunuyor. Lloyd’s Register CEO'su Nick Brown, küresel bir karbon fiyatlandırma sisteminin yönetimi konusundaki deneyimsizlik nedeniyle finansal mekanizmaya dair endişelerin arttığını belirtti. ABD, zorunlu emisyon ödemelerinin nakliye maliyetlerini artırarak tüketici fiyatlarını etkileyeceği gerekçesiyle bu sisteme karşı çıkmaya devam ediyor.",
-    "Çin ve Norveç temiz yakıtlar için ek teşvikler önerirken, Japonya ve bazı Orta Doğu ülkeleri armatörlerin doğrudan denizcilik karbonsuzlaştırma projelerini finanse ederek yükümlülüklerini yerine getirmesine izin verilmesini teklif ediyor. IMO Genel Sekreteri Arsenio Dominguez, bu hafta bir iklim anlaşmasına varılması beklentilerini düşük tuttu. Uluslararası Denizcilik Odası (ICS), BIMCO, INTERTANKO, INTERCARGO ve Dünya Denizcilik Konseyi (WSC) gibi dokuz kuruluş, hükümetleri uluslararası geçerliliği olan emisyon düzenlemeleri üzerinde anlaşmaya çağırdı.",
-    "Güney Kıbrıs Merkez Bankası verilerine göre, ada ülkesinin gemi işletmeciliği gelirleri 2026'nın ilk yarısında 1,01 milyar Euro'ya ulaşarak GSYH'nin yüzde 5,1'ini oluşturdu. Güney Kıbrıs Denizcilik Odası (CSC) Başkanı Andreas Neophytou, Nisan 2025'te üzerinde anlaşılan çerçevenin artık uygulanabilir bir küresel çözüm olmadığını belirterek, düzenleyici belirsizliğin uzun vadeli yatırım kararlarını zorlaştırdığını vurguladı. Limasol'da düzenlenen Küresel Denizcilik Zihinleri Zirvesi'nde de enerji güvenliği ve sürdürülebilir yakıtlar öncelikli konular olarak öne çıktı.",
-    "Avrupalı denizcilik şirketleri, Londra'daki belirsizlik sürerken AB Emisyon Ticaret Sistemi (EU ETS) kapsamında artan maliyetlerle yüzleşmeye devam ediyor. Şirketler 2026 yılı itibarıyla uygun emisyonlarının yüzde 100'ü için ödeme yapmakla yükümlü kılınırken, sistem artık karbondioksitin yanı sıra metan ve azot oksidi de kapsıyor. Küresel bir mekanizmanın yokluğu, Avrupalı şirketlerin rekabetçiliği ve çevresel ücretlerin mükerrerliği konusunda soru işaretleri yaratıyor."
-   ],
-   "n": [
-    "Güney Kıbrıs ekonomisinin yüzde 5'inden fazlasını oluşturan gemi işletmeciliği sektörünün gelecekteki mali yükümlülükleri belirsizliğini koruyor.",
-    "AB'nin katı emisyon kuralları ile küresel düzenlemeler arasındaki uyumsuzluk, Güney Kıbrıslı armatörlerin rekabet gücünü doğrudan etkiliyor.",
-    "Düzenleyici belirsizlik, sektördeki uzun vadeli yatırım ve teknoloji geçiş kararlarını sekteye uğratıyor."
-   ],
-   "t": "2026-12-01T11:54:20.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/IMO.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-11ynr0d"
    ]
   }
  ]
