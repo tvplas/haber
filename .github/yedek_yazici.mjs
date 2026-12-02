@@ -215,7 +215,16 @@ async function main() {
   if (!TOKEN) { console.log("GEMINI_API_KEY depo sırrı tanımlı değil: yedek yazıcı çalışmıyor (Settings → Secrets and variables → Actions)"); return; }
   const simdi = Date.now();
   const eski = fs.existsSync(DOSYA) ? JSON.parse(fs.readFileSync(DOSYA, "utf8")) : { haberler: [] };
-  const veri = await (await getir(API + "?ziyaret=0", 60000)).json();
+  // 2026-12-02: Apps Script akışı ara sıra 60 sn içinde cevap vermiyor, iş "TimeoutError" ile başarısız olup e-posta gidiyordu.
+  // Bir kez daha denenir; yine gelmezse Kıbrıs bu tur atlanır (sonraki tur telafi eder), Güney yine yazılır, iş başarısız sayılmaz.
+  let veri = {};
+  for (let deneme = 1; deneme <= 2; deneme++) {
+    try { veri = await (await getir(API + "?ziyaret=0", 90000)).json(); break; }
+    catch (e) {
+      console.log("haber akışı okunamadı (" + deneme + ". deneme):", e.message);
+      if (deneme < 2) await bekle(15000); else console.log("Kıbrıs bu tur atlandı, sonraki turda yazılır");
+    }
+  }
   const ham = (veri.haberler || []).filter(h => KIBRIS_TUR.has(h.tur) && /^https?:/i.test(h.l || "")).sort((a, b) => (b.t || "").localeCompare(a.t || ""));
   let sunucu = [];
   try { sunucu = (await (await getir(SUNUCU)).json()).haberler || []; } catch (e) { console.log("sunucu okunamadı:", e.message); }
