@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-02T13:42:17.991Z",
+ "guncel": "2026-12-02T13:54:37.018Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-tn5s25",
+   "kat": "Güney",
+   "b": "AHK, süpermarket alışverişleri için 100 hediye çeki çekilişi düzenliyor",
+   "s": "AHK Tedarik, yılbaşı kampanyası kapsamında 100 şanslı müşterisine süpermarketlerde harcanmak üzere 100'er euro değerinde hediye çeki vereceğini duyurdu.",
+   "p": [
+    "Güney Kıbrıs Elektrik Kurumu (AHK) Tedarik, süpermarketlerde harcanmak üzere 100 euro değerinde 100 hediye çekinin çekilişle verileceğini açıkladı. Kurum tarafından yapılan resmi açıklamada, \"AHK Tedarik, 'Noel'i Yaşıyor ve Kutluyorsunuz' yılbaşı kampanyasını bu yıl da sizlerle buluşturarak, 100 şanslı müşterisine süpermarketlerde harcanmak üzere 100 euro değerinde birer hediye çeki kazanma fırsatı sunuyor\" ifadelerine yer verildi.",
+    "Çekilişe katılımın oldukça basit olduğu belirtilirken, AHK Tedarik'in elektrik faturalarını e-posta yoluyla elektronik olarak almayı tercih eden tüm müşterilerinin 31 Aralık 2026 tarihine kadar otomatik olarak çekilişe katılacağı kaydedildi. Faturalarını halihazırda e-posta yoluyla almakta olan kişilerin de çekilişe dahil olduğu ve bu abonelerin herhangi ek bir işlem yapmasının gerekmediği vurgulandı.",
+    "Kamuoyunu bilgilendirme faaliyetleri kapsamında AHK Tedarik yetkililerinin 5 Aralık Cumartesi günü Baf'taki Kings Avenue Mall alışveriş merkezinde hazır bulunacağı bildirildi. Alpha Radio'nun da saat 11.00 ile 13.00 arasında Luis Patsalides ve Astero Kyprianou ikilisiyle canlı yayın yapacağı aktarıldı. Kurum, AHK Tedarik görevlilerinin orada olacağını belirterek, \"Faturanızı e-posta yoluyla almanız için sizi doğrudan bilgilendirecekler ve aynı zamanda o gün süpermarketlerde harcanmak üzere her biri 100 euro değerinde üç hediye çeki için gerçekleştirilecek özel bir çekilişe katılımınızı sağlayacaklar\" açıklamasında bulundu.",
+    "AHK Tedarik, bu kampanya aracılığıyla çevrimiçi hizmetlerin kullanılmasını teşvik ettiğini belirtti. Müşterilerine günlük hayatlarını kolaylaştıran ve yeşil dönüşüme katkı sağlayan modern, kolay ve çevre dostu hizmet çözümleri sunduğunu ifade etti. Açıklama, \"Bu bayramda AHK Tedarik ile 'Noel'i Yaşıyor ve Kutluyoruz'\" sloganıyla sona erdi."
+   ],
+   "n": [
+    "Elektronik fatura sistemine geçişi teşvik ederek çevre dostu uygulamaları yaygınlaştırır.",
+    "Müşterilere yılbaşı döneminde süpermarket alışverişlerinde kullanılmak üzere maddi destek ve hediye çeki kazanma şansı sunar."
+   ],
+   "t": "2026-12-02T13:46:28.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/01/aik-2.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-tn5s25"
+   ]
+  },
   {
    "id": "gn-446xg4",
    "kat": "Güney",
@@ -24,6 +46,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-446xg4"
+   ]
+  },
+  {
+   "id": "gn-y7mvkg",
+   "kat": "Güney",
+   "b": "Çoklu travma ve masif kanama: Kan transfüzyonu için yeni kılavuz ilkeler",
+   "s": "Amerikan Cerrahlar Koleji, ciddi yaralanmalarda kan transfüzyonu süreçlerini yeniden düzenleyen yeni kılavuz ilkeleri yayımladı.",
+   "p": [
+    "Amerikan Cerrahlar Koleji (ACS), 16 Kasım tarihinde ciddi yaralanmalara maruz kalan hastaların kan transfüzyonu süreçlerine ilişkin güncellenmiş kılavuz ilkeleri duyurdu. Kontrol altına alınamayan kanamanın, ciddi yaralanmalar sonrası önlenebilir ölüm nedenlerinin başında geldiği vurgulandı. Yeni düzenlemelerde, hastanın hastaneye ulaşmasından önce kan erişiminin sağlanmasının hayati önemi üzerinde duruldu.",
+    "Yayımlanan revize edilmiş tavsiyeler, yaralının olay yerinden itibaren hastaneye nakli, hastane içi müdahale ve sonraki bakım sürecini kapsayan tüm aşamaları içine alıyor. Bilimsel veriler ışığında, hastane öncesi dönemde kan uygulamasının ölüm oranlarını düşürdüğü tespit edildi. Ancak bu uygulamanın, yaralının kesin tedavi göreceği merkeze naklini geciktirmemesi gerektiği özellikle belirtildi.",
+    "Hayatı tehdit eden kanama vakalarında, düşük antikor titrelerine sahip 0 grubu tam kan kullanımı veya alternatif olarak kan bileşenlerinin dengeli bir şekilde uygulanması öngörülüyor. Transfüzyonun hastanın canlandırılmasına destek sağladığı, ancak doğrudan kanamayı durdurmaya yönelik cerrahi müdahalelerin yerini tutmadığı hatırlatıldı. Bu süreçlerin hızlı ve etkin yürütülmesi, hayatta kalma şansını artıran temel faktörler arasında gösteriliyor.",
+    "Amerikan Cerrahlar Koleji, masif kanama protokollerinin organize bir şekilde uygulanması gerektiğini vurguluyor. Bu protokoller; net iletişim süreçlerini, hasta takibini ve kanın hızlı bir şekilde temin edilmesini içeriyor. Ayrıca çocukların, yaşlıların ve antikor tedavisi gören hastaların özel durumlarının gözetilmesi gerektiği ifade edildi.",
+    "Kılavuzda, toplu yaralanma vakaları ve kan stoklarının sınırlı olduğu durumlar için önceden planlama yapılması tavsiye ediliyor. Müdahale sonrasında ise disiplinler arası bir değerlendirme yapılması öneriliyor. Bu değerlendirmeler sayesinde olası gecikmelerin, iletişim sorunlarının, komplikasyonların ve kan stoklarının verimsiz kullanımının tespit edilmesi hedefleniyor."
+   ],
+   "n": [
+    "Ciddi yaralanmalarda kan transfüzyonunun hastane öncesi aşamada başlamasının ölüm riskini azalttığı bilimsel olarak kanıtlanmıştır.",
+    "Yeni kılavuz, çocuk ve yaşlı gibi özel gruplar için daha güvenli ve hızlı müdahale yöntemleri sunmaktadır.",
+    "Masif kanama protokollerinin disiplinler arası değerlendirilmesi, sağlık sistemindeki kaynak israfını önlemeyi amaçlamaktadır."
+   ],
+   "t": "2026-12-02T13:35:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/travma-metaggisi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-y7mvkg"
    ]
   },
   {
@@ -142,6 +188,30 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-xxtg5t"
+   ]
+  },
+  {
+   "id": "gn-1m7hp45",
+   "kat": "Güney",
+   "b": "RIK gazetecilerinden yönetim kurulu başkanına tepki",
+   "s": "Rum Yayın Kurumu RIK'te görevli 29 gazeteci, sosyal medya paylaşımlarıyla kendilerini hedef gösterdiği gerekçesiyle Yönetim Kurulu Başkanı Pavlos Pavlu'yu protesto etti.",
+   "p": [
+    "Rum Yayın Kurumu (RIK) Haber ve Güncel Olaylar Bölümü'nde çalışan 29 gazeteci, kurumun Yönetim Kurulu Başkanı Pavlos Pavlu'nun sosyal medya paylaşımlarına karşı ortak bir protesto mektubu kaleme aldı. Gazeteciler, Pavlu'nun haber bültenleri ve programlardaki hataları sosyal medya üzerinden kamuoyuyla paylaşmasını, çalışanları hedef göstermek ve küçük düşürmek olarak nitelendirdi.",
+    "Mektupta, Pavlu'nun paylaşımlarının ardından gazetecilerin sosyal medyada kişisel saldırılara maruz kaldığı vurgulandı. Örnek olarak, bir vatandaşın Pavlu'nun paylaşımlarını referans göstererek bir sunucuyu ve gazeteciyi isim vererek hedef aldığı, hatta fotoğrafını paylaştığı bir olay aktarıldı. Mektupta, bu tür uygulamaların kurum personeline gösterilmesi gereken saygıyla bağdaşmadığı ifade edildi.",
+    "Gazeteciler, Yunanca dilinin doğru kullanımı konusunda yapılan eleştirilere karşı olmadıklarını, ancak yöntemin yanlış olduğunu belirttiler. Hataların kamuoyu önünde teşhir edilmesi yerine, ilgili müdürlük aracılığıyla kurum içi kanallardan bildirilmesi gerektiğini savundular. Pavlu'nun başlattığı 'Yunan dili için danışma kurulu' fikrinin, bu süreçte yaşanan gerginlikler nedeniyle amacından saptığı değerlendiriliyor.",
+    "Protesto mektubunda sadece dil kullanımı ve hedef gösterme konusu değil, kurumdaki personel eksikliği sorunu da gündeme getirildi. Gazeteciler, RIK yönetimine çağrıda bulunarak, çalışma koşullarının iyileştirilmesi ve sağlık ile güvenlik risklerinin ortadan kaldırılması için somut adımlar atılmasını talep etti. Çalışanlar, bu sorunların çözülmesinin, haber bültenleri ve programların daha hatasız bir şekilde yürütülmesine katkı sağlayacağını belirtti.",
+    "29 gazetecinin imzasını taşıyan mektup, RIK Haber Müdür Vekili aracılığıyla Yönetim Kurulu Başkanı ve üyelerine iletildi. Konunun, Rum Yönetimi'nin üst düzey yetkilileri tarafından da bilindiği ve gazetecilerin hedef gösterilmesinden duyulan rahatsızlığın ilgili mercilere ulaştığı kaydedildi."
+   ],
+   "n": [
+    "Kamu yayıncılığı yapan bir kurumda yönetim ile çalışanlar arasındaki iletişim kopukluğunu ve etik tartışmaları gözler önüne sermektedir.",
+    "Sosyal medyanın kurumsal yönetim süreçlerinde bir baskı aracı olarak kullanılmasına dair önemli bir örnek teşkil etmektedir.",
+    "Kurum içi çalışma koşulları ve personel eksikliği gibi yapısal sorunların, yayın kalitesi üzerindeki etkisini ortaya koymaktadır."
+   ],
+   "t": "2026-12-02T13:16:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/569293/rik_epistolidimosiografwn.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1m7hp45"
    ]
   },
   {
@@ -313,6 +383,30 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1bawbrd"
+   ]
+  },
+  {
+   "id": "gn-1st0rku",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Gençlik Örgütü'nde yeni dönem: Rum Yönetimi'nden denetim raporuna yanıt",
+   "s": "Rum Eğitim, Spor ve Gençlik Bakanı Athina Mihailidu, Gençlik Örgütü'ndeki (ONEK) sorunların çözüldüğünü belirtirken, muhalefet Rum Yönetimi Başkanı Nikos Hristodulidis'i kurumu kişisel çıkarları için kullanmakla suçladı.",
+   "p": [
+    "Rum Eğitim, Spor ve Gençlik Bakanı Athina Mihailidu, Güney Kıbrıs Gençlik Örgütü'nün (ONEK) yeni bir döneme girdiğini açıkladı. Bakan Mihailidu, kurumdaki eksikliklerin büyük oranda giderildiğini ve işlerin rayına oturtulduğunu ifade etti. Denetim Dairesi'nin kurumdaki ciddi idari aksaklıklar, yönetim sorunları ve iç denetim zafiyetlerine dikkat çeken raporuna değinen Mihailidu, geçmişteki sorunların kamuoyu tarafından bilindiğini belirtti.",
+    "Mihailidu, yeni bir Yönetim Kurulu ile göreve devam ettiklerini ve bu kurulla mükemmel bir iş birliği içinde olduklarını vurguladı. Denetim Dairesi'nin raporunu, hem yeni Yönetim Kurulu hem de denetleyici makam olarak kendileri için önemli bir araç olarak gördüklerini söyleyen Bakan, bu sayede daha iyi bir hizmet sunmayı hedeflediklerini dile getirdi. Bakan, kurumun artık bir 'sayfa açtığını' ve iyimser olduklarını sözlerine ekledi.",
+    "AKEL Milletvekili Hristos Hristofidis ise sert eleştirilerde bulunarak, Rum Yönetimi Başkanı Nikos Hristodulidis'i kurum üzerinde 'kurum dışı bir karar merkezi' oluşturmakla suçladı. Hristofidis, 2023 yılından bu yana yaptıkları uyarılarda, Hristodulidis'in Cumhurbaşkanlığı bünyesinde gençlik politikalarını manipüle eden bir yapı kurduğunu savundu. Kurumun, Nisan 2021'den bu yana daimi bir müdürünün bulunmadığını belirten Hristofidis, kurumun üst düzey yöneticisinin haftada bir gün Cumhurbaşkanlığı'nda görevlendirilmesinin süreci felç ettiğini iddia etti.",
+    "Hristofidis, Denetim Dairesi'nin raporunun kendi iddialarını doğruladığını belirterek, Hristodulidis'in yaşanan skandallardan siyasi ve ahlaki olarak sorumlu olduğunu ifade etti. Hristofidis, 'Hristodulidis, Cumhurbaşkanlığı'nın hangi kurumsal yetkiyle, maliyeti Gençlik Örgütü tarafından karşılanan girişimleri şekillendirdiğini kamuoyuna açıklamalıdır' dedi.",
+    "ALMA-Politis (Kıbrıs İçin Vatandaşlar) Milletvekili Odisseas Mihailidis de benzer bir görüşü savunarak, raporun sadece kurumdaki usulsüzlükleri değil, aynı zamanda Rum Yönetimi Başkanı'nın 2028 seçimleri için yürüttüğü kampanyayı vergi mükelleflerinin parasıyla finanse ettiğini ortaya koyduğunu öne sürdü. Odisseas Mihailidis, kurumun müdür vekilinin Hristodulidis'in adaylığına imza atan isimlerden biri olduğunu hatırlatarak, harcamaların Yönetim Kurulu'nun bilgisi dışında ve yasa dışı yapıldığını iddia etti."
+   ],
+   "n": [
+    "Gençlik Örgütü'ndeki (ONEK) idari ve mali usulsüzlüklerin, Rum Yönetimi'nin üst kademelerine kadar uzanan bir siyasi tartışmaya dönüştüğünü göstermektedir.",
+    "Kamu kaynaklarının kullanımı ve kurumların bağımsızlığı konusunda Güney Kıbrıs'taki siyasi kutuplaşmanın boyutlarını ortaya koymaktadır.",
+    "Denetim Dairesi raporlarının, Rum Yönetimi içindeki yönetim zafiyetlerini ve siyasi müdahaleleri belgeleyen kritik bir mekanizma haline geldiğini kanıtlamaktadır."
+   ],
+   "t": "2026-12-02T12:45:16.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/06/DOC.20240618.6850529.assets_gallery_6001_89982-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1st0rku"
    ]
   },
   {
@@ -5117,99 +5211,6 @@
    "gk": "Fotoğraf: Kıbrıs Gerçek",
    "u": [
     "br9e56"
-   ]
-  },
-  {
-   "id": "gn-lrpjtd",
-   "kat": "Güney",
-   "b": "Limasol'da 9 yaşındaki kız çocuğuna cinsel istismar davası",
-   "s": "Limasol'da annesinin erkek arkadaşı tarafından cinsel istismara uğrayan 9 yaşındaki kız çocuğunun yaşadığı dehşet, okulundaki öğretmenlerine durumu anlatmasıyla ortaya çıktı.",
-   "p": [
-    "Limasol'da 9 yaşındaki bir kız çocuğunun, annesinin erkek arkadaşı tarafından cinsel istismara uğradığına dair ortaya çıkan yeni vaka büyük bir şok ve infial yarattı. 1 Aralık tarihinde gerçekleşen duruşmada, 33 yaşındaki sanığın gözaltı süresinin dolmasının ardından Limasol Bölge Mahkemesi tarafından doğrudan Ağır Ceza Mahkemesi'nde yargılanmasına karar verildi.",
-    "Küçük kızın kapalı kapılar ardında yaşadığı trajik olaylar, okulundaki öğretmenlerine yaşadıklarını anlatacak cesareti bulmasıyla gün yüzüne çıktı. Bu itirafın ardından olayla ilgili resmi şikayette bulunuldu. Elde edilen bilgilere göre, 9 yaşındaki mağdur çocuğun annesinin erkek arkadaşı tarafından üç ayrı olayda cinsel istismara maruz bırakıldığı iddia ediliyor.",
-    "Mağdur çocuğun ifadesinde, yaşadığı istismarı bir noktada annesine de anlattığı ancak annesinin çocuğun söylediklerini dikkate almadığı öne sürüldü. Bu durum, olayın vahametini ve çocuğun yaşadığı çaresizliği gözler önüne serdi. Küçük kızın yaşadığı bu süreç, toplumda büyük bir üzüntüyle karşılandı.",
-    "Duruşma sırasında sanığın avukatı, müvekkilinin başka üç çocuğu daha olduğunu ve bir baba figürü olduğunu öne sürerek, yargılama süreci boyunca tutuklu kalması talebine itiraz etti. Ancak bu savunma, mağdurun savunmasız bir çocuk olduğunu ve korunmaya muhtaç olduğunu vurgulayan iddia makamı tarafından sert bir şekilde reddedildi.",
-    "Mahkeme, iddia makamının talebini haklı bularak sanığın Limasol Daimi Ağır Ceza Mahkemesi'ndeki duruşmalar başlayana kadar tutuklu kalmasına hükmetti. Davanın ilk duruşmasının Şubat 2027 tarihinde yapılması kararlaştırıldı."
-   ],
-   "n": [
-    "Çocuk istismarı vakalarında okul ve öğretmenlerin erken teşhis ve bildirimdeki kritik rolünü ortaya koymaktadır.",
-    "Aile içi şiddet ve istismar vakalarında mağdurun beyanlarının ciddiye alınmasının hayati önemini vurgulamaktadır.",
-    "Yargı sürecinde mağdur çocukların korunması ve sanıkların tutuklu yargılanması konusundaki hukuki hassasiyeti göstermektedir."
-   ],
-   "t": "2026-12-01T17:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/05/seksoualiki-kakopoiisi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-lrpjtd"
-   ]
-  },
-  {
-   "id": "gn-ybnlwv",
-   "kat": "Güney",
-   "b": "Lefkoşa EOA'dan Denetim Dairesi'ne yanıt: İmar yetkisi bizde değil",
-   "s": "Lefkoşa EOA, kamu binasıyla ilgili imar yetkisinin kendilerinde değil, ilk ruhsatı veren Şehir Planlama ve İskan Dairesi'nde olduğunu açıkladı.",
-   "p": [
-    "Lefkoşa EOA (İlçe Özyönetim Örgütü), Denetim Dairesi tarafından hazırlanan rapora yanıt vererek, söz konusu kamu binasıyla ilgili imar yetkilisinin kendileri olmadığını belirtti. Kurum, binanın ilk imar ruhsatının Şehir Planlama ve İskan Dairesi Müdürü tarafından verildiğini hatırlatarak, yetki sorumluluğunun bu dairede olduğunu vurguladı.",
-    "Kurum, göreve geldiklerinde binanın zaten tamamlanmış ve Ekim 2023'ten beri faaliyette olduğunu belirtti. Önceki yetkili makamların zamanında ve etkili adımlar atmaması nedeniyle geri dönülemez koşulların oluştuğunu savunan Lefkoşa EOA, kendilerine ulaşan başvuruları İçişleri Bakanlığı'nın talimatları doğrultusunda incelediklerini ifade etti.",
-    "Lefkoşa EOA, süreçteki müdahalelerini detaylandırarak, geleneksel yöntemlerle yapılan ilk başvuruları reddettiklerini ve ardından bir 'Uygulama Bildirimi' gönderdiklerini kaydetti. Daha sonra 'istisnai' (sapma) kapsamında yeni bir imar başvurusu değerlendirilerek, ilgili raporun Sapmaları İnceleme Konseyi'ne iletildiği belirtildi. Kurum, binanın yasalarla uyumlu hale getirilmesi için bağlayıcı şartlar koyduklarını açıkladı.",
-    "1 Temmuz 2024 tarihinde kurulan Lefkoşa EOA, binanın kendileri kurulmadan önce faaliyete geçtiğini hatırlattı. İlgili içtihatlara göre, halihazırda kullanımda olan yapılar için davanın esası sonuçlanana kadar tek taraflı bir mahkeme kararıyla faaliyet durdurmanın mümkün olmadığını savundu.",
-    "Kurum, Denetim Dairesi'nin raporunda eksiklikler olduğunu belirterek, ilk ruhsatların verilmesi, işletme izinleri ve inşaatın durdurulması için neden zamanında önlem alınmadığı gibi konuların da derinlemesine incelenmesi gerektiğini vurguladı. Ayrıca, yanlış imar makamının muhatap alınmış olabileceği ihtimaline dikkat çekildi.",
-    "Lefkoşa EOA, 18 Kasım tarihinde İçişleri Bakanlığı Genel Müdürü'ne gönderdiği mektupta, Denetim Dairesi'nin tavsiyelerine ilişkin görüş ve önerilerini sunduğunu belirtti. Kurum, rapordaki çoğu konunun İçişleri Bakanlığı'nın politika ve denetim mekanizmaları geliştirmesi gereken süreç değişiklikleriyle ilgili olduğunu ifade etti."
-   ],
-   "n": [
-    "İmar yetkisinin hangi kurumda olduğu konusundaki belirsizliğin, kamu binalarının denetimindeki sorumluluk boşluklarını ortaya çıkarması.",
-    "Geçmiş yönetimlerin hatalı kararlarının, yeni kurulan yerel yönetim birimleri üzerinde yarattığı hukuki ve idari yükün gözler önüne serilmesi."
-   ],
-   "t": "2026-12-01T16:57:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568807/eoa_lefkosias_1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-ybnlwv"
-   ]
-  },
-  {
-   "id": "gh-1kcvt78",
-   "kat": "Kıbrıs",
-   "b": "Libya'nın resmi haritasında KKTC 'Türk Kıbrıs' olarak yer aldı",
-   "s": "Libya devleti tarafından yayımlanan resmi haritada, Kuzey Kıbrıs Türk Cumhuriyeti'nin 'Türk Kıbrıs' ibaresiyle tanımlandığı görüldü.",
-   "p": [
-    "Libya'nın güncel resmi haritası üzerinde yapılan düzenleme dikkat çekti. Söz konusu haritada Kuzey Kıbrıs Türk Cumhuriyeti'nin (KKTC) bulunduğu bölge için 'Türk Kıbrıs' ifadesinin kullanıldığı tespit edildi.",
-    "Resmi kaynaklar üzerinden paylaşılan harita, bölgedeki diplomatik ve siyasi tanımlamalar açısından yeni bir gelişme olarak değerlendiriliyor. Harita üzerinde yapılan bu isimlendirme değişikliği, Libya'nın KKTC'ye yönelik tutumuna dair somut bir yansıma olarak öne çıkıyor.",
-    "1 Aralık 2026 tarihinde kamuoyuna yansıyan bu görsel düzenleme, uluslararası arenada Kıbrıs meselesine dair farklı bakış açılarını yeniden gündeme taşıdı. Libya yönetiminin harita üzerindeki bu tercihi, bölgedeki siyasi statü tanımlamaları açısından önemli bir detay oluşturuyor.",
-    "Haritanın resmi nitelik taşıması, söz konusu ifadenin devlet nezdinde kabul gördüğünü gösteriyor. Kuzey Kıbrıs Türk Cumhuriyeti'nin 'Türk Kıbrıs' olarak adlandırılması, Libya'nın resmi harita verilerinde kalıcı bir şekilde yerini aldı."
-   ],
-   "n": [
-    "Libya'nın KKTC'ye yönelik resmi tutumunu ve diplomatik yaklaşımını göstermesi açısından önem taşıyor.",
-    "Uluslararası harita ve coğrafi tanımlamalarda KKTC'nin statüsüne dair yeni bir örneği temsil ediyor."
-   ],
-   "t": "2026-12-01T16:48:50.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.55ex4ujJjAUJd_OuLIlLgw&pid=News",
-   "gk": "Fotoğraf: Giynik Gazetesi",
-   "u": [
-    "1kcvt78"
-   ]
-  },
-  {
-   "id": "gn-1clu0pi",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Başkanı Hristodulidis'ten Schengen açıklaması",
-   "s": "Avrupa Komisyonu, Güney Kıbrıs'ın Schengen bölgesine tam katılım için gerekli tüm şartları karşıladığını onayladı.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Güney Kıbrıs'ın Schengen bölgesine tam entegrasyonunun hem seyahatleri kolaylaştıracağını hem de Avrupa'nın güneydoğu sınırlarının güvenliğine katkı sağlayacağını açıkladı. Avrupa Komisyonu, Güney Kıbrıs'ın tüm kriterleri yerine getirdiğini resmen teyit ederek, nihai kararın alınması için Avrupa Birliği Konseyi'ne çağrıda bulundu.",
-    "Hristodulidis, sosyal medya hesabı üzerinden yaptığı açıklamada, bu gelişmeyi Güney Kıbrıs'ın Avrupa yolculuğunda \"kaθοριστικό ορόσημο\" (belirleyici bir dönüm noktası) olarak nitelendirdi. Son üç yıl içerisinde gerçekleştirilen reformların, güçlü ve dayanıklı bir Schengen sisteminin oluşturulmasını sağladığını belirten Hristodulidis, bu sürece ulaşmak için yoğun bir çalışma yürüttüklerini ifade etti.",
-    "Avrupa Komisyonu'nun desteğiyle birlikte, tam katılım kararını belirleyecek olan üye devletlerle görüşmelerin başlatılacağını duyuran Hristodulidis, \"Daha kolay seyahat eden vatandaşlar ve ortaklarımızla birlikte Avrupa'nın güneydoğu sınırlarının güvenliğine katkıda bulunan bir ülke hedefliyoruz\" dedi.",
-    "Hristodulidis, \"Bu, istediğimiz Kıbrıs. Avrupa Birliği'nin merkezinde yer alan bir Kıbrıs\" ifadelerini kullanarak, Schengen üyeliğinin ülkesi için stratejik önemine vurgu yaptı. Açıklamasını \"Her şeyden önce Kıbrıs\" sözleriyle tamamlayan Rum Yönetimi Başkanı, ülkesinin Avrupa entegrasyonundaki kararlılığını yineledi."
-   ],
-   "n": [
-    "Güney Kıbrıs vatandaşlarının Avrupa genelinde vizesiz ve daha kolay seyahat etmesinin önü açılıyor.",
-    "Güney Kıbrıs, Avrupa Birliği'nin dış sınır güvenliği mekanizmalarında daha aktif bir rol üstlenmeye hazırlanıyor.",
-    "Ülkenin Avrupa Birliği'nin merkezindeki siyasi ve ekonomik konumu güçleniyor."
-   ],
-   "t": "2026-12-01T16:47:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/568803/proedros_xristodulidhs.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1clu0pi"
    ]
   }
  ]
