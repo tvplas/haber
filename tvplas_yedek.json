@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-03T03:36:11.056Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-03T04:13:02.269Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1i7datc",
+   "kat": "Güney",
+   "b": "Limasol'da Trafik ve Sel Önleme Projesine Onay: 32,5 Milyon Avroluk Yatırım",
+   "s": "Limasol'da trafik yoğunluğunu azaltmak ve sel riskini önlemek amacıyla Evagoras Lanitis Bulvarı'nın düzenlenmesi ve Agia Filaksis Nehri'nin yönünün değiştirilmesini kapsayan proje onaylandı.",
+   "p": [
+    "Çevre Kurumu, Limasol'un Kuzey Çevre Yolu'nun en önemli arterlerinden biri olan Evagoras Lanitis Bulvarı'nın, 1 Nisan Bulvarı ile Giannos Kranidiotis Bulvarı arasındaki kısmının inşaat ve iyileştirme çalışmalarını onayladı. Proje, yol düzenlemelerinin yanı sıra Agia Filaksis Nehri sularının Garyllis Nehri'ne aktarılmasını öngören bir sel önleme çalışmasını da kapsıyor. Kurum, kapsamlı bir Çevresel Etki Değerlendirme Raporu'na gerek olmadığına karar verirken, inşaat, işletme ve söküm aşamaları için bağlayıcı şartlar belirledi.",
+    "Toplam maliyeti 32,5 milyon avro olarak tahmin edilen ve inşaat süresi 36 ay olan proje, şehre iki yönlü bir rahatlama sağlamayı hedefliyor. Bu bütçenin 10,5 milyon avrosu Agia Filaksis ve otoyol kavşaklarındaki trafik karmaşasını gidermek için, 22 milyon avrosu ise alt bölgelerdeki kentsel alanlarda tekrarlanan sel olaylarını sınırlamak için kullanılacak. Proje ile bölgedeki ulaşım altyapısının modernize edilmesi ve doğal afet risklerinin azaltılması amaçlanıyor.",
+    "Evagoras Lanitis Bulvarı'nın güzergahı, doğuda 1 Nisan Bulvarı'nı batıda ise Giannos Kranidiotis Bulvarı'nı birbirine bağlayan Limasol Yerel Planı'nın ana yollarından biri olan Kuzey Çevre Yolu'nda yer alıyor. Aksın büyük bir kısmı tamamlanmış olsa da yaklaşık 500 metre uzunluğundaki eksik orta bölümün inşa edilmesi ve toplamda 2.500 metre uzunluğundaki mevcut bölümlerin yeniden yapılandırılarak yükseltilmesi gerekiyor. Çalışmalar kapsamında ayrıca Axiou, 1 Nisan, Giannos Kranidiotis, Andreas Avraamidi ve Sigmund Freud sokaklarında da düzenlemeler yapılacak.",
+    "Önerilen yol kesiti toplamda yaklaşık 24,4 metre genişliğinde olacak ve dört şeritli trafik yolu, her iki yanda kaldırımlar, bisiklet yolu ve kentsel donatı şeridi içerecek. Plan ayrıca ayırıcı bir orta refüj, bir döner kavşak ve ışık kontrollü bağlantılar öngörüyor. Bu düzenlemelerle yerleşim alanlarına, okullara, sosyal hizmet alanlarına ve ticari bölgelere erişimin iyileştirilmesi hedefleniyor.",
+    "Bölgede özellikle yoğun saatlerde yaşanan trafik sorunu, Lefkoşa'nın güneyi - Limasol otoyol kavşaklarının işleyişini ve çevre yerleşim alanlarını olumsuz etkilerken hava kirliliğini artırıyor. Bu durumun temel nedeni, Limasol Yerel Planı'ndaki ana yol ağının ve özellikle doğu-batı yönlü çevre akslarının tamamlanmamış olmasıdır. Günümüzde Evagoras Lanitis Bulvarı'ndaki ortalama günlük araç yükü 11.000 civarındayken, projenin tamamlanmasıyla bu sayının 20.000'e çıkması ve Agia Filaksis ile Troodos döner kavşaklarının rahatlaması bekleniyor.",
+    "Çalışma alanı, Potansiyel Önemli Sel Riski Bölgesi olarak tanımlanmış durumda ve şu an Agia Filaksis havzasındaki sular, Christofi Ergatoudi ve Spyros Kyprianou sokakları üzerinden güneye akarak Yperastikos'un güneyindeki bölgelerde sık sık sellere neden oluyor. Yeni proje ile tüm yağmur suyu ağı yer altına alınacak ve 50 yıllık tekerrür süresine sahip çift dikdörtgen betonarme kanal inşa edilerek sular Evagoras Lanitis Bulvarı hizasından Garyllis Nehri'ne aktarılacak. Yüklenicinin bakım süresi dolduktan sonra yol çalışmasının bakımı Limasol Belediyesi, yönlendirme projesinin bakımı ise Limasol Bölge Kalkınma Organizasyonu tarafından yürütülecek.",
+    "Limasol Bölge Kalkınma Organizasyonu Konseyi, yer altı toplama tankları veya emici kuyular gibi alternatifleri değerlendirmiş ancak tam yönlendirmenin en etkili çözüm olduğuna karar vermiştir. Çevre Kurumu, inşaat aşamasında toz, gürültü ve atık gibi geçici etkiler olabileceğini, işletme aşamasında ise toprak sızdırmazlığı ve trafik gürültüsü gibi durumların yaşanabileceğini belirtmiştir. Buna karşın projenin en büyük olumlu etkisi, sel korumasının güçlendirilmesi ve alt bölgelerdeki sel riskinin azaltılması olacaktır."
+   ],
+   "n": [
+    "Limasol'daki kronik trafik yoğunluğunun azaltılması ve ulaşım ağının tamamlanması sağlanacak.",
+    "Kentsel alanlarda sıkça yaşanan sel felaketlerinin önüne geçilerek can ve mal güvenliği artırılacak.",
+    "Yaya ve bisiklet yolları ile şehir içi erişilebilirlik ve çevre kalitesi iyileştirilecek."
+   ],
+   "t": "2026-12-03T04:02:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/kykloforiako-lemesos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1i7datc"
+   ]
+  },
   {
    "id": "gn-1ykm6f4",
    "kat": "Güney",
@@ -5274,28 +5300,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-3d1378"
-   ]
-  },
-  {
-   "id": "gn-xzt4x1",
-   "kat": "Güney",
-   "b": "Limasol-Baf otoyolunda yoğun yağış ve sis uyarısı",
-   "s": "Güney Kıbrıs'ta etkili olan olumsuz hava koşulları nedeniyle Limasol-Baf otoyolunda görüş mesafesi düştü. Sürücülere dikkatli olmaları çağrısında bulunuldu.",
-   "p": [
-    "Güney Kıbrıs genelinde etkisini sürdüren kararsız hava koşulları, ulaşımı olumsuz yönde etkilemeye devam ediyor. Özellikle Limasol ile Baf arasındaki otoyol hattında, yoğun yağış ve sis nedeniyle görüş mesafesinde ciddi azalmalar meydana geldi.",
-    "Olumsuz hava şartlarının en çok hissedildiği bölgenin, Pisuri ile Baf arasındaki güzergah olduğu belirtildi. Yetkililer, bölgeden geçiş yapacak olan sürücüleri mevcut hava durumu konusunda uyardı.",
-    "Sürücülerin trafikte herhangi bir aksaklık yaşamaması ve güvenli bir sürüş gerçekleştirebilmesi için ekstra dikkatli olmaları istendi. Özellikle görüş mesafesinin düştüğü noktalarda hızın azaltılması gerektiği vurgulandı.",
-    "Güvenlik önlemleri kapsamında sürücülere araçlarının farlarını açık tutmaları tavsiye edildi. Ayrıca, olası kazaların önüne geçebilmek adına öndeki araçla güvenli takip mesafesinin korunması gerektiği hatırlatıldı."
-   ],
-   "n": [
-    "Bölgedeki otoyol kullanıcılarının kaza riskine karşı bilgilendirilmesi.",
-    "Olumsuz hava koşullarında sürüş güvenliği için alınması gereken önlemlerin hatırlatılması."
-   ],
-   "t": "2026-12-02T07:01:14.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/03road.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-xzt4x1"
    ]
   }
  ]
