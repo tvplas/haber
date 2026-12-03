@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-03T18:39:24.456Z",
+ "guncel": "2026-12-03T18:58:18.233Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1r1fu4e",
+   "kat": "Güney",
+   "b": "Rum Sivil Savunma'dan Sahte CY-Alert Mesajları Hakkında Uyarı",
+   "s": "Güney Kıbrıs'taki Sivil Savunma, ulusal acil durum uyarı sistemini taklit ederek trafik cezası ödemesi isteyen dolandırıcılık mesajlarına karşı vatandaşları uyardı.",
+   "p": [
+    "Rum Sivil Savunma, ulusal acil durum uyarı sistemini taklit eden dolandırıcılık amaçlı kısa mesajlar hakkında kamuoyunu bilgilendirdi. Söz konusu mesajlarda, alıcıların ödenmemiş trafik cezaları olduğu iddia edilerek ödeme yapmaları için bir bağlantıya yönlendirildikleri belirtildi.",
+    "Dolandırıcıların kullandığı mesajlar, resmi bir hükümet hizmetinden geliyormuş izlenimi vermek amacıyla \"CY ALERT\" gönderici ismiyle iletiliyor. Bu yöntemle kullanıcıların güvenini kazanmaya çalışan mesajlar, kişileri sahte ödeme sayfalarına çekmeyi hedefliyor.",
+    "Rum Sivil Savunma, CY-Alert sisteminin kesinlikle SMS mesajları göndermediğini vurguladı. Ayrıca sistemin trafik cezalarıyla ilgili bildirimler yapmadığı ve hiçbir şekilde ödeme talebinde bulunmadığına dikkat çekildi.",
+    "Ulusal kamu uyarı sisteminin çalışma prensibi hakkında bilgi veren yetkililer, sistemin tehlike veya acil durum anlarında cep telefonlarına uyarı ve güvenlik talimatları iletmek için Hücre Yayını (Cell Broadcast) teknolojisini kullandığını açıkladı.",
+    "Sahte mesaj alan kişilerin, mesajda yer alan bağlantıya tıklamamaları gerektiği konusunda uyarı yapıldı. Ayrıca kişisel bilgilerin, banka detaylarının paylaşılmaması ve herhangi bir ödeme gerçekleştirilmemesi gerektiği hatırlatıldı.",
+    "Mağduriyet yaşamamak adına, bu tür mesajları alanların ekran görüntüsü almaları ve durumu polise bildirmeleri tavsiye edildi. Banka bilgilerini paylaşmış olan veya ödeme yapmış olan kişilerin ise vakit kaybetmeden bankalarıyla resmi kanallar üzerinden iletişime geçmeleri istendi.",
+    "Rum Sivil Savunma, vatandaşların beklenmedik ödeme talepleri veya hassas bilgi istekleri içeren mesajlar karşısında dikkatli ve tedbirli olmaları çağrısında bulundu."
+   ],
+   "n": [
+    "Resmi kurumların adını kullanarak yapılan dijital dolandırıcılıklara karşı farkındalık yaratmak.",
+    "Kişisel ve finansal verilerin güvenliğini korumak için doğru bildirim yöntemlerini öğretmek.",
+    "Sahte mesajlarla karşılaşıldığında izlenmesi gereken yasal ve finansal adımları belirtmek."
+   ],
+   "t": "2026-12-03T18:33:34.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/06/scam.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1r1fu4e"
+   ]
+  },
   {
    "id": "gn-14ifi99",
    "kat": "Güney",
@@ -73,6 +99,32 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1ive0kg"
+   ]
+  },
+  {
+   "id": "gn-2h4bag",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'taki Yarasalarda Kuduz Virüsü Tespit Edilmedi",
+   "s": "Avrupa genelinde yürütülen OneBAT araştırma projesi kapsamında Güney Kıbrıs'ta incelenen yarasa örneklerinde kuduz ve filovirüs tespit edilmedi.",
+   "p": [
+    "Güney Kıbrıs'ta yürütülen laboratuvar analizleri sonucunda, bugüne kadar incelenen tüm yarasa örneklerinin kuduz virüsü ve filovirüsler açısından negatif olduğu belirlendi. Bu çalışmalar, yarasa popülasyonlarının sağlığına odaklanan Avrupa merkezli OneBAT araştırma projesi çerçevesinde gerçekleştirildi.",
+    "Projede, Rum Tarım, Kırsal Kalkınma ve Çevre Bakanlığı; Veterinerlik Hizmetleri, Ormanlar ve Çevre departmanları aracılığıyla aktif olarak yer alıyor. Bakanlık tarafından yapılan açıklamada, OneBAT projesi kapsamında öncelikli olarak üç yüksek riskli virüs grubunun incelendiği belirtildi.",
+    "Söz konusu araştırmalar; koronavirüsler, filovirüsler ve kuduz virüsleri üzerine yoğunlaşıyor. Çalışmalar özellikle Avrupa'da nesli tehlike altında olan Miniopterus schreibersii türü yarasalar üzerinde odaklanarak, saha araştırmalarının ve teşhis süreçlerinin daha etkili hale getirilmesi hedefleniyor.",
+    "Bakanlığın açıklamasında, \"Güney Kıbrıs genelinde bugüne kadar incelenen örneklerin sonuçlarına göre, hiçbir yarasada kuduz virüsü veya Ebola ve Marburg gibi kanamalı ateşlere neden olan filovirüs ailesinden herhangi bir virüs tespit edilmemiştir\" ifadesine yer verildi. Bu bulguların, adadaki yarasalardan söz konusu hastalıkların bulaşma riskinin düşük olduğunu kanıtladığı vurgulandı.",
+    "Araştırma ekibi, Miniopterus schreibersii türünün yanı sıra Myotis nattereri ve Rhinolophus euryale gibi diğer yarasa türlerini de inceledi. Yapılan analizlerde, incelenen tüm yarasa türlerinin doğada normal olduğu üzere çeşitli koronavirüsler taşıdığı görüldü.",
+    "Tespit edilen koronavirüs suşları üzerindeki incelemeler devam ederken, proje bilim insanları bu virüslerin kesinlikle sadece hayvanları etkilediğini belirtti. Uzmanlar, bu spesifik virüslerin hiçbir şekilde insanlara bulaşamayacağını veya insan sağlığını etkileyemeyeceğini kesin bir dille ifade etti.",
+    "OneBAT projesi, Güney Kıbrıs'ın biyolojik çeşitliliğini korumak, halk sağlığını güvence altına almak ve kamuoyunu doğru bilgilendirmek amacıyla izleme ve çalışma faaliyetlerini sürdürüyor. Rum Bakanlık, insan, hayvan ve çevre sağlığı arasındaki kopmaz bağı kabul eden \"Tek Sağlık\" anlayışının uygulamalı olarak teşvik edildiğini bildirdi."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki yarasaların kuduz ve filovirüs taşımadığının bilimsel olarak kanıtlanması.",
+    "Yarasalarda bulunan koronavirüslerin insanlara bulaşma riskinin olmadığına dair bilimsel açıklama getirilmesi.",
+    "Çevre, hayvan ve insan sağlığının bütüncül bir yaklaşımla ele alındığı \"Tek Sağlık\" modelinin uygulanması."
+   ],
+   "t": "2026-12-03T17:49:18.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/08/nixterida.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-2h4bag"
    ]
   },
   {
@@ -227,6 +279,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1ouj76e"
+   ]
+  },
+  {
+   "id": "gh-11hdsdm",
+   "kat": "Kıbrıs",
+   "b": "Başbakan Ünal Üstel Güvenlik Kuvvetleri Personeli İçin İki Yeni Emeklilik Düzenlemesi Hazırladı",
+   "s": "Başbakan Ünal Üstel, Güvenlik Kuvvetleri Komutanlığı bünyesindeki mukaveleli personel ve sivil statüye geçen çalışanlar için yeni emeklilik düzenlemelerinin hazırlandığını duyurdu.",
+   "p": [
+    "Başbakan Ünal Üstel, Güvenlik Kuvvetleri Komutanlığı bünyesinde görev yapan personele yönelik önemli açıklamalarda bulundu. Üstel, mukaveleli personel ile üniformalı hizmet süresini tamamlayıp sivil statüye geçiş yapan çalışanlar için iki ayrı emeklilik düzenlemesi üzerinde çalıştıklarını belirtti.",
+    "Hazırlanan ilk düzenleme, mukaveleli personel için emeklilik şartlarını kolaylaştırmayı hedefliyor. Başbakan Üstel, 28 yıl boyunca üniformalı hizmet veren mukaveleli personelin emekli olabilmesinin önünün açılacağını ifade etti.",
+    "Bu düzenleme kapsamında hizmet süresinin hesaplanmasında kritik bir ayrıntıya da yer verildi. Zorunlu askerlik hizmeti süresince geçen zamanın, emekliliğe esas olan toplam hizmet süresine dahil edileceği kaydedildi.",
+    "İkinci düzenleme ise üniformalı hizmetin ardından sivil statüde görevine devam eden personeli kapsıyor. Başbakan Üstel, bu grup için üniformalı olarak görev yapılan her bir yıl için 90 gün yıpranma payı uygulanacağını açıkladı.",
+    "Yıpranma payı uygulamasıyla ilgili detayları paylaşan Üstel, hesaplanan toplam sürenin fiili hizmet kapsamında değerlendirileceğini belirtti. Bu sayede elde edilen toplam sürenin, personelin emeklilik yaşından düşülmesinin sağlanacağı vurgulandı."
+   ],
+   "n": [
+    "Güvenlik Kuvvetleri personelinin emeklilik şartları iyileştirilerek hizmet süreleri yeniden düzenleniyor.",
+    "Zorunlu askerlik süresinin emeklilik hesaplamalarına dahil edilmesiyle personel lehine kazanımlar sağlanıyor.",
+    "Üniformalı hizmet süresi, sivil statüye geçen personel için emeklilik yaşını düşüren bir avantaja dönüştürülüyor."
+   ],
+   "t": "2026-12-03T16:25:56.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796315150-8994-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "11hdsdm"
    ]
   },
   {
@@ -5219,79 +5295,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "1rxfpjz"
-   ]
-  },
-  {
-   "id": "gn-19qwgvo",
-   "kat": "Güney",
-   "b": "Mazo'da kurulacak mobil tuzdan arındırma tesisi tartışma yarattı",
-   "s": "Rum Temsilciler Meclisi Çevre Komitesi'nde, Mazo'da kurulması planlanan mobil tuzdan arındırma tesisi ve Kıbrıs Elektrik Kurumu'nun (AİK) görmezden gelinen teklifleri ele alındı.",
-   "p": [
-    "Rum Temsilciler Meclisi Çevre Komitesi'nin Çarşamba günü gerçekleştirdiği toplantıda, Mazo bölgesinde kurulması planlanan mobil tuzdan arındırma tesisi masaya yatırıldı. Çevre Dairesi ve Su Geliştirme Dairesi yetkililerinin proje süreci, yer seçimi ve suyun alınması ile tuzlu suyun deşarj noktalarına ilişkin verdiği bilgiler, komite üyelerini tatmin etmedi.",
-    "Bölgedeki çevreci örgütler, Mazo Köy Meclisi ve Mazo Sahilini Kurtarma İnisiyatif Grubu, projenin kıyı şeridine, deniz çayırlarına ve Posidonia bitki örtüsüne onarılamaz zararlar vereceği uyarısında bulundu. Eleştirilerde, Mazo'nun yer seçiminin teknik bir değerlendirmeden ziyade siyasi bir karar olduğu ve kamu hizmetlerinin bu karara göre şekillendirildiği iddia edildi.",
-    "Toplantıda, AİK'in Vasiliko'daki mevcut tesisin genişletilmesine yönelik sunduğu ve Mazo'daki projeden daha yüksek üretim kapasitesine sahip olan teklifinin neden dikkate alınmadığı sorgulandı. AİK temsilcileri, 2025 Haziran ve 2026 Ocak aylarında sundukları tekliflere hiçbir yanıt alamadıklarını belirterek, devletin kurumu görmezden geldiğini savundu. Milletvekilleri, AİK gibi uzmanlığa sahip bir yarı devlet kurumunun teklifinin cevapsız bırakılmasını eleştirdi.",
-    "Su Geliştirme Dairesi Müdürü İliana Tofa Hristidu ise Mazo'daki mobil tesisin AİK'in projelerine alternatif değil, tamamlayıcı olduğunu savundu. Hristidu, AİK'in teklifinin teknik, ekonomik ve yasal veriler açısından olgunlaşmamış olduğunu öne sürdü. Ayrıca, Mazo'nun dört farklı yer seçimi arasından tüm teknik ve çevresel kriterleri karşılayan tek bölge olduğunu iddia etti.",
-    "Projenin 92 milyon Euro'luk maliyetine ilişkin açıklama yapan Hristidu, bu rakamın inşaat maliyeti değil, yedi yıllık toplam işletme gideri tahmini olduğunu belirtti. Sözleşme sürecinin müzakere yoluyla tamamlandığını ifade eden yetkililer, projenin su sıkıntısı nedeniyle 'acil durum' kapsamında değerlendirildiğini vurguladı.",
-    "Komite Başkanı Linos Papayannis, siyasi kararların çevresel verilerin önüne geçip geçemeyeceğini sorgularken, Çevre Dairesi Müdür Yardımcısı Elena Stilianopulu, yasaların acil durumlarda bazı projeler için istisna tanınmasına olanak sağladığını savundu."
-   ],
-   "n": [
-    "Mazo bölgesindeki ekosistemin korunması ve kıyı erozyonu riskleri açısından projenin çevresel etkileri büyük önem taşıyor.",
-    "Yarı devlet kurumu olan AİK'in tekliflerinin devlet tarafından cevapsız bırakılması, kamu yönetimi ve şeffaflık tartışmalarını beraberinde getiriyor.",
-    "Güney Kıbrıs'ın su ihtiyacını karşılamaya yönelik atılan adımların maliyeti ve stratejik planlaması, kamu kaynaklarının kullanımı açısından kritik bir konu."
-   ],
-   "t": "2026-12-02T16:36:32.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/mazotos-new-diamartyria-3.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-19qwgvo"
-   ]
-  },
-  {
-   "id": "gn-uszxx",
-   "kat": "Güney",
-   "b": "Polisten hırsızlık şebekesine operasyon: Peruklar, jammer ve binlerce euro ele geçirildi",
-   "s": "Güney Kıbrıs'ta hırsızlık yaptığı öne sürülen altı Gürcü tutuklanırken, 500 bin euro değerinde çalıntı eşya ele geçirildi ve polis dörder kişiyi arıyor.",
-   "p": [
-    "Güvenlik kameralarının incelenmesi, araç kiralama araştırmaları ve lüks konut rezervasyonları, polisin altı Gürcü'den oluşan bir çetenin izini sürmesini sağlayan unsurlar oldu. Altı şüpheli salı günü tutuklandı ve mahkemeye çıkarılarak haklarında sekizer gün tutukluluk emirleri verildi.",
-    "Elde edilen soruşturma verilerine göre, şüphelilerin hırsızlık amacıyla adaya geldikleri anlaşılıyor. Olayla ilgili olarak çetenin eylemlerinin organizasyonunda merkezi bir rolü olduğu iddia edilen bir kişi daha aranırken, yetkililer diğer üç kişiyi de arıyor.",
-    "Araştırmaya ivme kazandıran unsur, aynı kişinin dört farklı hırsızlık olayının kamera görüntülerinde yer almasıydı. Müfettişler, görsel materyalleri değerlendirerek failler tarafından kullanıldığı iddia edilen ve Bulgaristan'dan bir kişinin bilgileriyle kiralanmış bir aracı tespit etmeyi başardılar. Soruşturma ilk olarak Limasol'ün Pyrgos bölgesindeki bir villaya, ardından da on kişilik rezervasyon yapılan Baf'ın Peyia bölgesindeki ikinci bir lüks konuta uzandı. Yapılan incelemede, yataklardaki yatak örtülerinin dağınık olması nedeniyle yedi yatak odasının tamamının kullanıldığı tespit edildi.",
-    "Villa gözetim altında tutulurken polis memurları, içeride aralarında erkeklerin de bulunduğu birçok kişinin bulunduğunu, bu kişilerin valizler taşıyarak sürekli girip çıktıklarını fark etti. Soruşturma verilerine göre şüpheliler, lüks konutları konaklama ve eylem üssü olarak kullanıyor ve buralardan Limasol'e giderek villa ile dairelerde soygunlar gerçekleştiriyorlardı.",
-    "Villada yapılan aramalarda çetenin faaliyetiyle bağlantılı olduğu değerlendirilen çok sayıda eşya ele geçirildi. Buluntular arasında mücevherler, lüks saatler, markalı çantalar, nakit para, hırsızlık aletleri, peruklar ve bir sinyal kesici cihaz yer alıyor."
-   ],
-   "n": [
-    "Çete üyelerinin lüks villaları üs olarak kullanarak Güney Kıbrıs genelinde hırsızlık yapması halkın güvenliği açısından tehlike oluşturuyor.",
-    "Ele geçirilen 500 bin euro değerindeki çalıntı mal varlığı ve çok sayıda suç aleti, organize suçların boyutlarını gözler önüne seriyor.",
-    "Polisin yürüttüğü kapsamlı soruşturma ve aranan diğer şüphelilerin yakalanması, suç ağının tamamen çökertilmesi için önem taşıyor."
-   ],
-   "t": "2026-12-02T16:24:27.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/WhatsApp-Image-202.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-uszxx"
-   ]
-  },
-  {
-   "id": "gn-vkgvuo",
-   "kat": "Güney",
-   "b": "Rum Temsilciler Meclisi'nde öğretmen atama sistemi tartışması",
-   "s": "Rum Temsilciler Meclisi Eğitim Komitesi, yeni öğretmen atama sistemi tasarısı öncesinde sendikalarla bir araya gelerek görüş alışverişinde bulundu.",
-   "p": [
-    "Rum Temsilciler Meclisi Eğitim Komitesi üyeleri; OELMEK, OLTEK ve POED öğretmen sendikalarının temsilcileriyle bir araya gelerek öğretmen atama sistemi hakkındaki görüş ve önerilerini değerlendirdi. Toplantı sonrasında açıklamalarda bulunan Komite Başkanı ve DİKO Milletvekili Hrisanthos Savvidis, tasarı henüz meclise gelmeden sendikaların endişelerini dinleme fırsatı bulduklarını belirtti. Savvidis, hükümetin hazırladığı tasarının sınavların uygulanması yönünde doğru bir istikamette olduğunu savundu.",
-    "Savvidis, 10 yıldır görev yapan yaklaşık 4 bin öğretmenin durumuna dikkat çekerek, bu kişilerin 'ikinci sınıf öğretmen' olarak görülmemesi gerektiğini vurguladı. Partisi olarak somut önerileri olduğunu belirten Savvidis, tasarı meclise geldiğinde öğretmenlerin mağdur edilmeyeceği bir sistem için çalışacaklarını ifade etti. DİSİ Milletvekili Prodromos Alabritis ise partilerinin yıllardır atama listesinin kaldırılmasını hedeflediğini hatırlatarak, 2027 yılına dair üç temel hedefleri olduğunu dile getirdi. Alabritis; atama listesinin kaldırılması, mevcut öğretmenlerin güvence altına alınması ve sınav sistemindeki düzeltmelerin yapılması gerektiğini belirtti.",
-    "AKEL Milletvekili Hristos Hristofidis ise hükümetin söylemlerinin ötesine geçilmesi gerektiğini savunarak, tasarının ciddi sorunlar yaratacağı uyarısında bulundu. Hristofidis, belirsiz süreli sözleşmeli öğretmenlerin sistemde sıkışıp kalacağını, terfi alamayacaklarını ve değerlendirilmeyeceklerini belirterek, bu durumun ahlaki bir sorun teşkil ettiğini söyledi. Ayrıca, yeni mezun öğretmenlerin de sınav sistemindeki yüksek barajlar nedeniyle sisteme girmesinin zorlaşacağını ve 2027 Eylül ayında kaos yaşanabileceğini iddia etti.",
-    "ELAM Limasol Milletvekili Polys Anogyriatis, eğitimin istikrar ve liyakate dayalı olması gerektiğini vurguladı. Hükümetin, görevdeki öğretmenler için net bir geçiş planı sunması ve yeni öğretmenlere eşit fırsatlar tanıması gerektiğini belirten Anogyriatis, okulların belirsizlikle yönetilemeyeceğini ifade etti. Eğitim sendikaları adına konuşan OELMEK Başkanı Konstantinos Konstantinu ise toplantının olumlu bir iklimde geçtiğini ve sendikaların endişelerinin anlaşıldığını belirtti.",
-    "Konstantinu, tasarının birçok öğretmeni mağdur edebileceğini ve kamuoyuna yeterince yansımayan başka teknik sorunlar da barındırdığını dile getirdi. Sendikalar ve komite üyeleri, öğretmenlerin haklarını koruyan ve kamu okullarını geliştirecek bir sistem üzerinde uzlaşmak amacıyla temaslarını sürdürme kararı aldı."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki eğitim sisteminde yapılacak köklü değişikliklerin binlerce öğretmenin çalışma statüsünü doğrudan etkilemesi.",
-    "2027 yılı itibarıyla yürürlüğe girmesi planlanan yeni atama sisteminin, hem mevcut öğretmenlerin iş güvencesi hem de yeni mezunların sisteme girişi açısından yarattığı belirsizlikler.",
-    "Siyasi partiler ve sendikalar arasındaki görüş ayrılıklarının, eğitimde yaşanabilecek olası bir kaos riskini gündeme getirmesi."
-   ],
-   "t": "2026-12-02T16:19:22.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2024/05/sxoleia.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-vkgvuo"
    ]
   }
  ]
