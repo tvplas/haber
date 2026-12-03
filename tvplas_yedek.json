@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-03T01:08:19.773Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-03T01:21:36.525Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-fsirit",
+   "kat": "Kıbrıs",
+   "b": "Yılmazköy-Çamlıbel yolunda feci kaza: 3 ölü, 2 yaralı",
+   "s": "Yılmazköy ile Çamlıbel arasındaki anayolda iki aracın kafa kafaya çarpışması sonucu meydana gelen kazada, aralarında bir çocuğun da bulunduğu 3 kişi yaşamını yitirdi.",
+   "p": [
+    "Yılmazköy ile Çamlıbel anayolu üzerinde gece saatlerinde korkunç bir trafik kazası meydana geldi. İki aracın yüz yüze çarpışmasıyla sonuçlanan kazada, olay yerine çok sayıda ekip sevk edildi.",
+    "Polis Basın Subaylığı tarafından yapılan açıklamaya göre, kazanın şiddetiyle araçlarda bulunan 3 erkek şahıs olay yerinde hayatını kaybetti. Yaşamını yitirenler arasında bir çocuğun da bulunduğu belirtildi.",
+    "Kazada yaralanan diğer 2 kişi ise olay yerine ulaşan sağlık ekiplerinin ilk müdahalesinin ardından hastaneye kaldırıldı. Yaralıların sağlık durumlarına ilişkin henüz detaylı bir bilgi verilmedi.",
+    "Bölgede güvenlik önlemleri alınırken, kazanın nasıl meydana geldiğine dair soruşturma başlatıldı. Ekiplerin olay yerindeki incelemeleri devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki trafik güvenliği ve sürücülerin dikkatli olması gereken noktalar hakkında uyarı niteliği taşıyor.",
+    "Yaşanan can kaybı, trafik kazalarının önlenmesi konusundaki tedbirlerin önemini bir kez daha gözler önüne seriyor."
+   ],
+   "t": "2026-12-03T01:05:05.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796228543751Kaza.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "fsirit"
+   ]
+  },
   {
    "id": "gh-cc069s",
    "kat": "Kıbrıs",
@@ -5280,32 +5302,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-kr87sy"
-   ]
-  },
-  {
-   "id": "gn-c1aca2",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta hava durumu: Argos sistemi ile yağış ve fırtına bekleniyor",
-   "s": "Güney Kıbrıs genelinde etkili olan Argos hava sistemi, beraberinde yerel yağışları, fırtınaları ve yüksek kesimlerde kar ihtimalini getiriyor.",
-   "p": [
-    "Güney Kıbrıs'ta hava durumu, kuzeydoğu yönüne doğru kademeli olarak ilerlemesi beklenen Argos hava sisteminin etkisi altında kalmaya devam ediyor. Günün ilk saatlerinde hava parçalı bulutlu seyrederken, özellikle yüksek dağlık bölgelerde ve batı kesimlerinde münferit sağanak yağışlar ile fırtınalar görülmesi bekleniyor.",
-    "Öğleden sonra saatlerinden itibaren gökyüzü genel olarak çok bulutlu bir görünüme bürünecek. Yerel yağışların yanı sıra münferit fırtınaların etkili olacağı tahmin edilirken, bu yağışlar sırasında dolu yağışı ihtimali de göz ardı edilmiyor.",
-    "Trodos Dağları'nın en yüksek zirvelerinde ise sulu kar veya kar yağışı görülmesi olasılıklar dahilinde bulunuyor. Günün en yüksek sıcaklıkları iç kesimlerde 18 derece, kıyı şeridinde yaklaşık 20 derece ve yüksek dağlık bölgelerde 7 derece civarında seyredecek.",
-    "Rüzgarların kuzeydoğu ve güneydoğu yönlerinden hafif ila orta kuvvette, 3 ila 4 Beaufort şiddetinde esmesi bekleniyor. Kuzey kıyılarında rüzgarın geçici olarak 5 Beaufort şiddetine kadar çıkabileceği belirtilirken, deniz genel olarak hafif dalgalı ile dalgalı bir yapıda olacak.",
-    "Akşam saatlerinde hava parçalı bulutlu olacak; özellikle batı, kuzey ve yüksek dağlık kesimlerde münferit yağmur veya fırtınalar görülecek. Sıcaklıklar iç kesimlerde 9 dereceye, kıyılarda 11 dereceye, yüksek dağlık bölgelerde ise 2 dereceye kadar düşecek ve bu bölgelerde yerel don olayları yaşanacak.",
-    "Gece saatlerinde rüzgarların kuzeybatı yönünden 4 Beaufort şiddetine kadar esmesi öngörülüyor. Deniz durumu batı ve güney kesimlerde daha dalgalı olmak üzere hafif dalgalı ile dalgalı bir seyir izleyecek.",
-    "Perşembe, Cuma ve Cumartesi günleri için yapılan tahminlere göre hava genel olarak çok bulutlu olacak ve aralıklarla yerel yağışlar ile münferit fırtınalar etkisini sürdürecek. Trodos'un yüksek zirvelerinde ise sulu kar veya kar yağışı ihtimali devam ediyor."
-   ],
-   "n": [
-    "Argos hava sistemi nedeniyle yaşanabilecek olumsuz hava koşullarına karşı ulaşımda dikkatli olunması gerekiyor.",
-    "Yüksek kesimlerde beklenen don ve kar yağışı, bölgedeki sürücüler ve yerel halk için uyarı niteliği taşıyor.",
-    "Dolu ve fırtına riski, açık alandaki faaliyetler ve tarımsal üretim için tedbir alınmasını zorunlu kılıyor."
-   ],
-   "t": "2026-12-02T06:30:07.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/rain-copy.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-c1aca2"
    ]
   }
  ]
