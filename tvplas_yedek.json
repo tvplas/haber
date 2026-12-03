@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-03T13:53:28.276Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-03T14:30:08.771Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1ej9z3z",
+   "kat": "Güney",
+   "b": "Lefkoşa Belediye Bahçesi Yeniden Tasarlanıyor: Kazanan Proje Belli Oldu",
+   "s": "Lefkoşa'nın güneyindeki Belediye Bahçesi'nin tarihi dokusunu koruyan ve modern ihtiyaçlara cevap veren yeni tasarım projesi belirlendi.",
+   "p": [
+    "Lefkoşa Belediyesi tarafından düzenlenen kısa süreli mimari yarışmada, KORA Architecture & Design ofisinden Andrea Konstantinou ve Eirini Kleidara'nın 23614 kodlu teklifi birinci ödülü kazandı. Toplam 12 teklifin sunulduğu yarışma süreci, Kıbrıs Bilimsel ve Teknik Odası'nın yönetmeliklerine uygun olarak organize edildi ve projeler Kritik Kurul tarafından belirlenen kriterler çerçevesinde değerlendirildi.",
+    "20. yüzyılın başlarından itibaren tarihçesi olan ve mimari kimliği Neoptolemos Mihailidis ile ilişkilendirilen Belediye Bahçesi, restorasyon ve modern mimari müdahalelerin dengelendiği bir yaklaşımla yeniden şekillendirilecek. İlk düzenlemesi 1901 yılına dayanan bahçede, 1969-1972 yılları arasında önemli bir yeniden inşa süreci gerçekleştirilmiş ve sonraki dönemlerde yapılan müdahalelerle mevcut yapıya ulaşılmıştı.",
+    "Kazanan proje, bahçenin tarihsel katmanlarını koruyarak doğal manzara ile mimari miras arasındaki ilişkiyi ön plana çıkarmayı hedefliyor. Yeni tasarlanacak yapılar, mevcut binaları gölgelemeyecek şekilde çevreyle uyumlu, sade geometrik formlar, modern malzemeler ve orijinal tasarımın kompozisyon ilkeleriyle uyumlu mimari dokunuşlarla oluşturulacak.",
+    "Projenin en kritik unsurlarından biri olan tarihi Fidanlık'ın restorasyonu, Neoptolemos Mihailidis'in mimari dilini yansıtan temel ilkeler üzerinden gerçekleştirilecek. Restorasyon sürecinde orijinal yapının vurgulanması, yeni müdahalelerin geri döndürülebilir olması ve mevcut unsurlar ile modern eklemelerin net bir şekilde ayırt edilmesi esas alınacak.",
+    "Fidanlık içerisinde sonradan eklenen bölümler kaldırılacak ve mutfak ile hijyen alanlarını içeren, metal ağlar arasında konumlandırılmış düşük yükseklikte ayrık bir altyapı oluşturulacak. Ayrıca, taş yüzeylerin görünür kalması ve ziyaretçi deneyiminin bir parçası olması için taşınabilir tabanlar ve serbest panellerle esnek bir sergileme yöntemi uygulanacak.",
+    "Erişilebilirliği artırmak amacıyla, engelli bireyler için kullanılan mevcut asansör platformu, ahşap zeminli metal bir rampayla değiştirilerek peyzaja entegre edilecek. Bahçıvan ofisleri, depolar ve tuvaletlerin yer alacağı yeni bina ise Mihailidis'in mimari mantığına dayalı olarak, corten steel kaplama, düşük taban seviyesi ve hafiflik hissi veren eğimli metal çatıyla modern bir dille yorumlanacak.",
+    "Kapsayıcı bir oyun alanı olarak tasarlanan çocuk parkı; ahşap, kum ve dokunma duvarları gibi dokunsal; toprak tonları gibi görsel; düşük setler, denge yüzeyleri, salıncak platformlar ve tırmanma duvarları gibi motor becerilere yönelik uyaranlar içerecek. Eski Bahçıvan binasındaki kafeterya ise corten steel çerçeveli yeni bir açıklıkla genişletilecek ve destek alanları için alt kanatlar kullanılarak binanın karakteri korunacak."
+   ],
+   "n": [
+    "Lefkoşa'nın tarihi bir kamusal alanının modern şehircilik anlayışıyla yenilenmesi.",
+    "Tarihi mimari mirasın korunarak engelsiz ve kapsayıcı bir sosyal alan yaratılması.",
+    "Neoptolemos Mihailidis'in mimari kimliğinin modern bir yorumla gelecek nesillere aktarılması."
+   ],
+   "t": "2026-12-03T14:04:17.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/dimotikos-kipos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ej9z3z"
+   ]
+  },
   {
    "id": "gn-1ez481n",
    "kat": "Güney",
@@ -5262,31 +5288,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-c3vusq"
-   ]
-  },
-  {
-   "id": "gn-l517n8",
-   "kat": "Güney",
-   "b": "\"Andros Garcia\" davasında karar: Mahkeme serbest bıraktı, Polis yeniden tutukladı",
-   "s": "İsrail'in cinayet suçlamasıyla iadesini istediği Daniel Yehonatan Zarug hakkında Lefkoşa Bölge Mahkemesi ret kararı verdi. Serbest bırakılan Zarug, polis tarafından yeniden gözaltına alındı.",
-   "p": [
-    "İsrail makamları tarafından ülkesinde işlediği cinayet ve diğer ciddi suçlardan dolayı yargılanmak üzere aranan bir kişinin davasında beklenmedik bir gelişme yaşandı. Lefkoşa Bölge Mahkemesi, İsrail'e iade talebini reddederek şahsın geçici olarak serbest bırakılmasına hükmetti. Ancak bu kararın hemen ardından şahıs, devlet açısından tehlikeli olduğu gerekçesiyle yeniden tutuklandı.",
-    "Bahse konu şahıs, \"Andros Garcia\" takma adını kullanan 36 yaşındaki Daniel Yehonatan Zarug'dur. Zarug, İsrail'de organize suç ağlarıyla bağlantılı olduğu iddia edilen, cinayet, şantaj ve uyuşturucu kaçakçılığı suçlamalarıyla karşı karşıya olan bir İsrail vatandaşıdır. İsrail medyasında yer alan haberlere göre Zarug, Mart 2024'te düzenlendiği öne sürülen ölüm tuzaklı bir pusu sonrasında tutuklanmaktan kaçmak için ülkesini terk etmiştir.",
-    "Zarug'un, adanın kuzeyine girmek ve serbestçe dolaşmak amacıyla \"Andros Garcia\" adına düzenlenmiş sahte bir İspanyol pasaportu kullandığı tahmin edilmektedir. Girne'ye yerleşen ve burada lüks içinde yaşayan şahıs, Interpol'ün çıkardığı kırmızı bülten yönündeki bilgi üzerine sözde makamlar tarafından tespit edilmiş ve 30 Temmuz 2025 tarihinde sahte İspanyol pasaportuyla yakalanmıştır.",
-    "Söz konusu şahsın tespit edilip tutuklanmasının ardından adanın kuzeyinden ve İsrail'den gelen haberlerde, onun adanın kuzey kesimlerinde \"kral gibi\" yaşadığı belirtilmiştir. İsrail makamları, şahsın teslim edilmesini sağlamak amacıyla Türkiye, Kıbrıs ve ABD ile temaslar başlatmıştır.",
-    "Suç Konusundaki İki Toplumlu Komite'nin temaslarının ardından İsrail vatandaşının Rum Yönetimi makamlarına teslim edildiği ve iade sürecinin başlatıldığı bildirildi. Ancak Lefkoşa'daki Mahkeme bugün, önündeki tüm belgeleri, avukatı Dimitris Tsolakidis'in görüşlerini inceledikten ve şahsın gözaltında tutulduğu süreyi tarttıktan sonra iadenin haklı gerekçeye dayanmadığına karar vererek ilgili talebi reddetti.",
-    "Bu gelişmenin ardından Rum Yönetimi makamları, İsrail vatandaşını tehlikeli olduğu gerekçesiyle yeni bir tutuklama emri çıkararak tutukladı. Hukuk Dairesi'nin mahkemenin bu ret kararına karşı istinaf başvurusunda bulunup bulunmayacağı ya da başka bir taktik izlenip izlenmeyeceği şimdi karar bekleniyor."
-   ],
-   "n": [
-    "Uluslararası suçluların iadesi ve yargı süreçlerinin karmaşık yapısını gözler önüne sermektedir.",
-    "Güvenlik güçlerinin zanlıları tehlike arz ettikleri gerekçesiyle farklı hukuki yollarla yeniden yakalama süreçlerini göstermektedir.",
-    "Bölgeler arası suçla mücadele ve iki toplum arasındaki temas mekanizmalarının işleyişine dair ipuçları barındırmaktadır."
-   ],
-   "t": "2026-12-02T14:39:28.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/08/katazitoumenos-katehomena.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-l517n8"
    ]
   }
  ]
