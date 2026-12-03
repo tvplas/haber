@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-03T03:05:32.325Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-03T03:21:48.313Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-ae29d0",
@@ -20,6 +20,31 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-ae29d0"
+   ]
+  },
+  {
+   "id": "gh-1kjw3oe",
+   "kat": "Kıbrıs",
+   "b": "KTTB'den sel sonrası halk sağlığı uyarısı: Bilimsel ve planlı müdahale şart",
+   "s": "Kıbrıs Türk Tabipleri Birliği Başkanı Prof. Dr. Ceyhun Dalkan, sel felaketinin ardından halk sağlığını korumak için temizlik ve altyapı çalışmalarının ötesinde bilimsel bir müdahale süreci gerektiğini vurguladı.",
+   "p": [
+    "Kıbrıs Türk Tabipleri Birliği (KTTB) Başkanı Prof. Dr. Ceyhun Dalkan, sel felaketinden etkilenen vatandaşlara geçmiş olsun dileklerini ileterek, sahada özveriyle çalışan ekiplere ve gönüllülere teşekkür etti. Dalkan, yaptığı yazılı açıklamada, sel sonrası sürecin sadece temizlik ve altyapı onarımı olarak görülmemesi gerektiğini, bunun halk sağlığını merkeze alan bilimsel, planlı ve sürekli bir müdahale süreci olarak ele alınması gerektiğini belirtti.",
+    "Sel felaketlerinin sadece can ve mal kaybına değil, aynı zamanda ciddi çevresel risklere de yol açtığına dikkat çeken Dalkan, içme ve kullanma suyu kaynaklarının kirlendiğini, kanalizasyon sistemlerinin zarar gördüğünü ve atıkların çevreye yayıldığını ifade etti. Bu durumun kemirici ve sivrisineklerin üreme alanlarını artırdığını belirten Dalkan, bulaşıcı hastalık riskinin de yükseldiğini vurguladı.",
+    "Vatandaşlara yönelik uyarılarda bulunan Dalkan, yetkili makamlarca güvenli olduğu doğrulanana kadar şebeke suyu yerine kapalı ambalajlı su tüketilmesini önerdi. Su depoları ve kuyuların temizlenip dezenfekte edilmeden ve analizleri yapılmadan kullanılmaması gerektiğini belirten Dalkan, sel suyuyla temas etmiş veya soğuk zinciri bozulmuş gıdaların tüketilmemesi, kişisel hijyen kurallarına uyulması ve koruyucu ekipman kullanımı konusunda dikkatli olunması çağrısında bulundu.",
+    "Dalkan, ishal, kusma, karın ağrısı, yüksek ateş, titreme, şiddetli baş ve kas ağrıları, gözlerde kızarıklık, sarılık, idrar azalması, cilt döküntüsü, yara enfeksiyonu, nefes darlığı ve halsizlik gibi belirtiler görüldüğünde vakit kaybetmeden sağlık kuruluşlarına başvurulması gerektiğini hatırlattı. Ayrıca çocukların ve risk gruplarının korunması, çevre temizliği, haşere mücadelesi ile rutin aşılamaların ve yara bakımının ihmal edilmemesi gerektiğini ifade etti.",
+    "Kamu kurumları ve yerel yönetimlere seslenen Dalkan, su şebekeleri, depolar ve kuyuların mikrobiyolojik ve kimyasal analizlerinin yapılmasını, hasarlı altyapı onarılmadan sistemlerin açılmamasını istedi. Düzenli epidemiyolojik izlem ve aktif sürveyansın başlatılması gerektiğini belirten Dalkan, atık yönetimi ile sivrisinek ve kemirici kontrolünün merkezi ve yerel yönetim koordinasyonunda yürütülmesinin önemine değindi.",
+    "Bulaşıcı hastalık riskinin afetin ilk günleriyle sınırlı olmadığını, izleyen gün ve haftalarda da devam edebileceğini belirten Dalkan, \"Risk, izleyen günlerde ve haftalarda da devam edebilir. Bu nedenle yalnızca afetin ilk günlerinde değil, takip eden haftalarda da sürekli izlem ve koruyucu sağlık hizmetleri sürdürülmelidir\" ifadelerini kullandı. Dalkan, hastanelerin de olası hasta artışına karşı hazırlıklı olması gerektiğini sözlerine ekledi."
+   ],
+   "n": [
+    "Sel sonrası ortaya çıkabilecek bulaşıcı hastalık risklerine karşı alınması gereken önlemleri ve dikkat edilmesi gereken belirtileri içerir.",
+    "İçme suyu güvenliği ve gıda hijyeni konusunda halkın alması gereken kritik tedbirleri hatırlatır.",
+    "Kamu kurumlarının ve yerel yönetimlerin sel sonrası süreçte yürütmesi gereken koordinasyon ve denetim sorumluluklarını vurgular."
+   ],
+   "t": "2026-12-03T02:35:04.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796219385648TAB-PLER-B-RL-.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1kjw3oe"
    ]
   },
   {
@@ -5268,32 +5293,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-fspl05"
-   ]
-  },
-  {
-   "id": "gn-1de9opx",
-   "kat": "Güney",
-   "b": "Sotiris Koupparis'ten Drouseia'da Okul Girişimi",
-   "s": "Drouseia Belediye Başkan Yardımcısı Sotiris Koupparis, kırsal bölgelerdeki küçük okulların bir avantaja dönüştürülmesi gerektiğini belirterek Drouseia Bölge İlkokulu'nun yeniden açılması için harekete geçti.",
-   "p": [
-    "Drouseia Belediye Başkan Yardımcısı Sotiris Koupparis, Polis Chrysochous Belediyesi'nde yaptığı konuşmada, kırsal bölgelerdeki küçük okullara bakış açısının değişmesi gerektiğini vurguladı. Koupparis, bugün dezavantaj olarak görülen durumun en büyük avantaja dönüştürülmesi gerektiğini belirterek, Drouseia Bölge İlkokulu'nun yeniden faaliyete geçirilmesi ve güçlendirilmesi konusunu gündeme taşıdı. Konunun sadece okulun varlığıyla sınırlı kalmaması gerektiğini, modern bir eğitim anlayışı ve vizyonla ele alınması gerektiğini ifade etti.",
-    "Bu amaçla Koupparis, Drouseia sakinleri ve velilerin yanı sıra Inia, Kritou Terra, Kathikas, Arodes ve Theletra gibi komşu toplulukların da katılacağı bir toplantı organize etti. Bilgilendirme ve koordinasyon amacıyla düzenlenecek olan bu buluşma, 4 Aralık Cuma günü saat 18.00'de Drouseia'daki Akamas Kırsal Yaşam ve Gelenekleri Bölge Müzesi'nde gerçekleştirilecek.",
-    "Koupparis, az sayıda öğrencinin bulunduğu bir okulun nitelikli eğitim için gerçek bir model oluşturabileceğini savunuyor. \"Küçük bir okulda, sınırlı sayıda öğrenci olduğu için eğitimci her çocuğu, onun yeteneklerini, zorluklarını ve özel ihtiyaçlarını daha iyi tanıma imkanına sahiptir. Her öğrenciye daha fazla zaman ayırabilir, zayıf yönlerini erkenden tespit ederek kendi hızında ilerlemesine yardımcı olabilir\" şeklinde konuştu.",
-    "Söz konusu eğitim modelinin pratikte küçük gruplar, kişisel rehberlik, diyalog ve etkin katılım ile kaliteli bir özel ders felsefesine yaklaşabileceğini belirten Koupparis, doğal çevrenin eğitimin bir parçası haline geleceğini söyledi. Çocukların doğayı tanıyabileceği, yürüyüşler yapabileceği ve çevresel faaliyetlere katılabileceği bu sistemde doğanın; biyoloji, çevre eğitimi, coğrafya ve tarih için en iyi canlı laboratuvar olacağını ekledi.",
-    "Deneyimsel öğrenmenin önemine değinen Koupparis, öğrencilerin çiftlikleri, hayvancılık birimlerini, bağları, ev tipi işletmeleri ve yerel işletmeleri ziyaret etmelerini hayal ettiğini dile getirdi. Sütün nasıl üretildiğini, hellimin nasıl hazırlandığını, toprağın nasıl işlendiğini ve bir kişinin kendi işletmesini nasıl kurduğunu görmenin, kırsal kesimdeki insanların mesleklerini, geleneklerini ve emeğini yakından tanımak anlamına geldiğini vurguladı.",
-    "Küçük okul ortamının güvenlik ve insani ilişkileri güçlendirdiğini belirten Koupparis, öğretmen ve öğrenciler arasındaki yakın bağın denetimi ve kişisel bakımı artıracağını ifade etti. Ayrıca doğa yürüyüşü, bisiklet, spor, okul bahçesi oluşturma ve geleneksel mesleklerin tanıtımı gibi faaliyetlerin çocuklara yaratıcılık ve uyarıcılarla dolu bir günlük yaşam sunacağını belirtti.",
-    "Okulun varlığının sadece öğrenciler ve veliler için değil, tüm topluluk için kritik olduğunu söyleyen Koupparis, canlı bir okulun yeni ailelerin köylere gelmesi ve yerel piyasanın canlanması anlamına geldiğini belirtti. Akamas bölgesinin gelişimi ve gençlerin köylere dönüşü için çocukların büyüme koşullarının sağlanması gerektiğini ekleyen Koupparis, modern eğitimle doğayı, geleneği, teknolojiyi ve sporu birleştiren örnek bir okul kurmayı hedeflediklerini söyledi."
-   ],
-   "n": [
-    "Kırsal bölgelerdeki küçük okulların modern bir vizyonla eğitim modeline dönüştürülmesi hedefleniyor.",
-    "Eğitimin doğa ve yerel üretimle birleştirilerek deneyimsel hale getirilmesi planlanıyor.",
-    "Okulun yeniden açılmasıyla Akamas bölgesinde sosyal canlanma ve genç nüfusun köylere dönüşü amaçlanıyor."
-   ],
-   "t": "2026-12-02T06:44:08.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/10/sxoleio-dimotiko_ID_970752.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1de9opx"
    ]
   }
  ]
