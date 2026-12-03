@@ -1,7 +1,105 @@
 {
- "guncel": "2026-12-03T08:01:15.886Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-03T08:27:12.736Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-htke2h",
+   "kat": "Güney",
+   "b": "Kıbrıslı bilim insanı Haralambos Antoniadis'ten kalp krizini önleyecek yapay zeka teknolojisi",
+   "s": "Kıbrıslı Prof. Dr. Haralambos Antoniadis liderliğindeki Oxford Üniversitesi ekibi, kalp krizi riskini on yıl önceden öngörebilen yapay zeka tabanlı CaRi-Heart teknolojisini geliştirdi.",
+   "p": [
+    "İngiltere Ulusal Sağlık Sistemi (NHS), kalp krizi riskini on yıllık bir perspektifte değerlendirebilen yenilikçi bir yapay zeka aracını kullanmaya hazırlanıyor. 'CaRi-Heart' adı verilen bu teknoloji, Oxford Üniversitesi'nde görevli Kıbrıslı Kardiyovasküler Tıp Profesörü Haralambos Antoniadis ve ekibi tarafından geliştirildi. İngiltere Ulusal Sağlık ve Klinik Mükemmeliyet Enstitüsü (NICE), göğüs ağrısı şikayetiyle koroner BT anjiyografi yaptıran hastalar için bu aracın kullanılmasını tavsiye ediyor.",
+    "Kıbrıs'ta doğan ve Atina Tıp Fakültesi'nden mezun olan Haralambos Antoniadis, Onassis Vakfı bursuyla erken miyokard enfarktüsü genetiği üzerine doktora yaptı. 21 yıldır Oxford'da yaşayan ve burada Kardiyovasküler Tıp Profesörü olarak çalışan Antoniadis, araştırmaların topluma dönmesinin en iyi yolunun dijital tıbbi cihazlar olduğunu belirtiyor. Profesör, 15 yıllık bir çalışma sürecinin ardından koroner arterlerdeki 'gizli' inflamasyon belirtilerini tespit edebilen bir biyobelirteç keşfettiklerini ifade ediyor.",
+    "Geleneksel görüntüleme yöntemlerinde hastaların yaklaşık yüzde 80'inde önemli bir tıkanıklık saptanmıyor ancak bu hastaların bir kısmı ileride ciddi kalp sorunları yaşıyor. CaRi-Heart teknolojisi, koroner arterleri çevreleyen yağ dokusundaki inflamasyon kaynaklı değişimleri analiz ederek bu boşluğu dolduruyor. Sistem, hastanın halihazırda çekilmiş olan BT taramalarını kullandığı için yeni bir görüntüleme işlemine ihtiyaç duymuyor.",
+    "Oxford Üniversitesi verilerine göre, 5.000 hastanın taraması bu teknolojiyle analiz edildiğinde 129 kalp kaynaklı ölüm, 96 kalp krizi, 22 felç ve 68 kalp yetmezliği vakasının önlenebileceği öngörülüyor. İngiltere'de yıllık 300.000 civarında yapılan bu taramalar baz alındığında, teknolojinin uygulanmasıyla binlerce hayatın kurtulması hedefleniyor. NHS tarafından 1.600 hasta üzerinde yapılan bir çalışmada, hastaların yarısına koruyucu amaçla statin tedavisi başlandığı veya doz artırımı yapıldığı kaydedildi.",
+    "Prof. Dr. Haralambos Antoniadis, Guardian'a yaptığı açıklamada kalp krizlerinin genellikle uyarı vermeden gerçekleştiğini belirterek, 'CaRi-Heart, bugüne kadar görünmez olan gizli uyarı işaretlerini tespit etmemize yardımcı olabilir' dedi. İngiliz Kalp Vakfı (BHF) Baş Bilimsel ve Tıbbi Direktörü Profesör Bryan Williams ise bu gelişmeyi 'son derece heyecan verici' olarak nitelendirdi. Araştırma, İngiltere Ulusal Sağlık ve Bakım Araştırmaları Enstitüsü (NIHR) tarafından desteklenmiş olup, teknoloji Oxford Üniversitesi'nin yan kuruluşu olan Caristo Diagnostics tarafından geliştirilmiştir."
+   ],
+   "n": [
+    "Kalp krizi riskini önceden tespit ederek binlerce hayat kurtarma potansiyeli taşıyor.",
+    "Mevcut BT taramalarını kullanarak ek bir tıbbi işleme gerek kalmadan kişiselleştirilmiş tedavi imkanı sağlıyor.",
+    "Kıbrıslı bir bilim insanının dünya çapında sağlık sistemlerinde devrim yaratan başarısını temsil ediyor."
+   ],
+   "t": "2026-12-03T08:16:41.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-23.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-htke2h"
+   ]
+  },
+  {
+   "id": "gn-1h89s2h",
+   "kat": "Güney",
+   "b": "Eurobank raporu: Suudi Arabistan Kıbrıslı şirketler için fırsatlar sunuyor",
+   "s": "Eurobank tarafından yayımlanan yeni bir çalışma, Suudi Arabistan'ın 'Vizyon 2030' programı kapsamındaki ekonomik dönüşümünün Kıbrıs ve Yunanistan için sunduğu iş birliği olanaklarını mercek altına alıyor.",
+   "p": [
+    "Eurobank tarafından yayımlanan 'Suudi Arabistan için Odak Notu' başlıklı çalışma, Körfez'in en büyük ekonomisi olan Suudi Arabistan'ın 'Vizyon 2030' programı çerçevesinde kaydettiği ilerlemeyi ve karşılaştığı zorlukları analiz ediyor. Rapora göre, Suudi Arabistan'da petrol dışı faaliyetlerin GSYİH içindeki payı 2016 yılında yüzde 45 iken, 2025 yılında yüzde 55 seviyesine yükseldi. Özel sektörün GSYİH'ye katkısı ise yüzde 51'e ulaştı. Ancak bu gelişmelere rağmen petrol, mal ihracatının yüzde 69'unu ve devlet gelirlerinin yüzde 55'ini oluşturmaya devam ediyor.",
+    "Eurobank, Suudi Arabistan'ın üretim kapasitesinin imalat, enerji dışı madencilik, yenilenebilir enerji, dijital altyapı ve turizm alanındaki yatırımlarla kademeli olarak genişlediğine dikkat çekiyor. 2025 yılında ülkede 122,6 milyon turistik hareket kaydedilirken, Turizm Bakanlığı verilerine göre turizmin GSYİH'ye doğrudan katkısı yüzde 5,2 olarak tahmin ediliyor. Yapay zeka ve dijital hizmetler alanındaki altyapı çalışmaları ise yeni iş fırsatları ve teknolojik yükseliş için zemin hazırlıyor.",
+    "Suudi Arabistan'ın uluslararası ekonomik varlığını artırması, Yunanistan ve Kıbrıs için de önemli bir ilgi alanı oluşturuyor. 2025 yılı verilerine göre, Suudi Arabistan ile Yunanistan arasındaki mal ticareti 1,50 milyar euro, Kıbrıs ile olan ticaret ise 1,04 milyar euro seviyesinde gerçekleşti. Yunanistan'ın Suudi Arabistan'a yönelik hizmet ihracatı ise 314 milyon euro olarak kaydedildi; bunun 266 milyon eurosunu taşımacılık hizmetleri oluşturdu.",
+    "Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru (IMEC) projesinin hayata geçirilmesi, Pire limanının transit rolünü güçlendirebilir ve bölgedeki lojistik hizmetlerin kapsamını genişletebilir. Eurobank Grup Baş Ekonomisti Dr. Tasos Anastasatos, Körfez ekonomilerinin sadece enerji ve yatırım kaynağı olarak değil, aynı zamanda teknolojik gelişim ve uluslararası bağlantısallık açısından da yeni bir merkez haline geldiğini vurguluyor. Anastasatos, jeopolitik zorluklara rağmen ekonomik çeşitlendirme çabalarının dikkatli bir risk değerlendirmesiyle büyük fırsatlar sunduğunu belirtiyor.",
+    "Dr. Anastasatos, IMEC koridorunun Güneydoğu Asya ile Avrupa arasında ürün, enerji ve veri transferi için alternatif bir güzergah oluşturacağını ifade ediyor. Yunanistan ve Kıbrıs'ın stratejik konumlarını kullanarak Avrupa'ya giriş noktaları olmayı hedeflediğini belirten Anastasatos, her iki ülkenin enerji ve turizm merkezi olma kapasitelerinin, iş dünyasındaki uzmanlıklarının ve Avrupa pazarına erişimlerinin güçlü avantajlar sağladığını ekliyor. Ayrıca, iki ülkenin İsrail ile geliştirdiği stratejik ilişkilerin de yatırım, turizm ve teknoloji alanlarında ekonomik bir boyut kazandığına dikkat çekiyor."
+   ],
+   "n": [
+    "Suudi Arabistan'ın ekonomik dönüşümü, Kıbrıslı şirketler için yeni yatırım ve ihracat pazarları potansiyeli taşıyor.",
+    "IMEC koridoru projesi, Kıbrıs'ın bölgesel bir transit ve enerji merkezi olma stratejisiyle doğrudan örtüşüyor.",
+    "Bölgesel iş birlikleri ve İsrail ile olan stratejik ilişkiler, Kıbrıs'ın ekonomik kalkınması için yeni fırsatlar yaratıyor."
+   ],
+   "t": "2026-12-03T08:10:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/569681/saoydiki_aravia_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1h89s2h"
+   ]
+  },
+  {
+   "id": "gn-9euz3l",
+   "kat": "Güney",
+   "b": "PHC grubunun başarısının arkasında start-up kültürü yatıyor",
+   "s": "PHC Yönetim Kurulu Başkanı Lisandros İoannu, şirketin büyümesini sağlayan temel unsurların kurum içi kariyer gelişimi, esneklik ve start-up ruhu olduğunu belirtti.",
+   "p": [
+    "PHC Yönetim Kurulu Başkanı Lisandros İoannu, Bank of Cyprus tarafından düzenlenen İş Liderleri Zirvesi'nde yaptığı konuşmada, şirketin başarısını özel kurumsal kültürüne bağladı. İoannu, bu kültürün kendilerine rekabet avantajı sağladığını belirterek, temel özelliğin bir start-up gibi hareket etmek olduğunu ifade etti. Bu yaklaşım; sonuç odaklılık, aciliyet hissi, esneklik, samimi bir çalışma ortamı ve şirket içinden yükselmeyi teşvik etmeyi kapsıyor.",
+    "Şirket kültürünün en somut örneği olarak mevcut CEO Andreas Efstathiou'nun durumu gösterildi. Efstathiou, şirketin en üst kademesine ulaşmadan önce hiyerarşinin tüm basamaklarından geçerek deneyim kazandı. PHC; Pizza Hut, KFC, Taco Bell, Wagamama ve Caffe Nero gibi uluslararası markaların bayiliklerini elinde bulunduruyor. Grup, son 10 yılda 50 yeni restoran açarak satışlarını 70 milyon euro civarında artırdı ve ikiye katladı.",
+    "İoannu, son 10 yılda Yunanistan'da operasyonlara başladıklarını ve yedi yeni Paul şubesi açtıklarını, bunlardan birinin birkaç ay önce Mağusa Kapısı'nda hizmete girdiğini kaydetti. Grubun hızlı büyüme oranlarına ulaşmasında liderlik devir planı ve çok seviyeli kurumsal yeniden yapılanmanın etkili olduğunu vurguladı. 35 yıllık bir geçmişe sahip olmalarına rağmen büyüme beklentilerinin tarihsel olarak en yüksek seviyede olduğunu belirtti.",
+    "Geleceğe dair hedeflerini paylaşan İoannu, benzersiz marka portföyleri, yeni teknolojiler, yapay zeka ve robotik uygulamalarla Avrupa'nın sektördeki en büyükleri arasına girmeyi hedeflediklerini söyledi. Bu teknolojilerin, iş gücü sıkıntısı çeken sektörde yeni seçenekler sunduğunu ifade etti. İoannu ayrıca, Güney Kıbrıs ekonomisinin daha yüksek büyüme oranları kaydedebileceğine ve çok yüksek bir GSYİH seviyesine ulaşabileceğine dair iyimser olduğunu belirtti.",
+    "Güney Kıbrıs'ın enerji, su kıtlığı, iş gücü eksikliği ve altyapı gibi sorunlarının ekonominin boyutu ve rekabetçiliğiyle ilgili olduğunu savunan İoannu, küçük nüfusun büyüme önünde büyük bir engel olduğunu vurguladı. Ancak, nüfus yoğunluğunun diğer Akdeniz adalarına göre en düşük seviyede olduğunu belirterek, doğru planlamayla uzun vadede nüfus artışı sağlanabileceğini dile getirdi. Profesyoneller, yatırımcılar, öğrenciler ve emekliler için daha fazla alana ihtiyaç olduğunu belirten İoannu, turizmde de rakiplerin gerisinde kalındığını, Mayorka ve Malta örnekleriyle açıkladı.",
+    "İoannu, Güney Kıbrıs'ın üretkenlik ve rekabetçilik sıralamalarındaki yerinin kapasitesiyle örtüşmediğini ve bu zayıflıkların ekonomik gelişimi engellediğini belirtti. Karar alma süreçlerinde köklü bir zihniyet değişikliğine ihtiyaç olduğunu söyleyen İoannu, \"Uzlaşmalardan ve orta yol çözümlerinden vazgeçip, toplumsal yarar için en iyi çözüme odaklanmalıyız\" dedi. Gençlere refahın ancak çok çalışarak geleceği gerçeğinin anlatılması gerektiğini vurgulayan İoannu, PHC grubunda eski moda görünse de çok çalışma ve bağlılık kültürünü teşvik etmeye devam ettiklerini sözlerine ekledi."
+   ],
+   "n": [
+    "PHC grubunun uyguladığı kurumsal yönetim stratejilerinin, iş gücü sıkıntısı yaşayan sektörler için bir model oluşturması.",
+    "Güney Kıbrıs ekonomisinin büyüme potansiyeli, nüfus politikaları ve turizmdeki rekabet eksikliği üzerine iş dünyasının bakış açısını yansıtması.",
+    "Şirket içi kariyer planlamasının ve teknolojik dönüşümün, uzun vadeli sürdürülebilir büyüme üzerindeki etkisinin vurgulanması."
+   ],
+   "t": "2026-12-03T08:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Lysadros-Ioannou.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-9euz3l"
+   ]
+  },
+  {
+   "id": "gn-bjzir",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta otel yatırımlarında bankaların yeni kriterleri",
+   "s": "Güney Kıbrıs'taki bankalar, otel projelerine kredi verirken artık sadece gayrimenkul değerine değil, işletmenin nakit akışı ve yönetim başarısına odaklanıyor.",
+   "p": [
+    "Güney Kıbrıs'ta yeni otel projeleri, yenileme ve genişletme çalışmaları için finansman arayan otelcilerin, sürdürülebilir nakit akışı yaratma kapasitelerini kanıtlamaları gerekiyor. Bankalar, yatırım kararlarında artık sadece mülk değerini değil; işletme performansı, yönetim kalitesi ve finansal dayanıklılığı ön planda tutuyor. Eurobank ve Yunanistan Ulusal Bankası (Kıbrıs) üst düzey yöneticileri, jeopolitik belirsizlikler, artan enerji maliyetleri ve çevresel gerekliliklerin etkisiyle değişen finansman kriterlerini 47. Kıbrıs Otel Zirvesi ve HORECA Fuarı'nda açıkladı.",
+    "Eurobank Kurumsal Bankacılık Genel Müdürü Nikolas Panayi, otel sahiplerinin finansman taleplerinde gerçekçi finansal projeksiyonlarla desteklenen kapsamlı bir iş planı sunmaları gerektiğini belirtti. Bankaların otelleri sadece gayrimenkul olarak değil, işleyen birer ticari işletme olarak değerlendirdiğini vurgulayan Panayi, hissedarların taahhütleri, yönetim uzmanlığı ve kredi geri ödeme kapasitesinin kritik öneme sahip olduğunu ifade etti. Ayrıca, önerilen yenileme projelerinin piyasa talebine yanıt vermesi ve işletmenin rekabet gücünü artırması bekleniyor.",
+    "Ekonomik ve jeopolitik krizlerin sürekliliği nedeniyle, bankalara sunulan finansal projeksiyonların olumsuz piyasa koşullarını içeren alternatif senaryoları da kapsaması isteniyor. Eurobank Ticari Bankacılık Başkanı Antonis Nikolaides, turizm işletmelerini modernize eden ve adanın sunduğu hizmet kalitesini artıran yatırımları desteklemeye hazır olduklarını yineledi. Bu yaklaşım, Avrupa Merkez Bankası'nın 2026'nın üçüncü çeyreğinde risk algısı ve jeopolitik belirsizlikler nedeniyle kredi standartlarını sıkılaştırdığı bir dönemde öne çıkıyor.",
+    "Güney Kıbrıs'ta 2026 yılının Ocak-Eylül döneminde turizm geliri, bir önceki yılın aynı dönemindeki 2,97 milyar Euro'dan yüzde 3,3 düşüşle 2,87 milyar Euro'ya geriledi. Eylül ayında yıllık bazda yüzde 10,8 artışla 554,1 milyon Euro gelir elde edilse de, 2027 yılı için erken rezervasyonların mevcut seviyelerin yüzde 8 ila 12 altında seyretmesi sektörü tedirgin ediyor. Artan enerji maliyetleri, enflasyon ve uçuş fiyatları, otelcilerin finansman arayışlarında daha gerçekçi olmalarını zorunlu kılıyor.",
+    "Yunanistan Ulusal Bankası (Kıbrıs) Genel Müdürü ve İş Geliştirme Başkanı Mihalis Atanasiu, otel yatırımlarının değerlemesinde marka gücü, operatör uzmanlığı, misafir deneyimi, teknoloji ve sürdürülebilirliğin artık temel kriterler olduğunu belirtti. Atanasiu, Güney Kıbrıs'ın yatırım dostu ortamı ve Avrupa Birliği üyeliği sayesinde yabancı sermaye çekme potansiyeline güvendiğini ifade etti. Yatırımcılar artık sadece geleneksel otel projelerine değil; markalı konutlar, lüks yaşam tarzı otelleri ve karma kullanımlı projelere de ilgi gösteriyor.",
+    "Pasyxe Başkanı Yiannos Pantazis, turizm sezonunun uzatılmasının istihdam istikrarı ve otel yatırımları için daha iyi koşullar yaratacağını savundu. Turizm Bakan Yardımcısı Kostas Kumis'in Çarşamba günü yaptığı açıklamaya göre, uluslararası tur operatörlerinin 2027'de Güney Kıbrıs'a kapasite artırımı yapması ve yaz programlarını Kasım sonuna kadar uzatması bekleniyor. Pasyxe Genel Müdürü Hristos Angelidis'in moderatörlüğünde gerçekleştirilen panelde, bu gelişmelerin işletmelerin yıl boyu süren finansman ve bakım maliyetlerini karşılamalarına yardımcı olabileceği vurgulandı."
+   ],
+   "n": [
+    "Bankaların kredi verme kriterlerindeki sıkılaşma, turizm sektöründeki yatırımcıların daha profesyonel ve gerçekçi iş planları hazırlamasını zorunlu kılıyor.",
+    "Turizm gelirlerindeki dalgalanmalar ve azalan erken rezervasyonlar, otelcilerin finansal dayanıklılıklarını artırmaları gerektiğini gösteriyor.",
+    "Sürdürülebilirlik, teknoloji ve sezonun uzatılması gibi faktörler, Güney Kıbrıs'taki turizm yatırımlarının gelecekteki başarısı için belirleyici olacak."
+   ],
+   "t": "2026-12-03T07:54:46.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2020/08/paphos-jhotels.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-bjzir"
+   ]
+  },
   {
    "id": "gn-18fffs8",
    "kat": "Güney",
@@ -125,6 +223,29 @@
    ]
   },
   {
+   "id": "gn-3nmkty",
+   "kat": "Güney",
+   "b": "Larnaka Havalimanı'nda kaçak tütün ürünleri yakalatan İngiliz yolcuya ikinci kez gözaltı",
+   "s": "Larnaka Havalimanı'nda gümrüksüz tütün ürünleriyle yakalanan 40 yaşındaki İngiliz uyruklu kadın, daha önce de benzer bir suçtan işlem gördüğü ortaya çıkınca yeniden gözaltına alındı.",
+   "p": [
+    "Rum Gümrük Dairesi görevlileri, dün Çarşamba günü Larnaka Havalimanı'nda gerçekleştirdikleri operasyonla büyük miktarda vergilendirilmemiş tütün ürünü ele geçirdi. Yapılan istihbarat değerlendirmesi sonucunda, İngiltere'nin başkenti Londra'ya gitmek üzere hazırlanan 40 yaşındaki İngiliz uyruklu bir kadın yolcu takibe alındı.",
+    "Yolcunun bagajında yapılan aramalarda, her biri 200 adet sigara içeren toplam 54 karton sigara ile 5 kilogram ağırlığında sarma tütün ele geçirildi. Söz konusu ürünlerin üzerinde sigaranın zararlarına ilişkin Türkçe ve Yunanca uyarı ibarelerinin bulunmadığı tespit edildi.",
+    "Ele geçirilen ürünlerde, yasal tütün ürünlerinde bulunması zorunlu olan güvenlik işareti ve benzersiz izlenebilirlik kodunun da eksik olduğu belirlendi. Bu bulgular, ürünlerin gümrük vergisi ödenmemiş kaçak mallar olduğunu kesinleştirdi.",
+    "Suçüstü yakalanan kadın yolcu gözaltına alınırken, bagajı ve içerisindeki tüm tütün ürünlerine el konuldu. Şüpheli, daha sonra davanın mahkeme dışı uzlaşma yoluyla çözülmesi talebinin kabul edilmesi üzerine 4 bin 450 Euro tutarında bir ödeme yaparak serbest bırakıldı.",
+    "Söz konusu İngiliz yolcunun, Güney Kıbrıs'ta benzer suçlardan dolayı daha önce de yakalandığı ve bu olayın ikinci kez gerçekleştiği belirtildi."
+   ],
+   "n": [
+    "Havalimanlarında gerçekleştirilen gümrük denetimlerinin kaçakçılıkla mücadeledeki kritik rolünü gözler önüne seriyor.",
+    "Tekrarlanan suçlar, yasal düzenlemelerin caydırıcılığı ve sınır güvenliği konusundaki hassasiyeti gündeme getiriyor."
+   ],
+   "t": "2026-12-03T06:55:18.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/931751562_1633753321147290_6439524481168388683_n-1-e1796280880545.jpeg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-3nmkty"
+   ]
+  },
+  {
    "id": "gn-1k9cfx2",
    "kat": "Güney",
    "b": "Ağırlık Çalışmalarının Ruh Sağlığına Etkisi: 80 Klinik Araştırmanın Sonuçları",
@@ -148,31 +269,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1k9cfx2"
-   ]
-  },
-  {
-   "id": "gh-1ha3tfm",
-   "kat": "Kıbrıs",
-   "b": "Hamitköy ve Değirmenlik'te Planlı Elektrik Kesintileri Uygulanacak",
-   "s": "Kıbrıs Türk Elektrik Kurumu (KIB-TEK), Hamitköy ve Değirmenlik bölgelerinde yapılacak çalışmalar nedeniyle elektrik kesintileri yaşanacağını bildirdi.",
-   "p": [
-    "Kıbrıs Türk Elektrik Kurumu (KIB-TEK), bugün Hamitköy ve Değirmenlik bölgelerinde elektrik kesintilerinin gerçekleştirileceğini duyurdu. Kurum tarafından yapılan bilgilendirmede, kesintilerin planlı çalışmalar kapsamında uygulanacağı belirtildi.",
-    "Hamitköy'deki kesintiler, özel bir şirketin yürütmekte olduğu akım temini projesi çerçevesinde gerçekleştirilecek. Söz konusu enerji kesintisinin bugün saat 09.00 ile 12.00 arasında uygulanması planlanıyor.",
-    "Hamitköy bölgesinde elektrik verilemeyecek sokaklar arasında Ali Kalfaoğlu Sokak, Yusuf Çocuk Sokak ve Ömür Sokak bulunuyor. Ayrıca Paşa Sokak ile Raif Mesda Sokak'taki aboneler de kesintiden etkilenecek.",
-    "Enerji kesintisi yapılacak diğer noktalar ise Hasan Yusuf Paralik Sokak ve Sakallı Sokak olarak açıklandı. Bunların yanı sıra Hamitköy Cami civarında da elektrik verilemeyecek.",
-    "Değirmenlik bölgesinde ise sokak lambalarının değişim işlemleri nedeniyle elektrik kesintisine gidilecek. Bu çalışmaların yarın saat 09.00 ile 16.00 saatleri arasında yapılması öngörülüyor.",
-    "Değirmenlik'teki değişim çalışmaları süresince, belirtilen saat aralığında bölgenin geneline elektrik verilemeyeceği kaydedildi. KIB-TEK, her iki bölgedeki çalışma takvimini kamuoyuyla paylaştı."
-   ],
-   "n": [
-    "Hamitköy ve Değirmenlik sakinlerinin elektrik kesintisi saatlerine karşı önlem alması önem taşıyor.",
-    "Altyapı projeleri ve sokak aydınlatma yenilemeleri nedeniyle enerji akışında geçici aksamalar yaşanacak.",
-    "Kesintilerin etkilediği sokaklar ve saat aralıkları net bir şekilde belirlenmiş durumda."
-   ],
-   "t": "2026-12-03T06:37:05.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796279823-4148-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1ha3tfm"
    ]
   },
   {
@@ -745,31 +841,6 @@
    ]
   },
   {
-   "id": "gh-jiygn5",
-   "kat": "Kıbrıs",
-   "b": "İskele Boğaz mevkiinde biriken sular tahliye edildi ve yol yeniden trafiğe açıldı",
-   "s": "İskele Belediyesi ekipleri, sağanak yağışlar nedeniyle İskele-Karpaz ana yolunda oluşan su taşkınlarına müdahale ederek yolu yeniden ulaşıma açtı.",
-   "p": [
-    "İskele Belediyesi'ne bağlı ekipler, bölge genelinde etkili olan şiddetli sağanak yağışlar sebebiyle İskele-Karpaz ana yolunun İskele Boğaz mevkiinde yükselen su seviyesine anında müdahale etti. Gerçekleştirilen yoğun çalışmalar sonucunda yol üzerinde biriken sular tamamen tahliye edildi.",
-    "Su tahliye işlemlerinin tamamlanmasının ardından, ulaşımın aksadığı yol yeniden trafiğe açıldı. Belediye ekipleri, bölgedeki ulaşımın güvenli bir şekilde devam edebilmesi için sahadaki çalışmalarını titizlikle yürüttü.",
-    "İskele Belediye Başkanı Hasan Sadıkoğlu, su taşkınının yaşandığı bölgeye bizzat giderek durumu yerinde inceledi. Başkan Sadıkoğlu, sahada görev yapan ekiplerin yürüttüğü çalışmaları yakından takip etti.",
-    "Belediye tarafından yapılan resmi açıklamada, su birikintilerinin tamamen kontrol altına alınması hedeflendiği belirtildi. Ulaşımın güvenli ve kesintisiz bir şekilde sürmesi amacıyla ekiplerin sahadaki faaliyetlerine devam ettiği vurgulandı.",
-    "Belediye Başkanı Hasan Sadıkoğlu, olumsuz hava koşullarına karşı belediye ekiplerinin her an sahada ve göreve hazır olduğunu dile getirdi. Yağışların devam ettiği süre boyunca meydana gelebilecek tüm olumsuzluklara karşı gerekli müdahalelerin sürdürüleceğini ifade etti.",
-    "Vatandaşların can güvenliği için zorunlu olmadıkça riskli bölgelerde bulunmamaları gerektiğini hatırlatan Sadıkoğlu, sürücülere de önemli uyarılarda bulundu. Özellikle su birikintilerinin bulunduğu yollarda seyreden sürücülerin son derece dikkatli ve kontrollü bir şekilde hareket etmeleri gerektiğini kaydetti."
-   ],
-   "n": [
-    "İskele-Karpaz ana yolundaki ulaşım güvenliğinin yeniden tesisi",
-    "Olumsuz hava koşullarına karşı belediye ekiplerinin hızlı müdahale kapasitesi",
-    "Sürücülerin ve vatandaşların güvenliği için yapılan kritik uyarılar"
-   ],
-   "t": "2026-12-03T04:05:06.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796215470399SADIKO-LU-TA-KIN-B-LGES-NDE-4.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "jiygn5"
-   ]
-  },
-  {
    "id": "gn-1i7datc",
    "kat": "Güney",
    "b": "Limasol'da Trafik ve Sel Önleme Projesine Onay: 32,5 Milyon Avroluk Yatırım",
@@ -839,53 +910,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-ae29d0"
-   ]
-  },
-  {
-   "id": "gh-1kjw3oe",
-   "kat": "Kıbrıs",
-   "b": "KTTB'den sel sonrası halk sağlığı uyarısı: Bilimsel ve planlı müdahale şart",
-   "s": "Kıbrıs Türk Tabipleri Birliği Başkanı Prof. Dr. Ceyhun Dalkan, sel felaketinin ardından halk sağlığını korumak için temizlik ve altyapı çalışmalarının ötesinde bilimsel bir müdahale süreci gerektiğini vurguladı.",
-   "p": [
-    "Kıbrıs Türk Tabipleri Birliği (KTTB) Başkanı Prof. Dr. Ceyhun Dalkan, sel felaketinden etkilenen vatandaşlara geçmiş olsun dileklerini ileterek, sahada özveriyle çalışan ekiplere ve gönüllülere teşekkür etti. Dalkan, yaptığı yazılı açıklamada, sel sonrası sürecin sadece temizlik ve altyapı onarımı olarak görülmemesi gerektiğini, bunun halk sağlığını merkeze alan bilimsel, planlı ve sürekli bir müdahale süreci olarak ele alınması gerektiğini belirtti.",
-    "Sel felaketlerinin sadece can ve mal kaybına değil, aynı zamanda ciddi çevresel risklere de yol açtığına dikkat çeken Dalkan, içme ve kullanma suyu kaynaklarının kirlendiğini, kanalizasyon sistemlerinin zarar gördüğünü ve atıkların çevreye yayıldığını ifade etti. Bu durumun kemirici ve sivrisineklerin üreme alanlarını artırdığını belirten Dalkan, bulaşıcı hastalık riskinin de yükseldiğini vurguladı.",
-    "Vatandaşlara yönelik uyarılarda bulunan Dalkan, yetkili makamlarca güvenli olduğu doğrulanana kadar şebeke suyu yerine kapalı ambalajlı su tüketilmesini önerdi. Su depoları ve kuyuların temizlenip dezenfekte edilmeden ve analizleri yapılmadan kullanılmaması gerektiğini belirten Dalkan, sel suyuyla temas etmiş veya soğuk zinciri bozulmuş gıdaların tüketilmemesi, kişisel hijyen kurallarına uyulması ve koruyucu ekipman kullanımı konusunda dikkatli olunması çağrısında bulundu.",
-    "Dalkan, ishal, kusma, karın ağrısı, yüksek ateş, titreme, şiddetli baş ve kas ağrıları, gözlerde kızarıklık, sarılık, idrar azalması, cilt döküntüsü, yara enfeksiyonu, nefes darlığı ve halsizlik gibi belirtiler görüldüğünde vakit kaybetmeden sağlık kuruluşlarına başvurulması gerektiğini hatırlattı. Ayrıca çocukların ve risk gruplarının korunması, çevre temizliği, haşere mücadelesi ile rutin aşılamaların ve yara bakımının ihmal edilmemesi gerektiğini ifade etti.",
-    "Kamu kurumları ve yerel yönetimlere seslenen Dalkan, su şebekeleri, depolar ve kuyuların mikrobiyolojik ve kimyasal analizlerinin yapılmasını, hasarlı altyapı onarılmadan sistemlerin açılmamasını istedi. Düzenli epidemiyolojik izlem ve aktif sürveyansın başlatılması gerektiğini belirten Dalkan, atık yönetimi ile sivrisinek ve kemirici kontrolünün merkezi ve yerel yönetim koordinasyonunda yürütülmesinin önemine değindi.",
-    "Bulaşıcı hastalık riskinin afetin ilk günleriyle sınırlı olmadığını, izleyen gün ve haftalarda da devam edebileceğini belirten Dalkan, \"Risk, izleyen günlerde ve haftalarda da devam edebilir. Bu nedenle yalnızca afetin ilk günlerinde değil, takip eden haftalarda da sürekli izlem ve koruyucu sağlık hizmetleri sürdürülmelidir\" ifadelerini kullandı. Dalkan, hastanelerin de olası hasta artışına karşı hazırlıklı olması gerektiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Sel sonrası ortaya çıkabilecek bulaşıcı hastalık risklerine karşı alınması gereken önlemleri ve dikkat edilmesi gereken belirtileri içerir.",
-    "İçme suyu güvenliği ve gıda hijyeni konusunda halkın alması gereken kritik tedbirleri hatırlatır.",
-    "Kamu kurumlarının ve yerel yönetimlerin sel sonrası süreçte yürütmesi gereken koordinasyon ve denetim sorumluluklarını vurgular."
-   ],
-   "t": "2026-12-03T02:35:04.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796219385648TAB-PLER-B-RL-.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1kjw3oe"
-   ]
-  },
-  {
-   "id": "gh-fsirit",
-   "kat": "Kıbrıs",
-   "b": "Yılmazköy-Çamlıbel yolunda feci kaza: 3 ölü, 2 yaralı",
-   "s": "Yılmazköy ile Çamlıbel arasındaki anayolda iki aracın kafa kafaya çarpışması sonucu meydana gelen kazada, aralarında bir çocuğun da bulunduğu 3 kişi yaşamını yitirdi.",
-   "p": [
-    "Yılmazköy ile Çamlıbel anayolu üzerinde gece saatlerinde korkunç bir trafik kazası meydana geldi. İki aracın yüz yüze çarpışmasıyla sonuçlanan kazada, olay yerine çok sayıda ekip sevk edildi.",
-    "Polis Basın Subaylığı tarafından yapılan açıklamaya göre, kazanın şiddetiyle araçlarda bulunan 3 erkek şahıs olay yerinde hayatını kaybetti. Yaşamını yitirenler arasında bir çocuğun da bulunduğu belirtildi.",
-    "Kazada yaralanan diğer 2 kişi ise olay yerine ulaşan sağlık ekiplerinin ilk müdahalesinin ardından hastaneye kaldırıldı. Yaralıların sağlık durumlarına ilişkin henüz detaylı bir bilgi verilmedi.",
-    "Bölgede güvenlik önlemleri alınırken, kazanın nasıl meydana geldiğine dair soruşturma başlatıldı. Ekiplerin olay yerindeki incelemeleri devam ediyor."
-   ],
-   "n": [
-    "Bölgedeki trafik güvenliği ve sürücülerin dikkatli olması gereken noktalar hakkında uyarı niteliği taşıyor.",
-    "Yaşanan can kaybı, trafik kazalarının önlenmesi konusundaki tedbirlerin önemini bir kez daha gözler önüne seriyor."
-   ],
-   "t": "2026-12-03T01:05:05.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796228543751Kaza.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "fsirit"
    ]
   },
   {
@@ -1032,29 +1056,6 @@
    ]
   },
   {
-   "id": "gh-y2058",
-   "kat": "Kıbrıs",
-   "b": "UBP İskele milletvekili adayı Emine Uzun hakkında orman arazisi kiralama iddiası",
-   "s": "UBP İskele milletvekili adayı Avukat Emine Uzun'un, Yedikonuk bölgesindeki 30'dan fazla devlet orman arazisini kendi ailesine kiralattığı öne sürüldü.",
-   "p": [
-    "UBP İskele milletvekili adayı Avukat Emine Uzun'un, Yedikonuk'un Yudi bölgesinden Kaplıca çemberine kadar uzanan kuzey sahil şeridindeki arazilerle ilgili dikkat çeken bir iddia gündeme geldi. İddialara göre, kuş uçuşu yaklaşık 8 kilometre boyunca devam eden bölgedeki 30'u aşkın devlet orman arazisi, Orman Dairesi aracılığıyla 10 yılı aşan sürelerle Uzun'un ailesine kiralandı.",
-    "Denize sıfır konumu ve eşsiz manzarasıyla bilinen, büyük ölçüde düzlük alanlardan oluşan bu arazilerin önemli bir kısmının Uzun soyadını taşıyan şahıslara tahsis edildiği belirtiliyor. Bölgenin Fasıl 96 kapsamındaki yapılaşma potansiyeli, söz konusu arazilerin ekonomik değerini oldukça yüksek bir seviyeye taşıyor.",
-    "İddiaların odağındaki bir diğer nokta ise Emine Uzun'un bu arazileri başlangıçta kendi üzerine kiraladığı, ancak milletvekili adaylığı sürecine girmesiyle birlikte sözleşmeleri annesi Havva Uzun'un üzerine devrettiği yönünde. Bu durum, kamuoyunda adaylık süreciyle bağlantılı bir strateji olarak değerlendiriliyor.",
-    "Emine Uzun'un, UBP iktidarı döneminde uzun süreli kiralanan bu devlet arazilerinin mülkiyetinin kiracılara devredilmesini sağlayacak yasal bir düzenlemenin hayata geçirilmesini beklediği de öne sürülen iddialar arasında yer alıyor. Bu beklentinin, arazilerin gelecekteki statüsü açısından kritik bir öneme sahip olduğu ifade ediliyor.",
-    "Söz konusu iddialar sonrasında Emine Uzun'un olası bir çıkar çatışmasını önlemek adına kamuoyuna nasıl bir açıklama yapacağı merak konusu oldu. Ayrıca Orman Dairesi ve Emine Uzun'dan kiralama sözleşmeleri, parsel numaraları, kira bedelleri ve kiralama gerekçeleriyle ilgili şeffaf bir bilgilendirme yapılması bekleniyor."
-   ],
-   "n": [
-    "Devlet arazilerinin tahsis süreçlerinde şeffaflık ve hesap verebilirlik ilkelerinin korunması, kamu kaynaklarının doğru kullanımı açısından büyük önem taşımaktadır.",
-    "Milletvekili adaylarının görevleri öncesindeki ticari ve hukuki ilişkilerinin, olası çıkar çatışmalarını önlemek adına kamuoyu tarafından bilinmesi halkın en doğal hakkıdır."
-   ],
-   "t": "2026-12-02T21:17:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/tarkan/file-00000000067c8243919c2222d2e1899e.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "y2058"
-   ]
-  },
-  {
    "id": "gn-39r2gu",
    "kat": "Güney",
    "b": "Yeroşibu Belediyesi'nde Noel coşkusu başlıyor",
@@ -1077,31 +1078,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-39r2gu"
-   ]
-  },
-  {
-   "id": "gh-1cvfb8s",
-   "kat": "Kıbrıs",
-   "b": "Arıklı: Şartlar oluşursa, CTP de isterse elbette ki görüşürüz",
-   "s": "Yeniden Doğuş Partisi Genel Başkanı Erhan Arıklı, gençlerin sorularını yanıtlayarak Türkiye ile ilişkiler, olası koalisyon senaryoları ve ekonomik reformlara dair açıklamalarda bulundu.",
-   "p": [
-    "Yeniden Doğuş Partisi (YDP) Genel Başkanı Erhan Arıklı, Kıbrıs Postası ve Gençlik Federasyonu iş birliğinde düzenlenen “Gençler Soruyor, Geleceği Konuşuyoruz” programında gençlerin sorularını yanıtladı. Arıklı programda; Türkiye ile imzalanan protokoller, olası koalisyon senaryoları, ekonomik sorunlar, Filo Jet faciası, bilişim sektörü, sosyal konut projeleri ve toplumsal ayrışmaya ilişkin açıklamalarda bulundu. Türkiye ile imzalanan bir protokolün ülkenin çıkarlarına uygun olmadığını düşünmesi halinde söz konusu protokole karşı çıkıp çıkamayacağının sorulması üzerine Arıklı, Türkiye ile protokol imzalanmasının 2001 yılından bu yana devam ettiğini söyledi.",
-    "Ada ülkelerinde reformların ve yapısal dönüşümün dışarıdan gelen etkilerle gerçekleştirilebildiğini savunan Arıklı, Güney Kıbrıs’ın ekonomik kriz döneminde Avrupa Birliği’nden aldığı destekleri ve Troyka’nın hazırladığı reçeteyi örnek gösterdi. UBP ve CTP’nin defalarca hükümete gelmesine rağmen kamu reformunu gerçekleştiremediğini ifade eden Arıklı, Türkiye’yle imzalanan protokollerin hep kendi ihtiyaçları için olduğunu ve Türkiye’nin kendilerine bir ihtiyacı olmadığını belirtti. Türkiye’nin “Şunları yapın” dediğini, doktora gidildiğinde doktorun tedavi için reçete hazırlayıp hastalığı teşhis ettiğini kaydeden Arıklı, doktorla pazarlık yapıp “Bu ilacı kabul ediyorum, şunu kabul etmem” deme şansının olmadığını dile getirdi.",
-    "Ülkenin ciddi bir yapısal dönüşüme ihtiyaç duyduğunu belirten Arıklı, bütçe açıklarına dikkat çekerek siyasi parti genel başkanlarına ekonomik sorunların nasıl aşılacağının sorulması gerektiğini ifade etti. Bütün siyasi parti liderlerinin uçuk kaçık vaatlerde bulunacağını, gençlerin de buna inanıp alkışlayacağını belirten Arıklı, realitenin çok ciddi bir ekonomik çöküşün içinde olmak ve ciddi reformlara ihtiyaç duymak olduğunu, bu reformları yaparken de Türkiye’nin desteklerine ihtiyaç duyulduğunu vurguladı. Türk Telekom’un ülkeye gelmesi için girişimde bulunduğunda ciddi tepkilerle karşılaştığını belirten Arıklı, şirketin Bilişim Adası Kıbrıs projesinin temel aktörlerinden biri olacağını ve 100 milyon dolarlık yatırım yapacağını söyledi. Yazılım sektörünü ayağa kaldırmak için Türk Telekom’un buraya gelmesi gerektiğini, ilk andan itibaren herkesin karşı çıkıp özel bir şirkete tekel verildiğini söylediğini aktaran Arıklı, özel şirket denilenin Türkiye’nin dünya devi bir kuruluşu olduğunu ve protokolün imzalanmasına önayak olduğu için eleştirildiğini kaydetti. Güney Kıbrıs, İrlanda ve Hindistan’ın bilişim sektöründen elde ettiği gelirlere ilişkin rakamlar paylaşan Arıklı, sektörün geliştirilmesi için fiber altyapının tamamlanması, hukuki altyapının oluşturulması ve gerekli teşviklerin verilmesi gerektiğini söyledi.",
-    "Gençlerin gelecek kaygısı yaşadığını ifade eden Arıklı, yüksek kazançlı yeni istihdam alanlarının oluşturulması gerektiğini belirterek gençlerin yarın ne olacakları, hangi işe girecekleri ve hangi siyasinin peşinden koşarlarsa devlette işe girebilecekleri derdinde olduklarını ifade etti. CTP ile hükümet kurma niyetinin olup olmadığının sorulması üzerine Arıklı, KKTC’de hiçbir siyasi partinin öcü olmadığını söyledi. Federasyon düşüncesine karşı olduğunu ancak bu düşünceyi savunan kişi ve kurumları hiçbir zaman hain olarak nitelendirmediğini ifade eden Arıklı, demokrasi içerisinde herkesin kendi düşüncesini özgürce savunabilmesi gerektiğini vurguladı. Crans-Montana’ya kadar Türkiye Cumhuriyeti’nin de görüştüğü, görüşme zemini kabul ettiği federasyonu savundu diye CTP’ye hain demeyeceğini belirten Arıklı, egemen eşitliği savunduğu için kendisinin de eleştirilmesinin son derece normal olduğunu kaydetti.",
-    "CTP ile olası bir koalisyona ilişkin konuşan Arıklı, şartlar oluşursa ve CTP de isterse elbette ki görüşeceklerini belirtti. CTP’nin diğer tarafta, kendisinin bu tarafta olduğunu ve asla görüşmeyeceğini ya da hükümet kurmayacağını düşünmenin yanlış olduğunu söyleyen Arıklı, Kıbrıs meselesinin hükümetlerin değil, cumhurbaşkanının takip ettiği bir mesele olduğunu belirtti. Ülkenin ihtiyaç duyduğu reformların gerçekleştirilebilmesi için geniş tabanlı bir hükümete ihtiyaç duyulabileceğini ifade eden Arıklı, devasa sorunları aşabilmek, yapısal dönüşümü sağlayabilmek ve reformları gerçekleştirmek için belki de Ulusal Birlik Partisi-Cumhuriyetçi Türk Partisi hükümetinin kurulması gerektiğini, anayasadaki bazı maddeleri değiştirebilmek için böyle geniş tabanlı bir hükümete ihtiyaç duyulduğunu ifade etti. Seçim sonuçlarının ardından hiçbir siyasi partinin sorumluluk almaktan kaçınamayacağını ifade eden Arıklı, CTP ile görüşmelerinin mutlaka hükümet kuracakları anlamına gelmediğini belirterek 6 Aralık’ta sandıkların açılacağını ve halkın iradesinin ortaya çıkacağını söyledi.",
-    "Filo Jet faciasında görev yapan kaptanın ehliyetine ilişkin bir soruyu da yanıtlayan Arıklı, kaptanın 25 yıllık kaptan olduğunu ve söz konusu belgeyi kendi bakanlık döneminden önce aldığını söyledi. Limanlar Dairesi’nin yabancı ülkelerden alınan kaptanlık belgelerine ilişkin uygulamasının kendi döneminde başlamadığını belirten Arıklı, geçersiz bir ehliyetin kabul edilmesi yönünde talimat verdiği izlenimi yaratılarak haksız eleştirilere maruz kaldığını savundu. Parayla ehliyet satılıp satılmadığını bilmediğini ve davanın devam ettiğini belirten Arıklı, söz konusu kazaya neden olan bir uygulama başlatması veya Limanlar Dairesi’ne baskı yapması halinde eleştirilerin haklı olacağını ifade etti."
-   ],
-   "n": [
-    "Erhan Arıklı’nın olası koalisyon senaryoları ve CTP ile olası temaslara yönelik açıklamaları siyasi kulisler açısından yönlendiricidir.",
-    "Türkiye ile imzalanan protokoller ve Türk Telekom yatırımı gibi ekonomik kalkınma hamlelerine dair savunulan görüşler ülkenin ekonomik geleceğiyle ilgilidir.",
-    "Bilişim sektörü, reform ihtiyaçları ve gençlerin istihdamına yönelik değerlendirmeler toplumsal ve ekonomik beklentilere ışık tutmaktadır."
-   ],
-   "t": "2026-12-02T20:37:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/yeni-proje-12-29.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1cvfb8s"
    ]
   },
   {
@@ -1173,29 +1149,6 @@
    "gk": "Fotoğraf: Yeni Şafak",
    "u": [
     "141mz98"
-   ]
-  },
-  {
-   "id": "gh-1qiaudc",
-   "kat": "Kıbrıs",
-   "b": "Akaryakıt Fiyatlarında 2 Liralık İndirim Yapıldı",
-   "s": "Ekonomi ve Enerji Bakanı Hasan Taçoy, akaryakıt fiyatlarında 2 liralık bir indirime gidileceğini duyurdu.",
-   "p": [
-    "Ekonomi ve Enerji Bakanı Hasan Taçoy, akaryakıt fiyatları ile ilgili yeni bir düzenlemeyi kamuoyuna açıkladı. Bakan Taçoy, fiyatlarda 2 liralık bir indirimin uygulanacağını belirtti.",
-    "Bakan Hasan Taçoy, bu açıklamaları Genç TV ekranlarında gerçekleştirdi. Kendisi, Didem Gürses tarafından sunulan Alternatif Gündem isimli programa konuk oldu.",
-    "Yapılan düzenleme kapsamında 95 oktan kurşunsuz benzin fiyatlarında değişikliğe gidildi. Söz konusu yakıt türünün fiyatı 71.12 liradan 69.12 liraya düşürüldü.",
-    "Benzer şekilde 98 oktan kurşunsuz benzin fiyatları üzerinde de indirim uygulandı. Bu yakıt türünün fiyatı 72.12 liradan 70.12 liraya indirildi.",
-    "Belirlenen yeni akaryakıt fiyatlarının uygulama tarihi de netleşti. Söz konusu indirimli fiyatlar, bu gece yarısından itibaren geçerlilik kazanacak."
-   ],
-   "n": [
-    "Sürücülerin yakıt maliyetleri azalacak.",
-    "Benzin fiyatlarında doğrudan düşüş yaşanacak."
-   ],
-   "t": "2026-12-02T19:56:00.000Z",
-   "g": "https://d.yeniduzen.com/news/147183.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1qiaudc"
    ]
   },
   {
@@ -1482,33 +1435,6 @@
    ]
   },
   {
-   "id": "gh-13v27im",
-   "kat": "Kıbrıs",
-   "b": "Ataoğlu gençlerle buluştu: Çevre politikalarında hedefe ulaşamadık",
-   "s": "Demokrat Parti Genel Başkanı Fikri Ataoğlu, gençlerin sorularını yanıtlayarak çevre politikaları, turizm projeleri ve inşaat sektörüne dair değerlendirmelerde bulundu.",
-   "p": [
-    "Demokrat Parti Genel Başkanı Fikri Ataoğlu, Kıbrıs Postası ile Gençlik Federasyonunun iş birliğinde Mısırlızade Sahnesi'nde düzenlenen “Gençler Soruyor, Geleceği Konuşuyoruz” etkinliğinde gençlerle bir araya geldi. 6 Aralık genel seçimleri öncesinde gerçekleştirilen etkinlikte Ataoğlu, tiyatro binasının yapım süreci, iklim değişikliği, çevre politikaları, turizm, gastronomi ve inşaat sektörüne ilişkin soruları yanıtladı. Tiyatro binasının yapım sürecini anlatan Ataoğlu, Tiyatrolar Dairesi çalışanlarının başlangıçta projenin tamamlanacağına inanmadığını söyledi.",
-    "Projenin ikinci etabı için 2026 bütçesinde öngörülen kaynağın Maliye Bakanlığı tarafından verilmediğini belirten Ataoğlu, farklı kaynaklardan sağlanan bütçeyle ihaleye çıkıldığını ve binanın tamamlandığını ifade etti. Çalışanlarla yaptığı son görüşmede duygulandığını aktaran Ataoğlu, kendilerine “Siz kendi evinize kavuştunuz” dediğini belirtti. İklim değişikliğiyle mücadele kapsamında yürütülen çalışmalara değinen Ataoğlu, ilgili yasal düzenlemelerin diğer siyasi partilerin de desteğiyle Meclisten geçtiğini söyledi.",
-    "Çevre Dairesi bünyesinde hava ve su kalitesine ilişkin laboratuvarların hayata geçirildiğini belirten Ataoğlu, bakanlığının en düşük bütçeye sahip olduğunu ifade etti. Ataoğlu, mevcut bütçe olanakları doğrultusunda öncelikli projeleri hayata geçirmeye çalıştıklarını kaydetti. Çevre politikalarında eksiklikler bulunduğunu kabul eden Ataoğlu, sıfır atık hedefi ve enerji üretim tesislerinin çevre üzerindeki etkilerine ilişkin çalışmaların sürdürülmesi gerektiğini belirtti. Ataoğlu, “İstediğimiz hedefe ulaşabildik mi? Hayır, ulaşamadık. Gönül arzu eder ki sıfır atığa ulaşalım” ifadelerini kullandı.",
-    "Çevre bilincinin küçük yaşlardan itibaren kazandırılmasının önemine de dikkat çeken Ataoğlu, Eğitim Bakanlığı ile yürütülen çalışmalar sonucunda çevre ve iklim değişikliği konularının eğitim müfredatına alındığını söyledi. Deniz kirliliğine ilişkin soruları yanıtlayan Ataoğlu, Çevre Dairesinin çevrim içi izleme sistemleriyle arıtma tesislerini takip ettiğini belirtti. “Bütün arıtmalar, bütün denizler şu anda kontrol altındadır” diyen Ataoğlu, arıtma tesislerinde meydana gelebilecek arızaların sistem üzerinden tespit edilerek müdahale edilmesini amaçladığını ifade etti.",
-    "Denizlerde görülen bazı kirliliklerin gemilerden kaynaklandığını savunan Ataoğlu, geçmişte yaşanan akaryakıt kirliliğine karşı Türkiye'nin desteğiyle çalışmalar yürütüldüğünü kaydetti. Tehlikeli atıkların bertaraf edilmesine yönelik ülke içerisinde bir tesis kurduklarını da açıkladı. İklim değişikliği konusunda uluslararası iş birliklerine değinen Ataoğlu, COP31 kapsamında Türkiye ile protokol imzaladıklarını söyledi. Türkiye Cumhuriyeti Çevre Bakanı ile birkaç gün önce telefon görüşmesi gerçekleştirdiğini belirten Ataoğlu, hazırlanan çalışmaların kendisine ulaştırılmasının ardından kamuoyuyla paylaşılacağını ifade etti.",
-    "Kuzey Kıbrıs'ın turizmde yalnızca kumarhanelerle anılmasına ilişkin bir soruyu yanıtlayan Ataoğlu, özellikle Türkiye'de bu yönde bir algıyla karşılaştıklarını belirtti. Ataoğlu, kumar turizminin mevcut turizm modellerinden yalnızca biri olduğunu vurgulayarak gastronomi, kültür, tarih ve doğa turizminin de ön plana çıkarılması gerektiğini söyledi. “Belki kendimizi tanıtmakta biraz geç kaldık” diyen Ataoğlu, 2016 yılından itibaren Türkiye'de ve farklı ülkelerde yürütülen tanıtım faaliyetlerini anlattı. Ada Kıbrıs markası kapsamında yapılan çalışmalarla ülkenin doğal, tarihi ve kültürel zenginliklerinin tanıtıldığını ifade etti.",
-    "Yeni turizm projelerine ilişkin bilgi veren Ataoğlu, eski Cumhuriyet Meclisi binasındaki restoranın bakanlığın kullanımına alındığını açıkladı. Cumhuriyet Meclisi ile protokol imzaladıklarını belirten Ataoğlu, burada Kıbrıs'a özgü yerel ürünlerin ve yemeklerin sunulacağı bir mekân oluşturmayı hedeflediklerini söyledi. Restoranın hem yerli halka hem de ülkeye gelen ziyaretçilere açık olacağını ifade etti. Gazimağusa'da uzun yıllardır atıl durumda bulunan DENKO binalarına ilişkin projelerin hazır olduğunu açıklayan Ataoğlu, yaklaşık 4-5 bin metrekarelik alanda yerli üreticilere yönelik bir merkez oluşturmayı hedeflediklerini belirtti.",
-    "İnşaat sektörünün yaşadığı sorunlara ilişkin soruları da yanıtlayan Ataoğlu, turizm, yükseköğretim ve inşaatın ülke ekonomisinin önemli alanları olduğunu söyledi. İnşaat sektörünün yoğun olduğu dönemlerde Tapu Dairesini “darphane” olarak nitelendirdiğini belirten Ataoğlu, yapılan yasa değişikliğinin ardından sektörden elde edilen gelirlerin azaldığını savundu. Söz konusu gelişmenin Maliye Bakanlığının gelirlerini de olumsuz etkilediğini ifade eden Ataoğlu, sektörün sorunlarının seçim döneminden önce de gündemlerine geldiğini belirtti."
-   ],
-   "n": [
-    "Fikri Ataoğlu'nun açıklamaları çevre politikaları ve sıfır atık hedefindeki eksiklikleri gözler önüne seriyor.",
-    "Turizm çeşitliliği ve yeni yerel projeler hakkında gençlere verilen bilgiler bölgenin ekonomik potansiyeline ışık tutuyor.",
-    "İnşaat sektörü ve bütçe kısıtlamalarına dair yapılan değerlendirmeler yaklaşan seçimler öncesi önem taşıyor."
-   ],
-   "t": "2026-12-02T18:55:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/09/gorsel-2026-09-24-142525696.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "13v27im"
-   ]
-  },
-  {
    "id": "gn-16rtnzf",
    "kat": "Güney",
    "b": "Mazotos'taki mobil deniz suyu arıtma tesisi projesi Rum Meclisi'nde tepki çekti",
@@ -1531,58 +1457,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-16rtnzf"
-   ]
-  },
-  {
-   "id": "gh-1b2h7jc",
-   "kat": "Kıbrıs",
-   "b": "Fikri Ataoğlu Gençlerle Buluştu: Tiyatro Binası ve Çevre Politikalarını Anlattı",
-   "s": "Demokrat Parti Genel Başkanı Fikri Ataoğlu, gençlerle bir araya geldiği etkinlikte tiyatro binasının tamamlanma sürecinden iklim değişikliğiyle mücadeleye kadar pek çok konuda değerlendirmelerde bulundu.",
-   "p": [
-    "Demokrat Parti (DP) Genel Başkanı Fikri Ataoğlu, Kıbrıs Postası ve Gençlik Federasyonu iş birliğiyle Mısırlızade Sahnesi’nde düzenlenen “Gençler Soruyor, Geleceği Konuşuyoruz” etkinliğine katıldı. 6 Aralık genel seçimleri öncesinde gençlerin sorularını yanıtlayan Ataoğlu; gençlik politikaları, tiyatro binası, iklim değişikliği, çevre, COP31, gastronomi, alternatif turizm modelleri ve inşaat sektörü hakkında konuştu.",
-    "Tiyatro binasının yapım sürecine değinen Ataoğlu, Tiyatrolar Dairesi çalışanlarının başlangıçta projenin tamamlanacağına inanmadıklarını belirtti. Birinci etap ihalesiyle başlayan sürecin ikinci etabı için 2026 yılı bütçesinde öngörülen kaynağın Maliye Bakanlığı tarafından verilmediğini ifade eden Ataoğlu, binanın farklı kaynaklardan sağlanan bütçeyle tamamlandığını ve açılış için görüşmelerin sürdüğünü söyledi.",
-    "Binaya yaptığı son ziyarette duygulandığını belirten Ataoğlu, çalışanlara \"Siz kendi evinize kavuştunuz. Dolayısıyla siz artık evinizde istediğiniz gibi hareket edin.\" şeklinde seslendi. 2027 yılına dair hedeflerini paylaşan Ataoğlu, \"2027’de başkent Lefkoşa’da gençlerimizin atmış olduğu imzayı hep birlikte yaşayacağız.\" diyerek gençlerin yanında olmanın asli görevleri olduğunu vurguladı.",
-    "İklim değişikliğiyle mücadele kapsamında hazırlanan önerilerin diğer siyasi partilerin desteğiyle Meclis'ten geçtiğini açıklayan Ataoğlu, Çevre Dairesi'nin hava ölçümleri, deniz temizliği ve atık su izleme sistemleri üzerine çalışmalar yaptığını belirtti. Hava ve su kalitesi laboratuvarlarının hayata geçtiğini söyleyen Ataoğlu, \"bugün belki Maliye’ye baktığımızda bütçeler ayrılırken en düşük bütçeye sahip olan bakanlığız aynı zamanda.\" ifadesini kullandı.",
-    "COP31 süreciyle ilgili Türkiye Cumhuriyeti Çevre ve İklim Değişikliği Bakanı ile karşılıklı protokol imzaladıklarını belirten Ataoğlu, ilgili bakan ve yardımcılarıyla görüş alışverişinde bulunduklarını aktardı. Türkiye Cumhuriyeti Çevre Bakanı ile birkaç gün önce telefonla görüştüğünü söyleyen Ataoğlu, hazırlanacak dosya kendisine ulaştığında kamuoyunu bilgilendireceğini ifade etti.",
-    "Ülkeye giren tüm akaryakıt ve kömürlerin Çevre Dairesi laboratuvarları tarafından kontrol edildiğini belirten Ataoğlu, sıfır atık ve çevre temizliği girişimlerinin sürdüğünü dile getirdi. Hedeflenen noktaya henüz ulaşılamadığını kabul eden Ataoğlu, özellikle sıfır atık hedefi ve enerji üretim tesislerinin bacalarından çıkan dumanlar konusunda arzu edilen sonucun alınması gerektiğini söyledi.",
-    "Denizlerin temizliği için Çevre Dairesi'nin çevrim içi izleme sistemini kullandığını anlatan Ataoğlu, \"Bütün arıtmalar, bütün denizler şu anda kontrol altındadır.\" açıklamasında bulundu. Sistem sayesinde arıtma tesislerindeki arızaların kirli atıklar denize ulaşmadan tespit edildiğini ve bu sayede denizlerin temiz kalmasının amaçlandığını ekledi."
-   ],
-   "n": [
-    "Tiyatro binasının bütçe sorunlarına rağmen tamamlanarak açılış aşamasına gelmesi.",
-    "İklim değişikliğiyle mücadele kapsamında Türkiye ile imzalanan protokol ve yasal düzenlemeler.",
-    "Denizlerin ve atık suların çevrim içi izleme sistemleri ile kontrol altına alınması."
-   ],
-   "t": "2026-12-02T18:54:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/yeni-proje-10-37.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1b2h7jc"
-   ]
-  },
-  {
-   "id": "gh-sgzybz",
-   "kat": "Kıbrıs",
-   "b": "Serdar Denktaş Gençlerle Buluştu: Yeni Bakanlıklar ve Eğitim Reformu Sözü",
-   "s": "TAM Parti Genel Başkanı Serdar Denktaş, seçimler öncesi katıldığı etkinlikte eğitimden ekonomiye kadar pek çok konuda açıklamalarda bulunarak iki yeni bakanlık kuracaklarını duyurdu.",
-   "p": [
-    "TAM Parti Genel Başkanı Serdar Denktaş, Kıbrıs Postası ile Gençlik Federasyonu’nun iş birliğinde Mısırlızade Sahnesi’nde gerçekleştirilen “Gençler Soruyor, Geleceği Konuşuyoruz” etkinliğine katıldı. 6 Aralık genel seçimleri öncesinde gençlerin sorularını yanıtlayan Denktaş; ekonomi, eğitim, istihdam, girişimcilik, yolsuzlukla mücadele, Kıbrıs sorunu, nüfus, yabancı iş gücü ve spor ambargoları gibi konularda değerlendirmelerde bulundu.",
-    "Geçmişte gerçekleştirilemeyen hedefleri gündeme taşımak istediklerini belirten Denktaş, TAM Parti'nin 49 yeni siyasetçi adayıyla birlikte geleceğe odaklandığını vurguladı. Denktaş, \"Ne geçmişte yapılan yanlışların, usulsüzlüklerin, yolsuzlukların, diplomaların üstünde tepiniyoruz, ne eleştiri yapıyoruz mümkün olduğunca\" diyerek, hayat pahalılığını düşürmeyi ve eti Güney'den daha ucuz hale getirerek yeniden sofralara taşımayı hedeflediklerini ifade etti.",
-    "Gençlerin mezun oldukları alanlarda iş bulamaması sorununa değinen Denktaş, Yükseköğretim ve Teknoloji Bakanlığı ile Gençlik, Spor ve Çevre Bakanlığı adında iki yeni bakanlık kuracaklarını açıkladı. Mevcut eğitim sisteminin ezbere dayalı olduğunu savunan Denktaş, üniversiteye girişin nispeten zor ancak çıkışın çok kolay olduğunu belirterek, hukuk ve eczacılık gibi alanlarda çok sayıda mezun olmasına rağmen işsizliğin sürdüğüne dikkat çekti.",
-    "Eğitimde çocukların yeteneklerine göre yönlendirilmesi gerektiğini söyleyen Denktaş, rehber öğretmenlerin önemine ve meslek liselerinin itibar görmesi gerektiğine vurgu yaptı. Gençlerin \"altın bilezik\" sahibi olması gerektiğini belirten Denktaş, \"Bu ülkede dışarıdan ithal ettiğimiz sanatçılardan, ki çoğu sanatçı bile değil, vazgeçelim, ihtiyaç duymayalım\" diyerek, sadece devlet memurluğunu iş olarak gören mentalitenin değişmesi gerektiğini savundu.",
-    "Yükseköğretim ve Teknoloji Bakanlığı'nın temel amacının üniversitelerin kaybettiği itibarı yeniden kazanmak olduğunu ifade eden Denktaş, diplomaların kalitesini artırarak gençlerin dünyanın her yerinde iş bulabilmesini hedeflediklerini belirtti. Yabancı öğrencilerin diplomalarının değer kaybetmesi nedeniyle kendi ülkelerinde iş bulmakta zorlandıklarını ekleyerek, bu durumun yeniden tesis edilmesinin bakanlığın görevi olacağını söyledi.",
-    "Teknoloji alanındaki sorunlara değinen Denktaş, başarılı yazılımcı gençlerin ürettikleri ürünleri tescil ettirebilmek için yurt dışında şirket açmak zorunda kaldıklarını belirtti. Yerel tescillerin özellikle Avrupa tarafından kabul edilmediğini ifade eden Denktaş, bu engelleri kaldırmak için girişimlerde bulunacak bir bakanlık bünyesi oluşturmayı hedeflediklerini açıkladı.",
-    "Teknik mesleklerin önemine değinen Denktaş, iş gücü ihtiyacının ithal emekçiler yerine kendi gençleri tarafından karşılanması gerektiğini söyledi. Yolsuzluk ve liyakatsizliklerle mücadele konusunda ise polise resen soruşturma yetkisi verilmesi gerektiğini savunan Denktaş, \"Polis kendisine şikâyet yapılmadan incelemeye başlasın\" diyerek, sosyal medya veya gazete haberleri üzerinden başlatılan incelemelerin savcılık talimatıyla derinleştirilmesi gerektiğini belirtti."
-   ],
-   "n": [
-    "Eğitim ve istihdam sorunlarını çözmek amacıyla iki yeni bakanlık kurulması planlanıyor.",
-    "Üniversite diplomalarının uluslararası geçerliliğini ve itibarını artıracak reformlar öngörülüyor.",
-    "Yolsuzlukla mücadelede polise, şikâyet olmaksızın resen inceleme başlatma yetkisi verilmesi öneriliyor."
-   ],
-   "t": "2026-12-02T18:52:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/yeni-proje-9-41.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "sgzybz"
    ]
   },
   {
@@ -1631,32 +1505,6 @@
    "gk": "Fotoğraf: Kıbrıs Gerçek",
    "u": [
     "rwotgy"
-   ]
-  },
-  {
-   "id": "gh-13rct7p",
-   "kat": "Kıbrıs",
-   "b": "Tufan Erhürman: Kazanan Kıbrıs Türk halkının iradesi ve demokrasisi olacaktır",
-   "s": "Cumhurbaşkanı Tufan Erhürman, yaklaşan seçimler öncesinde yaptığı yazılı açıklamada, demokratik değerlerin korunması ve seçim sürecinin huzurla tamamlanması gerektiği mesajını verdi.",
-   "p": [
-    "Cumhurbaşkanı Tufan Erhürman, yaklaşan seçim süreciyle ilgili görüşlerini içeren yazılı bir açıklama yayımladı. Erhürman, Kıbrıs Türk halkının demokrasiyi sadece anayasal bir kural olarak değil, aynı zamanda bir yaşam biçimi olarak benimsediğini ifade etti.",
-    "Siyasi rekabetin yaşandığı dönemlerde dahi belirli değerlerin korunması gerektiğini belirten Erhürman, diyalog, dostluk, sevgi ve saygının önemine vurgu yaptı. Bu değerlerin siyasi ortamda muhafaza edilmesinin gerekliliğini dile getirdi.",
-    "Anayasa’nın 70’inci maddesine değinen Cumhurbaşkanı, siyasi partilerin demokratik siyasi hayatın vazgeçilmez parçaları olduğunu hatırlattı. Partilerin iktidarda ya da muhalefette olmalarının bu temel rolü değiştirmediğini belirtti.",
-    "Kurumsal yapıların ve demokratik düzenin korunmasının öncelikli bir sorumluluk olduğunu kaydeden Erhürman, “Kurumsal yapımızı ve demokrasimizi gözümüz gibi korumamız, en önde gelen yükümlülüğümüzdür” şeklinde konuştu.",
-    "Seçimlerin çok yakın bir tarihte gerçekleşeceğine dikkat çeken Erhürman, tüm parti başkanlarının temel hedefinin sandıktan başarıyla çıkmak olduğunu söyledi. Ancak asıl ortak hedefin, sürecin güven ve huzur içinde, Kıbrıs Türk halkına yakışır bir şekilde tamamlanması olduğunu ekledi.",
-    "Halkın özgür iradesinin sandığa en sağlıklı şekilde yansıması için Yüksek Seçim Kuruluna destek olmanın öncelikli bir görev olduğunu vurguladı. Seçim sürecinin şeffaf ve sağlıklı ilerlemesi için iş birliğinin önemine işaret etti.",
-    "Açıklamasını tüm adaylara ve siyasi partilere başarılar dileyerek sonlandıran Erhürman, “Unutulmamalıdır ki, kim kazanırsa kazansın, kazanan Kıbrıs Türk halkının iradesi ve Kıbrıs Türk demokrasisi olacaktır” ifadelerini kullandı."
-   ],
-   "n": [
-    "Seçim sürecinin demokratik standartlarda ve huzur içinde geçmesi hedefleniyor.",
-    "Kurumsal yapıların ve anayasal ilkelerin korunmasının önemi vurgulanıyor.",
-    "Halkın özgür iradesinin sandığa yansıması için kurumlar arası iş birliğine dikkat çekiliyor."
-   ],
-   "t": "2026-12-02T18:30:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/10/erhurman-2.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "13rct7p"
    ]
   },
   {
