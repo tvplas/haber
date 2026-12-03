@@ -1,7 +1,59 @@
 {
- "guncel": "2026-12-03T19:33:12.674Z",
+ "guncel": "2026-12-03T20:09:01.949Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-2sqo94",
+   "kat": "Güney",
+   "b": "Soğuk Hava Tansiyonu Nasıl Yükseltir ve Kış Aylarında Nelere Dikkat Edilmeli?",
+   "s": "Düşük sıcaklıkların damarlarda daralmaya yol açarak kan basıncını artırdığı belirtilirken, özellikle hipertansiyon hastalarının ve yaşlıların kış döneminde daha dikkatli olması gerektiği vurgulanıyor.",
+   "p": [
+    "Kış aylarında meydana gelen sıcaklık düşüşleri, kan basıncı seviyelerini doğrudan etkileyebiliyor. Bu durum nedeniyle hipertansiyon hastalarının tansiyon ölçümlerini daha sistematik bir şekilde takip etmeleri önem taşıyor.",
+    "Mayo Clinic tarafından paylaşılan bilgilere göre, kan basıncı genellikle kışın daha yüksek, yazın ise daha düşük seyrediyor. Bunun temel nedeni, düşük sıcaklıkların kan damarlarında geçici bir daralmaya yol açması ve kanın dolaşımı için daha fazla basınç gerektirmesidir.",
+    "Hava koşullarındaki ani değişimler, nem oranları ve atmosferik basınçtaki farklılıklar da tansiyon üzerinde etkili olabiliyor. Söz konusu bu değişimlerin etkileri, özellikle 65 yaş ve üzerindeki bireylerde daha sık gözlemleniyor.",
+    "Amerikan Kardiyoloji Derneği'nin 2023 yılındaki bilimsel konferansında sunulan veriler, Amerika Birleşik Devletleri'nde hipertansiyon tedavisi gören 60 bin 676 yetişkinin tıbbi kayıtlarının analizine dayanıyor. Araştırmacılar, kış aylarında ortalama sistolik kan basıncının yaza oranla 1,7 mmHg'ye kadar arttığını ve tansiyonu kontrol altında olan hastaların oranının yüzde 5'e kadar azaldığını tespit etti.",
+    "Tansiyon yükselişinde sadece soğuk hava değil, kış dönemindeki bazı yaşam tarzı değişiklikleri de rol oynuyor. Fiziksel aktivitenin azalması, vücut ağırlığındaki artış ve tatil dönemlerinde tüketilen tuz miktarının yükselmesi kan basıncını artıran diğer faktörler arasında yer alıyor.",
+    "Kış aylarında tansiyonu daha iyi yönetebilmek için vücudun soğuktan yeterince korunması ve düzenli ölçümler yapılması öneriliyor. Ayrıca kapalı alanlarda dahi olsa fiziksel aktivitenin sürdürülmesi ve doktor onayı olmadan ilaç tedavisinde herhangi bir değişikliğe gidilmemesi tavsiye ediliyor.",
+    "Amerikan Kardiyoloji Derneği, evde yapılacak doğru ölçümler için ölçümden önce en az beş dakika dinlenilmesi gerektiğini belirtiyor. Ayrıca ölçümden önceki son 30 dakika boyunca kafein tüketiminden, sigara kullanımından ve egzersizden kaçınılması, ölçümlerin sürekli yüksek çıkması durumunda ise mutlaka doktora bilgi verilmesi gerekiyor."
+   ],
+   "n": [
+    "Soğuk havanın damarlar üzerindeki etkisini ve tansiyon yükselme riskini bilimsel verilerle açıklıyor.",
+    "Kış aylarında tansiyon kontrolünü sağlamak için gerekli yaşam tarzı önlemlerini sunuyor.",
+    "Evde doğru tansiyon ölçümü yapabilmek için dikkat edilmesi gereken kritik kuralları içeriyor."
+   ],
+   "t": "2026-12-03T19:40:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/569817/piesh.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-2sqo94"
+   ]
+  },
+  {
+   "id": "gn-1s4mulk",
+   "kat": "Güney",
+   "b": "Güney Kıbrıslı Bilim İnsanı Yapay Zeka ile Kalp Krizi Riskini Önceden Tespit Eden Sistem Geliştirdi",
+   "s": "Oxford Üniversitesi'nde görev yapan Güney Kıbrıslı bilim insanı Haralambos Antoniadis, kalp damarlarındaki iltihaplanmayı saptayarak kalp krizi riskini önceden belirleyen bir yapay zeka aracı geliştirdi.",
+   "p": [
+    "Güney Kıbrıs'ta doğan ve tıp eğitimini Atina'da tamamlayan Haralambos Antoniadis, son 21 yıldır Oxford'da bilimsel çalışmalarını sürdürüyor. Antoniadis, akademik kariyerini kalp ve damar hastalıkları üzerine yaptığı araştırmalara adamış bir isim olarak öne çıkıyor.",
+    "Oxford Üniversitesi bünyesindeki araştırma ekibine liderlik eden Antoniadis ve ekibi, kalp damarlarındaki iltihaplanma belirtilerini saptayabilen bir yapay zeka aracı geliştirdi. Bu belirtiler, çoğu zaman kalp krizine yol açan temel faktörler arasında yer alıyor.",
+    "Geliştirilen sistemin başarısını anlatan Antoniadis, \"Ekibimle birlikte elde ettiğimiz en büyük başarı, basit bilgisayarlı tomografi görüntülerinden kalp damarlarının durumunu belirleyen yeni bir gösterge keşfetmek oldu. Yapay zeka kullanımı sayesinde bu yöntemle kardiyovasküler riskleri önceden öngörebiliyoruz\" şeklinde konuştu.",
+    "Yeni teknoloji, damarlarında belirgin bir daralma tespit edilmeyen ancak gelecekte kalp krizi geçirme riski yüksek olan hastaların belirlenmesini sağlıyor. Bu araç, doktorlara hastaların önümüzdeki on yıllık süreçteki risklerini değerlendirmeleri için ek veriler sunuyor.",
+    "Söz konusu teknolojinin arkasında 15 yıllık yoğun bir araştırma süreci bulunuyor. Antoniadis, araştırmanın başlangıç aşamasında binlerce hayatı kurtarabileceğine inanmakta zorlandığını ifade etti.",
+    "Araştırma sürecindeki zorluklara değinen Antoniadis, \"En büyük şüphe benden geliyordu çünkü 10-15 yıl önce araştırmaya başladığımda elde ettiğimiz bulgular beklediklerimizin tam tersiydi. Yanıldığımı kabul etmem 6-7 yılımı aldı. Bunu kabul ettikten sonra bu hatanın üzerine inşa ederek tamamen yeni bir biyoloji ve yeni bir keşif olduğunu anladım\" dedi.",
+    "İngiltere Ulusal Sağlık Sistemi (NHS) tarafından kullanılması beklenen bu teknoloji kapsamında 1.600 hastanın katıldığı bir çalışma gerçekleştirildi. Yapay zeka sisteminin analizleri sonucunda, hastaların yaklaşık yarısının koruyucu ilaç tedavisine başlamasına veya mevcut tedavilerinin dozunun artırılmasına karar verildi."
+   ],
+   "n": [
+    "Kalp krizini tetikleyen damar iltihaplanmalarının yapay zeka ile önceden tespit edilebilmesi.",
+    "Damarlarda belirgin daralma olmasa dahi yüksek riskli hastaların belirlenerek önleyici tedaviye başlanabilmesi.",
+    "15 yıllık araştırma sonucunda ortaya çıkan yeni biyolojik bulguların tıp dünyasına kazandırılması."
+   ],
+   "t": "2026-12-03T19:34:57.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/CHARLAMPOS-ANTONIADES_frame_437.jpeg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1s4mulk"
+   ]
+  },
   {
    "id": "gn-vtanl0",
    "kat": "Güney",
@@ -77,6 +129,32 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1r1fu4e"
+   ]
+  },
+  {
+   "id": "gn-oqv1ak",
+   "kat": "Güney",
+   "b": "Vasiliko Terminal Skandalında Yunan İş İnsanı Giannis Kontonis Tutuklandı",
+   "s": "Güney Kıbrıs ve Yunanistan'da yürütülen koordineli operasyonlar kapsamında, Vasiliko terminal projesindeki yolsuzluk iddialarıyla ilgili iş insanı Giannis Kontonis gözaltına alındı.",
+   "p": [
+    "Güney Kıbrıs polisi, \"Prometheus\" kod adlı soruşturma çerçevesinde Vasiliko terminal skandalıyla bağlantılı bir kişinin tutuklanması işlemini gerçekleştirdi. Avrupa Savcılığı'nın da dahil olduğu operasyonlar, dün Güney Kıbrıs ve Yunanistan'daki kolluk kuvvetleri tarafından eş zamanlı olarak yürütüldü.",
+    "Avrupa Savcılığı tarafından yapılan açıklamada, şüphelilerin Güney Kıbrıs ve Yunanistan'daki ev ve ofislerinde aramalar yapıldığı belirtildi. Operasyonlar sonucunda 6,5 milyon avroyu aşan banka hesapları ile 485 bin 600 avro değerindeki sigorta poliçeleri donduruldu.",
+    "Aramalar sırasında 900 bin avro değerinde sekiz adet lüks otomobil, dört motosiklet, 258 adet lüks saat ve mücevher ele geçirildi. Ayrıca Güney Kıbrıs'ta 1,7 milyon avro değerinde bir taşınmaz ile Yunanistan'da toplam değeri 2 milyon avroyu aşan yedi taşınmaz ile şüpheliyle bağlantılı evlerde 18 adet ateşli silaha el konuldu.",
+    "Polis kaynakları, tutuklanan kişinin Yunan iş insanı Giannis Kontonis olduğunu bildirdi. Kontonis'in, Rum Yönetimi Başkanı'nın Mart 2024'te Vasiliko'daki şantiye ziyaretinde kendisiyle yüz yüze görüştüğü kaydedildi.",
+    "Mahkemeye çıkarılan Kontonis hakkında beş günlük tutukluluk kararı verilirken, olayla ilgili bir kişi için de uluslararası yakalama kararı bulunduğu açıklandı. Polisin yaptığı açıklamada, \"Soruşturulan olaylar; giderlerle ilgili dolandırıcılık, Avrupa Birliği fonlarının kötüye kullanılması ve organize suç faaliyetleri kapsamında yasa dışı faaliyetlerden elde edilen gelirlerin aklanması suçlarını oluşturabilir\" ifadelerine yer verildi.",
+    "Rum Yönetimi Başkanı Hristodulidis, konuyla ilgili yaptığı yazılı açıklamada yolsuzluğa ve kamu parasının kötüye kullanılmasına karşı sıfır tolerans gösterileceğini vurguladı. Hristodulidis, \"Sorunlu bir kamu sözleşmesi kamu yararını her tehlikeye attığında, yasaların ve prosedürlerin öngördüğü tüm araçları kullanarak, ne kadar zor olursa olsun gerekli kararları alacağız\" dedi.",
+    "Avrupa Savcılığı, 542 milyon avro maliyetli projenin yaklaşık 101 milyon avrosunun \"Avrupa Bağlantı Mekanizması\" programı tarafından finanse edildiğini, Avrupa Yatırım Bankası'nın ise 150 milyon avro kredi sağladığını belirtti. 2019'da ihale edilen ve 2022'de tamamlanması gereken sözleşmenin, EPPO soruşturmaya başladığı sırada tamamlanmadan feshedildiği bildirildi. Soruşturmanın, Denetim Ofisi'nin 2024 yılındaki ihale ve uygulama sürecindeki ihlal olasılıklarını ortaya koyan raporu sonrası başlatıldığı kaydedildi."
+   ],
+   "n": [
+    "Avrupa Birliği fonlarının ve kamu kaynaklarının büyük ölçekli yolsuzlukla kötüye kullanıldığı iddiaları.",
+    "Yüksek düzeyli siyasi temasların bulunduğu bir projede organize suç ve kara para aklama şüphelerinin olması.",
+    "Milyonlarca avroluk kamu yatırımının tamamlanmadan feshedilmesiyle oluşan ekonomik kayıp."
+   ],
+   "t": "2026-12-03T18:25:51.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/8720293d-d459-4742-8007-d7473a604882.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-oqv1ak"
    ]
   },
   {
@@ -5218,83 +5296,6 @@
    "gk": "Fotoğraf: Topuz Gazetesi",
    "u": [
     "13ex5cp"
-   ]
-  },
-  {
-   "id": "gn-1mts4v7",
-   "kat": "Güney",
-   "b": "Kissonerga İlkokulu'nda Basketbol Sahasına Sundurma Yapılacak",
-   "s": "Güney Kıbrıs'taki Kissonerga İlkokulu'nun basketbol sahasına yapılacak sundurma projesi için 76 bin avroluk sözleşme imzalandı.",
-   "p": [
-    "Güney Kıbrıs'ın Kissonerga bölgesinde yer alan okul tesislerinin modernize edilmesi amacıyla başlatılan yeni bir proje, uygulama aşamasına gelmiş bulunuyor. Söz konusu çalışmanın temel hedefi, okul öğrencilerinin spor aktivitelerini çok daha güvenli ve gelişmiş koşullar altında gerçekleştirebilmelerine imkan tanımak.",
-    "Akamas Belediyesi tarafından paylaşılan bilgilere göre, Kissonerga İlkokulu bünyesinde bulunan basketbol sahasının üzerine bir koruma sundurması inşa edilmesi için gerekli olan resmi sözleşme, 2 Aralık 2026 Çarşamba günü imzalandı.",
-    "İlgili sözleşme, Akamas Okul Yönetim Kurulu Başkanı Andri Gavriel ile NA POLYVIOU METAL CONSTRUCTIONS LTD firmasını temsilen yüklenici Nikos Polyviou tarafından karşılıklı olarak imzalandı.",
-    "Gerçekleştirilecek olan projenin toplam maliyeti, Katma Değer Vergisi (KDV) hariç tutulduğunda 76 bin avro olarak belirlendi. Söz konusu işin ihalesi, SE.A.-KS-1/2026 referans numaralı yarışma çerçevesinde, e-Procurement elektronik kamu sözleşmeleri sistemi üzerinden gerçekleştirildi.",
-    "İnşaat çalışmalarının tamamlanmasıyla birlikte öğrenciler, hem spor faaliyetleri hem de diğer okul etkinlikleri için hava şartlarından etkilenmeyecekleri, korunaklı ve kapalı bir alana kavuşacaklar. Bu yeni yapı sayesinde, basketbol sahasının her türlü hava koşulunda çok daha konforlu ve güvenli bir şekilde kullanılması mümkün olacak.",
-    "Sundurmanın inşası, çocukların ve genel okul topluluğunun daha kaliteli bir eğitim ve sosyal ortamda bulunmasını hedefleyen genel okul altyapı geliştirme projelerinin bir parçası olarak yürütülüyor.",
-    "Akamas Belediyesi'nin konuyla ilgili yayımladığı resmi duyurunun sonunda, eğitim yatırımlarının önemine dikkat çekilerek \"Okullarımıza yatırım yapıyoruz, çocuklarımıza yatırım yapıyoruz!\" ifadesi kullanıldı."
-   ],
-   "n": [
-    "Öğrencilerin hava koşullarından etkilenmeden spor yapabilmesi sağlanacak.",
-    "Okul altyapısının modernizasyonu ile eğitim ve sosyal ortam iyileştirilecek.",
-    "Kamu ihale sistemleri aracılığıyla okul tesislerine yönelik somut yatırımlar gerçekleştiriliyor."
-   ],
-   "t": "2026-12-02T16:53:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/569384/fb_img_1796229836774.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1mts4v7"
-   ]
-  },
-  {
-   "id": "gn-wzx0o7",
-   "kat": "Güney",
-   "b": "Rum Yönetimi'nde Adli Tıp ve Polis İş Birliği İçin Eylem Planı Hazırlanıyor",
-   "s": "Rum Sağlık ve Adalet Bakanları, polis ile adli tıp hizmetleri arasındaki koordinasyonu sağlamak ve prosedürlerdeki boşlukları gidermek amacıyla bir çalışma grubu kurulması kararı aldı.",
-   "p": [
-    "Rum Adalet Bakanlığı'nda Çarşamba günü gerçekleştirilen, Rum Adalet Bakanı ve Rum Sağlık Bakanı'nın katıldığı bakanlar arası toplantıda, Güney Kıbrıs Polis Gücü ile Adli Tıp Hizmeti arasındaki iş birliği süreçlerini düzenleyecek bir eylem planı hazırlanması kararlaştırıldı. Olay yerinde Adli Tıp Hizmeti'nin bulunup bulunmayacağına ve soruşturmanın gidişatına karar verecek bir kişinin veya makamın belirlenmesini kapsayacak olan planın, 20 Aralık'a kadar sunulması ve 15 Ocak'a kadar onay için Bakanlar Kurulu'na iletilmesi bekleniyor.",
-    "Rum Sağlık Bakanı Neofytos Haralambidis, toplantının \"çok yapıcı\" geçtiğini belirterek, polis durumlarının adli tıp yönünden yönetilmesi konusundaki görüşmelerin birkaç ay önce başladığını ifade etti. Haralambidis, Rum Adalet Bakanlığı, Rum Sağlık Bakanlığı, Adli Tıp Hizmeti, Güney Kıbrıs Polis Gücü ve Hukuk Servisi'nden oluşacak bir çalışma grubunun kurulmasına karar verildiğini bildirdi.",
-    "Sürecin hedefinin gelecekte Adli Tıp Hizmeti'nin çağrıldığı vakaların yönetimi, polisle iş birliği ve kimin hangi eylemlere karar vereceği konularında hiçbir boşluk bırakmamak olduğunu söyleyen Haralambidis, olay yerinde adli tıp uzmanının varlığına karar verecek tek bir kişinin belirlenmesi yönünde talimat verildiğini ekledi.",
-    "Rum Adalet Bakanı Kostas Firtiris, Adli Tıp Hizmeti ve polisin her türlü olaya en kısa sürede yanıt vermesinin önemli olduğunu, ancak nihai kararın tek bir kişi tarafından alınması gerektiğini vurguladı. \"Nihai talimatı verebilecek biri olmadan etkili bir koordinasyon olamaz\" diyen Firtiris, ikinci aşamada Hukuk Servisi ile birlikte idari bağlılık konusunun değerlendirilerek yetki dağılımının olmadığı etkili bir sistem kurulacağını açıkladı.",
-    "Karar vericinin kim olacağı sorusuna Haralambidis, bunun bir kişi veya belirli bir makam olabileceğini, uzman kurumların önerileri doğrultusunda nihai kararın verileceğini yanıtladı. İki bakan, süreçte herhangi bir \"kırmızı çizgi\" olmadığını, amacın hem ilgili kişiler hem de toplum için prosedürleri netleştirmek olduğunu ifade etti. Viber üzerinden fotoğraf veya video gönderiminin adli muayene sayılıp sayılmayacağı konusuna değinen Haralambidis, mevcut polis düzenlemelerinin fotoğraf gönderimini öngördüğünü ancak Viber'in özel olarak belirtilmediğini, bu konunun kanıt zincirinde boşluk kalmaması için görüşüleceğini belirtti.",
-    "Toplantıya ayrıca Polis Şefi Themistos Arnaoutis, Polis Yardımcısı Marios Agiotis, Hukuk Komiseri Sofia Kleopa Hadjikyriakou, Rum Sağlık Bakanlığı Genel Müdürü Elisavet Konstantinou, her iki bakanlıktan yetkililer ile Devlet Sağlık Hizmetleri Organizasyonu (OKYpY) ve Adli Tıp Hizmeti temsilcileri katıldı. Rum Adalet ve Kamu Düzeni Bakanlığı tarafından yapılan açıklamada, toplantının amacının yetki ve sorumlulukların ayrılması, iş birliğinin güçlendirilmesi ve olaylara hızlı müdahalenin sağlanması olduğu kaydedildi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta adli soruşturmalarda kanıt zincirinin korunması ve prosedürel hataların önlenmesi hedefleniyor.",
-    "Polis ve adli tıp arasındaki yetki karmaşasının giderilerek tek bir karar verici mekanizmanın oluşturulması planlanıyor.",
-    "Dijital kanıtların (Viber vb.) kullanımıyla ilgili hukuki boşlukların doldurulması amaçlanıyor."
-   ],
-   "t": "2026-12-02T16:51:21.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/iatrodikastes-sxedio-drasis-diypourgiki.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-wzx0o7"
-   ]
-  },
-  {
-   "id": "gn-1ah3k9j",
-   "kat": "Güney",
-   "b": "Strovolos'ta Kedileri Tuzakla Yakalayıp Uzaklaştıran Şahıs Hakkında Şikayetler",
-   "s": "Güney Kıbrıs'ın Strovolos bölgesinde en az 20 kedinin tuzaklarla yakalanarak uzaklaştırıldığı iddiaları, yetkililerin yürüttüğü soruşturmanın gidişatı hakkında soru işaretleri yarattı.",
-   "p": [
-    "Strovolos bölgesinde yaşayan vatandaşlar, sahipsiz kedilerin tuzaklarla yakalanıp keyfi olarak uzaklaştırılmasına ilişkin ciddi iddialarda bulundu. Resmi şikayetin üzerinden iki hafta geçmesine ve şüphelinin Hayvan Polisi'ne itirafta bulunduğu öne sürülmesine rağmen, kullanılan tuzağın henüz yetkililere teslim edilmediği belirtiliyor.",
-    "Konuyla ilgili ilk yazılı şikayet 17 Kasım tarihinde Hayvan Polisi, Veterinerlik Hizmetleri ve Strovolos Belediyesi'ne iletildi. Bölge sakinleri tarafından yapılan başvuruda, son bir yıl içerisinde en az 20 kedinin, sıklıkla ikişerli gruplar halinde aniden ortadan kaybolduğu ifade edildi.",
-    "16 Kasım'da Strovolos'ta yaşayanlar, yoğun miyavlama sesleri üzerine bir komşu evin bahçesinde bir kedinin tuzakla yakalanmış ve oldukça huzursuz bir durumda olduğunu fark etti. Kediyi yakalayan şahıs, kedilerin köpeğini rahatsız ettiği gerekçesiyle onları tuzakla yakalayıp uzak bölgelere götürerek orada terk ettiğini itiraf etti.",
-    "Mahalle sakinleri, son bir yılda yaşanan ani kayıpların bu şahısla bağlantılı olup olmadığı henüz kesinleşmese de hayvanların akıbeti konusunda derin endişe taşıyor. Kedilerin yiyecek ve suya erişimlerinin olup olmadığı veya hayatta kalmalarını tehlikeye atan koşullara maruz kalıp kalmadıkları bilinmiyor.",
-    "İkinci bir yazılı şikayette, 18 Kasım'da Hayvan Polisi'nden bir görevlinin şüphelinin evini ziyaret ettiği bilgisi yer aldı. Şahıs, polis memuruna kedileri yakalamak için tuzak kullandığını ve onları bölgeden uzaklaştırdığını kabul ederek, hayvanları bıraktığı yeri sakinlere göstereceğini söyledi.",
-    "Ancak şikayetçiler, şüphelinin ve eşinin hayvanların götürüldüğü yerle ilgili birbirleriyle çelişen bilgiler verdiğini öne sürdü. Ayrıca üç farklı evden sakinlerin yazılı başvurularına rağmen, yetkililer tarafından henüz ifadeye çağrılmadıkları belirtilerek tepki gösterildi.",
-    "Soruşturmanın seyri ve delil niteliğindeki tuzağın güvence altına alınmaması konusunda soru işaretleri sürerken, şüphelinin polise tuzağın artık kendisinde olmadığını söylediği öğrenildi. Şahsın bahçesinde yapılan aramada söz konusu tuzağa rastlanmadı."
-   ],
-   "n": [
-    "Hayvan hakları ihlalleri ve sahipsiz hayvanların güvenliği konusundaki ciddi iddiaları ortaya koyması.",
-    "Güney Kıbrıs'taki ilgili kurumların ve polisin olay karşısındaki yavaşlığına ve soruşturma yöntemlerine dikkat çekmesi.",
-    "Kayıp hayvanların akıbetinin belirsizliği ve benzer olayların tekrarlanma riski."
-   ],
-   "t": "2026-12-02T16:45:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/08/gates1.webp",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1ah3k9j"
    ]
   }
  ]
