@@ -288,9 +288,25 @@ async function main() {
 
   liste = [...yeni, ...liste].sort((a, b) => (b.t || "").localeCompare(a.t || "")).slice(0, EN_COK);
   const onceki = JSON.stringify(eski.haberler || []);
-  if (fs.existsSync(DOSYA) && JSON.stringify(liste) === onceki) { console.log("değişiklik yok"); return; }
-  fs.writeFileSync(DOSYA, JSON.stringify({ guncel: new Date().toISOString(), model, haberler: liste }, null, 1) + "\n");
+  if (fs.existsSync(DOSYA) && JSON.stringify(liste) === onceki) { console.log("değişiklik yok"); if (!fs.existsSync(HAFIF)) hafifYaz(eski); return; }
+  const cikti = { guncel: new Date().toISOString(), model, haberler: liste };
+  fs.writeFileSync(DOSYA, JSON.stringify(cikti, null, 1) + "\n");
+  hafifYaz(cikti);
   console.log("kaydedildi:", liste.length, "haber");
+}
+
+// 2026-12-04 kullanıcı: "Evet, onu da küçült" — portalın ilk açılışı hızlansın. Ana dosya bu betiğin hafızası olduğu için aynen kalır;
+// portal tvplas_yedek_hafif.json okur: her bölümün en yeni HAFIF_ADET haberi + kalanların yalnızca kaynak kimlikleri (ku)
+// (portal menüleri en çok 24 haber gösterir; ku, yazılmış haberin ham akış kopyasını gizlemeye yeter).
+const HAFIF = DOSYA.replace(/\.json$/, "") + "_hafif.json", HAFIF_ADET = 40;
+function hafifYaz(veri) {
+  const sayac = {}, secilen = [], ku = new Set();
+  for (const x of [...(veri.haberler || [])].sort((a, b) => (b.t || "").localeCompare(a.t || ""))) {
+    sayac[x.kat] = (sayac[x.kat] || 0) + 1;
+    if (sayac[x.kat] <= HAFIF_ADET) secilen.push(x); else (x.u || []).forEach(k => ku.add(k));
+  }
+  secilen.forEach(x => (x.u || []).forEach(k => ku.delete(k)));
+  fs.writeFileSync(HAFIF, JSON.stringify({ guncel: veri.guncel, model: veri.model, haberler: secilen, ku: [...ku].sort() }));
 }
 
 main().catch(e => { console.error(e); process.exit(1); });
