@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-04T00:40:09.597Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-04T01:14:44.051Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-1yd2tn4",
@@ -124,6 +124,30 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "n6trlq"
+   ]
+  },
+  {
+   "id": "gh-14xvyki",
+   "kat": "Kıbrıs",
+   "b": "Yonpaş Metin Derinel Lisesi Kız Voleybol takımından büyük başarı",
+   "s": "Yonpaş Metin Derinel Lisesi Kız Voleybol takımı, Lefkoşa deplasmanında Yakın Doğu Koleji'ni mağlup ederek grubunu lider tamamladı.",
+   "p": [
+    "Yonpaş Metin Derinel Lisesi Kız Voleybol takımı, son dönemde sergilediği performans ve elde ettiği önemli başarılarla dikkatleri üzerine çekmeyi sürdürüyor. Disiplinli çalışmalarıyla öne çıkan ekip, voleybol branşındaki iddiasını her geçen gün artırıyor.",
+    "Takım, tecrübeli Beden Eğitimi öğretmeni Hasan Küdenler’in yönetiminde sahaya çıkıyor. Küdenler’in teknik direktörlüğünde başarılı sonuçlara imza atan sporcular, sezon boyunca istikrarlı bir grafik çizdi.",
+    "Son olarak Lefkoşa deplasmanında Yakın Doğu Koleji (YDK) ile karşı karşıya gelen Yonpaş Metin Derinel Lisesi, rakibini 3-0 gibi net bir skorla mağlup etti. Bu galibiyetle birlikte takım, grubunu lider olarak tamamlama başarısını gösterdi.",
+    "Grup aşamasını zirvede tamamlayan Yonpaş Metin Derinel Lisesi Kız Voleybol takımı, şimdi gözünü final müsabakalarına çevirdi. Şampiyonluk hedefiyle çalışmalarına devam eden oyuncuların motivasyonunun oldukça yüksek olduğu gözlemleniyor.",
+    "Okul yönetimi de elde edilen bu başarıya kayıtsız kalmadı ve resmi bir açıklama yayınladı. Yönetim tarafından yapılan açıklamada, “Bu güzel başarıda emeği geçen öğrencilerimizi ve öğretmenlerimizi gönülden tebrik ediyor, başarılarının devamını diliyoruz” ifadelerine yer verildi."
+   ],
+   "n": [
+    "Okul sporlarında elde edilen başarılar, genç sporcuların motivasyonunu ve okul aidiyetini artırıyor.",
+    "Grup liderliği, takımın final yolundaki iddiasını güçlendirerek şampiyonluk yolunda önemli bir avantaj sağlıyor.",
+    "Tecrübeli eğitmenler yönetimindeki disiplinli çalışma modelinin, sportif başarı üzerindeki olumlu etkisini kanıtlıyor."
+   ],
+   "t": "2026-12-03T20:53:55.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796331227-9060-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "14xvyki"
    ]
   },
   {
@@ -5298,30 +5322,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1ajamnc"
-   ]
-  },
-  {
-   "id": "gn-rhcigp",
-   "kat": "Güney",
-   "b": "Lüks konutları hedef alan hırsızlık çetesine drone ve sinyal kesici operasyonu",
-   "s": "Güney Kıbrıs'ta lüks evleri drone ve sinyal kesicilerle izleyerek soyan altı kişilik Gürcü çetesi, Baf'ta düzenlenen operasyonla çökertildi.",
-   "p": [
-    "Güney Kıbrıs'ta lüks konutları hedef alan bir hırsızlık çetesi, gerçekleştirdikleri soygunlarda teknolojik yöntemleri kullanarak dikkat çekti. Limasol'un Germasoye ve Ayios Athanasios bölgelerindeki lüks evleri hedef alan çete üyeleri, ev sakinlerini izlemek için havadan drone ve stratejik noktalara yerleştirdikleri sabit kameralardan faydalandı.",
-    "Çete, evlerin boş olduğundan emin olduktan sonra özel hırsızlık aletleri ve alarm sistemlerini devre dışı bırakan sinyal kesici cihazlar (signal jammers) kullanarak içeri girdi. Limasol Emniyet Müdür Yardımcısı Lefteris Kiriaku, çetenin yöntemlerini şu sözlerle açıkladı: 'Lüks villalara ve dairelere hiçbir zorlama izi bırakmadan giriyorlardı. Hırsızlıklar hedef odaklıydı. Hava araçlarıyla bölgeleri ve ev sakinlerinin hareketlerini uzaktan takip ediyorlardı.'",
-    "Polis tarafından çökertilen 33 ile 47 yaşları arasındaki altı Gürcü uyruklu şahıstan oluşan çetenin çalışma yöntemi, Güney Kıbrıs polis kayıtlarında daha önce görülmemiş bir profesyonellik seviyesine işaret ediyor. Çete üyeleri, Baf'ta kiraladıkları lüks bir villaya düzenlenen baskınla yakalandı.",
-    "Limasol Emniyet Müdür Yardımcısı Lefteris Kiriaku, grubun yurt dışından bu amaçla geldiğini belirterek, 'Çok profesyonel bir suç örgütüyle karşı karşıyayız. Başka ülkelerde de benzer suçlara karışıp karışmadıklarını belirlemek için Interpol ve Europol ile iş birliği içinde incelemelerimiz sürüyor' ifadelerini kullandı.",
-    "Limasol Adli Soruşturma Birimi (TAE) ekipleri, çetenin kullandığı lüks araçların takibi, istihbarat değerlendirmeleri ve güvenlik kamerası kayıtlarının incelenmesi sonucunda şüphelilere ulaştı. Yapılan aramalarda ele geçirilen mücevher, saat, nakit para ve çantaların toplam değerinin yarım milyon avroyu aştığı tahmin ediliyor."
-   ],
-   "n": [
-    "Lüks konut sahiplerinin güvenlik sistemlerini aşan yeni nesil hırsızlık yöntemlerine karşı dikkatli olmaları gerektiğini gösteriyor.",
-    "Uluslararası suç örgütlerinin Güney Kıbrıs'taki faaliyetlerine dair önemli bir emniyet başarısını yansıtıyor.",
-    "Çalınan 500 bin avro değerindeki eşyaların tespiti, mağdur vatandaşlar için hukuki sürecin başladığını ortaya koyuyor."
-   ],
-   "t": "2026-12-02T19:31:50.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/ipiccy_image-28.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-rhcigp"
    ]
   }
  ]
