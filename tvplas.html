@@ -576,6 +576,17 @@ h1.tv-marka{line-height:0}
 @media (prefers-color-scheme:dark){.manset-sayfalar{background:#15171c}.manset-sayfalar button{background:#1f2229;border-color:#2c3039;color:#eee}}
 @media (max-width:640px){.manset-ok{width:34px;height:52px;font-size:30px;top:calc(50% - 40px)}.manset-sayfalar{justify-content:flex-start;gap:6px}.manset-sayfalar button{width:30px;height:30px;font-size:12px}.manset-ust{padding-top:10px}}
 @media (prefers-reduced-motion:reduce){.manset-kare,.manset-kare img{transition:none}}
+/* 2026-12-04 kullanıcı: manşet yan sütunda, Yayın Akışı kutusunun yerinde (dar alana göre küçültülmüş yazılar ve düğmeler) */
+.sahne-yan .manset{border-radius:14px;box-shadow:none;container-type:inline-size}
+.sahne-yan .manset .mt-alt{font-size:clamp(11px,4.6cqw,16px)}
+.sahne-yan .manset .mt-rozet{font-size:clamp(9px,3.4cqw,13px)}
+.sahne-yan .manset .mt-yazi{bottom:26px}
+.sahne-yan .manset .mt-ayak{height:24px;font-size:10px;padding:0 10px}
+.sahne-yan .manset .manset-kare .mtab img.mt-logo{height:10px}
+.sahne-yan .manset .manset-ok{width:28px;height:44px;font-size:26px;top:calc(50% - 40px)}
+.sahne-yan .manset .manset-sayfalar{justify-content:flex-start;gap:5px;padding:8px}
+.sahne-yan .manset .manset-sayfalar button{width:26px;height:26px;font-size:11px}
+.sahne-yan .manset .manset-fb{top:8px;right:8px;padding:5px 10px;font-size:11px}
 /* Canlı yayın artık kendi menüsünde: menüde kırmızı yanıp sönen noktalı düğme, açılınca oynatıcı haber alanında */
 .menu button.menu-canli{color:#e8002d;display:inline-flex;align-items:center;gap:7px}
 .menu button.menu-canli .canli-nokta{width:8px;height:8px;background:#e8002d}
@@ -701,7 +712,7 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
 </div>
 <div class="ust-alt">
   <nav class="menu" aria-label="Bölümler">
-    <button data-k="Canlı">📰 MANŞETLER</button><!-- 2026-12-04 kullanıcı: manşet ile canlı yayın yer değiştirdi (canlı yayın üstte); eski hâli: class="menu-canli" + canli-nokta + CANLI YAYIN --><!-- 2026-12-04 kullanıcı: "canlı yayına başlıyorum" -> CANLI YAYIN menüsü yeniden görünür -->
+    <button data-k="Canlı" style="display:none">📰 MANŞETLER</button><!-- 2026-12-04: manşet yan sütunda, menü düğmesi gizli --><!-- 2026-12-04 kullanıcı: manşet ile canlı yayın yer değiştirdi (canlı yayın üstte); eski hâli: class="menu-canli" + canli-nokta + CANLI YAYIN --><!-- 2026-12-04 kullanıcı: "canlı yayına başlıyorum" -> CANLI YAYIN menüsü yeniden görünür -->
     <button data-k="Kıbrıs" class="aktif">KIBRIS</button>
     <button data-k="Güney">GÜNEY</button>
     <button data-k="Türkiye">TÜRKİYE</button>
@@ -2050,7 +2061,14 @@ document.querySelectorAll(".menu button").forEach(b => b.onclick = () => {
   if (bolum === "Canlı") (CANLI_USTTE ? mansetKutu : canliCerceve).scrollIntoView({ behavior: "smooth", block: "center" });
 });
 // 2026-12-04: canlı yayın üstte, manşet MANŞETLER menüsünde; yayın sayfa açılınca sessiz başlar
-if (CANLI_USTTE) { mansetKutu.remove(); canliAcik = true; canliAc(); }
+// 2026-12-04 kullanıcı (aynı gün): manşet yan sütunda Yayın Akışı'nın yerinde; Yayın Akışı şimdilik kaldırıldı (geri açmak için
+// akisKutu.hidden satırını silin), MANŞETLER menü düğmesi gizli
+if (CANLI_USTTE) {
+  const akisKutu = document.querySelector(".sahne-yan .akis");
+  akisKutu.before(mansetKutu); akisKutu.hidden = true; akisKutu.style.display = "none";
+  requestAnimationFrame(mansetSigdir);
+  canliAcik = true; canliAc();
+}
 // Yayın akışındaki "Şu an yayında" da canlı yayını açar; portal.../tvplas.html#canli bağlantısı doğrudan canlı yayınla açılır
 const canliMenuAc = () => CANLI_USTTE ? canliCerceve.scrollIntoView({ behavior: "smooth", block: "center" })
   : document.querySelector('.menu button[data-k="Canlı"]').click();
