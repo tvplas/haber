@@ -585,7 +585,7 @@ h1.tv-marka{line-height:0}
 @media (max-width:640px){.manset-ok{width:34px;height:52px;font-size:30px;top:calc(50% - 40px)}.manset-sayfalar{justify-content:flex-start;gap:6px}.manset-sayfalar button{width:30px;height:30px;font-size:12px}.manset-ust{padding-top:10px}}
 @media (prefers-reduced-motion:reduce){.manset-kare,.manset-kare img{transition:none}}
 /* 2026-12-04 kullanıcı: manşet yan sütunda, Yayın Akışı kutusunun yerinde (dar alana göre küçültülmüş yazılar ve düğmeler) */
-.sahne-yan .manset{border-radius:14px;box-shadow:none;container-type:inline-size;margin-bottom:14px}   /* 2026-12-04 kullanıcı: manşet ile hava/döviz/eczane arasında boşluk */
+.sahne-yan .manset{border-radius:14px;box-shadow:none;container-type:inline-size}
 .sahne-yan .manset .mt-alt{font-size:clamp(11px,4.6cqw,16px)}
 .sahne-yan .manset .mt-rozet{font-size:clamp(9px,3.4cqw,13px)}
 .sahne-yan .manset .mt-yazi{bottom:26px}
@@ -698,7 +698,8 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
       <span class="kur-baslik">💊 NÖBETÇİ ECZANE</span>
       <div class="kur-pencere"><div class="kur-akis" id="eczaneAkis"></div></div>
     </div>
-    <div class="arac">
+    <!-- 2026-12-04 kullanıcı: "bu bölüm gereksiz, kaldırınız" -> arama kutusu gizli (kodlar #ara'yı kullandığı için öğe duruyor; geri açmak için style'ı silin) -->
+    <div class="arac" style="display:none">
       <input id="ara" placeholder="Tüm bölümlerde ara (ör. Ercan, seçim, Mağusa)…">
     </div>
     <!-- 2026-11-15 kullanıcı: Haber ve Duyuru Gönder ile Yazar Girişi bu kartta (Yayın İzin Formu aynı gün kullanıcı isteğiyle kaldırıldı) -->
