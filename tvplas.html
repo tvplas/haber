@@ -116,6 +116,7 @@ main{max-width:1200px;margin:auto;padding:0 16px 40px;display:grid;grid-template
 /* 2026-11-25 kullanıcı: İletişim'de yalnızca "Yazı - Haber Gönder" kartı (logolu başlık, form ve WhatsApp düğmeleri) */
 .iletisim-kartlar.duyuru-kutu:has(.il-tek){grid-template-columns:1fr}
 .il-tek{max-width:560px;gap:8px}
+.il-form{display:block;width:100%;height:1400px;border:0;border-radius:12px;background:transparent;color-scheme:dark}   /* 2026-12-04 İletişim: gömülü Haber Gönder formu */
 .il-tek,.il-tek:hover{background:#000}   /* 2026-11-25 kullanıcı: kartın zemini siyah */
 .il-tek .il-ust{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .il-tek .il-logo{height:30px;width:auto;display:block}
@@ -1911,6 +1912,22 @@ function diz(ogeler, yap, reklamli) {
   return kartlar;
 }
 
+// 2026-12-04 kullanıcı: "İLETİŞİM menüsüne tıklandığında direk bu kart açılsın" -> haber-gonder.html formu sayfanın içinde
+// (aynı site, çerçeve yüksekliği formun boyuna göre ayarlanır; form taslağı tarayıcıda saklandığı için yazılanlar kaybolmaz)
+let ilCerceve = null;
+function iletisimFormu() {
+  if (ilCerceve) return ilCerceve;
+  const f = el("iframe", "il-form");
+  f.src = "haber-gonder.html?tur=haber&s=2&gomulu=1";
+  f.title = "Yazı - Haber Gönder";
+  f.addEventListener("load", () => {
+    try {
+      const d = f.contentDocument, boy = () => { f.style.height = (d.body.offsetHeight + 24) + "px"; };
+      boy(); new ResizeObserver(boy).observe(d.body);
+    } catch (e) { f.style.height = "1500px"; }
+  });
+  return ilCerceve = f;
+}
 function ciz() {
   const q = ara.value.trim().toLocaleLowerCase("tr");
   if (bolum === "Canlı") {
@@ -1949,7 +1966,7 @@ function ciz() {
   }
   if (!q && bolum === "İletişim") {
     const kutu = el("section", "il-bolum");
-    kutu.append(duyuruKutu);
+    kutu.append(iletisimFormu());   // 2026-12-04 kullanıcı: menüye tıklanınca doğrudan Yazı - Haber Gönder formu (eski kart: duyuruKutu)
     liste.replaceChildren(el("div", "bolum-baslik", "📞 İletişim · Yazı ve haber gönderin"), kutu);
     return;
   }
@@ -2539,7 +2556,7 @@ async function yukle(sessiz) {
     araReklam = reklamlar.filter(r => r !== ust);
     mansetCiz();
     // CANLI YAYIN açıkken otomatik yenileme oynatıcıyı yeniden çizmez (yayın kesilmesin)
-    if (bolum !== "Canlı" || ara.value.trim()) ciz();
+    if ((bolum !== "Canlı" && bolum !== "İletişim") || ara.value.trim()) ciz();   // İletişim'deki form da yeniden yüklenmesin (2026-12-04)
     document.getElementById("zaman").textContent =
       haberler.length + " haber · son güncelleme " + kac(veri.guncelleme);
     sonYukleme = Date.now();
