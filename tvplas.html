@@ -2370,7 +2370,9 @@ async function yukle(sessiz) {
         .catch(() => fetch(CANLI_SUNUCU + "/haber/tvplas_tum.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {})).catch(() => ({})),
       fetch(CANLI_SUNUCU + "/haber/yazarlar.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
       fetch(CANLI_SUNUCU + "/haber/fb_sayfa.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-      fetch("tvplas_yedek.json?t=" + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+      // 2026-12-04: yedeğin de hafif kopyası (bölüm başına en yeni 40 + eskilerin kaynak kimlikleri ku); yoksa tam dosya
+      fetch("tvplas_yedek_hafif.json?t=" + Date.now()).then(r => r.ok ? r.json() : Promise.reject())
+        .catch(() => fetch("tvplas_yedek.json?t=" + Date.now()).then(r => r.ok ? r.json() : {})).catch(() => ({}))]);
     ekSoz.catch(() => {});
     const r = await fetch(API + "?ziyaret=" + (sayilacakMi() ? "1" : "0"));
     const veri = await r.json();
@@ -2414,7 +2416,7 @@ async function yukle(sessiz) {
     const eskiKapsar = (sunucuJson && sunucuJson.ku) || [];   // hafif kopyada listelenmeyen eski yazıların kaynak kimlikleri
     const asilKapsar = new Set([...sunucuAsil.flatMap(x => x.u || []), ...eskiKapsar]);
     const sunucuYazi = [...sunucuAsil, ...((yedekJson && yedekJson.haberler) || []).filter(x => !(x.u || []).some(k => asilKapsar.has(k)))];
-    const kapsanan = new Set([...sunucuYazi.flatMap(x => x.u || []), ...eskiKapsar]);   // TVplas Haber olarak yazılmış kaynak haberler
+    const kapsanan = new Set([...sunucuYazi.flatMap(x => x.u || []), ...eskiKapsar, ...((yedekJson && yedekJson.ku) || [])]);   // TVplas Haber olarak yazılmış kaynak haberler
     const tum = (veri.haberler || []).filter(h => h.tur !== "Etkinlikler" && !kapsanan.has(kimlik(h))).map(h => {
       let tur = h.tur;
       if (tur === "Müzik") tur = "Magazin";   // 2026-11-22: Müzik menüsü kaldırıldı
