@@ -2543,9 +2543,12 @@ async function yukle(sessiz) {
       tur: kat, kat, alt: null, tvplas: true, th: true, thf: true });
     const thYazi = [...elleYazi.map(x => thKart(x, "TVplas Haber")), ...sunucuYazi.map(x => thKart(x, x.kat === "Müzik" ? "Magazin" : BOLUMLER.includes(x.kat) ? x.kat : null)).filter(h => h.kat)];   // 2026-11-24: sunucunun Müzik haberleri Magazin'e (Müzik menüsü yok), bilinmeyen bölüm atlanır; önceden Kıbrıs menüsüne ve manşete düşüyordu
     for (let tur = 0; tur < 2; tur++) {   // bütün haberler arasında aynı olay tek (köşe yazıları ve fotoğraflar hariç); ikinci tur kalanlarla yeniden tartar
-      const atilan = tekleTum([...tum.filter(h => h.kat !== "Yazarlar" && h.kat !== "Fotoğraflar"), ...thYazi, ...tvh.filter(h => h.v)]);
+      const atilan = tekleTum([...tum.filter(h => h.kat !== "Yazarlar" && h.kat !== "Fotoğraflar"), ...thYazi]);   // 2026-12-04: haber videoları teklemeye girmez (yazısı başka menüde olsa da VİDEO'da kalır)
       for (const d of [tum, thYazi, tvh]) for (let i = d.length - 1; i >= 0; i--) if (atilan.has(d[i])) d.splice(i, 1);
     }
+    // 2026-12-04 kullanıcı: "haber videolarını video menüsüne koyabilirsin" -> bültenin haber videoları (önceden menüsü olmayan
+    // "TVplas Haber" bölümündeydi, görünmüyordu) VİDEO menüsünde
+    tvh.forEach(h => { if (h.v) { h.kat = "Video"; h.tur = "Video"; } });
     [...benim, ...tum, ...tvh, ...thYazi].forEach(h => {
       h.ekBolum = [];
       // 2026-11-24: videolu haberler artık Video menüsüne çapraz eklenmez (her menü yalnızca kendi haberleri)
@@ -2559,7 +2562,7 @@ async function yukle(sessiz) {
     haberler = haberler.filter(h => h.kat && (VIDEO_HABER_ACIK || !(h.v || h.vu || h.kat === "Video")) && (!(h.kat === "Kıbrıs" && (h.v || h.vu)) || benim.includes(h)));   // 2026-11-24: menüsü olmayan haber hiçbir menüde çıkmaz
     // 2026-11-19 kullanıcı: "kıbrıs haberleri neden 24 adet değil?" -> son teklemesi 24'e kesmeden ÖNCE yapılır
     // (önceden kesimden sonra yapılıyordu, atılan benzerler yüzünden menü 21'e düşüyordu)
-    { const at = tekleTum(haberler.filter(h => h.kat !== "Yazarlar" && h.kat !== "Fotoğraflar" && !(h.tvplas && !h.th))); if (at.size) haberler = haberler.filter(h => !at.has(h)); }
+    { const at = tekleTum(haberler.filter(h => h.kat !== "Yazarlar" && h.kat !== "Fotoğraflar" && h.kat !== "Video" && !(h.tvplas && !h.th))); if (at.size) haberler = haberler.filter(h => !at.has(h)); }
     // Her menüde en çok 24 haber (panelden eklenen kendi haberlerimiz önce sayılır ve her zaman kalır)
     const menuAdet = {};
     // 2026-11-19 kullanıcı: "kıbrıs menüsünde bu haber takılıp kaldı" (panelden 3 Kasım'da eklenen haber hep duruyordu).
