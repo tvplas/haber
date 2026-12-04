@@ -5,6 +5,7 @@
 // 2026-11-29: Güney menüsünün haberlerini de yazar (Rum basını RSS akışları, aşağıda GUNEY_KAYNAK).
 // Kullanım: node .github/yedek_yazici.mjs tvplas_yedek.json   (DENEME=1: 1 Kıbrıs + 1 Güney haberi yazar, günlüğe döker, dosyaya yazmaz)
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 
 const API = "https://script.google.com/macros/s/AKfycbxB5rIkSgfjGzjRGLnAyvz72DFYdCCpEc2PtzZo5xxS65w5SrEeNZltzILxQG7FUetUIg/exec";
 const SUNUCU = "https://2-29-142-134.sslip.io/haber/tvplas_tum.json";
@@ -307,6 +308,9 @@ function hafifYaz(veri) {
   }
   secilen.forEach(x => (x.u || []).forEach(k => ku.delete(k)));
   fs.writeFileSync(HAFIF, JSON.stringify({ guncel: veri.guncel, model: veri.model, haberler: secilen, ku: [...ku].sort() }));
+  // iş akışının "kaydet" adımı yalnızca tvplas_yedek.json'u ekliyor (iş akışı dosyası depo anahtarıyla değiştirilemiyor);
+  // hafif kopya burada sahnelenir, aynı commit'e girer
+  if (process.env.GITHUB_ACTIONS) try { execFileSync("git", ["add", HAFIF]); } catch (e) { console.log("hafif kopya eklenemedi:", e.message); }
 }
 
 main().catch(e => { console.error(e); process.exit(1); });
