@@ -117,6 +117,13 @@ main{max-width:1200px;margin:auto;padding:0 16px 40px;display:grid;grid-template
 .iletisim-kartlar.duyuru-kutu:has(.il-tek){grid-template-columns:1fr}
 .il-tek{max-width:560px;gap:8px}
 .il-form{display:block;width:100%;height:1400px;border:0;border-radius:12px;background:transparent;color-scheme:dark}   /* 2026-12-04 İletişim: gömülü Haber Gönder formu */
+/* 2026-12-04 kullanıcı: form açılır pencerede (pop-up); form pencerenin içinde kayar */
+dialog#ilPencere{width:min(860px,calc(100% - 20px));max-width:none;height:calc(100% - 40px);max-height:none;padding:0;border:1px solid rgba(255,255,255,.12);border-radius:18px;background:#0e0f14;overflow:hidden}
+dialog#ilPencere[open]{display:block}
+dialog#ilPencere::backdrop{background:rgba(6,8,12,.75);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+dialog#ilPencere .il-form{height:100%!important;border-radius:0}
+dialog#ilPencere .il-kapat{position:absolute;z-index:2;top:10px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:#e8002d;color:#fff;font-size:18px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+@media (max-width:640px){dialog#ilPencere{width:100%;height:100%;max-height:100%;border-radius:0;border:0}}
 .il-tek,.il-tek:hover{background:#000}   /* 2026-11-25 kullanıcı: kartın zemini siyah */
 .il-tek .il-ust{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .il-tek .il-logo{height:30px;width:auto;display:block}
@@ -2069,7 +2076,21 @@ document.querySelectorAll("a.haber-gonder, a.yazar-giris, a.izin-form, a.il-habe
 // 2026-11-17 kullanıcı: bu kutu yayın yanından kalkar, yalnızca İLETİŞİM menüsünde görünür (düğme davranışları korunur)
 const duyuruKutu = document.querySelector(".duyuru-kutu");
 duyuruKutu.remove();
+// 2026-12-04 kullanıcı: "kart pop-up olarak açılsın" -> İLETİŞİM menüsü Yazı - Haber Gönder formunu sayfanın üstünde açılır
+// pencerede gösterir (açık olan menü değişmez). Pencere bir kez kurulur; kapatıp açınca yazılanlar yerinde kalır.
+let ilPencere = null;
+function iletisimAc() {
+  if (!ilPencere) {
+    ilPencere = el("dialog"); ilPencere.id = "ilPencere"; ilPencere.setAttribute("aria-label", "Yazı - Haber Gönder");
+    const kapat = el("button", "il-kapat", "✕"); kapat.type = "button"; kapat.setAttribute("aria-label", "Kapat"); kapat.onclick = () => ilPencere.close();
+    ilPencere.append(kapat, iletisimFormu());
+    ilPencere.addEventListener("click", e => { if (e.target === ilPencere) ilPencere.close(); });   // pencerenin dışına tıklayınca kapanır
+    document.body.append(ilPencere);
+  }
+  if (!ilPencere.open) ilPencere.showModal();
+}
 document.querySelectorAll(".menu button").forEach(b => b.onclick = () => {
+  if (b.dataset.k === "İletişim") return iletisimAc();
   document.querySelectorAll(".menu button").forEach(x => x.classList.toggle("aktif", x === b));
   bolum = b.dataset.k;
   ara.value = "";
