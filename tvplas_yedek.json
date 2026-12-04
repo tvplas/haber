@@ -1,7 +1,100 @@
 {
- "guncel": "2026-12-04T07:59:13.542Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-04T08:24:19.443Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-1mpja8v",
+   "kat": "Güney",
+   "b": "Baf'ta 1 milyon euroluk infaz planı: Dört cinayet için gelen iki İsveçli yakalandı",
+   "s": "Baf'ta dört kişiye yönelik cinayet sözleşmesini yerine getirmek üzere Güney Kıbrıs'a geldikleri ve yaklaşık 1 milyon euro alacakları tespit edilen iki İsveç vatandaşı tutuklandı.",
+   "p": [
+    "Baf'ta polisin yürüttüğü cinayet amaçlı komplo soruşturması kapsamında, Güney Kıbrıs'a kiralık katil olarak geldikleri değerlendirilen 24 ve 22 yaşlarındaki iki İsveç vatandaşı gözaltına alındı. Biri 24 yaşında erkek, diğeri 22 yaşında kadın olan iki zanlının, ülkede dört ayrı infazı gerçekleştirmek amacıyla komplo kurdukları belirlendi. Şüphelilerin bu ölüm sözleşmeleri karşılığında toplamda bir milyon euroya yaklaşan bir meblağ alacakları saptandı.",
+    "Soruşturmada elde edilen verilere göre, iki şüphelinin cinayet planlarını hayata geçirmek üzere 20 Kasım tarihinde Güney Kıbrıs'a giriş yaptığı tespit edildi. Zanlıların hedeflerini adım adım izledikleri süreçte polise gelen acil bir ihbar operasyonu başlattı.",
+    "Olay, 3 Aralık Perşembe akşamı saat 20.00'den hemen önce bir polis memuruna iletilen bilgiyle ortaya çıktı. İhbarda, Aşağı Baf bölgesinde arabasıyla seyir halinde olan bir erkeğin kiralık araç kullanan iki kişi tarafından takip edildiği ve söz konusu kişinin tehlike altında olabileceği bildirildi.",
+    "Gelen ihbar üzerine derhal harekete geçen polis ekipleri, bölgedeki iki aracı tespit ederek kiralık aracı kontrol amacıyla durdurdu. Zanlılar üzerinde yapılan aramada, 24 yaşındaki erkeğin tasarrufunda namlusunda kurşun bulunan dolu bir tabanca ele geçirildi ve şahıs suçüstü yakalanarak etkisiz hale getirildi.",
+    "Ele geçirilen silahın ardından derinleştirilen soruşturmada elde edilen bulgular, cinayet amaçlı komplo iddialarını güçlendirdi. Baf Kaza Adli Soruşturma Şubesi (TAE) tarafından yürütülen tahkikat çerçevesinde her iki şüpheli hakkında yargı makamlarından tutuklama emirleri çıkarılarak tutuklama işlemleri tamamlandı."
+   ],
+   "n": [
+    "Baf'ta polisin zamanında müdahalesiyle dört farklı kişiyi hedef alan yaklaşık bir milyon euroluk suikast planı önlendi.",
+    "Yakalanan zanlılardan birinin üzerinde dolu tabanca ele geçirilmesi olası bir infazı engelledi.",
+    "Yabancı uyruklu şüphelilerin 20 Kasım'dan beri adada iz sürdüğü tespit edilerek olay çok yönlü soruşturmaya alındı."
+   ],
+   "t": "2026-12-04T08:01:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570287/astynomia.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1mpja8v"
+   ]
+  },
+  {
+   "id": "gn-osdldu",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs ile Mısır çalışma alanındaki iş birliğini güçlendiriyor",
+   "s": "Rum Çalışma ve Sosyal Sigortalar Bakanı Marinos Musiuttas’ın Kahire temaslarında, Güney Kıbrıs ile Mısır arasındaki iş birliğinin artırılması ve ikili ilişkilerin geliştirilmesi ele alındı.",
+   "p": [
+    "Rum Çalışma ve Sosyal Sigortalar Bakanı Marinos Musiuttas, 2 ve 3 Aralık 2026 tarihlerinde Mısır'ın başkenti Kahire’ye bir çalışma ziyareti gerçekleştirdi. Ziyaret kapsamında Güney Kıbrıs ile Mısır arasında çalışma alanındaki iş birliğinin genişletilmesi ve ikili ilişkilerin daha da güçlendirilmesi konuları masaya yatırıldı.",
+    "Rum Çalışma Bakanlığı tarafından yapılan açıklamada, Bakan Musiuttas'ın iki ülke ilişkilerinde kaydedilen olumlu ivmeyi yerinde tespit ederek temaslarının ardından Güney Kıbrıs'a döndüğü bildirildi. Kahire'deki temasların genel seyrinin ikili ortaklığı daha ileriye taşıyacak nitelikte olduğu aktarıldı.",
+    "Ziyaret sırasında Mısırlı mevkidaşı Hasan Raddad İbrahim El Sayed ile bir araya gelen Musiuttas, Güney Kıbrıs ile Mısır arasında imzalanmış olan Mutabakat Zaptı'nın uygulama sürecindeki ilerlemeleri değerlendirdi. Gerçekleştirilen görüşmede taraflar arasında yeni iş birliği alanlarının belirlenmesi konusu da ön plana çıkarıldı.",
+    "Bakanlık açıklamasında, Mutabakat Zaptı’nın bugüne kadarki uygulama aşamalarının iki bakanlık arasındaki sistematik iş birliğinin ve esaslı bir iletişim kanalının sürdürülmesinin önemini ortaya koyduğu vurgulandı. Gerçekleşen temasların yalnızca çalışma hayatı ile sınırlı kalmadığı, Lefkoşa ile Kahire arasındaki ilişkileri pekiştirmeye yönelik daha geniş kapsamlı siyasi iradeyi de yansıttığı belirtildi.",
+    "Açıklamada ikili ilişkilere dair, \"Ayrı politika alanlarında iş birliğinin sürekli olarak geliştirilmesi, iki ülkenin yakın bağlarının somut bir ifadesini teşkil etmekte ve stratejik ortaklıklarının daha da pekiştirilmesine katkı sağlamaktadır\" ifadelerine yer verildi.",
+    "Rum Çalışma Bakanlığı son olarak, Güney Kıbrıs'ın Mısır ile iş birliğini güçlendirme konusundaki kararlılığını koruduğunu kaydetti. Bu doğrultuda yakın ikili ilişkilerin sunduğu imkanların daha iyi değerlendirilmesi ve karşılıklı somut yarar sağlayacak girişimlerin teşvik edilmesinin hedeflendiği ifade edildi."
+   ],
+   "n": [
+    "Güney Kıbrıs ile Mısır arasında çalışma ve istihdam alanında yürütülen Mutabakat Zaptı'nın uygulama süreci hızlandırılıyor.",
+    "İki ülke arasındaki stratejik ortaklık, çalışma ve sosyal güvenlik alanlarındaki yeni iş birliği adımlarıyla derinleştiriliyor.",
+    "Lefkoşa ile Kahire yönetimleri arasındaki kurumsal ve bakanlıklar arası diyalog mekanizmalarının güçlendirilmesi hedefleniyor."
+   ],
+   "t": "2026-12-04T07:59:29.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/02/marinos-mousiouttas-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-osdldu"
+   ]
+  },
+  {
+   "id": "gn-2r1i0u",
+   "kat": "Güney",
+   "b": "Larnaka Havalimanı'nda 23 kilogramdan fazla esrar ele geçirildi",
+   "s": "Tayland'dan Katar aktarmalı olarak Larnaka Havalimanı'na gelen 22 yaşındaki bir yolcu, valizinde 23,5 kilogram esrarla yakalandı.",
+   "p": [
+    "Larnaka Havalimanı'nda gerçekleştirilen operasyonda, uyuşturucu madde kaçakçılığı şüphesiyle 22 yaşındaki bir yolcu gözaltına alındı. Perşembe günü Tayland'dan Katar aktarmalı olarak Güney Kıbrıs'a giriş yapan şahsın valizinde yapılan aramalarda yüksek miktarda uyuşturucu madde tespit edildi.",
+    "Güney Kıbrıs Gümrük Dairesi tarafından Cuma günü yapılan resmi açıklamada, yolcunun bagajında toplam 23,5 kilogram ağırlığında esrar bulunduğu duyuruldu. Söz konusu uyuşturucu maddelerin 21 ayrı hava geçirmez plastik poşet içerisinde saklandığı belirtildi.",
+    "Gümrük yetkilileri tarafından el konulan uyuşturucu maddeler, incelenmek üzere emniyet birimlerine teslim edildi. Olayla ilgili başlatılan soruşturma süreci polis ekipleri tarafından titizlikle yürütülüyor.",
+    "Polis soruşturmasının ana odağını, Güney Kıbrıs'a getirilen bu uyuşturucu sevkiyatının teslim alıcısı veya alıcılarının kimliklerinin belirlenmesi oluşturuyor. Emniyet güçleri, uyuşturucu ağının bağlantılarını ortaya çıkarmak için çalışmalarını sürdürüyor."
+   ],
+   "n": [
+    "Uluslararası uyuşturucu kaçakçılığı rotalarının Güney Kıbrıs üzerindeki etkisini göstermesi açısından önem taşıyor.",
+    "Havalimanlarındaki güvenlik denetimlerinin uyuşturucu trafiğini önlemedeki kritik rolünü ortaya koyuyor."
+   ],
+   "t": "2026-12-04T07:52:19.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Cannabis_Lca-Air_20261203.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-2r1i0u"
+   ]
+  },
+  {
+   "id": "gn-1xxbytr",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta çocuklar için yeni yıl ve tiyatro etkinlikleri başlıyor",
+   "s": "Aralık ayı boyunca Güney Kıbrıs genelinde minik izleyiciler için Yunanca, Rusça ve İngilizce dillerinde çeşitli tiyatro, pandomim ve kukla gösterileri sahnelenecek.",
+   "p": [
+    "Aralık ayının gelmesiyle birlikte adanın güneyinde çocuklara yönelik şenlikli etkinlik takvimi hareketlendi. Genç izleyicileri eğlendirmek amacıyla Yunanca, Rusça ve çift dilli prodüksiyonlar farklı kentlerde sahneye taşınıyor. Bu kapsamdaki ilk etkinlik, 5 Aralık Cumartesi günü Limasol'daki İpsonas Belediye Tiyatrosu'nda Rusça olarak izleyicilerle buluşacak. V. İlyuhov'un eserinden uyarlanan ve Yeni Yıl'ı kurtarmak için el ele veren orman hayvanları ile masal kahramanlarını anlatan \"Once on a Cold Winter’s Time\" adlı oyun, saat 11.30'da tek bir temsil olarak sunulacak. Gösterinin biletleri 'soldoutticketbox.com' üzerinden temin edilebilecek ve dileyenler '96-812495' numaralı telefondan bilgi alabilecek.",
+    "Hafta sonu programı kapsamında 6 Aralık Pazar günü Baf'ta ailelere yönelik bir pandomim prodüksiyonu sahnelenecek. Stage One Tiyatro Grubu'nun her yıl düzenlediği kış prodüksiyonu bu defa Emba Tiyatrosu'nda hayat bulacak. Amatör bir oyuncu kadrosunun yer aldığı İngilizce oyun \"Camelot & The Knights Of The Desk\", şarkılar, danslar ve eğlenceli esprilerle her yaştan seyirciye hitap edecek. Pazar günü saat 15.00'teki prömiyerin ardından gösterimler, 8-12 Aralık tarihleri arasında her akşam saat 19.30'da devam edecek. Bu etkinliğin bilet fiyatları yetişkinler için 15 avro, çocuklar için ise 8 avro olarak belirlenirken, biletler 'stageonetheatre.net' adresi üzerinden satışa sunuluyor.",
+    "Pazar gününün bir diğer etkinliği ise kukla tiyatrosu meraklısı çocuklara hitap ediyor. Lefkoşa'nın güneyinde yer alan Limbya köyündeki Akropol Tiyatrosu, Kıbrıs Rum lehçesinde sahnelenecek \"Ririkos\" adlı kukla oyununa ev sahipliği yapacak. Yerel besteci Kostas Kakoyannis'in sevilen Noel şarkısı ve masalından uyarlanan yapım, 6 Aralık sabahı saat 11.00'de iki yaş ve üzeri çocuklarla buluşacak. Gösterinin biletleri 'soldoutticketbox.com' üzerinden satışa çıkarıldı.",
+    "Kukla oyunu, geyik Rudolf'u kıskanan ve bu konuda büyük bir sitemi olan Kıbrıslı bir eşeğin hikâyesini sahneye taşıyor. Kahraman eşek, Noel Baba'yı kendisini kızağına alması ve hediyeleri dağıtmasına yardım etmesi için her yolu deneyerek ikna etmeye çalışıyor. Komik ve beklenmedik durumlarla dolu bir yolculuğa dönüşen anlatı, minik izleyicilere özgünlüğün değerini, kendini olduğu gibi kabul etmeyi ve Noel'in gerçek anlamını aktarmayı amaçlıyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta aileler ve çocuklar için çok dilli ve çeşitli kültürel etkinlik olanakları sunuluyor.",
+    "Aralık ayı boyunca Limasol, Baf ve Lefkoşa'nın güneyinde sahnelenecek oyunlarla çocuklara eğlenceli ve eğitici içerikler sağlanıyor."
+   ],
+   "t": "2026-12-04T07:51:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Once-on-a-Cold-Winters-Time-copy.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1xxbytr"
+   ]
+  },
   {
    "id": "gn-1jtzqui",
    "kat": "Güney",
@@ -201,6 +294,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-188j6r5"
+   ]
+  },
+  {
+   "id": "gn-1jvansd",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs soğuk ve yağışlı havanın etkisinde: Yağmur, fırtına ve kar bekleniyor",
+   "s": "Bölgeyi etkisi altına alan alçak basınç sistemi nedeniyle Güney Kıbrıs genelinde yağmur ve fırtına, yüksek dağlık kesimlerde ise kar yağışı bekleniyor.",
+   "p": [
+    "Güney Kıbrıs'ı etkisi altına alan alçak basınç sistemi bölgede etkisini sürdürmeye devam ediyor. Gün boyunca havanın parçalı ve zaman zaman çok bulutlu olması öngörülürken, ilk saatlerde özellikle batı ve kuzey kesimlerde yerel yağmurlar ile gök gürültülü fırtınaların görüleceği bildirildi. Günün ilerleyen saatlerinde ise yağış ve fırtınaların ada geneline yayılması bekleniyor.",
+    "Meteorolojik değerlendirmelere göre, en yüksek dağlık bölgelerde yer yer kar veya karla karışık yağmur ihtimali bulunuyor. Rüzgârın ilk etapta güneybatıdan kuzeybatıya doğru hafif ve orta kuvvette 3 ila 4 bofor şiddetinde eseceği, akşamüstü saatlerinde ise yön değiştirerek kuzeybatı ile kuzeydoğudan aynı kuvvette esmeyi sürdüreceği aktarıldı. Denizlerin ise az dalgalı ila dalgalı olacağı tahmin ediliyor.",
+    "Hava sıcaklığının gün içinde iç kesimlerde 17 dereceye, kıyı şeritlerinde yaklaşık 18 dereceye kadar çıkması, en yüksek dağlık alanlarda ise 6 derece civarında seyretmesi bekleniyor. Gece saatlerinde ise havanın parçalı bulutlu kalacağı, kıyı bölgelerinde yerel yağmur geçişlerinin olabileceği belirtildi. Rüzgârın gece kuzeybatı ve kuzeydoğudan 3 ila 4 bofor hızında eseceği ve denizin az dalgalı olacağı ifade edildi.",
+    "Gece en düşük sıcaklıkların iç kesimlerde 7, kıyılarda 9 ve yüksek dağlık kesimlerde 1 dereceye kadar gerileyeceği, yüksek dağlarda yerel olarak don hadisesinin meydana gelebileceği aktarıldı. Cumartesi günü havanın parçalı bulutlu seyredeceği, özellikle dağlık alanlarda münferit yağmurlar ile Trodos'un en yüksek zirvelerinde kar veya karla karışık yağmur görülebileceği kaydedildi.",
+    "Pazar günü havanın çoğunlukla bulutlu olacağı, yerel yağmurlar, fırtınalar ve Trodos'un en yüksek noktalarında kar veya karla karışık yağışın süreceği bildirildi. Pazartesi günü de parçalı bulutlu hava ile birlikte münferit yağışlar ve yükseklerde kar yağışının devam etmesi bekleniyor. Sıcaklıkların pazar gününe kadar mevsim normallerinin biraz altında kalarak kayda değer bir değişiklik göstermeyeceği, pazartesi gününden itibaren ise düşüşe geçeceği açıklandı."
+   ],
+   "n": [
+    "Alçak basınç sisteminin etkisiyle ada genelinde fırtına ve yağışlar etkili olacak.",
+    "Trodos'un zirvelerinde kar ve karla karışık yağmur beklenirken, geceleri don tehlikesi bulunuyor.",
+    "Sıcaklıklar hafta sonu mevsim normallerinin altında kalacak ve pazartesi günü daha da düşecek."
+   ],
+   "t": "2026-12-04T05:47:11.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/01/kryo-mpoufan.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1jvansd"
    ]
   },
   {
@@ -5216,127 +5333,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-12q88j1"
-   ]
-  },
-  {
-   "id": "gn-1vwpro3",
-   "kat": "Güney",
-   "b": "Sosyal Medya Kullanımının Azaltılması Yalnızlık Hissini Düşürüyor mu?",
-   "s": "Kanada'daki bilim insanları tarafından yürütülen araştırmalar, sosyal medya kullanım süresinin sınırlandırılmasının, özellikle ruh sağlığı sorunları yaşayan gençlerde yalnızlık hissini azalttığını ortaya koydu.",
-   "p": [
-    "Kanada'da görev yapan bilim insanları, sosyal medya kullanımının kısıtlanmasının, halihazırda kaygı veya depresyon belirtileri gösteren gençlerin yalnızlık hissi üzerindeki etkilerini inceledi. İnsanları birbirine yaklaştırmak amacıyla oluşturulan bu platformların kullanım süresinin azaltılmasının, kişilerin kendilerini daha az yalnız hissetmelerine yardımcı olup olmayacağı araştırıldı.",
-    "Klinik deneye başlangıçta 260 genç katıldı ve bu kişiler rastgele iki farklı gruba ayrıldı. İlk gruptaki katılımcılardan, üç hafta boyunca sosyal ağ kullanımını günlük bir saatle sınırlandırmaları istendi; ikinci gruptaki katılımcılara ise herhangi bir kısıtlama getirilmedi.",
-    "Deneyi toplamda 219 genç tamamladı ve yalnızlık hissiyle ilgili analiz sonuçları Journal of Affective Disorders adlı bilimsel dergide yayımlandı. İlk gruptaki katılımcıların sosyal ağlarda geçirdikleri süreyi günlük ortalama 78 dakika azalttıkları ve böylece kullanımlarını yaklaşık yüzde 50 oranında düşürdükleri belirlendi.",
-    "Üç haftalık sürenin sonunda, kullanımını kısıtlayan gençlerin, sosyal ağları sınırsızca kullanmaya devam edenlere kıyasla yalnızlık hissinde daha fazla azalma yaşadıkları görüldü. Bu iyileşmenin boyutu küçük olsa da istatistiksel olarak anlamlı bulundu. Ayrıca sonucun, katılımcıların cinsiyetine veya kendilerini başkalarıyla kıyaslama eğilimlerine göre önemli bir farklılık göstermediği saptandı.",
-    "Social Psychiatry and Psychiatric Epidemiology dergisinde yayımlanan daha geniş kapsamlı bir bilimsel analiz ise farklı sonuçlar sundu. Bu kapsamda, toplam 81 bin 344 ergen ve genç yetişkinin yer aldığı 59 çalışmanın verileri bilim insanları tarafından incelendi.",
-    "Yapılan analizler sonucunda, sosyal medyanın sorunlu kullanımının, gençlerin bu platformlarda geçirdikleri süreden çok daha güçlü bir şekilde yalnızlık hissiyle ilişkili olduğu ortaya çıktı. Bu bulgu, bir gencin sosyal ağlarda geçirdiği saatlerin yanı sıra, bu platformlarla kurduğu ilişkinin değerlendirilmesinin önemini vurguluyor.",
-    "Kanadalı bilim insanlarına göre, sosyal medya kullanımının sınırlandırılması, ruh sağlığı sorunları yaşayan gençlerde yalnızlıkla mücadele için daha geniş bir yaklaşımın parçası olabilir. Ancak kaydedilen iyileşmenin uzun vadede korunup korunmadığı ve günlük bir saatlik sınırın tüm gençler için en uygun limit olup olmadığı henüz belirlenmiş değil."
-   ],
-   "n": [
-    "Sosyal medya kullanım süresinin azaltılmasının, kaygı ve depresyon yaşayan gençlerde yalnızlık hissini azalttığının bilimsel olarak kanıtlanması.",
-    "Yalnızlık hissi üzerinde, platformda geçirilen süreden ziyade 'sorunlu kullanım' alışkanlıklarının daha etkili olduğunun saptanması.",
-    "Ruh sağlığı sorunları yaşayan gençler için dijital sınırlamaların tedavi süreçlerine dahil edilebilme potansiyelinin ortaya çıkması."
-   ],
-   "t": "2026-12-03T06:05:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/efivos-kinito-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1vwpro3"
-   ]
-  },
-  {
-   "id": "gn-ad3pfo",
-   "kat": "Güney",
-   "b": "AKEL ve Çok Çocuklu Aileler Rum Yönetimi'nin Aile Politikalarını Eleştirdi",
-   "s": "AKEL ve Pan-Kıbrıs Çok Çocuklu Aileler Örgütü, Rum Yönetimi'nin aile ve çocuk destek politikalarının yetersiz olduğunu belirterek harcamaların AB ortalamasının çok altında kaldığını savundu.",
-   "p": [
-    "AKEL, Rum Yönetimi'nin aile ve çocuklara yönelik sosyal politikalarını sert bir dille eleştirdi. Parti, Rum Yönetimi'nin çocuklu ailelere yönelik olağanüstü desteklerle sosyal etkisini artırmaya çalıştığı bir dönemde, mevcut önlemlerin etkinliğinin sorgulanması gerektiğini belirtti. Aynı zamanda Pan-Kıbrıs Çok Çocuklu Aileler Örgütü de Çocuk Yardımı'nda öngörülen değişikliklerin çok çocuklu ailelerin ihtiyaçlarını gerçek anlamda karşılamadığını ifade etti.",
-    "AKEL Genel Sekreteri Stefanos Stefanou, düzenlediği basın toplantısında Güney Kıbrıs'ın aile ve çocuklar için ayırdığı kaynakların AB ortalamasının belirgin şekilde altında olduğunu vurguladı. Hayat pahalılığı ve artan yaşam maliyetlerinin hane halkına yük olduğu bir dönemde, devlet desteğinin yetersiz kaldığını savunan Stefanou, \"Devletimiz, Kıbrıs toplumunun ve özellikle gençlerin ve çalışanların hak ettiği, beklediği kaynaklara, politikalara, yapılara ve altyapıya sahip modern bir aile politikasına sahip olmaktan çok uzaktır\" dedi.",
-    "Partinin sunduğu öneriler arasında annelik, babalık ve ebeveyn izinlerinin tam maaş karşılığıyla güçlendirilmesi yer alıyor. Ayrıca yerel yönetimler aracılığıyla kamuya ait ve ekonomik olarak erişilebilir kreş ağının kurulması ile doğum yardımlarının kademeli hale getirilmesi talep ediliyor. Bu kapsamda ilk çocuk için 5.000 Euro, ikinci çocuk için 10.000 Euro ve üçüncü çocuk için 15.000 Euro tutarında tek seferlik doğum yardımı yapılması öneriliyor.",
-    "AKEL, bu kapsamlı aile politikasının finansmanının zenginlik vergisi, büyük gayrimenkul vergisi ve bankaların aşırı kârlarının vergilendirilmesi yoluyla sağlanması çağrısında bulundu. AKEL Milletvekili ve Rum Temsilciler Meclisi Çalışma Komitesi Başkanı Giorgos Koukoumas ile partinin Sosyal Politika Bölüm Başkanı Evanthia Savva da Çocuk Yardımı yasasının gerçek ihtiyaçlara cevap vermediğini belirtti. Koukoumas, mecliste görüşülen yasanın hak sahiplerini genişletmesine rağmen, diğer tüm konularda toplumun beklentilerinin çok altında kaldığını ve hayal kırıklığı yarattığını söyledi.",
-    "Giorgos Koukoumas, tek ebeveynli ailelerin dışlandığını, artışların yetersiz olduğunu ve seçim öncesi taahhütlerin yerine getirilmediğini ifade ederek, ağır hastalığı olan çocukların ebeveynlerinin haklarının güçlendirilmesi gerektiğini vurguladı. Evanthia Savva ise aile politikasının sadece iletişim duyurularıyla sınırlı kalamayacağını belirterek, gelir skalalarının orta sınıf aileleri de kapsayacak şekilde genişletilmesini, yardımların modern ihtiyaçlara göre revize edilmesini, üç çocuklu ailelerin, öğrencilerin ve tek ebeveynli ailelerin desteklenmesini ve hak sahiplerini engelleyen kısıtlamaların kaldırılmasını istedi.",
-    "Pan-Kıbrıs Çok Çocuklu Aileler Örgütü Başkan Yardımcısı Ioannikios Fakas, devletin yoksullukla mücadeleyi, çocuklu ve özellikle çok çocuklu aileleri desteklemekle karıştırdığını savundu. Fakas, \"Düşük gelirlerin desteklenmesi gereklidir ancak aile politikası, her ailenin kaç çocuk büyüttüğünü ve bugün onları büyütmenin maliyetinin ne kadar olduğunu dikkate alan kendi kriterlerine ihtiyaç duyar\" dedi. Fakas ayrıca, AB'de aile ve çocuk harcamalarının %26'sının gelir veya diğer ekonomik kriterlere dayalı olduğunu, ancak Güney Kıbrıs'ta bu oranın %64,8'e ulaştığını belirtti.",
-    "Eurostat'ın 2022-2025 dönemi verilerine değinen Ioannikios Fakas, sosyal yardımların payı konusunda Güney Kıbrıs'ın 2022 ve 2023'te sonuncu, 2024 ve 2025'te ise sondan ikinci sırada olduğunu açıkladı. Bu dört yılın her birinde, her 100 Euro'luk sosyal yardım başına aile ve çocuklar için 5 Euro'dan az kaynak ayrılırken, AB genelinde bu rakam 9 Euro'ya yaklaştı. GSYH'ye oranla harcamalarda Güney Kıbrıs 2023, 2024 ve 2025 yıllarında %0,9 ile AB'nin %2,3 ve %2,4'lük oranlarının gerisinde kalarak sondan ikinci sırada yer aldı. Çocuk başına harcamalarda ise 2023 yılında Güney Kıbrıs'ın AB'de sonuncu olduğu ve fiyat farkları gözetilse bile harcamaların Avrupa seviyesinin yaklaşık üçte biri kadar kaldığı vurgulandı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın aile ve çocuk destek harcamalarının AB ortalamasının çok altında olduğu verilerle ortaya konuldu.",
-    "Çok çocuklu ve tek ebeveynli ailelerin sosyal yardımlardan yeterince yararlanamadığına dair ciddi eleştiriler yapıldı.",
-    "Doğum yardımlarının artırılması ve kreşlerin erişilebilir kılınması için somut mali öneriler sunuldu."
-   ],
-   "t": "2026-12-03T06:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/569552/akel_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-ad3pfo"
-   ]
-  },
-  {
-   "id": "gn-u633md",
-   "kat": "Güney",
-   "b": "CySEC, Düzenlemeye Tabi Firmaları Yeni AB Kara Para Aklama Kuralları Hakkında Görüş Bildirmeye Çağırdı",
-   "s": "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), AB'nin kara para aklama denetimi ve yaptırımlarına ilişkin hazırladığı yeni kurallar kapsamında finansal ve diğer düzenlemeye tabi şirketlerin üç farklı istişare sürecine katılmasına çağrıda bulundu.",
-   "p": [
-    "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), Güney Kıbrıs'taki finansal ve diğer düzenlemeye tabi firmaları, kara para aklama denetimi ve cezalarıyla ilgili üç Avrupa Birliği istişaresine katılmaya çağırdı. Bu süreç, AB'nin yetkililer arasındaki iş birliği ve mali yaptırımların hesaplanması konusunda daha tutarlı kurallar hazırladığı 2024/1640 sayılı Direktif kapsamındaki yeni kara para aklama çerçevesi uyarınca yürütülüyor. Söz konusu istişareler, AB'nin Kara Para Aklama Makamı (AMLA) tarafından başlatıldı.",
-    "CySEC, düzenlemeye tabi kuruluşlara, finansal ve finansal olmayan sektörlerdeki denetim iş birliğine yönelik taslak kuralları ve cezalar için başlangıç tutarının nasıl hesaplanacağına dair rehberi içeren iki bildirim gönderdi. Bu istişarelerden ikisi, kara para aklama ve terörizmin finansmanıyla mücadele denetim kolejlerinin nasıl çalışacağını belirleyen taslak düzenleyici teknik standartlarla ilgili. Finansal sektörle ilgili olan standartlar direktifin 49(14). maddesi, finansal olmayan sektörle ilgili olanlar ise 50(13). maddesi kapsamında düzenleniyor.",
-    "Önerilen standartlar, birden fazla AB üye devletinde faaliyet gösteren işletmeleri veya grupları denetleyen gözetmenler arasında ortak bir iş birliği, koordinasyon ve bilgi paylaşımı çerçevesi oluşturmayı hedefliyor. Finansal hizmetler için taslak standartlar, Avrupa Denetim Makamları tarafından 2019 yılında yayınlanan kara para aklama denetim kolejleri kılavuzlarının temel ilkeleri üzerine inşa edildi. Finansal olmayan sektörde ise bu standartların, gönüllü olarak denetim kolejleri kurmaya karar veren makamları desteklemesi amaçlanıyor. Bu iki istişare için yanıtlar 23 Aralık 2026 tarihine kadar kabul edilecek.",
-    "AMLA, 14 Aralık'ta halka açık oturumlar düzenlemeyi planlıyor; finansal sektör istişaresi Orta Avrupa Saati ile 10.00 ile 12.00 arasında, finansal olmayan sektör istişaresi ise 14.00 ile 16.00 arasında gerçekleştirilecek. İstişare belgeleri, yanıt formları ve oturum bilgileri AMLA'nın internet sitesinde yer alıyor. Ayrıca AMLA, 15 Kasım 2025 ile 15 Temmuz 2026 tarihleri arasını kapsayan ve 17 denetim koleji toplantısına katılımına dayanan, kara para aklama ve terörizmin finansmanıyla mücadele kolejlerindeki denetim makamları arasındaki iş birliğine dair ilk raporunu yayınladı.",
-    "Söz konusu rapor, kolejlerin pratikte nasıl çalıştığına dair genel bir bakış sunuyor, iyi uygulama örneklerini belirliyor ve iş birliği ile bilgi alışverişinin geliştirilebileceği alanları vurguluyor. CySEC, düzenlemeye tabi kuruluşların bu raporu okumalarını ve denetim iş birliğiyle ilgili iki istişareye yanıt vermelerini istedi. Üçüncü bir istişare ise direktifin 53(11). maddesi uyarınca, denetçilerin mali cezalar için başlangıç tutarını nasıl belirlemesi gerektiğini ortaya koyan taslak kılavuzlarla ilgili.",
-    "Önerilen yaklaşım; ihlalin ciddiyetini, ilgili düzenlemeye tabi işletmenin kategorisini, yasal yapısını ve yıllık ciro gibi mali bir ölçütü dikkate alıyor. Elde edilen rakam, nihai ceza değil, bir temel çizgi olarak hizmet edecek ve denetçiler bu tutarı özel durumları yansıtmak için yukarı veya aşağı yönlü olarak ayarlayacak. Bu kılavuzlar, AMLA'nın 2026 yılı başında Avrupa Komisyonu'na gönderdiği, ihlallerin ciddiyetinin nasıl sıralanacağını ve ceza verirken hangi faktörlerin dikkate alınacağını açıklayan düzenleyici teknik standartlarla birlikte çalışacak.",
-    "Yeni kılavuzlar, başlangıç tutarının hesaplanması için tutarlı bir yöntem belirliyor. Bu istişareye ilişkin görüşlerin sunulması için son tarih 25 Şubat 2027 olarak belirlenirken, AMLA 12 Ocak 2027 tarihinde Orta Avrupa Saati ile 10.00 ile 12.00 arasında bir halka açık oturum planladı. CySEC'in bildirimleri; Güney Kıbrıs yatırım şirketleri, idari hizmet sağlayıcılar, UCITS yönetim şirketleri, dahili olarak yönetilen UCITS'ler, alternatif yatırım fonu yöneticileri, dahili olarak yönetilen alternatif yatırım fonları, sınırlı sayıda kişinin alternatif yatırım fonları, bu fonları yöneten şirketler, kripto varlık hizmet sağlayıcıları, Güney Kıbrıs yasaları uyarınca faaliyet gösteren küçük alternatif yatırım fonu yöneticileri ve kitlesel fonlama hizmet sağlayıcılarını kapsıyor."
-   ],
-   "n": [
-    "AB'nin kara para aklama ile mücadele kurallarının daha tutarlı hale getirilmesi ve denetim mekanizmalarının standartlaştırılması hedefleniyor.",
-    "Güney Kıbrıs'taki finansal kuruluşlar ve kripto varlık sağlayıcıları için mali cezaların hesaplanma yöntemi şeffaflaşıyor.",
-    "Üye devletler arası bilgi paylaşımı ve denetim iş birliği artırılarak finansal suçlarla mücadele güçlendiriliyor."
-   ],
-   "t": "2026-12-03T06:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/trading-forex-hedge-fund-investing-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-u633md"
-   ]
-  },
-  {
-   "id": "gh-19xq9wu",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Gazisi son yolculuğuna uğurlandı",
-   "s": "Bir Kıbrıs Gazisi hayatını kaybederek son yolculuğuna uğurlandı.",
-   "p": [
-    "Kıbrıs Gazisi vefat etti.",
-    "Vefat eden gazi için son yolculuğuna uğurlama gerçekleştirildi."
-   ],
-   "n": [
-    "Kıbrıs Gazilerinin anısının yaşatılması.",
-    "Vatan savunmasında görev almış bir ismin kaybı."
-   ],
-   "t": "2026-12-03T05:59:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.dqv9oZV409ZlXg4Z621Mow&pid=News",
-   "gk": "Fotoğraf: Medya Gazete",
-   "u": [
-    "19xq9wu"
-   ]
-  },
-  {
-   "id": "gn-1na023d",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Üç Dakika Arayla İki Sarsıntı Meydana Geldi",
-   "s": "Güney Kıbrıs bölgesinde meydana gelen ve düşük büyüklükte olmalarına rağmen birçok kişi tarafından hissedilen iki ayrı deprem kaydedildi.",
-   "p": [
-    "Güney Kıbrıs bölgesinde kısa zaman aralıklarıyla iki farklı sismik hareketlilik yaşandı. Bu sarsıntılar, büyüklüklerinin düşük olmasına rağmen bölgedeki birçok kişi tarafından hissedildi.",
-    "EMSC tarafından paylaşılan verilere göre, ilk deprem gece saat 01.02'de gerçekleşti. Söz konusu sarsıntının büyüklüğü 3,7 Richter olarak ölçüldü.",
-    "İlk sarsıntının odak derinliği 15 kilometre olarak belirlendi. Depremin merkez üssünün Baf'ın 5 kilometre güneydoğusunda olduğu tespit edildi.",
-    "İlk sarsıntının üzerinden üç dakika geçtikten sonra bölgede ikinci bir sarsıntı daha meydana geldi. Bu ikinci depremin büyüklüğü ise 2,7 Richter olarak kaydedildi.",
-    "İkinci sarsıntının odak derinliği 14 kilometre olarak ölçüldü. Bu depremin merkez üssünün Lefkoşa'nın 17 kilometre güneybatısında olduğu belirlendi."
-   ],
-   "n": [
-    "Bölgedeki sismik hareketliliğin takibi açısından önem taşıyor.",
-    "Düşük büyüklükteki depremlerin bile yerleşim yerlerinde hissedilmesi dikkat çekici."
-   ],
-   "t": "2026-12-03T05:41:22.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/Screenshot-2026-12-03-074038.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1na023d"
    ]
   }
  ]
