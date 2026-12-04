@@ -64,7 +64,10 @@ button.ana:disabled{opacity:.6;cursor:wait}
 .kunye dt{color:var(--soluk)}.kunye dd{margin:0;font-weight:600}
 .kararlar{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
 #evet{background:#16a34a}#hayir{background:#dc2626}
+/* 2026-12-04: portalın İLETİŞİM menüsünde sayfanın içinde açılınca (?gomulu=1) "TVPLAS'a dön" bağlantısı gizli, boşluk az */
+.gomulu .geri{display:none}.gomulu main{padding:4px 0 8px;max-width:none}
 </style>
+<script>if (/[?&]gomulu=1/.test(location.search) && window.self !== window.top) document.documentElement.classList.add("gomulu");</script>
 </head>
 <body>
 <main>
