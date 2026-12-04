@@ -2365,7 +2365,9 @@ async function yukle(sessiz) {
     // sırayla bekleniyordu (manşet ~9 sn'de geliyordu). Artık bütün istekler aynı anda başlar.
     const ekSoz = Promise.all([
       fetch("tvplas_haber.json?t=" + Date.now()).then(r => r.ok ? r.json() : []).catch(() => []),
-      fetch(CANLI_SUNUCU + "/haber/tvplas_tum.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+      // 2026-12-04: hafif kopya (her bölümün en yeni 40 haberi + eskilerin kaynak kimlikleri ku); yoksa tam dosya
+      fetch(CANLI_SUNUCU + "/haber/tvplas_portal.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject())
+        .catch(() => fetch(CANLI_SUNUCU + "/haber/tvplas_tum.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {})).catch(() => ({})),
       fetch(CANLI_SUNUCU + "/haber/yazarlar.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
       fetch(CANLI_SUNUCU + "/haber/fb_sayfa.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
       fetch("tvplas_yedek.json?t=" + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
@@ -2409,9 +2411,10 @@ async function yukle(sessiz) {
     // 2026-11-25 kullanıcı: sunucudaki yazıcı durursa GitHub'daki yedek yazıcının (.github/yedek_yazici.mjs) TVplas Haber
     // yazıları (tvplas_yedek.json) da okunur; sunucunun sonradan yazdığı haberin yedek kopyası atlanır
     const sunucuAsil = (sunucuJson && sunucuJson.haberler) || [];
-    const asilKapsar = new Set(sunucuAsil.flatMap(x => x.u || []));
+    const eskiKapsar = (sunucuJson && sunucuJson.ku) || [];   // hafif kopyada listelenmeyen eski yazıların kaynak kimlikleri
+    const asilKapsar = new Set([...sunucuAsil.flatMap(x => x.u || []), ...eskiKapsar]);
     const sunucuYazi = [...sunucuAsil, ...((yedekJson && yedekJson.haberler) || []).filter(x => !(x.u || []).some(k => asilKapsar.has(k)))];
-    const kapsanan = new Set(sunucuYazi.flatMap(x => x.u || []));   // TVplas Haber olarak yazılmış kaynak haberler
+    const kapsanan = new Set([...sunucuYazi.flatMap(x => x.u || []), ...eskiKapsar]);   // TVplas Haber olarak yazılmış kaynak haberler
     const tum = (veri.haberler || []).filter(h => h.tur !== "Etkinlikler" && !kapsanan.has(kimlik(h))).map(h => {
       let tur = h.tur;
       if (tur === "Müzik") tur = "Magazin";   // 2026-11-22: Müzik menüsü kaldırıldı
