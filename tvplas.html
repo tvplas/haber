@@ -2361,6 +2361,15 @@ function tekleTum(liste) {
 
 async function yukle(sessiz) {
   try {
+    // 2026-12-04 kullanıcı: "sayfa çok geç açılıyor" -> Google (API) ~4-5 sn, sunucu JSON'ları ~2-3 sn sürüyordu ve
+    // sırayla bekleniyordu (manşet ~9 sn'de geliyordu). Artık bütün istekler aynı anda başlar.
+    const ekSoz = Promise.all([
+      fetch("tvplas_haber.json?t=" + Date.now()).then(r => r.ok ? r.json() : []).catch(() => []),
+      fetch(CANLI_SUNUCU + "/haber/tvplas_tum.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+      fetch(CANLI_SUNUCU + "/haber/yazarlar.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+      fetch(CANLI_SUNUCU + "/haber/fb_sayfa.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+      fetch("tvplas_yedek.json?t=" + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+    ekSoz.catch(() => {});
     const r = await fetch(API + "?ziyaret=" + (sayilacakMi() ? "1" : "0"));
     const veri = await r.json();
     sayacGoster(veri.sayac);
@@ -2390,11 +2399,7 @@ async function yukle(sessiz) {
     }
     // Etkinlikler bölümü kaldırıldı: sunucunun önbelleğinden gelebilecek eski etkinlik haberleri atlanır
     const vh = veri.videoHaber || {};
-    const [elleYazi, sunucuJson, yazarJson, fbJson] = await Promise.all([
-      fetch("tvplas_haber.json?t=" + Date.now()).then(r => r.ok ? r.json() : []).catch(() => []),
-      fetch(CANLI_SUNUCU + "/haber/tvplas_tum.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-      fetch(CANLI_SUNUCU + "/haber/yazarlar.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-      fetch(CANLI_SUNUCU + "/haber/fb_sayfa.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+    const [elleYazi, sunucuJson, yazarJson, fbJson, yedekJson] = await ekSoz;
     // 2026-11-19 kullanıcı: Facebook Sayfamızdaki (TVplas Production) Kıbrıs paylaşımları Kıbrıs bölümünde.
     // Sunucu (fb_sayfa.py) 20 dakikada bir okur, videolu paylaşımları almaz. Tıklanınca metin portal penceresinde,
     // "Facebook'taki paylaşımı aç" ile asıl paylaşım açılır.
@@ -2403,7 +2408,6 @@ async function yukle(sessiz) {
     const tamYazi = (yazarJson && yazarJson.yazilar) || {};   // 2026-11-15: köşe yazısının tam metni (kimlik → {m})
     // 2026-11-25 kullanıcı: sunucudaki yazıcı durursa GitHub'daki yedek yazıcının (.github/yedek_yazici.mjs) TVplas Haber
     // yazıları (tvplas_yedek.json) da okunur; sunucunun sonradan yazdığı haberin yedek kopyası atlanır
-    const yedekJson = await fetch("tvplas_yedek.json?t=" + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({}));
     const sunucuAsil = (sunucuJson && sunucuJson.haberler) || [];
     const asilKapsar = new Set(sunucuAsil.flatMap(x => x.u || []));
     const sunucuYazi = [...sunucuAsil, ...((yedekJson && yedekJson.haberler) || []).filter(x => !(x.u || []).some(k => asilKapsar.has(k)))];
@@ -2506,6 +2510,7 @@ async function yukle(sessiz) {
     document.getElementById("zaman").textContent =
       haberler.length + " haber · son güncelleme " + kac(veri.guncelleme);
     sonYukleme = Date.now();
+    onbellekYaz({ haberler, reklamlar, guncelleme: veri.guncelleme, kur: veri.kur, hava: veri.hava, tiklar });
     if (!sessiz) hedefAc(reklamlar);
   } catch (e) {
     if (sessiz) return;   // otomatik yenilemede hata olursa eldeki haberler kalır
@@ -2513,7 +2518,31 @@ async function yukle(sessiz) {
     document.getElementById("zaman").textContent = "";
   }
 }
+// 2026-12-04 kullanıcı: "sayfa çok geç açılıyor" -> son yüklenen haberler tarayıcıda saklanır; sayfa tekrar açılınca
+// bunlar hemen gösterilir, güncel haberler gelince yerlerini alır (ilk kez gelen ziyaretçide önbellek yoktur).
+const ONBELLEK = "tvplas_onbellek_v1";
+function onbellekYaz(o) {
+  try {
+    const temiz = o.haberler.map(h => { const x = {}; for (const k in h) if (k[0] !== "_") x[k] = h[k]; return x; });
+    localStorage.setItem(ONBELLEK, JSON.stringify({ ...o, haberler: temiz, zaman: Date.now() }));
+  } catch (e) { try { localStorage.removeItem(ONBELLEK); } catch (e2) { } }
+}
+function onbellekGoster() {
+  try {
+    const o = JSON.parse(localStorage.getItem(ONBELLEK) || "null");
+    if (!o || !Array.isArray(o.haberler) || !o.haberler.length || Date.now() - o.zaman > 2 * 86400000) return;
+    haberler = o.haberler; tiklar = o.tiklar || {};
+    try { kurGoster(o.kur); havaGoster(o.hava); } catch (e) { }
+    const reklamlar = o.reklamlar || [], ust = reklamlar.find(r => r.yer === "ust");
+    document.getElementById("reklamUst").replaceChildren(...(ust ? [reklamYap(ust)] : []));
+    araReklam = reklamlar.filter(r => r !== ust);
+    mansetCiz();
+    if (bolum !== "Canlı") ciz();
+    document.getElementById("zaman").textContent = haberler.length + " haber · güncelleniyor…";
+  } catch (e) { }
+}
 gazeteleriYukle();
+onbellekGoster();
 yukle();
 // Haberler sayfa açık kaldıkça kendiliğinden yenilenir (sunucu 10-15 dakikada bir yeni haber toplar).
 // Okuyanı rahatsız etmemek için yalnızca sayfa öndeyken, haber penceresi kapalıyken ve aramada değilken yapılır.
