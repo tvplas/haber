@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-04T01:14:44.051Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-04T01:33:34.987Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
   {
    "id": "gn-1yd2tn4",
@@ -470,6 +470,32 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-vtanl0"
+   ]
+  },
+  {
+   "id": "gh-1xvlid7",
+   "kat": "Kıbrıs",
+   "b": "YSK oy verme saatlerini ve seçim günü uygulanacak yasakları duyurdu",
+   "s": "Yüksek Seçim Kurulu, oy verme işleminin saat 08.00 ile 18.00 arasında yapılacağını belirterek seçim günü geçerli olacak kısıtlamaları açıkladı.",
+   "p": [
+    "Yüksek Seçim Kurulu, seçim günü gerçekleştirilecek olan oy verme işlemlerinin zaman çizelgesini kamuoyuyla paylaştı. Yapılan resmi açıklamaya göre, seçmenler için oy verme işlemi saat 08.00'de başlayacak ve saat 18.00'de sona erecek.",
+    "Sandık alanlarının düzeninin ve tarafsızlığının korunması amacıyla belirli yasaklar getirildi. Bu kapsamda, sandık alanlarının içerisinde veya bu alanların civarında hiç kimsenin herhangi bir aday ya da siyasi parti amblemi veya işareti taşıyamayacağı belirtildi.",
+    "Propaganda faaliyetlerini engellemek adına giyim kuşam ve aksesuarlarla ilgili kurallar belirlendi. Adayların veya siyasi partilerin propagandasını yapan renkleri çağrıştıran giysilerin, eşyaların veya maskelerin kullanılmasına izin verilmeyecek.",
+    "Seçim günü boyunca alkollü içeceklerin satışı ve dağıtımıyla ilgili kesin yasaklar uygulanacak. Duyurulan kurallar çerçevesinde, seçim günü boyunca hiç kimsenin alkollü içki satışı yapamayacağı ifade edildi.",
+    "Alkol tüketiminin kısıtlandığı alanlar detaylandırılarak sınırlandırıldı. İçkili yerlerde ve halka açık tüm alanlarda alkollü içki verilmesi ve bu içeceklerin tüketilmesi tamamen yasaklanmış durumda.",
+    "Eğlence sektörüne yönelik kısıtlamalar oy verme süresini kapsayacak şekilde düzenlendi. Halka açık tüm eğlence yerleri bu süre zarfında kapalı kalacak; ancak eğlence yeri niteliği taşıyan lokantalar sadece yemek servisi yapmaya devam edebilecek.",
+    "Kamu güvenliğini sağlamak amacıyla silah taşıma konusunda ciddi sınırlamalar getirildi. Emniyet ve asayişi sağlamakla görevli olan kişiler haricinde, hiç kimsenin köy, kasaba ve şehirlerde silah taşıyamayacağı bildirildi."
+   ],
+   "n": [
+    "Seçmenlerin oy verme saatleri hakkında bilgilendirilmesi sağlanıyor.",
+    "Seçim günü uygulanacak yasal kısıtlamalar ve yasaklar netleştiriliyor.",
+    "Kamu düzeninin ve seçim güvenliğinin nasıl sağlanacağı belirtiliyor."
+   ],
+   "t": "2026-12-03T19:05:05.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796299494702BELED-YELER-SE-M-ERO.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1xvlid7"
    ]
   },
   {
@@ -1223,6 +1249,32 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "1wn4e4r"
+   ]
+  },
+  {
+   "id": "gh-172lr9k",
+   "kat": "Kıbrıs",
+   "b": "Ünal Üstel GKK personeli için yeni emeklilik düzenlemelerini açıkladı",
+   "s": "Başbakan Ünal Üstel, Güvenlik Kuvvetleri Komutanlığı bünyesindeki personelin emeklilik haklarını iyileştirmeyi hedefleyen iki yeni düzenlemeyi duyurdu.",
+   "p": [
+    "Ulusal Birlik Partisi Genel Başkanı ve Başbakan Ünal Üstel, Güvenlik Kuvvetleri Komutanlığı bünyesinde görev yapan personelin emeklilik haklarına yönelik hazırlanan iki yeni düzenlemeyi kamuoyuna açıkladı. Üstel, bu çalışmalarla mukaveleli personelin emeklilik koşullarının iyileştirilmesinin hedeflendiğini belirtti.",
+    "Düzenlemeler kapsamında ayrıca üniformalı görevden ayrılarak sivil statüye geçen personele yıpranma payı sağlanması amaçlanıyor. Başbakan Üstel, hazırlanan bu yeni düzenlemelerin detaylarını paylaştı.",
+    "Hazırlanan ilk düzenleme ile GKK bünyesinde görev yapan mukaveleli personelin 28 yıl üniformalı hizmet süresini tamamladıktan sonra emekli olabilmelerinin önü açılacak. Bu sayede personelin emeklilik koşullarında önemli bir iyileştirme yapılması planlanıyor.",
+    "Ünal Üstel, emekliliğe esas hizmet süresinin hesaplanmasında zorunlu askerlikte geçirilen sürenin de dahil edilmesinin öngörüldüğünü açıkladı. Bu ekleme ile hizmet süresi hesaplamaları daha kapsamlı hale getirilecek.",
+    "Üniformalı görevden ayrılarak sivil statüde çalışmaya devam eden personeli ilgilendiren ikinci düzenlemede ise yıpranma payı konusu ele alınıyor. Planlamaya göre, üniformalı hizmette geçirilen her bir yıl için personele 90 gün yıpranma payı verilmesi öngörülüyor.",
+    "Bu kapsamda hesaplanacak toplam sürenin fiili hizmet olarak değerlendirilmesi ve emeklilik yaşından düşülmesi hedefleniyor. Böylece sivil statüye geçen personelin emeklilik yaşına yönelik bir avantaj sağlanması amaçlanıyor.",
+    "Ünal Üstel tarafından açıklanan bu iki düzenleme, GKK bünyesindeki mukaveleli personel ile üniformalı görevden sivil statüye geçen personelin emeklilik haklarını kapsıyor. Söz konusu düzenlemelerin yürürlüğe giriş tarihine ilişkin ise herhangi bir bilgi verilmedi."
+   ],
+   "n": [
+    "GKK bünyesindeki mukaveleli personelin emeklilik süresi 28 yıla düşürülerek hakları iyileştiriliyor.",
+    "Sivil statüye geçen personele her yıl için 90 gün yıpranma payı verilerek emeklilik yaşı avantajı sağlanıyor.",
+    "Zorunlu askerlik süresinin emeklilik hesaplamalarına dahil edilmesiyle hizmet süresi artırılıyor."
+   ],
+   "t": "2026-12-03T16:02:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2025/08/arsiv-stok-gorseller/unal-ustel1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "172lr9k"
    ]
   },
   {
@@ -5277,51 +5329,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1endlxu"
-   ]
-  },
-  {
-   "id": "gn-1uhgr06",
-   "kat": "Güney",
-   "b": "Yorgos Yeoryiu'ya yönelik suikast planı davasında yeni gelişme",
-   "s": "Yorgos Yeoryiu'ya yönelik planlanan suikast davasının sanıklarından birinin hücresinde cep telefonu bulundu; Yeoryiu'nun sanığı ziyaret ettiği iddia ediliyor.",
-   "p": [
-    "Yorgos Yeoryiu, kamuoyunda bilinen adıyla 'Şiuruppas', kendisine yönelik planlanan suikast girişimi davasında yargılanan sanıklardan birini Limasol Polis Müdürlüğü nezarethanesinde ziyaret ettiği iddiasıyla gündeme geldi. Söz konusu görüşmenin 1 Aralık Salı günü öğleden sonra gerçekleştiği öne sürülüyor.",
-    "Bu ziyaret iddiası, aynı nezarethanede tutulan sanığın üzerinde bir cep telefonu bulunmasıyla eş zamanlı olarak yetkililerin dikkatini çekti. Polis ekipleri, gelen bir ihbar üzerine gerçekleştirdikleri aramada cihazı ele geçirdi. Tutuklu bulunan sanığın, cep telefonunun kendisine ait olduğunu kabul ettiği belirtildi.",
-    "Olayın ardından hem cezai sorumlulukların belirlenmesi hem de olası disiplin suçlarının araştırılması amacıyla bir soruşturma memuru atandı. Yetkililer, nezarethanedeki güvenlik kamerası kayıtlarını incelemeye alırken, sanığın aldığı ziyaretleri de mercek altına aldı. Bu incelemeler, yasaklı cihazın sanığın eline nasıl geçtiğini aydınlatmayı hedefliyor.",
-    "Organize Suçlarla Mücadele Müdürlüğü tarafından delil olarak el konulan cep telefonu, detaylı incelemelerden geçirilmek üzere laboratuvara gönderildi. Şu aşamada, ele geçirilen telefon ile Yeoryiu'nun gerçekleştirdiği iddia edilen ziyaret arasında doğrudan bir bağlantı saptanamadı.",
-    "Yorgos Yeoryiu'ya yönelik planlanan suikast girişimiyle ilgili olarak üç kişi tutuklu bulunuyor ve haklarında doğrudan dava açılmış durumda. Sanıkların yargılanma süreci 13 Ocak 2027 tarihinde Lefkoşa Ağır Ceza Mahkemesi'nde başlayacak."
-   ],
-   "n": [
-    "Suikast girişimi davasındaki sanıkların tutukluluk koşullarının güvenliği tartışmaya açıldı.",
-    "Nezarethanede yasaklı cihaz bulunması ve mağdurun sanıkla görüşme iddiası, yargı sürecinin güvenilirliği açısından kritik bir gelişme olarak değerlendiriliyor."
-   ],
-   "t": "2026-12-02T19:42:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/569520/astynomia_lemesu.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1uhgr06"
-   ]
-  },
-  {
-   "id": "gn-1ajamnc",
-   "kat": "Güney",
-   "b": "Evrihu-Astromeritis otoyolunda temizlik çalışması nedeniyle kapatma",
-   "s": "Güney Kıbrıs'ta bulunan Evrihu-Astromeritis otoyolunun bir bölümü, yürütülen temizlik çalışmaları sebebiyle trafiğe kapatıldı.",
-   "p": [
-    "Güney Kıbrıs'ta ulaşımı etkileyen bir gelişme yaşandı. Polis ekipleri tarafından yapılan açıklamaya göre, Evrihu-Astromeritis otoyolunun Atsas kavşağından Astromeritis yönüne giden kısmı, temizlik çalışmaları nedeniyle trafiğe kapatıldı.",
-    "Söz konusu kapatma kararı, 2 Aralık Çarşamba günü saat 20.30 sularında kamuoyuna duyuruldu. Çalışmaların güvenli bir şekilde yürütülebilmesi adına otoyolun ilgili kesimindeki araç geçişleri durduruldu.",
-    "Bölgedeki trafik akışının aksamaması için alternatif bir güzergah belirlendi. Sürücülerin mağduriyet yaşamaması adına trafik, eski Lefkoşa-Trodos yolu üzerinden yönlendiriliyor.",
-    "Yetkililer, bölgeyi kullanacak olan sürücüleri dikkatli olmaları konusunda uyardı. Sürücülerin, otoyol güzergahında görev yapan polis memurlarının yönlendirmelerine ve trafik işaretlerine uymaları önemle vurgulandı."
-   ],
-   "n": [
-    "Bölgedeki ulaşım planlamasının aksamaması için alternatif güzergahların kullanılması gerekiyor.",
-    "Trafik güvenliği açısından polis ekiplerinin talimatlarına riayet edilmesi hayati önem taşıyor."
-   ],
-   "t": "2026-12-02T19:32:12.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2022/06/roadworks.webp",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1ajamnc"
    ]
   }
  ]
