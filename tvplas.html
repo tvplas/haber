@@ -701,7 +701,7 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
 </div>
 <div class="ust-alt">
   <nav class="menu" aria-label="Bölümler">
-    <button data-k="Canlı" class="menu-canli"><span class="canli-nokta"></span>CANLI YAYIN</button><!-- 2026-12-04 kullanıcı: "canlı yayına başlıyorum" -> CANLI YAYIN menüsü yeniden görünür -->
+    <button data-k="Canlı">📰 MANŞETLER</button><!-- 2026-12-04 kullanıcı: manşet ile canlı yayın yer değiştirdi (canlı yayın üstte); eski hâli: class="menu-canli" + canli-nokta + CANLI YAYIN --><!-- 2026-12-04 kullanıcı: "canlı yayına başlıyorum" -> CANLI YAYIN menüsü yeniden görünür -->
     <button data-k="Kıbrıs" class="aktif">KIBRIS</button>
     <button data-k="Güney">GÜNEY</button>
     <button data-k="Türkiye">TÜRKİYE</button>
@@ -976,10 +976,16 @@ document.getElementById("tamEkran").onclick = () => {
 // 2026-11-21 kullanıcı: "canlı yayın kapağı yerine güncel Kıbrıs haberleri, canlı yayın için ayrı menü".
 // Oynatıcı sahneden alınır; yalnızca CANLI YAYIN menüsü açıkken haber alanında durur ve yayın o zaman başlar.
 // Menüden çıkılınca yayın durur (izleyici olmayan sayfada boşuna yayın indirilmez).
+// 2026-12-04 kullanıcı: "manşet ekranı ile canlı yayın ekranının yerini değiştiriniz" -> canlı yayın yeniden sahnede (üstte,
+// sayfa açılınca sessiz başlar); manşet slider'ı MANŞETLER menüsünde (eski CANLI YAYIN menüsünün yeri, data-k "Canlı").
+// Kapak görevi (?kapakcek) Facebook kapakları için eski düzeni görür: manşet sahnede kalır, yayın açılmaz.
+// Geri almak için CANLI_USTTE = false yapın ve menü düğmesini yeniden "CANLI YAYIN" (class menu-canli) yapın.
+const CANLI_USTTE = !KAPAK_MODU;
 const canliCerceve = document.getElementById("canliCerceve");
-canliCerceve.remove();
+if (!CANLI_USTTE) canliCerceve.remove();
 let canliAcik = false, canliSayfa = null;
 function canliSayfaYap() {
+  if (CANLI_USTTE) { const k = el("section", "canli-sayfa manset-sayfa"); k.append(mansetKutu); return k; }
   const kutu = el("section", "canli-sayfa");
   kutu.append(canliCerceve, el("p", "canli-not", "📺 TVPLAS canlı yayın · Haber bültenleri her saat başı ve buçukta. Ses kapalı başlarsa oynatıcıdaki “Sesi açmak için dokunun” düğmesine basın."));
   return kutu;
@@ -1713,8 +1719,8 @@ let basinVideo = null;
 // 2026-11-17 kullanıcı: Basında Bugün yalnızca tıklanınca canlı yayın ekranında açılsın, köşesinde kapat düğmesi olsun.
 // Yan sütundaki kart kapak resmidir; tıklanınca video canlı yayının üzerinde oynar, ✕ ile kapanınca canlı yayın sürer.
 function basinSahnede() {
-  // 2026-11-21: oynatıcı CANLI YAYIN menüsünde; Basında Bugün açılınca önce o menüye geçilir
-  if (bolum !== "Canlı") canliMenuAc();
+  // 2026-11-21: oynatıcı CANLI YAYIN menüsünde; Basında Bugün açılınca önce o menüye geçilir (2026-12-04'ten beri oynatıcı üstte: oraya kaydırılır)
+  if (CANLI_USTTE || bolum !== "Canlı") canliMenuAc();
   const cerceve = canliCerceve;
   if (cerceve.querySelector(".basin-sahne")) return;
   const canli = canliKutu.querySelector("video:not(.yedek)"), sessizdi = canli ? canli.muted : true;
@@ -1898,7 +1904,8 @@ function ciz() {
   const q = ara.value.trim().toLocaleLowerCase("tr");
   if (bolum === "Canlı") {
     // aramaya yazılınca oynatıcı yerinde kalır, sonuçlar altında listelenir
-    const ust = [el("div", "bolum-baslik", "🔴 TVPLAS Canlı Yayın"), canliSayfa || (canliSayfa = canliSayfaYap())];
+    const ust = [el("div", "bolum-baslik", CANLI_USTTE ? "📰 Manşetler" : "🔴 TVPLAS Canlı Yayın"), canliSayfa || (canliSayfa = canliSayfaYap())];
+    if (CANLI_USTTE) requestAnimationFrame(mansetSigdir);   // manşet sayfaya yeni girdi: büyük başlıklar yeniden sığdırılır
     if (!q) { liste.replaceChildren(...ust); return; }
     const bulunan = haberler.filter(h => aramaMetni(h).includes(q));
     liste.replaceChildren(...ust, ...(bulunan.length ? diz(bulunan, kartYap, false) : [el("div", "durum", "Aramaya uyan haber yok.")]));
@@ -2038,12 +2045,15 @@ document.querySelectorAll(".menu button").forEach(b => b.onclick = () => {
   document.querySelectorAll(".menu button").forEach(x => x.classList.toggle("aktif", x === b));
   bolum = b.dataset.k;
   ara.value = "";
-  if (bolum === "Canlı") canliBaslat(); else canliDurdur();
+  if (!CANLI_USTTE) { if (bolum === "Canlı") canliBaslat(); else canliDurdur(); }
   ciz();
-  if (bolum === "Canlı") canliCerceve.scrollIntoView({ behavior: "smooth", block: "center" });
+  if (bolum === "Canlı") (CANLI_USTTE ? mansetKutu : canliCerceve).scrollIntoView({ behavior: "smooth", block: "center" });
 });
+// 2026-12-04: canlı yayın üstte, manşet MANŞETLER menüsünde; yayın sayfa açılınca sessiz başlar
+if (CANLI_USTTE) { mansetKutu.remove(); canliAcik = true; canliAc(); }
 // Yayın akışındaki "Şu an yayında" da canlı yayını açar; portal.../tvplas.html#canli bağlantısı doğrudan canlı yayınla açılır
-const canliMenuAc = () => document.querySelector('.menu button[data-k="Canlı"]').click();
+const canliMenuAc = () => CANLI_USTTE ? canliCerceve.scrollIntoView({ behavior: "smooth", block: "center" })
+  : document.querySelector('.menu button[data-k="Canlı"]').click();
 const simdiKutu = document.getElementById("simdi");
 simdiKutu.classList.add("tikla"); simdiKutu.title = "Canlı yayını izle"; simdiKutu.onclick = canliMenuAc;
 if (/^#canli$/i.test(location.hash)) canliMenuAc();
