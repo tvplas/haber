@@ -85,6 +85,8 @@ button.ana:disabled{opacity:.6;cursor:wait}
         <label><input type="radio" name="tur" value="haber" checked><span><b>📰 Haber</b><span class="not">Haber, açıklama, olay, etkinlik haberi</span></span></label>
         <!-- 2026-12-04 kullanıcı: "haber veya köşe yazısı için tık koyma imkânı tanıyınız" -> iki ayrı seçenek -->
         <label class="kose-secenek"><input type="radio" name="tur" value="kose"><span><b>✍️ Köşe yazısı</b><span class="not">Yazarlarımızın köşe yazısı, görüş ve yorum yazısı</span></span></label>
+        <!-- 2026-12-04 kullanıcı: "Diğer" seçeneği -->
+        <label><input type="radio" name="tur" value="diger"><span><b>💬 Diğer</b><span class="not">Okur mektubu, öneri, şikâyet, ilan, fotoğraf ya da yukarıdakilere uymayan her şey</span></span></label>
       </div>
     </section>
 
@@ -172,7 +174,7 @@ function durum(el, metin, iyi) { el.textContent = metin; el.className = "durum "
 const tur = () => document.querySelector("input[name=tur]:checked").value;
 // 2026-12-04: Köşe yazısı seçilince içerik bölümünün başlığı da "Köşe yazısı" olur
 document.querySelectorAll("input[name=tur]").forEach(r => r.addEventListener("change", () => {
-  $("icerikBaslik").textContent = tur() === "kose" ? "Köşe yazısı" : "Haber";
+  $("icerikBaslik").textContent = { kose: "Köşe yazısı", diger: "Gönderiniz" }[tur()] || "Haber";
 }));
 
 // ---- Gönderme formu ----
