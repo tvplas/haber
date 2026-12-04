@@ -586,6 +586,9 @@ h1.tv-marka{line-height:0}
 @media (prefers-reduced-motion:reduce){.manset-kare,.manset-kare img{transition:none}}
 /* 2026-12-04 kullanıcı: manşet yan sütunda, Yayın Akışı kutusunun yerinde (dar alana göre küçültülmüş yazılar ve düğmeler) */
 .sahne-yan .manset{border-radius:14px;box-shadow:none;container-type:inline-size;margin-bottom:14px}   /* 2026-12-04 kullanıcı: manşet ile hava/döviz/eczane arasında boşluk */
+/* 2026-12-04 kullanıcı: "hava, döviz ve eczane bannerlerini canlı yayının alt çizgisine kadar indir" -> geniş ekranda yan sütun
+   oynatıcı boyunca uzar, üç bant en alta iner (eczane bandının altı oynatıcının altıyla aynı hizada) */
+@media (min-width:981px){.sahne-yan{align-self:stretch}.sahne-yan #hava{margin-top:auto}}
 .sahne-yan .manset .mt-alt{font-size:clamp(11px,4.6cqw,16px)}
 .sahne-yan .manset .mt-rozet{font-size:clamp(9px,3.4cqw,13px)}
 .sahne-yan .manset .mt-yazi{bottom:26px}
