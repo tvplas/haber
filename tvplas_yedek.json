@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-04T05:09:10.840Z",
+ "guncel": "2026-12-04T05:33:50.287Z",
  "model": "gemma-4-31b-it",
  "haberler": [
   {
@@ -48,6 +48,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-145r6xg"
+   ]
+  },
+  {
+   "id": "gn-14eskx8",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın Dağlık Bölgelerinde Kar Yağışı: Sürücülere Uyarı",
+   "s": "Güney Kıbrıs'ın Limasol bölgesindeki dağlık alanlarda etkili olan kar yağışı ve sis nedeniyle yollar kayganlaştı. Polis, sürücülerin dikkatli olması gerektiğini bildirdi.",
+   "p": [
+    "4 Aralık 2026 Cuma sabahı Güney Kıbrıs'ın Limasol eyaletine bağlı dağlık bölgelerde hava şartları değişti. Polis tarafından yapılan bilgilendirmeye göre, Platres ile Troodos arasındaki bölgelerde hafif kar yağışı kaydedildi.",
+    "Bölgede etkili olan kar yağışına yoğun sis de eşlik ediyor. Bu hava koşulları nedeniyle bölgedeki yolların kayganlaştığı ve sürücülerin görüş mesafesinin kısıtlandığı bildirildi.",
+    "Şehir içi bölgelerde ve otoyollarda şu an için herhangi bir ciddi sorun yaşanmadığı belirtildi. Buna rağmen, yol çalışmalarının sürdüğü bazı noktalarda trafik akışının etkilenebileceği kaydedildi.",
+    "Polis, trafik kazalarının önlenmesi amacıyla sürücülerin çok dikkatli olmalarını tavsiye etti. Sürücülerin trafik kanunlarına uymaları gerektiği hatırlatıldı.",
+    "Ayrıca trafik işaretlerine tam uyum sağlanmasının önemine dikkat çekildi. Güvenli bir seyir için tüm kuralların uygulanması istendi."
+   ],
+   "n": [
+    "Dağlık bölgelerde yolların kayganlaşması ve görüş mesafesinin azalmasıyla kaza riskinin artması.",
+    "Sürücülerin güvenliği için trafik kurallarına ve işaretlerine uyma zorunluluğu.",
+    "Yol çalışmaları nedeniyle bazı noktalarda trafik akışının etkilenme ihtimali."
+   ],
+   "t": "2026-12-04T04:44:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570203/xioni_kitas_kamera.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-14eskx8"
    ]
   },
   {
@@ -5321,28 +5345,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-16mko39"
-   ]
-  },
-  {
-   "id": "gn-1fl4fuu",
-   "kat": "Güney",
-   "b": "Rum Çalışma Bakanı Musiuttas Mısır'da temaslarda bulunuyor",
-   "s": "Rum Çalışma ve Sosyal Sigortalar Bakanı Marinos Musiuttas, Güney Kıbrıs ile Mısır arasındaki çalışma alanındaki iş birliğini değerlendirmek ve yeni adımlar atmak üzere Kahire'ye gitti.",
-   "p": [
-    "Rum Çalışma ve Sosyal Sigortalar Bakanı Marinos Musiuttas, Mısır hükümetiyle temaslarda bulunmak üzere Kahire'ye gitti. Ziyaretin temel amacı, iki ülke arasında çalışma alanında yürürlükte olan iş birliği mutabakat zaptının uygulanmasını değerlendirmek ve yeni ortak girişimleri teşvik etmektir.",
-    "Musiuttas, Mısır Çalışma Bakanı Hassan Raddad Al-Sayed ile bir araya gelecek. Görüşmede, iki ülke arasında çalışma alanında imzalanan Mutabakat Zaptı (MoU) çerçevesinde bugüne kadar kaydedilen ilerlemeler gözden geçirilecek. Ayrıca, iş birliğinin daha da güçlendirilmesi adına atılacak sonraki adımlar belirlenecek.",
-    "Rum Çalışma Bakanlığı tarafından yapılan açıklamada, bu ziyaretin Güney Kıbrıs'ın Mısır ile ilişkilerini derinleştirmeye verdiği stratejik önemi teyit ettiği vurgulandı. Açıklamada, iki ülkenin somut girişimler ve eylemler aracılığıyla iş birliğini güçlendirme konusundaki ortak iradesine dikkat çekildi.",
-    "Bakanlık, çalışma alanındaki iş birliğinin, iki ülke arasındaki geniş kapsamlı ikili ilişkilerin ve yakın ortaklığın önemli bir sütunu olduğunu belirtti. Ziyaretin, bu stratejik ortaklığı pekiştirecek yeni mekanizmaların oluşturulmasına katkı sağlaması hedefleniyor."
-   ],
-   "n": [
-    "İki ülke arasındaki çalışma ilişkilerinin gelecekteki seyrini belirleyecek olması açısından önem taşıyor.",
-    "İş gücü piyasası ve çalışma standartları konusunda Güney Kıbrıs ile Mısır arasındaki stratejik ortaklığı somutlaştırıyor."
-   ],
-   "t": "2026-12-03T04:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/569550/moysioyttaas_resized_2.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1fl4fuu"
    ]
   }
  ]
