@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-04T20:06:22.604Z",
+ "guncel": "2026-12-04T20:21:30.181Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1wznqf",
+   "kat": "Güney",
+   "b": "Lefkoşa'da terk edilmiş restoranda yangın: Mahsur kalanlar olabilir",
+   "s": "Lefkoşa'da terk edilmiş bir restoranda çıkan yangın paniğe neden oldu. İtfaiye ekipleri binada mahsur kalan olup olmadığını belirlemek için arama çalışmalarını sürdürüyor.",
+   "p": [
+    "Lefkoşa'da terk edilmiş bir restoranda çıkan yangın, bölgede hareketli saatlerin yaşanmasına neden oldu. Alevlerin kısa sürede tüm binayı sarması üzerine İtfaiye Teşkilatı tarafından geniş çaplı bir söndürme operasyonu başlatıldı.",
+    "İtfaiye ekipleri, yangının kontrol altına alınması için yoğun çaba sarf ederken, aynı zamanda binanın içerisinde mahsur kalan kimselerin olup olmadığını belirlemek amacıyla önleyici arama çalışmaları yürütüyor. İtfaiye Teşkilatı Basın Sözcüsü Andreas Kettis, olaya ilişkin ihbarın 4 Aralık 2026 tarihinde saat 20:59'da alındığını duyurdu.",
+    "İhbarın ardından Lefkoşa'daki itfaiye istasyonlarından beş tam donanımlı itfaiye aracı hızla olay yerine sevk edildi. Ekipler, yangına müdahale etmek için solunum cihazları ve su hortumları kullanarak binanın içine girdi.",
+    "İlk değerlendirmelere göre yangının, içerisinde bir kişinin kalıyor olabileceği tahmin edilen bir odada başladığı düşünülüyor. Alevlerin buradan ahşap çatıya sıçradığı ve ardından tüm binaya yayıldığı tespit edildi.",
+    "Yangının çıkış nedenleri, alevlerin tamamen söndürülmesinin ardından yapılacak detaylı incelemelerle netlik kazanacak. Ekiplerin bölgedeki çalışmaları devam ediyor."
+   ],
+   "n": [
+    "Terk edilmiş binaların güvenlik riskleri ve yangın tehlikesi konusunda farkındalık oluşturuyor.",
+    "Lefkoşa'daki acil durum müdahale süreçlerinin işleyişine dair güncel bilgi sunuyor."
+   ],
+   "t": "2026-12-04T20:12:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570632/pirosvestiki_kiproy.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1wznqf"
+   ]
+  },
+  {
+   "id": "gn-1wpe5b5",
+   "kat": "Güney",
+   "b": "Lefkoşa'da terk edilmiş restoranda yangın: İtfaiye ekipleri içeride mahsur kalan olup olmadığını araştırıyor",
+   "s": "Lefkoşa'da terk edilmiş bir restoranda çıkan yangın tüm binayı sardı. İtfaiye ekipleri yangını söndürmek ve içeride mahsur kalan kimse olup olmadığını belirlemek için çalışma başlattı.",
+   "p": [
+    "Lefkoşa'da bulunan terk edilmiş bir restoranda yangın çıktı. Kısa sürede büyüyen alevler tüm binayı etkisi altına alırken, İtfaiye Teşkilatı ekipleri yangını kontrol altına almak için geniş çaplı bir operasyon başlattı.",
+    "İtfaiye ekipleri, yangın bölgesinde önleyici tedbirler kapsamında detaylı bir arama çalışması yürütüyor. Ekipler, binanın içinde mahsur kalmış olabilecek kişilerin bulunup bulunmadığını tespit etmeye çalışıyor.",
+    "İtfaiye Teşkilatı'ndan yapılan açıklamaya göre, yangın ihbarı saat 20:59'da alındı. İhbarın ardından Lefkoşa'daki istasyonlardan beş tam donanımlı itfaiye aracı hızla olay yerine sevk edildi.",
+    "Yangının, muhtemelen bir kişinin ikamet ettiği düşünülen bir odadan başladığı tahmin ediliyor. Alevlerin buradan ahşap çatıya sıçradığı ve ardından tüm binayı sardığı belirtildi.",
+    "Olay yerindeki itfaiye personeli, yangına müdahale etmek için solunum cihazları ve su hortumları kullanarak çalışmalarını sürdürüyor. Ekiplerin yoğun çabası devam ediyor.",
+    "Yangının çıkış nedenine ilişkin detaylı inceleme, alevler tamamen söndürüldükten ve soğutma çalışmaları tamamlandıktan sonra başlatılacak."
+   ],
+   "n": [
+    "Terk edilmiş binalarda çıkan yangınların çevre güvenliği ve halk sağlığı açısından oluşturduğu riskleri gözler önüne seriyor.",
+    "İtfaiye ekiplerinin mahsur kalan kişilere yönelik arama kurtarma faaliyetlerinin hayati önem taşıdığını gösteriyor."
+   ],
+   "t": "2026-12-04T20:11:20.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/pirosvestiki.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1wpe5b5"
+   ]
+  },
   {
    "id": "gn-2ni6g",
    "kat": "Güney",
@@ -5196,28 +5243,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-j7zdlr"
-   ]
-  },
-  {
-   "id": "gh-1hju3q1",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıslı Türklerin Hükümet Değişikliği İhtimali",
-   "s": "Erhürman'ı seçen Kıbrıslı Türklerin, hükümeti değiştirip değiştirmeyeceği konusu gündeme geldi.",
-   "p": [
-    "Erhürman'ı seçen Kıbrıslı Türklerin siyasi tercihleri değerlendiriliyor. Bu seçmen kitlesinin tutumu takip ediliyor.",
-    "Kıbrıslı Türklerin mevcut hükümeti değiştirip değiştirmeyeceği sorusu ortaya çıktı. Siyasi süreçteki bu ihtimal üzerinde duruluyor.",
-    "Erhürman'ın seçilmiş olmasıyla birlikte hükümetin geleceği sorgulanıyor. Seçmenlerin tercihlerinin yönetime etkisi inceleniyor.",
-    "Söz konusu durum, Kıbrıslı Türklerin hükümet değişikliği konusundaki olası adımlarına odaklanıyor. Yönetim yapısındaki değişim ihtimali gündemde yer alıyor."
-   ],
-   "n": [
-    "Kıbrıslı Türklerin seçim sonrası siyasi yönelimi.",
-    "Hükümetin gelecekteki olası değişim süreci."
-   ],
-   "t": "2026-12-04T05:40:18.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.2o0i7W_mO_XSeEKOl5EdAg&pid=News",
-   "gk": "Fotoğraf: DW.com",
-   "u": [
-    "1hju3q1"
    ]
   }
  ]
