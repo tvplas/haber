@@ -1,7 +1,99 @@
 {
- "guncel": "2026-12-04T08:24:19.443Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-04T08:41:58.499Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-tjzkvc",
+   "kat": "Güney",
+   "b": "Demosfenus cinayeti davasında deliller için 'duruşma içinde duruşma' süreci",
+   "s": "Limasol Ağır Ceza Mahkemesi, 31 yaşındaki sanığın evinde yapılan aramanın yasallığına ve delillerin toplanma biçimine yönelik itirazları değerlendiriyor.",
+   "p": [
+    "Limasol Ağır Ceza Mahkemesi, Demosfenus cinayeti davasında kritik bir aşamaya girdi. Mahkeme heyeti, savunma tarafının sunduğu itirazları görüşmek üzere 'duruşma içinde duruşma' sürecini başlattı.",
+    "Savunma avukatları, 31 yaşındaki sanığın ikametgâhında gerçekleştirilen arama operasyonunun yasal prosedürlere uygun olmadığını iddia ediyor. İtirazın temelinde, arama emrinde yer alan adres bilgisinin hatalı olduğu iddiası bulunuyor.",
+    "Sanık avukatları, söz konusu arama emrindeki adres hatasının, polisin gerçekleştirdiği arama işlemini hukuka aykırı kıldığını savunuyor. Bu durumun, evden alınan tüm delillerin mahkeme tarafından kabul edilmemesi gerektiği anlamına geldiği belirtiliyor.",
+    "Savunma tarafı ayrıca, polisin arama sırasında yasal sınırları aştığını ve usulsüz bir şekilde delil topladığını öne sürerek şikâyetlerini dile getirdi. Mahkeme, bu iddiaların doğruluğunu ve delillerin dava dosyasında kullanılıp kullanılamayacağını belirlemek için incelemelerini sürdürüyor.",
+    "Duruşma içinde duruşma süreci, mahkemenin delillerin toplanma şekline dair hukuki bir karar vermesine olanak tanıyacak. Bu ara kararın, davanın ilerleyen aşamaları ve sanığın akıbeti üzerinde belirleyici bir etkisi olması bekleniyor."
+   ],
+   "n": [
+    "Arama emrindeki usulsüzlük iddiaları, elde edilen delillerin mahkemede geçersiz sayılmasına yol açabilir.",
+    "Duruşma içinde duruşma süreci, hukuk sisteminde polisin delil toplama yetkilerinin sınırlarını belirlemesi açısından önem taşıyor."
+   ],
+   "t": "2026-12-04T08:28:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570299/dimosthenoys_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-tjzkvc"
+   ]
+  },
+  {
+   "id": "gn-yih4uh",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta göçmen operasyonu: 14 kişi gözaltına alındı",
+   "s": "Yabancılar ve Göçmenlik Birimi tarafından Mağusa bölgesinde düzenlenen operasyonda, ülkede yasa dışı ikamet ettiği tespit edilen 14 yabancı uyruklu kişi yakalandı.",
+   "p": [
+    "Güney Kıbrıs'ta Yabancılar ve Göçmenlik Birimi, ülkede yasa dışı yollarla ikamet eden kişilerin tespit edilmesi ve yakalanması amacıyla yürüttüğü çalışmalar kapsamında yeni bir operasyon gerçekleştirdi. Mağusa bölgesinde düzenlenen koordineli operasyon, bölgedeki denetimlerin sıkılaştırılması çerçevesinde yapıldı.",
+    "Gerçekleştirilen operasyon sırasında, Güney Kıbrıs topraklarında yasa dışı şekilde bulunduğu belirlenen toplam 14 üçüncü ülke vatandaşı yakalanarak gözaltına alındı. Ekipler, bölgedeki kontrollerini tamamladıktan sonra şahısları emniyet birimlerine sevk etti.",
+    "Gözaltına alınan 14 kişiden 4'ünün sınır dışı işlemleri hızla tamamlanarak ülkeden gönderildiği açıklandı. Geriye kalan 10 kişi için ise Göç ve Uluslararası Koruma Müsteşarlığı ile koordineli bir şekilde sınır dışı süreçlerinin başlatıldığı bildirildi.",
+    "Güney Kıbrıs makamları, yılın başından bu yana yürütülen çalışmalar hakkında da güncel verileri paylaştı. Buna göre, zorunlu ve gönüllü geri dönüş prosedürleri aracılığıyla bugüne kadar toplam 9 bin 80 kişinin ülkeden geri gönderildiği kaydedildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki yasa dışı ikamet eden yabancılara yönelik operasyonların yoğunlaştığını gösteriyor.",
+    "Sınır dışı süreçlerinin Göç ve Uluslararası Koruma Müsteşarlığı ile koordineli bir şekilde yürütüldüğünü ortaya koyuyor.",
+    "Yıl genelindeki geri dönüş rakamlarının ulaştığı boyutu gözler önüne seriyor."
+   ],
+   "t": "2026-12-04T08:12:43.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/08/astinomia-peripolika-troxaia.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-yih4uh"
+   ]
+  },
+  {
+   "id": "gn-1iyt0r2",
+   "kat": "Güney",
+   "b": "İskemik inme sonrası tansiyon kontrolü ve yeni riskler",
+   "s": "Yeni bir klinik çalışma, iskemik inme geçiren hastalarda yoğun tansiyon tedavisinin gelecekteki kalp ve damar hastalıkları riskini önemli ölçüde azalttığını ortaya koydu.",
+   "p": [
+    "İskemik inme veya geçici iskemik atak geçiren hastalarda kan basıncının düzenlenmesine ilişkin yeni veriler, geniş kapsamlı bir klinik çalışma ile gün yüzüne çıktı. Araştırma, daha yoğun bir antihipertansif tedavinin, yeni bir inme dahil olmak üzere gelecekteki kardiyovasküler olaylara karşı daha güçlü bir koruma sağlayabileceğini gösterdi.",
+    "OPTIMAL-STROKE adlı klinik çalışmanın sonuçları, Chicago'daki Amerikan Kalp Derneği'nin bilimsel konferansında sunuldu ve aynı gün New England Journal of Medicine adlı bilimsel dergide yayımlandı. Brezilya'daki 30 merkezde gerçekleştirilen çalışmaya, yüksek tansiyonu olan ve geçmişte iskemik inme veya geçici iskemik atak yaşamış, yaş ortalaması 63,9 olan 4 bin 368 hasta katıldı.",
+    "Hastalar rastgele iki gruba ayrıldı. İlk gruptaki hastalar için sistolik kan basıncını 120 mmHg'nin altında tutmak hedeflenirken, ikinci gruptaki hastalar için hedef 140 mmHg'nin altı olarak belirlendi. Yaklaşık 3,9 yıl süren takip sürecinde, yoğun tedavi uygulanan gruptaki hastaların yüzde 10,9'unda ciddi bir kardiyovasküler olay kaydedilirken, karşılaştırma grubunda bu oran yüzde 13,5 olarak gerçekleşti.",
+    "Bu fark, göreceli riskte yüzde 21'lik bir azalmaya tekabül ediyor. Bilim insanları bu değerlendirmeyi kardiyovasküler ölümler, ölümcül olmayan kalp krizleri ve inmeler ile stabil olmayan anjina veya kalp yetmezliği nedeniyle hastaneye yatışlar üzerinden yaptı. Mutlak sayılarla ifade edildiğinde, bu sonuçlar takip süresi boyunca her 100 hasta başına yaklaşık üç daha az kardiyovasküler olay yaşandığı anlamına geliyor.",
+    "İnmenin tekrarlaması konusundaki sonuçlar ise özellikle dikkat çekici bulundu. Yoğun antihipertansif tedavi uygulanan hastaların yüzde 4,7'si yeni bir inme geçirirken, karşılaştırma grubunda bu oran yüzde 6,4 oldu; aradaki farkın temel olarak iskemik atakların daha düşük sıklığından kaynaklandığı belirtildi. Ancak kardiyovasküler koruma açısından olumlu sonuçlara rağmen, yoğun tansiyon kontrolü böbrek fonksiyonlarında önemli bir bozulma sıklığının artmasıyla da ilişkilendirildi.",
+    "Araştırmacılar, özellikle böbrek fonksiyonları söz konusu olduğunda, antihipertansif tedavinin kişiselleştirilmesi ve yakın tıbbi takip gerekliliğine vurgu yapıyor. Çalışmanın sonuçlarının, bir inmenin akut evresindeki hipertansiyonun yönetimiyle değil, yeni kardiyovasküler olayların önlenmesi amacıyla uzun vadeli kan basıncı yönetimiyle ilgili olduğu belirtiliyor. İstenen kan basıncı seviyelerinin belirlenmesi, beklenen faydayı, eşlik eden hastalıkları ve hastanın tedaviye toleransını dikkate alması gereken doktorun sorumluluğunda kalmaya devam ediyor."
+   ],
+   "n": [
+    "İskemik inme geçiren hastalar için yoğun tansiyon kontrolünün, tekrarlayan inme ve kalp krizi riskini %21 oranında düşürdüğü kanıtlanmıştır.",
+    "Yoğun tedavi yöntemlerinin kalp sağlığını korurken böbrek fonksiyonları üzerinde oluşturabileceği olumsuz etkiler, hastaların bireysel takibinin önemini artırmaktadır."
+   ],
+   "t": "2026-12-04T08:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/piesi-egkefaliko.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1iyt0r2"
+   ]
+  },
+  {
+   "id": "gn-vxltrn",
+   "kat": "Güney",
+   "b": "Gazimağusa bölgesinde polis operasyonu: 14 kaçak göçmen yakalandı",
+   "s": "Güney Kıbrıs'ta düzenlenen operasyonla ülkede yasa dışı bulunan 14 yabancı uyruklu şahıs gözaltına alındı. Yakalananlardan 4'ü sınır dışı edilirken, diğerlerinin işlemleri sürüyor.",
+   "p": [
+    "Güney Kıbrıs'ta Yabancılar ve Muhaceret Dairesi tarafından, ülkede yasa dışı şekilde ikamet eden şahısların tespit edilmesi ve yakalanması amacıyla yürütülen çalışmalar kapsamında Gazimağusa bölgesinde koordineli bir operasyon gerçekleştirildi.",
+    "Operasyon süresince, Güney Kıbrıs topraklarında yasa dışı olarak bulunduğu belirlenen toplam 14 üçüncü ülke vatandaşı tespit edilerek gözaltına alındı.",
+    "Gözaltına alınan şahıslardan 4'ü derhal sınır dışı edilirken, geri kalan 10 kişi için ise Göç ve Uluslararası Koruma Bakanlığı ile iş birliği içerisinde sınır dışı etme prosedürleri başlatıldı.",
+    "Yılın başından bugüne kadar, zorunlu ve gönüllü geri dönüş süreçleri aracılığıyla Güney Kıbrıs'ta yasa dışı ikamet eden toplam 9 bin 80 kişi ülkelerine geri gönderildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki göçmen politikalarının ve sınır dışı operasyonlarının güncel verilerini ortaya koymaktadır.",
+    "Bölgedeki yasa dışı ikamet eden şahıslara yönelik denetimlerin yoğunlaştığını göstermektedir."
+   ],
+   "t": "2026-12-04T08:05:56.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/130354475_xl-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-vxltrn"
+   ]
+  },
   {
    "id": "gn-1mpja8v",
    "kat": "Güney",
@@ -96,6 +188,29 @@
    ]
   },
   {
+   "id": "gn-1j2mt1s",
+   "kat": "Güney",
+   "b": "Troodos'ta kar yağışı etkili oluyor: Düşük rakımlı bölgeler için kar ihtimali",
+   "s": "Güney Kıbrıs'ın yüksek kesimlerinde kar yağışı başlarken, meteoroloji yetkilileri önümüzdeki günlerde sıcaklıkların düşmesiyle karın daha alçak bölgelere inebileceği uyarısında bulundu.",
+   "p": [
+    "Güney Kıbrıs'ın yüksek kesimlerinde yer alan Troodos Dağları, cuma günü sabahın erken saatlerinden itibaren beyaz örtüyle kaplandı. Bölgede etkili olan kar yağışı günün ilerleyen saatlerinde de devam etti.",
+    "Meteoroloji Dairesi Basın Sözcüsü Andreas Hrisanthu, kar yağışının gün boyunca en yüksek zirvelerde ve 1.150 metre rakımın üzerindeki yüksek dağlık bölgelerde süreceğini belirtti. Şu ana kadar bölgede bir santimetre kalınlığında kar örtüsü kaydedildiği ifade edildi.",
+    "Hava durumuyla ilgili değerlendirmelerde bulunan Hrisanthu, özellikle batı ve kuzey kesimlerde yağmur ve yer yer fırtına beklendiğini açıkladı. Cuma günü boyunca devam etmesi öngörülen yağışlı hava sisteminin etkisi altında kalınacağı vurgulandı.",
+    "Meteorolojik verilere göre cumartesi günü yağışların daha sınırlı olması beklenirken, pazar ve pazartesi günlerinden itibaren soğuk hava kütlesinin etkisiyle yağışların yeniden geniş bir alana yayılacağı tahmin ediliyor. Bu süreçte hava sıcaklıklarında belirgin bir düşüş yaşanacağı öngörülüyor.",
+    "Andreas Hrisanthu, pazartesi, salı ve çarşamba günlerinin önümüzdeki on günlük periyodun en soğuk günleri olabileceğini belirtti. Sözcü, soğuk hava dalgasıyla birlikte kar yağışının daha düşük rakımlı bölgelere kadar inme ihtimalinin göz ardı edilmemesi gerektiğini ifade etti."
+   ],
+   "n": [
+    "Troodos bölgesine seyahat edecek sürücülerin kar yağışı ve olası buzlanma riskine karşı hazırlıklı olması gerekiyor.",
+    "Önümüzdeki hafta beklenen sıcaklık düşüşü ve kar yağışı ihtimali, düşük rakımlı yerleşim yerlerinde günlük yaşamı ve ulaşımı etkileyebilir."
+   ],
+   "t": "2026-12-04T07:48:47.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/SNOW-041226.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1j2mt1s"
+   ]
+  },
+  {
    "id": "gn-1jtzqui",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta Enflasyon Artışı ve Geçmiş Yıllarla Karşılaştırması",
@@ -119,32 +234,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1jtzqui"
-   ]
-  },
-  {
-   "id": "gh-hpf73q",
-   "kat": "Kıbrıs",
-   "b": "Harmancı: Lefkoşa'ya Önümüzdeki Dört Yılda 8 Milyar TL'lik Yatırım Öngörüyoruz",
-   "s": "Lefkoşa Belediye Başkanı Harmancı, mali disiplin çalışmalarıyla borçları kapattıklarını ve önümüzdeki dört yıl içinde şehre 8 milyar TL tutarında yatırım yapmayı hedeflediklerini açıkladı.",
-   "p": [
-    "Harmancı, göreve geldiklerinde belediyenin hareket alanının oldukça kısıtlı olduğunu ifade etti. Bu durumu açıklayan Harmancı, \"100 liralık bir bütçenin 80 lirası banka borcuna karşılık geliyordu. Üstelik personel giderleri bütçenin %88’ini oluşturuyordu. Geriye kalan kaynakla faizleri ve operasyonel giderleri karşılamak zorundaydık. Görevimiz neredeyse imkânsız görünüyordu\" şeklinde konuştu.",
-    "Uygulanan başarılı finansal program sayesinde ilk yıl içerisinde banka borçlarının tamamen kapatıldığını duyuran Harmancı, personel giderlerinin bütçedeki payının yüzde 88'den yüzde 50,6'ya gerilediğini belirtti. Mali disiplin sürecinin sadece borçların azaltılmasıyla sınırlı kalmadığını, aynı zamanda önemli altyapı yatırımlarının da gerçekleştirildiğini vurguladı.",
-    "Altyapı çalışmaları kapsamında 96 kilometrelik kanalizasyon kazısı yapıldığını ve 37,5 kilometrelik ana su hattının yenilendiğini belirten Harmancı, yağmur suyu drenaj çalışmalarının da yürütüldüğünü söyledi. Altyapı çalışmalarının %82 seviyesine ulaştığını ifade eden Harmancı, yaklaşık 5,5 milyon TL öz kaynakla yapılacak Kültür ve Sanat Merkezi ihalesinin belediye için önemli bir kazanım olduğunu ekledi.",
-    "Sosyal belediyecilik anlayışıyla Paylaşım Mutfağı, Kadın Sığınma Evi, Yeni Dünya Artı Bir Kafe ve özel gereksinimli bireylere yönelik projelerin hayata geçirildiğini vurguladı. Harmancı, \"Bir dönem hayalini bile kuramayacağımız bir noktaya geldik. İyi bir kamu yönetimiyle ülkenin ve belediyelerin refaha ulaşabileceğine olan inancımızı güçlendiren bir model ortaya koyduğumuzu düşünüyoruz\" dedi.",
-    "Önümüzdeki dört yıllık dönem için yaklaşık 8 milyar TL'lik yatırım planladıklarını açıklayan Harmancı, bu projelerle ulaşımın rahatlatılmasını, kamusal alanların geliştirilmesini ve ekonomik potansiyelin artırılmasını hedeflediklerini belirtti. Taşkınköy bölgesindeki otoparkın yer altına alınmasıyla ekonomik hareketliliğin artacağını ve çocukların, gençlerin, ailelerin kullanabileceği kamusal alanlar yaratılacağını ifade etti.",
-    "Kemal Şemiler Caddesi, yani Kalın Yol'da altyapı çalışmalarının tamamlandığını söyleyen Harmancı, 110 milyon TL'lik öz kaynak ihalesinin ardından yaklaşık 300 milyon TL'lik üstyapı ihalesi için hazırlandıklarını bildirdi. 2027 yılında bölgedeki hizmet sektörünü daha da güçlendirmeyi amaçladıklarını ve yeni bir ekonomik hareketlilik modeli üzerinde çalıştıklarını ekledi.",
-    "Trafik sorunlarını çözmek amacıyla dört yeni yol projesinin üzerinde çalıştıklarını belirten Harmancı; Kuzey Çevre Yolu sanayi bağlantısı, Batıkent-Metehan yeni çemberi arası bypass güzergâhı, Kızılbaş çemberi ile Başbakanlık ışıkları arası yeni yol ve Atatürk Öğretmen Akademisi-Haspolat bağlantısını sıraladı. Harmancı, \"Şehri rahatlatmak, sanayiyi rahatlatmak ve ulaşımı kolaylaştırmak istiyoruz. El birliğiyle, sizlerin de desteği ve anlayışıyla önümüzdeki dört yılı Lefkoşa'da iz bırakacağımız bir dönem olarak görüyoruz\" şeklinde konuştu."
-   ],
-   "n": [
-    "Lefkoşa'nın mali yapısının düzelmesiyle birlikte şehre büyük ölçekli yatırımların önünün açılması.",
-    "Şehirdeki trafik ve altyapı sorunlarına yönelik somut projelerin ve bütçelerin belirlenmiş olması.",
-    "Ekonomik canlanma ve sosyal belediyecilik hizmetlerinin artırılması hedefi."
-   ],
-   "t": "2026-12-04T07:34:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/whatsapp-image-2026-12-04-at-101457.jpeg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "hpf73q"
    ]
   },
   {
@@ -1890,31 +1979,6 @@
    ]
   },
   {
-   "id": "gh-1dtwtlw",
-   "kat": "Kıbrıs",
-   "b": "Sivil Savunma Teşkilatı Başkanı Hakan Balaban'dan KTOÖD Başkanı Kibrit'e Ziyaret",
-   "s": "Sivil Savunma Teşkilatı Başkanı Hakan Balaban, KTOÖD Başkanı Kibrit'i ziyaret ederek özel gereksinimli bireylerin hakları ve yeni hayata geçirilen \"Engelsiz Tahliye\" uygulaması hakkında görüşmeler gerçekleştirdi.",
-   "p": [
-    "Sivil Savunma Teşkilatı Başkanı Hakan Balaban, KTOÖD Başkanı Kibrit'e bir ziyaret gerçekleştirdi. Görüşme kapsamında, özel gereksinimli bireylerin toplumsal yaşam içerisinde karşılaştıkları çeşitli sorunlar ve sahip oldukları haklar detaylıca ele alındı. Ayrıca bu bireylerin toplumsal hayata daha eşit ve etkin bir şekilde katılımlarının nasıl sağlanabileceği üzerine değerlendirmeler yapıldı.",
-    "Ziyaret sırasında konuşan Hakan Balaban, özel gereksinimli bireylerin her alanda desteklenmesinin büyük bir önem taşıdığını vurguladı. Balaban, başta afet eğitimleri olmak üzere yürütülen sosyal sorumluluk projelerinde engelli vatandaşların yanında olmaya devam edeceklerini ifade etti.",
-    "Engelli vatandaşların acil durumlar sırasında güvenli ve öncelikli bir biçimde tahliye edilmelerini sağlamak amacıyla yeni bir adım atıldığını belirten Balaban, Sivil Savunma Teşkilatı Başkanlığı tarafından “Engelsiz Tahliye” uygulamasının devreye alındığını açıkladı.",
-    "Söz konusu uygulamanın işleyişine değinen Balaban, engelli bireylerin ev ve iletişim bilgilerinin sisteme gönüllülük esasına göre kaydedildiğini belirtti. Bu sistem sayesinde kişilerin konumlarının harita üzerinden görüntülenebildiğini dile getirdi.",
-    "Uygulamanın teknik imkanları hakkında bilgi veren Balaban, acil durumlarda SMS yoluyla anlık bilgilendirmeler yapılabileceğini açıkladı. Ayrıca şahısların telefonlarına gönderilen bir link üzerinden uygulama yüklenerek durum bilgisinin karşılıklı olarak paylaşılabileceğini vurguladı.",
-    "Hakan Balaban, bu teknolojik uygulama ile afet ve acil durum anlarında engelli vatandaşlara çok daha hızlı ve etkin bir şekilde ulaşılmasının hedeflendiğini belirtti. Bu sayede güvenli ve öncelikli tahliye süreçlerinin başarıyla gerçekleştirilmesinin amaçlandığını sözlerine ekledi."
-   ],
-   "n": [
-    "Özel gereksinimli bireylerin afet anındaki güvenliğinin artırılması hedefleniyor.",
-    "\"Engelsiz Tahliye\" uygulaması ile engelli vatandaşlara ulaşım süreci dijitalleşerek hızlandırılıyor.",
-    "Toplumsal hayatta eşit katılım ve hakların korunması için kurumlar arası koordinasyon sağlanıyor."
-   ],
-   "t": "2026-12-03T16:16:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/1796313792364sivil-savunma-teskilati-baskani-ziyaret-2.jpeg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1dtwtlw"
-   ]
-  },
-  {
    "id": "gh-1vm2jg0",
    "kat": "Kıbrıs",
    "b": "Girne'de Uluslararası Türk Dünyasında Kadın ve Kadın Çalışmaları Sempozyumu Düzenlendi",
@@ -1938,31 +2002,6 @@
    "gk": "Fotoğraf: Canlı Gaste",
    "u": [
     "1vm2jg0"
-   ]
-  },
-  {
-   "id": "gh-cwalo0",
-   "kat": "Kıbrıs",
-   "b": "Zeki Çeler: Genel Sağlık Sigortası ve İlaç Takip Sistemi'ni Hayata Geçireceğiz",
-   "s": "TDP Genel Başkanı Zeki Çeler, Kıbrıs Türk Eczacılar Birliği'ni ziyaret ederek Genel Sağlık Sigortası ve dijital ilaç takip sistemine yönelik hedeflerini açıkladı.",
-   "p": [
-    "TDP Genel Başkanı Zeki Çeler ve beraberindeki milletvekili adayları, Kıbrıs Türk Eczacılar Birliği Başkanı Umut Öksüz ile yönetim kurulu üyelerine bir ziyaret gerçekleştirdi. Görüşme kapsamında sağlık sisteminin yeniden yapılandırılmasına yönelik stratejiler ve ilaç politikaları detaylıca ele alındı.",
-    "Ziyaret sırasında eczacıların karşı karşıya kaldığı ekonomik ve mesleki sorunlar masaya yatırıldı. Ayrıca, sektördeki aksaklıkların giderilmesi amacıyla dijitalleşmeye yönelik geliştirilen çözüm önerileri üzerinde duruldu.",
-    "Genel Sağlık Sigortası’nın hayata geçirilmesi için gerekli hazırlıkların bulunduğunu ifade eden Zeki Çeler, İlaç Takip Sistemi'nin kurulmasını hedeflediklerini belirtti. Bu sistem sayesinde kamu ve özel sektördeki tüm ilaç hareketlerinin dijital ortamda takip edilmesinin amaçlandığı kaydedildi.",
-    "Eczacıların yargı süreçlerinde toplum önünde suçlu gibi gösterilmesini eleştiren Çeler, meslek onurunun korunmasının büyük önem taşıdığını vurguladı. Sektör temsilcilerinin itibarının savunulması gerektiğini dile getirdi.",
-    "Hükümette veya muhalefette olmalarının bir fark yaratmayacağını söyleyen Çeler, eczacıların sorunlarının çözümü için mücadele etmeye devam edeceklerini açıkladı. TDP'nin Meclis çatısı altında sektörün en güçlü savunucularından biri olacağını sözlerine ekledi.",
-    "Kıbrıs Türk Eczacılar Birliği Başkanı Umut Öksüz ise sektördeki kritik sorunlara dikkat çekti. Öksüz; denetimsiz ilaç satışları, doğrudan ilaç alımları, eczacı istihdamındaki eksiklikler ve tarihi geçmiş ilaçların imhası süreçlerinde yaşanan problemlerin çözülmesi gerektiğini belirtti."
-   ],
-   "n": [
-    "Genel Sağlık Sigortası ve dijital İlaç Takip Sistemi ile sağlık hizmetlerinde şeffaflık ve erişilebilirlik hedefleniyor.",
-    "Eczacıların mesleki onurunun korunması ve istihdam sorunlarının çözümü siyasi gündeme taşınıyor.",
-    "İlaç satışlarındaki denetimsizlik ve imha süreçlerindeki aksaklıkların giderilmesi amaçlanıyor."
-   ],
-   "t": "2026-12-03T16:15:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/1796312813671tdp-eczacilar-birligi-ziyaret-1.jpeg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "cwalo0"
    ]
   },
   {
@@ -2189,55 +2228,6 @@
    "gk": "Fotoğraf: Kıbrıs Gerçek",
    "u": [
     "148yljl"
-   ]
-  },
-  {
-   "id": "gh-1k4w31y",
-   "kat": "Kıbrıs",
-   "b": "Başbakan Ünal Üstel GKK Personelinin Emeklilik Haklarına İlişkin Düzenlemeleri Açıkladı",
-   "s": "Ulusal Birlik Partisi Genel Başkanı ve Başbakan Ünal Üstel, Güvenlik Kuvvetleri Komutanlığı personelinin emeklilik haklarında yapılacak yeni düzenlemeleri duyurdu.",
-   "p": [
-    "Ulusal Birlik Partisi (UBP) Genel Başkanı ve Başbakan Ünal Üstel, Güvenlik Kuvvetleri Komutanlığı (GKK) bünyesinde görev yapan personelin emeklilik haklarına yönelik olarak hazırlanan yeni düzenlemeleri kamuoyuna açıkladı. Başbakan Üstel, güvenlik güçlerinin özlük haklarını iyileştirmeyi amaçlayan bu çalışmaların detaylarını paylaştı.",
-    "Hazırlanan yeni düzenleme ile mukaveleli personelin emeklilik imkanlarının önünün açılacağı belirtildi. Bu kapsamda, 28 yıl boyunca üniformalı hizmet vermiş olan mukaveleli personelin emeklilik hakkına kavuşması hedefleniyor.",
-    "Emekliliğe esas hizmet sürelerinin hesaplanmasıyla ilgili önemli bir detayı da paylaşan Üstel, zorunlu askerlik süresine dikkat çekti. Zorunlu askerlikte geçen sürelerin, emeklilik hesaplamalarında esas alınan hizmet süresine dahil edileceği kaydedildi.",
-    "Üniformalı hizmet süresini tamamladıktan sonra sivil statüde görevine devam eden personel için de yeni bir düzenleme hazırlandığı açıklandı. Başbakan Üstel, bu personel grubu için üniformalı hizmette geçirilen her bir yıl karşılığında 90 gün yıpranma payı sağlanacağını belirtti.",
-    "Söz konusu yıpranma payı hesaplamalarının nasıl hayata geçirileceği konusunda bilgi veren Üstel, bu şekilde hesaplanan toplam sürenin fiili hizmet kapsamında değerlendirileceğini ifade etti.",
-    "Düzenlemenin nihai etkisine değinen Üstel, fiili hizmet kapsamında değerlendirilen bu toplam sürenin, personelin emeklilik yaşından düşülmesinin sağlanacağını vurguladı. Bu sayede sivil statüye geçen personelin emeklilik yaşının aşağı çekilmesi planlanıyor."
-   ],
-   "n": [
-    "GKK bünyesindeki mukaveleli personelin 28 yıllık hizmet sonrası emekli olabilmesinin önü açılıyor.",
-    "Zorunlu askerlik süresinin emeklilik hizmet süresine dahil edilmesiyle personel lehine düzenleme yapılıyor.",
-    "Sivil statüye geçen personele tanınan yıpranma payı sayesinde emeklilik yaşının düşürülmesi sağlanıyor."
-   ],
-   "t": "2026-12-03T15:34:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/ustel-24.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1k4w31y"
-   ]
-  },
-  {
-   "id": "gh-1073vep",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da Elektrik Kesintisi Yapılacak",
-   "s": "Kıb-Tek tarafından gerçekleştirilecek orta gerilim şebeke çalışması nedeniyle yarın Lefkoşa'nın belirli bölgelerinde elektrik kesintisi yaşanacak.",
-   "p": [
-    "Kıb-Tek, orta gerilim elektrik şebekesi üzerinde bir çalışma gerçekleştirileceğini duyurdu. Söz konusu teknik çalışma kapsamında şebekedeki tabela değişim işlemleri yapılacak.",
-    "Bu çalışma nedeniyle yarın Lefkoşa'nın belirli bölgelerinde enerji kesintisi uygulanacak. Kesintiden etkilenecek alanlar Gönyeli Çemberi'nden başlayacak.",
-    "Elektrik verilemeyecek olan bölge, Gönyeli Çemberi'nden Yakın Doğu Üniversitesi'nin kuzeyinde yer alan Kofalılar Sitesi'ne kadar uzanacak. Belirtilen bu güzergah boyunca enerji akışı sağlanamayacak.",
-    "Kıb-Tek tarafından yapılan resmi açıklamada kesintinin gerçekleşeceği zaman aralığı da detaylandırıldı. Elektrik kesintisinin saat 10.00'da başlaması planlanıyor.",
-    "Enerji kesintisinin saat 12.00'ye kadar devam etmesi bekleniyor. Toplamda iki saat sürecek olan çalışma sonrası elektriklerin tekrar verilmesi hedefleniyor."
-   ],
-   "n": [
-    "Bölge sakinlerinin ve işletmelerin belirtilen saatler arasında önlem alması gerekiyor.",
-    "Kesintinin etkilediği alanlar arasında üniversite çevresi ve yerleşim yerleri bulunuyor.",
-    "Çalışmanın saatleri önceden belirlendiği için günlük planlamaların buna göre yapılması önem taşıyor."
-   ],
-   "t": "2026-12-03T15:32:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2024/06/elektrik28.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1073vep"
    ]
   },
   {
