@@ -701,14 +701,14 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
 </div>
 <div class="ust-alt">
   <nav class="menu" aria-label="Bölümler">
-    <button data-k="Canlı" class="menu-canli" style="display:none"><span class="canli-nokta"></span>CANLI YAYIN</button>
+    <button data-k="Canlı" class="menu-canli"><span class="canli-nokta"></span>CANLI YAYIN</button><!-- 2026-12-04 kullanıcı: "canlı yayına başlıyorum" -> CANLI YAYIN menüsü yeniden görünür -->
     <button data-k="Kıbrıs" class="aktif">KIBRIS</button>
     <button data-k="Güney">GÜNEY</button>
     <button data-k="Türkiye">TÜRKİYE</button>
     <button data-k="Dünya">DÜNYA</button>
     <!-- 2026-11-19 kullanıcı: UK menüsü (İngiltere hükümetinin GOV.UK haberleri, Open Government Licence, Türkçeleştirilmiş) -->
     <button data-k="UK">🇬🇧 UK</button>
-    <button data-k="Video" style="display:none">VİDEO</button><!-- 2026-11-24 kullanıcı: canlı yayın yapılmadığından video haberleri ikinci bir emre kadar durduruldu (VIDEO_HABER_ACIK) -->
+    <button data-k="Video">VİDEO</button><!-- 2026-12-04 kullanıcı canlı yayına başladı: video haberleri yeniden açık. 2026-11-24 kullanıcı: canlı yayın yapılmadığından video haberleri ikinci bir emre kadar durduruldu (VIDEO_HABER_ACIK) -->
     <button data-k="Fotoğraflar">📷 FOTOĞRAFLAR</button>
     <button data-k="Yazarlar">✍️ YAZARLAR</button>
     <!-- 2026-11-17 kullanıcı: "Reklamsız haberler" kutusu ve Basında Bugün videosu İLETİŞİM menüsünde -->
@@ -767,7 +767,7 @@ const SARKILAR = [
 const GRUPLAR = {};
 // 2026-11-22 kullanıcı: "müzik menüsünü kaldırınız, yerine video menüsü ekleyiniz" -> Müzik menüsü yok; panelden "Müzik" bölümüne
 // eklenmiş eski kayıtlar Video menüsüne gider, otomatik gelen müzik haberleri Magazin'de çıkar, videolu bütün haberler Video'da da görünür.
-const ORTAK = "Video", VIDEO_HABER_ACIK = false;   // ORTAK: videolu haberlerin çapraz eklendiği menü.   // 2026-11-24 kullanıcı: "canlı yayın yapmadığımdan dolayı ikinci bir emre kadar video haberlerini durdurunuz": videolu haberler ve Video menüsü gösterilmez; yeniden açmak için true yapın ve menüdeki VİDEO düğmesinin display:none'ını kaldırın
+const ORTAK = "Video", VIDEO_HABER_ACIK = true;   // 2026-12-04: canlı yayın yeniden başladı, video haberleri açık   // ORTAK: videolu haberlerin çapraz eklendiği menü.   // 2026-11-24 kullanıcı: "canlı yayın yapmadığımdan dolayı ikinci bir emre kadar video haberlerini durdurunuz": videolu haberler ve Video menüsü gösterilmez; yeniden açmak için true yapın ve menüdeki VİDEO düğmesinin display:none'ını kaldırın
 const bolumBul = t => {
   if (t === "Müzik") t = "Video";
   const grup = Object.keys(GRUPLAR).find(g => GRUPLAR[g].includes(t));
