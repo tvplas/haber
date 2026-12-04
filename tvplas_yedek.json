@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-04T20:21:30.181Z",
+ "guncel": "2026-12-04T20:39:00.026Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-6xnjw4",
+   "kat": "Güney",
+   "b": "Lefkoşa'da terk edilmiş restoranda yangın: İçeride mahsur kalanlar aranıyor",
+   "s": "Lefkoşa'da terk edilmiş bir restoranda çıkan yangın itfaiye ekiplerini harekete geçirdi. Ekipler, yangını söndürme çalışmalarının yanı sıra içeride mahsur kalan olup olmadığını tespit etmek için arama yapıyor.",
+   "p": [
+    "Lefkoşa'da terk edilmiş bir restoranda Cuma akşamı çıkan yangın, İtfaiye Teşkilatı'nda alarm durumuna neden oldu. Yangın ihbarının alınmasının ardından bölgeye çok sayıda ekip sevk edildi.",
+    "İtfaiye Teşkilatı Basın Sözcüsü Andreas Kettis tarafından yapılan açıklamaya göre, teşkilata saat 20:59'da çağrı ulaştı. Olay yerine beş adet tam donanımlı itfaiye aracı müdahale etmek üzere gönderildi.",
+    "Yangının, içerisinde bir kişinin kalıyor olabileceği değerlendirilen bir odadan başladığı tahmin ediliyor. Alevlerin kısa sürede ahşap çatıya sıçradığı ve ardından tüm binayı etkisi altına aldığı belirtildi.",
+    "İtfaiye ekipleri, solunum cihazları ve su hortumları kullanarak yangını kontrol altına almaya çalışıyor. Ekipler aynı zamanda, binada mahsur kalmış olabilecek kişilerin bulunup bulunmadığını belirlemek amacıyla önleyici arama faaliyetleri yürütüyor.",
+    "Yangının çıkış nedenlerinin, alevlerin tamamen söndürülmesinin ardından yapılacak incelemelerle netlik kazanacağı ifade edildi."
+   ],
+   "n": [
+    "Terk edilmiş binalarda çıkan yangınların çevre güvenliği ve yerleşim yerleri için oluşturduğu riskleri gözler önüne seriyor.",
+    "İtfaiye ekiplerinin arama-kurtarma çalışmaları, binada yasa dışı konaklama ihtimaline karşı kritik önem taşıyor."
+   ],
+   "t": "2026-12-04T20:19:18.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/04/pyrosvestiki-mak.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-6xnjw4"
+   ]
+  },
   {
    "id": "gn-1wznqf",
    "kat": "Güney",
@@ -5220,29 +5243,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1jvansd"
-   ]
-  },
-  {
-   "id": "gn-j7zdlr",
-   "kat": "Güney",
-   "b": "Baf'ta cinayet girişimi önlendi: Araç takip eden şüpheliler yakalandı",
-   "s": "Baf'ta 32 yaşındaki bir sürücüyü takip eden İsveç uyruklu iki kişi, araçlarında dolu bir tabanca ile yakalanarak gözaltına alındı.",
-   "p": [
-    "Baf'ta güvenlik güçleri, olası bir cinayet girişimini son anda engelledi. İsveç uyruklu iki genç, cinayet işlemek amacıyla komplo kurdukları şüphesiyle tutuklanarak cezaevine gönderildi.",
-    "Olay, 32 yaşındaki bir sürücünün polise ulaşarak kendisini takip eden bir araç olduğunu bildirmesiyle ortaya çıktı. Can güvenliğinden endişe ettiğini belirten sürücü, yetkililerden yardım talep etti.",
-    "İhbar üzerine harekete geçen polis ekipleri, bölgede yaptıkları denetimler sonucunda hem şikayetçinin hem de şüphelilerin bulunduğu araçları tespit etti. Polis, 24 yaşındaki erkek ve 22 yaşındaki kadın şüphelinin içinde bulunduğu aracı durdurdu.",
-    "Yapılan aramada, 24 yaşındaki şüphelinin üzerinde veya aracında dolu bir tabanca ve mermiler ele geçirildi. Şüpheliler derhal gözaltına alınarak karakola götürüldü.",
-    "Güvenlik güçlerinin olayla ilgili başlattığı geniş çaplı soruşturma halen devam ediyor. Ekipler, şüphelilerin cinayet planı yapıp yapmadıklarını ve bağlantılarını ortaya çıkarmak için çalışmalarını sürdürüyor."
-   ],
-   "n": [
-    "Bireysel silahlanmanın ve organize suç girişimlerinin kamu güvenliği üzerindeki tehdidini gözler önüne seriyor.",
-    "Polisin hızlı müdahalesi, olası bir can kaybının önüne geçilmesinde kritik bir rol oynadı."
-   ],
-   "t": "2026-12-04T05:40:24.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/06/astinomia.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-j7zdlr"
    ]
   }
  ]
