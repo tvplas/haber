@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-04T03:40:15.851Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-04T03:49:48.291Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-8m7vi",
@@ -354,6 +354,29 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-120x5rp"
+   ]
+  },
+  {
+   "id": "gh-1vqk131",
+   "kat": "Kıbrıs",
+   "b": "MİT'ten nokta operasyon: Suç örgütü elebaşı Suriye'de yakalandı",
+   "s": "Milli İstihbarat Teşkilatı (MİT), gerçekleştirdiği başarılı bir operasyonla aranan suç örgütü elebaşını Suriye'de yakalayarak Türkiye'ye getirdi.",
+   "p": [
+    "Milli İstihbarat Teşkilatı (MİT), sınır ötesinde yürüttüğü başarılı çalışmalarına bir yenisini daha ekledi. Uzun süredir aranan bir suç örgütü elebaşı, MİT tarafından Suriye'de düzenlenen nokta operasyonla yakalandı.",
+    "Operasyonun detaylarına ilişkin henüz resmi bir açıklama yapılmazken, şahsın yakalanmasıyla birlikte örgütün faaliyetlerine büyük bir darbe vurulduğu belirtiliyor. MİT ekipleri, bölgedeki istihbarat ağını kullanarak şahsın saklandığı yeri tespit etti.",
+    "Suriye topraklarında gerçekleştirilen operasyon, herhangi bir aksaklık yaşanmadan başarıyla tamamlandı. Yakalanan suç örgütü elebaşı, gerekli işlemlerin ardından Türkiye'ye getirildi.",
+    "Güvenlik kaynakları, MİT'in yurt dışındaki operasyonlarının kararlılıkla devam edeceğini vurguluyor. Türkiye'nin güvenliğini tehdit eden unsurlara karşı yürütülen bu tür operasyonlar, devletin terör ve organize suçlarla mücadelesindeki etkinliğini bir kez daha gözler önüne serdi."
+   ],
+   "n": [
+    "Sınır ötesi operasyonlar, Türkiye'nin ulusal güvenliğini tehdit eden suç örgütlerine karşı caydırıcı bir güç oluşturuyor.",
+    "Suç örgütü liderlerinin yakalanması, örgütlerin hiyerarşik yapısını bozarak faaliyetlerini sekteye uğratıyor.",
+    "MİT'in bölgedeki istihbarat başarısı, Türkiye'nin sınır güvenliğini sağlama konusundaki kararlılığını kanıtlıyor."
+   ],
+   "t": "2026-12-03T20:20:03.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/bagceci-2508482.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1vqk131"
    ]
   },
   {
@@ -1652,6 +1675,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1jqus72"
+   ]
+  },
+  {
+   "id": "gh-6y8y0j",
+   "kat": "Kıbrıs",
+   "b": "KKTC Dışişleri Bakanı Ertuğruloğlu'ndan İslam İşbirliği Teşkilatı'na doğrudan uçuş çağrısı",
+   "s": "KKTC Dışişleri Bakanı Tahsin Ertuğruloğlu, İslam İşbirliği Teşkilatı üyesi ülkelere Kuzey Kıbrıs Türk Cumhuriyeti'ne doğrudan uçuş başlatmaları için çağrıda bulundu.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Dışişleri Bakanı Tahsin Ertuğruloğlu, uluslararası platformlarda ülkesinin dışa açılımını sağlamak adına önemli bir girişimde bulundu. Bakan Ertuğruloğlu, İslam İşbirliği Teşkilatı (İİT) üyesi olan ülkelere hitaben yaptığı açıklamada, KKTC'ye yönelik doğrudan uçuşların başlatılması gerektiğini vurguladı.",
+    "Ertuğruloğlu, bu çağrısını 3 Aralık 2026 tarihinde gerçekleştirilen diplomatik temaslar kapsamında dile getirdi. KKTC'nin uluslararası toplumla daha güçlü bağlar kurması gerektiğini belirten Bakan, doğrudan uçuşların hem ekonomik hem de siyasi açıdan kritik bir adım olacağını ifade etti.",
+    "İslam İşbirliği Teşkilatı'nın dayanışma ruhuna dikkat çeken Ertuğruloğlu, üye devletlerin bu konuda somut adımlar atmasının önemine değindi. Doğrudan uçuşların, KKTC'nin dünya ile olan izolasyonunun kırılması noktasında en etkili araçlardan biri olduğu kaydedildi.",
+    "Bakan Ertuğruloğlu'nun bu talebi, KKTC'nin dış politikasındaki 'tanınma ve ulaşılabilirlik' hedefleriyle doğrudan örtüşüyor. İİT ülkelerinin bu çağrıya vereceği yanıt, bölgedeki diplomatik dengeler açısından yakından takip ediliyor."
+   ],
+   "n": [
+    "KKTC'nin uluslararası izolasyonunu kırma çabaları açısından diplomatik bir dönüm noktası niteliği taşıyor.",
+    "İslam İşbirliği Teşkilatı üyesi ülkelerle kurulacak doğrudan ulaşım hatlarının KKTC ekonomisine ve turizmine katkı sağlaması hedefleniyor."
+   ],
+   "t": "2026-12-03T15:20:22.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.djn26TSROgJ7BxKlFUE8LQ&pid=News",
+   "gk": "Fotoğraf: Canlı Gaste",
+   "u": [
+    "6y8y0j"
    ]
   },
   {
@@ -5291,54 +5336,6 @@
    "gk": "Fotoğraf: Yeni Şafak",
    "u": [
     "1p5dr7f"
-   ]
-  },
-  {
-   "id": "gh-cc069s",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs ve Sekiz AB Ülkesi Savunma Fonu İçin Başvuruda Bulundu",
-   "s": "Kıbrıs, Avrupa için Güvenlik Eylemi (Safe) savunma mekanizması kapsamında ikinci fon tahsisi için diğer sekiz Avrupa Birliği ülkesiyle birlikte başvuru yaptı.",
-   "p": [
-    "Kıbrıs; Çekya, Danimarka, Yunanistan, Macaristan, Litvanya, Romanya, Slovakya ve Slovenya ile birlikte toplam dokuz Avrupa Birliği ülkesinden biri olarak Avrupa için Güvenlik Eylemi (Safe) savunma aracı kapsamında ikinci fon tahsisi için başvuruda bulundu. Bu dokuz ülke, ek finansman kapsamında toplamda 12,1 milyar avronun üzerinde bir tutar talep etti.",
-    "Avrupa Komisyonu, sunulan planların gerekçelerinin ek olarak değerlendirildiğini açıkladı. Yatırım planlarının incelenmesinin ardından, ilgili üye devletler arasındaki ön fon tahsisine karar verilmesi ve bu kararın iki hafta içinde ilgili ülkelere bildirilmesi bekleniyor.",
-    "Avrupa Komisyonu tarafından yapılan açıklamada, dokuz ülke tarafından talep edilen fonların yaklaşık dörtte birinin, yani yaklaşık 3,2 milyar avronun Ukrayna ile savunma iş birliğine ayrılmasının planlandığı belirtildi. Bu tutar; planlanan iş birliklerini, yatırımları ve bağışları kapsıyor. Üye devletlere, yatırım planlarına Ukrayna ile ortak tedarik süreçlerini de dahil etmeleri tavsiye edildi.",
-    "Komisyon, Ukrayna silahlı kuvvetlerinin ve üye devlet ordularının acil ihtiyaçlarına öncelik verilmesi çağrısında bulundu. Bu öncelikli alanlar arasında hava ve füze savunma sistemleri, dronlar, dron karşıtı yetenekler, mühimmat ve füzeler yer alıyor.",
-    "Avrupa Komisyonu, Ekim ayında Safe programı kapsamında başlangıçta sunulan 150 milyar avroluk kredi imkanının 21,3 milyar avroluk kısmının henüz talep edilmediğini raporladı. Kıbrıs, program kapsamında daha önce yaklaşık 1,2 milyar avroluk kredi tahsisatı almıştı.",
-    "Kıbrıs, söz konusu program çerçevesinde Haziran ayında 177,2 milyon avroluk ilk ödemeyi aldı. Savunma Bakanı Vasilis Palmas, geçen yıl yaptığı açıklamada, bu finansmanın Ulusal Muhafızlar'ın 2030 yılına kadar olan önceliklerini karşılayacak askeri teçhizat satın almasına olanak sağlayacağını belirtti."
-   ],
-   "n": [
-    "Kıbrıs'ın savunma kapasitesini artırmak için AB fonlarından yararlanma stratejisini ortaya koyuyor.",
-    "AB ülkelerinin Ukrayna'ya yönelik savunma desteğinin finansal boyutunu ve kapsamını gösteriyor.",
-    "Avrupa'nın hava savunma ve dron teknolojileri gibi kritik alanlardaki güvenlik önceliklerini yansıtıyor."
-   ],
-   "t": "2026-12-03T00:06:30.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.FScF1AEyj5gv1HFdyQ6sZg&pid=News",
-   "gk": "Fotoğraf: UA.NEWS",
-   "u": [
-    "cc069s"
-   ]
-  },
-  {
-   "id": "gh-11o11fj",
-   "kat": "Kıbrıs",
-   "b": "Salon Seçme Yarışları olumsuz hava koşulları nedeniyle ertelendi",
-   "s": "KKTC Atletizm Federasyonu tarafından düzenlenmesi planlanan Salon Seçme Yarışları, kötü hava şartları sebebiyle ileri bir tarihe alındı.",
-   "p": [
-    "KKTC Atletizm Federasyonu, 2-3 Aralık 2026 tarihlerinde gerçekleştirilmesi planlanan Salon Seçme Yarışları'nın ertelendiğini duyurdu. Söz konusu karar, bölgede etkili olan yağışlı ve soğuk hava koşulları nedeniyle alındı.",
-    "Federasyon tarafından yapılan resmi açıklamada, yarışların yeni tarihinin 7-8 Aralık 2026 olarak belirlendiği ifade edildi. Etkinliğin, belirtilen tarihlerde saat 14.00 itibarıyla Atatürk Stadı’nda yapılacağı bildirildi.",
-    "Atletizm sezonunun ilk resmi organizasyonu olma özelliğini taşıyan Salon Seçme Yarışları, sporcular için büyük önem arz ediyor. Yarışlar, atletlerin performanslarını sergileyebilecekleri kritik bir platform niteliği taşıyor.",
-    "Bu seçmelerde başarılı olan atletler, Türkiye’de Ocak ve Şubat aylarında düzenlenecek olan salon yarışlarına katılmaya hak kazanacaklar. Sporcular, bu hedefe ulaşabilmek için pistte kıyasıya mücadele edecekler."
-   ],
-   "n": [
-    "Atletlerin Türkiye'deki salon yarışlarına katılımı için kritik bir eleme aşamasıdır.",
-    "Sezonun ilk resmi yarışı olması nedeniyle sporcuların form durumlarını görmeleri açısından önemlidir.",
-    "Hava muhalefeti nedeniyle değişen takvim, sporcuların hazırlık süreçlerini doğrudan etkilemektedir."
-   ],
-   "t": "2026-12-02T22:00:15.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796248806-3442-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "11o11fj"
    ]
   }
  ]
