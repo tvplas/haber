@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-05T13:35:43.090Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-05T13:54:10.518Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-hib17a",
+   "kat": "Güney",
+   "b": "Freedom Holding SEC’nin İddialarını Reddetti: Yargıda Savunma Yapılacak",
+   "s": "ABD Menkul Kıymetler ve Borsa Komisyonu'nun açtığı sivil davaya tepki gösteren Freedom Holding Corp., hiçbir müşterinin zarar görmediğini vurgulayarak iddiaları mahkemede çürüteceğini bildirdi.",
+   "p": [
+    "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), 4 Aralık 2026 tarihinde New York Güney Bölgesi ABD Federal Bölge Mahkemesi'nde Freedom Holding Corp. ve şirketin İcra Kurulu Başkanı (CEO) Timur Turlov aleyhine sivil dava açtı. Dava, şirketin yurt dışındaki belirli aracılık operasyonları, ABD menkul kıymetlerine yönelik müşteri emirlerinin yerine getirilmesi, uygulanan muhasebe pratikleri, komisyon gelirleri ile yatırımcılara ve denetçilere sağlanan bilgilendirmelerde menkul kıymetler yasalarının ihlal edildiği iddialarını içeriyor.",
+    "Freedom Holding Corp. Hukuk Hizmetleri Başkanı Jason Kerr, kurumun suçlamalarının dayanaksız olduğunu kaydederek iddiaları geri çevirdi. Kerr konuya ilişkin açıklamasında, \"SEC'in Freedom Holding Corp. aleyhindeki iddiaları asılsızdır. SEC'in davası kasti olarak kritik bir gerçeği atlamaktadır; dünyanın hiçbir yerindeki hiçbir Freedom müşterisi, SEC'in öne sürdüğü faaliyetler nedeniyle zarara uğramamıştır. Davanın görülmesini sabırsızlıkla bekliyoruz ve haklılığımızın kanıtlanacağını öngörüyoruz\" ifadelerini kullandı.",
+    "Şirket yetkilileri, ihtilafın bir kısmının piyasa yapıcıların dahil olduğu marjlı işlemlerin idaresi, teminatlandırma süreçleri ve bu işlemlerin muhasebe kayıtlarına yansıtılmasıyla bağlantılı olduğunu duyurdu. Şirket, söz konusu pozisyonların teminatlarla bütünüyle korunduğunu ve izlenen prosedürlerin mevzuata uygun olduğunu vurguladı. CEO Timur Turlov da nakitle güvenceye alınan marj pozisyonlarının muhasebeleştirilmesi konusunda bağımsız denetçileriyle ayrıntılı görüşmeler yürüttüklerini hatırlattı.",
+    "Turlov yaptığı açıklamada, \"Haklılığımızın ortaya çıkacağından, bu meseleyi geride bırakıp yolumuza devam edeceğimizden eminiz. Bu durum şirketimizin varlığına yönelik bir tehdit oluşturmuyor, bunu geride bırakacağız\" şeklinde konuştu. Davanın cezai değil sivil nitelik taşıdığına dikkat çeken Turlov, müşterileri kesinlikle riske atmadıklarını, işlem icra kalitesi veya tahsil edilen komisyonlara dair kimseden şikayet almadıklarını ekledi. Kurum ayrıca 2021 yılından bu yana SEC'in bilgi taleplerine yanıt verdiğini ve Mart 2026'da tebliğ edilen Wells bildirimleri dahil olmak üzere sürecin kamuya açık finansal raporlarda düzenli olarak paylaşıldığını ifade etti.",
+    "Yönetim merkezi New York'ta yer alan ve 27 ülkede hizmet veren grubun, 30 Eylül 2026 itibarıyla toplam varlıklarının 16,61 milyar dolar seviyesine ulaştığı ve bu miktarın yarısından çoğunun bankacılık ile sigortacılık alanlarına ait olduğu aktarıldı. Aynı tarihte tamamlanan altı aylık mali dönemde grup gelirlerinin yüzde 99'undan fazlasının ABD dışındaki iştiraklerden sağlandığı, Kazakistan'ın ise grubun en büyük pazarı olmayı sürdürdüğü paylaşıldı. Holding, Kazakistan pazarında Freedom Bank, Freedom Broker, Freedom Life ve Freedom Insurance şirketlerinin yanı sıra Arbuz.kz, Freedom Ticketon ve Aviata dijital platformlarıyla geniş bir ekosistem yönetiyor.",
+    "Operasyonların aksamadan sürdüğünü ve müşterilerin fonları ile menkul kıymetlerine eksiksiz erişebildiğini belirten şirket yönetimi, tüm yükümlülükleri karşılayacak likidite ve sermaye yapısına sahip olduklarını açıkladı. Dava sürecinin günlük işleyişi aksatmayacağı bildirilirken, hissedarların ve iş ortaklarının gelişmelerden haberdar edileceği taahhüt edildi. Hisseleri NASDAQ, Kazakistan Borsası (KASE) ve Astana Uluslararası Borsası'nda (AIX) \"FRHC\" koduyla işlem gören kurum, Russell 1000, Russell Midcap, Russell 3000 ve Nasdaq Composite endekslerinde yer almaya devam ediyor."
+   ],
+   "n": [
+    "SEC tarafından açılan dava, uluslararası bir finans ve aracılık devinin muhasebe ve yabancı operasyonlarının yasal denetimini kapsıyor.",
+    "Grubun 16 milyar doları aşan varlıklarının ve gelirlerinin yüzde 99'unun ABD dışındaki ülkelerde bulunması, davanın uluslararası piyasalardaki önemini artırıyor.",
+    "Şirket yönetimi, davanın sivil nitelikte olduğunu ve müşteri varlıkları ile operasyonel sürekliliğin hiçbir risk altında bulunmadığını beyan ediyor."
+   ],
+   "t": "2026-12-05T13:42:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570782/freedom_holding_corp_1.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-hib17a"
+   ]
+  },
   {
    "id": "gn-x8x4rz",
    "kat": "Güney",
@@ -5195,27 +5220,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-yhwkcc"
-   ]
-  },
-  {
-   "id": "gh-ys8enw",
-   "kat": "Kıbrıs",
-   "b": "Sıla Usar İncirli oyunu Gönyeli'de kullanacak",
-   "s": "Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli'nin 6 Aralık Pazar günü gerçekleştireceği oy kullanma işleminin detayları belli oldu.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, 6 Aralık Pazar günü sandık başına giderek oyunu kullanacak. Seçim sürecindeki takvime uygun olarak İncirli'nin oy verme işlemi gerçekleştireceği yer ve saat bilgileri kamuoyu ile paylaşıldı.",
-    "Yapılan resmi açıklamaya göre, CTP Genel Başkanı Sıla Usar İncirli, oy kullanma görevini yerine getirmek üzere Gönyeli Dr. Suat Günsel İlkokulu'na gidecek. İncirli'nin oy verme saati ise 10.30 olarak belirlendi.",
-    "Söz konusu okulda İncirli'nin oyunu kullanacağı sandık numarası da netleşti. CTP Genel Başkanı, 111 numaralı sandıkta oyunu vererek vatandaşlık görevini yerine getirecek."
-   ],
-   "n": [
-    "Siyasi parti liderlerinin oy kullanma noktalarının belirlenmesi, seçim günü takip edilecek süreç açısından önem taşıyor.",
-    "Seçmenlerin ve basın mensuplarının, liderlerin oy kullanma programlarını bilmesi seçim günü organizasyonu için gereklidir."
-   ],
-   "t": "2026-12-04T12:38:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/11/incirli-zorunlu-askerlik-sureleri-gozden-gecirilecek.jpeg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "ys8enw"
    ]
   }
  ]
