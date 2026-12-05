@@ -1,7 +1,56 @@
 {
- "guncel": "2026-12-05T12:39:30.630Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-05T12:51:28.223Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-1cks02t",
+   "kat": "Güney",
+   "b": "Ergoterapistler seansların sınıf içinde yapılmasını ve yasal güvenceye alınmasını istiyor",
+   "s": "Kıbrıs Ergoterapistler Derneği, ergoterapi hizmetlerinin çocuğu sınıftan çıkarmadan verilmesini ve yeni yasa tasarısında açıkça yer almasını talep etti.",
+   "p": [
+    "Kıbrıs Ergoterapistler Derneği (PSE), çocuklara yönelik ergoterapi desteğinin sınıf ortamında sunulmasını ve bu süreçte öğretmenin de desteklenmesini istedi. Dernek, bu konudaki taleplerini cumartesi günü Rum Eğitim, Spor ve Gençlik Bakanı Athina Mihailidu'ya gönderdiği bir mektupla iletti. Söz konusu mektup, Rum Temsilciler Meclisi Eğitim ve Kültür Komitesi'ne de gönderildi.",
+    "Girişimin, mecliste görüşülmekte olan birleşik ve kapsayıcı eğitime ilişkin yasa tasarısı kapsamında yapıldığı bildirildi. Dernek tarafından yayımlanan basın bülteninde, PSE Başkanı'nın değerlendirmelerine de yer verildi.",
+    "Dernek Başkanı yaptığı açıklamada, bakanlığın hedeflerini paylaştıklarını belirterek, \"Bakanlığın tüm çocukları kucaklayan bir okul hedefini paylaşıyoruz\" dedi. Açıklamasında okul ortamındaki uygulamaya değinen başkan, \"Okul ortamındaki ergoterapi çocuğu sınıftan çıkarmaz, tam aksine sınıfın her çocuk için erişilebilir hale gelmesine yardımcı olur\" ifadelerini kullandı.",
+    "Tasarının oylanması öncesinde dernek, ihtiyaç duyulan durumlarda genel okul bünyesindeki desteğin bir parçası olarak okul ortamında ergoterapinin yasa metninde açıkça güvence altına alınmasını talep ediyor. Ayrıca Özel Eğitim ve Öğretim Konseyi'nde bir dernek temsilcisinin yer alması ve hem yasanın nihai metni hem de tüzükler konusunda bakanlıkla diyaloğun sürdürülmesi isteniyor.",
+    "Kıbrıs Ergoterapistler Derneği, eğitim alanındaki bu reformun her çocuğun yararına olacak şekilde başarıyla uygulanabilmesi amacıyla hem Rum Eğitim Bakanı hem de meclis ile iş birliği yapmaya hazır olduğunu ifade etti."
+   ],
+   "n": [
+    "Kapsayıcı eğitim yasası öncesinde ergoterapi hizmetlerinin sınıf içinde verilmesi talep ediliyor.",
+    "Uzmanlar, Özel Eğitim ve Öğretim Konseyi'nde temsil edilerek yasal süreçte söz sahibi olmak istiyor.",
+    "Öğrencilerin sınıftan soyutlanmadan genel eğitim ortamında desteklenmesi hedefleniyor."
+   ],
+   "t": "2026-12-05T12:47:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570771/erghotherapeia.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1cks02t"
+   ]
+  },
+  {
+   "id": "gn-uo67vh",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta acil servislerde mevsimsel virüs enfeksiyonu vakaları arttı",
+   "s": "Güney Kıbrıs'taki acil servislerde solunum yolu ve mide-bağırsak enfeksiyonlarında mevsimsel artış yaşandığı, kamu hastanelerinin ise vaka artışlarına karşı eylem planlarını hazır tuttuğu bildirildi.",
+   "p": [
+    "Devlet Sağlık Hizmetleri Örgütü (OKYPY) yetkilisi Haralambos Harilau, cumartesi günü yaptığı açıklamada, acil servis bölümlerine başvuran solunum yolu veya mide-bağırsak virüs enfeksiyonu taşıyan hasta sayısında mevsimsel bir yükseliş görüldüğünü belirtti. Harilau, tüm kamu hastanelerinin enfeksiyonlardaki her türlü artışla başa çıkabilmek amacıyla hazır bir eylem planına sahip olduğunu ifade etti.",
+    "Bu durumun son dönemdeki hava değişimiyle bağlantılı olup olmadığı yönündeki soru üzerine Harilau; grip, bronşit ve zatürre vakalarındaki artışın yanı sıra oldukça fazla sayıda Kovid-19 vakasına da rastlandığını söyledi. Bazı vakaların hastaneye yatış ve tedavi gerektirdiğini aktaran Harilau, daha hafif belirtiler gösteren kişilerin ise uygun tıbbi müdahalenin ardından taburcu edildiğini kaydetti.",
+    "Acil servislerde görülen mide-bağırsak enfeksiyonlu hasta sayısındaki artışa da dikkat çeken Harilau, bu gruptaki bazı hastaların da yatarak tedavi görmesinin icap ettiğini bildirdi. Mevsimsel enfeksiyon vakalarında çocuklar arasında da bir yükseliş kaydedildiğini vurgulayan yetkili, çocuklardaki hastaneye yatışların esas olarak solunum yolu enfeksiyonlarından kaynaklandığını aktardı.",
+    "Öte yandan Rum Sağlık Bakanı Neofitos Haralambidis, cuma günü Limasol'da yaptığı konuşmada halk sağlığı hazırlığı için yürütülen günlük temel çalışmaların önemine değindi. Pandeminin bu ihtiyacı herkes için görünür kıldığını belirten Haralambidis, koşullar hızla değiştiğinde uzmanların artan hasta sayılarıyla mücadele edebilmek için hazır sistemlere sahip olmasının taşıdığı önemi hatırlattı.",
+    "Bakan Haralambidis konuşmasında, \"Halk sağlığı hazırlığı, tam olarak sınanması gerekmeden çok önce, bu günlük temel çalışmalar üzerine inşa edilir\" ifadelerini kullandı. Haralambidis, halk sağlığı tablosunun çok farklı tıbbi uygulamalardan gelen bilgilerle şekillendiğini ve bu verileri değerlendirip neyin dikkate alınması gerektiğine zamanında karar vermenin yetkili servislerin sorumluluğunda olduğunu dile getirdi.",
+    "Haralambidis ayrıca, AB'nin EU4Health programı tarafından ortak finanse edilen Avrupa CY-ESM projesinin bu işbirliğinin modernleştirilmesine katkı sağladığını belirtti. Söz konusu dijital modernizasyonun bildirimlerin yapılmasını kolaylaştırmayı hedeflediğini anlatan Bakan, bir vakanın bildirilmesinden bilginin bir kararı destekleyebileceği aşamaya kadar olan sürenin bu sayede kısaltılacağını ifade etti."
+   ],
+   "n": [
+    "Hava değişimleriyle birlikte grip, bronşit, zatürre ve Kovid-19 kaynaklı hastane başvurularında dönemsel bir tırmanış yaşanıyor.",
+    "Mevsimsel virüs dalgasından çocukların da özellikle solunum yolu enfeksiyonları nedeniyle etkilendiği ve yatışların gerçekleştiği belirtiliyor.",
+    "Sağlık yönetimi, ani vaka artışlarına hızla müdahale edebilmek için dijital veri akışı ve erken uyarı sistemlerini devreye sokuyor."
+   ],
+   "t": "2026-12-05T12:43:45.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/Nicosia-general-hospital-Accident-Emergency-department-Christos-photo-2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-uo67vh"
+   ]
+  },
   {
    "id": "gn-c2f6ti",
    "kat": "Güney",
@@ -5167,54 +5216,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "s3ie9"
-   ]
-  },
-  {
-   "id": "gn-1mwq9cd",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta hava sıcaklıkları düşüyor: Yüksek kesimlere kar geliyor",
-   "s": "Güney Kıbrıs'ı etkisi altına alacak soğuk hava dalgasıyla birlikte sıcaklıklar 5 derece birden düşecek, yüksek kesimlerde yoğun kar yağışı bekleniyor.",
-   "p": [
-    "Meteoroloji Uzmanı Andreas Hrisanthu, Pazartesi gününden itibaren Güney Kıbrıs'ı etkisi altına alacak soğuk hava kütlesi nedeniyle sıcaklıklarda belirgin bir düşüş yaşanacağını duyurdu. Hrisanthu, sıcaklıkların yerel olarak 5 santigrat derecenin üzerinde düşeceğini ve yüksek dağlık bölgelerde önemli miktarda kar yağışı beklendiğini ifade etti. Ayrıca, daha alçak dağlık bölgelerde de kar yağışı ihtimalinin göz ardı edilmediği belirtildi.",
-    "Hrisanthu'nun verdiği bilgilere göre, Çarşamba gününe kadar hava sıcaklıkları mevsim normallerinin oldukça altında seyredecek. Hem gündüz hem de gece saatlerinde soğuk hava koşullarının etkili olacağı, yüksek dağlık kesimlerde ise sıcaklıkların sıfırın altına düşebileceği kaydedildi. Hrisanthu, \"Sıcaklıktaki düşüş, bugüne kıyasla yerel olarak beş santigrat derecenin üzerinde olacak\" diyerek durumun ciddiyetine dikkat çekti.",
-    "Cuma günü itibarıyla adanın batı kesimlerinde yerel yağışların devam ettiğini belirten Hrisanthu, günün ilerleyen saatlerinde dağlık bölgelerin ve adanın doğu kesimlerinin de yağışlardan etkileneceğini, fırtına ihtimalinin bulunduğunu aktardı. Sabah saatlerinden itibaren Trodos Dağları'nın en yüksek zirvelerinde kar yağışı gözlemlendiği bilgisi paylaşıldı. Cumartesi günü havanın genel olarak bulutlu geçmesi, önemli bir yağış beklenmemesi ancak Trodos'un yüksek noktalarında kar yağışının sürmesi öngörülüyor.",
-    "Pazar günü ise adanın genelinde yaygın yağmur ve fırtınaların etkili olması bekleniyor. Hrisanthu, bu yağışlara dolu yağışının eşlik edebileceğini ve yüksek dağlık bölgelerde önemli miktarda kar birikimi olabileceğini vurguladı. Sıcaklıkların Pazar gününe kadar mevsim normallerinin altında seyretmeye devam edeceği, Pazartesi gününden itibaren ise daha keskin bir düşüş yaşanacağı ifade edildi.",
-    "Meteoroloji yetkilisi, soğuk hava dalgasının etkilerinin önümüzdeki hafta boyunca da süreceğini belirtti. Sıcaklıkların önümüzdeki hafta genelinde de mevsim normallerinin altında kalmaya devam etmesi bekleniyor. Vatandaşların özellikle dağlık bölgelerdeki olumsuz hava koşullarına karşı hazırlıklı olmaları gerektiği hatırlatıldı."
-   ],
-   "n": [
-    "Sıcaklıkların mevsim normallerinin altına düşmesi ve don olaylarının yaşanma ihtimali, özellikle dağlık bölgelerde ulaşımı olumsuz etkileyebilir.",
-    "Yoğun kar yağışı ve fırtına beklentisi, bölge sakinlerinin ve sürücülerin güvenlik önlemleri almasını zorunlu kılıyor."
-   ],
-   "t": "2026-12-04T12:15:23.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/xionia-041226-6.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1mwq9cd"
-   ]
-  },
-  {
-   "id": "gn-qmf9tj",
-   "kat": "Güney",
-   "b": "Kıbrıs'ta dondurucu hava dalgası: Sıcaklık düşecek, dağlara yoğun kar geliyor",
-   "s": "Pazartesi gününden itibaren Kıbrıs genelinde etkisini gösterecek soğuk hava dalgası nedeniyle hava sıcaklıklarının hissedilir derecede düşeceği ve dağlık bölgelerde yoğun kar yağışı görüleceği bildirildi.",
-   "p": [
-    "Kıbrıs'ı etkisi altına alacak soğuk hava kütlesi sebebiyle pazartesi gününden itibaren sıcaklıklarda yer yer beş santigrat dereceyi aşan belirgin bir düşüş bekleniyor. Meteoroloji yetkilisi Andreas Hrisanthu yaptığı açıklamada, en yüksek dağlık kesimlerde yoğun kar yağışının beklendiğini, daha alçak dağlık bölgelerde de kar yağışı ihtimalinin dışlanmadığını belirtti.",
-    "Hrisanthu, çarşamba gününe kadar hava sıcaklığının mevsim normallerinin oldukça altında seyredeceğini ve hem gündüz hem de gece saatlerinde dondurucu koşulların hâkim olacağını ifade etti. Açıklamada, adanın en yüksek dağlık kesimlerinde termometrelerin sıfırın altındaki dereceleri göstermesinin kuvvetle muhtemel olduğu da vurgulandı.",
-    "Sıcaklık düşüşüne ilişkin ayrıntıları paylaşan Hrisanthu, \"Düşüş bugüne kıyasla yer yer beş santigrat dereceden fazla olacak\" ifadelerini kullandı. Pazartesi gününden çarşambaya kadar yüksek kesimlerde etkili kar yağışları kaydedileceğini belirten yetkili, \"Bu günlerde yerel olarak daha alçak dağlık kesimlerde de kar yağışı görmemiz ihtimal dışı değil\" şeklinde konuştu.",
-    "Hafta sonu hava durumuna da değinen Hrisanthu, cuma günü özellikle adanın batı kesiminde yerel yağmurların sürdüğünü, ilerleyen saatlerde dağlık alanlar ile doğu bölgelerinin de fırtına ihtimaliyle birlikte yağış alacağını aktardı. Ayrıca sabah saatlerinden itibaren Trodos'un en yüksek zirvelerinde kar yağışının kaydedildiği bilgisi verildi.",
-    "Cumartesi günü havanın çoğunlukla bulutlu geçmesi ve önemli bir yağış yaşanmaması beklenirken, Trodos'un zirvelerinde yeniden kar görüleceği tahmin ediliyor. Pazar günü ise dolu yağışının da eşlik edebileceği geniş çaplı yağmur ve fırtınaların yanı sıra yüksek kesimlerde kuvvetli kar yağışının etkili olacağı bildirildi.",
-    "Hava sıcaklığının pazar gününe kadar hemen hemen mevcut seviyelerde ve mevsim normallerinin altında kalacağını dile getiren Hrisanthu, asıl sert düşüşün pazartesi günü başlayacağını hatırlattı. Sıcaklıkların önümüzdeki haftanın genelinde de mevsim normallerinin altında seyretmeye devam edeceği kaydedildi."
-   ],
-   "n": [
-    "Pazartesi gününden itibaren hava sıcaklıkları yer yer beş dereceden fazla düşerek dondurucu seviyelere inecek.",
-    "Trodos zirvelerinin yanı sıra daha alçak dağlık bölgelerde de çarşamba gününe kadar kar yağışı bekleniyor.",
-    "Pazar günü ada genelinde fırtına, dolu ve şiddetli yağış riski bulunurken soğuk hava dalgası hafta boyunca sürecek."
-   ],
-   "t": "2026-12-04T12:12:47.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/COLD-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-qmf9tj"
    ]
   }
  ]
