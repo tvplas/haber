@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-05T12:36:05.125Z",
+ "guncel": "2026-12-05T12:39:30.630Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-c2f6ti",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta üç insülin ilacı sistemden çıkarıldı",
+   "s": "Sağlık Sigortası Kurumu, üç insülin ilacını ilaç listesinden çıkardığını ve yerine dört yeni ilacın dahil edildiğini duyurdu.",
+   "p": [
+    "Güney Kıbrıs Sağlık Sigortası Kurumu (OAY), üç insan insülini ilacının İlaç Ürünleri Listesi'nden (KFP) çıkarıldığını açıkladı. 1 Aralık tarihi itibarıyla uygulamaya konulan bu karar kapsamında, söz konusu ilaçların sistemden çekildiği belirtildi.",
+    "İlaçlar, sınırlı bir süre boyunca OAY'nin bilgi sisteminde 'STOKTA YOK' (OUT OF STOCK) ibaresiyle görünmeye devam edecek ancak bu ürünler için yeni reçete yazılamayacak. Kurum, doktorların hastaları için mevcut olan diğer uygun ilaçları reçete etmeleri gerektiğini vurguladı.",
+    "Mevcut tekrarlayan reçeteler, eczanede stok bulunması durumunda normal şekilde karşılanmaya devam edecek. Stok bulunmaması halinde ise eczacıların mümkün olan durumlarda jenerik ilaç ikamesi yapması veya tedavi eden doktorun başka bir uygun ürün reçete etmesi istendi.",
+    "OAY ayrıca 1 Aralık'tan itibaren bazı ek ilaçların da listeden çıkarıldığını duyurdu. Bu ürünler için artık ne yeni reçete yazılabilecek ne de mevcut reçeteler işleme alınabilecek. Kurum, bu değişikliklerin ruhsat sahiplerinin veya yerel fiyatlandırma temsilcilerinin kararları doğrultusunda yapıldığını belirtti.",
+    "Öte yandan, OAY tarafından yapılan ayrı bir duyuruyla dört yeni ilaç kodunun 1 Aralık itibarıyla sisteme dahil edildiği bildirildi. Bu kapsamda üç farklı 'apixaban' etken maddeli antikoagülan ilacı ile yeni ürün koduyla 'FLUTINASAL' isimli burun spreyi listeye eklendi.",
+    "Yeni ilaçların sisteme dahil edilmesi süreci, İlaç Danışma Komitesi'nin önerisi, OAY Yönetim Kurulu'nun onayı ve ruhsat sahipleri veya yerel temsilcilerle yapılan istişareler sonucunda gerçekleştirildi."
+   ],
+   "n": [
+    "İnsülin kullanan hastaların, ilaçlarının sistemde olup olmadığını kontrol etmeleri ve doktorlarıyla iletişime geçmeleri önem arz etmektedir.",
+    "Sistemden çıkarılan ilaçların yerine yeni alternatiflerin eklenmesi, hastaların tedavi süreçlerinde aksama yaşamaması için düzenlenmiştir.",
+    "Mevcut reçetesi olan hastaların, eczanelerdeki stok durumuna göre hareket etmeleri ve jenerik ilaç seçeneklerini değerlendirmeleri gerekmektedir."
+   ],
+   "t": "2026-12-05T12:35:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmaka-1-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-c2f6ti"
+   ]
+  },
   {
    "id": "gn-arroll",
    "kat": "Güney",
@@ -24,6 +49,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-arroll"
+   ]
+  },
+  {
+   "id": "gn-tlaora",
+   "kat": "Güney",
+   "b": "Freedom Holding'e 4 milyar dolarlık dolandırıcılık davası",
+   "s": "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), Freedom Holding ve kurucusu Timur Turlod'a, yatırımcıları yanılttıkları ve hayali işlemlerle gelirlerini şişirdikleri gerekçesiyle dava açtı.",
+   "p": [
+    "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC), Freedom Holding Corp. ve şirketin kurucusu ve CEO'su Timur Turlod hakkında, yatırımcıları sistematik olarak yanılttıkları, hisse senedi alım-satım emirlerini yerine getirmedikleri ve 2026 yılı itibarıyla 4 milyar dolara ulaşan yükümlülükleri gizledikleri iddiasıyla dava açtı. Freedom Holding ve Turlod, yöneltilen suçlamaları reddederek ABD yargısı önünde kendilerini savunacaklarını açıkladı.",
+    "Söz konusu dava, Limasol'da faaliyet gösteren ve Freedom24 ticari adını kullanan Freedom Finance Europe Ltd. şirketi nedeniyle Güney Kıbrıs için büyük önem taşıyor. Grup bünyesindeki bu şirket, müşterilerin ABD ve Avrupa piyasalarındaki işlemlerini yürüten ana aracı kurum konumunda bulunuyor. SEC, soruşturma sürecinde Kıbrıs Menkul Kıymetler ve Borsa Komisyonu'nun da katkı sağladığını belirtti.",
+    "SEC'in iddialarına göre şirket, 2019 yılından itibaren müşterilerinin hesaplarında, aslında sahip olmadığı hisse senetlerini varmış gibi gösterdi. Özellikle halka arzlara (IPO) katılım vaadiyle müşterilerden komisyon alan şirket, iddiaya göre Airbnb dahil 265 farklı halka arzda hiçbir gerçek hisse senedi alımı gerçekleştirmedi. 2023 yılına kadar devam eden bu uygulamada, müşterilerden 83 milyon adetten fazla hisse için ücret tahsil edildiği, 31 Mart 2023 itibarıyla ise 230 milyon dolar değerinde 17 milyon hisselik bir açık bulunduğu öne sürüldü.",
+    "Dava dosyası, sorunun sadece halka arzlarla sınırlı olmadığını, borsada işlem gören diğer hisseler için de milyarlarca liralık emrin yerine getirilmediğini ortaya koyuyor. Şirketin, gerçekleşmeyen bu işlemlerden elde ettiği komisyonları gelir olarak kaydetmesi, 2021 ve 2022 mali yıllarındaki toplam net gelirlerinin yüzde 25'inden fazlasını oluşturdu. SEC, bu durumun şirketin Nasdaq'ta yayınlanan finansal tablolarının güvenilirliğini zedelediğini savunuyor.",
+    "Soruşturmada, şirketin dış denetçilere yanıltıcı bilgiler verdiği de iddia ediliyor. Turlod'un kontrolündeki Belize merkezli FST Belize şirketinin, denetçilere sahte raporlar sunduğu ve W-Empirical adlı paravan şirketin gerçek bir piyasa yapıcı gibi gösterilerek denetim süreçlerinin manipüle edildiği belirtiliyor. Ayrıca, 2020-2022 yılları arasında takas şirketlerine gönderilen emirlerin, gerçekte sahip olunmayan hisseler için 'long sales' (eldeki hissenin satışı) olarak yanlış sınıflandırıldığı ifade ediliyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta faaliyet gösteren büyük bir aracı kurumun küresel çapta bir dolandırıcılık davasına karışması, yerel yatırımcı güvenini ve denetim mekanizmalarını doğrudan etkilemektedir.",
+    "Dava, halka arzlara katılım vaadiyle işlem yapan platformların şeffaflığı ve finansal raporlama standartlarının doğruluğu konusunda ciddi soru işaretleri yaratmaktadır."
+   ],
+   "t": "2026-12-05T12:24:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570769/freedom_holding_corp_1.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-tlaora"
    ]
   },
   {
@@ -5167,54 +5215,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-qmf9tj"
-   ]
-  },
-  {
-   "id": "gn-1kcyjgr",
-   "kat": "Güney",
-   "b": "Lefkoşa ve Limasol için iklim tehlikeleri haritası halkın erişimine açıldı",
-   "s": "Lefkoşa ve Limasol'daki aşırı sıcaklık, sel ve kuraklık risklerini gösteren \"Climacys\" adlı çevrim içi platform kullanıma sunuldu.",
-   "p": [
-    "Lefkoşa ve Limasol'daki iklim kaynaklı tehlikelere ilişkin ayrıntılı veriler sunan \"Climacys\" isimli internet platformu kamuoyunun erişimine açıldı. Sistemde özellikle aşırı yüksek sıcaklıklar, taşkınlar ve kuraklık risklerine odaklanılıyor.",
-    "Lefkoşa Belediyesi tarafından cuma günü yapılan açıklamada, söz konusu platformun Cyens Mükemmeliyet Merkezi aracılığıyla geliştirildiği bildirildi. Platform, koordinasyonu belediye tarafından yürütülen \"Climaax-Nic\" adlı Avrupa Birliği projesinin çıktılarını yansıtıyor.",
-    "Hazırlanan interaktif haritalar sayesinde yurttaşlar taşkın tehlikesine en yatkın bölgeleri doğrudan inceleyebiliyor. Haritalar ayrıca şehir merkezlerinde sıcaklıkların kırsal bölgelere kıyasla daha yüksek seyretmesine neden olan kentsel ısı adası etkisini ve kuraklığın kentsel yeşil doku ile ekili tarım arazileri üzerindeki etkilerini görme imkânı veriyor.",
-    "Platform, iklim krizinin olumsuz etkilerini en aza indirmek amacıyla hem halkın hem de yerel makamların uygulayabileceği yerel ve Avrupa düzeyindeki en iyi pratiklere dair rehber bilgiler de içeriyor. Bunun yanı sıra sitede iklim riskleri ve araştırma bulgularına yönelik soruları yanıtlayan yapay zekâ destekli bir dijital asistan yer alıyor.",
-    "Kullanıcılar sistem üzerinden yüksek hava sıcaklıkları ve bölgesel su baskınlarına ilişkin kendi gözlem ve tecrübelerini aktarabiliyor, paylaşımlara yorum yaparak diğer kullanıcılarla iletişim kurabiliyor.",
-    "Bölgedeki iklim tehlikeleri; pilot uydu verileri, modern coğrafi mekânsal teknolojiler ve kapsamlı bilimsel analizlerin bir araya getirildiği bir çalışma çerçevesinde değerlendiriliyor. Elde edilen veriler, iklim tehlikesi değerlendirmelerini şehir planlamasına entegre ederek belediyenin iklim değişikliğine uyum sağlayacak politikalar geliştirme ve yürütme kapasitesini güçlendirmeyi amaçlıyor. Sisteme \"climate-risks.cyens.org.cy\" adresi üzerinden ulaşılabiliyor."
-   ],
-   "n": [
-    "Vatandaşlar ikamet ettikleri bölgelerin sel baskını ve aşırı ısı adası gibi risklerini doğrudan harita üzerinden takip edebilecek.",
-    "Kullanıcılar deneyimlerini paylaşarak ve yapay zekâ asistanından yararlanarak iklim kriziyle mücadele süreçlerine aktif katılım sağlayabilecek."
-   ],
-   "t": "2026-12-04T12:11:59.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/flood1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1kcyjgr"
-   ]
-  },
-  {
-   "id": "gn-1sbjx1g",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kemirgenlerle mücadelede yırtıcı kuşlar kullanılıyor",
-   "s": "Güney Kıbrıs'ta yürütülen Ulusal Eylem Planı kapsamında kırsal bölgelere 1.300 yapay yuva yerleştirilerek kemirgenlerle biyolojik mücadele başarıyla sürdürülüyor.",
-   "p": [
-    "Güney Kıbrıs kırsalında uygulanan biyolojik yönetim modeli, doğanın sunduğu çözümlerin etkinliğini kanıtlıyor. Kemirgenlerin biyolojik kontrolüne yönelik Ulusal Eylem Planı'nın beşinci yılı geride kalırken, kimyasal zehirlerin kullanımı yerini peçeli baykuş ve diğer yırtıcı kuş türlerine bırakıyor.",
-    "Beş yıldır kesintisiz devam eden yapay yuva yerleştirme programı, biyolojik mücadelenin sadece ekolojik bir öneri değil, kimyasal ilaçlara karşı tek sürdürülebilir alternatif olduğunu gösteriyor. Proje, Rum Tarım, Kırsal Kalkınma ve Çevre Bakanlığı tarafından finanse edilip koordine ediliyor; uygulama ise Orman Dairesi, Av ve Yaban Hayatı Dairesi, Tarım Dairesi, Veteriner Dairesi ve BirdLife Cyprus kuruluşu tarafından ortaklaşa yürütülüyor.",
-    "Planın temel hedefi, yırtıcı kuşların kemirgenleri avlama yeteneğinden faydalanarak zehirli kimyasalların kullanımını azaltmaktır. Bu yöntem, halk sağlığını, yerel yaban hayatını ve ekosistem dengesini korumayı amaçlıyor. Bugüne kadar kırsal bölgelere toplam 1.300 yapay yuva yerleştirildi.",
-    "2026 üreme dönemine ait veriler oldukça umut verici sonuçlar ortaya koyuyor. İncelenen 416 yuvadan yüzde 46,4'ünün kuşlar tarafından işgal edildiği tespit edildi. Yuvaların doluluk oranları incelendiğinde yüzde 35'inin peçeli baykuşlar (Tyto alba), yüzde 5,9'unun Kıbrıs ishak kuşları (Otus cyprius) ve yüzde 5,5'inin kerkenezler (Falco tinnunculus) tarafından kullanıldığı belirlendi.",
-    "Bilimsel ekip, yuvaların yanı sıra kuşların sistematik takibini ve halkalanmasını da gerçekleştiriyor. Bu yıl 148 peçeli baykuş, 8 kerkenez ve 8 ishak kuşu halkalandı. Önceki yıllarda halkalanan 18 peçeli baykuşun yeniden tespit edilmesi, kuşların hareketleri, üreme davranışları ve yuvalara olan bağlılıkları hakkında kritik bilgiler sağlıyor."
-   ],
-   "n": [
-    "Kimyasal zehirlerin azaltılmasıyla çevre ve insan sağlığı korunuyor.",
-    "Biyolojik mücadele yöntemiyle tarımsal alanlarda doğal denge destekleniyor.",
-    "Yapay yuvalar sayesinde yırtıcı kuş popülasyonunun takibi ve korunması sağlanıyor."
-   ],
-   "t": "2026-12-04T12:10:28.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/ptina.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1sbjx1g"
    ]
   }
  ]
