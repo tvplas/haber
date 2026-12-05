@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-05T04:35:47.495Z",
+ "guncel": "2026-12-05T04:51:24.737Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1cvpoao",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece operasyonu: 5 gözaltı ve yüzlerce trafik cezası",
+   "s": "Güney Kıbrıs genelinde düzenlenen geniş kapsamlı asayiş operasyonlarında 940 kişi ve 39 iş yeri denetlendi, çok sayıda trafik kuralı ihlali tespit edildi.",
+   "p": [
+    "Güney Kıbrıs genelinde dün gece gerçekleştirilen kapsamlı polis operasyonları, şehir merkezlerindeki kritik noktalarda yoğunlaştırılmış devriyelerle yürütüldü. Operasyonların temel amacının ciddi suç eylemlerinin önlenmesi, kamu düzeninin korunması ve halkın güvenlik duygusunun güçlendirilmesi olduğu belirtildi.",
+    "Gerçekleştirilen önleyici polis operasyonlarının neticesinde, alkollü araç kullanma ve Güney Kıbrıs topraklarında yasa dışı ikamet etme gibi çeşitli suçlardan dolayı toplam beş kişi tutuklandı. Gece boyunca devam eden kontrollerde 722 araç durduruldu ve bu araçlarda bulunan 940 kişi polis tarafından denetimden geçirildi.",
+    "Operasyonlar kapsamında suç ve düzensizlikle mücadele amacıyla 39 farklı iş yeri de denetlendi. Yapılan bu kontroller sonucunda, söz konusu iş yerlerine yönelik sekiz ayrı rapor tutuldu ve yasal işlem başlatıldı.",
+    "Trafik ekiplerinin yürüttüğü denetimlerde ise çeşitli ihlaller nedeniyle 343 ceza kesilirken, 13 ayrı trafik suçu hakkında soruşturma başlatıldı. Kesilen cezaların 121'inin hız sınırının aşılmasıyla ilgili olduğu kaydedilirken, polis incelemeleri çerçevesinde 14 araca el konuldu.",
+    "Alkol ve uyuşturucu denetimleri de operasyonun önemli bir parçasıydı. Yapılan 284 alkol testinde 25 sürücüye ceza kesilirken, gerçekleştirilen iki uyuşturucu testinde de iki sürücünün kuralları ihlal ettiği tespit edildi.",
+    "Suçun önlenmesi ve bastırılmasına yönelik polis operasyonlarının günlük olarak devam edeceği açıklandı. Yetkililer, artırılmış polis varlığı, hedeflenmiş kontroller ve hızlı operasyonel müdahalelerle vatandaşların güvenliğinin ve kamu düzeninin sağlanması hedefinin sürdürüleceğini vurguladı."
+   ],
+   "n": [
+    "Güney Kıbrıs genelinde trafik güvenliğini tehdit eden unsurların ve yasa dışı ikamet eden kişilerin tespit edilmesi açısından operasyonlar önem taşıyor.",
+    "Kamu düzeninin sağlanması ve suç oranlarının düşürülmesi adına yapılan bu denetimler, bölgedeki güvenlik algısını doğrudan etkiliyor."
+   ],
+   "t": "2026-12-05T04:46:35.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/09/peripolika-astinomia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1cvpoao"
+   ]
+  },
   {
    "id": "gn-17lfwoz",
    "kat": "Güney",
@@ -194,6 +218,102 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-6b4dao"
+   ]
+  },
+  {
+   "id": "gn-19tr42j",
+   "kat": "Güney",
+   "b": "Teknoloji doktorculuk oynarsa: Akıllı saat ve uygulamalara karşı uyarı",
+   "s": "Sağlık uygulamaları ve akıllı cihazların hatalı teşhisleri hayati riskler yaratıyor. Kıbrıs Tabipler Birliği, klinik muayenenin yerini hiçbir teknolojinin tutamayacağını vurguluyor.",
+   "p": [
+    "Günümüzde akıllı telefonlar ve giyilebilir cihazlar, saniyeler içinde kanser teşhisi koyma, kan şekeri veya tansiyon ölçme gibi vaatlerle pazarlanıyor. Ancak uzmanlar, bu dijital araçlara aşırı güvenmenin ciddi sağlık risklerini beraberinde getirdiği konusunda uyarıyor. Hatalı teşhisler nedeniyle hastaların tıbbi yardım almayı geciktirdiği, hatta diyabet takip uygulamalarından gelen uyarıların alınamaması sonucu ölüm vakalarının yaşandığı rapor ediliyor.",
+    "Bilimsel araştırmalar, bu teknolojilerin güvenilirliğini sorgulatan çarpıcı veriler sunuyor. Örneğin, cilt kanseri tespiti yapan bir uygulama, onaylanmış 20 melanom vakasının hiçbirini teşhis edemedi. Avrupa pazarında kan şekerini ölçtüğünü iddia eden ancak sadece simülasyon yapan saatler tespit edildi. Ayrıca, yapay zeka sistemlerinin acil müdahale gerektiren vakaların %52'sinde durumu olduğundan daha hafif gösterdiği belirlendi.",
+    "Kıbrıs Tabipler Birliği (PİS) Bilimsel Komite Başkanı Yorgos Miltiadis, vatandaşları sağlık sorunları için uygulamalara güvenmemeleri konusunda uyardı. Miltiadis, \"Klinik muayene ve hastanın tıbbi geçmişinin alınması, yapay zeka ile ikame edilemez\" ifadelerini kullandı. Uzmanlar, teknolojinin doktorun elinde bir araç olabileceğini ancak teşhis sorumluluğunun tamamen hekime ait olduğunu belirtiyor.",
+    "Avrupa Dermatoloji ve Veneroloji Akademisi'nin araştırmasına göre, Avrupa'da incelenen 420 sağlık uygulamasının sadece %2'si CE işaretine sahip. FDA ise bebeklerin kalp atışlarını ve oksijen seviyelerini takip eden onaysız cihazların, ebeveynlerde yanlış bir güven duygusu yaratarak ani bebek ölümü sendromunu önleyemeyeceği konusunda uyardı. Şubat 2025'te FDA, diyabet uygulamalarındaki teknik aksaklıkların ölümcül sonuçlara yol açtığına dair raporlar aldığını duyurdu.",
+    "Dünya Sağlık Örgütü Avrupa Bölge Direktörü Hans Kluge, ülkelerin sadece %8'inin yapay zeka kullanımı için özel bir stratejiye sahip olduğunu, buna karşın üçte ikisinin teşhis süreçlerinde yapay zekayı zaten kullandığını belirtti. Güney Kıbrıs'ta ise tıbbi cihazların piyasa denetimi, Rum Sağlık Bakanlığı bünyesindeki İlgili Tıbbi Cihazlar Otoritesi tarafından yürütülüyor."
+   ],
+   "n": [
+    "Dijital cihazların hatalı sonuçları, kanser gibi ciddi hastalıkların teşhisinde hayati gecikmelere yol açabilir.",
+    "Yapay zeka ve uygulamalar, acil müdahale gerektiren durumları yanlış değerlendirerek ölümcül sonuçlar doğurabilir.",
+    "Klinik muayene ve hekim gözetimi, dijital teşhis araçlarının yerini tutamaz; teknoloji sadece bir yardımcı araç olarak görülmelidir."
+   ],
+   "t": "2026-12-05T04:09:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/roloi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-19tr42j"
+   ]
+  },
+  {
+   "id": "gn-17unp2d",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava durumu: Dağlık kesimlerde sıcaklık sıfıra düşüyor",
+   "s": "Güney Kıbrıs'ta etkili olan alçak basınç sistemi nedeniyle dağlık bölgelerde bu gece sıcaklık sıfır dereceye inecek, pazartesi gününden itibaren ise hava daha da soğuyacak.",
+   "p": [
+    "Güney Kıbrıs genelinde alçak basınç sisteminin etkisi devam ediyor. Pazartesi gününden itibaren ise bölgeye soğuk hava kütlesinin giriş yapması bekleniyor.",
+    "Bugün hava parçalı ve zaman zaman çok bulutlu olacak. Özellikle dağlık bölgelerde münferit yağışlar, yüksek kesimlerde ise kar veya karla karışık yağmur görülebilir. Rüzgarlar başlangıçta kuzeybatıdan kuzeydoğuya, 3 ila 4 Beaufort şiddetinde esecek, deniz ise hafif dalgalı olacak. Günün en yüksek sıcaklıkları iç kesimlerde 17, kıyı şeridinde 18, yüksek dağlık kesimlerde ise 6 derece civarında seyredecek.",
+    "Bu gece hava genel olarak bulutlu olacak ve özellikle kıyı kesimlerinde münferit yağışlar bekleniyor. Rüzgarlar kuzeydoğudan 3 Beaufort şiddetinde esecek ve deniz hafif dalgalı kalmaya devam edecek. Gece saatlerinde sıcaklık iç kesimlerde 5, kıyı şeridinde 9 dereceye düşerken, yüksek dağlık kesimlerde sıcaklık sıfıra inecek ve don olayı yaşanacak.",
+    "Pazar günü hava çoğunlukla bulutlu olacak; yerel yağışlar ve münferit fırtınalar bekleniyor. Fırtına anında dolu yağışı ihtimali bulunurken, yüksek dağlık kesimlerde kar veya karla karışık yağmur görülebilir. Pazartesi ve Salı günleri ise hava parçalı ve yer yer çok bulutlu olacak, dağlık bölgelerde kar veya karla karışık yağmur ihtimali devam ediyor.",
+    "Pazar günü sıcaklıklarda önemli bir değişiklik beklenmiyor. Ancak Pazartesi ve Salı günleri sıcaklıklar kademeli olarak hissedilir derecede düşecek ve mevsim normallerinin önemli ölçüde altına inecek."
+   ],
+   "n": [
+    "Dağlık bölgelerde gece saatlerinde oluşacak don olayına karşı sürücülerin ve bölge sakinlerinin dikkatli olması gerekiyor.",
+    "Pazartesi gününden itibaren yaşanacak belirgin sıcaklık düşüşü, kış koşullarına hazırlıklı olunması gerektiğini gösteriyor.",
+    "Pazar günü beklenen fırtına ve dolu yağışı gibi olumsuz hava koşulları günlük planlamaları etkileyebilir."
+   ],
+   "t": "2026-12-05T04:07:23.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/xionia_troodos.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-17unp2d"
+   ]
+  },
+  {
+   "id": "gn-14w85gj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta bankalar arası faiz rekabeti: 100 bin euro ve üzeri mevduatlara özel teklifler",
+   "s": "Güney Kıbrıs'ta toplam mevduatlar 60 milyar euroyu aşarken, orta ölçekli bankalar büyük mevduat sahiplerini çekmek için faiz oranlarını yükseltiyor.",
+   "p": [
+    "2026 yılının sonuna yaklaşırken Güney Kıbrıs bankacılık sistemi, toplam mevduatların ilk kez 60 milyar euro barajını aşmasıyla tarihi bir dönüm noktasına ulaştı. Buna rağmen, 'taze' sermaye çekme yarışı bankalar arasında kızışırken, tasarruf sahipleri sunulan oranlar açısından iki farklı kategoriye ayrılmış durumda. 50 bin euronun altındaki mevduat sahipleri, hanehalkı için yüzde 1,58 ve işletmeler için yüzde 1,86 ile Euro Bölgesi'nin en düşük ortalamaları arasında sıkışıp kalmış durumda.",
+    "Buna karşılık, 100 bin euro ve üzeri birikimi olanlar, bankaların sunduğu yeni ve cazip planlarla daha güçlü bir konuma geldi. Ancak uzmanlar, mevduat sahiplerini vergi sonrası net getiriyi hesaplamaları konusunda uyarıyor. Güney Kıbrıs'ta yerleşik (domiciled) vergi mükellefleri için faiz gelirleri, yüzde 17 Savunmaya Katkı Payı ve yüzde 2,65 Genel Sağlık Sistemi (GeSY) kesintisi olmak üzere toplam yüzde 19,65 oranında vergiye tabi tutuluyor.",
+    "Örneğin, 100 bin euroluk bir mevduat için yüzde 2,15'lik nominal bir faiz oranı, 12 ayın sonunda 1.727,53 euro net getiri sağlıyor. Bu rakam, vadesiz hesaplardaki neredeyse sıfır faiz oranına kıyasla oldukça dikkat çekici bulunuyor. Eurobank'ın Hellenic Bank ile birleşmesi ve Alpha Bank'ın AstroBank'ı devralmasıyla oluşan yeni piyasa yapısında, Kıbrıs Bankası ve Eurobank Ltd hakim iki güç olarak öne çıkıyor.",
+    "Bu yoğunlaşmaya karşı orta ölçekli bankalar, pazar paylarını artırmak ve finansal temellerini güçlendirmek amacıyla agresif kampanyalar yürütüyor. Etniki Banka Kıbrıs, 100 bin euro ve üzeri 'yeni' fonlar için 12 aylık vadeli mevduata yüzde 2,15, 6 aylık vadeli mevduata ise yüzde 1,70 faiz oranı sunarak piyasa ortalamasının üzerine çıkıyor. Alpha Bank ise 100 bin euro üzerindeki 12 aylık mevduatlar için yüzde 2,10'a varan oranlar teklif ediyor.",
+    "Sistemik bankalar olan Kıbrıs Bankası ve Eurobank, genel ilan edilen faiz oranlarını düşük tutarak kar marjlarını korumaya çalışsa da, özel bankacılık birimlerinde durum farklılaşıyor. Kıbrıs Merkez Bankası verilerine göre, müşteriler fonlarını başka bir bankaya taşıma eğilimi gösterdiğinde, bankalar 'hazine oranları' adı verilen kişiselleştirilmiş faizlerle bu çıkışı engellemeye çalışıyor. Bu strateji, bankaların 100 bin euro üzerindeki mevduat sahiplerini sadece likidite kaynağı olarak değil, aynı zamanda yatırım ürünleri ve varlık yönetimi hizmetleri için potansiyel müşteri olarak görmesinden kaynaklanıyor."
+   ],
+   "n": [
+    "100 bin euro ve üzeri birikimi olan tasarruf sahipleri için bankalar arası rekabet sayesinde daha yüksek faiz getiri imkanları doğuyor.",
+    "Vergi kesintileri (Savunmaya Katkı ve GeSY) nedeniyle, mevduat sahiplerinin brüt faiz yerine net getiriyi hesaplaması önem taşıyor.",
+    "Büyük bankaların yanı sıra orta ölçekli bankaların sunduğu özel teklifler, piyasadaki likidite savaşının bir parçası olarak yatırımcılar için yeni fırsatlar sunuyor."
+   ],
+   "t": "2026-12-05T04:07:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/katatheseis-trapezes.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-14w85gj"
+   ]
+  },
+  {
+   "id": "gn-1j2zgfz",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 2028 başkanlık seçimleri öncesi siyasi tablo şekilleniyor",
+   "s": "Güney Kıbrıs'ta 2028 başkanlık seçimleri için adaylık süreci erken başlasa da siyasi dengeler değişkenliğini koruyor.",
+   "p": [
+    "Güney Kıbrıs'ta 2028 başkanlık seçimleri öncesinde seçim atmosferi erken bir dönemde başlasa da siyasi tablo oldukça değişken bir yapı sergiliyor. Demokratik Seferberlik Partisi (DİSİ) adına Averof Neofitu'nun adaylığı şu ana kadar netleşen ilk veri olarak öne çıkıyor.",
+    "Nikos Hristodulidis'in adaylığı ise neredeyse kesinleşmiş durumda ve resmi açıklamanın bahar aylarında yapılması bekleniyor. Üçüncü temel unsur ise AKEL'in destekleyeceği ve muhtemelen diğer küçük partilerle iş birliği yapabileceği adaylık olarak görülüyor; ancak bu cephede henüz birçok bilinmeyen parametre bulunuyor.",
+    "Seçimlere kadar olan sürenin uzunluğu, yaşanabilecek skandallar veya büyük olaylar gibi beklenmedik gelişmelerin seçmen tercihlerini kökten değiştirebileceği bir ortam yaratıyor. IMR şirketi tarafından Reporter için yapılan son anket, Hristodulidis'in ilk turda rakiplerine karşı önde olduğunu, ancak hükümet icraatlarının getirdiği yıpranma nedeniyle 2023 seçimlerine kıyasla oy oranında bir daralma yaşadığını gösteriyor.",
+    "Anket sonuçlarına göre Averof Neofitu ile AKEL'in destekleyeceği aday arasında bir çekişme yaşanıyor ve Andreas Mavroyiannis ismi en güçlü aday olarak öne çıkıyor. Hristodulidis ikinci tur senaryolarında da önde görünürken, Neofitu'nun AKEL adayıyla karşı karşıya kaldığı senaryolarda avantajlı olduğu kaydediliyor.",
+    "Siyasi tablonun henüz tam olarak şekillenmemiş olması, özellikle AKEL'in aday belirleme sürecini ve kurulacak ittifakları doğrudan etkiliyor. Seçimlerin son aşamasında geleneksel partilerin tabanlarını daha güçlü konsolide etmesi beklenirken, Neofitu'nun parti içi çekişmelerin ardından DİSİ'deki oy oranını artırabileceği öngörülüyor.",
+    "Son günlerde Vasiliko'daki terminal projesiyle ilgili ortaya çıkan skandal, DİSİ ve AKEL arasında sert bir tartışmaya yol açtı. DİSİ, AKEL'i siyasi sorumluluk almaya çağırırken, AKEL ise skandalın sorumlusunun Anastasiadis hükümeti ve DİSİ olduğunu savunarak karşılık verdi. DİSİ ise buna yanıt olarak, yolsuzluğun bir rengi olmadığını belirterek AKEL'in geçmişteki Dromolaksia skandalını hatırlattı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki başkanlık seçimleri, adanın siyasi geleceği ve Türkiye ile ilişkiler üzerinde doğrudan belirleyici bir role sahiptir.",
+    "Adayların belirlenme süreci ve partiler arası ittifaklar, bölgedeki siyasi istikrarın yönünü tayin edecektir."
+   ],
+   "t": "2026-12-05T04:04:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/proedros-stefanou-xristou-averof-mavroyiannis-odysseas-2028-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1j2zgfz"
    ]
   },
   {
@@ -617,6 +737,28 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-11am3ki"
+   ]
+  },
+  {
+   "id": "gh-ylx3wt",
+   "kat": "Kıbrıs",
+   "b": "Demokrat Parti Lefkoşa'da Büyük Zafer Mitingi düzenledi",
+   "s": "Demokrat Parti, Kuzey Kıbrıs Türk Cumhuriyeti'nin başkenti Lefkoşa'da geniş katılımlı bir miting gerçekleştirdi.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde siyasi hareketlilik devam ediyor. Demokrat Parti (DP), başkent Lefkoşa'da 'Büyük Zafer Mitingi' adı altında önemli bir organizasyona imza attı.",
+    "4 Aralık 2026 tarihinde gerçekleştirilen miting, partinin başkentteki gövde gösterisi olarak değerlendirildi. Etkinlikte çok sayıda partili ve vatandaş bir araya geldi.",
+    "Miting alanında Demokrat Parti'nin siyasi mesajları ön plana çıkarıldı. Katılımcılar, parti yönetimi tarafından yapılan konuşmaları dikkatle takip etti.",
+    "Lefkoşa'da düzenlenen bu etkinlik, ülkedeki siyasi atmosferin nabzını tutan önemli bir buluşma oldu. Organizasyonun detayları ve verilen mesajlar, kamuoyunun dikkatini çekti."
+   ],
+   "n": [
+    "Ülkedeki siyasi partilerin seçim öncesi veya dönemlik stratejilerini anlamak açısından önem taşıyor.",
+    "Başkent Lefkoşa'daki toplumsal katılım düzeyini ve siyasi eğilimleri gözlemleme imkanı sunuyor."
+   ],
+   "t": "2026-12-04T20:34:49.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.1nhBBraW5nF1z5fkKOg9wg&pid=News",
+   "gk": "Fotoğraf: Canlı Gaste",
+   "u": [
+    "ylx3wt"
    ]
   },
   {
@@ -5099,147 +5241,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1e8frno"
-   ]
-  },
-  {
-   "id": "gn-1os1zzk",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'tan New York zirvesi öncesi mesaj: Süreç için siyasi irade şart",
-   "s": "Rum müzakereci Menelaos Menelaou, 10 Aralık'ta gerçekleşecek üçlü zirvede görüşmelerin yeniden başlaması için somut adımlar atılmasını hedeflediklerini açıkladı.",
-   "p": [
-    "Güney Kıbrıs tarafı, müzakerelerin yeniden başlamasına yönelik genişletilmiş bir toplantının yolunu açmak amacıyla New York'a gidiyor. Rum müzakereci Menelaos Menelaou, 10 Aralık'ta yapılacak üçlü zirvede güven artırıcı önlemler, süreç metodolojisi ve meselenin özüne dair kaydedilen ilerlemelerin gözden geçirileceğini belirtti.",
-    "Menelaou, güven artırıcı önlemler konusunda önemli adımlar atıldığını ifade ederek, \"Metodoloji ve öz konularında da BM tarafından kaydedilen yakınlaşmalar temelinde ilerlememiz gerekiyor. Ancak karşı taraftan da siyasi irade gelmesi şart\" şeklinde konuştu. BM Genel Sekreteri'nin kişisel temsilcisi Maria Angela Holguin'in, 9 Kasım'daki toplantıda yakınlaşmaların kayıt altına alındığını liderlere bildirdiğini hatırlattı.",
-    "Karşı tarafın süreci yavaşlatan tutumunun değişmesi halinde daha somut sonuçlar elde edilebileceğini vurgulayan Menelaou, Avrupa Birliği ile Türkiye arasındaki ilişkilerin seyrinin Kıbrıs meselesindeki çabalara yardımcı olduğunu belirtti. Bununla birlikte, iki konunun farklı platformlarda, yani AB ve BM çerçevesinde ele alınmaya devam ettiğini vurguladı.",
-    "Yeni sınır kapılarının açılmasına yönelik teknik hazırlıkların ise planlandığı şekilde devam ettiğini ve ilgili süreçlerin takip edileceğini kaydeden Menelaou, şu an için Türk tarafının müzakerecisiyle yeni bir görüşme planlanmadığını ancak bu ihtimalin tamamen dışlanmadığını ifade etti. Liderlerin üçlü zirve öncesi bir araya gelip gelmeyeceklerine dair kararın henüz verilmediğini ve şu aşamada duyurulacak yeni bir gelişme bulunmadığını sözlerine ekledi."
-   ],
-   "n": [
-    "10 Aralık'ta New York'ta yapılacak üçlü zirve, Kıbrıs müzakere sürecinin geleceği açısından kritik bir dönemeç olarak görülüyor.",
-    "Rum tarafının BM nezdindeki beklentileri ve Avrupa-Türkiye ilişkilerinin sürece etkisi, çözüm arayışlarının yönünü belirleyecek temel unsurlar arasında yer alıyor."
-   ],
-   "t": "2026-12-04T09:39:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/570334/menelaos_menelau.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1os1zzk"
-   ]
-  },
-  {
-   "id": "gn-7ggkwy",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs otelcilik sektörüne modernleşme ve yatırım çağrısı",
-   "s": "Eurobank, Güney Kıbrıs otelcilik sektörünün artan maliyetler ve rekabet baskısıyla başa çıkabilmesi için modernleşme, profesyonel yönetim ve stratejik yatırımların şart olduğunu vurguladı.",
-   "p": [
-    "Eurobank, Güney Kıbrıs'taki otelcilik sektörünün karşı karşıya olduğu zorlukları değerlendiren kapsamlı bir açıklama yayımladı. Banka, sektörün rekabet gücünü koruyabilmesi ve dayanıklılığını artırabilmesi için artan işletme maliyetleri, yatırım ihtiyacı ve yönetim yapılarının modernleştirilmesi konularına odaklanılması gerektiğini belirtti. Bu değerlendirmeler, hafta başında Lefkoşa'da düzenlenen 47. Otelcilik Sektörü Konferansı ve HORECA Fuarı'nda kamuoyuyla paylaşıldı.",
-    "Eurobank Kurumsal Bankacılık Genel Müdürü Fivos Stasopoulos, etkinlikteki konuşmasında sektörün geleceğini şekillendirecek temel eğilimleri ele aldı. Hava yolu bağlantılarının bir ada destinasyonu olan Güney Kıbrıs için hayati önem taşıdığını belirten Stasopoulos, yükselen maliyetlerin ülkenin rekabet gücünü zayıflatabileceği uyarısında bulundu. Sektördeki olumlu gelişmelere rağmen, maliyet baskılarının turizm ürününün yükseltilmesini ve ziyaretçiler için cazibesinin artırılmasını zorunlu kıldığını ifade etti.",
-    "Stasopoulos, yabancı yatırımların sektörün yatırım tabanını genişletmek, yeni büyüme fırsatları yaratmak ve işletmelere daha geniş finansman seçenekleri ile stratejik ortaklıklar sunmak açısından büyük potansiyel taşıdığını vurguladı. Ayrıca, aile işletmelerindeki devir süreçleri ve profesyonel yönetimin artan önemi üzerinde duran Stasopoulos, mülkiyet ile günlük yönetimin birbirinden ayrılmasının ve erken dönem varis planlamasının işletmelerin uzun vadeli sürdürülebilirliğini artıracağını savundu. Sektörde satın almalar, birleşmeler ve yeni iş birliği modelleri aracılığıyla konsolidasyonun artabileceğine dikkat çekti.",
-    "Yatırım projelerinin hayata geçirilmesi ve finansmanın etkin kullanımı için lisanslama prosedürlerinin hızlandırılması ve modernleştirilmesi gerektiğini belirten Stasopoulos, insan kaynaklarının turizm sektörünün merkezinde yer aldığını hatırlattı. Enerji verimliliği, altyapı iyileştirmeleri ve turizm ürünündeki sürekli gelişimin, Güney Kıbrıs'ın rekabet gücünü korumak için vazgeçilmez olduğunu sözlerine ekledi.",
-    "Konferansta yer alan bir diğer Eurobank yetkilisi Kurumsal Bankacılık Genel Müdürü Nikolas Panayi ise 'Akdeniz Konukseverlik Yatırımlarının Yeni Çağı – Sermaye, Risk ve Fırsat' başlıklı panelde konuştu. Panayi, Güney Kıbrıs'ın yatırımcılar için cazip bir destinasyon olduğunu belirtirken, yatırımcıların ve kredi verenlerin proje değerlendirme kriterlerinin sürekli değiştiğini ifade etti. Günümüzde ekonomik ve jeopolitik gelişmelere karşı dayanıklılığın, marka gücünün, iklim direncinin ve uzun vadeli sürdürülebilirliğin yatırımcılar için öncelikli hale geldiğini vurguladı.",
-    "Panayi, konuşmasının sonunda Güney Kıbrıs'ın konukseverlik sektörünün geleceğine dair iyimser olduğunu belirterek Eurobank'ın sektöre verdiği desteği yineledi. Bankanın, ülkenin turizm ürününü geliştirecek, rekabet gücünü artıracak ve Güney Kıbrıs ekonomisine uzun vadeli değer katacak sürdürülebilir, yüksek kaliteli yatırım projelerini finanse etmeye hazır olduğunu vurguladı."
-   ],
-   "n": [
-    "Güney Kıbrıs ekonomisinin ana lokomotifi olan turizm sektöründeki maliyet artışları ve rekabet sorunlarına dair bankacılık sektörü perspektifini sunmaktadır.",
-    "Otel işletmelerinin aile yapısından profesyonel yönetim modellerine geçişi ve yatırım stratejileri konusunda güncel beklentileri ortaya koymaktadır.",
-    "Yatırımcıların artık sadece kârlılığa değil, iklim direnci ve sürdürülebilirlik gibi kriterlere odaklandığını göstererek sektördeki dönüşümün yönünü belirlemektedir."
-   ],
-   "t": "2026-12-04T09:34:42.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Phivos-Stasopoulos.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-7ggkwy"
-   ]
-  },
-  {
-   "id": "gn-ib1s0",
-   "kat": "Güney",
-   "b": "İdari İstinaf Mahkemesi'nden sığınma başvurusu kararı: İncelemede eksiklikler tespit edildi",
-   "s": "İdari İstinaf Mahkemesi, cinsel istismar mağduru olduğunu belirten Kongolu bir kadının sığınma başvurusunun yetersiz inceleme nedeniyle reddedildiğine hükmetti.",
-   "p": [
-    "İdari İstinaf Mahkemesi, Demokratik Kongo Cumhuriyeti vatandaşı bir anne ve küçük kızının sığınma başvurularının reddine ilişkin kararı, incelemenin yetersiz olduğu gerekçesiyle bozdu. Mahkeme, kadının cinsel istismar iddiaları ve psikolojik durumu göz önüne alındığında, mülakat sürecinde ihtiyaç duyabileceği özel prosedürel güvencelerin yeterince değerlendirilmediğine karar verdi.",
-    "30 Kasım 2026 tarihli karara göre, anne 2019 yılında amcası ve kuzeni tarafından cinsel istismara uğradığını ve zulüm gördüğünü belirterek uluslararası koruma başvurusunda bulundu. Sığınma Dairesi, 2022 yılında kadının güvenilirliğini sorgulayarak başvuruyu reddetti. Daha sonra yapılan itirazlar da sonuçsuz kalırken, ilk derece mahkemesi yalnızca sınır dışı kararını iptal etmişti.",
-    "İstinaf süreci kapsamında, kadının bir psikolog tarafından takip edildiği bilgisi ve Kıbrıs Mülteci Konseyi'nin (Cyprus Refugee Council) kadının maruz kaldığı toplumsal cinsiyete dayalı şiddet nedeniyle savunmasızlık durumunun değerlendirilmesi yönündeki talebi incelendi. Mahkeme, bu verilerin kadının mülakat sırasındaki psikolojik durumunu ve güvenilirliğini doğrudan etkileyebileceğini vurguladı.",
-    "Mahkeme heyeti, hem idari düzeyde hem de ilk derece mahkemesi düzeyinde gerekli ve yeterli incelemenin yapılmadığını belirtti. Kararda, Sığınma Dairesi'nin mülakatın doğru bir şekilde yürütülmesi için gerekirse tıbbi veya psikolojik muayene sevkleri de dahil olmak üzere özel prosedürel güvenceleri araştırması gerektiği ifade edildi.",
-    "Güvenilirlik değerlendirmesinin parçalı bir şekilde yapılamayacağını belirten İdari İstinaf Mahkemesi, dış kaynaklı bilgilerin de sürece dahil edilmesi gerektiğini kaydetti. Mahkeme, \"Güvenilirlik, nihayetinde kümülatif olmalı, sadece toplanan verilerden ibaret olmamalıdır\" değerlendirmesinde bulundu.",
-    "Bu gerekçelerle İstinaf Mahkemesi, sığınma veya tamamlayıcı koruma başvurularının reddine ilişkin ilk derece mahkemesi kararını iptal etti. Dava, tüm verilerin yeniden değerlendirilmesi ve yeni bir karar alınması amacıyla ilk derece mahkemesine iade edildi."
-   ],
-   "n": [
-    "Sığınma başvurularında hassas grupların (cinsel istismar mağdurları gibi) özel prosedürel güvencelere sahip olma hakkını vurgular.",
-    "İdari makamların ve mahkemelerin, sığınmacıların güvenilirlik değerlendirmesini yaparken psikolojik durumlarını ve uzman görüşlerini dikkate almasının hukuki zorunluluğunu ortaya koyar."
-   ],
-   "t": "2026-12-04T09:34:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/570330/dikastirio_emporiko_efeteio.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-ib1s0"
-   ]
-  },
-  {
-   "id": "gn-1at8z4e",
-   "kat": "Güney",
-   "b": "Vasiliko LNG terminali projesine ilişkin soruşturma devam ediyor",
-   "s": "Avrupa Savcılığı, Güney Kıbrıs'taki Vasiliko LNG terminali projesiyle ilgili yürüttüğü soruşturma kapsamında operasyonlarını sürdürüyor.",
-   "p": [
-    "Avrupa Savcılığı (EPPO), Güney Kıbrıs'ta inşa edilen Vasiliko sıvılaştırılmış doğal gaz (LNG) terminali projesiyle ilgili soruşturmasını derinleştirerek devam ettiriyor. Söz konusu soruşturmanın detayları hakkında polis yetkilileri, sürecin gizliliğinin korunması gerektiğini belirterek daha fazla bilgi vermekten kaçındı.",
-    "Perşembe günü polis tarafından yapılan açıklamada, bir kişinin tutuklandığı ve ikinci bir şüpheli hakkında ise Avrupa çapında ve uluslararası düzeyde tutuklama emri çıkarıldığı duyuruldu. Gözaltına alınan ilk şüpheli, aynı gün mahkemeye sevk edildi. Mahkeme, şüphelinin beş gün süreyle tutuklu kalmasına karar verdi.",
-    "Elde edilen bilgilere göre, perşembe günü Güney Kıbrıs'ta gerçekleştirilen tutuklama işlemi, Yunan asıllı bir şahısla ilgili. Soruşturma süreci, Avrupa Savcılığı'nın Lefkoşa'daki ofisinin talebi üzerine başlatılan adli işlemlerle şekilleniyor.",
-    "Avrupa Savcılığı daha önce yaptığı bir açıklamada, çarşamba günü hem Güney Kıbrıs'ta hem de Yunanistan'da eş zamanlı aramalar yapıldığını duyurmuştu. Bu aramaların, Güney Kıbrıs'taki bir sıvılaştırılmış doğal gaz ithalat terminali projesine yönelik yürütülen bir soruşturma kapsamında gerçekleştirildiği belirtilmişti.",
-    "Resmi açıklamalarda terminalin ismi doğrudan zikredilmese de, paylaşılan bilgiler soruşturmanın doğrudan Vasiliko'daki LNG projesini hedef aldığını açıkça ortaya koyuyor. Yetkililer, soruşturmanın selameti açısından detayların gizli tutulması gerektiği yönündeki tutumlarını koruyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın enerji arz güvenliği açısından kritik öneme sahip olan Vasiliko LNG terminali projesindeki usulsüzlük iddiaları, kamu kaynaklarının kullanımı açısından büyük önem taşıyor.",
-    "Avrupa Savcılığı'nın dahil olduğu bu soruşturma, projenin finansmanı ve yürütülmesindeki şeffaflık tartışmalarını yeniden gündeme getiriyor."
-   ],
-   "t": "2026-12-04T09:30:44.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/09/Vassiliko-port-LNG-terminal-Christos-photo-5.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1at8z4e"
-   ]
-  },
-  {
-   "id": "gn-i5gopt",
-   "kat": "Güney",
-   "b": "Limasol ve Larnaka'da sel önleme projeleri \"Argos\" fırtınasını başarıyla atlattı",
-   "s": "Güney Kıbrıs'ta gerçekleştirilen kapsamlı sel önleme yatırımları, Argos fırtınası sırasında Limasol ve Larnaka'da ciddi su baskınlarının önüne geçti.",
-   "p": [
-    "Limasol ve Larnaka'da son yıllarda hayata geçirilen sel önleme projeleri, Argos fırtınasının getirdiği şiddetli yağışlar karşısında etkili bir sınav verdi. Geçmişte sık sık sel felaketleriyle gündeme gelen bu iki şehirde, altyapı yatırımları sayesinde evler ve iş yerleri korunurken, yollardaki su birikintileri de minimum seviyede kaldı.",
-    "Limasol'da, eski Kanalizasyon Kurulu (SALA) tarafından gerçekleştirilen ve günümüzde Bölgesel Yönetim Örgütü (EOA) bünyesinde bulunan yaklaşık 30 milyon Euro değerindeki iki büyük proje, şehir merkezini ve geniş kentsel alanları güvence altına aldı. 10 milyon Euro maliyetli merkez projesi, Kastro ve Anexartisias bölgelerini kapsayarak dört kilometreden uzun üç ana kanal ile suları Garyllis deresine yönlendiriyor. Çevresel değerlendirmelere göre bu çalışma, Kastro bölgesinde yüzey akışını yüzde 65, Anexartisias'ta ise yüzde 68 oranında azalttı.",
-    "Limasol'un beş eski belediyesini kapsayan 20 milyon Euro üzerindeki diğer büyük projede ise yaklaşık 21 kilometrelik hat döşendi. Kuzeyden gelen suları toplayıp nehirlere aktaran bu sistem, yaklaşık 75 bin kişiye hizmet veriyor. Bölgesel Yönetim Örgütü, gelecekte Agios Athanasios bölgesinde 70 bin metreküp kapasiteli bir toplama göleti inşa etmeyi ve Tsirio gibi su birikintisi yaşanan noktalarda küçük ölçekli ek çalışmalar yapmayı planlıyor.",
-    "Larnaka'da ise 2021 yılında devreye alınan S9 ve S8 numaralı yağmur suyu terfi istasyonları, yaklaşık 9 milyon Euro'luk maliyetleriyle şehrin sel riskini büyük ölçüde ortadan kaldırdı. Larnaka Bölgesel Yönetim Örgütü Başkanı Angelos Hatziharalambus, Argos fırtınası sırasında bu istasyonların kritik bir rol oynadığını belirterek, sistem olmasaydı Prodromos, Ayios Yannis ve Sotiras bölgelerinin ciddi su baskınlarıyla karşı karşıya kalacağını ifade etti.",
-    "Özellikle saatte 42 bin metreküp su pompalama kapasitesine sahip olan S9 istasyonu, şehrin en büyük tesisi olarak öne çıkıyor. Larnaka'daki sel önleme başarısında, terfi istasyonlarının yanı sıra Kalifatzia bölgesi ve mülteci yerleşimlerinde son yıllarda tamamlanan diğer altyapı çalışmalarının da büyük katkısı olduğu belirtiliyor."
-   ],
-   "n": [
-    "Şehir planlamasında yapılan altyapı yatırımlarının, iklim değişikliği kaynaklı şiddetli hava olaylarına karşı koruma sağladığını kanıtlıyor.",
-    "Milyonlarca Euro'luk yatırımların, özellikle sel riski yüksek bölgelerde yaşayan vatandaşların can ve mal güvenliğini doğrudan koruduğunu gösteriyor."
-   ],
-   "t": "2026-12-04T09:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/570186/adelemesouo_cover1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-i5gopt"
-   ]
-  },
-  {
-   "id": "gn-1ho4vl6",
-   "kat": "Güney",
-   "b": "Simos Angelidis'ten Vasiliko skandalı için kurumlara sert eleştiri",
-   "s": "Hukukçu Simos Angelidis, Vasiliko'daki sıvılaştırılmış doğal gaz terminali projesinde yaşanan skandalın, ancak Avrupa Savcılığı'nın müdahalesiyle gün yüzüne çıktığını belirterek, Güney Kıbrıs'taki kurumların hareketsiz kalmasını eleştirdi.",
-   "p": [
-    "Tanınmış hukukçu ve avukat Simos Angelidis, Vasiliko'daki sıvılaştırılmış doğal gaz terminali projesinde patlak veren skandalı değerlendirdi. Angelidis, bir Yunan iş insanının tutuklanması, milyonlarca avroluk mal varlığına el konulması ve bir kişi hakkında daha tutuklama emri çıkarılmasıyla sonuçlanan süreci, Avrupa Savcılığı'nın yürüttüğü kapsamlı soruşturmalara bağladı.",
-    "Alpha Kalimera programına katılan Angelidis, söz konusu davanın \"hem özü hem de kemiği\" olduğunu ifade ederek, Güney Kıbrıs'taki kurumların yine harekete geçmediğini veya gerekli önlemleri almaktan kaçındığını vurguladı. Hukukçu, \"Görünüşe göre, gerçekten özü ve kemiği olan herhangi bir soruşturma, Avrupa kurumlarından geliyor\" değerlendirmesinde bulundu.",
-    "Angelidis, skandalın birçok kişiyi etkilediğini ve milyonlarca avroluk bir süreci kapsadığını belirterek, bu durumun faturasının yine Güney Kıbrıs vatandaşlarına kesileceğini savundu. Vatandaşların halihazırda büyük bir mali yük altında olduğunu hatırlatan Angelidis, Avrupa kurumlarının talep ettiği fon iadelerinin de yine halkın sırtına yükleneceğini ifade etti.",
-    "Güney Kıbrıs'taki kurumların ellerinde somut deliller olmasına rağmen tepki verme yeteneğinden yoksun olduğunu savunan Angelidis, bu durumun en üzücü nokta olduğunu dile getirdi. \"Kurumlarımız bir kez daha, ellerinde deliller varken bile tepki veremediklerini kanıtladılar\" şeklinde konuştu.",
-    "Angelidis, soruşturmaların genellikle içeriden değil dışarıdan gelmesinin düşündürücü olduğunu belirtti. Usulsüzlük, yanlış yönetim veya yolsuzluk gibi durumlarda sorumluluk sahibi kurumların derhal harekete geçmesi gerektiğini vurgulayan hukukçu, kurumların bu olayda da pasif kaldığını yineledi."
-   ],
-   "n": [
-    "Vasiliko projesindeki yolsuzluk iddialarının, Güney Kıbrıs ekonomisine ve kamu maliyesine verdiği zararın boyutlarını gözler önüne seriyor.",
-    "Yerel kurumların denetim ve müdahale mekanizmalarındaki zafiyetlerin, Avrupa Birliği nezdinde Güney Kıbrıs'ın güvenilirliğini nasıl etkilediğini ortaya koyuyor.",
-    "Avrupa Savcılığı'nın yerel yolsuzluk dosyalarındaki belirleyici rolünün, Güney Kıbrıs'taki hukuk sistemi üzerindeki etkisini gösteriyor."
-   ],
-   "t": "2026-12-04T09:22:05.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/vasiliko-aggelidis.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1ho4vl6"
    ]
   }
  ]
