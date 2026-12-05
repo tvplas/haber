@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-05T10:21:01.436Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-05T11:07:37.298Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1wvz17e",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta acil servislere mevsimsel enfeksiyon başvuruları arttı",
+   "s": "Güney Kıbrıs'taki devlet hastanelerinin acil servislerinde mevsimsel solunum ve mide-bağırsak enfeksiyonları nedeniyle hasta yoğunluğu yaşanıyor. Devlet Sağlık Hizmetleri Örgütü, hastanelerin olası bir salgın artışına karşı eylem planlarının hazır olduğunu duyurdu.",
+   "p": [
+    "Güney Kıbrıs'taki devlet hastanelerinin Kaza ve Acil Servis birimlerine, son günlerde solunum yolu ve mide-bağırsak sistemini etkileyen viral enfeksiyon şikâyetleriyle başvuran hasta sayısında belirgin bir artış kaydedildi. Devlet Sağlık Hizmetleri Örgütü (OKYpY) Sözcüsü Haralambos Harilau, hava koşullarında son dönemde yaşanan ani değişikliklerin acil servislerdeki hasta akışını doğrudan tetiklediğini açıkladı.",
+    "Acil servislerde müdahale edilen vakaların önemli bir bölümünü grip, bronşit ve zatürre gibi solunum yolu enfeksiyonlarının oluşturduğunu belirten Haralambos Harilau, bu tablolara ek olarak kayda değer sayıda COVID-19 vakasının da tespit edildiğini aktardı. Başvuran hastaların bir kısmının durumunun ciddiyeti nedeniyle ileri tetkik ve tedavi amacıyla hastaneye yatırıldığını kaydeden Harilau, daha hafif semptomlar gösteren kişilerin ise gerekli tıbbi müdahalenin ardından taburcu edildiğini bildirdi.",
+    "Solunum yolu rahatsızlıklarının yanı sıra gastrointestinal sistemi etkileyen enfeksiyon vakalarında da eş zamanlı bir tırmanış olduğunu dile getiren Harilau, bazı hastaların hastanede yatılı tedavi görmeyi gerektiren belirtiler gösterdiğini ifade etti. Benzer bir artışın çocuk hastalarda da gözlemlendiğine dikkat çeken Harilau, çocuklardaki enfeksiyonların ağırlıklı olarak solunum yollarını etkilediğini ve devlet hastanelerindeki çocuk sağlığı kliniklerine yatırılan küçük yaştaki hastaların sorunsuz bir biçimde tedavi gördüğünü vurguladı.",
+    "Hastanelerin kapasite durumuna ve artan baskıya değinen Harilau, sağlık kuruluşlarının her dönem farklı kategorilerdeki hastalarla yoğun olduğunu, kış aylarında ise mevsimsel enfeksiyonlar nedeniyle ek bir yük altına girdiğini söyledi. Bu tür kitlesel mevsimsel hastalıkların yalnızca gerekli altyapıya, uzmanlığa ve sağlık personeline sahip olan devlet hastaneleri tarafından layıkıyla karşılanabildiğini belirten Harilau, kamu sağlık kuruluşlarını diğer tüm hizmet sağlayıcılardan ayıran temel noktanın bu olduğunu dile getirdi.",
+    "Mevsimsel enfeksiyonların yoğun bakım servisleri üzerindeki etkisine de açıklık getiren Harilau, bazı kritik vakaların yoğun bakım ünitelerine sevk edildiğini ancak mevsimsel enfeksiyon kaynaklı yoğun bakım yatışlarının sık karşılaşılan yaygın bir durum olmadığını belirtti. Harilau, OKYpY'nin sahip olduğu geniş hastane ağıyla her yıl olduğu gibi bu süreçleri başarıyla yönetmeye hazır olduğunu, herhangi bir vaka patlaması ihtimaline karşılık hastanelerin eylem planlarını yürürlüğe koymak üzere hazırladığını sözlerine ekledi."
+   ],
+   "n": [
+    "Hava sıcaklıklarındaki değişimlerle birlikte kış mevsimine özgü solunum ve mide-bağırsak enfeksiyonlarında belirgin bir yükseliş yaşanıyor.",
+    "Grip, zatürre ve bronşitin yanı sıra COVID-19 vakaları da acil servis başvuruları arasında yer almayı sürdürüyor.",
+    "Devlet hastaneleri, çocuk servisleri ve yoğun bakım üniteleri dâhil olmak üzere olası salgın dalgalarına karşı acil eylem planlarıyla hazırlıklarını tamamlamış durumda."
+   ],
+   "t": "2026-12-05T11:03:08.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/TAEP.webp",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1wvz17e"
+   ]
+  },
+  {
+   "id": "gn-4j8p9y",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sağlık krizlerine hazırlık: CY-ESM projesi ve Sentinel ağı devrede",
+   "s": "Rum Sağlık Bakanı Neofitos Haralambidis, halk sağlığı krizlerine karşı hekimler ile kamu birimleri arasındaki veri paylaşımının ve günlük hazırlığın hayati önemde olduğunu açıkladı. Limasol'da düzenlenen toplantıda bulaşıcı hastalıkların izlenmesinde dijital sistemlerin ve Sentinel ağının rolü ele alındı.",
+   "p": [
+    "Limasol'da cuma günü düzenlenen \"Bulaşıcı Hastalıkların Epidemiyolojik Sürveyansı ve Halk Sağlığı Müdahaleleri\" başlıklı CY-ESM eğitim seminerinde konuşan Rum Sağlık Bakanı Neofitos Haralambidis, halk sağlığında hazırlıklı olmanın temelinin günlük çalışmalara dayandığını kaydetti. Haralambidis, klinik hekimleri ile halk sağlığı birimlerini bir araya getiren etkinliğin ortak bir sorumluluğu incelediğini aktardı. İki taraf arasındaki iletişimin, toplumdaki bir değişimin ne kadar süratle saptanacağını ve müdahale gerekip gerekmediğinin ne ölçüde erken değerlendirileceğini belirlediğini ifade etti.",
+    "Pandemi sürecinin bu ihtiyacı açıkça ortaya koyduğunu hatırlatan Haralambidis, koşullar hızla değiştiğinde uzmanların önceden kurulmuş iletişim kanallarına sahip olmasının hayati önem taşıdığını vurguladı. Sağlık birimlerinin kendilerine ulaşan verileri değerlendirecek tecrübe ve donanıma sahip olması gerektiğini belirten Bakan, \"Halk sağlığında hazırlıklı olmak, tam da bir krizle sınanmadan çok önce yürütülen bu günlük ön hazırlığa dayanır\" dedi.",
+    "Toplum sağlığına ilişkin genel tablonun çok sayıda farklı klinikten gelen bilgilerle oluşturulduğuna işaret eden Haralambidis, kamu birimlerinin temel görevinin bu verileri birlikte analiz ederek neyin öncelikli olduğunu vaktinde saptamak olduğunu dile getirdi. Doktorların zaten yoğun olan çalışma günlerinde bu sürece katılmasının vakit gerektirdiğini kabul eden Bakan, hekimlerin emeğine duyulan saygının hizmetlerin teşkilatlanma biçimine de yansıtılması gerektiğini söyledi.",
+    "Avrupa Birliği'nin EU4Health programı tarafından finanse edilen CY-ESM projesinin iş birliğini çağdaş bir yapıya kavuşturduğunu bildiren Haralambidis, dijital modernizasyonun bildirim işlemlerini kolaylaştırmayı hedeflediğini belirtti. Bu sayede bir vakanın tespitinden karara dönüştürülmesine kadar geçen sürenin kısaltılacağını kaydeden Bakan, veri akışının ters yönde de işlemesi gerektiğini, toplumsal tabloya veri sağlayan hekimlerin buradan mesleki pratikleri için faydalı bilgiler edinebilmesinin amaçlandığını anlattı.",
+    "Konuşmasında Sentinel ağı gözlemci hekimlerine de değinen Haralambidis, bu doktorların katılımı sayesinde solunum yolu enfeksiyonlarının toplumdaki seyrinin haftalık olarak izlenebildiğini aktardı. Seminerde ödüllendirilen hekimlerin günlük hasta bakımının ötesine geçerek geniş toplumsal sorumluluk üstlendiklerini belirten Bakan, verilerin titizlikle kaydedilmesinin halkı korumaya yönelik adımların daha sağlam atılmasını sağladığını dile getirerek organizasyona katkı verenlere teşekkür etti."
+   ],
+   "n": [
+    "Halk sağlığı birimleri ile klinisyenler arasındaki dijital entegrasyon artırılarak salgın riskleri erken aşamada tespit edilecek.",
+    "EU4Health destekli CY-ESM projesi sayesinde vaka bildirimi ve müdahale kararları arasındaki süre kısaltılıyor.",
+    "Sentinel gözlem ağıyla solunum yolu enfeksiyonları haftalık bazda düzenli takip altında tutuluyor."
+   ],
+   "t": "2026-12-05T11:03:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570755/ipoyrghos_igheias_neofitos_kharalampidis_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-4j8p9y"
+   ]
+  },
+  {
+   "id": "gn-yze0zy",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta mevsimsel hastalıklar hastanelerde yoğunluğa neden oluyor",
+   "s": "Güney Kıbrıs'taki devlet hastanelerinin acil servislerinde, mevsimsel solunum ve mide-bağırsak enfeksiyonları nedeniyle hasta başvurularında artış yaşanıyor.",
+   "p": [
+    "Güney Kıbrıs'taki devlet hastanelerinin Acil Durum ve Kaza Bölümleri (TAEP), son günlerde solunum ve mide-bağırsak sistemini etkileyen viral enfeksiyon şikayetleriyle başvuran hasta sayısında ciddi bir artış kaydediyor. Devlet Sağlık Hizmetleri Örgütü (OKYpY) Basın Sözcüsü Haralambos Harilaou, bu yoğunluğun kısmen son günlerdeki hava durumu değişikliklerinden kaynaklandığını belirtti.",
+    "Hastanelere başvuran vakalar arasında grip, bronşit, zatürre ve COVID-19 gibi solunum yolu hastalıkları ön plana çıkıyor. Bazı hastalar gerekli tedavilerin uygulanması için hastaneye yatırılırken, daha hafif semptomlar gösteren hastalar ise gerekli tıbbi müdahalenin ardından taburcu ediliyor. Ayrıca, mide-bağırsak sistemini etkileyen vakalarda da artış gözlemleniyor ve bu hastaların bir kısmının hastane ortamında tedavi görmesi gerekiyor.",
+    "Harilaou, mevsimsel enfeksiyonların çocuklar arasında da yaygınlaştığını ve özellikle solunum yolu şikayetlerinin arttığını ifade etti. Devlet hastaneleri bünyesinde faaliyet gösteren pediatri bölümlerinin bu çocukların tedavisi için hazır olduğunu belirten Harilaou, hastaneye yatırılması gereken çocukların uygun bakımı sorunsuz bir şekilde aldıklarını vurguladı.",
+    "Hastanelerin artan hasta trafiği karşısında yaşadığı zorluklara değinen Harilaou, devlet hastanelerinin her dönem farklı kategorilerden hastalarla dolu olduğunu hatırlattı. Kış aylarında mevsimsel enfeksiyonlar nedeniyle baskının daha da arttığını belirten sözcü, bu tür vakaların altyapı, uzmanlık ve personel kapasitesi nedeniyle yalnızca devlet hastaneleri tarafından karşılanabildiğini savundu.",
+    "Harilaou, devlet hastanelerinin diğer sağlık hizmeti sağlayıcılarından bu noktada ayrıldığını ifade etti. Bazı vakaların yoğun bakım ünitelerine sevk edildiğini ancak mevsimsel enfeksiyon kaynaklı hastaların yoğun bakımda tedavi görmesinin yaygın bir durum olmadığını sözlerine ekledi.",
+    "Son olarak, OKYpY'nin en büyük sağlık hizmeti sağlayıcısı olarak her yıl olduğu gibi bu yıl da benzer vakalarla başa çıkmaya hazır olduğunu yineledi. Hastanelerin olası bir salgın artışına karşı önceden hazırlanmış bir eylem planı bulunduğunu ve ihtiyaç duyulması halinde bu planın devreye sokulacağını belirtti."
+   ],
+   "n": [
+    "Mevsimsel hastalıkların artışıyla birlikte hastanelerdeki yoğunluk, acil servislerde bekleme sürelerini etkileyebilir.",
+    "Çocuklarda görülen solunum yolu enfeksiyonlarındaki artış, ebeveynlerin sağlık hizmetlerine erişim ihtiyacını ön plana çıkarıyor.",
+    "Devlet hastanelerinin kış dönemine yönelik eylem planı, sağlık sisteminin sürdürülebilirliği açısından kritik önem taşıyor."
+   ],
+   "t": "2026-12-05T10:33:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570751/taep_geniku_nosokomiu_asthenoforo.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-yze0zy"
+   ]
+  },
   {
    "id": "gn-1vuzsxd",
    "kat": "Güney",
@@ -5142,75 +5215,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1vb16cm"
-   ]
-  },
-  {
-   "id": "gn-oq5qza",
-   "kat": "Güney",
-   "b": "Limasol'da düğün konvoyunda drift yapan dört kişi mahkemeye çıkıyor",
-   "s": "Limasol'daki Linopetra çemberinde düğün sırasında tehlikeli sürüş yapan dört kişi hakkında dava dosyalandı.",
-   "p": [
-    "Limasol'da bir düğün esnasında çember içerisinde drift yaparak trafiği tehlikeye atan dört kişi, yargılanmak üzere mahkemeye sevk edildi. Söz konusu şahısların 21 Aralık 2026 tarihinde Limasol Bölge Mahkemesi'nde hakim karşısına çıkması bekleniyor.",
-    "Haklarında dava dosyalanan kişilerin yaşlarının 28, 36, 31 ve 55 olduğu açıklandı. Limasol Bölge Mahkemesi, davanın ilk duruşma tarihini 21 Aralık 2026 olarak belirledi.",
-    "Olay, Kasım ayı başında sosyal medya platformlarında paylaşılan bir video ile ortaya çıkmıştı. Görüntülerin incelenmesi sonucunda, bir grup şahsın çekici araçlar kullanarak çemberdeki trafiği kestiği ve bir sürücünün çember içerisinde tehlikeli manevralar yaptığı tespit edildi.",
-    "Söz konusu olayla ilgili soruşturma Limasol Trafik Şubesi tarafından yürütüldü. Yapılan incelemelerin ardından hazırlanan dosya mahkemeye sunularak yasal süreç başlatılmış oldu."
-   ],
-   "n": [
-    "Trafik güvenliğini tehlikeye atan düğün konvoyu eylemlerine karşı yasal yaptırımların uygulanması.",
-    "Sosyal medya üzerinden yayılan tehlikeli sürüş görüntülerinin adli makamlarca takibinin önemi."
-   ],
-   "t": "2026-12-04T11:33:01.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/drift-1536x864-1-1024x576-1-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-oq5qza"
-   ]
-  },
-  {
-   "id": "gn-wtpwwp",
-   "kat": "Güney",
-   "b": "Rekabeti Koruma Komisyonu ve Genel Muhasebe Dairesi'nden ihalelerde yolsuzlukla mücadele iş birliği",
-   "s": "Güney Kıbrıs'ta Rekabeti Koruma Komisyonu ve Genel Muhasebe Dairesi, kamu ihalelerinde hileli uygulamaların önlenmesi amacıyla iş birliği protokolü imzaladı.",
-   "p": [
-    "Güney Kıbrıs'ta Rekabeti Koruma Komisyonu (EPA) ve Kamu İhale Makamı olan Genel Muhasebe Dairesi, kamu ihalelerine fesat karıştırılmasını önlemek ve bu tür uygulamaları erken tespit etmek amacıyla revize edilmiş bir iş birliği protokolü imzaladı. Söz konusu anlaşma, iki kurum arasındaki koordinasyonu artırarak kamu kaynaklarının korunmasını ve piyasadaki sağlıklı rekabet koşullarının güvence altına alınmasını hedefliyor.",
-    "Protokol, Genel Muhasebe Dairesi Müdürü Andreas Antoniadis ve Rekabeti Koruma Komisyonu Başkanı Eva Pancari tarafından imzalandı. Yapılan açıklamada, bu adımın iki kurum arasında halihazırda var olan iş birliğini kurumsallaştırdığı ve daha derin bir seviyeye taşıdığı belirtildi. Anlaşmanın temel amacının şeffaflık, iyi yönetim ve kamu ihalelerinde rekabetin korunması olduğu vurgulandı.",
-    "Pancari ve Antoniadis, iş birliğinin stratejik önemine dikkat çekerek, özellikle yapay zeka destekli dijital araçların geliştirilmesine ve modern veri analizi yöntemlerinin kullanılmasına odaklanacaklarını ifade ettiler. İki yetkili, ihalelerde rekabeti kısıtlayan veya hileli olduğu şüphesi uyandıran durumların erken aşamada tespit edilmesinin kritik bir öncelik olduğu konusunda mutabık kaldı.",
-    "Yeni protokol kapsamında, iki kurum arasında bilgi paylaşımı süreci güçlendirilecek ve hileli uygulamaların önlenmesi amacıyla ortak eğitim ile farkındalık çalışmaları yürütülecek. Bu girişim, Avrupa Komisyonu ve Ekonomik İşbirliği ve Kalkınma Örgütü'nün (OECD) belirlediği yönlendirmelerle uyumlu bir şekilde hayata geçirildi.",
-    "Söz konusu çalışma, Rekabeti Koruma Komisyonu'nun kamu ihalelerinde hilelerin önlenmesi ve tespiti üzerine OECD tarafından yürütülen yakın tarihli bir programa katılımından elde edilen sonuçlardan da yararlanıyor. Bu iş birliği ile kamu yararının daha etkin korunması ve kamu kaynaklarının doğru şekilde kullanılması amaçlanıyor."
-   ],
-   "n": [
-    "Kamu ihalelerinde şeffaflığın artırılması ve kamu kaynaklarının korunması açısından kritik bir adım atıldı.",
-    "Yapay zeka ve veri analitiği kullanımıyla ihale süreçlerindeki yolsuzlukların daha hızlı tespit edilmesi hedefleniyor.",
-    "Kurumlar arası koordinasyonun güçlendirilmesi, piyasada daha sağlıklı ve adil bir rekabet ortamı yaratılmasına katkı sağlayacak."
-   ],
-   "t": "2026-12-04T11:33:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/570404/logh.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-wtpwwp"
-   ]
-  },
-  {
-   "id": "gn-u5no23",
-   "kat": "Güney",
-   "b": "Limasol'da düğün konvoyunda tehlikeli drift: Damat ve sağdıç dahil dört kişiye dava",
-   "s": "Limasol'da bir düğün konvoyu sırasında Ayios Athanasios çemberinde tehlikeli drift gösterisi yapan dört kişi hakim karşısına çıkıyor.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol kentinde 31 Ekim tarihinde gerçekleşen bir düğün konvoyu sırasında yaşanan tehlikeli sürüş olayı yargıya taşındı. Ayios Athanasios çemberinde bir yarış otomobiliyle defalarca drift yapılması ve trafiğin kesilmesi üzerine başlatılan soruşturma kapsamında dört kişi hakkında dava dosyalandı.",
-    "Limasol Bölge Mahkemesi'ne 3 Aralık tarihinde sunulan dava dosyasına göre, yaşları 28, 36, 31 ve 55 olan dört şüpheli tehlikeli manevralar yapmakla suçlanıyor. Mahkeme, davanın ilk duruşma tarihini 21 Aralık 2026 olarak belirledi.",
-    "Olay, düğün konvoyunun kiliseden eğlence mekanına gittiği sırada meydana geldi. Çemberin adeta bir yarış pistine dönüştürüldüğü gösteri sırasında, aracın etrafında yayaların bulunduğu ve havai fişeklerin patlatıldığı görüntülere yansıdı. Sosyal medyada \"Just Married\" başlığıyla paylaşılan videolar, kamuoyunda büyük tepki çekmiş ve polisin harekete geçmesine neden olmuştu.",
-    "Soruşturma sürecinde 2 Kasım tarihinde 28 ve 36 yaşlarındaki iki kişi gözaltına alınmış ve haklarında iki günlük tutukluluk kararı verilmişti. Yargı sürecinde 36 yaşındaki damadın, düğün sonrası yapılan bu gösteriyi kabul ettiği ve aracı 28 yaşındaki sağdıcının kullandığını itiraf ettiği belirtildi.",
-    "Limasol Trafik Şubesi tarafından yürütülen soruşturmada, şüphelilerin yetkili makamlardan izin almaksızın yolu trafiğe kapattıkları ve tehlikeli sürüş gerçekleştirdikleri kaydedildi. Toplam dört kişinin yargılanacağı dava, 21 Aralık'ta Limasol Bölge Mahkemesi'nde görülecek."
-   ],
-   "n": [
-    "Trafik güvenliğini tehlikeye atan ve izinsiz yol kapatma gibi suçları içeren bu olay, kamu düzeninin korunması açısından emsal teşkil ediyor.",
-    "Sosyal medya üzerinden yayılan tehlikeli sürüş görüntülerinin yasal sonuçları, benzer gösterilere karşı caydırıcılık oluşturması bakımından önem taşıyor."
-   ],
-   "t": "2026-12-04T11:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/570403/ntrift_agios_athanasios_anabathmish.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-u5no23"
    ]
   }
  ]
