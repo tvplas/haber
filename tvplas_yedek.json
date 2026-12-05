@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-05T22:07:11.911Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-05T22:21:49.886Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gh-18h3y49",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de seçim öncesi siyasi değişim ve koalisyon beklentisi öne çıkıyor",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde halkın seçim öncesi gündeminde siyasi değişim ve olası koalisyon beklentileri yer alıyor.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) yaklaşan seçimler öncesinde halkın siyasetten beklentileri ve sandığa yönelik eğilimleri dikkat çekiyor. Seçmenlerin değerlendirmelerinde siyasi değişim talebinin öne çıktığı görülüyor.",
+    "Seçim atmosferine girilen süreçte vatandaşlar görüşlerini dile getirirken, yeni dönemde siyasi yapıda farklılaşma arayışı vurgulanıyor. Kamuoyunda mevcut dengelerin değişebileceğine dair beklentiler ağırlık kazanıyor.",
+    "Halkın gündeminde yer alan bir diğer önemli başlığı ise olası koalisyon senaryoları oluşturuyor. Seçimlerin ardından tek parti yerine partiler arası uzlaşı ve koalisyon hükümeti ihtimalinin gündemde olduğu ifade ediliyor.",
+    "Siyasi partilerin hazırlıklarını sürdürdüğü bu dönemde, halkın değişim ve koalisyon beklentileri seçim sürecinin temel tartışma konuları arasında yer almaya devam ediyor."
+   ],
+   "n": [
+    "KKTC'de seçim öncesi halkın siyasi değişim talebini ortaya koyuyor.",
+    "Seçimlerin ardından koalisyon hükümeti kurulması ihtimaline dair kamuoyu beklentisine işaret ediyor."
+   ],
+   "t": "2026-12-05T22:05:38.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.VUWaoSs55ciMQdb0No7GZQ&pid=News",
+   "gk": "Fotoğraf: Gazete Oksijen",
+   "u": [
+    "18h3y49"
+   ]
+  },
   {
    "id": "gn-pqu0r1",
    "kat": "Güney",
@@ -5192,31 +5214,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-22maog"
-   ]
-  },
-  {
-   "id": "gn-8a3lin",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yeni toplumsal cinsiyet eşitliği stratejisi hazırlanıyor",
-   "s": "Güney Kıbrıs, 2027-2029 dönemini kapsayacak yeni toplumsal cinsiyet eşitliği stratejisi için hazırlıklara başladı. Toplumsal Cinsiyet Eşitliği Komiseri Josie Hristodulidis, sadece eylem sayısını artırmanın değil, somut sonuçlar elde etmenin önemine vurgu yaptı.",
-   "p": [
-    "Güney Kıbrıs, kadınların ekonomik bağımsızlığı, bakım sorumluluklarının paylaşımı ve karar alma mekanizmalarına erişimini merkeze alan üç yıllık yeni bir toplumsal cinsiyet eşitliği stratejisi hazırlıyor. Lefkoşa'daki Başkanlık Sarayı'nda düzenlenen 2027-2029 Ulusal Toplumsal Cinsiyet Eşitliği Stratejisi konulu kamu istişare toplantısının açılışını yapan Toplumsal Cinsiyet Eşitliği Komiseri Josie Hristodulidis, mevcut strateji kapsamındaki eylemlerin yüzde 80'inin tamamlandığını veya tamamlanmak üzere olduğunu belirtti.",
-    "Hristodulidis, kadınların istihdama katılımını artırmanın tek başına yeterli olmadığını ifade ederek, çalışma koşulları, kazançlar, kariyer beklentileri ve emeklilik gelirleri gibi konulara daha fazla odaklanılması gerektiğini vurguladı. \"Önemli olan eylem sayısını artırmak değil, anlamlı sonuçlar elde etmektir\" diyen Hristodulidis, toplumsal cinsiyet eşitliğinin ekonomi, eğitim, sağlık ve sosyal güvenlik gibi alanlarla doğrudan bağlantılı olduğunu belirtti. Hükümet yetkilileri, iş dünyası temsilcileri, akademisyenler ve sivil toplum kuruluşlarının katıldığı istişare sürecinde, mevcut politikalardaki eksiklikler ve çözüm önerileri masaya yatırıldı.",
-    "Güney Kıbrıs'ta ilk kez toplumsal cinsiyet perspektifi, bakanlıklar arası iş birliğiyle kamu politikalarına sistematik olarak dahil ediliyor. 2024 yılında güçlendirilen kurumsal çerçeve ve Mart 2026'da kabul edilen mevzuat, kamu politikalarının ve devlet bütçesinin toplumsal cinsiyet verileri ışığında hazırlanmasını zorunlu kılıyor. Hristodulidis, kamu harcamalarının kadın ve erkekleri nasıl farklı etkilediğini incelemek için eğitim ve değerlendirme araçlarının geliştirildiğini, bu yaklaşımın Birleşmiş Milletler tarafından desteklenen 'toplumsal cinsiyet ana akımlaştırma' stratejisiyle uyumlu olduğunu belirtti.",
-    "İstihdam verilerine de değinen Hristodulidis, kadın işsizliğinin yüzde 4 seviyesinde olduğunu ancak Eurostat verilerine göre 2025 yılında erkek ve kadın istihdam oranları arasındaki farkın 10,1 puan olduğunu hatırlattı. 2024 yılı itibarıyla kadınların saatlik kazançlarının erkeklerden ortalama yüzde 11,8, özel sektörde ise yüzde 20,8 daha düşük olduğu kaydedildi. Komiser, kadınların daha iyi ücretli işlere erişiminin ve bilim ile teknoloji gibi büyüyen sektörlerdeki fırsatlarının artırılması gerektiğini ifade etti.",
-    "Hristodulidis, ekonomik bağımsızlık, bakım sorumlulukları ve güç arasındaki ilişkinin stratejinin en önemli parçası olduğunu belirtti. Kadınların çocuk, yaşlı ve engelli bakımı gibi sorumlulukları üstlenmesinin kariyerlerini ve emeklilik haklarını olumsuz etkilediğini söyleyen Komiser, tam gün okulların yaygınlaştırılması ve bakım hizmetlerinin geliştirilmesinin önemine dikkat çekti. Ayrıca vergi reformu ve planlanan emeklilik reformunun, kadınların yaşadığı eşitsizlikleri gidermek için bir fırsat olduğunu dile getirdi.",
-    "Son olarak Hristodulidis, sadece bakım hizmetlerini genişletmenin yeterli olmayacağını, evde ve iş yerinde sorumlulukların paylaşımına dair tutumların değişmesi gerektiğini savundu. Bakım sorumluluğunu sadece kadına yükleyen, meslekleri cinsiyete göre ayıran veya liderliği erkeklere özgü gören kalıplaşmış yargıların kırılması gerektiğini belirten Hristodulidis, yeni stratejinin Avrupa Komisyonu'nun 2026-2030 Toplumsal Cinsiyet Eşitliği Stratejisi ile uyumlu olacağını sözlerine ekledi."
-   ],
-   "n": [
-    "Kadınların iş gücüne katılımı ve ekonomik bağımsızlıkları, Güney Kıbrıs'ın genel ekonomik verimliliği ve sosyal refahı açısından kritik bir öneme sahip.",
-    "Bakım sorumluluklarının dengeli paylaşımı ve karar alma mekanizmalarındaki kadın temsili, toplumsal cinsiyet eşitsizliğinin yapısal nedenlerini ortadan kaldırmayı hedefliyor.",
-    "Yeni strateji, kamu politikalarının ve devlet bütçesinin toplumsal cinsiyet verileriyle şekillendirilmesini zorunlu kılarak, daha adil bir gelir dağılımı ve kariyer fırsatı yaratmayı amaçlıyor."
-   ],
-   "t": "2026-12-04T14:14:22.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/04122026_EpIsotitas-DIavoulefsi-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-8a3lin"
    ]
   }
  ]
