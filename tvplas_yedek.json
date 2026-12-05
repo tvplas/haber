@@ -1,7 +1,98 @@
 {
- "guncel": "2026-12-05T15:35:36.831Z",
+ "guncel": "2026-12-05T15:52:29.378Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1i0slu3",
+   "kat": "Güney",
+   "b": "Ayia Napa'da soygun girişimi: Rum polisi şüphelinin peşinde",
+   "s": "Ayia Napa'da meydana gelen soygun girişimiyle bağlantılı olarak bir şahıs aranıyor. Rum polisi, şüphelinin kimliğinin belirlenmesi ve yakalanması amacıyla halktan yardım istedi.",
+   "p": [
+    "Güney Kıbrıs'ta Ayia Napa bölgesinde gerçekleştirilen bir soygun girişimi soruşturması kapsamında bir şahsın arandığı bildirildi. Rum polisi, yürütülen tahkikatın ilerletilmesi ve şüphelinin tespit edilebilmesi amacıyla fotoğraflarını kamuoyuyla paylaştı.",
+    "Söz konusu soygun girişimi vakasının 5 Aralık 2026 tarihinde Ayia Napa'da meydana geldiği belirtildi. Olayla ilgili soruşturmanın geniş çaplı olarak sürdürüldüğü kaydedildi.",
+    "Yetkililer, aranan şahsın kimliğini bilen, nerede bulunduğuna dair bilgi sahibi olan veya tespit edilmesine katkı sağlayabilecek kişilere çağrıda bulundu.",
+    "Vatandaşların bu kapsamda Mağusa Kaza Kriminal Tahkikat Şubesi'ne (TAE) 23-803040 numaralı telefondan, en yakın polis karakolundan veya 1460 numaralı Vatandaş Hattı üzerinden bilgi verebilecekleri ifade edildi."
+   ],
+   "n": [
+    "Ayia Napa'da meydana gelen soygun girişiminin failinin yakalanması hedefleniyor.",
+    "Polis, şüphelinin kimliğinin tespiti için vatandaşların desteğini talep ediyor."
+   ],
+   "t": "2026-12-05T15:50:26.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/146210774_xl-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1i0slu3"
+   ]
+  },
+  {
+   "id": "gn-1d23mwh",
+   "kat": "Güney",
+   "b": "Limasol'da 38 yaşındaki bir kişi kayboldu",
+   "s": "Limasol'da ikamet eden 38 yaşındaki Valerii Smilianets'ten 1 Aralık 2026 tarihinden bu yana haber alınamıyor.",
+   "p": [
+    "Güney Kıbrıs'ın Limasol kentinde yaşayan 38 yaşındaki Valerii Smilianets'in kayıp olduğu bildirildi. Şahsın 1 Aralık 2026 tarihinden bu yana ikamet ettiği yerden ayrıldığı ve kendisinden bir daha haber alınamadığı belirtildi.",
+    "Kayıp şahsın fiziksel özelliklerine dair detaylar da paylaşıldı. 38 yaşındaki Smilianets'in normal vücut yapısına sahip olduğu, boyunun yaklaşık 1,60 metre olduğu ifade edildi.",
+    "Ayrıca şahsın dış görünüşüne dair diğer belirgin özellikler arasında tıraşlı bir baş yapısı ve mavi göz rengi olduğu kaydedildi. Yetkililer, vatandaşların bu eşkal bilgilerine dikkat etmesini istedi.",
+    "Polis ekipleri, kayıp şahsın bulunabilmesi için halktan yardım talep etti. Smilianets'in yerini tespit etmeye yardımcı olabilecek herhangi bir bilgiye sahip olanların vakit kaybetmeden iletişime geçmesi istendi.",
+    "Konuyla ilgili bilgi vermek isteyenlerin Limasol Adli Polis Birimi'ne (TAE) 25-805057 numaralı telefondan ulaşabileceği belirtildi. Ayrıca en yakın polis karakoluna başvurulabileceği veya 1460 numaralı Vatandaş Hattı'nın aranabileceği duyuruldu."
+   ],
+   "n": [
+    "Kayıp şahsın bulunması için halkın desteği ve ihbarları hayati önem taşıyor.",
+    "Vatandaşların paylaşılan eşkal bilgilerini takip ederek şüpheli veya benzer durumlarda yetkililere bilgi vermesi bekleniyor."
+   ],
+   "t": "2026-12-05T15:42:31.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/146484614_l-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1d23mwh"
+   ]
+  },
+  {
+   "id": "gn-xjjom3",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava sıcaklıkları düşüyor: Yüksek kesimlerde don bekleniyor",
+   "s": "Güney Kıbrıs genelinde etkili olan alçak basınç sistemi nedeniyle sıcaklıklar düşerken, yüksek kesimlerde termometreler 0 dereceye kadar geriliyor.",
+   "p": [
+    "Güney Kıbrıs'ta alçak basınç sisteminin etkisi devam ederken, pazartesi gününden itibaren soğuk hava kütlesinin bölgeye giriş yapması bekleniyor. Bu gece havanın genel olarak çok bulutlu olması, özellikle kıyı kesimlerinde yerel yağışların ve münferit fırtınaların görülmesi öngörülüyor. Yüksek dağlık kesimlerde ise kar veya karla karışık yağmur bekleniyor.",
+    "Rüzgarların kuzeydoğudan güneydoğuya doğru, hafif ve zaman zaman orta şiddette, 3 ila 4 Beaufort hızında esmesi bekleniyor. Deniz durumu batı kıyılarında hafif dalgalı, diğer kıyılarda ise sakin ile hafif dalgalı arasında seyredecek. Sıcaklıklar iç kesimlerde 9, kıyılarda 10, yüksek dağlık bölgelerde ise 0 derece civarında ölçülecek; yüksek kesimlerde don olayı ve yerel sis etkili olacak.",
+    "Yarın hava genel olarak çok bulutlu olacak ve zaman zaman yerel yağışlar ile münferit fırtınalar görülecek. Başlangıçta kıyılarda etkili olacak yağışların gün içinde adanın diğer bölgelerine yayılması beklenirken, fırtına anlarında dolu yağışı ihtimali bulunuyor. Rüzgarlar kıyılarda 4 ila 5 Beaufort şiddetine ulaşarak orta ile kuvvetli seviyede esecek, ilerleyen saatlerde ise kuzeybatıdan kuzeydoğuya dönerek güçlenecek.",
+    "Yarın gece saatlerinde hava çok bulutlu olmaya devam edecek ve kıyı bölgelerinde yerel yağışlar ile münferit fırtınalar görülecek. Rüzgarların kuzeybatıdan kuzeydoğuya doğru 4 ila 5 Beaufort şiddetinde esmesi, batı kesimlerde ise zaman zaman 5 ila 6 Beaufort'a kadar çıkması bekleniyor. Deniz durumu genel olarak hafif dalgalı ile dalgalı, batıda ise dalgalı olacak.",
+    "Pazartesi günü hava çok bulutlu ve oldukça soğuk geçecek, aralıklarla münferit yağışlar görülecek. Dağlık ve yer yer yarı dağlık bölgelerde kar yağışı beklenirken, salı günü hava parçalı bulutlu ve soğuk olacak, hafif yağış ihtimali sürecek. Çarşamba günü ise havanın çok bulutlu olması ve dağlık kesimlerde hafif kar yağışı görülmesi bekleniyor.",
+    "Sıcaklıklar salı gününe kadar belirgin bir şekilde düşerek mevsim normallerinin önemli ölçüde altına inecek, çarşamba günü ise küçük bir artış yaşanacak. Trodos'un en yüksek zirvelerinde kar kalınlığı, raporun hazırlandığı an itibarıyla 2 santimetre olarak ölçüldü."
+   ],
+   "n": [
+    "Sıcaklıkların 0 dereceye düşmesi ve don riski nedeniyle yüksek kesimlerde seyahat edecek sürücülerin dikkatli olması gerekiyor.",
+    "Hava sıcaklıklarının mevsim normallerinin altına düşmesi nedeniyle vatandaşların soğuk algınlığına karşı tedbirli olması öneriliyor."
+   ],
+   "t": "2026-12-05T15:35:23.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/933273393_10164623493214724_3560718244829102307_n-e1796484799412.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-xjjom3"
+   ]
+  },
+  {
+   "id": "gn-b9weko",
+   "kat": "Güney",
+   "b": "AKEL Baf İl Örgütü'nde seçim heyecanı: Andreas Fakontis yeniden seçildi",
+   "s": "AKEL Baf İl Örgütü'nün 28. İl Konferansı tamamlandı. Yapılan seçimler sonucunda yeni il komitesi belirlenirken, Andreas Fakontis yeniden İl Sekreteri görevine getirildi.",
+   "p": [
+    "Güney Kıbrıs'ta siyasi hareketlilik devam ediyor. AKEL Baf İl Örgütü, 28. İl Konferansı'nı başarıyla tamamlayarak yeni dönem için yönetim kadrosunu belirledi.",
+    "Konferans kapsamında gerçekleştirilen seçimlerde, partinin Baf bölgesindeki yeni İl Komitesi üyeleri belirlendi. Seçim süreci, parti tüzüğüne uygun olarak demokratik bir şekilde yürütüldü.",
+    "Seçimlerin en dikkat çeken sonucu ise İl Sekreterliği makamında yaşandı. Mevcut İl Sekreteri Andreas Fakontis, delegelerin güvenini tazeleyerek yeniden bu göreve seçildi.",
+    "Andreas Fakontis'in yeniden seçilmesi, AKEL'in Baf bölgesindeki mevcut yönetim anlayışının ve stratejilerinin devamlılığı olarak yorumlanıyor. Yeni seçilen İl Komitesi, önümüzdeki dönemde partinin bölgedeki çalışmalarına yön verecek."
+   ],
+   "n": [
+    "AKEL'in Baf bölgesindeki yeni yönetim kadrosunun belirlenmesi, bölgedeki siyasi dengelerin ve muhalefet stratejisinin önümüzdeki dönemdeki seyrini etkileyecektir.",
+    "Andreas Fakontis'in yeniden göreve gelmesi, partinin Baf'taki yerel teşkilatlanma ve politika uygulama süreçlerinde bir süreklilik mesajı taşımaktadır."
+   ],
+   "t": "2026-12-05T15:23:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/570859/akel_pafu.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-b9weko"
+   ]
+  },
   {
    "id": "gn-fc3xbp",
    "kat": "Güney",
@@ -5125,101 +5216,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-tmig62"
-   ]
-  },
-  {
-   "id": "gh-v9nup4",
-   "kat": "Kıbrıs",
-   "b": "Başbakan Ünal Üstel Çiğdem Aydın'ın konuğu oluyor",
-   "s": "Başbakan Ünal Üstel, Çiğdem Aydın'ın sunduğu Günaydın programına katılarak canlı yayında gündemi değerlendiriyor.",
-   "p": [
-    "4 Aralık 2026 tarihinde gerçekleşen Çiğdem Aydın'la Günaydın programı, önemli bir konuğu ağırlıyor. Başbakan Ünal Üstel, canlı yayına katılarak güncel gelişmelere dair açıklamalarda bulunuyor.",
-    "Programda ülkenin gündemindeki konuların ele alınması bekleniyor. Başbakan Üstel'in katılımıyla gerçekleşen yayın, izleyiciler tarafından yakından takip ediliyor.",
-    "TE Bilişim tarafından sunulan Elegant teması, izleyicilere sade ve modern bir arayüz deneyimi sağlıyor. Şatafattan uzak duran bu altyapı, haberlerin daha odaklı ve kolay bir şekilde okunmasına olanak tanıyor.",
-    "Canlı yayın süresince Başbakan Ünal Üstel'in yapacağı değerlendirmeler, kamuoyunun dikkatle izlediği başlıklar arasında yer alıyor. Program, günün önemli gelişmelerini izleyiciyle buluşturmaya devam ediyor."
-   ],
-   "n": [
-    "Ülke yönetiminin başındaki ismin güncel konulara dair doğrudan açıklamalarını içerir.",
-    "Hükümetin gündemindeki öncelikli meselelerin birinci ağızdan öğrenilmesini sağlar."
-   ],
-   "t": "2026-12-04T13:17:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/whatsapp-image-2026-12-04-at-161446.jpeg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "v9nup4"
-   ]
-  },
-  {
-   "id": "gh-hldtd7",
-   "kat": "Kıbrıs",
-   "b": "Gönyeli'de alkollü sürücünün dört yıldır kaçak yaşadığı ortaya çıktı",
-   "s": "Gönyeli'de alkollü halde karıştığı trafik kazası sonrası gözaltına alınan Pakistan uyruklu Taher Mahmut'un, 2022 yılından beri ülkede izinsiz ikamet ettiği belirlendi.",
-   "p": [
-    "Gönyeli'de meydana gelen trafik kazası sonrasında tutuklanan Pakistan uyruklu Taher Mahmut, hakim karşısına çıkarıldı. Zanlının alkollü araç kullanarak kazaya sebebiyet vermesinin yanı sıra, uzun süredir ülkede yasal statüsü olmadan yaşadığı tespit edildi.",
-    "Polis memuru Bayram Yıldırım tarafından mahkemede aktarılan bilgilere göre olay, 3 Aralık 2026 tarihinde saat 18.00 sularında Gönyeli Atatürk Caddesi üzerinde yaşandı. Kazanın gerçekleştiği sırada zanlının 296 miligram alkollü içki tesiri altında olduğu belirlendi.",
-    "Mahmut'un yönetimindeki araçla seyir halindeyken sağdan geçmeye çalıştığı esnada iki farklı araca çarptığı ifade edildi. Meydana gelen kaza sonucunda araçlarda maddi hasar oluştuğu bilgisi paylaşıldı.",
-    "Yapılan detaylı incelemeler neticesinde, zanlının 2022 yılından bu yana ülkede herhangi bir ikamet izni bulunmaksızın yaşadığı ortaya çıkarıldı. Polis ekipleri, zanlının tutuklu yargılanmasını ve sürücü ehliyetine el konulmasını talep etti.",
-    "Sunulan şahadeti değerlendiren Yargıç Gizem Erciyas, Taher Mahmut'un 20 günü aşmayacak bir süreyle cezaevine gönderilmesine karar verdi. Ayrıca, zanlının davaları sonuçlanıncaya kadar sürücü ehliyetine el konulması yönünde emir verildi."
-   ],
-   "n": [
-    "Alkollü araç kullanımının trafikte yarattığı ciddi güvenlik risklerini gözler önüne seriyor.",
-    "Ülkede yasal ikamet izni olmadan bulunan kişilerin karıştığı adli olayların hukuki süreçlerini yansıtıyor.",
-    "Trafik güvenliğini tehlikeye atan sürücülere yönelik uygulanan yargısal tedbirleri içeriyor."
-   ],
-   "t": "2026-12-04T13:14:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/ikametsiz-alkollu-arac.jpg",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "hldtd7"
-   ]
-  },
-  {
-   "id": "gn-1tpkdde",
-   "kat": "Güney",
-   "b": "Baf'ta kaçırma ve cinayet planı: İki kişi tutuklandı",
-   "s": "Baf'ta bir kişiyi kaçırıp öldürmeyi planladıkları şüphesiyle 24 yaşında bir erkek ve 22 yaşında bir kadın tutuklanarak mahkemeye çıkarıldı.",
-   "p": [
-    "Baf Bölge Mahkemesi, bir kişiyi kaçırma ve öldürme planına karıştıkları şüphesiyle gözaltına alınan 24 yaşındaki bir erkek ile 22 yaşındaki bir kadının sekiz gün süreyle tutuklu kalmasına karar verdi. Olay, perşembe akşamı bir vatandaşın, kiralık bir araçla takip edildiğini polise bildirmesi üzerine ortaya çıktı.",
-    "İhbarı değerlendiren polis ekipleri, söz konusu aracı tespit ederek durdurdu ve içerisindeki iki şüpheliyi gözaltına aldı. Yapılan aramada, 24 yaşındaki şüphelinin üzerinde dolu bir tabanca ele geçirildi. Soruşturmanın devamında, 22 yaşındaki kadının aracı kiraladığı ve ikilinin ikinci bir araç daha kiraladıkları tespit edildi.",
-    "24 yaşındaki şüpheli polise verdiği ifadede, operasyonun amacının \"belirli kişileri korkutarak\" yaklaşık 1 milyon Euro kazanç elde etmek olduğunu belirtti. Kaçırma teklifini kabul ettiğini söyleyen şüpheli, teklifi onayladıktan sonra kendisine 4 bin Euro gönderildiğini iddia etti. Sinju isimli bir kişinin, şüpheliye gasp edilecek miktarın yarısını alacağını söylediği ve şüphelinin 20 Kasım'da Güney Kıbrıs'a geldiği öğrenildi.",
-    "Sinju'nun, şüpheliye Baf'ta \"belirli bir konuma\" giderek bagajında tabanca bulunan aracı bulması talimatını verdiği belirtildi. Şüphelinin ayrıca planlanan kaçırma eylemi öncesinde Nikos isimli şahıs ile yakınlarını \"izlemesi\" istendi. Müfettişler, Sinju'nun kimliğini belirlemeye ve olayın daha geniş çaplı organize suç ağlarıyla bağlantılı olup olmadığını araştırmaya devam ediyor.",
-    "Şüpheliler; cinayete teşebbüs için komplo kurmak, yasa dışı ateşli silah bulundurmak ve suç örgütüne üye olmak gibi ciddi suçlamalarla karşı karşıya. Polis soruşturması kapsamında şu ana kadar dört ifade alındığı ve yetkililerin 41 ifade daha almayı planladığı mahkemeye aktarıldı.",
-    "Soruşturma süreci kapsamında şüphelilerin kaldığı mülkte arama yapılacağı bildirildi. Ayrıca bölgedeki güvenlik kamerası kayıtlarının da toplanarak yeniden inceleneceği ifade edildi."
-   ],
-   "n": [
-    "Baf'ta planlı bir kaçırma ve olası cinayet girişiminin engellenmesi, bölgedeki güvenlik endişelerini artırdı.",
-    "Olayın arkasındaki organize suç bağlantıları ve uluslararası boyut, Güney Kıbrıs'taki güvenlik birimlerinin dikkatini çekiyor."
-   ],
-   "t": "2026-12-04T13:11:35.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/police-copy.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1tpkdde"
-   ]
-  },
-  {
-   "id": "gh-18dib5p",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da Araçlarında Uyuşturucu Bulunan Üç Zanlı Cezaevine Gönderildi",
-   "s": "Lefkoşa'da bir araçta çok sayıda uyuşturucu madde ile yakalanan M.A., S.K. ve Y.B., yargılanmak üzere en fazla 45 günlüğüne cezaevine gönderildi.",
-   "p": [
-    "Lefkoşa’da uyuşturucu madde alma ve tasarruf suçlamalarıyla gözaltına alınan zanlılar M.A., S.K. ve Y.B., polis soruşturmasının ardından yeniden mahkeme huzuruna çıkarıldı. Mahkemede olguları aktaran polis memuru Hülya Debreli, 24 Kasım 2026 tarihinde zanlıların kullandığı araçta uyuşturucu madde bulunduğuna dair bilgi aldıklarını belirtti.",
-    "Alınan ihbar doğrultusunda aynı gün saat 17.20 sıralarında zanlıların Demirhan Dağ yolunda seyir halinde olduklarının tespit edildiğini aktaran polis, şüphelilerin durdurularak gözaltına alındığını kaydetti. Araçta gerçekleştirilen kapsamlı aramada, farklı türlerde önemli miktarda uyuşturucu madde ve kullanım aparatları ele geçirildi.",
-    "Polisin verdiği bilgilere göre arama sonucunda; toplam 226 gram 355 miligram ağırlığında sentetik cannobinoid türü uyuşturucu içeren krem, mavi, mor ve pembe renkli 40 adet kağıt bulundu. Ayrıca araçta 6 gram 404 miligram kokain, 1 gram 320 miligram metamfetamin, içinde metamfetamin kalıntısı yer alan cam pipo ve üzerinde kokain kalıntısı bulunan hassas terazi emare olarak alındı.",
-    "Polis memuru Hülya Debreli, zanlı Akpınar’ın uyuşturucu alma ve tasarruf suçlarından askıda davası olduğunu, ayrıca sirkat ile mülke tecavüz suçlarından teminata bağlı bulunup çeşitli sabıkalara sahip olduğunu açıkladı. Zanlı Kahraman ve zanlı Bulut’un da uyuşturucu suçlarından sabıkalarının ve askıda davalarının olduğu bilgisi mahkemeye sunuldu.",
-    "Zanlıların geçmişteki benzer suçlarına ve askıda bulunan davalarına rağmen ıslah olmadıklarını vurgulayan polis, üç farklı türdeki uyuşturucu maddeyi tasarruf ettiklerini söyledi. Şüphelilerin serbest kalmaları durumunda benzer suçları tekrarlayabilecekleri uyarısında bulunan polis memuru, tutuklu yargılanmalarını talep etti.",
-    "Mahkemede aktarılan şahadeti ve olguları değerlendiren Yargıç Gizem Erciyas, zanlıların davaları görüşülünceye kadar 45 günü aşmayacak bir süreyle hükümsüz tutuklu olarak cezaevine gönderilmesine karar verdi."
-   ],
-   "n": [
-    "Araçta metamfetamin, kokain ve sentetik cannabinoid gibi birden fazla uyuşturucu türünün ele geçirilmesi dikkat çekiyor.",
-    "Zanlıların benzer suçlardan askıda davaları bulunmasına rağmen suç işlemeye devam etmeleri gerekçesiyle cezaevine gönderildikleri belirtildi.",
-    "Kararla birlikte şüpheliler en fazla 45 gün boyunca cezaevinde yargılanmayı bekleyecek."
-   ],
-   "t": "2026-12-04T13:09:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.O9T8do5zNSqeF_amQ_fAFw&pid=News",
-   "gk": "Fotoğraf: Kıbrıs Postası",
-   "u": [
-    "18dib5p"
    ]
   }
  ]
