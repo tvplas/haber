@@ -1,7 +1,55 @@
 {
- "guncel": "2026-12-05T12:51:28.223Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-05T13:20:38.628Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-um2ibg",
+   "kat": "Güney",
+   "b": "Thomas Erikson ve 'Aptallarla Çevrili Olmak' kitabının hikayesi",
+   "s": "Dünyaca ünlü 'Aptallarla Çevrili Olmak' kitabının yazarı Thomas Erikson, Limasol Uluslararası Kitap Fuarı'nda kendi kişisel dönüşümünü ve başarıya giden yolculuğunu anlattı.",
+   "p": [
+    "Thomas Erikson, 24 yaşındayken İsveç'te bir bankada yönetici pozisyonuna terfi ettiğinde, hayatının yolunda gittiğini düşünüyordu. Ancak İnsan Kaynakları departmanının istediği kişilik testi, Erikson için acı bir uyanış oldu. Raporda sabırsız, bencil, baskın ve çok konuşan biri olduğu, ayrıca insanları dinlemediği belirtiliyordu. Erikson, bu eleştirilerin tamamen doğru olduğunu itiraf ediyor.",
+    "Yöneticilik yaptığı dönemde ekibiyle yaşadığı kopukluk, işten ayrıldığı gün düzenlenen veda toplantısında net bir şekilde ortaya çıktı. Kimsenin kendisine bir hediye vermediği, hatta bir çalışanın 'sonlara doğru biraz daha iyiye gitmişti' diyerek durumu özetlediği o günü Erikson, 'Aynadaki aptalı buldum' sözleriyle tanımlıyor. Bu başarısız deneyim, yazarın hayatındaki en önemli dönüm noktalarından biri oldu.",
+    "2014 yılında yayımlanan ve 70 dile çevrilerek 12 milyon satış rakamına ulaşan 'Aptallarla Çevrili Olmak' kitabı, Erikson'un kariyerini değiştirdi. 1920'lerden beri var olan DISC değerlendirme teorisini mizahi ve anlaşılır bir dille harmanlayan yazar, kitabın aslında kimsenin aptal olmadığını, insanların sadece farklı olduğunu vurguladığını belirtiyor. Erikson'a göre, öz farkındalık her şeyin başlangıç noktasıdır.",
+    "Kitapta insanlar kırmızı, sarı, yeşil ve mavi renklerle dört farklı kişilik tipine ayrılıyor. Kendisini 'kırmızı' ve 'mavi' ağırlıklı olarak tanımlayan Erikson, baskın, analitik ve sonuç odaklı olduğunu, ancak 'yeşil' yani sabırlı ve iyi bir dinleyici olma konusunda eksiklikleri bulunduğunu kabul ediyor. Yazar, bu modelin yüzde yüz bilimsel olmadığını ancak insanların birbirini anlamasına yardımcı olduğu için değerli olduğunu savunuyor.",
+    "İsveç'in küçük bir kasabasında orta sınıf bir ailede büyüyen Erikson, gençliğinde Stephen King tarzı korku romanları yazma hayalleri kurdu. Yıllarca bankacılık ve danışmanlık yaptıktan sonra, yazma tutkusuyla profesyonel hayatını birleştirmeye karar verdi. 'Aptallarla Çevrili Olmak' kitabını yayımlatmak için kapısını çaldığı yayınevleri fikri reddedince, kitabı kendi imkanlarıyla yayımladı ve uzun süre arabasının bagajında kitap taşıyarak satış yapmaya çalıştı.",
+    "Zamanla havalimanları ve tren istasyonlarında dikkat çekmeye başlayan kitap, büyük bir başarı yakaladı. Bazı psikologlar tarafından sözdebilim olarak eleştirilse de Erikson, anlaşılır bir model sunmanın mükemmel ama karmaşık bir modelden daha faydalı olduğuna inanıyor. Bugün dünya çapında binlerce kişiye konuşmalar yapan yazar, kendi hatalarından ders çıkararak kişisel gelişim dünyasında önemli bir figür haline geldi."
+   ],
+   "n": [
+    "Kişilik analizi modellerinin günlük hayatta ve iş dünyasında insan ilişkilerini nasıl etkilediğine dair pratik bir bakış açısı sunuyor.",
+    "Başarısızlıkların, doğru bir öz farkındalıkla nasıl büyük bir başarı hikayesine dönüştürülebileceğini gösteriyor.",
+    "İletişim kopukluklarının temelinde yatan farklı kişilik özelliklerini anlamanın önemini vurguluyor."
+   ],
+   "t": "2026-12-05T13:15:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/1000054170.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-um2ibg"
+   ]
+  },
+  {
+   "id": "gn-1nqikpk",
+   "kat": "Güney",
+   "b": "Şizofreni hastalarının beyin hücrelerinde enerji üretimi üzerine yeni bulgular",
+   "s": "JAMA Psychiatry dergisinde yayımlanan yeni bir bilimsel çalışma, şizofreni ile beyin hücrelerindeki mitokondriyal enerji üretimi arasındaki olası biyolojik bağlantıları inceledi.",
+   "p": [
+    "JAMA Psychiatry dergisinde yayımlanan bilimsel bir çalışma, şizofreninin ortaya çıkışında rol oynayabilecek biyolojik mekanizmalara dair yeni veriler sundu. Araştırmanın merkezinde, hücrelerin işleyişi için gerekli olan enerjinin üretiminde kritik bir rol oynayan mitokondri yapıları yer aldı.",
+    "Bilim insanları, özellikle hücresel enerji üretim mekanizmasının temel bileşenlerinden biri olan mitokondriyal kompleks I üzerine yoğunlaştı. Bu mekanizmanın şizofreni hastalarındaki durumu, hastalığın biyolojik kökenlerini anlamak adına detaylı bir şekilde analiz edildi.",
+    "Pozitron emisyon tomografisi (PET) kullanılarak gerçekleştirilen incelemede, 41 şizofreni hastasından ve 25 kişilik kontrol grubundan elde edilen veriler değerlendirildi. Analiz sonucunda, şizofreni hastalarının beynindeki gri maddede mitokondriyal kompleks I mevcudiyetinin önemli ölçüde daha düşük olduğu tespit edildi.",
+    "Çalışma kapsamında ayrıca 42 kişinin katılımıyla çift kör ve çapraz tasarımlı tamamlayıcı bir araştırma daha yürütüldü. Bu aşamada, söz konusu mekanizmaya yapılacak farmakolojik bir müdahalenin beyin aktivitesini nasıl etkileyebileceği incelendi ve şizofreni hastalarının belirli testleri gerçekleştirirken beyin aktivitelerinde farklılıklar kaydedildi.",
+    "Elde edilen bulgular, beynin enerji metabolizması ile psikiyatrik bozukluklar arasındaki ilişkiyi araştırmaya yönelik yeni veriler ekliyor. Ancak çalışma, bu mitokondriyal bozuklukların şizofreninin doğrudan nedeni olduğunu kanıtlamıyor ve herhangi bir yeni tedavinin etkinliğini doğrulamıyor."
+   ],
+   "n": [
+    "Şizofreninin biyolojik kökenlerine dair yeni bir mekanizmanın tanımlanması, gelecekteki tanı ve tedavi yöntemleri için önemli bir temel oluşturabilir.",
+    "Beyin enerji metabolizması ile psikiyatrik hastalıklar arasındaki ilişkinin anlaşılması, nörolojik araştırmalarda yeni bir perspektif sunuyor."
+   ],
+   "t": "2026-12-05T13:12:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Brain-PET-scanner-.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1nqikpk"
+   ]
+  },
   {
    "id": "gn-1cks02t",
    "kat": "Güney",
@@ -5168,54 +5216,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "79dvqh"
-   ]
-  },
-  {
-   "id": "gn-ger2uv",
-   "kat": "Güney",
-   "b": "Erken evre meme kanseri için yeni Avrupa tedavi kılavuzu yayımlandı",
-   "s": "Avrupa Tıbbi Onkoloji Derneği (ESMO), erken evre meme kanserinin teşhis, tedavi ve takibine yönelik güncel kılavuz ilkelerini yayımladı.",
-   "p": [
-    "Avrupa Tıbbi Onkoloji Derneği (ESMO), erken evre meme kanseri hastalarının teşhis, tedavi süreçleri ve klinik takipleriyle ilgili yeni kılavuz ilkelerini 25 Kasım 2026 tarihinde yayımladı. Söz konusu rehber, Annals of Oncology adlı bilimsel dergide kamuoyuyla paylaşıldı.",
-    "Yayımlanan yeni tavsiyelerin merkezinde, tedavi stratejilerinin kişiselleştirilmesi yer alıyor. Bu yaklaşım; tümörün biyolojik özellikleri, hastalığın nüksetme riski ve her hastanın kendine özgü durumları temel alınarak belirleniyor.",
-    "Tedavi planlamasında disiplinler arası yaklaşım, temel bir ön koşul olmaya devam ediyor. Cerrahi müdahale, sistemik tedavi ve radyoterapi süreçlerine ilişkin kararlarda ilgili tüm uzmanlık alanlarının katılımı büyük önem taşıyor.",
-    "Kılavuzun temel amacı, modern tedavi seçeneklerinden en fazla fayda sağlayacak hastaların belirlenerek bu imkanlardan yararlandırılmasıdır. Aynı zamanda, hastalara yönelik gereksiz tedavi yükünün sınırlandırılması da hedefleniyor.",
-    "Yeni yayımlanan bu kılavuz ilkeleri, erken evre meme kanseriyle mücadele eden tüm sağlık profesyonellerine yönelik hazırlandı. Uzmanlar, bu rehberin tedavi süreçlerinde standartları yükseltmesini bekliyor."
-   ],
-   "n": [
-    "Erken evre meme kanseri tedavisinde kişiselleştirilmiş ve güncel bilimsel yöntemlerin uygulanmasını sağlar.",
-    "Gereksiz tedavi uygulamalarının önüne geçilerek hastaların yaşam kalitesinin korunmasına yardımcı olur.",
-    "Disiplinler arası iş birliğini teşvik ederek tedavi başarı oranlarını artırmayı hedefler."
-   ],
-   "t": "2026-12-04T12:30:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mammography-.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-ger2uv"
-   ]
-  },
-  {
-   "id": "gh-s3ie9",
-   "kat": "Kıbrıs",
-   "b": "Tosunoğlu: 50 milyar TL'lik iç borç sıfırlanabilir, vekil maaşları yarıya düşürülmeli",
-   "s": "Seçim çalışmalarını sürdüren Tosunoğlu, ekonomik krizden çıkış için sanayi ve turizm arazilerinin devrini, vekil maaşlarının düşürülmesini ve temel gıdada narh uygulamasını önerdi.",
-   "p": [
-    "Adaylık sürecindeki temel motivasyonunun Demokrat Parti tabanı ve 1992 kuruluş felsefesi olduğunu belirten Tosunoğlu, geçmişteki hataların muhasebesini yaparak halkla helalleştiklerini ifade etti. Baraj altında kalacakları yönündeki iddiaların gerçeği yansıtmadığını savunan Tosunoğlu, ülkede 220 belediye meclis üyesi adayı gösterebilen üç partiden biri olduklarını hatırlattı. Tosunoğlu, tüm vatandaşları Pazar günü sandığa giderek Meşale’nin altına mühür vurmaya davet etti.",
-    "Yeni hükümetin borçlanma sınırının dolması nedeniyle Ocak ayında maaş ödemelerinde zorlanacağını öngören Tosunoğlu, ekonomik çözüm önerilerini paylaştı. 4 bin 500’ü aşkın sanayi işletmesi ile tahsisli otel arazilerinin yatırımcılara devredilmesiyle kasaya yaklaşık 900 milyon Sterlin gireceğini belirten Tosunoğlu, bu kaynakla 50 milyar TL’lik iç borcun ve aylık 1 milyar TL’lik faiz yükünün kapatılabileceğini vurguladı. Ayrıca şehir merkezindeki atıl askeri bölgelerin güvenlik makamlarıyla uzlaşılarak kent dışına taşınması ve turizme kazandırılması gerektiğini, Maraş’ın ise uluslararası statüsü nedeniyle bu planın dışında tutulacağını belirtti.",
-    "Taşınmaz Mal Komisyonu’nun düzenli kaynakla desteklenerek güçlendirilmesi gerektiğini ifade eden Tosunoğlu, bekleyen 7 bin 500 dosyanın iki yıl içinde çözüme kavuşturulması gerektiğini savundu. Türkiye ile yapılan mali protokollerin beton yerine üretime odaklanması gerektiğini söyleyen Tosunoğlu, KKTC-TC Ortak Üretim Üssü ve suyun tarıma yönlendirilmesiyle patates, avokado ve mango gibi ürünlerde ihracatın 50 milyon Euro’dan 5 katına çıkarılabileceğini kaydetti. Tosunoğlu, \"Balık tutmayı öğrenmeliyiz\" diyerek üretim odaklı bir ekonomi modelinin önemine dikkat çekti.",
-    "Siyasetin popülizmden arındırılması gerektiğini belirten Tosunoğlu, milletvekili dokunulmazlıklarının sadece kürsü dokunulmazlığı kalacak şekilde sınırlandırılması için önerge vereceğini açıkladı. Geçmişte kendisiyle ilgili Meclis’e tezkere geldiğinde istifa ettiğini hatırlatan Tosunoğlu, \"Dokunulmazlıkların kaldırılması için ilk adımı biz atacağız. Milletvekili maaşlarının da yüzde 50 aşağı düşürülmesine hiç tereddüt etmeden varız; zaten milletvekilliği maaşlı bir meslek olamaz\" ifadelerini kullandı.",
-    "Navlun maliyetlerinin devlet teşvikiyle düşürülmesi gerektiğini savunan Tosunoğlu, Güney ile Kuzey arasındaki fiyat farklarının tüketimi Güney’e kaydırdığına dikkat çekti. Ticaret Dairesi’nin güçlendirilmesi gerektiğini belirten Tosunoğlu, \"Serbest piyasa vahşi kapitalizm değildir; un, yağ, şeker, makarna ve et gibi temel gıdalarda narh konularak tüm marketlerde tek fiyat uygulanmalıdır\" dedi. Bedelli askerlik konusuna da değinen Tosunoğlu, bu düzenlemenin maliyeye gelir kapısı olarak görülmemesi gerektiğini, dar gelirli gençleri de kapsayacak şekilde toplumsal uzlaşıyla yasalaşması gerektiğini belirtti."
-   ],
-   "n": [
-    "Ekonomik kriz ve borçlanma sınırının aşılması nedeniyle hükümetin maaş ödeme kapasitesine dair riskler.",
-    "Milletvekili dokunulmazlıkları ve maaş düzenlemeleri gibi siyasi etik ve tasarruf tedbirlerine yönelik somut öneriler.",
-    "Temel gıda ürünlerinde narh uygulaması ve tarımsal ihracat hedefleriyle yaşam maliyetine doğrudan etki edecek politikalar."
-   ],
-   "t": "2026-12-04T12:25:21.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/2a8b805f-b5d6-4e48-a199-9680180de1da.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "s3ie9"
    ]
   }
  ]
