@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-05T11:37:39.934Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-05T11:52:06.811Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-pog2uz",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın Schengen'e tam üyeliği için siyasi müzakereler başlıyor",
+   "s": "Rum Yönetimi Başkanı Basın Bürosu Müdürü Viktoras Papadopulos, Güney Kıbrıs'ın Schengen bölgesine tam katılımı için gerekli tüm teknik şartları yerine getirdiğini ve sürecin artık siyasi düzeye taşındığını belirtti.",
+   "p": [
+    "Rum Yönetimi, Schengen bölgesine tam üyelik için gerekli teknik koşulların tamamlanmasının ardından kararın en kısa sürede alınabilmesi adına siyasi düzeyde görüşmelerin başlamasını bekliyor. Rum Yönetimi Başkanı Basın Bürosu Müdürü Viktoras Papadopulos, konuya ilişkin yaptığı açıklamalarda sürecin yeni bir aşamaya geçtiğini kaydetti.",
+    "Avrupa Birliği Konseyi'nin nihai kararının ne zaman beklendiği ve Güney Kıbrıs'ın Schengen alanına ne zaman dahil olacağı yönündeki soruları yanıtlayan Papadopulos, konunun artık karar alma sürecine yönelik siyasi müzakereler aşamasına geldiğini aktardı. Papadopulos, Güney Kıbrıs'ın Schengen bölgesinin bir parçası olabilmesi için zorunlu kılınan tüm şartları yerine getirmiş olmasının son derece önemli bir gelişme olduğunu vurguladı.",
+    "Schengen'e katılımın, Avrupa Birliği ve Avro Bölgesi üyeliklerinin ardından Güney Kıbrıs'ın Avrupalı kimliğini tamamlayacağını ifade eden Papadopulos, tam üyeliğin ülkenin ve vatandaşların güvenliğini artıracağını belirtti. Papadopulos, Avrupa bilgi sistemlerinin eksiksiz kullanımı yoluyla göç ve geri gönderme yönetiminin etkinleşeceğini ve kamu hizmetlerinin modernize edileceğini dile getirdi.",
+    "Tam üyelik adımının vatandaşların serbest dolaşımını kolaylaştıracağını ve hava yolu bağlantıları, turizm, ticaret, yatırımlar ile ekonomik büyüme alanlarında yeni perspektifler oluşturacağını kaydeden Papadopulos, Kıbrıs sorununun kapsamlı çözümüne kadar Yeşil Hat'tın özel hukuki statüsünün ve ada içindeki mevcut geçiş düzenlemelerinin korunacağını bildirdi.",
+    "Sağlanacak faydaların kesin olduğunu belirten Papadopulos, Avrupa Komisyonu'nun Güney Kıbrıs'ın teknik olarak katılıma hazır olduğunu ve gerekli tüm şartları karşıladığını kabul etmesini Rum Yönetimi'nin memnuniyetle karşıladığını söyledi. Papadopulos, Rum Yönetimi'nin hedefinin en kısa sürede siyasi düzeydeki görüşmelerin başlaması ve Schengen bölgesine katılım kararının resmen alınması olduğunu ifade etti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın Schengen bölgesine tam katılım sürecinde teknik değerlendirme aşaması tamamlandı ve nihai siyasi karar alma sürecine geçildi.",
+    "Olası Schengen katılımına rağmen Kıbrıs sorunu çözülene kadar Yeşil Hat Tüzüğü ve ada içi geçiş düzenlemeleri mevcut haliyle korunacak.",
+    "Sürecin tamamlanması, Güney Kıbrıs'ın serbest dolaşım, sınır güvenliği, turizm ve ekonomik entegrasyon imkanlarını genişletecek."
+   ],
+   "t": "2026-12-05T11:42:38.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/12/victoras.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-pog2uz"
+   ]
+  },
   {
    "id": "gn-i2tbzj",
    "kat": "Güney",
@@ -5191,32 +5215,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1whei7n"
-   ]
-  },
-  {
-   "id": "gn-4593xv",
-   "kat": "Güney",
-   "b": "Limasol'da Japonya'dan araç getirme vaadiyle dolandırıcılık yapan 31 yaşındaki şahıs tutuklandı",
-   "s": "Limasol'da Japonya'dan araç ithal etme bahanesiyle dört kişiden toplam 52 bin 750 Euro alan 31 yaşındaki şüpheli, mahkeme kararıyla yedi gün süreyle tutuklandı.",
-   "p": [
-    "Limasol Polis Müdürlüğü (TAE), araç alım satımı üzerinden dört kişiyi dolandırdığı iddia edilen 31 yaşındaki bir şahsı soruşturuyor. Polis, şüphelinin mağdurlardan toplam 52 bin 750 Euro tutarında haksız kazanç elde ettiğini belirtti.",
-    "Şüpheli, bugün Limasol Bölge Mahkemesi'ne çıkarıldı. Mahkeme, polis soruşturmasının selameti açısından şüphelinin yedi gün süreyle tutuklu kalmasına hükmetti.",
-    "Mahkemeye sunulan bilgilere göre, 31 yaşındaki şahıs mağdurlarla araç satın alma konusunda anlaştıktan sonra ön ödeme veya araç bedelinin tamamını tahsil etti ancak araçları teslim etmedi. İlk vakada bir şahıs, araç alımı için 20 bin 750 Euro ödediğini ancak araçları hiç teslim alamadığını bildirdi. Şüphelinin bu kişiye, parayı iade ettiğini göstermek amacıyla sahte bir banka havalesi fotoğrafı gönderdiği iddia edildi.",
-    "İkinci vakada, Erimi köyünden bir erkek, bir araç satın almak için 16 bin Euro ödedi. Verilen güvencelere rağmen araç teslim edilmedi ve bu kişiye de paranın iade edildiğine dair sahte bir havale belgesi gönderildiği öne sürüldü. Üçüncü mağdur ise Güney Kıbrıs'ta yaşayan Bulgaristan uyruklu bir kadın olup, araç için 14 bin Euro ödediğini, daha sonra aracın Japonya'ya iade edilmesi gerektiğinin söylendiğini ve paranın geri ödenmesi konusunda anlaşılmasına rağmen hiçbir ödeme almadığını belirtti.",
-    "Dördüncü şikayette ise bir kadın ve eşi, 9 bin 800 Euro bedelle bir araç üzerinde anlaştı ve 2 bin Euro ön ödeme yaptı. Araç teslim edilmediği gibi, şüpheli tarafından kalan tutarın Japonya'daki bir banka hesabına yatırılmasının talep edildiği kaydedildi.",
-    "31 yaşındaki şüpheli, dün avukatıyla birlikte Limasol Polis Müdürlüğü'ne giderek teslim oldu. Sorgusunda mağdurlardan parayı aldığını kabul eden şüpheli, araçları neden teslim etmediğine dair çeşitli iddialarda bulundu.",
-    "Şüpheli hakkında temsilci aracılığıyla hırsızlık, sahtecilik, sahte belge tedavüle sürme ve kara para aklama suçlarından soruşturma yürütülüyor. Polis, 16 yeni ifade almayı planlarken, paranın izini sürmek amacıyla şüphelinin banka hesapları ve mal varlığına ilişkin mahkeme kararı çıkarmaya hazırlanıyor."
-   ],
-   "n": [
-    "İkinci el araç piyasasında yaşanan dolandırıcılık vakalarının artışına dikkat çekiyor.",
-    "Yurt dışından araç ithalatı yapacak vatandaşların ödeme süreçlerinde dikkatli olmaları gerektiğini hatırlatıyor.",
-    "Sahte banka dekontları ile yapılan dolandırıcılık yöntemlerine karşı uyarıcı nitelik taşıyor."
-   ],
-   "t": "2026-12-04T11:58:36.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/10/oximata.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-4593xv"
    ]
   }
  ]
