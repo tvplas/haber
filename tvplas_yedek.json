@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-06T17:36:44.606Z",
+ "guncel": "2026-12-06T17:51:14.463Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1227vcs",
+   "kat": "Güney",
+   "b": "Lefkoşa'nın beş bölgesinde elektrik kesintisi yaşanıyor",
+   "s": "Lefkoşa bölgesinde meydana gelen orta gerilim arızası nedeniyle beş yerleşim yerinde elektrik kesintisi yaşanıyor.",
+   "p": [
+    "6 Aralık 2026 Pazar akşamı saatlerinde Lefkoşa bölgesinde geniş çaplı bir elektrik kesintisi meydana geldi. Yaşanan teknik arıza nedeniyle bölgedeki beş farklı yerleşim yerinde elektrik akışı kesildi.",
+    "Elektrik İdaresi (AHK) Basın Sözcüsü Hristina Papadopulu, konuyla ilgili yaptığı açıklamada, kesintinin orta gerilim hattında meydana gelen bir arızadan kaynaklandığını belirtti. Arızanın, bölgedeki elektrik dağıtım şebekesini doğrudan etkilediği ifade edildi.",
+    "Kesintiden etkilenen bölgelerin Laçya, Çeri, Nea Lidra, Dali ve Nisu olduğu açıklandı. Bu bölgelerde yaşayan vatandaşlar, akşam saatlerinde elektrik hizmetinden mahrum kaldı.",
+    "Hristina Papadopulu, arızanın giderilmesi için AHK ekiplerinin sahada yoğun bir çalışma yürüttüğünü duyurdu. Ekiplerin bölgeye intikal ederek onarım çalışmalarına başladığı bilgisi paylaşıldı.",
+    "Elektrik hizmetinin yeniden verilmesi için öngörülen sürenin iki saat olduğu belirtildi. Yetkililer, çalışmaların tamamlanmasıyla birlikte enerjinin kademeli olarak bölgelere tekrar verileceğini kaydetti."
+   ],
+   "n": [
+    "Lefkoşa'nın güneyindeki beş bölgede yaşanan elektrik kesintisinin kapsamı ve etkilenen yerleşim yerleri hakkında bilgi sağlar.",
+    "Arızanın giderilmesi için yürütülen çalışmalar ve elektriğin ne zaman geri geleceğine dair tahmini süre bilgisini içerir."
+   ],
+   "t": "2026-12-06T17:42:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/571263/black_out.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1227vcs"
+   ]
+  },
   {
    "id": "gn-n3u2k",
    "kat": "Güney",
@@ -760,6 +783,29 @@
    ]
   },
   {
+   "id": "gh-1x98xds",
+   "kat": "Kıbrıs",
+   "b": "6 Aralık 2026 tarihinde hizmet verecek nöbetçi eczaneler",
+   "s": "Kuzey Kıbrıs genelinde 6 Aralık 2026 tarihinde açık olacak nöbetçi eczanelerin listesi belirlendi.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti genelinde 6 Aralık 2026 tarihinde hizmet sunacak olan nöbetçi eczanelerin listesi kamuoyu ile paylaşıldı. Vatandaşların ihtiyaç duydukları ilaçlara erişimini sağlamak amacıyla düzenlenen nöbet çizelgesi, Kıbrıs Türk Eczacılar Birliği (KTEB) tarafından yayımlandı.",
+    "İlgili tarihte eczane hizmetlerinden yararlanmak isteyen vatandaşların, bölgelerine göre belirlenen nöbetçi eczaneleri takip etmeleri önem arz ediyor. Söz konusu liste, gün boyu ve gece saatlerinde acil ilaç temini ihtiyacını karşılamak üzere düzenlenmiştir.",
+    "Kıbrıs Türk Eczacılar Birliği, nöbet saatleri ve eczane bilgileri ile ilgili olarak yaşanabilecek olası değişikliklere karşı uyarıda bulundu. Kurum, vatandaşların mağduriyet yaşamaması adına güncel bilgi almak için ilgili eczanelerle doğrudan iletişime geçmelerini tavsiye etti.",
+    "6 Aralık 2026 tarihi itibarıyla geçerli olan bu düzenleme, ülke genelindeki tüm eczanelerin nöbet sistemine göre organize edildiğini gösteriyor. Sağlık hizmetlerinin kesintisiz sürmesi adına eczanelerin çalışma saatlerine riayet etmeleri bekleniyor."
+   ],
+   "n": [
+    "Acil ilaç ihtiyacı olan vatandaşların en yakın nöbetçi eczaneye hızlıca ulaşmasını sağlar.",
+    "Sağlık hizmetlerinin kesintisiz bir şekilde devam etmesine olanak tanır.",
+    "Eczane çalışma saatleri konusunda yaşanabilecek karışıklıkların önüne geçer."
+   ],
+   "t": "2026-12-06T15:00:32.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/08/kg-nobetci-eczane.webp",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1x98xds"
+   ]
+  },
+  {
    "id": "gn-vcb5l",
    "kat": "Güney",
    "b": "60 yaş üstü için en iyi denge egzersizleri hangileri?",
@@ -858,6 +904,29 @@
    ]
   },
   {
+   "id": "gh-bhh3cs",
+   "kat": "Kıbrıs",
+   "b": "Seçim günü 7 kişi hakkında yasal işlem başlatıldı",
+   "s": "Milletvekilliği Erken Genel Seçimi ve Yerel Kuruluş Organları Genel Seçimi sırasında kuralları ihlal eden 7 kişi tespit edildi.",
+   "p": [
+    "Milletvekilliği Erken Genel Seçimi ve Yerel Kuruluş Organları Genel Seçimi kapsamında ülke genelinde devam eden oy verme işlemleri sırasında, seçim kurallarını ihlal ettiği belirlenen 7 kişi hakkında yasal işlem başlatıldı. Polis Basın Subaylığı tarafından yapılan açıklamada, söz konusu ihlallerin 6 Aralık Pazar günü saat 13.00 itibarıyla tespit edildiği belirtildi.",
+    "Polis ekiplerinin yaptığı incelemeler sonucunda, iki kişinin oy kullanma işleminin ardından yanlarında getirdikleri cep telefonları ile oy pusulalarının fotoğrafını çektikleri saptandı. Seçim yasaklarını çiğneyen bu iki kişi hakkında gerekli yasal süreç başlatıldı.",
+    "Oy verme sürecindeki diğer ihlaller arasında pusulalara verilen zararlar da yer aldı. İki kişinin oy pusulalarını yırtarak tahrip ettiği belirlenirken, bir başka kişinin ise oy kullanma kabinine cep telefonu ile girdiği tespit edildi.",
+    "Propaganda yasağına ilişkin de ihlaller yaşandı. Polis, propaganda süresinin resmen sona ermesine rağmen iki kişinin seçim afişlerini kaldırmayarak yasağa uymadığını açıkladı.",
+    "Saat 13.00 itibarıyla kayıtlara geçen bu olaylarla birlikte, seçim günü kuralları ihlal eden toplam 7 kişi hakkında yasal işlem başlatılmış oldu."
+   ],
+   "n": [
+    "Seçim güvenliğini ve gizliliğini ihlal eden eylemlerin yasal sonuçlarını göstermesi açısından önemlidir.",
+    "Oy kullanma sürecinde uyulması gereken kurallar ve yasakların hatırlatılması adına kritik bir gelişmedir."
+   ],
+   "t": "2026-12-06T14:37:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/08/gorsel-2026-08-11-130545423.png",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "bhh3cs"
+   ]
+  },
+  {
    "id": "gn-y4zodz",
    "kat": "Güney",
    "b": "Kuzey Kıbrıs'ta seçimlere katılım oranı saat 14.00 itibarıyla yüzde 39,79 oldu",
@@ -929,6 +998,29 @@
    ]
   },
   {
+   "id": "gh-q9rirl",
+   "kat": "Kıbrıs",
+   "b": "KKTC 2026 seçim sonuçları ve güncel durum",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde gerçekleştirilen genel ve yerel seçimlerin sonuçlarına dair merak edilenler yanıt buluyor.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) 2026 yılı içerisinde düzenlenen genel ve yerel seçimlerin sonuçları, kamuoyu tarafından yakından takip ediliyor. Seçim sürecinin tamamlanmasının ardından sandıklardan çıkan veriler, ülkenin siyasi geleceğine dair önemli ipuçları sunuyor.",
+    "Genel seçimler kapsamında hangi siyasi partinin iktidara geleceği ve meclis aritmetiğinin nasıl şekilleneceği konusu, seçmenler tarafından büyük bir ilgiyle bekleniyordu. Seçim sonuçlarının netleşmesiyle birlikte, hükümet kurma süreçleri ve partilerin oy oranları resmiyet kazandı.",
+    "Yerel seçimlerde ise belediye başkanlığı koltuklarına kimlerin oturduğu belirlendi. Yerel yönetimlerin belirlendiği bu süreçte, farklı bölgelerdeki adayların performansları ve seçmen tercihlerinin dağılımı ortaya konuldu.",
+    "KKTC genelinde gerçekleştirilen bu seçimler, ülkenin idari yapısı ve yerel hizmetlerin yürütülmesi açısından kritik bir öneme sahip. Seçim sonuçlarının kesinleşmesiyle birlikte, kazanan adaylar ve partiler görevlerine başlamak üzere hazırlıklarını sürdürüyor."
+   ],
+   "n": [
+    "KKTC'nin önümüzdeki dönemdeki siyasi yönetimini ve hükümet politikalarını belirler.",
+    "Yerel yönetimlerin hizmet kalitesini ve bölge bazlı projelerin geleceğini etkiler.",
+    "Ülkenin demokratik süreçlerinin işleyişi ve seçmen iradesinin yansıması açısından önem taşır."
+   ],
+   "t": "2026-12-06T14:20:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.dswuKwpGCyMxVct0qV7H4Q&pid=News",
+   "gk": "Fotoğraf: Yeni Şafak",
+   "u": [
+    "q9rirl"
+   ]
+  },
+  {
    "id": "gn-17fk0hf",
    "kat": "Güney",
    "b": "Averof Neofitu'nun seçim stratejisi: Halkla temas ve popülizm dengesi",
@@ -975,6 +1067,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-555zyc"
+   ]
+  },
+  {
+   "id": "gh-r3lbo8",
+   "kat": "Kıbrıs",
+   "b": "Alkollü sürücülerin karıştığı 4 ayrı kazada 1 kişi tutuklandı",
+   "s": "6 Aralık 2026 tarihinde meydana gelen dört farklı trafik kazasında alkollü oldukları tespit edilen sürücüler hakkında yasal süreç başlatıldı.",
+   "p": [
+    "6 Aralık 2026 tarihinde gerçekleşen trafik denetimleri ve kaza raporları, alkollü araç kullanımının yarattığı tehlikeleri bir kez daha gözler önüne serdi. Gün içerisinde meydana gelen toplam dört ayrı trafik kazasında, sürücülerin alkollü oldukları belirlendi.",
+    "Kazaların ardından olay yerine intikal eden güvenlik güçleri, sürücülerin alkol seviyelerini kontrol etti. Yapılan incelemeler sonucunda, kazalara sebebiyet veren sürücüler hakkında gerekli yasal işlemler başlatıldı.",
+    "Gerçekleşen dört kazadan birinde, sürücünün durumu ve kazanın şiddeti göz önünde bulundurularak tutuklama kararı verildi. Söz konusu sürücü, yasal prosedürler gereği gözaltına alınarak tutuklandı.",
+    "Diğer üç kazaya karışan sürücüler hakkında ise yasal işlem başlatıldı. Emniyet birimleri, alkollü araç kullanımının hem sürücülerin hem de diğer vatandaşların can ve mal güvenliğini ciddi şekilde tehdit ettiğini vurguladı."
+   ],
+   "n": [
+    "Alkollü araç kullanımının trafik güvenliği üzerindeki doğrudan ve yıkıcı etkilerini göstermesi açısından kritiktir.",
+    "Trafik kurallarına uyulmaması durumunda karşılaşılabilecek yasal yaptırımlar ve tutuklama süreçleri hakkında bilgilendirici niteliktedir."
+   ],
+   "t": "2026-12-06T14:11:29.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.q3N3HZL4WB0kYVxcSTrWYQ&pid=News",
+   "gk": "Fotoğraf: Star Kıbrıs",
+   "u": [
+    "r3lbo8"
    ]
   },
   {
@@ -5072,127 +5186,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1vqb64a"
-   ]
-  },
-  {
-   "id": "gn-xkzuhz",
-   "kat": "Güney",
-   "b": "Rum Yönetimi'nden Vasiliko terminali soruşturmasına ilişkin açıklama",
-   "s": "Rum Yönetimi, Avrupa Savcılığı tarafından yürütülen Vasiliko doğal gaz terminali projesine dair soruşturma süreci hakkında bilgilendirilmediklerini açıkladı.",
-   "p": [
-    "Rum Yönetimi, Vasiliko'daki doğal gaz terminali projesiyle ilgili Avrupa Savcılığı (EPPO) tarafından yürütülen soruşturma kapsamında her türlü iş birliğine hazır olduğunu duyurdu. Rum Yönetimi Başkanı Basın Ofisi Müdürü Viktor Papadopulos, konuyla ilgili yaptığı açıklamada, Rum makamlarının EPPO'nun ihtiyaç duyduğu her konuda tam destek vermeye ve talep edilen her türlü bilgiyi paylaşmaya hazır olduğunu belirtti.",
-    "Soruşturmanın kapsamı hakkında hükümetin bilgilendirilip bilgilendirilmediği sorusuna yanıt veren Papadopulos, hükümetin soruşturma süreciyle ilgili herhangi bir bilgi almadığını ifade etti. Papadopulos, soruşturmanın tamamen Avrupa Savcılığı tarafından bağımsız bir şekilde yürütüldüğünü vurguladı. Ayrıca, Rum Yönetimi Başkanı Nikos Hristodulidis'in yolsuzluğa ve kamu kaynaklarının kötüye kullanımına karşı sıfır tolerans politikası izlediklerini belirten önceki açıklamalarına atıfta bulundu.",
-    "Polis teşkilatı, 3 Aralık tarihinde yaptığı duyuruda, 2 Aralık günü Avrupa Savcılığı'nın yürüttüğü 'Prometheus' kod adlı cezai soruşturma kapsamında koordineli bir operasyon gerçekleştirildiğini açıklamıştı. Yunan makamlarının da desteğiyle hem Güney Kıbrıs'ta hem de Yunanistan'da eş zamanlı baskınlar düzenlendi. Operasyon sonucunda Güney Kıbrıs'ta bir kişi tutuklanırken, ikinci bir şahıs için Avrupa ve uluslararası tutuklama emri çıkarıldı.",
-    "Yapılan aramalarda 6,5 milyon Euro'yu aşan banka hesapları ile 485 bin 600 Euro değerindeki sigorta poliçeleri donduruldu. Ayrıca 900 bin Euro değerinde sekiz lüks araç, dört motosiklet ve 258 adet lüks saat ile mücevher ele geçirildi. Bunun yanı sıra Güney Kıbrıs'ta 1,7 milyon Euro değerinde bir mülk ile Yunanistan'da 2 milyon Euro'yu aşan yedi taşınmaz mülk donduruldu; tutuklanan şahısla bağlantılı evlerde ise 18 adet ateşli silah bulundu.",
-    "EPPO'nun soruşturması, Güney Kıbrıs Sayıştaylığı'nın doğal gaz terminali projesinin ihale süreci ve yürütülmesindeki olası usulsüzlüklere ilişkin raporu üzerine başlatılmıştı. Toplam maliyeti 542 milyon Euro olan projenin 101 milyon Euro'su 'Avrupa'yı Birleştirme Fonu' (CEF) tarafından karşılanmış, Avrupa Yatırım Bankası (EIB) ise 150 milyon Euro kredi sağlamıştı. 2019 yılında ihale edilen ve 2022'de bitirilmesi planlanan proje, soruşturma başladığında henüz tamamlanmamıştı.",
-    "Soruşturma, Avrupa Birliği fonlarının kötüye kullanılması, harcama dolandırıcılığı ve organize suç kapsamında kara para aklama şüphelerini içeriyor. Polis, soruşturmanın devam ettiğini ve olası suç unsurlarının tespit edilmesi amacıyla gerçeklerin ortaya çıkarılmasının hedeflendiğini belirtti."
-   ],
-   "n": [
-    "Vasiliko doğal gaz terminali, Güney Kıbrıs'ın enerji arz güvenliği ve Avrupa piyasalarına entegrasyonu açısından stratejik öneme sahip bir projedir.",
-    "Soruşturma, Avrupa Birliği fonlarının kullanımı ve kamu ihalelerindeki şeffaflık konularında ciddi iddiaları barındırması nedeniyle dikkat çekmektedir."
-   ],
-   "t": "2026-12-05T11:55:36.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/10/etyfa-vasiliko.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-xkzuhz"
-   ]
-  },
-  {
-   "id": "gn-5qelgy",
-   "kat": "Güney",
-   "b": "Rum Yönetimi'nden Guterres'in görev süresi bitmeden genişletilmiş toplantı hedefi",
-   "s": "Rum Yönetimi, New York'taki üçlü görüşmenin ardından, BM Genel Sekreteri Antonio Guterres'in görev süresi dolmadan genişletilmiş bir toplantı düzenlenmesini hedefliyor.",
-   "p": [
-    "Rum Yönetimi, Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in görev süresi sona ermeden önce genişletilmiş bir toplantı gerçekleştirilmesini amaçlıyor. Rum Yönetimi Başkanı Basın Ofisi Direktörü Viktor Papadopulos, bu girişimin temel amacının Kıbrıs sorununa ilişkin müzakerelerin 2017 yazında kesildiği noktadan yeniden başlatılması olduğunu belirtti.",
-    "Papadopulos, Rum Yönetimi Başkanı Nikos Hristodulidis'in New York'ta gerçekleştireceği üçlü görüşme öncesinde hükümetin hedeflerine dair açıklamalarda bulundu. Hükümetin tek bir hedefi olduğunu vurgulayan Papadopulos, görüşmelerin 2017 yazında kesildiği yerden devam etmesi için çaba gösterdiklerini ifade etti.",
-    "Hükümetin beklentisi, New York'taki üçlü görüşmenin ardından mümkünse genişletilmiş bir toplantının takviminin belirlenmesi yönünde. Bu toplantı aracılığıyla müzakerelerin resmen yeniden başlatılmasına dair bir karar alınması hedefleniyor.",
-    "Papadopulos, güven yaratıcı önlemlerin yanı sıra meselenin özü ve metodolojisi konusunda da ileriye dönük adımlar atıldığını kaydetti. Birleşmiş Milletler'in, 2017 yazında müzakerelerin kesilmesine kadar olan süreçteki yakınlaşmaları ve önceki müzakere müktesebatını kayıt altına aldığını hatırlattı.",
-    "Müzakerelerin yeniden başlaması için gerekli zeminin mevcut olduğunu belirten Papadopulos, \"Müzakereleri yeniden başlatabileceğimiz bir temel var\" ifadesini kullandı. Rum Yönetimi Başkanı Hristodulidis'in New York'taki üçlü görüşmede bu hedefler doğrultusunda hareket edeceğini sözlerine ekledi."
-   ],
-   "n": [
-    "Kıbrıs müzakere sürecinin 2017'den bu yana kesintiye uğramış olması nedeniyle, tarafların süreci yeniden başlatma çabaları diplomatik açıdan kritik bir dönemeçte bulunuyor.",
-    "BM Genel Sekreteri'nin görev süresinin dolacak olması, çözüm arayışlarında zaman baskısını artırarak tarafları somut adımlar atmaya zorluyor.",
-    "Genişletilmiş bir toplantı hedefi, tarafların müzakere masasına dönme konusundaki niyetlerini ve metodolojik yaklaşımlarını belirlemesi açısından önem taşıyor."
-   ],
-   "t": "2026-12-05T11:51:18.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/SABBATOY-TRIMERHS-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-5qelgy"
-   ]
-  },
-  {
-   "id": "gn-pog2uz",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ın Schengen'e tam üyeliği için siyasi müzakereler başlıyor",
-   "s": "Rum Yönetimi Başkanı Basın Bürosu Müdürü Viktoras Papadopulos, Güney Kıbrıs'ın Schengen bölgesine tam katılımı için gerekli tüm teknik şartları yerine getirdiğini ve sürecin artık siyasi düzeye taşındığını belirtti.",
-   "p": [
-    "Rum Yönetimi, Schengen bölgesine tam üyelik için gerekli teknik koşulların tamamlanmasının ardından kararın en kısa sürede alınabilmesi adına siyasi düzeyde görüşmelerin başlamasını bekliyor. Rum Yönetimi Başkanı Basın Bürosu Müdürü Viktoras Papadopulos, konuya ilişkin yaptığı açıklamalarda sürecin yeni bir aşamaya geçtiğini kaydetti.",
-    "Avrupa Birliği Konseyi'nin nihai kararının ne zaman beklendiği ve Güney Kıbrıs'ın Schengen alanına ne zaman dahil olacağı yönündeki soruları yanıtlayan Papadopulos, konunun artık karar alma sürecine yönelik siyasi müzakereler aşamasına geldiğini aktardı. Papadopulos, Güney Kıbrıs'ın Schengen bölgesinin bir parçası olabilmesi için zorunlu kılınan tüm şartları yerine getirmiş olmasının son derece önemli bir gelişme olduğunu vurguladı.",
-    "Schengen'e katılımın, Avrupa Birliği ve Avro Bölgesi üyeliklerinin ardından Güney Kıbrıs'ın Avrupalı kimliğini tamamlayacağını ifade eden Papadopulos, tam üyeliğin ülkenin ve vatandaşların güvenliğini artıracağını belirtti. Papadopulos, Avrupa bilgi sistemlerinin eksiksiz kullanımı yoluyla göç ve geri gönderme yönetiminin etkinleşeceğini ve kamu hizmetlerinin modernize edileceğini dile getirdi.",
-    "Tam üyelik adımının vatandaşların serbest dolaşımını kolaylaştıracağını ve hava yolu bağlantıları, turizm, ticaret, yatırımlar ile ekonomik büyüme alanlarında yeni perspektifler oluşturacağını kaydeden Papadopulos, Kıbrıs sorununun kapsamlı çözümüne kadar Yeşil Hat'tın özel hukuki statüsünün ve ada içindeki mevcut geçiş düzenlemelerinin korunacağını bildirdi.",
-    "Sağlanacak faydaların kesin olduğunu belirten Papadopulos, Avrupa Komisyonu'nun Güney Kıbrıs'ın teknik olarak katılıma hazır olduğunu ve gerekli tüm şartları karşıladığını kabul etmesini Rum Yönetimi'nin memnuniyetle karşıladığını söyledi. Papadopulos, Rum Yönetimi'nin hedefinin en kısa sürede siyasi düzeydeki görüşmelerin başlaması ve Schengen bölgesine katılım kararının resmen alınması olduğunu ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Schengen bölgesine tam katılım sürecinde teknik değerlendirme aşaması tamamlandı ve nihai siyasi karar alma sürecine geçildi.",
-    "Olası Schengen katılımına rağmen Kıbrıs sorunu çözülene kadar Yeşil Hat Tüzüğü ve ada içi geçiş düzenlemeleri mevcut haliyle korunacak.",
-    "Sürecin tamamlanması, Güney Kıbrıs'ın serbest dolaşım, sınır güvenliği, turizm ve ekonomik entegrasyon imkanlarını genişletecek."
-   ],
-   "t": "2026-12-05T11:42:38.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/12/victoras.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-pog2uz"
-   ]
-  },
-  {
-   "id": "gn-i2tbzj",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ile İngiltere denizcilik alanındaki işbirliğini somut adımlarla güçlendiriyor",
-   "s": "Güney Kıbrıs ve Birleşik Krallık, gemi insanlarının çalışma koşullarını düzenleyen kuralların uygulanmasına yönelik Limasol'da düzenledikleri ortak çalıştayla denizcilik işbirliğinde ilk somut adımı attı.",
-   "p": [
-    "Güney Kıbrıs ile Birleşik Krallık arasındaki ilk ortak denizcilik çalıştayı, 3-4 Aralık tarihlerinde Limasol'daki Rum Denizcilik Müsteşarlığı merkezinde gerçekleştirildi. Çalıştay, Denizcilik Çalışma Sözleşmesi'nin (MLC 2006) uygulanması ve deniz çalışanlarının koşullarının iyileştirilmesine yönelik ortak çalışmalara odaklandı. Düzenlenen bu toplantı, iki ülkenin denizcilik alanındaki işbirliklerini sahada hayata geçiren ilk pratik adım oldu.",
-    "Söz konusu etkinlik, Rum Denizcilik Müsteşarlığı ile İngiltere Ulaştırma Bakanlığı arasında 2023 yılında imzalanan mutabakat zaptı kapsamındaki ilk ortak girişim olma özelliğini taşıyor. Müsteşarlık tarafından yapılan açıklamada, mutabakatın iki ülke arasında denizcilik sektöründe daha yakın işbirliği için zemin oluşturduğu ve çalıştayın bu çerçevenin fiilen uygulanmaya başladığını gösterdiği belirtildi.",
-    "Limasol'da hayata geçirilen bu girişim, aynı zamanda Güney Kıbrıs ile Birleşik Krallık arasındaki 4. Stratejik Diyalog sürecinin de bir parçasını oluşturuyor. Bu adım, tarafların ikili ilişkileri somut projeler ve pratik işbirlikleri üzerinden geliştirme yönündeki ortak iradesini yansıtıyor. Çalıştaya iki ülkenin denizcilik idarelerinden yetkililer ve uzman temsilciler katıldı.",
-    "Toplantılar kapsamında heyetler, uluslararası sözleşmenin uygulanmasına ilişkin görüş, deneyim ve en iyi uygulamaları birbirleriyle paylaştı. Görüşmelerde MLC 2006'nın yürütülmesini sağlayan ulusal mevzuat çerçeveleri, gemi denetim prosedürleri ve kurallara uyumun takip mekanizmaları ayrıntılı şekilde ele alındı.",
-    "Katılımcılar ayrıca denizcilik sektöründeki son yasal düzenlemeleri ve sözleşmeyle ilgili süreçlerin yönetimini kolaylaştırmak için dijitalleşmeden nasıl faydalanılabileceğini inceledi. Her iki idarenin karşılaştığı ortak sorunların aşılması için teknik uzmanlık aktarımına özel vurgu yapılırken, görüşmelerin nihai hedefinin denizcilerin haklarını güçlendirmek ve insani çalışma ile yaşam koşullarını temin etmek olduğu kaydedildi.",
-    "Güney Kıbrıs ve Birleşik Krallık, yakalanan ivmeyi korumak amacıyla işbirliklerini 2027 yılında İngiltere'de yapılacak ikinci bir ortak girişimle sürdürme konusunda anlaştı. Gelecek çalıştayın, Limasol'da gerçekleştirilen bilgi ve tecrübe paylaşımının üzerine inşa edilerek iki ülke arasındaki denizcilik ortaklığını daha da ileriye taşıması öngörülüyor."
-   ],
-   "n": [
-    "2023 yılında imzalanan ikili denizcilik mutabakatı ilk kez pratik bir çalıştayla sahaya aktarıldı.",
-    "Gemi insanlarının hakları, çalışma şartları ve denetim mekanizmalarında iki ülke idaresi arasında ortak standartlar hedefleniyor.",
-    "İşbirliği sürecinin devamı niteliğindeki ikinci çalıştayın 2027 yılında Birleşik Krallık'ta yapılması kararlaştırıldı."
-   ],
-   "t": "2026-12-05T11:28:42.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Photo-1.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-i2tbzj"
-   ]
-  },
-  {
-   "id": "gn-l7trvk",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs Schengen için son virajda: Teknik şartlar tamamlandı, süreç siyasi aşamada",
-   "s": "Güney Kıbrıs'ın Schengen bölgesine tam üyeliği için gerekli teknik şartları tamamladığı bildirildi. Rum Yönetimi, nihai kararın bir an önce alınabilmesi amacıyla siyasi müzakerelerin hızla başlatılmasını hedefliyor.",
-   "p": [
-    "Avrupa Komisyonu verilerine göre Güney Kıbrıs, Schengen bölgesine katılım için öngörülen tüm teknik gereklilikleri yerine getirdi. Sürecin teknik kısmının tamamlanmasının ardından konu, Avrupa Birliği üyesi ülkeler düzeyinde karara bağlanmak üzere siyasi aşamaya taşındı. Rum Yönetimi, gerekli kararın en kısa sürede çıkması için diplomatik ve siyasi temasları yoğunlaştırmayı hedefliyor.",
-    "Rum Yönetimi Başkanı Basın Bürosu Müdürü Viktoras Papadopulos, konuya dair açıklamalarda bulundu. Papadopulos, nihai kararın ne zaman çıkacağına ilişkin değerlendirmesinde, sürecin artık siyasi nitelikteki tartışmalara bağlı olduğunu kaydetti. Papadopulos, Güney Kıbrıs'ın Schengen bölgesine dahil olmak için zorunlu kılınan bütün kriterleri eksiksiz karşılamış olmasının hayati bir önem taşıdığını vurguladı.",
-    "Papadopulos, Schengen katılımının, Avrupa Birliği ve Euro bölgesi üyeliklerinin ardından Güney Kıbrıs'ın kurumsal kimliğini tamamlayıcı nitelikte olacağını ifade etti. Schengen alanına tam entegrasyonun, Avrupa bilgi sistemlerinin eksiksiz kullanımı yoluyla ülke ve yurttaş güvenliğini artıracağını belirten Papadopulos; göç yönetimi ile geri gönderme süreçlerinin etkinliğinin güçleneceğini ve devlet hizmetlerinin modernleşeceğini dile getirdi.",
-    "Schengen üyeliğinin serbest dolaşımı kolaylaştıracağını belirten yetkililer; hava yolu bağlantıları, turizm, ticaret, yabancı yatırımlar ve genel ekonomik kalkınma alanlarında yeni imkanlar sunacağını aktardı. Papadopulos, elde edilecek tüm bu kazanımların Kıbrıs sorununun kapsamlı çözümüne dek Yeşil Hat'ın sahip olduğu özel hukuki statü ile adadaki mevcut geçiş düzenlemeleri titizlikle korunarak sağlanacağını dile getirdi.",
-    "Faydaların somut olduğunu belirten Papadopulos, Avrupa Komisyonu'nun Güney Kıbrıs'ın teknik olarak hazır olduğunu ve gerekli şartları taşıdığını teyit etmesini memnuniyetle karşıladıklarını aktardı. Papadopulos, Rum Yönetimi'nin temel hedefinin Schengen bölgesine katılım kararının gecikmeden alınabilmesi adına siyasi müzakerelerin bir an önce başlaması olduğunu sözlerine ekledi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın teknik onay almasıyla birlikte Schengen üyeliği doğrudan Avrupa Birliği liderlerinin siyasi kararına kaldı.",
-    "Üyeliğin hayata geçmesi halinde Yeşil Hat statüsü korunarak serbest dolaşım, hava yolu ulaşımı ve turizm sektöründe kolaylıklar sağlanacak.",
-    "Schengen bilgi sistemlerine tam erişim sağlanmasıyla güvenlik iş birliği ve göç yönetimi mekanizmaları doğrudan güçlendirilecek."
-   ],
-   "t": "2026-12-05T11:20:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/570757/senghken_kipros.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-l7trvk"
    ]
   }
  ]
