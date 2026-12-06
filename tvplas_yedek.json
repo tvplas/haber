@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-06T18:54:27.255Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-06T19:09:03.362Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-5in2a7",
+   "kat": "Güney",
+   "b": "Kiralık katil soruşturmasında yeni bulgular: Ukraynalı ve Rum şüphelilerin bağlantısı",
+   "s": "Güney Kıbrıs'ta beş kişiye yönelik planlanan suikast girişimiyle ilgili soruşturma derinleşiyor; gözaltına alınan yeni şüphelilerin İsveçli çiftle bağlantısı araştırılıyor.",
+   "p": [
+    "Güney Kıbrıs'ta gerçekleştirilmesi planlanan kiralık katil cinayetleri ile ilgili soruşturma kapsamında yeni detaylar gün yüzüne çıkmaya devam ediyor. Son iki gün içerisinde, biri Güney Kıbrıs'ta yerleşik 35 yaşındaki bir Ukrayna vatandaşı, diğeri ise 23 yaşındaki bir Rum olmak üzere iki kişi daha polis tarafından gözaltına alındı.",
+    "Ukraynalı şüpheli, Baf'ta tehlikeli araç kullandığı gerekçesiyle polis tarafından durduruldu. Baf Polis Müdürlüğü'ne götürülen şahsın cep telefonunda yapılan incelemelerde, daha önce tutuklanan ve beş kişiye yönelik suikast planladıkları gerekçesiyle sekiz gün tutuklu bulunan 24 yaşındaki İsveçli erkek ile 22 yaşındaki İsveçli kadının fotoğrafları ele geçirildi.",
+    "Polis ekipleri, Ukraynalı şüphelinin cep telefonunu detaylı inceleme için uzmanlara gönderdi. Bu incelemelerin temel amacı, İsveçli çiftin fotoğraflarını gönderen kişiyi tespit etmek ve bu kişinin hem Ukraynalı şüpheliyle hem de İsveçli çiftle olan bağlantısını netleştirmektir.",
+    "35 yaşındaki Ukraynalı şüpheli, sabah saatlerinde Baf Bölge Mahkemesi'ne çıkarıldı. Mahkeme, şüpheli hakkında iki günlük tutukluluk emri verilmesine hükmetti.",
+    "Aynı günün ilerleyen saatlerinde, 23 yaşındaki bir Rum şüpheli daha yakalandı. Bu kişinin, İsveçli çiftin yakalandığı sırada içinde bulundukları ve içerisinde dolu bir tabancanın ele geçirildiği aracın sahibi olduğu iddia ediliyor.",
+    "23 yaşındaki Rum şüphelinin, soruşturmanın selameti açısından yarın mahkemeye çıkarılması bekleniyor. Beş kişiyi hedef alan bu ciddi kiralık katil davası ile ilgili polisin yürüttüğü çalışmalar titizlikle devam ediyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta organize suç örgütlerinin faaliyetlerine dair ciddi bir güvenlik zafiyeti ve tehdit oluşturduğunu göstermektedir.",
+    "Olayın uluslararası bir boyuta sahip olması ve farklı ülke vatandaşlarının karıştığı bir suikast planı olması, bölgedeki suç ağlarının karmaşıklığını gözler önüne sermektedir."
+   ],
+   "t": "2026-12-06T18:57:04.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/images-5.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-5in2a7"
+   ]
+  },
   {
    "id": "gh-l2p9cj",
    "kat": "Kıbrıs",
@@ -411,30 +435,6 @@
    ]
   },
   {
-   "id": "gh-1w66eez",
-   "kat": "Kıbrıs",
-   "b": "Belçika'dan Lübnan uyarısı: Ateşkes sadece kağıt üzerinde",
-   "s": "Belçika Kralı Philippe ile Lübnan'a resmi ziyarette bulunan Prevot, bölgedeki ateşkesin fiilen işlemediğini belirterek uluslararası toplumu harekete geçmeye çağırdı.",
-   "p": [
-    "Belçika Kralı Philippe ile Lübnan'a gerçekleştirilen resmi ziyaretin ardından açıklamalarda bulunan Prevot, Lübnan'daki durumun uluslararası gündemin öncelikli maddeleri arasında kalması gerektiğini vurguladı. Prevot, Lübnan'ın zaman zaman siyasi tartışmaların dışında kaldığına dikkat çekerek, bu durumun kabul edilemez olduğunu ifade etti.",
-    "Lübnan'ın kendi iradesi dışında bir çatışma ortamına çekildiğini belirten Prevot, \"Bu ülkenin gündemden düşmesine izin vermemeliyiz. Lübnan, kendi seçmediği bir çatışmanın içine sürüklendi ve halkı bu çatışmanın kurbanı olmamalı.\" şeklinde konuştu. Prevot, bölgedeki insani durumun ciddiyetine işaret ederek, Lübnan'ı gelecekteki Avrupa toplantılarında yeniden gündeme getirmeyi planladığını belirtti.",
-    "İsrail ile Hizbullah arasında sağlanan ateşkesin sahada karşılık bulmadığını savunan Prevot, mevcut durumun fiili bir uygulamadan ziyade sadece \"kağıt üzerinde\" kaldığını kaydetti. Çatışmaların durdurulması yönündeki anlaşmaların sahada somut bir rahatlama yaratmadığına dikkat çekti.",
-    "Birleşmiş Milletler Lübnan Geçici Barış Gücü'nün (UNIFIL) ülkeden ayrılma ihtimaline karşı ciddi bir güvenlik boşluğu uyarısında bulunan Prevot, barış gücünün İsrail ile Lübnan arasında kritik bir tampon görevi üstlendiğini hatırlattı. UNIFIL'in bölgedeki varlığının çatışmaların tırmanmasını engellemek adına hayati önem taşıdığını ifade etti.",
-    "Prevot, iki ülke ordusunun doğrudan karşı karşıya gelmesini önlemek ve bölgedeki gerilimi düşürmek amacıyla UNIFIL'in görevini devralacak yeni bir uluslararası gücün bölgede konuşlandırılması gerektiğini savundu. Bu adımın, çatışmaların tırmanma riskini azaltmak için zorunlu olduğunu vurguladı."
-   ],
-   "n": [
-    "Lübnan'daki ateşkesin sahada uygulanmaması, bölgedeki çatışma riskinin devam ettiğini ve insani krizin derinleşebileceğini gösteriyor.",
-    "UNIFIL'in bölgeden çekilmesi durumunda oluşacak güvenlik boşluğu, İsrail ve Lübnan ordularını doğrudan karşı karşıya getirerek bölgesel bir savaşı tetikleyebilir.",
-    "Avrupa'nın Lübnan'a yönelik diplomatik ilgisinin artması, bölgedeki istikrar arayışları ve uluslararası barış gücü tartışmaları açısından belirleyici bir rol oynayabilir."
-   ],
-   "t": "2026-12-06T17:11:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/1796553855180-belcika.webp",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "1w66eez"
-   ]
-  },
-  {
    "id": "gn-8wdw8w",
    "kat": "Güney",
    "b": "Hellim ihracatında kritik süreç: Süt kotası ve rekabet baskısı",
@@ -756,6 +756,28 @@
    "gk": "Fotoğraf: TRT Haber",
    "u": [
     "162t5k9"
+   ]
+  },
+  {
+   "id": "gh-103799",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de genel ve yerel seçimler için oy kullanma işlemleri tamamlandı",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) gerçekleştirilen genel ve yerel seçimlerde oy verme süreci sona erdi.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti genelinde vatandaşlar, genel ve yerel seçimler için sandık başına gitti ve oy verme işlemleri tamamlandı.",
+    "Seçim süreci boyunca ülke genelindeki sandıklarda hareketlilik yaşanırken, oy kullanma hakkına sahip seçmenler belirlenen merkezlerde oylarını kullandı.",
+    "Yetkililer tarafından açıklanan saat itibarıyla oy verme işleminin sona erdiği bildirildi ve sandıkların kapanmasıyla birlikte oy sayım aşamasına geçilmesi bekleniyor.",
+    "Seçim sonuçlarının kısa süre içinde netleşmesi ve resmi olmayan sonuçların kamuoyu ile paylaşılması öngörülüyor."
+   ],
+   "n": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nin gelecekteki yönetimini ve yerel yönetim hizmetlerini belirleyecek kritik bir süreçtir.",
+    "Seçim sonuçları, ülkenin siyasi dengeleri ve idari yapılanması açısından büyük önem taşımaktadır."
+   ],
+   "t": "2026-12-06T16:08:10.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.QSA3USbxPka7a5ow_4-EYQ&pid=News",
+   "gk": "Fotoğraf: Anadolu Ajansı",
+   "u": [
+    "103799"
    ]
   },
   {
@@ -5148,29 +5170,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-ir3c5f"
-   ]
-  },
-  {
-   "id": "gn-1lm99ga",
-   "kat": "Güney",
-   "b": "Ekran Süresini Azaltmanın Yolu: Kendi Hedefini Belirleyenler Daha Başarılı Oluyor",
-   "s": "Yapılan bilimsel bir araştırma, cep telefonu kullanım süresini azaltmak için kişilerin kendi hedeflerini belirlemesinin dışarıdan koyulan kurallardan çok daha etkili olduğunu ortaya koydu.",
-   "p": [
-    "Akıllı telefon kullanımını kısıtlama kararı alan birçok kişi bu kararını sürdürmekte zorlanırken, başarının sırrının hedeflerin belirlenme yönteminde saklı olabileceği belirlendi. Bilimsel dergi Social Science & Medicine'ın ekim sayısında yayımlanan rastgele kontrollü bir araştırma, ekran süresini ne kadar azaltacağını kendisi seçen bireylerin, kendilerine doğrudan hedef dayatılan kişilere kıyasla çok daha başarılı olduğunu gösterdi.",
-    "Hindistan'daki bir akademik kurum bünyesinde 149 öğrenci ve çalışanın katılımıyla yürütülen çalışmada, katılımcılar rastgele üç gruba ayrıldı. Birinci gruptakilere günlük telefon kullanımlarını yüzde 10, yüzde 20 veya yüzde 30 oranında azaltma seçenekleri sunularak kendi hedeflerini belirleme şansı tanındı. İkinci gruba ise kullanım süresini yüzde 14 oranında azaltmaları yönünde kesin bir hedef verildi; üçüncü grup olan kontrol grubuna ise hiçbir sınırlama getirilmedi. İlk iki gruptaki tüm katılımcılara hedeflerine ulaşmaları durumunda eşit mali teşvikler sunuldu.",
-    "Araştırma verileri, hedefini kendisi belirleyen katılımcıların, kendilerine hazır hedef verilen gruba göre telefon kullanımını günde ortalama 26 dakika daha fazla azalttığını ortaya koydu. Kendi hedefini seçme imkânı, ekran süresinde yüzde 73 oranında daha yüksek bir düşüş sağlarken, günlük hedefe ulaşma başarısını da 11 yüzde puanı artırdı. Uzmanlar, elde edilen bu sonuçların günlük alışkanlıkları dönüştürme sürecinde bireyin bizzat karar verici olmasının önemini gösterdiğini vurguladı.",
-    "Çalışmada ayrıca telefon kullanımını sınırlandırmanın katılımcıların ruh sağlığı ve psikolojik durumu üzerindeki etkileri de incelendi. Ekran süresinin azalmasıyla birlikte telefon bağımlılığı hissiyatında, kaygı ve depresyon belirtilerinde olumlu gerilemeler kaydedilmesine rağmen, bu verilerin gruplar arasındaki farkı istatistiksel açıdan anlamlı bir düzeye ulaşmadı.",
-    "Araştırmacılar, bu yöntemi günlük yaşama aktarmak için cihazların sunduğu kullanım verilerinden yararlanılabileceğini belirtti. Örneğin günde dört saat telefon kullanan bir birey için yüzde 10'luk bir hedef günlük 24 dakikalık tasarruf anlamına gelirken, iki saat kullanan birinde bu süre 12 dakikaya karşılık geliyor. Araştırmanın temel sonucuna göre, herkese tek tip bir sınır dayatmak yerine kişilerin kendi alışkanlıklarına uygun, uygulanabilir hedefler koyması çok daha kalıcı sonuçlar veriyor."
-   ],
-   "n": [
-    "Kendi ekran süresi sınırını belirleyen bireyler, dışarıdan kural koyulanlara kıyasla günde ortalama 26 dakika daha az telefon kullanıyor.",
-    "Yüzde 10 gibi küçük ve kişiselleştirilmiş hedeflerle başlamak, dijital alışkanlıkları kalıcı biçimde değiştirmeyi kolaylaştırıyor."
-   ],
-   "t": "2026-12-05T14:05:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mobile.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1lm99ga"
    ]
   }
  ]
