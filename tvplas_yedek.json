@@ -1,7 +1,76 @@
 {
- "guncel": "2026-12-06T16:50:48.144Z",
+ "guncel": "2026-12-06T17:06:08.825Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-ttmeni",
+   "kat": "Güney",
+   "b": "Yapay zeka ve gazetecilik: Medyanın geleceğini belirleyecek hukuk mücadelesi",
+   "s": "Yapay zeka modellerinin eğitilmesinde haber içeriklerinin kullanımı, dünya genelinde yayıncılar, teknoloji şirketleri ve hükümetler arasında hukuki ve ekonomik bir krize yol açıyor.",
+   "p": [
+    "Bir yapay zeka sohbet robotu güncel bir soruya yanıt verdiğinde, bu yanıt doğrudan veya dolaylı olarak gazetecilerin hazırladığı haberlere, araştırmalara, fotoğraflara ve analizlere dayanıyor. Yapay zeka şirketlerinin bu içerikler için ödeme yapıp yapmaması gerektiği sorusu henüz yanıtlanmış değil. Dünyanın üç kıtasında mahkemeler, yayıncılar ve hükümetler, sonucu belirsiz olan paralel mücadeleler yürütüyor.",
+    "Haziran 2025'te federal yargıç William Alsup, yazarların Anthropic şirketine karşı açtığı davada, yapay zeka modellerinin telif hakkıyla korunan kitaplarla eğitilmesinin Amerikan hukukuna göre 'adil kullanım' (fair use) teşkil ettiğine karar verdi. Ancak mahkeme, şirketin korsan sitelerden elde ettiği milyonlarca kitabı depolamasını yasa dışı buldu. Anthropic, yaklaşık yarım milyon eser için kitap başına 3.000 dolar olmak üzere toplam 1,5 milyar dolarlık bir uzlaşmaya vardı.",
+    "Mahkemeler, kullanım yöntemi ile elde etme yöntemi arasında ayrım yapsa da, haber makalelerinin kullanımı için izin gerekip gerekmediği sorusu henüz çözülmedi. Bloomberg Law analizine göre, yayıncılar ve yazarlar tarafından açılmış iki düzineden fazla dava bekliyor. New York Times, davalar için yaklaşık 20 milyon dolar harcadığını belirtirken, aynı zamanda Amazon ile bir anlaşma imzaladı. Associated Press, Axel Springer, News Corp, Financial Times ve TIME gibi devler OpenAI ile anlaşmalar yaparken, CNN ise Perplexity'ye dava açtı.",
+    "Anlaşmalar, izinsiz kullanımın otomatik olarak yasa dışı olduğu anlamına gelmese de, yayıncıların 'adil kullanım' savunmasına karşı konumunu güçlendiriyor. Ancak Tow Center'ın belirttiğine göre, çoğu yayıncı ne anlaşmalara ne de davalara dahil olabiliyor. Küçük ve bağımsız kuruluşlar, müzakere gücüne veya uzun süreli bir dava için gerekli kaynaklara sahip değil. Bu sorunu aşmak için Guardian, BBC, Sky News, Financial Times, Telegraph ve Mediahuis gibi kurumlar ortak lisanslama standartları geliştirmeye çalışıyor.",
+    "Hükümetler de farklı araçlarla müdahale etmeye çalışıyor. Avustralya, 2021 tarihli Haber Müzakere Yasası ile Google ve Meta'yı yayıncılarla masaya oturmaya zorladı. Kanada Kültür Bakanı Mark Miller, korunan içerikler için adil tazminat ilkesinin yapay zeka şirketleri için de geçerli olduğunu vurguladı. Hindistan ise kurumsallaşmış bir lisanslama rejimi önerirken, Avrupa ve Kanada'daki yayıncılar şeffaflık ve adil tazminat talebinde bulunuyor.",
+    "Teknoloji şirketlerini temsil eden CCIA ise zorunlu ödemelerin fikri mülkiyet hakları ve ifade özgürlüğü ile çeliştiğini savunuyor. Brookings ve Electronic Frontier Foundation gibi kuruluşlar, erken dönemde yapılacak düzenlemelerin küçük yapay zeka şirketlerine zarar verebileceği uyarısında bulunuyor. Kanada'nın benzer bir yasayı kabul etmesinin ardından Meta'nın haberleri platformlarından engellemesi, düzenlemelerin risklerini de gözler önüne seriyor."
+   ],
+   "n": [
+    "Yapay zeka modellerinin haber içeriklerini kullanması, geleneksel gazeteciliğin finansal sürdürülebilirliğini doğrudan tehdit ediyor.",
+    "Hukuki belirsizlik, hem yayıncılar hem de teknoloji şirketleri için uzun vadeli bir istikrarsızlık yaratıyor.",
+    "Küçük ve bağımsız medya kuruluşlarının, dev teknoloji şirketleri karşısında haklarını koruyabilmesi için yeni yasal düzenlemelere ihtiyaç duyuluyor."
+   ],
+   "t": "2026-12-06T17:01:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/571123/media_and_ai.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-ttmeni"
+   ]
+  },
+  {
+   "id": "gn-1umula0",
+   "kat": "Güney",
+   "b": "Baf'ta balıkçıların sorunları Aziz Nikolaos günü etkinliğinde konuşuldu",
+   "s": "Baf Balıkçılar Birliği tarafından düzenlenen Aziz Nikolaos günü ayininde, bölgedeki profesyonel balıkçıların yaşadığı sıkıntılar ve sektörün geleceği masaya yatırıldı.",
+   "p": [
+    "Denizcilerin ve balıkçıların koruyucusu kabul edilen Aziz Nikolaos'un yortusu vesilesiyle, Baf Balıkçılar Birliği tarafından geleneksel bir ayin düzenlendi. Baf'taki Kale Meydanı'nda gerçekleştirilen etkinlik, hem dini bir anma hem de sektör temsilcilerinin yetkililerle bir araya geldiği bir platforma dönüştü.",
+    "Etkinlik sırasında Baf'taki profesyonel balıkçıların karşılaştığı temel sorunlar ve endişeler detaylı bir şekilde ele alındı. Balıkçılar, sektörün yaşadığı zorlukları doğrudan yerel yönetim ve devlet temsilcilerine aktarma fırsatı buldu.",
+    "Toplantıya Baf Belediye Başkan Vekili Angelos Onisiforu, AKEL Baf Milletvekili Valentinos Fakontis, Baf Bölgesel Yönetim Örgütü Başkanı Haralambos Pittokopitis, Çevre Komiseri İlias Miriantus ve Belediye Meclis Üyesi Anthi Leonidu Stroppu katıldı. Yetkililer, dile getirilen sorunların en kısa sürede inceleneceğini ve profesyonel balıkçıları desteklemek adına somut çözümler üretileceğini taahhüt etti.",
+    "Aziz Nikolaos'un onuruna düzenlenen bu geleneksel ayin, Baf'ın balıkçılıkla olan tarihsel ve kültürel bağını bir kez daha gözler önüne serdi. Etkinlik, bölgedeki denizcilik geleneğinin yaşatılması ve sektör çalışanlarının bir araya getirilmesi açısından önem taşıdı."
+   ],
+   "n": [
+    "Baf bölgesindeki profesyonel balıkçılık sektörünün güncel sorunlarına dair resmi makamların çözüm taahhüdünü içerir.",
+    "Yerel yönetim ve devlet temsilcilerinin balıkçılık sektörüyle doğrudan iletişim kurduğu bir diyalog ortamını yansıtır."
+   ],
+   "t": "2026-12-06T16:59:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/571239/933423127_1488911499842618_1156661402536086956_n.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1umula0"
+   ]
+  },
+  {
+   "id": "gn-cagk1t",
+   "kat": "Güney",
+   "b": "RIK Başkanı Pavlos Pavlu'dan Andreas Kannauros için taziye mesajı",
+   "s": "RIK Yönetim Kurulu Başkanı Pavlos Pavlu, gazetecilik mesleğine önemli katkılarda bulunan Andreas Kannauros'un vefatı üzerine bir taziye mesajı yayımladı.",
+   "p": [
+    "Güney Kıbrıs Radyo Yayın Kurumu (RIK) Yönetim Kurulu Başkanı Pavlos Pavlu, Andreas Kannauros'un hayatını kaybetmesi nedeniyle yazılı bir açıklama yaparak taziyelerini iletti. Pavlu, yayımladığı mesajda Kannauros'un gazetecilik mesleğine sunduğu katkıları ve meslektaşlarının haklarını savunma konusundaki kararlılığını vurguladı.",
+    "RIK tarafından yapılan açıklamada, kurumun merhumu onur ve minnetle uğurladığı ifade edildi. Açıklamada, \"Andreas Kannauros, gazetecilik mesleğine yüksek bir profesyonellik anlayışıyla hizmet etti, gazetecilerin haklarını tutkuyla savundu ve Güney Kıbrıs'ta basın özgürlüğünün korunmasına kararlı bir şekilde katkıda bulundu\" ifadelerine yer verildi.",
+    "Pavlos Pavlu, Kannauros'un özellikle etik değerleri ve taviz vermeyen görüşleriyle öne çıktığını belirtti. Bu duruşu sayesinde meslektaşları arasında evrensel bir saygı kazandığını ifade eden Pavlu, Kannauros'un bir dönem RIK bünyesinde de iş birliği yaparak hizmet verdiğini hatırlattı.",
+    "RIK yönetimi, Andreas Kannauros'un ailesine ve tüm yakınlarına en içten taziyelerini sundu. Kurum, mesajını \"hatırası sonsuza dek yaşasın\" dileğiyle sonlandırdı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta basın özgürlüğü ve gazetecilik hakları konusunda önemli bir figürün kaybını temsil etmektedir.",
+    "Kamu yayıncısı RIK'in, kurumla geçmişte çalışmış bir gazeteciye gösterdiği kurumsal vefa örneğini yansıtmaktadır."
+   ],
+   "t": "2026-12-06T16:52:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/571234/andreas_kannauros.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-cagk1t"
+   ]
+  },
   {
    "id": "gn-106rz4h",
    "kat": "Güney",
@@ -5147,76 +5216,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1p3ahhz"
-   ]
-  },
-  {
-   "id": "gn-150yn1v",
-   "kat": "Güney",
-   "b": "AKEL'den Vasiliko tepkisi: Hristodulidis ve Anastasiadis'e yolsuzluk suçlaması",
-   "s": "Güney Kıbrıs'ta Vasiliko projesi tartışmaları sürerken AKEL, eski ve mevcut hükümeti hedef alarak kurulan yolsuzluk çarkının dağıtılmasını istedi.",
-   "p": [
-    "Güney Kıbrıs'ta muhalefetteki AKEL ile DİSİ arasında Vasiliko enerji projesine ilişkin skandalla ilgili karşılıklı suçlamalar devam ediyor. AKEL Basın Sözcüsü Haris Polikarpu yaptığı yazılı açıklamada, eski Rum Yönetimi Başkanı Nikos Anastasiadis ve mevcut Rum Yönetimi Başkanı Nikos Hristodulidis'i hedef alarak, söz konusu dönemde kurulan \"yolsuzluk ve çıkar ilişkileri sisteminin\" dağıtılması gerektiğini belirtti.",
-    "Polikarpu açıklamasında, DİSİ'nin Vasiliko skandalındaki büyük sorumluluklarını örtbas etmeye çalıştığını öne sürdü. Anastasiadis-DİSİ hükümetinin Sayıştay, Genel Muhasebe Dairesi ve diğer uzmanların uyarılarını görmezden gelerek skandal niteliğinde bir sözleşmeye imza attığını belirten Polikarpu, Anastasiadis'in geçmişte bu konuda sorumluluğu üstlendiğini açıkladığını anımsattı.",
-    "Projenin bir fiyaskoya dönüştüğünü ve skandalla anıldığını kaydeden Polikarpu, ne Anastasiadis'in ne Hristodulidis'in ne de sözleşmede imzası bulunan bakanların sorumluluk aldığını ya da halktan özür dilediğini ifade etti. Polikarpu ayrıca, DİSİ'nin Rum Temsilciler Meclisi'ndeki tüm oturumlarda hükümetin adımlarını savunduğunu ve adaletin bu büyük skandala da göz yummasının beklendiğini savundu.",
-    "Mevcut Rum Yönetimi Başkanı Nikos Hristodulidis'in halkı yanıltmayı sürdürdüğünü ileri süren Polikarpu, Hristodulidis'in kararların alındığı kabinede yer almasına rağmen skandalın üzerine gitmediğini iddia etti. Açıklamada, yönetimin yetersizliği nedeniyle Güney Kıbrıs'ın ucuz elektrikten mahrum kaldığı ve 2030 yılına gelindiğinde elektriksiz kalma riskiyle karşı karşıya olduğu savunuldu.",
-    "Açılan cezai soruşturmanın sonuna kadar götürülmesi gerektiğinin altını çizen AKEL Sözcüsü, en kritik meselenin Anastasiadis ve DİSİ idaresinde kurulan ve Hristodulidis'in sürdürdüğü iddia edilen yolsuzluk düzeninin ortadan kaldırılması olduğunu vurguladı."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki kritik enerji altyapı projelerinden Vasiliko'daki aksaklıklar ve iddialar iç siyasette ana muhalefet ile iktidar çevreleri arasında gerginliği tırmandırıyor.",
-    "AKEL, projedeki başarısızlıkların halka ucuz elektrik ulaştırılmasını engellediğini ve adada enerji krizine yol açabileceğini öne sürüyor."
-   ],
-   "t": "2026-12-05T09:06:13.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/08/presidential-palace-disy-akel-ai-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-150yn1v"
-   ]
-  },
-  {
-   "id": "gn-1krr4tw",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kiralık katil operasyonu: İki İsveçlinin ardından üçüncü şüpheli aranıyor",
-   "s": "Güney Kıbrıs'ta cinayet ve adam kaçırma planı yaptıkları gerekçesiyle tutuklanan iki İsveçlinin ifadeleri doğrultusunda, zanlıları adaya getirdiği belirlenen üçüncü bir kişi için arama başlatıldı.",
-   "p": [
-    "Güney Kıbrıs'ta kiralık katil ve suikast planlarıyla bağlantılı olarak tutuklanan iki genç İsveçlinin sorgusu sürerken, polis soruşturmayı derinleştiriyor. Polis Genel Müdürlüğü Basın Sözcüsü Vironas Vironos, soruşturmanın aydınlatılması konusunda çok iyi bir aşamada olduklarını duyurdu. Vironos, gözaltında bulunan iki İsveçlinin verdiği ifadelerin ardından üçüncü bir şüphelinin aranmaya başlandığını açıkladı.",
-    "Sözcü Vironos, aranan şahsın kiralık katil oldukları iddia edilen iki İsveçlinin Güney Kıbrıs'a girişini organize eden kişi olduğunu belirtti. Yurt dışında yaşadığı tespit edilen bu şüpheli hakkında geçmişteki başka suç dosyaları nedeniyle hâlihazırda bir Avrupa tutuklama emri bulunduğu ifade edildi. Zanlılar olan 24 yaşındaki bir erkek ile 22 yaşındaki bir kadının ise adaya kasım ayı sonlarında, tam olarak 20 Kasım tarihinde ulaştıkları kaydedildi.",
-    "Olay, bir kişinin kiralık bir araç tarafından takip edildiğini fark ederek polise şikâyette bulunmasıyla ortaya çıktı. Polis ekipleri söz konusu aracı durdurarak içindeki iki şüpheliyi gözaltına aldı; yapılan aramalarda 24 yaşındaki erkeğin üzerinde dolu bir tabanca ele geçirildi. İncelemelerde takipte kullanılan aracın 22 yaşındaki kadın tarafından kiralandığı, ayrıca şüphelilerin ikinci bir kiralık araç daha temin ettikleri anlaşıldı. Suikast planının yanı sıra milyonlarca avro fidye koparmak amacıyla planlanan bir adam kaçırma ihtimali de inceleniyor.",
-    "Mahkemede aktarılan bilgilere göre, 24 yaşındaki zanlı 'Sinju' adlı bir şahıstan talimat aldığını, bu yönlendirmelerle 'Nikos' isimli şahsı, akrabalarını ve sıklıkla uğradıkları yerleri takip ettiğini anlattı. Zanlının cep telefonunda söz konusu kişiden gelen talimatların yanı sıra izlenen şahısların ve konumların fotoğraflarının bulunduğu tespit edildi. Zanlı sorgusunda, hedefin bazı kişileri korkutmak olduğunu sandığını ve bunun karşılığında kendisine bir milyon avro teklif edildiğini öne sürdü. Bu teklifi kabul ettiğini belirten zanlı, 3 Aralık tarihine kadar farklı hesaplardan parça parça olmak üzere toplam 4 bin avro aldığını bildirdi.",
-    "Her iki zanlı da cinayet planlamak, ağır suç işlemek için komplo kurmak, yasa dışı ateşli silah ve patlayıcı madde bulundurmak ve taşımak, suç örgütüne üye olmak, suç işlemeyi kabul etmek ve kara para aklamak suçlamalarıyla karşı karşıya bulunuyor. Tahkikat memuru mahkemede şu ana kadar dört ifade alındığını, zanlıların aile ve iş çevrelerinden 41 ifadenin daha toplanacağını, zanlıların kaldığı evde arama yapılacağını ve güvenlik kamerası ile araç kiralama şirketlerinin kayıtlarının inceleneceğini belirtti. Yargıç Loria Hacixenofondos, şüphelilerin aleyhinde sekiz gün tutukluluk emri verdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta uluslararası bağlantılı organize suç ağlarının kiralık katil girişimleri gün yüzüne çıkarıldı.",
-    "Şüphelilerin sadece cinayet değil, milyonlarca avroluk bir fidye ve adam kaçırma planının da parçası olduğu araştırılıyor.",
-    "Adaya suikast timi gönderen ve hakkında Avrupa genelinde arama kararı bulunan yurt dışındaki organize şebeke liderlerine yönelik operasyonlar genişletiliyor."
-   ],
-   "t": "2026-12-05T08:54:00.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/06/astinomia.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1krr4tw"
-   ]
-  },
-  {
-   "id": "gn-7klvm2",
-   "kat": "Güney",
-   "b": "Limasol'da polise telefon teslim eden 20 yaşındaki şüpheli hakkında 6 gün tutukluluk",
-   "s": "Limasol Polis Müdürlüğü hücrelerindeki bir tutukluya cep telefonu sokulması soruşturmasında, cihazı polise teslim ettiği belirlenen 20 yaşındaki dördüncü zanlı hakkında mahkeme 6 günlük tutukluluk kararı verdi.",
-   "p": [
-    "Limasol Kaza Mahkemesi, Limasol Polis Müdürlüğü hücrelerinde tutuklu bulunan 36 yaşındaki bir kişinin üzerinde cep telefonu ele geçirilmesiyle ilgili yürütülen soruşturmada dördüncü şüpheli olarak yakalanan 20 yaşındaki genci hâkim karşısına çıkardı. Mahkeme heyeti, tahkikatın salimen yürütülebilmesi amacıyla polisin talebini uygun bularak zanlı aleyhinde 6 gün tutukluluk emri verdi. Polis Genel Müdürlüğü Adli Soruşturma Şubesi tarafından aranan zanlının, söz konusu cihazı hücredeki mahkûma ulaştırması için özel polis memuruna teslim eden kişi olduğu belirtiliyor.",
-    "Zanlı, dün öğleden sonra Baf Polis Müdürlüğü hücrelerinde tutuklu bulunan ve Ksiuruppas lakabıyla bilinen Yorgos Yeorgiyu'yu ziyaret ettiği sırada polis ekiplerince yakalanarak gözaltına alındı. Soruşturmayı yürüten tahkikat memurları, telefonun izlediği güzergâha, teslimat öncesinde yapılan görüşmelere ve özel polis memurunun numarasının gizli numaralardan aranabilmesi için kim tarafından dışarıya sızdırıldığına odaklanıyor. Olayla bağlantılı olduğu tespit edilen ilk üç şüpheli hakkında daha önce verilmiş yedişer günlük tutukluluk kararı ise uygulanmaya devam ediyor.",
-    "Mahkemede dün aktarılan bilgilere göre, görevli özel polis memuru 30 Kasım tarihinde hücrelerde bulunan Yorgos Yeorgiyu'nun ziyareti sırasında kendisine bir telefon geleceğinin ve 'Sana ne derlerse itaat etmelisin' denilerek uyarıldığını öne sürdü. Bu konuşmadan yaklaşık yarım saat sonra şahsi cep telefonundan gizli numara ile aranan polis memuruna, hattın diğer ucundaki kişinin 'Çabuk gel şimdi, 36 yaşındakine götür, yoksa başın büyük belaya girecek' şeklinde tehditler savurduğu ifade edildi. Bu sözler üzerine korkuya kapıldığını anlatan memur, Limasol Polis Müdürlüğü yakınındaki postaneye giderek siyah renkli bir cep telefonunu teslim aldığını aktardı.",
-    "Cihazı ilk etapta tutukluya teslim etmediğini belirten özel polis memuru, kısa bir süre sonra aynı kişiden ikinci bir çağrı aldığını beyan etti. Telefondaki şahsın 'Git şimdi telefonu 36 yaşındakine ver ve ona beni FaceTime'dan aramasını söyle, ama hemen şimdi götür' talimatı üzerine korktuğu için karşı koyamadığını savunan polis memuru, daha sonraki ifadesinde 'Hata yaptım, özür dilerim' dedi. Tahkikat kapsamında şüphelilerden, olayla bağlantısı olabilecek şahıslardan ve cep telefonu servis sağlayıcılarından toplam 27 ifadenin daha alınacağı kaydedildi. Müfettişlerin bölgedeki güvenlik kamerası görüntülerini mercek altına aldığı ve soruşturma dahilinde yeni bir arama daha planlandığı bildirildi."
-   ],
-   "n": [
-    "Polis hücrelerine yasaklı eşya ve telefon sokulmasına yönelik şebeke ve polis içindeki iş birlikleri ortaya çıkarılıyor.",
-    "Organize suç çevrelerinin polis memurlarını tehdit ve baskı yoluyla yasa dışı sevkiyatlarda kurye olarak kullanma yöntemleri gözler önüne seriliyor.",
-    "Soruşturmanın Baf ve Limasol polis merkezleri arasındaki bağlantılarla genişlemesi, emniyet teşkilatındaki güvenlik açıklarını gündeme getiriyor."
-   ],
-   "t": "2026-12-05T08:53:08.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astynomia-ksiourouppas.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-7klvm2"
    ]
   }
  ]
