@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-06T15:06:20.715Z",
+ "guncel": "2026-12-06T15:21:09.311Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-5gdpq7",
+   "kat": "Güney",
+   "b": "Kuzey Kıbrıs'ta seçim süreci: Mehmet Harmancı hakkında Facebook paylaşımı nedeniyle soruşturma",
+   "s": "Kuzey Kıbrıs'taki yerel seçimler öncesinde, Lefkoşa Türk Belediyesi Başkan adayı Mehmet Harmancı'nın bir sosyal medya paylaşımı tartışma yarattı.",
+   "p": [
+    "Kuzey Kıbrıs'ta 6 Aralık 2026 Pazar günü yaşanan gelişmeler kapsamında, Lefkoşa Türk Belediyesi Başkan adayı Mehmet Harmancı'nın bir Facebook paylaşımı gündeme geldi. Toplumcu Demokrasi Partisi (TDP) adayı olan Harmancı'nın söz konusu paylaşımının kaldırılmasına, Yüksek Seçim Kurulu tarafından karar verildi.",
+    "Bu kararın alınmasında, Ulusal Birlik Partisi (UBP) tarafından yapılan şikayet etkili oldu. UBP, Harmancı'nın Facebook üzerinden yaptığı paylaşımlarla seçim yasaklarını ve propaganda kurallarını ihlal ettiğini öne sürerek resmi bir başvuruda bulundu.",
+    "Yüksek Seçim Kurulu, yapılan incelemeler sonucunda ilgili paylaşımın seçim ve halk oylaması yasasının 65. maddesinin 2. fıkrasını ihlal ettiğine hükmetti. Kurul, bu gerekçeyle paylaşımın sosyal medya platformundan kaldırılmasına karar verdi.",
+    "Kurul ayrıca, konuya ilişkin oy birliğiyle alınan kararın Bilgi Teknolojileri ve Haberleşme Kurumu'na, Mehmet Harmancı'ya ve Polis Genel Müdürlüğü'ne bildirilmesini kararlaştırdı. Bu bildirimle birlikte Harmancı hakkında gerekli soruşturmanın başlatılması süreci de tetiklenmiş oldu."
+   ],
+   "n": [
+    "Seçim yasaklarının sosyal medya kullanımı üzerindeki yasal sınırlarını göstermesi açısından önem taşıyor.",
+    "Siyasi partiler arasındaki rekabetin dijital mecralardaki hukuki yansımalarını gözler önüne seriyor."
+   ],
+   "t": "2026-12-06T15:16:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/571179/maxmet_xarmantzi_mehmet_harmanci.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-5gdpq7"
+   ]
+  },
   {
    "id": "gn-1tw0k5y",
    "kat": "Güney",
@@ -5193,29 +5215,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-3c8j8i"
-   ]
-  },
-  {
-   "id": "gn-1kxgjtm",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta dermatoloji hastaları 10 yıllık eski protokollerle tedavi ediliyor",
-   "s": "Kıbrıs Dermatoloji ve Zührevi Hastalıklar Derneği, Genel Sağlık Sistemi çerçevesinde uygulanan tedavi protokollerinin güncelliğini yitirdiğini belirterek hastaların yeni nesil tedavilere erişemediğini duyurdu.",
-   "p": [
-    "Kıbrıs Dermatoloji ve Zührevi Hastalıklar Derneği, Güney Kıbrıs'taki Genel Sağlık Sistemi (GeSY) kapsamında uygulanan tedavi protokollerinin çağın gerisinde kaldığını açıkladı. Dernek, orta ve ileri derecede sedef hastalarının, birinci basamak biyolojik tedavilere izin veren güncel Avrupa yönergelerine rağmen halen on yıllık eski bir protokole tabi tutulduğunu kaydetti.",
-    "Yenilikçi bir ilacın Avrupa genelinde onay almasının, söz konusu ilacın Rum Genel Sağlık Sistemi bünyesinde hastalara doğrudan ve otomatik biçimde sunulması anlamına gelmediği ifade edildi. Segmental olmayan vitiligo ve ağır alopesi areata (saçkıran) hastalarının, yeni nesil ilaçlara erişim sürecinde isme özel talep incelemelerinin bürokratik ve zaman alıcı olması nedeniyle ciddi gecikmeler yaşadığı vurgulandı.",
-    "Tıp biliminde on yıllık bir sürenin kronik hastalıkların tedavisinde köklü değişimler yaratmasına karşın, GeSY kapsamındaki protokollerin bu bilimsel ilerlemeyle aynı hızda güncellenmediği belirtildi. Dernek, hastaların modern tedavilere ulaşmasının önündeki bu engellerin kaldırılması ve protokollerin çağdaş Avrupa standartlarına uyumlu hale getirilmesi çağrısında bulundu.",
-    "Dernek ayrıca hasta güvenliğini tehdit eden estetik uygulamalar konusuna da dikkat çekti. Lazer uygulamaları, hekim olmayan kişilerce yapılan enjekte edilebilir estetik müdahaleler ve tıbbi terminolojinin yanıltıcı biçimde kullanılması konusunda daha sıkı denetimler yapılması ve caydırıcı cezalar uygulanması talep edildi."
-   ],
-   "n": [
-    "Genel Sağlık Sistemi (GeSY) kapsamındaki eski protokoller nedeniyle sedef, vitiligo ve alopesi hastalarının modern Avrupa standartlarındaki biyolojik ilaçlara erişimi gecikmektedir.",
-    "Avrupa onaylı yeni nesil ilaçların yerel sağlık sistemine entegrasyonundaki bürokratik engeller kronik hastaların tedavi sürecini aksatmaktadır.",
-    "Dermatolog olmayan kişilerin denetimsiz biçimde lazer ve enjeksiyonlu estetik işlemler yapması halk sağlığı açısından ciddi riskler barındırmaktadır."
-   ],
-   "t": "2026-12-05T07:53:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/570709/dermatologos.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1kxgjtm"
    ]
   }
  ]
