@@ -1,7 +1,78 @@
 {
- "guncel": "2026-12-06T08:53:58.787Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-06T09:12:35.765Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-16u9slu",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta alkollü sürücülere operasyon: Park halindeki araçlara çarpan kadın tutuklandı",
+   "s": "Güney Kıbrıs'ta yasal sınırın katbekat üzerinde alkollü araç kullanan iki sürücü tutuklanırken, bir kadın sürücü park halindeki araçlara ve bir evin bahçe çitine çarptı.",
+   "p": [
+    "Rum polisi, yasal sınırların oldukça üzerinde alkollü araç kullanan sürücülere yönelik iki ayrı olayda soruşturma başlattı. Olaylardan ilki Lefkoşa bölgesinde meydana gelen bir trafik kazasıyla bağlantılı olarak 47 yaşındaki bir kadının gözaltına alınmasıyla sonuçlanırken, diğer vakada ise kontroller sırasında alkollü olduğu belirlenen 25 yaşındaki bir genç tutuklandı.",
+    "İlk olay, dün akşam saat 19.25 sıralarında Lefkoşa bölgesindeki bir yolda meydana geldi. Kendi aracıyla seyir halinde olan 47 yaşındaki kadın sürücü, henüz belirlenemeyen koşullar altında direksiyon hâkimiyetini kaybetti. Yoldan çıkan araç, park halindeki iki araca ve ardından bir evin çevre çitine çarparak durabildi.",
+    "Çarpışma neticesinde herhangi bir yaralanma meydana gelmedi. Kaza sonrasında 47 yaşındaki sürücüye yapılan nihai alkol testinde, 22 mikrogram olan yasal sınırın çok üzerinde, 84 mikrogram alkol tespit edildi. Bunun üzerine kadın sürücü, alkollü araç kullanma suçüstü suçu kapsamında tutuklandı ve olayla ilgili tahkikatın Pera Horyo Polis Karakolu tarafından sürdürüldüğü bildirildi.",
+    "İkinci olay ise bugün sabaha karşı saat 01.25 sularında Lefkoşa'nın güneyinde yaşandı. Denetim yapan polis ekipleri, 25 yaşındaki bir sürücüyü durdurarak alkol kontrolüne tabi tuttu. Yapılan nihai testte sürücünün nefesinde yasal sınır olan 22 mikrogram yerine 73 mikrogram alkol belirlendi ve genç sürücü suçüstü yakalanarak tutuklandı; soruşturma Lefkoşa Trafik Şubesi tarafından yürütülüyor.",
+    "Rum polisinin alkollü araç kullanımını önlemeye yönelik denetimlerini aralıksız sürdürdüğü kaydedildi. Yalnızca dün gece gerçekleştirilen kontroller kapsamında 330'dan fazla sürücüye alkol testi uygulandığı ve bu denetimlerde 27 sürücü hakkında cezai işlem yapıldığı açıklandı.",
+    "Yetkililer, alkollü araç kullanımının ölümcül ve ciddi trafik kazalarının başlıca nedenleri arasında yer aldığını bir kez daha kamuoyuna hatırlattı."
+   ],
+   "n": [
+    "Alkollü araç kullanımının yollardaki can ve mal güvenliğini doğrudan tehdit ettiği bir kez daha gözler önüne serildi.",
+    "Polisin bir gecede yaptığı 330'u aşkın denetimde 27 ceza kesmesi, alkollü sürüş oranının ciddiyetini ortaya koyuyor.",
+    "Yasal sınır olan 22 mikrogramın 3-4 katına varan alkol oranlarının kazalara ve tutuklamalara yol açtığı hatırlatılıyor."
+   ],
+   "t": "2026-12-06T09:01:16.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/methismenoi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-16u9slu"
+   ]
+  },
+  {
+   "id": "gn-1jqls79",
+   "kat": "Güney",
+   "b": "Lefkoşa'da alkollü sürücülere geçit yok: Yasal sınırın üç katından fazla alkollü yakalandılar",
+   "s": "Lefkoşa'da alkollü araç kullanan 47 ve 25 yaşlarındaki iki sürücü gözaltına alındı; sürücülerden biri kaza yaparak park halindeki araçlara ve bir evin bahçe çitine çarptı.",
+   "p": [
+    "Lefkoşa'da polis ekipleri, yasal sınırın üç katından fazla alkollü araç kullanan iki sürücüyü tespit ederek gözaltına aldı. Yapılan kontrollerde, sürücülerin alkol oranlarının 22 μg% olan yasal sınırın çok üzerinde, sırasıyla 84 μg% ve 73 μg% olduğu belirlendi.",
+    "İlk olay, Cumartesi akşamı saat 19:25 sularında meydana geldi. Lefkoşa bölgesinde seyreden 47 yaşındaki kadın sürücü, direksiyon hakimiyetini kaybederek yol kenarında park halinde bulunan iki araca ve bir evin bahçe çitine çarptı. Kazada herhangi bir yaralanma yaşanmazken, sürücüye yapılan alkol testinde 84 μg% seviyesinde alkol tespit edildi ve şahıs gözaltına alındı. Olayla ilgili soruşturma Pera Horio Polis Karakolu tarafından yürütülüyor.",
+    "İkinci olay ise Pazar günü sabaha karşı saat 01:25 civarında gerçekleşti. Lefkoşa'da rutin kontrollerini sürdüren polis ekipleri, 25 yaşındaki bir sürücüyü durdurdu. Yapılan alkol testinde yasal sınırın çok üzerinde, 73 μg% alkollü olduğu anlaşılan genç sürücü gözaltına alındı. Bu vakayla ilgili soruşturma ise Lefkoşa Trafik Şubesi tarafından sürdürülüyor.",
+    "Polis ekipleri, sadece bir gece içerisinde 330'dan fazla alkol kontrolü gerçekleştirdi. Yapılan bu denetimler sonucunda toplam 27 sürücü hakkında yasal işlem başlatıldı.",
+    "Emniyet yetkilileri, alkollü araç kullanımının ölümlü trafik kazalarının en temel nedenlerinden biri olduğunu hatırlattı. Denetimlerin trafik güvenliğini sağlamak amacıyla her gün kararlılıkla devam edeceği vurgulandı."
+   ],
+   "n": [
+    "Alkollü araç kullanımının trafik güvenliği üzerindeki hayati risklerini gözler önüne seriyor.",
+    "Polisin yürüttüğü sıkı denetimlerin, kazaları önlemedeki caydırıcı rolünü vurguluyor."
+   ],
+   "t": "2026-12-06T08:58:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/571042/alkotest.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1jqls79"
+   ]
+  },
+  {
+   "id": "gn-b79kv3",
+   "kat": "Güney",
+   "b": "Baf yakınlarında seyir halindeki araç alev aldı",
+   "s": "Baf ile Tsada köyü arasında seyreden bir araçta cumartesi gecesi yangın çıktı. İtfaiye ekiplerinin müdahalesiyle söndürülen yangının mekanik ya da elektriksel bir arızadan kaynaklandığı belirlendi.",
+   "p": [
+    "Baf ile civardaki Tsada köyü arasındaki güzergâhta cumartesi gecesi hareket halindeki bir otomobilde henüz bilinmeyen bir nedenle yangın çıktı. Seyir esnasında birdenbire alev alan araca müdahale etmek için bölgeye itfaiye ekipleri sevk edildi.",
+    "İtfaiye Teşkilatı Sözcüsü Andreas Kettis, pazar günü yaptığı açıklamada olayın detaylarını paylaştı. Kettis, yangının cumartesi akşamı saat 21.00 sularında başladığını ve olay yerine hızla intikal eden itfaiye görevlileri tarafından söndürüldüğünü bildirdi.",
+    "Alevlerin kontrol altına alınmasının ardından uzman ekipler araç üzerinde incelemelerde bulundu. Yapılan ilk teknik değerlendirmelerde otomobilin motor bölümünün ciddi şekilde hasar gördüğü tespit edildi.",
+    "Olay yeri incelemeleri sonucunda yangının çıkış sebebine ilişkin bulgular da netleşti. Yetkililer, yangının aracın motor kısmındaki mekanik veya elektriksel bir arıza nedeniyle meydana geldiği ihtimali üzerinde duruyor."
+   ],
+   "n": [
+    "Seyir halindeki araçlarda meydana gelebilecek mekanik ve elektriksel arızaların oluşturduğu tehlikeye dikkat çekiyor.",
+    "İtfaiye ekiplerinin zamanında müdahalesi sayesinde alevlerin kontrol altına alındığını gösteriyor.",
+    "Bölgedeki yol güvenliği ve araç bakımlarının önemini hatırlatıyor."
+   ],
+   "t": "2026-12-06T08:51:50.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/01/fire-engine-03.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-b79kv3"
+   ]
+  },
   {
    "id": "gn-1kvsxig",
    "kat": "Güney",
@@ -5137,53 +5208,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-11am3ki"
-   ]
-  },
-  {
-   "id": "gh-h9egu5",
-   "kat": "Kıbrıs",
-   "b": "Ünal Üstel açıkladı: Türkiye ile KKTC'de beş yıllık mega proje dönemi",
-   "s": "KKTC Başbakanı ve UBP Genel Başkanı Ünal Üstel, sağlık, ulaşım ve enerji başta olmak üzere Türkiye ile iş birliği içinde hayata geçirilecek beş yıllık kapsamlı kalkınma programını duyurdu.",
-   "p": [
-    "KKTC Başbakanı ve Ulusal Birlik Partisi (UBP) Genel Başkanı Ünal Üstel, 6 Aralık Pazar günü yapılacak milletvekilliği erken genel seçimi ve yerel seçimler öncesinde partisinin beş yıllık programını Lefkoşa Atatürk Kapalı Spor Salonu'nda kamuoyuna tanıttı. Üstel, planlanan tüm çalışmaların Türkiye Cumhuriyeti ile güçlü bir iş birliği içerisinde yürütüleceğini vurgulayarak, önümüzdeki beş yıl içinde mega projelerin hayata geçirileceğini belirtti.",
-    "Gençlere yönelik politikalara geniş yer ayıran Üstel, 2027 yılını 'gençlik yılı' ilan ettiklerini duyurdu. Bedelli askerlik düzenlemesinde ön şartların kaldırılacağını ve lise mezunu olan tüm askerlik çağına gelmiş gençlerin bu haktan yararlanabileceğini açıklayan Üstel, üniversite harçlarının devlet tarafından karşılanacağını ve gençlerin ülkede kalmasının teşvik edileceğini ifade etti. Ayrıca evlenecek gençlere 500 bin TL kredi, ilk işine başlayanlara ise maaş ve sosyal güvenlik prim desteği gibi sosyal paketler açıklandı.",
-    "Sağlık ve ulaşım altyapısında büyük yatırımlar hedefleniyor. 2027 yılına kadar Yeni Lefkoşa Devlet Hastanesi ve Karpaz Pamuklu Devlet Hastanesinin hizmete girmesi, İskele'ye yeni bir hastane ve üç ilçeye diş sağlığı hastaneleri yapılması planlanıyor. Ulaşım alanında ise 150 kilometre yeni yol inşası, Ercan-İskele, Haspolat-Atatürk Öğretmen Akademisi ve Girne-Güzelyurt Sahil Yolu projeleri ile 2028 yılında Kıbrıs Türk Hava Yolları'nın yeniden faaliyete geçirilmesi hedefler arasında yer alıyor.",
-    "Enerji ve sanayi projeleri kapsamında Türkiye'den kabloyla elektrik getirilmesi ve doğal gaz boru hattı çalışmaları öne çıkıyor. Teknecik Elektrik Santrali'ne yapılacak yatırımların yanı sıra, üç yeni organize sanayi bölgesi kurulması ve beş yılda 30 bin yeni istihdam sağlanması amaçlanıyor. Dijitalleşme hedefiyle bir yıl içinde 150 bin eve fiber internet ulaştırılması ve tüm kamu kurumlarının e-Devlet çatısı altında birleştirilmesi planlanıyor.",
-    "Konut projeleri kapsamında 15 bin sosyal konut ve 5 bin gencin ev sahibi yapılması hedeflenirken, kırsal kesim arsası dağıtımlarının süreceği belirtildi. Sosyal destekler arasında çalışan annelere kreş desteği, yaşlılara bakım desteği ve engelli vatandaşların kamuda istihdamı gibi maddeler yer aldı. Üstel, konuşmasında ana muhalefet partisi CTP'yi eleştirerek, UBP'nin seçimlerden birinci parti olarak çıkacağına inandığını dile getirdi."
-   ],
-   "n": [
-    "KKTC'nin önümüzdeki beş yıllık süreçte sağlık, enerji ve ulaşım gibi temel altyapı alanlarında Türkiye ile yürüteceği stratejik iş birliğinin yol haritasını ortaya koymaktadır.",
-    "Gençlere yönelik bedelli askerlik, eğitim desteği, konut kredisi ve istihdam teşvikleri gibi kapsamlı sosyal politikaların detaylarını içermektedir.",
-    "Ülkenin ekonomik kalkınması, dijitalleşme hedefleri ve sosyal refah projeleriyle ilgili somut yatırım planlarını kapsamaktadır."
-   ],
-   "t": "2026-12-04T20:34:35.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.ThFzVtjzgEF6QuN3YF3HbA&pid=News",
-   "gk": "Fotoğraf: Aksiyon.com.TR",
-   "u": [
-    "h9egu5"
-   ]
-  },
-  {
-   "id": "gn-6xnjw4",
-   "kat": "Güney",
-   "b": "Lefkoşa'da terk edilmiş restoranda yangın: İçeride mahsur kalanlar aranıyor",
-   "s": "Lefkoşa'da terk edilmiş bir restoranda çıkan yangın itfaiye ekiplerini harekete geçirdi. Ekipler, yangını söndürme çalışmalarının yanı sıra içeride mahsur kalan olup olmadığını tespit etmek için arama yapıyor.",
-   "p": [
-    "Lefkoşa'da terk edilmiş bir restoranda Cuma akşamı çıkan yangın, İtfaiye Teşkilatı'nda alarm durumuna neden oldu. Yangın ihbarının alınmasının ardından bölgeye çok sayıda ekip sevk edildi.",
-    "İtfaiye Teşkilatı Basın Sözcüsü Andreas Kettis tarafından yapılan açıklamaya göre, teşkilata saat 20:59'da çağrı ulaştı. Olay yerine beş adet tam donanımlı itfaiye aracı müdahale etmek üzere gönderildi.",
-    "Yangının, içerisinde bir kişinin kalıyor olabileceği değerlendirilen bir odadan başladığı tahmin ediliyor. Alevlerin kısa sürede ahşap çatıya sıçradığı ve ardından tüm binayı etkisi altına aldığı belirtildi.",
-    "İtfaiye ekipleri, solunum cihazları ve su hortumları kullanarak yangını kontrol altına almaya çalışıyor. Ekipler aynı zamanda, binada mahsur kalmış olabilecek kişilerin bulunup bulunmadığını belirlemek amacıyla önleyici arama faaliyetleri yürütüyor.",
-    "Yangının çıkış nedenlerinin, alevlerin tamamen söndürülmesinin ardından yapılacak incelemelerle netlik kazanacağı ifade edildi."
-   ],
-   "n": [
-    "Terk edilmiş binalarda çıkan yangınların çevre güvenliği ve yerleşim yerleri için oluşturduğu riskleri gözler önüne seriyor.",
-    "İtfaiye ekiplerinin arama-kurtarma çalışmaları, binada yasa dışı konaklama ihtimaline karşı kritik önem taşıyor."
-   ],
-   "t": "2026-12-04T20:19:18.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2024/04/pyrosvestiki-mak.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-6xnjw4"
    ]
   }
  ]
