@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-06T10:23:30.051Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-06T10:39:51.172Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-718wrw",
+   "kat": "Güney",
+   "b": "Alzheimer hastalığının tedavisinde yeni bir ilaç çalışmasından umut verici sonuçlar",
+   "s": "CELIA klinik çalışması kapsamında geliştirilen diranersen adlı ilaç, Alzheimer hastalığının ilerlemesini yavaşlatma potansiyeliyle dikkat çekiyor.",
+   "p": [
+    "Alzheimer hastalığının tedavisine yönelik yürütülen CELIA klinik çalışması, geliştirilme aşamasındaki diranersen adlı ilaçla ilgili umut verici ancak henüz ön aşamada olan veriler ortaya koydu. Geleneksel tedavilerin aksine beta-amiloid proteinine odaklanmak yerine, bu araştırma yaklaşımı nörodejenerasyon ve hastalığın ilerlemesiyle doğrudan bağlantılı olan tau proteinini hedef alıyor.",
+    "Çalışmanın güncel sonuçları, Kasım ayında Boston'da düzenlenen Klinik Alzheimer Hastalığı Denemeleri (CTAD) adlı uluslararası konferansta paylaşıldı. Konuyla ilgili bilgilendirmeler ise hem University College London hem de Avrupa kuruluşu Alzheimer Europe tarafından kamuoyuna duyuruldu.",
+    "İkinci faz klinik çalışmasına, Alzheimer hastalığına bağlı hafif bilişsel bozukluğu veya hafif demansı olan 416 kişi katıldı. Çalışmanın 76 hafta süren ilk döneminde katılımcılara ya araştırma aşamasındaki tedavi ya da plasebo uygulandı, ardından bir genişletme dönemi başlatıldı.",
+    "Paylaşılan verilere göre, 96 haftalık sürenin sonunda, başlangıçtan itibaren en düşük dozda tedavi alan hasta grubunda, plasebo grubuna kıyasla klinik kötüleşmenin yüzde 38 oranında daha az olduğu kaydedildi. Hastaların bilişsel ve fonksiyonel durumlarının değerlendirilmesinde CDR-SB ölçeği kullanıldı ve takip süresince yeni bir güvenlik sorunu tespit edilmedi.",
+    "Umut verici bulgulara rağmen, çalışmanın ilk aşaması doz ile klinik yanıt arasındaki ilişkiyi kanıtlamayı hedefleyen birincil sonlanım noktasına ulaşamadı. Ayrıca, elde edilen yeni sonuçlar çalışmanın genişletme dönemine ait olduğundan, tedavinin etkinliğine dair kesin bir kanıt niteliği taşımıyor.",
+    "Diranersen halen araştırma aşamasında olup, Alzheimer hastalığı için onaylanmış bir tedavi değildir. Araştırmanın temel amacı hastalığı iyileştirmek veya hasarları geri çevirmek değil, hastalığın ilerleyişini yavaşlatmaktır; bu nedenle bulguların daha geniş kapsamlı klinik deneylerle doğrulanması gerekmektedir."
+   ],
+   "n": [
+    "Alzheimer hastalığının tedavisinde beta-amiloid yerine tau proteinini hedef alan alternatif bir yaklaşımın potansiyelini ortaya koymaktadır.",
+    "Klinik çalışmalardan elde edilen verilerin, hastalığın ilerleyişini yavaşlatma konusunda umut verici bir gelişme sunduğunu göstermektedir."
+   ],
+   "t": "2026-12-06T10:30:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Translucent-Brain-.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-718wrw"
+   ]
+  },
   {
    "id": "gn-nbvdbi",
    "kat": "Güney",
@@ -5184,30 +5208,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1v4wzs2"
-   ]
-  },
-  {
-   "id": "gn-1vxwin0",
-   "kat": "Güney",
-   "b": "Vasiliko projesi soruşturmasında 25 milyon euroluk çelik ödemesi mercek altında",
-   "s": "Avrupa Savcılığı tarafından yürütülen Vasiliko sıvılaştırılmış doğalgaz projesi soruşturmasında, 64 yaşındaki iş insanı İoannis Kontonis'in rolü ve projeye aktarılan 25 milyon euroluk ek ödeme inceleniyor.",
-   "p": [
-    "Güney Kıbrıs'taki Vasiliko sıvılaştırılmış doğalgaz projesine yönelik yürütülen soruşturma kapsamında, 64 yaşındaki Yunanistanlı iş insanı İoannis Kontonis'in ifadeleri kritik bir aşamaya geldi. Avrupa Savcılığı'nın rehberliğinde hareket eden kolluk kuvvetleri, projenin yüklenicisi olan CPP–METRON konsorsiyumuna taşeronluk hizmeti veren Kontonis'in yönettiği fonlara odaklanmış durumda.",
-    "Soruşturmanın merkezinde, Doğalgaz Altyapı Şirketi (ETYFA) tarafından konsorsiyuma ödenen 25 milyon euroluk ek tutar yer alıyor. 2022 yılında çelik fiyatlarındaki artış gerekçe gösterilerek talep edilen ve ödenen bu paranın, projenin yürütülmesi amacıyla kullanılıp kullanılmadığı araştırılıyor. Söz konusu ödeme, Temmuz 2024'te başarısızlıkla sonuçlanan projenin sözleşme şartlarıyla ilgili tartışmaları da beraberinde getirmişti.",
-    "Rum Sayıştaylığı, Ocak 2024 tarihli raporunda bu ödemeye ilişkin ciddi eleştirilerde bulunmuş, kötü uygulamalara ve ilgili mevzuatın yanlış yorumlandığına dikkat çekmişti. Kontonis'in, kendi şirketi DYNATRON LIMITED aracılığıyla Çinli China Petroleum Pipeline Engineering Co. Ltd (CPP) firmasından taşeronluk aldığı ve şirketindeki bir hissedarın aynı zamanda Çinli firmayla bağlantılı olduğu tespit edildi. Ayrıca Kontonis'in, konsorsiyumun diğer ortağı olan ve Nikos Papuçis tarafından kontrol edilen Yunan menşeli METRON ENERJİ UYGULAMALARI şirketiyle geçmişte Gana'daki bir projede iş birliği yaptığı belirlendi.",
-    "Perşembe gününden bu yana 5 günlük tutukluluk süreci devam eden Kontonis'in, soruşturmanın kilit ismi olarak görüldüğü belirtiliyor. Polis, Avrupa Savcılığı'nın gözetiminde Limasol'daki bazı mekanlarda arama yapmış ve Lefkoşa Bölge Mahkemesi'nden tutukluluk emri almıştı. Soruşturma sadece Kontonis ile sınırlı kalmayıp, projeyle bağlantılı şirketlere idari hizmet veren ofislerde de dijital incelemeler yapılarak genişletildi.",
-    "Vasiliko'daki sıvılaştırılmış doğalgaz projesi toplam 542 milyon euroya mal olmuş, bunun 101 milyon eurosu 'Avrupa'yı Birleştir' (CEF) programından, 150 milyon eurosu ise Avrupa Yatırım Bankası'ndan (EIB) sağlanmıştı. 2019'da ihale edilen ve 2022'de bitmesi planlanan proje, tamamlanamadan feshedilmişti. Avrupa Savcılığı, olayı kamu fonlarının kötüye kullanımı, dolandırıcılık ve kara para aklama şüphesiyle soruşturuyor.",
-    "Sayıştaylık raporunda, 25 milyon euroluk ek ödemenin yasal dayanağının olmadığı vurgulanmıştı. Raporda, ETYFA'nın başlangıçta 140(I)/2016 sayılı yasanın 86(1)(e) maddesine dayandırdığı talebin geçersiz olduğu, daha sonra 86(1)(g) maddesine sığınmaya çalıştığı ancak sözleşme şartlarında çelik fiyat artışını gerekçe gösterecek hiçbir hükmün bulunmadığı ifade edilmişti."
-   ],
-   "n": [
-    "Projenin başarısızlığı ve harcanan milyonlarca euroluk kamu fonunun akıbeti, Güney Kıbrıs'ın enerji stratejisi açısından büyük bir skandal olarak değerlendiriliyor.",
-    "Avrupa Birliği fonlarının kullanıldığı bir projede usulsüzlük iddialarının Avrupa Savcılığı tarafından soruşturulması, denetim süreçlerinin ciddiyetini ortaya koyuyor."
-   ],
-   "t": "2026-12-05T04:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/konton3.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1vxwin0"
    ]
   }
  ]
