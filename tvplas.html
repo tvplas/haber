@@ -777,6 +777,7 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
 #anket ol.an-top li{display:grid;grid-template-columns:38px 1fr auto;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.05)}
 #anket ol.an-top li .no{font-size:20px;font-weight:800;color:#ffc400;text-align:center}
 #anket ol.an-top li:nth-child(n+4) .no{color:#fff}
+#anket ol.an-top li.an-bos{display:block;color:#cfd6e4}
 #anket .an-ad{font-weight:700;font-size:15px;line-height:1.25}
 #anket .an-ad small{display:block;font-weight:500;color:#c9cde0;font-size:13px}
 #anket .an-oy{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -1905,7 +1906,7 @@ function anketCiz(d) {
   };
   const top = document.getElementById("anTop");
   top.replaceChildren(...d.ilk10.map((id, i) => satir(ad[id], i + 1, ad[id].oy)));
-  if (!d.ilk10.length) top.append(el("li", "", "Bu hafta henüz oy verilmedi. İlk oyu siz verin!"));
+  if (!d.ilk10.length) top.append(el("li", "an-bos", "Bu hafta henüz oy verilmedi. İlk oyu siz verin!"));
   const enCok = Math.max(1, ...d.adaylar.map(a => a.oy));
   document.getElementById("anListe").replaceChildren(...d.adaylar.map(a => {
     const k = el("div", "an-aday"), bar = el("div", "an-bar");
