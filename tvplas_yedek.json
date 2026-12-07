@@ -1,7 +1,82 @@
 {
- "guncel": "2026-12-07T05:21:23.234Z",
+ "guncel": "2026-12-07T05:36:41.661Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1hmr7e1",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece operasyonu: 4 gözaltı ve 175 trafik cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen asayiş ve trafik denetimlerinde 4 kişi gözaltına alınırken, çok sayıda sürücüye trafik ihlalleri nedeniyle ceza kesildi.",
+   "p": [
+    "Güney Kıbrıs'ta polis ekipleri, suç oranlarını düşürmek ve trafik güvenliğini sağlamak amacıyla gece boyunca geniş çaplı operasyonlar düzenledi. Yapılan denetimler sonucunda, çeşitli suçlardan dolayı 4 kişi gözaltına alındı.",
+    "Gözaltına alınan şahısların işlediği suçlar arasında alkollü araç kullanımı ve spor müsabakalarının yapıldığı alanlara patlayıcı madde sokulması gibi ciddi ihlaller yer alıyor. Emniyet güçleri, kamu düzenini bozmaya yönelik bu tür eylemlere karşı kararlı olduklarını vurguladı.",
+    "Trafik denetimleri kapsamında toplam 307 araç durduruldu ve 400 sürücü ile yolcu üzerinde kimlik ve güvenlik kontrolü yapıldı. Denetimler neticesinde toplam 175 trafik raporu tutularak yasal işlem başlatıldı.",
+    "Trafik ihlallerinin detaylarına bakıldığında, 86 sürücünün hız sınırını aştığı, 3 sürücünün alkollü, 4 sürücünün ise uyuşturucu etkisi altında araç kullandığı tespit edildi. Kurallara uymayan bu sürücülere gerekli cezai yaptırımlar uygulandı.",
+    "Operasyonlar sırasında trafik güvenliğini tehlikeye atan 9 araca el konularak yediemin otoparkına çekildi. Polis ekipleri, trafik kurallarına uyulması konusunda sürücüleri bir kez daha uyardı.",
+    "Emniyet birimleri sadece yollarda değil, ticari işletmelerde de denetimlerini sürdürdü. Bu kapsamda 31 farklı iş yeri denetlendi ve yapılan kontroller sonucunda 2 işletme hakkında rapor tutuldu."
+   ],
+   "n": [
+    "Trafik güvenliğini tehdit eden alkollü ve uyuşturucu etkisinde araç kullanımına karşı yürütülen denetimlerin sıklığı, sürücülerin dikkatini artırmayı hedefliyor.",
+    "Spor müsabakalarında güvenliği sağlamak adına yapılan operasyonlar, toplu etkinliklerdeki güvenlik risklerinin minimize edilmesi açısından önem taşıyor."
+   ],
+   "t": "2026-12-07T05:35:21.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/police-speeding-radar-5.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1hmr7e1"
+   ]
+  },
+  {
+   "id": "gn-1kpjzvt",
+   "kat": "Güney",
+   "b": "Avrupa'da yapay zeka kullanımı artarken iş gücü piyasasında endişeler sürüyor",
+   "s": "Avrupa Merkez Bankası'nın araştırmasına göre, çalışanlar yapay zekayı verimlilik için kullanıyor ancak iş kaybı ve güvenlik endişeleri ekonomik dönüşümün hızını etkiliyor.",
+   "p": [
+    "Avrupa Merkez Bankası (ECB) tarafından yayımlanan bir blog yazısında, Euro Bölgesi'ndeki çalışanların yapay zeka kullanım oranlarının arttığı ancak iş kaybı, gizlilik ve bilgilerin güvenilirliği konusundaki endişelerin devam ettiği belirtildi. Dimitris Georgarakos, Geoff Kenny ve Justus Meyer, ECB'nin Tüketici Beklentileri Anketi'ni (CES) temel alarak, hanehalklarının yapay zekanın istihdam, verimlilik, gelir ve fiyatlar üzerindeki etkilerini nasıl algıladığını inceledi. Mayıs 2026 itibarıyla çalışanların yarısından fazlası iş yerlerinde yapay zeka teknolojilerini kullandıklarını ifade etti.",
+    "Ağustos 2026 verilerine göre, Euro Bölgesi'ndeki çalışanların yüzde 44'ü yapay zekayı haftada en az bir kez, yüzde 18'i ise günlük olarak kullanıyor. ECB, Euro Bölgesi'ndeki benimseme oranlarının Amerika Birleşik Devletleri ile benzer seviyelerde olduğunu ancak Avrupa'nın teknolojiye yönelik iş yatırımlarının ABD'nin gerisinde kaldığını vurguladı. 2021 ile 2027 sonu arasında ABD'de iş yatırımlarının yüzde 40 artması beklenirken, Euro Bölgesi'nde bu oranın yüzde 12 civarında kalacağı öngörülüyor.",
+    "Yapay zekayı profesyonel olarak kullanan çalışanların yüzde 56'sı işlerini daha hızlı tamamladıklarını, yüzde 47'si ise daha kaliteli sonuçlar ürettiklerini belirtti. Verimlilik artışı bildirenlerin yüzde 62'si bu gelişmeyi yapay zekanın bilgi işleme yeteneğine bağlarken, yüzde 51'i harcanan çabanın azaldığını ifade etti. Buna karşın, verimlilik artışı görmeyen çalışanlar, yapay zeka tarafından üretilen sonuçları kontrol etmenin veya düzeltmenin çok zaman aldığına dikkat çekti.",
+    "Çalışanlar, yapay zekanın kendi sektörlerinde yaygınlaşmaya devam edeceğini öngörüyor. Ağustos 2026 itibarıyla 18-64 yaş arası çalışanlar, beş yıl içinde sektörlerindeki çalışanların yüzde 46'sının yapay zeka kullanacağını tahmin ediyor; bu oran bir önceki yıl yüzde 34 seviyesindeydi. ECB, bu beklentilerin hanehalkı ve işletmelerin tüketim, tasarruf ve yatırım kararlarını etkileyebileceği konusunda uyardı.",
+    "Tüketiciler, yapay zekanın günlük işlerde zaman kazandıracağını düşünse de, işlerini kaybetme riskinin artmasından ve mal ile hizmet fiyatlarının yükseleceğinden endişe ediyor. ECB, çalışanların iş güvencesi konusundaki kaygılarının, yapay zekaya yönelik düzenleme taleplerini güçlendirdiğini belirtti. Kurum, güvenilir ve iyi yönetilen yapay zeka sistemlerinin, gizlilik endişelerini gidermeye yardımcı olabileceğini vurguladı.",
+    "Güney Kıbrıs özelinde ise durum, Avrupa genelinden farklı bir tablo çiziyor. 2025 yılı Eurostat verilerine göre, Güney Kıbrıs'ta en az 10 çalışanı olan işletmelerin sadece yüzde 9,3'ü yapay zeka teknolojilerini kullanıyor; bu oran yüzde 20 olan Avrupa Birliği ortalamasının oldukça altında kalıyor. Bu durum, teknolojinin verimlilik artışına dönüştürülmesi konusunda Güney Kıbrıs'ın önünde önemli bir zorluk olduğunu gösteriyor."
+   ],
+   "n": [
+    "Yapay zekanın iş gücü piyasasında yarattığı verimlilik artışı ile iş kaybı korkusu arasındaki denge, gelecekteki ekonomik kararları doğrudan etkiliyor.",
+    "Güney Kıbrıs'taki düşük yapay zeka benimseme oranı, yerel işletmelerin rekabetçiliği açısından kritik bir risk oluşturuyor.",
+    "ECB'nin vurguladığı gibi, teknolojiye uyum sağlamak için sadece yazılım değil, aynı zamanda beceri geliştirme ve kurumsal düzenlemelere yatırım yapılması gerekiyor."
+   ],
+   "t": "2026-12-07T05:30:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/02/Ai-artificial-intelligence-EU-european.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1kpjzvt"
+   ]
+  },
+  {
+   "id": "gn-dos66k",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta soğuk ve yağışlı hava: Trodos'ta kar kalınlığı 17 santimetreye ulaştı",
+   "s": "Güney Kıbrıs genelinde etkili olan soğuk ve yağışlı hava koşulları nedeniyle Trodos Dağları'nda kar yağışı başladı, sıcaklıklar ise mevsim normallerinin altına düştü.",
+   "p": [
+    "Güney Kıbrıs'ta Pazartesi günü soğuk ve yağışlı bir hava ile başladı. Sabahın erken saatlerinde Trodos Dağları'nda ölçülen kar kalınlığı 17 santimetreye ulaştı.",
+    "Gün içerisinde dağlık kesimlerde yoğun, daha alçak bölgelerde ise hafif kar yağışının devam etmesi bekleniyor. Rüzgarlar, kuzey yönlerden 4 ila 5 Beaufort şiddetinde orta kuvvette ve sert eserek denizlerde orta ile dalgalı bir duruma yol açacak.",
+    "Hava sıcaklıkları iç kesimlerde 11, kıyı şeridinde 14 ve en yüksek dağlık bölgelerde 2 derece civarında seyredecek. Dağlık alanlarda gün boyu don ve sis oluşumu gözlemlenecek.",
+    "Pazartesi gecesi soğuk ve yağışlı hava etkisini sürdürürken, dağlık kesimlerde yoğun kar yağışı bekleniyor. Gece saatlerinde rüzgarlar kuzeyden 4 ila 5 Beaufort hızında esmeye devam edecek ve denizlerde orta şiddette dalgalanmalar görülecek.",
+    "Sıcaklıklar gece saatlerinde iç kesimlerde 4, kıyı bölgelerinde 6 ve en yüksek dağlık kesimlerde -3 dereceye kadar düşecek. Don olayı hem dağlık hem de daha alçak rakımlı bölgelerde etkili olacak.",
+    "Salı günü de soğuk hava koşulları devam ederken, yerel sağanak yağışlar ile dağlık ve alçak kesimlerde kar yağışı görülecek. Kuzeyden esen rüzgarlar öğleden sonra etkisini kaybedecek ve sıcaklıklar daha da düşecek.",
+    "Çarşamba günü hava bulutlu olacak ve yerel sağanak yağışlar ile dağlık kesimlerde kar yağışı bekleniyor. Perşembe günü ise özellikle batı ve güney bölgelerinde sağanak yağışlar ve gök gürültülü sağanaklar etkili olacak; Çarşamba gününden itibaren sıcaklıkların kademeli olarak artması öngörülüyor."
+   ],
+   "n": [
+    "Dağlık bölgelerde ulaşımı olumsuz etkileyebilecek yoğun kar yağışı ve don olaylarına karşı dikkatli olunması gerekiyor.",
+    "Sıcaklıkların gece saatlerinde sıfırın altına düşmesi, tarımsal faaliyetler ve günlük yaşam üzerinde etkili olabilir.",
+    "Hafta ortasına kadar devam edecek yağışlı hava ve fırtınalı deniz koşulları, dış mekan aktiviteleri için risk oluşturuyor."
+   ],
+   "t": "2026-12-07T05:28:26.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/Snow-Troodos.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-dos66k"
+   ]
+  },
   {
    "id": "gn-137wjkj",
    "kat": "Güney",
@@ -5037,79 +5112,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1jks99j"
-   ]
-  },
-  {
-   "id": "gn-1s7rr7t",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta alkollü sürücüler polise yakalandı: Biri kaza yaptı, 2 kişi tutuklandı",
-   "s": "Lefkoşa bölgesinde yasal sınırın çok üzerinde alkollü araç kullanan iki sürücü Rum polisi tarafından tutuklandı. Sürücülerden birinin kaza yaptığı bildirildi.",
-   "p": [
-    "Rum polisi, yasal sınırların oldukça üzerinde alkollü araç kullanıldığı belirlenen iki ayrı olayı soruşturuyor. Olaylardan ilki Lefkoşa kazasında meydana gelen bir trafik kazasını ve 47 yaşındaki bir kadın sürücünün tutuklanmasını kapsarken, ikinci olayda ise alkollü araç kullandığı tespit edilen 25 yaşındaki bir genç gözaltına alındı.",
-    "İlk olay, dün akşam saat 19.25 sıralarında Lefkoşa kazasındaki bir yolda gerçekleşti. 47 yaşındaki kadın sürücü, henüz araştırılmakta olan koşullar altında otomobilinin kontrolünü kaybetti. Yolundan sapan araç, park halindeki iki araca ve ardından bir evin çevre çitine çarparak durabildi.",
-    "Çarpışma neticesinde herhangi bir yaralanma meydana gelmedi. Kaza sonrasında 47 yaşındaki sürücüye yapılan nihai alkol testinde, 22 miligram olan yasal sınır yerine 84 miligram alkol tespit edildi. Bu gelişme üzerine kadın sürücü, alkollü araç kullanma suçüstü suçu kapsamında tutuklandı. Olayla ilgili soruşturmayı Pera Horyo Polis Karakolu sürdürüyor.",
-    "İkinci olayda ise bugün sabaha karşı saat 01.25 sularında polis ekipleri, Lefkoşa'da 25 yaşındaki bir sürücüyü kontrol amacıyla durdurdu. Sürücüye uygulanan nihai alkol testinde cihaz, 22 miligramlık yasal sınır yerine 73 miligram alkol seviyesi gösterdi. Yasal sınırı aşan genç sürücü, alkol tesiri altında araç kullanmaktan suçüstü tutuklanırken, soruşturmayı Lefkoşa Trafik Şubesi üstlendi.",
-    "Rum polisinin alkollü araç kullanımını önlemeye yönelik kontrolleri her gün aralıksız sürdürülüyor. Ekipler yalnızca dün gece gerçekleştirdikleri denetimlerde 330'dan fazla alkol testi yaptı ve bu kontroller sonucunda kurallara uymayan 27 sürücü hakkında cezai işlem uygulandı.",
-    "Yetkililer, alkol tesiri altında araç kullanmanın ölümcül trafik kazalarının en önemli ve birincil nedenlerinden biri olduğunu hatırlatarak sürücüleri dikkatli ve sorumlu davranmaya davet etti."
-   ],
-   "n": [
-    "Alkollü sürücüler trafikte can ve mal güvenliğini doğrudan tehdit etmeye devam ediyor.",
-    "Tek bir gecede yapılan 330'u aşkın denetimde 27 sürücünün alkollü çıkması ihlallerin sıklığını gösteriyor.",
-    "Yetkililer, ölümcül trafik kazalarının temelinde alkolün yattığı konusunda uyarılarda bulunuyor."
-   ],
-   "t": "2026-12-06T09:05:34.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2024/12/xeiropedes-1.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1s7rr7t"
-   ]
-  },
-  {
-   "id": "gn-16u9slu",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta alkollü sürücülere operasyon: Park halindeki araçlara çarpan kadın tutuklandı",
-   "s": "Güney Kıbrıs'ta yasal sınırın katbekat üzerinde alkollü araç kullanan iki sürücü tutuklanırken, bir kadın sürücü park halindeki araçlara ve bir evin bahçe çitine çarptı.",
-   "p": [
-    "Rum polisi, yasal sınırların oldukça üzerinde alkollü araç kullanan sürücülere yönelik iki ayrı olayda soruşturma başlattı. Olaylardan ilki Lefkoşa bölgesinde meydana gelen bir trafik kazasıyla bağlantılı olarak 47 yaşındaki bir kadının gözaltına alınmasıyla sonuçlanırken, diğer vakada ise kontroller sırasında alkollü olduğu belirlenen 25 yaşındaki bir genç tutuklandı.",
-    "İlk olay, dün akşam saat 19.25 sıralarında Lefkoşa bölgesindeki bir yolda meydana geldi. Kendi aracıyla seyir halinde olan 47 yaşındaki kadın sürücü, henüz belirlenemeyen koşullar altında direksiyon hâkimiyetini kaybetti. Yoldan çıkan araç, park halindeki iki araca ve ardından bir evin çevre çitine çarparak durabildi.",
-    "Çarpışma neticesinde herhangi bir yaralanma meydana gelmedi. Kaza sonrasında 47 yaşındaki sürücüye yapılan nihai alkol testinde, 22 mikrogram olan yasal sınırın çok üzerinde, 84 mikrogram alkol tespit edildi. Bunun üzerine kadın sürücü, alkollü araç kullanma suçüstü suçu kapsamında tutuklandı ve olayla ilgili tahkikatın Pera Horyo Polis Karakolu tarafından sürdürüldüğü bildirildi.",
-    "İkinci olay ise bugün sabaha karşı saat 01.25 sularında Lefkoşa'nın güneyinde yaşandı. Denetim yapan polis ekipleri, 25 yaşındaki bir sürücüyü durdurarak alkol kontrolüne tabi tuttu. Yapılan nihai testte sürücünün nefesinde yasal sınır olan 22 mikrogram yerine 73 mikrogram alkol belirlendi ve genç sürücü suçüstü yakalanarak tutuklandı; soruşturma Lefkoşa Trafik Şubesi tarafından yürütülüyor.",
-    "Rum polisinin alkollü araç kullanımını önlemeye yönelik denetimlerini aralıksız sürdürdüğü kaydedildi. Yalnızca dün gece gerçekleştirilen kontroller kapsamında 330'dan fazla sürücüye alkol testi uygulandığı ve bu denetimlerde 27 sürücü hakkında cezai işlem yapıldığı açıklandı.",
-    "Yetkililer, alkollü araç kullanımının ölümcül ve ciddi trafik kazalarının başlıca nedenleri arasında yer aldığını bir kez daha kamuoyuna hatırlattı."
-   ],
-   "n": [
-    "Alkollü araç kullanımının yollardaki can ve mal güvenliğini doğrudan tehdit ettiği bir kez daha gözler önüne serildi.",
-    "Polisin bir gecede yaptığı 330'u aşkın denetimde 27 ceza kesmesi, alkollü sürüş oranının ciddiyetini ortaya koyuyor.",
-    "Yasal sınır olan 22 mikrogramın 3-4 katına varan alkol oranlarının kazalara ve tutuklamalara yol açtığı hatırlatılıyor."
-   ],
-   "t": "2026-12-06T09:01:16.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/methismenoi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-16u9slu"
-   ]
-  },
-  {
-   "id": "gn-1jqls79",
-   "kat": "Güney",
-   "b": "Lefkoşa'da alkollü sürücülere geçit yok: Yasal sınırın üç katından fazla alkollü yakalandılar",
-   "s": "Lefkoşa'da alkollü araç kullanan 47 ve 25 yaşlarındaki iki sürücü gözaltına alındı; sürücülerden biri kaza yaparak park halindeki araçlara ve bir evin bahçe çitine çarptı.",
-   "p": [
-    "Lefkoşa'da polis ekipleri, yasal sınırın üç katından fazla alkollü araç kullanan iki sürücüyü tespit ederek gözaltına aldı. Yapılan kontrollerde, sürücülerin alkol oranlarının 22 μg% olan yasal sınırın çok üzerinde, sırasıyla 84 μg% ve 73 μg% olduğu belirlendi.",
-    "İlk olay, Cumartesi akşamı saat 19:25 sularında meydana geldi. Lefkoşa bölgesinde seyreden 47 yaşındaki kadın sürücü, direksiyon hakimiyetini kaybederek yol kenarında park halinde bulunan iki araca ve bir evin bahçe çitine çarptı. Kazada herhangi bir yaralanma yaşanmazken, sürücüye yapılan alkol testinde 84 μg% seviyesinde alkol tespit edildi ve şahıs gözaltına alındı. Olayla ilgili soruşturma Pera Horio Polis Karakolu tarafından yürütülüyor.",
-    "İkinci olay ise Pazar günü sabaha karşı saat 01:25 civarında gerçekleşti. Lefkoşa'da rutin kontrollerini sürdüren polis ekipleri, 25 yaşındaki bir sürücüyü durdurdu. Yapılan alkol testinde yasal sınırın çok üzerinde, 73 μg% alkollü olduğu anlaşılan genç sürücü gözaltına alındı. Bu vakayla ilgili soruşturma ise Lefkoşa Trafik Şubesi tarafından sürdürülüyor.",
-    "Polis ekipleri, sadece bir gece içerisinde 330'dan fazla alkol kontrolü gerçekleştirdi. Yapılan bu denetimler sonucunda toplam 27 sürücü hakkında yasal işlem başlatıldı.",
-    "Emniyet yetkilileri, alkollü araç kullanımının ölümlü trafik kazalarının en temel nedenlerinden biri olduğunu hatırlattı. Denetimlerin trafik güvenliğini sağlamak amacıyla her gün kararlılıkla devam edeceği vurgulandı."
-   ],
-   "n": [
-    "Alkollü araç kullanımının trafik güvenliği üzerindeki hayati risklerini gözler önüne seriyor.",
-    "Polisin yürüttüğü sıkı denetimlerin, kazaları önlemedeki caydırıcı rolünü vurguluyor."
-   ],
-   "t": "2026-12-06T08:58:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/571042/alkotest.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1jqls79"
    ]
   }
  ]
