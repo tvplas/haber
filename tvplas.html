@@ -737,6 +737,7 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
     <!-- 2026-11-17 kullanıcı: "Reklamsız haberler" kutusu ve Basında Bugün videosu İLETİŞİM menüsünde -->
     <button data-k="Gazeteler" style="display:none">📰 GAZETELER</button>
     <button data-k="Müzik">🎵 MÜZİK</button><!-- 2026-11-25 kullanıcı: kendi şarkılarımız (muzik/ klasörü, SARKILAR listesi) -->
+    <button data-k="Anket" class="menu-anket">🏆 TOP 10</button><!-- 2026-12-07 kullanıcı: haftalık "TOP 10 müzik klipleri" anketi (pencere, anketAc) -->
     <button data-k="İletişim">📞 İLETİŞİM</button>
   </nav>
 </div>
@@ -753,6 +754,59 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
 <dialog id="gazeteGoster" aria-label="Gazetenin birinci sayfası">
   <button class="gz-kapat" type="button" aria-label="Kapat">✕ Kapat</button>
   <div class="gz-govde"><div class="gz-ad"></div><img class="gz-sayfa" alt=""><div class="gz-basliklar"></div></div>
+</dialog>
+<!-- 2026-12-07 kullanıcı: her hafta perşembeden perşembeye "TOP 10 müzik klipleri" anketi. Oylar sunucuda (anket.py,
+     /anket/api), perşembe 00:00'da sıfırlanır; adaylar yönetim sayfasından (anket-yonetim.html) eklenir/çıkarılır/silinir.
+     Facebook paylaşımı /anket/paylas sayfasıdır; tıklayan ?anket=1 ile gelir, anket bu pencerede açılır. -->
+<style>
+#anket{width:min(760px,calc(100% - 20px));max-height:92vh;padding:0;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:#0b0d14;color:#fff;overflow:auto}
+#anket::backdrop{background:rgba(0,0,0,.72)}
+#anket .an-ust{position:sticky;top:0;z-index:2;background:linear-gradient(135deg,#1a1030,#0b0d14 70%);padding:18px 20px 14px;border-bottom:1px solid rgba(255,255,255,.1)}
+#anket .an-baslik{font-size:clamp(20px,4.5vw,28px);font-weight:800;letter-spacing:.02em;margin:0 40px 4px 0}
+#anket .an-baslik b{color:#ffc400}
+#anket .an-hafta{color:#c9cde0;font-size:14px}
+#anket .an-kapat{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;font-size:18px;cursor:pointer}
+#anket .an-dugmeler{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#anket .an-paylas{display:inline-flex;align-items:center;gap:6px;background:#1877f2;color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
+#anket .an-govde{padding:14px 20px 22px}
+#anket h3{font-size:15px;letter-spacing:.12em;color:#ffc400;margin:18px 0 10px}
+#anket .an-not{color:#c9cde0;font-size:13.5px;line-height:1.5;margin:6px 0 0}
+#anket .an-mesaj{margin:10px 0 0;padding:10px 14px;border-radius:10px;background:rgba(255,196,0,.12);color:#ffd866;font-weight:600;font-size:14px}
+#anket .an-mesaj:empty{display:none}
+#anket ol.an-top{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+#anket ol.an-top li{display:grid;grid-template-columns:38px 1fr auto;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.05)}
+#anket ol.an-top li .no{font-size:20px;font-weight:800;color:#ffc400;text-align:center}
+#anket ol.an-top li:nth-child(n+4) .no{color:#fff}
+#anket .an-ad{font-weight:700;font-size:15px;line-height:1.25}
+#anket .an-ad small{display:block;font-weight:500;color:#c9cde0;font-size:13px}
+#anket .an-oy{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+#anket .an-liste{display:grid;gap:8px}
+#anket .an-aday{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.05);overflow:hidden}
+#anket .an-bar{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,rgba(237,3,41,.35),rgba(237,3,41,.12));z-index:0;transition:width .5s ease}
+#anket .an-aday>*:not(.an-bar){position:relative;z-index:1}
+#anket .an-ver{border:0;border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px;background:#ed0329;color:#fff;cursor:pointer;white-space:nowrap}
+#anket .an-ver:disabled{background:rgba(255,255,255,.14);color:#c9cde0;cursor:default}
+#anket .an-ver.secildi{background:#1db954;color:#fff}
+#anket details{margin-top:18px;border-top:1px solid rgba(255,255,255,.1);padding-top:10px}
+#anket summary{cursor:pointer;color:#c9cde0;font-weight:700}
+.menu button.menu-anket{color:#ffc400}
+</style>
+<dialog id="anket" aria-label="TOP 10 müzik klipleri anketi">
+  <div class="an-ust">
+    <div class="an-baslik">🏆 <b>TOP 10</b> MÜZİK KLİPLERİ ANKETİ</div>
+    <div class="an-hafta" id="anHafta">Yükleniyor…</div>
+    <button class="an-kapat" type="button" aria-label="Kapat">✕</button>
+    <div class="an-dugmeler"><a class="an-paylas" id="anPaylas" href="#" target="_blank" rel="noopener">📤 Facebook'ta paylaş</a></div>
+    <div class="an-mesaj" id="anMesaj" role="status"></div>
+  </div>
+  <div class="an-govde">
+    <h3>🏆 BU HAFTANIN TOP 10'U</h3>
+    <ol class="an-top" id="anTop"></ol>
+    <h3>🗳 OY VER · ADAYLAR (ALFABETİK)</h3>
+    <div class="an-liste" id="anListe"></div>
+    <p class="an-not">Oylama her hafta perşembeden perşembeye sürer; oylar perşembe 00:00'da sıfırlanır. Her cihazdan günde 1 oy verilebilir.</p>
+    <details id="anGecen" hidden><summary>Geçen haftanın TOP 10'u</summary><ol class="an-top" id="anGecenListe" style="margin-top:10px"></ol></details>
+  </div>
 </dialog>
 <dialog id="detay" aria-label="Haberin tamamı">
   <button class="kapat" aria-label="Kapat">✕</button>
@@ -1818,6 +1872,94 @@ function basinAc() {
   d.scrollTop = 0;
   v.play().catch(() => {});   // tarayıcı sesli başlatmaya izin vermezse oynat düğmesiyle başlar
 }
+// ---------- 2026-12-07 kullanıcı: haftalık "TOP 10 müzik klipleri" anketi ----------
+// Sunucu: CANLI_SUNUCU/anket/api (anket.py). Her cihaz günde 1 oy; cihaz kimliği tarayıcıda saklanır.
+const ANKET_API = CANLI_SUNUCU + "/anket/api/";
+const anketCihaz = (() => {
+  let c = localStorage.getItem("tvplas_cihaz");
+  if (!c || !/^[A-Za-z0-9-]{8,64}$/.test(c)) {
+    c = Array.from(crypto.getRandomValues(new Uint8Array(12)), b => b.toString(16).padStart(2, "0")).join("");
+    try { localStorage.setItem("tvplas_cihaz", c); } catch (x) { }
+  }
+  return c;
+})();
+let anketSon = null;
+function anketCiz(d) {
+  anketSon = d;
+  const pen = document.getElementById("anket");
+  document.getElementById("anHafta").textContent = "🗓 " + d.hafta_yazi + " · " + d.toplam + " oy" + (d.oy_verdin ? " · bugünkü oyunuzu kullandınız" : " · her gün 1 oy");
+  const fb = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(d.paylas);
+  const pay = document.getElementById("anPaylas");
+  pay.href = fb;
+  pay.onclick = e => {   // Facebook paylaşım penceresi küçük açılır pencerede; engellenirse yeni sekmede
+    e.preventDefault();
+    const w = window.open(fb, "fbPaylas", "width=640,height=560");
+    if (!w) window.open(fb, "_blank");
+  };
+  const ad = Object.fromEntries(d.adaylar.map(a => [a.id, a]));
+  const satir = (a, n, oy) => {
+    const li = el("li");
+    const ic = el("div", "an-ad", a.sanatci); ic.append(el("small", "", a.sarki));
+    li.append(el("span", "no", String(n)), ic, el("span", "an-oy", oy + " oy"));
+    return li;
+  };
+  const top = document.getElementById("anTop");
+  top.replaceChildren(...d.ilk10.map((id, i) => satir(ad[id], i + 1, ad[id].oy)));
+  if (!d.ilk10.length) top.append(el("li", "", "Bu hafta henüz oy verilmedi. İlk oyu siz verin!"));
+  const enCok = Math.max(1, ...d.adaylar.map(a => a.oy));
+  document.getElementById("anListe").replaceChildren(...d.adaylar.map(a => {
+    const k = el("div", "an-aday"), bar = el("div", "an-bar");
+    bar.style.width = (100 * a.oy / enCok) + "%";
+    const ic = el("div", "an-ad", a.sanatci); ic.append(el("small", "", a.sarki + " · " + a.oy + " oy"));
+    const b = el("button", "an-ver", d.oy_verdin ? "✓ Oy verildi" : "Oy ver");
+    b.type = "button"; b.disabled = d.oy_verdin;
+    if (d.oy_verdin && localStorage.getItem("tvplas_anket_son") === d.hafta + ":" + a.id + ":" + new Date().toDateString()) { b.classList.add("secildi"); b.textContent = "✓ Oyunuz"; }
+    b.onclick = () => anketOy(a.id, b);
+    k.append(bar, ic, b);
+    return k;
+  }));
+  const g = d.gecen_hafta, gk = document.getElementById("anGecen");
+  gk.hidden = !g;
+  if (g) {
+    gk.querySelector("summary").textContent = "Geçen haftanın TOP 10'u (" + g.toplam + " oy)";
+    document.getElementById("anGecenListe").replaceChildren(...g.sonuc.map((a, i) => satir(a, i + 1, a.oy)));
+  }
+  if (!pen.open) pen.showModal();
+}
+async function anketAc() {
+  const pen = document.getElementById("anket");
+  document.getElementById("anMesaj").textContent = "";
+  if (anketSon) anketCiz(anketSon); else pen.showModal();
+  try {
+    const r = await fetch(ANKET_API + "durum?c=" + anketCihaz, { cache: "no-store" });
+    anketCiz(await r.json());
+  } catch (x) {
+    document.getElementById("anHafta").textContent = "Anket şu an yüklenemedi, biraz sonra yeniden deneyin.";
+  }
+}
+async function anketOy(id, dugme) {
+  const m = document.getElementById("anMesaj");
+  document.querySelectorAll("#anListe .an-ver").forEach(b => b.disabled = true);
+  dugme.textContent = "Gönderiliyor…";
+  try {
+    const r = await fetch(ANKET_API + "oy", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, c: anketCihaz }) });
+    const j = await r.json();
+    if (j.ok) try { localStorage.setItem("tvplas_anket_son", j.durum.hafta + ":" + id + ":" + new Date().toDateString()); } catch (x) { }
+    m.textContent = (j.ok ? "✅ " : "ℹ️ ") + j.mesaj;
+    anketCiz(j.durum);
+  } catch (x) {
+    m.textContent = "Oy gönderilemedi, bağlantınızı kontrol edip yeniden deneyin.";
+    if (anketSon) anketCiz(anketSon);
+  }
+}
+document.querySelector("#anket .an-kapat").onclick = () => document.getElementById("anket").close();
+document.getElementById("anket").addEventListener("click", e => { if (e.target.id === "anket") e.target.close(); });
+// Facebook paylaşımından gelen (?anket=1) ya da #anket bağlantısı: anket ana sayfanın önünde pencerede açılır
+if (new URLSearchParams(location.search).has("anket") || /^#anket$/i.test(location.hash)) {
+  history.replaceState(null, "", location.pathname);
+  setTimeout(anketAc, 300);
+}
+
 // 2026-11-18 kullanıcı: "basında bugün yenilene kadar eskisi yerinde kalsın ve saat kaçta yenileceğini belirtiniz".
 // Yayındaki baskı basin_yayin.json'da (basin.json sabah yeni günün okumasıyla değişir); yenisi her gün 12:00'de gelir.
 const BASIN_SAAT = "12:00";
@@ -2095,6 +2237,7 @@ function iletisimAc() {
 }
 document.querySelectorAll(".menu button").forEach(b => b.onclick = () => {
   if (b.dataset.k === "İletişim") return iletisimAc();
+  if (b.dataset.k === "Anket") return anketAc();
   document.querySelectorAll(".menu button").forEach(x => x.classList.toggle("aktif", x === b));
   bolum = b.dataset.k;
   ara.value = "";
