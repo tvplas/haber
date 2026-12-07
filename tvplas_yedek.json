@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-07T12:12:25.325Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-07T12:39:00.777Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1148nwe",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs ekonomisi ve istihdamı Avrupa Birliği ortalamasının üzerinde büyüdü",
+   "s": "Eurostat verilerine göre Güney Kıbrıs, 2026 yılının üçüncü çeyreğinde hem ekonomik büyüme hem de istihdam artışı bakımından Avrupa Birliği genelini geride bıraktı.",
+   "p": [
+    "Eurostat tarafından açıklanan verilere göre, Güney Kıbrıs ekonomisi 2026 yılının üçüncü çeyreğinde bir önceki üç aylık döneme kıyasla yüzde 0,5 oranında büyüme kaydetti. Aynı dönemde istihdam oranları ise yüzde 0,4 seviyesinde artış gösterdi. Bu veriler, Güney Kıbrıs'ın ekonomik ivmesini koruduğunu ancak yılın ikinci çeyreğindeki yüzde 1,2'lik büyüme hızına kıyasla bir yavaşlama yaşadığını ortaya koydu.",
+    "Güney Kıbrıs'ın yıllık gayrisafi yurt içi hasıla (GSYH) büyüme oranı üçüncü çeyrekte yüzde 3,1 olarak gerçekleşti. Bu oran, yılın ilk çeyreğiyle aynı seviyede kalırken, ikinci çeyrekteki yüzde 3,4'lük ve 2025'in son çeyreğindeki yüzde 4,5'lik büyüme rakamlarının altında kaldı. Yine de yıllık bazda yüzde 3'ün üzerinde bir büyüme sergilenmesi, genel ekonomik faaliyetlerin genişlemeye devam ettiğine işaret etti.",
+    "İş gücü piyasasında da olumlu bir seyir izlendi ve istihdam edilen kişi sayısı bir önceki çeyreğe göre yüzde 0,4 oranında arttı. Bu artış, ikinci çeyrekteki yüzde 0,5'lik yükselişe göre hafif bir yavaşlama olsa da, yılın ilk çeyreğindeki yüzde 0,1'lik büyümeden daha güçlü bir performans sergiledi. Yıllık bazda bakıldığında ise Güney Kıbrıs'ta istihdam artışı yüzde 1,6 olarak kaydedildi.",
+    "Avrupa Birliği genelinde ise GSYH üçüncü çeyrekte yüzde 0,5, Euro bölgesi genelinde ise yüzde 0,4 oranında büyüdü. Güney Kıbrıs'ın yıllık yüzde 3,1'lik büyüme oranı, Avrupa Birliği ortalamasının iki katından fazla ve Euro bölgesi verisinin oldukça üzerinde gerçekleşti. Avrupa Birliği genelinde istihdam ise üçüncü çeyrekte sadece yüzde 0,1 oranında sınırlı bir artış gösterdi.",
+    "Eurostat'ın ekonomik genişlemeye katkı sağlayan faktörlere ilişkin analizine göre, hanehalkı tüketimi ve kamu harcamaları büyümeye pozitif katkı sağladı. Stok değişimleri Avrupa Birliği genelinde büyümeye 0,3 puan, Euro bölgesinde ise 0,4 puanlık katkı sundu. Buna karşılık, net ihracatın ekonomik büyümeyi baskıladığı ve dış ticaret dengesinin genel performansı aşağı çektiği gözlemlendi.",
+    "Ülke bazlı istihdam verilerinde Malta yüzde 1,4, Romanya yüzde 1,2 ve İrlanda yüzde 0,9 ile en yüksek artışları kaydeden ülkeler oldu. Estonya yüzde 2,1'lik düşüşle istihdam kaybında ilk sırada yer alırken, Polonya, Bulgaristan ve Portekiz de daralma yaşayan diğer ülkeler olarak kayıtlara geçti. Güney Kıbrıs, hem üretim hem de istihdam artışında Avrupa Birliği ortalamasının üzerinde kalarak genel ekonomik eğilimin üzerinde bir performans sergiledi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın Avrupa Birliği ortalamasının üzerinde büyüme sergilemesi, yerel ekonominin dış şoklara karşı dayanıklılığını göstermesi açısından önem taşıyor.",
+    "İstihdam verilerindeki istikrarlı artış, iş gücü piyasasının canlılığını koruduğunu ve ekonomik büyümenin istihdama yansıdığını kanıtlıyor.",
+    "Yıllık yüzde 3,1'lik büyüme oranı, Güney Kıbrıs'ın Euro bölgesi genelindeki ekonomik yavaşlamaya rağmen pozitif ayrışmayı başardığını ortaya koyuyor."
+   ],
+   "t": "2026-12-07T12:07:11.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/11/cyprus.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1148nwe"
+   ]
+  },
   {
    "id": "gn-1u1fuos",
    "kat": "Güney",
@@ -339,6 +364,29 @@
    ]
   },
   {
+   "id": "gn-1pw8u9k",
+   "kat": "Güney",
+   "b": "Elektrikli scooter ve bisikletlere ceza yağdı: Bir haftada 442 işlem",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen trafik denetimlerinde, elektrikli scooter ve bisiklet kullanıcılarına yönelik bir hafta içinde 442 ceza kesildi.",
+   "p": [
+    "Güney Kıbrıs genelinde yürütülen kapsamlı trafik denetimleri kapsamında, Kişisel Hareket Cihazları (KHC) kullanıcıları ve bisiklet sürücüleri mercek altına alındı. Geçtiğimiz hafta gerçekleştirilen operasyonlar sonucunda toplam 442 kişiye idari para cezası uygulandı.",
+    "Denetimlerin detaylarına bakıldığında, 405 cezanın elektrikli scooter gibi Kişisel Hareket Cihazı kullanıcılarına, 37 cezanın ise bisiklet sürücülerine kesildiği belirtildi. Yetkililer, trafik kurallarına uyumun sağlanması adına bu tür kontrollerin kritik öneme sahip olduğunu vurguladı.",
+    "Kayıtlara geçen ihlaller arasında en dikkat çekenler, yasaklı bölgelerde sürüş yapılması ve güvenlik ekipmanı eksikliği oldu. Toplam 115 vaka, Kişisel Hareket Cihazlarının izin verilmeyen alanlarda kullanılması nedeniyle cezalandırıldı.",
+    "Güvenlik önlemleri kapsamında 81 sürücüye ise uygun şekilde bağlanmamış koruyucu kask kullanmadıkları gerekçesiyle ceza yazıldı. Tespit edilen tüm ihlaller için yasal süreç işletilerek idari para cezaları uygulandı.",
+    "Polis teşkilatı, trafik kazalarını önlemek, yol güvenliğini artırmak ve tüm yol kullanıcılarını korumak amacıyla denetimlerin kararlılıkla devam edeceğini duyurdu. Sürücülerin trafik kurallarına uyması, hem kendi güvenlikleri hem de toplum sağlığı açısından önem taşıyor."
+   ],
+   "n": [
+    "Trafik güvenliğini artırmak adına elektrikli scooter ve bisiklet kullanımına dair yasal düzenlemelerin denetimi sıkılaştırılıyor.",
+    "Sürücülerin yasaklı bölgelerde sürüş yapması ve kask kullanmaması gibi temel güvenlik ihlalleri, ciddi yaptırımlarla karşılaşıyor."
+   ],
+   "t": "2026-12-07T11:06:53.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/ilektrika-patinia-pafos-768x512-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1pw8u9k"
+   ]
+  },
+  {
    "id": "gn-jw357l",
    "kat": "Güney",
    "b": "Rum Hukuk Dairesi'nden Vasiliko terminali skandalı açıklaması",
@@ -583,6 +631,32 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-x5eivy"
+   ]
+  },
+  {
+   "id": "gn-hkukil",
+   "kat": "Güney",
+   "b": "Mehmet Harmanzi Yeniden Belediye Başkanı Seçildi: \"Yeni Bir Çalışma Dönemi Başladı\"",
+   "s": "Lefkoşa Belediye Başkanı Mehmet Harmanzi, yeniden seçilmesinin ardından yaptığı açıklamada, tüm kent sakinleri için ayrım gözetmeksizin çalışmaya devam edeceğini belirtti.",
+   "p": [
+    "Mehmet Harmanzi, Lefkoşa Belediye Başkanlığına yeniden seçilmesinin ardından kent sakinlerine teşekkürlerini iletti. Önümüzdeki dört yıllık yeni dönem boyunca, tüm vatandaşların kendisine duyduğu güvene layık olmak adına kararlılıkla ve hiçbir ayrım gözetmeden çalışmayı taahhüt etti.",
+    "Harmanzi, temel hedefinin şehrin genel çehresini iyileştirecek ve Lefkoşa'nın gerçek değerini ön plana çıkaracak projeleri hayata geçirmek olduğunu vurguladı. Geçmiş yıllarda yürütülen yoğun çalışmaların halk tarafından takdir edilmesinden duyduğu memnuniyeti dile getiren Harmanzi, şehirde kalıcı izler bırakacak yeni projeler gerçekleştirmeyi amaçladığını belirtti.",
+    "Yeni planların sağlam temeller üzerine inşa edilmesinin önemine değinen Harmanzi, Lefkoşa'ya hak ettiği değerin verilmesini temel bir hedef olarak belirlediğini ifade etti. Kendisine oy veren veya vermeyen tüm kent sakinleri için aynı azim ve kararlılıkla çalışmaya devam edeceğinin altını çizdi.",
+    "Sosyal medya üzerinden paylaştığı mesajda, vatandaşların oylarıyla kendisine dört yıl daha sorumluluk verildiğini belirten Harmanzi, halkla birlikte çizdiği ortak yolculuğun devam edeceğini söyledi. Temel önceliğinin, kendisine gösterilen güvene en iyi şekilde karşılık vermek ve Lefkoşa'nın bugünkü ve gelecekteki görüntüsünü daha iyiye taşımak olduğunu ekledi.",
+    "Harmanzi, seçim sürecindeki desteklerinden dolayı Toplumcu Demokrasi Partisi (TDP), Cumhuriyetçi Türk Partisi (CTP), TAM Partisi ve Liberal Demokrasi Hareketi'ne teşekkürlerini sundu. Ayrıca görev süresi boyunca güçlü bağlar kurduğu tüm kent sakinlerine şükranlarını iletti.",
+    "\"Dün sandıklar kapandı, bugün yeni bir çalışma dönemi başladı\" ifadesini kullanan Mehmet Harmanzi, tüm sakinlerin güvenini boşa çıkarmamak için kararlılıkla ve şeffaflıkla çalışmaya devam edeceğini yineledi.",
+    "Açıklamasını noktalayan Harmanzi, en büyük arzusunun, yeni dört yıllık görev süresi tamamlandığında, Lefkoşa için elde edilen somut başarılar ve gerçekleştirilen hizmetler aracılığıyla belediye başkanlığı döneminin hatırlanması olduğunu belirtti."
+   ],
+   "n": [
+    "Lefkoşa'nın gelecek dört yıllık yönetim vizyonunun ve önceliklerinin belirlenmesi.",
+    "Belediye yönetiminin tüm kent sakinlerini kapsayan, ayrım gözetmeyen bir çalışma modeli benimsemesi.",
+    "Şehrin fiziksel görünümünü ve kültürel değerini artıracak yeni projelerin planlanması."
+   ],
+   "t": "2026-12-07T10:48:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/571597/maxmet_xarmantzi_mehmet_harmanci.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-hkukil"
    ]
   },
   {
@@ -5087,76 +5161,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-5jm30g"
-   ]
-  },
-  {
-   "id": "gh-173qfbq",
-   "kat": "Kıbrıs",
-   "b": "KKTC seçimlerinde kesin olmayan sonuçlar: Mecliste 5 parti yer alıyor",
-   "s": "KKTC'de gerçekleştirilen Milletvekilliği Erken Genel Seçimi'nde sandıkların yarısı açıldı. Yüksek Seçim Kurulu verilerine göre meclise girmesi beklenen 5 siyasi parti belirlendi.",
-   "p": [
-    "KKTC'de düzenlenen Milletvekilliği Erken Genel Seçimi kapsamında oy sayım işlemleri devam ediyor. Ülke genelinde kurulan toplam 998 sandıktan 498'i açılmış durumda.",
-    "Yüksek Seçim Kurulu (YSK) tarafından paylaşılan kesin olmayan sonuçlar, sandıkların yaklaşık yüzde 50'sinin sayımının tamamlandığını ortaya koyuyor. Mevcut veriler ışığında, 50 sandalyeli Cumhuriyet Meclisi'nde beş farklı siyasi partinin temsil edilmesi öngörülüyor.",
-    "Açılan sandıklardan elde edilen verilere göre partilerin oy oranları şu şekilde şekilleniyor: Toplumsal Adalet ve Mücadele Partisi (TAM Parti) yüzde 1,67 oranında oy almış durumda.",
-    "Kesin olmayan sonuçlara göre 50 sandalyeli Cumhuriyet Meclisi'ndeki milletvekili dağılımı da bu veriler doğrultusunda oluşuyor. Seçim sürecinde ülke genelinde oy sayım işlemleri halen devam ediyor.",
-    "Yetkililer, geriye kalan sandıkların açılmasıyla birlikte partilerin oy oranlarında ve milletvekili dağılımlarında değişiklikler yaşanabileceğini belirtiyor. Seçim sonuçlarının netleşmesi için tüm sandıkların sayımının tamamlanması bekleniyor."
-   ],
-   "n": [
-    "Ülkenin yasama organı olan Cumhuriyet Meclisi'ndeki siyasi temsil dengesini belirler.",
-    "Seçim sonuçları, önümüzdeki dönemde kurulacak hükümetin yapısını ve siyasi gündemi doğrudan etkileyecektir."
-   ],
-   "t": "2026-12-06T19:17:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/sandiklarin-50.jpg",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "173qfbq"
-   ]
-  },
-  {
-   "id": "gh-1cz9hlb",
-   "kat": "Kıbrıs",
-   "b": "YSK Başkanı Özerdağ yerel seçim sonuçlarını açıkladı",
-   "s": "Yüksek Seçim Kurulu Başkanı Özerdağ, 6 Aralık 2026 tarihinde gerçekleştirilen Yerel Kuruluş Organları Genel Seçimleri'ne ilişkin kesinleşen oy oranlarını kamuoyuyla paylaştı.",
-   "p": [
-    "Yüksek Seçim Kurulu (YSK) Başkanı Özerdağ, 6 Aralık 2026 akşamı saat 20.30 itibarıyla yerel seçim sonuçlarını duyurdu. Seçimlerde yarışan adayların aldıkları oy oranları bölge bölge detaylandırıldı. Mehmet Harmancı (TDP) yüzde 44,99, Mehmet Aktunç (UBP) yüzde 48,53 ve Deniz Demircioğlu (DP) yüzde 4,58 oy aldı. Ali Karavezirler (CTP) yüzde 54,61, İsmail Çeler (UBP) yüzde 38,72, Emete Gözügüzelli (DP) yüzde 5,53 ve Kamil Erdoğan Meren (Bağımsız) yüzde 1,13 oranında oy oranına ulaştı.",
-    "Diğer bölgelerdeki sonuçlara göre Damla Soyalp (CTP) yüzde 22,89, Hüseyin Amcaoğlu (UBP) yüzde 77,11 oy alırken; Bülent Bebek (UBP) yüzde 38,24, Ahmet Zort (Bağımsız) yüzde 61,76 oy oranında kaldı. Süleyman Uluçay (CTP) yüzde 55,06, Koral Bozkurt (UBP) yüzde 44,94 oy oranına sahip oldu. Ahmet Latif (CTP) yüzde 58,54, Hasan Adahan (UBP) yüzde 41,46 oy aldı.",
-    "Şemsi Oyuncu (CTP) yüzde 43,38, Tanyel Öztemiz (UBP) yüzde 14,57, Ali Bakır (Bağımsız) yüzde 4,30, Atalay Talaykurt (Bağımsız) yüzde 7,62, Mustafa Zurnacılar (Bağımsız) yüzde 16,56 ve Muharrem Kuşaf (Bağımsız) yüzde 13,58 oy oranları ile seçimi tamamladı. Mehmet Ali Tunçbilek (UBP) yüzde 10,91, Yüksel Çelebi (CTP) yüzde 80,00 ve Selahettin Çollo (Bağımsız) yüzde 9,09 oy oranlarına ulaştı. Bekir Paşaoğlu (UBP) yüzde 20,00, Murat Şenkul (CTP) yüzde 80,00 oy aldı.",
-    "İbrahim Erbildim (UBP) yüzde 19,36, Turan Rahvancıoğlu (CTP) yüzde 26,13 ve Fırat Ataser (Bağımsız) yüzde 54,51 oy oranlarıyla sandıktan çıktı. Reşat Kansoy (CTP) yüzde 52,74, Mahmut Özçınar (UBP) yüzde 38,70 ve Tansay Doğu (Bağımsız) yüzde 8,66 oy aldı. Hasan Sadıkoğlu (UBP) yüzde 42,86, Sermet Nereli (CTP) yüzde 57,14 oy oranına ulaştı. Salih Ruso (CTP) yüzde 30,94, Halil Kasım (UBP) yüzde 67,15 ve Alpaslan Baysal (Bağımsız) yüzde 1,92 oy aldı.",
-    "Aziz Kaya (CTP) yüzde 63,29, Hasan Öksüz (UBP) yüzde 21,31 ve Nazım Ced (Bağımsız) yüzde 15,84 oy oranlarıyla seçimi tamamladı. Damla Soyalp (CTP) yüzde 22,89, Hüseyin Amcaoğlu (UBP) yüzde 7,11 oy oranında kaldı. Son olarak Fatma Çimen Tuğlu (UBP) yüzde 28,89, Cemil Sarıçizmeli (CTP) yüzde 64,44 ve Mustafa Doğan (Bağımsız) yüzde 6,67 oy oranları ile seçim sonuçları netleşmiş oldu."
-   ],
-   "n": [
-    "Yerel yönetimlerin belirlenmesiyle bölgedeki idari yapı ve hizmet süreçleri netleşti.",
-    "Seçim sonuçları, seçmen iradesinin belediye başkanlıklarına yansımasını gösteren resmi verileri içeriyor."
-   ],
-   "t": "2026-12-06T19:14:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/s-e-c-i-m-e-k-a-t-i-l-i-m.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1cz9hlb"
-   ]
-  },
-  {
-   "id": "gn-5in2a7",
-   "kat": "Güney",
-   "b": "Kiralık katil soruşturmasında yeni bulgular: Ukraynalı ve Rum şüphelilerin bağlantısı",
-   "s": "Güney Kıbrıs'ta beş kişiye yönelik planlanan suikast girişimiyle ilgili soruşturma derinleşiyor; gözaltına alınan yeni şüphelilerin İsveçli çiftle bağlantısı araştırılıyor.",
-   "p": [
-    "Güney Kıbrıs'ta gerçekleştirilmesi planlanan kiralık katil cinayetleri ile ilgili soruşturma kapsamında yeni detaylar gün yüzüne çıkmaya devam ediyor. Son iki gün içerisinde, biri Güney Kıbrıs'ta yerleşik 35 yaşındaki bir Ukrayna vatandaşı, diğeri ise 23 yaşındaki bir Rum olmak üzere iki kişi daha polis tarafından gözaltına alındı.",
-    "Ukraynalı şüpheli, Baf'ta tehlikeli araç kullandığı gerekçesiyle polis tarafından durduruldu. Baf Polis Müdürlüğü'ne götürülen şahsın cep telefonunda yapılan incelemelerde, daha önce tutuklanan ve beş kişiye yönelik suikast planladıkları gerekçesiyle sekiz gün tutuklu bulunan 24 yaşındaki İsveçli erkek ile 22 yaşındaki İsveçli kadının fotoğrafları ele geçirildi.",
-    "Polis ekipleri, Ukraynalı şüphelinin cep telefonunu detaylı inceleme için uzmanlara gönderdi. Bu incelemelerin temel amacı, İsveçli çiftin fotoğraflarını gönderen kişiyi tespit etmek ve bu kişinin hem Ukraynalı şüpheliyle hem de İsveçli çiftle olan bağlantısını netleştirmektir.",
-    "35 yaşındaki Ukraynalı şüpheli, sabah saatlerinde Baf Bölge Mahkemesi'ne çıkarıldı. Mahkeme, şüpheli hakkında iki günlük tutukluluk emri verilmesine hükmetti.",
-    "Aynı günün ilerleyen saatlerinde, 23 yaşındaki bir Rum şüpheli daha yakalandı. Bu kişinin, İsveçli çiftin yakalandığı sırada içinde bulundukları ve içerisinde dolu bir tabancanın ele geçirildiği aracın sahibi olduğu iddia ediliyor.",
-    "23 yaşındaki Rum şüphelinin, soruşturmanın selameti açısından yarın mahkemeye çıkarılması bekleniyor. Beş kişiyi hedef alan bu ciddi kiralık katil davası ile ilgili polisin yürüttüğü çalışmalar titizlikle devam ediyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta organize suç örgütlerinin faaliyetlerine dair ciddi bir güvenlik zafiyeti ve tehdit oluşturduğunu göstermektedir.",
-    "Olayın uluslararası bir boyuta sahip olması ve farklı ülke vatandaşlarının karıştığı bir suikast planı olması, bölgedeki suç ağlarının karmaşıklığını gözler önüne sermektedir."
-   ],
-   "t": "2026-12-06T18:57:04.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/images-5.jpeg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-5in2a7"
    ]
   }
  ]
