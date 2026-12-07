@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TOP 10 Anket Yönetimi – TVplas</title>
+<style>
+  :root { --bg:#0f1420; --kart:#182032; --cizgi:#2a3550; --yazi:#e8ecf4; --soluk:#93a0bb; --vurgu:#f5b400; --kirmizi:#e5484d; --yesil:#30a46c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg); color:var(--yazi); }
+  header { padding:16px 20px; border-bottom:1px solid var(--cizgi); display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:20px; }
+  header h1 span { color:var(--vurgu); }
+  header .hafta { color:var(--soluk); font-size:14px; }
+  main { max-width:900px; margin:0 auto; padding:16px; }
+  section { background:var(--kart); border:1px solid var(--cizgi); border-radius:12px; padding:16px; margin-bottom:16px; }
+  h2 { margin:0 0 12px; font-size:16px; }
+  input { background:#0b1018; color:var(--yazi); border:1px solid var(--cizgi); border-radius:8px; padding:9px 10px; font-size:15px; }
+  button { cursor:pointer; border:0; border-radius:8px; padding:9px 14px; font-size:14px; font-weight:600; background:#2a3550; color:var(--yazi); }
+  button:hover { filter:brightness(1.15); }
+  button.ana { background:var(--vurgu); color:#111; }
+  button.tehlike { background:var(--kirmizi); color:#fff; }
+  button.kucuk { padding:6px 10px; font-size:13px; }
+  .satir { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .satir input { flex:1 1 200px; }
+  #mesaj { min-height:22px; margin:0 0 12px; font-size:14px; }
+  #mesaj.hata { color:#ff8a8d; } #mesaj.tamam { color:#6ee7a8; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--cizgi); vertical-align:middle; }
+  th { color:var(--soluk); font-weight:500; }
+  td.oy { text-align:right; font-variant-numeric:tabular-nums; width:50px; }
+  td.islem { white-space:nowrap; text-align:right; }
+  tr.pasif td.ad { opacity:.45; text-decoration:line-through; }
+  .rozet { display:inline-block; font-size:11px; padding:2px 6px; border-radius:6px; background:#3a2a10; color:var(--vurgu); margin-left:6px; text-decoration:none; }
+  td.ad input { width:100%; margin:2px 0; padding:6px 8px; font-size:14px; }
+  .not { color:var(--soluk); font-size:13px; line-height:1.5; }
+  details { margin-top:8px; } summary { cursor:pointer; }
+  ol { margin:6px 0 10px 20px; padding:0; }
+  #panel { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🏆 <span>TOP 10</span> Müzik Klipleri Anketi – Yönetim</h1>
+  <div class="hafta" id="hafta"></div>
+</header>
+<main>
+  <p id="mesaj"></p>
+
+  <section id="giris">
+    <h2>Giriş</h2>
+    <form class="satir" id="girisForm">
+      <input type="password" id="sifre" placeholder="Yönetim şifresi" autocomplete="current-password" required>
+      <button class="ana" type="submit">Giriş</button>
+    </form>
+    <p class="not">Şifre bu cihazda hatırlanır. Ortak bilgisayarda işiniz bitince "Çıkış"a basın.</p>
+  </section>
+
+  <div id="panel">
+    <section>
+      <h2>Yeni sanatçı / klip ekle</h2>
+      <form class="satir" id="ekleForm">
+        <input id="yeniSanatci" placeholder="Sanatçı (ör. BESİM SAHİL)" required maxlength="80">
+        <input id="yeniSarki" placeholder="Şarkı (ör. CEMALIM)" required maxlength="80">
+        <button class="ana" type="submit">Ekle</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Adaylar <span class="not" id="sayac"></span></h2>
+      <p class="not">Liste alfabetik sıralıdır. <b>Çıkar</b>: adayı oylamadan geçici olarak çıkarır (oyları saklanır, "Geri al" ile döner). <b>Sil</b>: adayı ve bu haftaki oylarını kalıcı olarak siler.</p>
+      <table>
+        <thead><tr><th>Sanatçı – Şarkı</th><th style="text-align:right">Oy</th><th></th></tr></thead>
+        <tbody id="liste"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Oyları sıfırla</h2>
+      <p class="not">Oylar her <b>perşembe 00:00</b>'da (Kıbrıs saati) kendiliğinden sıfırlanır; biten haftanın ilk 10'u arşive yazılır. Haftanın ortasında elle yeni haftaya başlamak isterseniz aşağıdaki tuşu kullanın.</p>
+      <div class="satir">
+        <button class="tehlike" id="sifirla">Tüm oyları şimdi sıfırla</button>
+        <button id="yenile">Listeyi yenile</button>
+        <button id="cikis">Çıkış</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Geçmiş haftalar</h2>
+      <div id="arsiv" class="not">Henüz arşiv yok.</div>
+    </section>
+  </div>
+</main>
+<script>
+const API = "https://2-29-142-134.sslip.io/anket/api/yonetim";
+const ANAHTAR = "tvplas_anket_sifre";
+const $ = id => document.getElementById(id);
+let sifre = localStorage.getItem(ANAHTAR) || "";
+let duzenlenen = null;
+
+function mesaj(t, tur) { const m = $("mesaj"); m.textContent = t || ""; m.className = tur || ""; }
+function kac(s) { return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c])); }
+const trSira = (a, b) => (a.sanatci + " " + a.sarki).localeCompare(b.sanatci + " " + b.sarki, "tr");
+
+async function istek(govde) {
+  let r;
+  try {
+    r = await fetch(API, { method:"POST", headers:{ "Content-Type":"application/json", "X-Sifre":sifre }, body:JSON.stringify(govde) });
+  } catch (e) { throw new Error("Sunucuya ulaşılamadı."); }
+  let d = {}; try { d = await r.json(); } catch (e) {}
+  if (r.status === 403) { localStorage.removeItem(ANAHTAR); girisGoster(); }
+  if (!r.ok) throw new Error(d.mesaj || ("Hata " + r.status));
+  return d;
+}
+
+function girisGoster() { $("panel").style.display = "none"; $("giris").style.display = ""; }
+
+function ciz(d) {
+  $("giris").style.display = "none"; $("panel").style.display = "block";
+  $("hafta").textContent = "Bu hafta: " + (d.hafta_yazi || "") + " · Toplam " + (d.toplam || 0) + " oy";
+  const ilk10 = new Set(d.ilk10 || []);
+  const tum = (d.tum || []).slice().sort(trSira);
+  const aktif = tum.filter(a => a.aktif).length;
+  $("sayac").textContent = "(" + aktif + " oylamada" + (tum.length > aktif ? ", " + (tum.length - aktif) + " çıkarılmış" : "") + ")";
+  $("liste").innerHTML = tum.map(a => {
+    if (duzenlenen === a.id) return `<tr data-id="${a.id}"><td class="ad" colspan="2">
+        <input class="dSanatci" value="${kac(a.sanatci)}" maxlength="80"><input class="dSarki" value="${kac(a.sarki)}" maxlength="80"></td>
+        <td class="islem"><button class="kucuk ana" data-i="kaydet">Kaydet</button> <button class="kucuk" data-i="vazgec">Vazgeç</button></td></tr>`;
+    return `<tr data-id="${a.id}" class="${a.aktif ? "" : "pasif"}"><td class="ad">${kac(a.sanatci)} – ${kac(a.sarki)}${ilk10.has(a.id) ? '<span class="rozet">İLK 10</span>' : ""}</td>
+      <td class="oy">${a.oy}</td>
+      <td class="islem"><button class="kucuk" data-i="duzenle">Düzenle</button>
+        ${a.aktif ? '<button class="kucuk" data-i="cikar">Çıkar</button>' : '<button class="kucuk" data-i="geri">Geri al</button>'}
+        <button class="kucuk tehlike" data-i="sil">Sil</button></td></tr>`;
+  }).join("") || '<tr><td colspan="3" class="not">Aday yok.</td></tr>';
+
+  const ar = d.arsiv || [];
+  $("arsiv").innerHTML = ar.length ? ar.map(h => `<details><summary>${kac(h.hafta)} haftası · ${h.toplam} oy · ${h.neden === "elle" ? "elle sıfırlandı" : "hafta bitti"} (${kac((h.bitti || "").replace("T", " "))})</summary>
+      <ol>${(h.sonuc || []).map(s => `<li>${kac(s.sanatci)} – ${kac(s.sarki)} <b>(${s.oy})</b></li>`).join("")}</ol></details>`).join("") : "Henüz arşiv yok.";
+}
+
+async function calistir(govde, tamamYazi) {
+  try { const d = await istek(govde); duzenlenen = null; ciz(d); mesaj(tamamYazi || "", "tamam"); return true; }
+  catch (e) { mesaj(e.message, "hata"); return false; }
+}
+
+$("girisForm").onsubmit = async e => {
+  e.preventDefault();
+  sifre = $("sifre").value.trim();
+  if (await calistir({ islem:"liste" }, "Giriş yapıldı.")) { localStorage.setItem(ANAHTAR, sifre); $("sifre").value = ""; }
+};
+$("ekleForm").onsubmit = async e => {
+  e.preventDefault();
+  const sanatci = $("yeniSanatci").value.trim(), sarki = $("yeniSarki").value.trim();
+  if (await calistir({ islem:"ekle", sanatci, sarki }, "Eklendi: " + sanatci + " – " + sarki)) { $("yeniSanatci").value = ""; $("yeniSarki").value = ""; }
+};
+$("liste").onclick = async e => {
+  const b = e.target.closest("button[data-i]"); if (!b) return;
+  const tr = b.closest("tr"), id = tr.dataset.id, i = b.dataset.i;
+  const ad = tr.querySelector("td.ad").textContent.replace("İLK 10", "").trim();
+  if (i === "duzenle") { duzenlenen = id; return calistir({ islem:"liste" }); }
+  if (i === "vazgec") { duzenlenen = null; return calistir({ islem:"liste" }); }
+  if (i === "kaydet") return calistir({ islem:"duzenle", id, sanatci:tr.querySelector(".dSanatci").value.trim(), sarki:tr.querySelector(".dSarki").value.trim() }, "Kaydedildi.");
+  if (i === "cikar") return calistir({ islem:"cikar", id }, "Oylamadan çıkarıldı: " + ad);
+  if (i === "geri") return calistir({ islem:"geri", id }, "Oylamaya geri alındı: " + ad);
+  if (i === "sil" && confirm(ad + "\n\nBu aday ve bu haftaki oyları KALICI olarak silinecek. Emin misiniz?")) return calistir({ islem:"sil", id }, "Silindi: " + ad);
+};
+$("sifirla").onclick = () => {
+  if (confirm("Bu haftanın tüm oyları sıfırlanacak (ilk 10 arşive yazılır). Emin misiniz?")) calistir({ islem:"sifirla" }, "Oylar sıfırlandı, yeni hafta başladı.");
+};
+$("yenile").onclick = () => calistir({ islem:"liste" }, "Güncellendi.");
+$("cikis").onclick = () => { localStorage.removeItem(ANAHTAR); sifre = ""; girisGoster(); mesaj("Çıkış yapıldı."); };
+
+if (sifre) calistir({ islem:"liste" }); else girisGoster();
+</script>
+</body>
+</html>
