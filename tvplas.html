@@ -588,6 +588,9 @@ h1.tv-marka{line-height:0}
 .sahne-yan .manset{border-radius:14px;box-shadow:none;container-type:inline-size;margin-bottom:14px}   /* 2026-12-04 kullanıcı: manşet ile hava/döviz/eczane arasında boşluk */
 /* 2026-12-04 kullanıcı: "hava, döviz ve eczane bannerlerini canlı yayının alt çizgisine kadar indir" -> geniş ekranda yan sütun
    oynatıcı boyunca uzar, üç bant en alta iner (eczane bandının altı oynatıcının altıyla aynı hizada) */
+.sahne-yan .manset,.sahne-yan .canli-cerceve{cursor:pointer}
+.sahne-yan .canli-cerceve{flex:none;border-radius:14px;box-shadow:none;margin-bottom:14px}   /* 2026-12-08 manşetle yer değişince yandaki küçük yayın */
+.sahne-yan .canli-cerceve .canli-rozet{transform:scale(.8);transform-origin:top left}
 @media (min-width:981px){.sahne-yan{align-self:stretch}.sahne-yan #hava{margin-top:auto}}
 .sahne-yan .manset .mt-alt{font-size:clamp(11px,4.6cqw,16px)}
 .sahne-yan .manset .mt-rozet{font-size:clamp(9px,3.4cqw,13px)}
@@ -2254,6 +2257,29 @@ if (CANLI_USTTE) {
   akisKutu.before(mansetKutu); akisKutu.hidden = true; akisKutu.style.display = "none";
   requestAnimationFrame(mansetSigdir);
   canliAcik = true; canliAc();
+  // 2026-12-08 kullanıcı: "manşet ekranına tıkladığım zaman canlı yayın ekranı ile yer değişsin".
+  // Yandaki küçük manşete tıklanınca manşet üste, canlı yayın yana geçer; yandaki küçük yayına tıklanınca geri döner.
+  // Büyük (üstteki) manşete tıklamak eskisi gibi haberi açar. Yayın, öğeler yer değiştirirken kesilmeden sürer.
+  const yerDegis = () => {
+    const yer = document.createComment("");
+    mansetKutu.replaceWith(yer);
+    canliCerceve.replaceWith(mansetKutu);
+    yer.replaceWith(canliCerceve);
+    const yandaYayin = !!canliCerceve.closest(".sahne-yan");
+    canliCerceve.title = yandaYayin ? "Canlı yayını büyütmek için tıklayın" : "";
+    mansetKutu.title = yandaYayin ? "" : "Manşeti büyütmek için tıklayın";
+    canliKutu.querySelector("video")?.play().catch(() => {});
+    requestAnimationFrame(mansetSigdir);
+  };
+  mansetKutu.title = "Manşeti büyütmek için tıklayın";
+  mansetKutu.addEventListener("click", e => {
+    if (!mansetKutu.closest(".sahne-yan") || e.target.closest(".manset-ok,.manset-sayfalar,.manset-fb")) return;
+    e.preventDefault(); e.stopPropagation(); yerDegis();
+  }, true);
+  canliCerceve.addEventListener("click", e => {
+    if (!canliCerceve.closest(".sahne-yan") || e.target.closest(".ses-ac,.tam")) return;
+    e.preventDefault(); e.stopPropagation(); yerDegis();
+  }, true);
 }
 // Yayın akışındaki "Şu an yayında" da canlı yayını açar; portal.../tvplas.html#canli bağlantısı doğrudan canlı yayınla açılır
 const canliMenuAc = () => CANLI_USTTE ? canliCerceve.scrollIntoView({ behavior: "smooth", block: "center" })
