@@ -1,7 +1,58 @@
 {
- "guncel": "2026-12-08T05:28:09.087Z",
+ "guncel": "2026-12-08T05:42:16.222Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-3x6hhy",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Dondurucu Soğuklar: Kar ve Sert Rüzgarlar Bekleniyor",
+   "s": "Güney Kıbrıs'ı etkileyen soğuk hava kütlesi nedeniyle iç bölgelerde sıcaklıkların sıfır dereceye düşmesi, dağlık alanlarda ise kar yağışı bekleniyor.",
+   "p": [
+    "Bölgeyi geçici olarak etkileyen soğuk hava kütlesi nedeniyle hava şartlarında belirgin değişiklikler yaşanıyor. Bugün gökyüzünde yer yer artan bulutlanmalar görülürken, Troodos Dağları'nın güney kesimlerinde tek tük hafif yağmurlar düşebileceği öngörülüyor. Dağlık bölgelerde ise hafif kar yağışlarının gerçekleşmesi bekleniyor.",
+    "Rüzgarların yönü kuzeybatıdan kuzeydoğuya doğru olacak ve hızı 3 ile 4 Bofor arasında hafif ile orta şiddette esecek. Adanın doğu yarısında rüzgarın zaman zaman 4 ile 5 Bofor şiddetine ulaşması ve yer yer 6 Bofor hızında hamleler yapması bekleniyor. Deniz durumu ise güney kıyılarda hafif çalkantılı, diğer kıyı bölgelerinde ise çalkantılı olacak.",
+    "Sıcaklık değerleri bugün iç bölgelerde 10 derece, kıyı şeritlerinde 12 derece civarında seyredecek. Yüksek dağlık bölgelerde ise sıcaklığın 1 dereceye kadar düşmesi ve yerel olarak don olaylarının görülmesi bekleniyor. Gece saatlerinde ise hava genel olarak açık olacak, ancak kıyı bölgelerinde geçici bulutlanmalar yaşanabilecek.",
+    "Gece boyunca rüzgarlar kademeli olarak değişken ve 2 ile 3 Bofor şiddetinde hafif esintilere dönüşecek. Deniz durumu ise en fazla hafif çalkantılı seviyede kalacak. Sıcaklıklar gece saatlerinde iç bölgelerde 0 dereceye, güneydoğu ve doğu kıyılarında 2 dereceye, diğer kıyı bölgelerinde 4 dereceye ve yüksek dağlarda ise eksi 5 dereceye kadar gerileyecek.",
+    "Don olaylarının sadece dağlık bölgelerde değil, aynı zamanda yerel olarak ovalarda da meydana gelmesi bekleniyor. Çarşamba günü havanın zaman zaman parçalı bulutlu olacağı, özellikle batı ve kuzey kesimlerde yerel hafif yağmurlar görüleceği tahmin ediliyor. Dağlık bölgelerde ise hafif kar yağışlarının devam etmesi öngörülüyor.",
+    "Perşembe günü özellikle batı, güneybatı ve kuzey bölgelerinde tek tük yağmurlar bekleniyor. Cuma günü ise gökyüzünün çoğunlukla bulutlu olacağı, adanın özellikle batı yarısında yerel yağmurlar ve hatta gök gürültülü sağanakların görülebileceği belirtiliyor. Sıcaklıkların Cuma gününe kadar kademeli olarak hissedilir şekilde artarak mevsim normallerine yaklaşması bekleniyor.",
+    "Troodos Dağları'nın en yüksek zirvelerindeki kar kalınlığı, hava raporunun yayınlandığı saat itibarıyla 22 santimetre olarak kaydedildi."
+   ],
+   "n": [
+    "Sıcaklıkların sıfırın altına düşmesi ve don olaylarının ovalara kadar inmesi tarım ve günlük yaşamı etkileyebilir.",
+    "Dağlık bölgelerdeki kar yağışı ve düşük sıcaklıklar ulaşımı zorlaştırabilir.",
+    "Sert rüzgarlar ve çalkantılı deniz durumu deniz ulaşımını ve kıyı faaliyetlerini etkileyebilir."
+   ],
+   "t": "2026-12-08T05:24:32.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/02/kairos-kryo-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-3x6hhy"
+   ]
+  },
+  {
+   "id": "gn-qyh6gq",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın Çeşitli Bölgelerinde Elektrik Kesintileri Yaşandı",
+   "s": "Güney Kıbrıs'taki Vasilikos elektrik santralinde meydana gelen teknik bir arıza nedeniyle adanın çeşitli bölgelerinde elektrik kesintileri meydana geldi.",
+   "p": [
+    "Salı sabahı saatlerinde Güney Kıbrıs'ın farklı bölgelerinde elektrik kesintileri yaşandı. Söz konusu kesintilerin, Vasilikos elektrik üretim istasyonunda meydana gelen teknik bir arızadan kaynaklandığı bildirildi.",
+    "Güney Kıbrıs İletim Sistemi Operatörü Ofisi tarafından yapılan bilgilendirmeye göre, arıza sabah saat 06.40 sularında gerçekleşti. Bu saatte Vasilikos santralindeki bir üretim ünitesi tamamen devre dışı kaldı.",
+    "Devre dışı kalan üretim ünitesinin, arıza anında 115 MW kapasitede yük taşıdığı belirtildi. Ünitenin aniden durmasıyla birlikte enerji sisteminde aksamalar meydana geldi.",
+    "İletim Sistemi Operatörü, elektrik arzının yeniden sağlanması için çalışmaların aralıksız sürdürüldüğünü açıkladı. Yetkililer, elektriğin kısa bir süre içerisinde tekrar geleceğini öngörüyor.",
+    "AHK sözcüsü Hristina Papadopulu, sorunun çözümü için hızlı başlatma özelliğine sahip ünitelerin hazır bulunduğunu ifade etti. Bu ünitelerin enerji açığını kapatmak ve sorunu gidermek için devreye alınmasının beklendiği aktarıldı.",
+    "Hristina Papadopulu ayrıca, etkilenen bölgelerdeki elektrik tedarikinin kademeli olarak normale döneceğini açıkladı. Çalışmaların tamamlanmasıyla birlikte enerji akışının yeniden tesis edilmesi hedefleniyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın enerji altyapısındaki teknik sorunların günlük yaşamı ve enerji arzını etkilemesi.",
+    "Vasilikos santralindeki yüksek kapasiteli bir ünitenin devre dışı kalmasının sistem üzerindeki kritik etkisi.",
+    "Enerji krizlerine karşı hızlı başlatma ünitelerinin devreye alınma sürecinin önemi."
+   ],
+   "t": "2026-12-08T05:20:32.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/04/ahk-vlaves-5.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-qyh6gq"
+   ]
+  },
   {
    "id": "gn-1pzbgmn",
    "kat": "Güney",
@@ -5343,53 +5394,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-sgf9zj"
-   ]
-  },
-  {
-   "id": "gn-10rpnxl",
-   "kat": "Güney",
-   "b": "Lefkoşa'da trafik kazası sonrası araç alev aldı, içindekiler kayıplara karıştı",
-   "s": "Lefkoşa'da beton bariyerlere çarparak alev alan araçtaki kişilerin olay yerinden ayrıldığı belirlendi. Kazanın ardından oluşan trafik yoğunluğu nedeniyle ikinci bir kaza daha meydana geldi.",
-   "p": [
-    "Lefkoşa'da 7 Aralık 2026 tarihinde gece yarısına kısa bir süre kala büyük bir hareketlilik yaşandı. Lefkoşa bölgesindeki Arhangelu Mihail Bulvarı üzerinde seyir halindeki bir araç, beton bariyerlere şiddetli bir şekilde çarptıktan sonra alevler içinde kaldı.",
-    "Saat 23:48'de alınan ihbar üzerine bölgeye intikal eden İtfaiye Teşkilatı ekipleri, yangına müdahale etti. Yapılan çalışmalar sonucunda araçtaki yangın saat 00:14 itibarıyla kontrol altına alınarak söndürüldü.",
-    "Polis ekipleri tarafından olay yerinde yapılan incelemelerde, aracın sürücüsü ve diğer yolcuların ne aracın içerisinde ne de çevrede bulunduğu tespit edildi. Kazanın oluş şekli ve araçtaki kişilerin akıbetiyle ilgili soruşturma başlatıldı.",
-    "Yaşanan yangın nedeniyle bölgede trafik yoğunluğu oluştu. Bu yoğunluk sırasında ikinci bir trafik kazası daha meydana geldi; kontrolünü kaybeden bir sürücü, park halindeki bir araç taşıma platformuna çarptı.",
-    "İkinci kazaya karışan sürücü, İtfaiye Teşkilatı ekiplerinin yardımıyla araçtan çıkarıldı. Olay yerine çağrılan ambulansla ilk müdahalesi yapılan sürücü, detaylı tetkikler için Lefkoşa Genel Hastanesi'ne sevk edildi."
-   ],
-   "n": [
-    "Trafik kazası sonrası araçta çıkan yangının çevredeki diğer sürücüler için de risk oluşturması.",
-    "Kazaya karışan kişilerin olay yerini terk etmesi nedeniyle yürütülen polis soruşturmasının önemi.",
-    "Olay yerindeki trafik yoğunluğunun ikincil bir kazaya sebebiyet vermesi."
-   ],
-   "t": "2026-12-07T06:16:30.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2024/04/pyrosvestiki-mak.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-10rpnxl"
-   ]
-  },
-  {
-   "id": "gn-gx7ms",
-   "kat": "Güney",
-   "b": "Paralimni'de çarptığı yayayı bırakıp kaçan sürücü aranıyor",
-   "s": "Paralimni'de bir sürücü, 43 yaşındaki bir yayaya çarptıktan sonra olay yerinden kaçtı. Ağır yaralanan yaya hastanede tedavi altına alındı.",
-   "p": [
-    "Güney Kıbrıs'ın Paralimni bölgesinde meydana gelen trafik kazasında, bir sürücü çarptığı yayayı olay yerinde bırakarak kayıplara karıştı. Polis ekipleri, kazaya karışan ve olay yerinden hızla uzaklaşan sürücüyü bulmak için geniş çaplı bir soruşturma başlattı.",
-    "Kaza, 7 Aralık Pazar günü saat 20.30 sularında Paralimni'deki Ayios Panteleimonas Caddesi üzerinde gerçekleşti. Henüz kimliği belirlenemeyen sürücünün kullandığı araç, 43 yaşındaki bir yayaya çarptı.",
-    "Çarpmanın etkisiyle ağır yaralanan 43 yaşındaki yaya, olay yerine çağrılan ambulansla Gazimağusa Devlet Hastanesi'ne kaldırıldı. Hastanede yapılan ilk müdahalenin ardından hastanın kafa travması geçirdiği ve entübe edilerek yoğun bakım ünitesinde tedavi altına alındığı bildirildi.",
-    "Polis yetkilileri, kazanın ardından olay yerinden kaçan sürücünün yakalanması için halktan yardım istedi. Olayla ilgili bilgi sahibi olan veya kazaya karışan aracı gören vatandaşların, Paralimni Polis Karakolu'nun 23803027 veya 23803028 numaralı telefonlarını aramaları çağrısında bulunuldu.",
-    "Yetkililer, ihbarların ayrıca 1460 numaralı Vatandaş Hattı'na veya en yakın polis merkezine yapılabileceğini belirtti. Soruşturma kapsamında bölgedeki kamera kayıtlarının incelenmesi ve görgü tanıklarının ifadelerine başvurulması süreci devam ediyor."
-   ],
-   "n": [
-    "Olay yerinden kaçan sürücünün tespit edilmesi, adaletin sağlanması ve benzer kazaların önlenmesi açısından kritik önem taşıyor.",
-    "Ağır yaralı olan yayanın sağlık durumu, bölgedeki trafik güvenliği ve sürücülerin sorumlulukları konusundaki tartışmaları yeniden gündeme getiriyor."
-   ],
-   "t": "2026-12-07T06:05:09.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/Famagusta-general-hospital.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-gx7ms"
    ]
   }
  ]
