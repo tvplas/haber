@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-08T21:35:50.541Z",
+ "guncel": "2026-12-08T22:02:09.375Z",
  "model": "gemma-4-31b-it",
  "haberler": [
   {
@@ -1263,6 +1263,30 @@
    ]
   },
   {
+   "id": "gn-q81win",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Sağlık Sisteminin Siber Güvenliği İçin Avrupa Platformu Denendi",
+   "s": "Güney Kıbrıs'ta, Genel Sağlık Sistemi'nin (GeSY) yazılım tedarik zincirini korumak amacıyla Avrupa merkezli SYNAPSE projesi kapsamında yeni bir siber güvenlik platformunun pilot uygulaması gerçekleştirildi.",
+   "p": [
+    "Güney Kıbrıs'ta, Genel Sağlık Sistemi'nin (GeSY) yazılım tedarik zincirini korumaya yönelik yeni bir Avrupa siber güvenlik platformunun pilot uygulaması gerçekleştirildi. Dijital Güvenlik Kurumu'nun (ΑΨΑ) katıldığı Avrupa araştırma projesi SYNAPSE çerçevesinde yürütülen bu uygulama, izole bir ortamda yapıldı. Süreç boyunca gerçek hasta verileri kullanılmadı ve GeSY'nin sunduğu hizmetlerin işleyişi herhangi bir şekilde etkilenmedi.",
+    "Uygulama kapsamında, kaynak kodun yetkisiz şekilde değiştirilmesi ve yazılım kurulum sürecinin ele geçirilmesi gibi olası siber saldırı senaryoları incelendi. Tehditlerin erken tespiti, olaylara müdahale, etkilerin sınırlandırılması, üçüncü taraf tedarikçilerden kaynaklanan risklerin yönetimi ve olay raporlama kapasiteleri değerlendirildi. Çalışmalar, GeSY'nin temel teknik sistemlerini geliştiren ve bakımını üstlenen Nodalpoint Systems firması ile iş birliği içinde yürütüldü; zira GeSY'nin sürekli güncellenen yazılımlara dayanması, sağlık hizmetlerinin kesintisiz sunumu için bu süreçlerin güvenliğini kritik hale getiriyor.",
+    "Dijital Güvenlik Kurumu, olayların bildirileceği yetkili makam olarak katılım sağlayarak platformun ürettiği raporların eksiksiz, zamanında ve mevzuata uygun olup olmadığını denetledi. Kurum ayrıca, projenin sunduğu çözümlerin kritik sektörlerdeki kuruluşlar tarafından kullanılıp kullanılamayacağını ve ulusal makamların denetim ile uyum izleme çalışmalarını destekleyip desteklemediğini analiz etti. \"Horizon Europe\" programı tarafından finanse edilen ve Aralık 2026'da tamamlanacak olan SYNAPSE projesi, sekiz Avrupa ülkesinden 14 ortağın oluşturduğu bir konsorsiyum tarafından kapsamlı bir risk yönetimi platformu geliştirmek ve siber dayanıklılığı artırmak amacıyla yürütülüyor.",
+    "Yapay zekayı kullanan platform; siber tehdit analizleri, erken uyarı sistemleri ve tehdit tespiti imkanları sunarken, olaylara müdahalenin otomatikleştirilmesini ve operasyonel sürekliliğin yönetimini destekliyor. Sistem aynı zamanda teknik ve mali risk değerlendirme araçlarının yanı sıra kurumlar ve üye devletler arasında bilgi ve rapor paylaşımı imkanı sağlıyor. Dijital Güvenlik Kurumu ise projede ulusal siber güvenlik yetkili makamı, denetleyici kurum ve Ulusal CSIRT-CY deneyimlerini kullanarak araştırma ve danışmanlık rolü üstlendi. Kurum, platformun olay bildirim fonksiyonlarının gerçek yükümlülüklere uygun olması için Avrupa NIS2 Direktifi gerekliliklerini konsorsiyuma iletti ve kurumlar arası bilgi paylaşımı ile erken uyarı süreçlerinin tasarımına katkı sağladı.",
+    "İletişim Komiseri Marios Pieri, \"Yazılım tedarikçileri üzerinden gerçekleştirilen saldırılar, günümüzde kritik hizmetler için en ciddi tehditlerden biridir\" diyerek, \"SYNAPSE'e katılımımızla, her vatandaşı ilgilendiren bir sistem olan GeSY'nin korunması ve olayların erken raporlanması konusunda kuruluşlarla iş birliği yaparak pratik deneyim kazandık\" ifadelerini kullandı. Projenin tamamlanmasıyla birlikte, sağlık sektörü dahil olmak üzere pilot ortamlarda doğrulanan ve aşamalı versiyonlarla geliştirilen kapsamlı bir platform teslim edilecek. Bu süreç, Güney Kıbrıs için kritik bir ulusal sağlık hizmetinin yazılım tedarik zincirini koruma metodolojisi ve NIS2 uyumu için araçların değerlendirilmesi konusunda önemli bir deneyim sağladı."
+   ],
+   "n": [
+    "Kritik sağlık altyapısının siber saldırılara karşı korunması hedefleniyor.",
+    "Yapay zeka destekli erken uyarı ve müdahale sistemleri test ediliyor.",
+    "Avrupa Birliği'nin NIS2 Direktifi'ne uyum süreci hızlandırılıyor."
+   ],
+   "t": "2026-12-08T16:00:50.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2024/09/gesi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-q81win"
+   ]
+  },
+  {
    "id": "gh-1fdpct",
    "kat": "Kıbrıs",
    "b": "Taçoy: Halkın mesajı net, bahane değil çözüm üretmeliyiz",
@@ -1681,6 +1705,32 @@
    ]
   },
   {
+   "id": "gh-v9dklf",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de Tarihi Seçim Katılımı: YSK Başkanı Özerdağ Süreci Değerlendirdi",
+   "s": "KKTC'de ilk kez birlikte gerçekleştirilen milletvekilliği ve yerel seçimlerin ardından YSK Başkanı Bertan Özerdağ, katılım oranlarının tarihin en yüksek seviyesine ulaştığını açıkladı.",
+   "p": [
+    "KKTC'de ilk kez beraber düzenlenen Milletvekilliği Erken Genel Seçimi ve Yerel Kuruluş Organları Genel Seçimleri tamamlandı. Sürecin ardından gözler kesin sonuçların ilan edilmesine, mazbataların verilmesine ve yeni Meclis'in göreve başlamasına çevrildi. Cumhuriyet Meclisi, sonuçların Resmi Gazete'de yayımlanmasını takip eden 10'uncu günde toplanacak ve milletvekilleri ant içerek görevlerine başlayacak, ardından yeni hükümetin kurulması için gerekli süreç işletilecek.",
+    "6 Aralık'ta yapılan seçimleri değerlendiren Yüksek Seçim Kurulu (YSK) Başkanı Bertan Özerdağ, iki seçimin aynı anda yapılmasının yoğun bir iş yükü getirdiğini belirtti. Özerdağ, \"KKTC tarihinde en fazla seçmenin oy kullandığı seçimi başarıyla tamamlamaktan memnuniyet duyuyoruz.\" ifadesini kullandı. Toplam 161 bin 632 seçmenin sandığa gittiği seçimlerde, yüzde 71'lik katılım oranıyla 2009 yılından bu yana en yüksek seviyeye ulaşıldı.",
+    "Bir önceki milletvekilliği genel seçiminde 117 bin 5 seçmenin oy kullandığını hatırlatan Özerdağ, bu seçimde yaklaşık 45 bin daha fazla seçmenin katılım sağladığını vurguladı. Ayrıca, 2022 yılındaki seçimlerde yüzde 9,91 olan geçersiz oy oranının, bu seçimde 8 bin 808 oy ile yüzde 5,45'e gerilediğini açıkladı. Özerdağ, karma oyun kaldırılması ve oy verme kabinlerine asılan bilgilendirme afişlerinin bu düşüşte etkili olduğunu belirtti.",
+    "Ülkede ilk defa milletvekilliği, belediye başkanlığı, belediye meclis üyeliği, muhtarlık ve ihtiyar heyeti üyeliği olmak üzere beş farklı seçimin beraber yapıldığını kaydeden Özerdağ, aday sayısının fazlalığı nedeniyle yoğun bir çalışma yürütüldüğünü söyledi. Seçim günü saat 11.00'den sonra katılımın arttığını belirten YSK Başkanı, bazı sandıklarda yoğunluk yaşansa da seçmenlerin iradelerini demokratik şekilde ortaya koyduğunu ifade etti.",
+    "Muhtarlık ve ihtiyar heyeti seçimlerine yönelik bazı itirazlar olsa da milletvekilliği seçiminin sonucunu etkileyecek bir itirazın bulunmadığını açıklayan Özerdağ, kesin sonuçların bugün veya yarın Resmi Gazete'de yayımlanmasının beklendiğini söyledi. Kesin sonuçların ilanının hemen ardından seçilen kişilere mazbatalarının verileceğini ekledi.",
+    "Sayım ve döküm işlemlerinin yanı sıra bazı sandıklarda yaşanan aksaklıkların sonuçların açıklanmasını geciktirdiğini belirten Özerdağ, sürecin şeffaf ve güvenli yürütüldüğünü vurguladı. Oy pusulalarının yırtılması ve fotoğraflarının çekilmesi gibi münferit olaylar dışında, propaganda döneminde ve seçim günü asayişi bozucu herhangi bir durumla karşılaşılmadığını bildirdi.",
+    "Basın kuruluşlarının yayın yasakları konusunda sorumlu davrandığını ve herhangi bir ihlal tespit edilmediğini belirten Özerdağ, basın mensuplarına teşekkür etti. Ayrıca seçimlerin başarıyla tamamlanmasında emeği geçen YSK çalışanlarına, ilçe seçim kurulu başkan ve üyelerine, sandık görevlilerine ve polis mensuplarına şükranlarını sundu."
+   ],
+   "n": [
+    "KKTC tarihinde ilk kez beş farklı seçim aynı anda yapılarak rekor katılım oranına ulaşıldı.",
+    "Seçmen bilgilendirme çalışmaları ve sistem değişiklikleri sayesinde geçersiz oy oranında ciddi bir düşüş yaşandı.",
+    "Demokratik sürecin sorunsuz tamamlanmasıyla yeni Meclis ve hükümetin kurulma aşamasına geçildi."
+   ],
+   "t": "2026-12-08T14:41:00.000Z",
+   "g": "https://kibrisgenctvcom.teimg.com/crop/1280x720/kibrisgenctv-com/uploads/2026/12/1796733247140-o-z-e-r-d-a-g.jpg",
+   "gk": "Fotoğraf: Kıbrıs Genç TV",
+   "u": [
+    "v9dklf"
+   ]
+  },
+  {
    "id": "gn-154ul6j",
    "kat": "Güney",
    "b": "Sıla Usar İncirli'den yolsuzluk ve sahte diploma açıklaması",
@@ -1857,6 +1907,54 @@
    ]
   },
   {
+   "id": "gh-1nvqi82",
+   "kat": "Kıbrıs",
+   "b": "Sıla Usar İncirli: Perşembe Öğleden Sonraki Dersleri Kaldıracağız",
+   "s": "CTP Genel Başkanı Sıla Usar İncirli, eğitimde planladıkları değişikliklerle perşembe günleri öğleden sonraki derslerin kaldırılacağını ve okul etkinliklerinin çeşitlendirileceğini açıkladı.",
+   "p": [
+    "CTP Genel Başkanı Sıla Usar İncirli, Kanal SİM ekranlarında Mert Özdağ ve Meyil Adakul'un sorularını yanıtladığı bir yayına katıldı. İncirli, bu özel programda yeni dönemde eğitim alanında hayata geçirmeyi planladıkları projeleri ve atacakları adımları detaylandırdı.",
+    "Mevcut tam gün eğitim uygulamasını eleştiren İncirli, hükümetin göreve gelmesiyle birlikte perşembe günleri öğleden sonra gerçekleştirilen derslerin kaldırılacağını duyurdu. Bu kararın, yeterli hazırlık süreci tamamlanmadan uygulanan mevcut sistemin yarattığı zorlukları gidermek amacıyla alındığını belirtti.",
+    "Uygulamanın öğrenciler, öğretmenler ve veliler üzerinde olumsuz etkiler yarattığını savunan İncirli, durumu şu sözlerle ifade etti: “Çocuklar okulda perişan oluyor. Öğretmenler de perişan oluyor. Veliler de perişan oluyor”.",
+    "Bazı okullarda perşembe öğleden sonra ders yapılmadığını ancak bazılarında programın devam ettiğini hatırlatan İncirli, yapılacak düzenleme kapsamında okullara gerekli hazırlıkları tamamlamaları için süre tanınacağını ekledi.",
+    "Tam gün eğitim anlayışlarının mevcut sistemden farklı olduğunu vurgulayan İncirli, temel hedeflerinin ders saatlerini artırmak değil, eğitimi daha verimli hale getirmek olduğunu söyledi. Öğrencilerin okulda geçirdikleri sürenin uzunluğundan ziyade, kazandıkları bilgi ve becerilerin artırılmasını amaçladıklarını belirtti.",
+    "Öğleden sonraki zaman dilimlerinin spor, kültür ve sanat etkinliklerine ayrılacağını açıklayan İncirli, bu süreçte spor federasyonları ile kültür-sanat dernekleriyle iş birliği yapılacağını bildirdi. Özellikle masa tenisi ve bisiklet federasyonlarını örnek göstererek, öğrencilerin sosyal ve sportif faaliyetlere katılımının artırılacağını ifade etti.",
+    "Planlanan bu etkinliklerin öğretmenlere ek bir sorumluluk getirmeyeceğini belirten İncirli, yapılacak iş birlikleri sayesinde bu yükün paylaşılacağını kaydetti. Okulların sadece ders işlenen yerler değil, öğrencilerin farklı alanlarda kendilerini geliştirebileceği sosyal ortamlar haline getirilmesinin hedeflendiğini sözlerine ekledi."
+   ],
+   "n": [
+    "Eğitim sisteminde yapılması planlanan yapısal değişikliklerin öğrenciler, öğretmenler ve veliler üzerindeki yükü azaltması bekleniyor.",
+    "Okulların sadece akademik eğitim verilen yerler değil, sosyal, kültürel ve sportif bir gelişim merkezi haline getirilmesi hedefleniyor.",
+    "Eğitimde verimliliğin artırılması için ders saatlerinin çoğaltılması yerine beceri odaklı bir yaklaşımın benimsenmesi öngörülüyor."
+   ],
+   "t": "2026-12-08T14:18:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/incirli-herkesin-hukumetini-kuracagiz.jpeg",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "1nvqi82"
+   ]
+  },
+  {
+   "id": "gh-1dejxw4",
+   "kat": "Kıbrıs",
+   "b": "DEM Parti'den bağımsız, federal, birleşik ve askersiz Kıbrıs desteği",
+   "s": "DEM Parti, Kıbrıs'ın bağımsız, federal, birleşik ve askersiz bir yapıya kavuşmasını desteklediğini açıkladı.",
+   "p": [
+    "DEM Parti, Kıbrıs'ın gelecekteki siyasi statüsüne ilişkin görüşlerini kamuoyuyla paylaştı. Parti, adanın yönetim biçimi hakkında belirli kriterler öne sürdü.",
+    "Yapılan açıklamada, Kıbrıs'ın bağımsız bir yapıya sahip olmasının desteklendiği ifade edildi. Bu durum, partinin çözüm önerilerinin temelini oluşturdu.",
+    "Siyasi model önerileri kapsamında, federal ve birleşik bir Kıbrıs yapısının desteklendiği vurgulandı. Bu modelin adanın geleceği için uygun olduğu belirtildi.",
+    "Açıklamanın bir diğer önemli noktası ise askersiz bir Kıbrıs hedefiydi. Adanın askeri varlıklardan arındırılmış bir yapıya kavuşması gerektiği dile getirildi."
+   ],
+   "n": [
+    "DEM Parti'nin Kıbrıs politikasına dair net bir duruş sergilemesi.",
+    "Adanın geleceği için federal ve askersiz bir modelin savunulması."
+   ],
+   "t": "2026-12-08T14:14:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.jHG0ErCs_SOv9KUqeesAaw&pid=News",
+   "gk": "Fotoğraf: Star Kıbrıs",
+   "u": [
+    "1dejxw4"
+   ]
+  },
+  {
    "id": "gn-ej5eyh",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta Akaryakıt Markalarının Ortalama Fiyatları Açıklandı",
@@ -1879,6 +1977,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-ej5eyh"
+   ]
+  },
+  {
+   "id": "gh-53wjdg",
+   "kat": "Kıbrıs",
+   "b": "Annita Dimitriu: Kıbrıs ve Ukrayna İçin Aynı Uluslararası Hukuk İlkeleri Uygulanmalı",
+   "s": "Annita Dimitriu, Ukrayna'nın toprak bütünlüğünün savunulması için katıldığı zirvede, Kıbrıs için de benzer uluslararası hukuk ilkelerinin işletilmesi gerektiğini savundu.",
+   "p": [
+    "Annita Dimitiru, düzenlenen zirve çerçevesinde önemli açıklamalarda bulundu. Dimitiru, Ukrayna’nın toprak bütünlüğünün korunması ve Rusya tarafından gerçekleştirilen işgalin kınanması amacıyla bu zirvede yer aldıklarını belirtti.",
+    "Konuşmasında Kıbrıs meselesine de değinen Dimitiru, adanın 52 yıldır Türkiye’nin sözde \"İşgali altında olduğu\" yönünde iddialarda bulundu. Bu durumun uluslararası hukuk çerçevesinde ele alınması gerektiğini vurguladı.",
+    "Kıbrıs Cumhuriyeti’nin bağımsızlığına ve toprak bütünlüğüne saygı gösterilmesini talep ettiklerini ifade eden Dimitiru, bu konudaki beklentilerini net bir şekilde ortaya koydu.",
+    "Uluslararası toplumun tutumunu eleştiren Dimitiru, \"Çifte standart uygulamasından vazgeçilesini istiyoruz\" sözleriyle tepkisini dile getirdi.",
+    "Dimitiru, Ukrayna örneğinde olduğu gibi, Kıbrıs için de aynı hukuki standartların ve temel ilkelerin uygulanmasının önemine dikkat çekti.",
+    "Zirve boyunca savunulan temel ilkelerin tüm bölgeler için eşit şekilde işletilmesi gerektiğini savunan Dimitiru, bağımsızlık vurgusunu yineledi."
+   ],
+   "n": [
+    "Kıbrıs ve Ukrayna krizleri arasında uluslararası hukuk açısından benzerlik kurulması.",
+    "Uluslararası ilişkilerde \"çifte standart\" uygulandığı iddiasının gündeme gelmesi.",
+    "Kıbrıs Cumhuriyeti'nin toprak bütünlüğü ve bağımsızlık taleplerinin uluslararası bir zirvede yinelenmesi."
+   ],
+   "t": "2026-12-08T14:05:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.Ukgqodpvb5dF_cwGg2eqOw&pid=News",
+   "gk": "Fotoğraf: Star Kıbrıs",
+   "u": [
+    "53wjdg"
    ]
   },
   {
@@ -1905,6 +2028,30 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-4q8akj"
+   ]
+  },
+  {
+   "id": "gh-qo39mm",
+   "kat": "Kıbrıs",
+   "b": "Alişan Şan seçim sonrası destek veren vatandaşlara teşekkür etti",
+   "s": "UBP Lefkoşa Milletvekili Alişan Şan, seçim sürecinde kendisine destek olan vatandaşlara teşekkür ederek halka hizmet etmeye devam edeceğini açıkladı.",
+   "p": [
+    "UBP Lefkoşa Milletvekili Alişan Şan, seçim döneminde kendisini destekleyen vatandaşlara yönelik bir teşekkür mesajı yayımladı. Şan, bu süreçte yanındaki olan herkese şükranlarını sundu.",
+    "Seçim çalışmaları boyunca kendisini evlerinde misafir eden kişilere teşekkür eden Şan, düşüncelerini paylaşan ve desteklerini esirgemeyen tüm vatandaşlara minnettar olduğunu belirtti.",
+    "Halka hizmet etmeyi her zaman temel bir sorumluluk olarak gördüğünü vurgulayan Alişan Şan, görev bilincinin altını çizdi. Vatandaşların ihtiyaçlarına cevap vermenin öncelikleri olduğunu ifade etti.",
+    "Gelecek dönemde de vatandaşları dinlemeye devam edeceğini kaydeden Şan, sorunlara çözüm üretme konusundaki kararlılığını sürdüreceğini bildirdi. Halkın her zaman yanında olmaya devam edeceğini sözlerine ekledi.",
+    "Seçim sonuçlarının hem ülke genelinde hem de halk nezdinde hayırlı olmasını temenni eden Şan, iyi dileklerini paylaştı. Mesajının sonunda kendisine destek veren herkese sevgi ve saygılarını iletti."
+   ],
+   "n": [
+    "Seçim sonrası temsilci ve seçmen arasındaki iletişimin sürdürülmesi.",
+    "Milletvekilinin halkın sorunlarına çözüm üretme taahhüdü.",
+    "Siyasi sürecin ardından toplumsal uzlaşı ve teşekkür mesajlarının önemi."
+   ],
+   "t": "2026-12-08T13:58:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2023/06/alisan-san-1.jpg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "qo39mm"
    ]
   },
   {
@@ -5227,159 +5374,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-lhqg9f"
-   ]
-  },
-  {
-   "id": "gn-12t6fib",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Engelli ve Hasta Çalışanların Hak İhlalleri Meclis Gündeminde",
-   "s": "Rum Temsilciler Meclisi İnsan Hakları Komitesi'nde, engelli ve kronik hastalığı olan bireylerin iş hayatında karşılaştıkları zorluklar ile bürokratik engeller tartışıldı.",
-   "p": [
-    "Rum Temsilciler Meclisi İnsan Hakları Komitesi, kronik rahatsızlığı olan ve görünür olmayan engellere sahip kişilerin çalışma haklarını ele aldığı görüşmelere devam etti. Toplantıda, engelli bireylerin iş yerlerinde karşılaştıkları kötü muameleler ve sağlık kurullarının tutumları detaylandırıldı.",
-    "Toplantıda paylaşılan örneklerde, tıbbi kurul tarafından değerlendirilmiş ve engelli maaşı alan bir kişinin, engelli park yeri izni alabilmek için yeniden başka bir tıbbi kurula çıkmaya zorlandığı belirtildi. Ayrıca, multipl skleroz hastası bir kadının, yürüyüp yürüyemediğinin tespit edilmesi için tıbbi kurul tarafından tekerlekli sandalyesinden kalkmasının istendiği aktarıldı.",
-    "Gazeteci ve OSAK temsilcisi Despina Rousou, yaşadığı mağduriyeti şu sözlerle anlattı: \"Tıbbi kurul tarafından, yürüyüp yürüyemediğimi görmek için tekerlekli sandalyeden kalkmam istendi. Beni kaldırdılar ve neredeyse düşüyordum.\"",
-    "Ombudsman Ofisi temsilcisi, her yıl engelli bireylerin iş yerindeki muamelelerine ilişkin onlarca şikâyet aldıklarını ve çoğu durumda ilgili kurumların Ombudsman'ın talimatlarına uyduğunu bildirdi. Ancak, özel sektör çalışanlarının işten çıkarılma korkusuyla işverenleri hakkında şikâyette bulunmaktan çekindikleri, bu nedenle özel şirketlere karşı herhangi bir resmi şikâyetin kayıtlara geçmediği ifade edildi.",
-    "Kıbrıs Engelli Örgütleri Konfederasyonu (KYSOA) Başkanı Themida Anthopoulou, tekrarlanan değerlendirmelere tepki göstererek, \"Görme kaybı olan bir kişi, görme kaybı olduğunu kaç kez kanıtlamak zorundadır?\" sorusunu yöneltti. Anthopoulou, bakanlıklar ve devlet kurumları arasında ortak bir veri tabanının olmamasının hem vatandaşları mağdur ettiğini hem de devlete ek mali yük getirdiğini vurguladı.",
-    "Rum Sosyal Refah Müsteşarlığı, uygun düzenlemelerin sağlanmasının işverenin sorumluluğunda olduğunu, ancak yeni mevzuatla işveren için orantısız olan maliyetlerin yüzde 80 veya yüzde 100'ünün devlet tarafından karşılanabileceğini belirtti. Engelli Bireylerin Sosyal Entegrasyon Dairesi ise işverenlere zorlama yetkilerinin olmadığını, sadece tıbbi kurulların tavsiyeleri konusunda onları bilgilendirdiklerini açıkladı.",
-    "Toplantıda, kişiye özel düzenlemeler yapabilecek iş yeri hekimliği kurumuna değinilse de, engelli ve hasta temsilcileri bu kurumun varlığından haberdar olmadıklarını dile getirdi. Romatizma Hastaları Derneği temsilcisi ise kronik hastaların azaltılmış çalışma sürelerinin sübvanse edilmesini önererek, \"Yardım istemiyoruz, maluliyet emekliliğine ayrılmak istemiyoruz\" şeklinde konuştu. Komite Başkanı Christos Christofides ise gerekli görüldüğü takdirde yasama girişimlerinde bulunacaklarını duyurdu."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta engelli bireylerin temel haklara erişimde yaşadığı bürokratik zorluklar ve insan hakları ihlalleri ortaya çıktı.",
-    "Özel sektördeki engelli çalışanların iş güvencesizliği nedeniyle şikâyet mekanizmalarına erişemediği görüldü.",
-    "Devlet kurumları arasındaki koordinasyon eksikliğinin yarattığı mağduriyetler ve maliyetler dikkat çekti."
-   ],
-   "t": "2026-12-08T04:10:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/iatrosymvoulio.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-12t6fib"
-   ]
-  },
-  {
-   "id": "gn-qa3ddw",
-   "kat": "Güney",
-   "b": "Vasiliko LNG Projesi Soruşturmasında Kritik Gün: Ioannis Kontonis'in Gözaltı Süresi Doluyor",
-   "s": "Güney Kıbrıs'taki Vasiliko sıvılaştırılmış doğal gaz terminali projesine yönelik yürütülen soruşturmada, iş insanı Ioannis Kontonis'in beş günlük gözaltı süresi bugün sona eriyor.",
-   "p": [
-    "Vasiliko'daki sıvılaştırılmış doğal gaz (LNG) terminali projesiyle ilgili yürütülen soruşturmalarda bugün kritik bir aşamaya gelindi. Yunan iş insanı Ioannis Kontonis için verilen beş günlük gözaltı kararının süresi bugün itibarıyla doluyor.",
-    "Avrupa Kamu Savcılığı (EPPO), Kontonis'in gözaltı süresinin uzatılması için yeniden mahkemeye başvurup başvurmayacağına karar verecek. Söz konusu karar, soruşturmanın gidişatı açısından büyük önem taşıyor.",
-    "EPPO tarafından yürütülen incelemeler, Vasiliko'daki LNG projesinin ihale süreci ve uygulanması üzerindeki olası ihlallere odaklanmış durumda. Toplam değeri 542 milyon euro olan sözleşmenin, tamamlanmadan feshedildiği belirtiliyor.",
-    "Soruşturma kapsamında şu ana kadar milyonlarca euro değerinde mal varlığına el konulduğu bildirildi. Yetkililer, dosyada hala tamamlanması gereken önemli miktarda soruşturma işleminin bulunduğunu ifade ediyor.",
-    "Yürütülen çalışmalar sonucunda Ioannis Kontonis gözaltına alınırken, Çin asıllı bir şahıs hakkında da yakalama kararı çıkarıldı. Mevcut aşamada, başka kişilerin gözaltına alınmasına yönelik herhangi bir kanıtın bulunmadığı kaydedildi."
-   ],
-   "n": [
-    "542 milyon euroluk dev projedeki yolsuzluk ve ihlal iddialarının aydınlatılması.",
-    "Avrupa Kamu Savcılığı'nın (EPPO) Güney Kıbrıs'taki mali suçlar üzerindeki denetimi.",
-    "Milyonlarca euroluk varlığa el konulmasıyla soruşturmanın boyutunun büyümesi."
-   ],
-   "t": "2026-12-08T04:10:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/571911/eppo_1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-qa3ddw"
-   ]
-  },
-  {
-   "id": "gn-1l914im",
-   "kat": "Güney",
-   "b": "Adli Tabip Nikolas Haralambus Hakkındaki Disiplin Soruşturması Sonuçlandı: Beraat Etti",
-   "s": "22 ay süren disiplin soruşturmalarının ardından adli tabip Nikolas Haralambus kesin olarak beraat etti ve kesilen maaşlarının iade edileceği bildirildi.",
-   "p": [
-    "Adli tabip Nikolas Haralambus, 22 ay boyunca devam eden disiplin soruşturmaları sonucunda kesin olarak beraat etti. Rum Sağlık Bakanlığı Genel Müdürlüğü tarafından 1 Aralık 2026 tarihinde gönderilen mektup ile Haralambus'a, hakkında herhangi bir disiplin suçunun kanıtlanmadığı bildirildi.",
-    "Söz konusu mektupta, ilk ve ek disiplin soruşturması raporlarının incelenmesinin ardından, Rum Başsavcının 26 Kasım 2026 tarihli yazısıyla \"disiplin suçu işleme ihtimalinin kanıtlanmadığı\" sonucuna vardığı ifade edildi. Bu gelişmeyle birlikte, üç aylık uzaklaştırma süresi boyunca kesilen tüm maaşlarının kendisine iade edileceği Haralambus'a iletildi.",
-    "Sürecin ardından adli tabibin, kendisini bu olayların içine çeken belirli kişilere karşı yasal işlem başlatma ihtimali bulunuyor. Olaylar, 2025 yılının Epifani gününde Akropolis'teki açık bir alanda 24 yaşındaki Pakistanlı bir gencin ölü bulunmasıyla başlamıştı. Daha sonra yapılan incelemelerde, şahsın Potamia'daki yasa dışı göçmenlerle mücadele operasyonu sırasında bir polisin tabancasından çıkan kurşunla sırtından vurulduğu belirlendi.",
-    "Olay yerindeki otopsiyi ve ardından yapılan nekropsiyi gerçekleştiren Nikolas Haralambus, vücutta mermi çekirdeği tespit ederek maktulün ateşli silahla vurulduğunu ortaya koymuştu. Ancak Rum Sağlık Bakanlığı'nın talimatıyla, otopsi sırasında hata yapıldığı ve soruşturmanın başlangıçta yanlış yöne sevk edildiği iddiasıyla Haralambus hakkında disiplin soruşturması başlatılmıştı.",
-    "Soruşturma tamamlanıp adli tabibi aklayan bir rapor hazırlandığı halde, ek bir soruşturma daha başlatılmış ve bu inceleme de beraatle sonuçlanmıştı. Avukatı Teofanis Andreu aracılığıyla raporu talep eden Haralambus'a belge henüz teslim edilmedi. Bu raporun, ileride açılabilecek davalarda iddiaların kanıtlanması amacıyla mahkemeye sunulması bekleniyor.",
-    "Öte yandan, polis ile adli tıp hizmetleri arasında, adli tabiplerin otopsilere katılım şartlarını belirleyen ve tüm şehirlerden Lefkoşa'nın güneyine yapılan cenaze nakillerini sonlandırmayı amaçlayan bir protokol hazırlığı sürüyor. Bu girişim, Kakopetria'da hayatını kaybeden 17 yaşındaki bir öğrencinin cenazesinde, polisin talebine rağmen olay yerinde otopsi yapılmamasının ardından gündeme geldi.",
-    "Rum Adalet Bakanı Kostas Fitiris ve Rum Sağlık Bakanı Neofitos Haralambidis, konuyu görüşerek 15 Aralık'a kadar bir eylem planı hazırlanmasına ve bunun bir ay sonra Bakanlar Kurulu'na sunulmasına karar verdi. Yeni düzenleme ile adli tabibin katılım kararı; operasyonlar yardımcı şefi, polis müdürü veya ilgili bölgenin TAE sorumlusu tarafından verilecek. Ayrıca, mahkeme kararıyla psikiyatrik hastaneye yatırılacak kişiler için de yeni bir protokol hazırlanması planlanıyor; böylece hastaların bölgelerden Lefkoşa'nın güneyine nakli sırasında yaşanan saatlerce süren beklemelerin ve uygunsuz koşulların önüne geçilmesi hedefleniyor."
-   ],
-   "n": [
-    "Adli tıp süreçlerindeki hatalı iddiaların ve uzun süren bürokratik soruşturmaların sonuçlanması.",
-    "Güney Kıbrıs'ta cenaze nakil sisteminin ve otopsi protokollerinin yeniden düzenlenmesi.",
-    "Psikiyatrik hastaların nakil ve hastaneye yatış süreçlerindeki aksaklıkların giderilmesi."
-   ],
-   "t": "2026-12-08T04:09:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/nikolas-charalambous.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1l914im"
-   ]
-  },
-  {
-   "id": "gn-12kae0w",
-   "kat": "Güney",
-   "b": "Baf ve Limasol'da 5 Kişiye Suikast Planı: Dördüncü Şüpheli Yakalandı",
-   "s": "Güney Kıbrıs'ta beş kişiyi öldürmeyi ve milyonlarca avro karşılığında kaçırma eylemi gerçekleştirmeyi planlayan şebekeye yönelik operasyonlarda dördüncü şüpheli gözaltına alındı.",
-   "p": [
-    "Baf Bölge Mahkemesi, Güney Kıbrıs'ta planlanan cinayetlerle ilgili yürütülen soruşturmalar kapsamında yeni bir karar verdi. Mahkeme, soruşturmaların devam etmesi amacıyla gözaltına alınan şüphelinin beş gün daha tutuklu kalmasına hükmetti. Baf TAE, olayın tüm ayrıntılarını ortaya çıkarmak için incelemelerini sürdürüyor.",
-    "Operasyonlar kapsamında pazar günü öğleden sonra, 23 yaşındaki bir Rum yakalandı. İlk gözaltına alınan 24 ve 22 yaşlarındaki şüpheliler, Anavargos bölgesindeki açık bir alanda terk edilmiş bir araçtan talimatlar doğrultusunda tabanca aldıklarını iddia etti. Söz konusu aracın 23 yaşındaki şüpheliye ait olduğu belirlendi ve 24 yaşındaki kişinin üzerinde bulunan tabancanın buradan alındığı öne sürüldü.",
-    "Polis ekipleri, beş kişinin öldürülmesine yönelik bir komplo üzerinde dururken, aynı zamanda milyonlarca avro fidye koparmak amacıyla bir kişinin kaçırılması planını da araştırıyor. Soruşturma dosyasına göre, toplamda beş adet ölüm kontratı düzenlendiği tespit edildi.",
-    "Olayların başlangıcı 3 Aralık akşamına dayanıyor. Bir şahsın takip edildiği yönündeki ihbarı üzerine polis, içinde 24 ve 22 yaşlarında iki kişinin bulunduğu kiralık bir aracı durdurdu. Yapılan aramada 24 yaşındaki şüphelinin üzerinde dolu bir tabanca bulundu ve aracın 22 yaşındaki kadın adına kiralandığı, ayrıca ikinci bir kiralık aracın daha temin edildiği anlaşıldı.",
-    "Baf Bölge Mahkemesi, ilk iki şüphelinin sekiz gün tutukluluğunu onayladı. Soruşturma sürecinde ayrıca, tutuklu kişilerle bağlantılı olduğu değerlendirilen 35 yaşındaki bir Ukraynalı da gözaltına alındı. Mahkeme, Ukrayna uyruklu şüphelinin iki gün tutuklu kalmasına karar verdi.",
-    "Cinayet planlarının arkasında olduğu iddia edilen, Arap kökenli 26 yaşındaki İsveç vatandaşı için yakalama kararı çıkarıldı. Bu şahsın daha önce başka bir davada da arandığı ve o davanın da hedefteki bazı kişilerle bağlantılı olduğu belirtildi. İlk iki şüpheli; cinayete teşebbüs, ağır suç komplosu, yasadışı silah ve patlayıcı bulundurma, suç örgütü üyeliği, suç işleme ve kara para aklama dahil olmak üzere yedi farklı suçlamayla karşı karşıya.",
-    "İlk şüphelinin ifadesinde, uygulama üzerinden kendisiyle iletişime geçen ve \"Zanji\" ismini kullanan bir kişinin kendisine beş fotoğraf gönderdiği yer aldı. Bu fotoğraflarda Baf'ta iki kafe sahibi, Baf'ta bir bar sahibi, bu kişilerin bir arkadaşı ve Limasol'da bir kulüp sahibi olduğu belirlendi. Baf TAE, şahısların rollerini ve aralarındaki bağlantıları netleştirmek için çalışmalarını sürdürüyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta organize bir suç örgütünün yüksek profilli iş insanlarını hedef alan geniş çaplı bir suikast planı kurması.",
-    "Soruşturmanın uluslararası boyut kazanarak İsveç ve Ukrayna uyruklu kişilerin sürece dahil olması.",
-    "Milyonlarca avroluk bir fidye ve kaçırma planının ortaya çıkarılmasıyla güvenlik risklerinin artması."
-   ],
-   "t": "2026-12-08T04:07:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/571914/1_sxedio_dolofonias_kai_apagoghs.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-12kae0w"
-   ]
-  },
-  {
-   "id": "gn-17hqcgk",
-   "kat": "Güney",
-   "b": "CTP'den Seçim Zaferi: Meclis ve Belediyelerde Büyük Başarı",
-   "s": "6 Aralık'ta gerçekleştirilen erken genel ve yerel seçimlerde Cumhuriyetçi Türk Partisi (CTP) büyük bir başarı elde ederek hem mecliste hem de belediyelerde çoğunluğu sağladı.",
-   "p": [
-    "6 Aralık Pazar günü gerçekleştirilen çift seçim sonucunda, Kuzey Kıbrıs'ta yeni bir siyasi tablo ortaya çıktı. Cumhuriyetçi Türk Partisi (CTP), hem erken genel seçimlerde hem de yerel yönetim seçimlerinde üstünlük sağlayarak siyasi hakimiyetini kurdu.",
-    "Genel seçim sonuçlarına göre CTP, %40,18 oy oranıyla 50 sandalyenin 25'ini kazanarak birinci parti oldu. Seçmenlerin sandığa gitme oranı ise %71,03 olarak kaydedildi.",
-    "Yerel yönetimlerde de etkisini gösteren CTP, toplam 18 belediyenin 10'unda zafer kazandı. Bu sonuçlar, mevcut yönetimin ve belediye başkanlarının yeniden seçilememesiyle birlikte dikkat çekti.",
-    "Görevdeki Ulusal Birlik Partisi (UBP) ve ortaklarından oluşan ittifakın aldığı yenilgi, halkın ekonomi ve yolsuzluk konularındaki memnuniyetsizliğinin bir yansıması olarak değerlendirildi. Bu durum, mevcut yönetimin seçmen tarafından cezalandırıldığını gösterdi.",
-    "CTP Başkanı Sila Usar İncirli, yeni hükümeti kurma girişimlerini başlattı. İncirli'nin, Toplumcu Demokrasi Partisi (TDP) ile olası bir iş birliği yaparak hükümeti kurması bekleniyor.",
-    "Bu süreçle birlikte, hükümetin liderliğine ilk kez bir kadının gelmesinin yolu açılmış oldu. Ayrıca TDP'nin yeniden meclise girmesinin, önümüzdeki dönemin siyasi süreçleri açısından büyük önem taşıdığı belirtildi.",
-    "Güney Kıbrıs'taki DISY ve AKEL partileri, seçim sonuçlarını olumlu karşıladı. Bu partiler, federasyon çözümünü destekleyen güçlerin artmasının, Kıbrıs sorununun çözümü yolunda daha elverişli koşullar yaratabileceğini ifade etti."
-   ],
-   "n": [
-    "CTP'nin hem mecliste hem de belediyelerde çoğunluğu elde ederek siyasi gücü ele geçirmesi.",
-    "Sila Usar İncirli'nin hükümet kurma girişimiyle ilk kadın liderin göreve gelme ihtimali.",
-    "Ekonomi ve yolsuzluk nedeniyle seçmenin mevcut UBP yönetimini sandıkta cezalandırması."
-   ],
-   "t": "2026-12-08T04:05:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/571907/ctp_katexomena_dhlvseis.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-17hqcgk"
-   ]
-  },
-  {
-   "id": "gh-5wsk5p",
-   "kat": "Kıbrıs",
-   "b": "AK Parti Sözcüsü Ömer Çelik: KKTC ile Dayanışmamız Sürecek",
-   "s": "AK Parti Sözcüsü Ömer Çelik, KKTC'de gerçekleştirilen genel ve yerel seçimlerin ardından Türkiye'nin dayanışma mesajı verdi. Çelik, seçimlerin demokratik olgunluğu yansıttığını belirtti.",
-   "p": [
-    "AK Parti Sözcüsü Ömer Çelik, Kuzey Kıbrıs Türk Cumhuriyeti'nde tamamlanan seçim süreciyle ilgili değerlendirmelerde bulundu. Çelik, Türkiye'nin KKTC ile olan dayanışma içerisinde olma durumunu sürdüreceğini bildirdi.",
-    "Seçimlerin demokratik bir atmosferde gerçekleştiğine vurgu yapan Ömer Çelik, bu sürecin demokrasinin bir kez daha olgunluğunu gösterdiğini ifade etti. Türkiye'nin destekleyici tutumunun devam edeceği kaydedildi.",
-    "Seçimlerin sonuçlarının Kıbrıs Türk halkı üzerindeki etkilerine değinen Çelik, \"Kuzey Kıbrıs Türk Cumhuriyeti'nde gerçekleştirilen genel ve yerel seçimlerin Kıbrıs Türkleri için hayırlı olmasını diliyoruz\" şeklinde konuştu.",
-    "Yeni seçilen temsilcilere yönelik tebriklerini ileten AK Parti Sözcüsü, açıklamasında \"Tüm milletvekillerini ve yerel yöneticileri tebrik ediyoruz\" ifadelerini kullandı.",
-    "Seçimlerin sayısal verilerine ilişkin paylaşılan ilk sonuçlar da belli oldu. Açıklanan verilere göre CTP, yüzde 40.18 oy oranıyla seçimlerin birinci partisi olmayı başardı.",
-    "Ömer Çelik tarafından yapılan bu açıklamalar, KKTC'deki genel ve yerel seçimlerin ardından Türkiye'nin resmi tutumunu ortaya koydu. Süreç, demokratik standartların korunması vurgusuyla tamamlandı."
-   ],
-   "n": [
-    "Türkiye'nin KKTC ile olan siyasi ve diplomatik dayanışmasının sürekliliğinin vurgulanması.",
-    "KKTC'deki genel ve yerel seçimlerin demokratik bir şekilde tamamlanmış olması.",
-    "CTP'nin yüzde 40.18 oy oranıyla seçimlerin birinci partisi olarak belirlenmesi."
-   ],
-   "t": "2026-12-08T04:01:43.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.VzmJwh89rFUHM07y_Z_lQg&pid=News",
-   "gk": "Fotoğraf: Sabah",
-   "u": [
-    "5wsk5p"
    ]
   }
  ]
