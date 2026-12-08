@@ -1223,6 +1223,15 @@ function kktcMi(h) {
   if (KKTC_KELIME.test(bas)) return !(KKTC_DISI.test(baslik) && !KKTC_KELIME.test(baslik + " " + metin.slice(0, 250)));
   return KKTC_GENEL.test(bas) && !KKTC_DISI.test(bas);
 }
+// Türkiye menüsü için: başlıkta Türkiye'ye özgü kelime (il, kurum, parti, kişi) varsa Türkiye haberi; yoksa girişinde olmalı
+// ve başlık başka bir ülkeyle ilgili olmamalı
+const TR_KELIME = /t[üu]rkiye|t[üu]rk\b|t[üu]rk(ler|lerin|[üu]n|e)\b|ankara|[İiı]stanbul|izmir|antalya|bursa|adana|konya|gaziantep|[şs]anl[ıi]urfa|kocaeli|mersin|diyarbak[ıi]r|hatay|manisa|kayseri|samsun|bal[ıi]kesir|kahramanmara[şs]|van\b|ayd[ıi]n|denizli|sakarya|tekirda[ğg]|mu[ğg]la|eski[şs]ehir|malatya|trabzon|erzurum|ordu\b|afyon|sivas|tokat|zonguldak|bart[ıi]n|karab[üu]k|kastamonu|sinop|rize|artvin|giresun|amasya|[çc]orum|yozgat|k[ıi]r[şs]ehir|nev[şs]ehir|aksaray|ni[ğg]de|karaman|isparta|burdur|u[şs]ak|k[üu]tahya|bilecik|bolu|d[üu]zce|yalova|[çc]anakkale|edirne|k[ıi]rklareli|elaz[ıi][ğg]|tunceli|bing[öo]l|mu[şs]\b|bitlis|siirt|batman|mardin|[şs][ıi]rnak|hakkari|a[ğg]r[ıi]\b|kars\b|ardahan|[ıi][ğg]d[ıi]r|erzincan|g[üu]m[üu][şs]hane|bayburt|ad[ıi]yaman|kilis|osmaniye|karadeniz|ege b[öo]lge|anadolu|tbmm|meclis genel kurul|erdo[ğg]an|\bchp\b|\bakp\b|ak parti|\bmhp\b|\bdem parti|iyi parti|[öo]zg[üu]r [öo]zel|imamo[ğg]lu|bah[çc]eli|fidan\b|yarg[ıi]tay|dan[ıi][şs]tay|anayasa mahkemesi|t[üu][ıi]k|tcmb|diyanet|afad|emniyet genel|jandarma|valili[ğg]|\bvali\b|bakanl[ıi][ğg][ıi]|deaş|fet[öo]|pkk/i;
+const TR_DISI = /alman|abd\b|amerika|rusya|ukrayna|israil|gazze|bat[ıi] [şs]eria|filistin|iran\b|irak\b|suriye|l[üu]bnan|suudi|husi|yemen|m[ıi]s[ıi]r|ermenistan|pa[şs]inyan|azerbaycan|yunanistan|fransa|ingiltere|[çc]in\b|japonya|hindistan|avustralya|avrupa birli[ğg]i|\bnato\b|birle[şs]mi[şs] milletler|uluslararas[ıi] af|trump|putin|zelenski|netanyahu|woolworths/i;
+function turkiyeMi(h) {
+  const baslik = h.b || "", metin = (h.o || "").slice(0, 400);
+  if (TR_KELIME.test(baslik)) return true;
+  return TR_KELIME.test(metin) && !TR_DISI.test(baslik);
+}
 function mansetCiz(yeniden) {
   if (!yeniden) {
     const onceki = mansetler[mansetNo];
@@ -2731,6 +2740,9 @@ async function yukle(sessiz) {
     // 2026-12-04 kullanıcı: "haber videolarını video menüsüne koyabilirsin" -> bültenin haber videoları (önceden menüsü olmayan
     // "TVplas Haber" bölümündeydi, görünmüyordu) VİDEO menüsünde
     tvh.forEach(h => { if (h.v) { h.kat = "Video"; h.tur = "Video"; } });
+    // 2026-12-08 kullanıcı: "Türkiye menüsünde sadece Türkiye haberleri olmalı". Sunucu bazı dünya haberlerini (Almanya,
+    // ABD, Batı Şeria, Ermenistan...) Türkiye bölümüne koyuyordu; konusu Türkiye olmayanlar Dünya menüsüne taşınır.
+    for (const h of [...tum, ...thYazi]) if (h.kat === "Türkiye" && !turkiyeMi(h)) { h.kat = "Dünya"; h.tur = "Dünya"; }
     [...benim, ...tum, ...tvh, ...thYazi].forEach(h => {
       h.ekBolum = [];
       // 2026-11-24: videolu haberler artık Video menüsüne çapraz eklenmez (her menü yalnızca kendi haberleri)
