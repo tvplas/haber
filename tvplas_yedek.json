@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-08T02:35:45.429Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-08T03:36:12.993Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-hotrv5",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Emeklilik Reformu Yasalaşıyor: Sosyal Ortaklar Arasında Anlaşmazlık Sürüyor",
+   "s": "Rum Yönetimi'nin emeklilik reformu önündeki hukuki engeller kalkarken, tasarının meclise sunulması planlanıyor; ancak sendikalar ve işveren kuruluşları belirsizlikler nedeniyle daha fazla diyalog talep ediyor.",
+   "p": [
+    "Güney Kıbrıs'ta emeklilik reformunun önündeki hukuki engel aşılmış durumda. Bu gelişmeyle birlikte, toplam maliyeti 30 milyon avro ile sınırlandırılan ve ek maliyetinin 25-30 milyon avro arasında olduğu hesaplanan yasa tasarısının Rum Yönetimi Bakanlar Kurulu'na ve ardından Rum Temsilciler Meclisi'ne sunulması planlanıyor.",
+    "Rum Çalışma Bakanı Marinos Musiuttas, hukuk servisinin konuyla ilgili yazılı gerekçeli raporunu bugün vermesinin beklendiğini belirtti. Musiuttas, sürecin planlandığı gibi ilerlemesi durumunda tasarının yarın Bakanlar Kurulu'na, Perşembe günü ise Rum Temsilciler Meclisi'ne sunulacağını açıkladı.",
+    "Bakan Musiuttas, Noel tatili öncesinde meclisin bir oturum yapmasını talep ederek tasarıyı sunmak ve ilk görüşleri almak istediklerini, asıl görüşmelerin ise Ocak ayında başlayacağını ifade etti. Yasada makul bir süre için geriye dönük uygulama olabileceğini belirten Bakan, meclis görüşmelerinin Mart ayına kadar sürmesi durumunda emekli haklarının 1 Ocak 2027'den itibaren geriye dönük olarak ödenebileceğini açıkladı.",
+    "Sosyal ortakların ve siyasi partilerin geçmişte olduğu gibi bu süreçte de uzlaşma sağlayacağına dair iyimser olduğunu dile getiren Rum Çalışma Bakanı, birinci sütunla ilgili sorunun teknik olduğunu söyledi. Musiuttas, bu konunun bir aktüer tarafından sosyal ortaklara yazılı olarak açıklanacağını ve ek maliyetin 25-30 milyon avro civarında olacağını ekledi.",
+    "Öte yandan, SEK Genel Sekreteri Andreas Matsas, tasarının Bakanlar Kurulu ve meclise sunulması için henüz hazır olmadıklarını savunarak ek süre talep etti. Matsas, sürecin çarpıklıklara yol açmaması için bazı parametrelerin netleştirilmesi gerektiğini ve reformun emekli maaşlarının yeterliliğini sağlayacak şekilde kapsamlı olması gerektiğini vurguladı.",
+    "Meclis tatilteyken tasarının sunulmasının çelişkili olduğunu belirten Andreas Matsas, tasarıyı henüz görmediklerini ve Çalışma Danışma Kurulu'ndaki tartışmaların devam edeceğini hatırlattı. Matsas, \"Acele etmeyelim, ön yargılar oluşturmayalım, çünkü bu izlenimlerin zamanla yıkılacağından eminim\" diyerek sürecin hızlandırılmasına karşı çıktı.",
+    "PEO Genel Sekreteri Sotiroula Haralambus ise tasarıda birçok \"gri alan\" olduğunu ve yapılan değişikliklerin sadece teknik düzeyde kalmadığını ifade etti. Haralambus, \"Böylesine büyük bir sosyal fayda sağlayan bir reformla, umut teknesiyle bilinmeze gidiyoruz\" diyerek, emekli maaşlarının yoksulluk sınırının altına düşmemesini sağlayacak bir yeterliliğin garanti edilmediğini savundu."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta emeklilik sisteminin yeniden yapılandırılması ve maliyetlerin belirlenmesi.",
+    "Rum Yönetimi ile sendikalar ve işverenler arasındaki sosyal uzlaşma süreci.",
+    "Emekli maaşlarının yeterliliği ve yoksulluk sınırı tartışmaları."
+   ],
+   "t": "2026-12-08T03:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/571889/ergatiko_71226_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-hotrv5"
+   ]
+  },
   {
    "id": "gn-1g96nm",
    "kat": "Güney",
@@ -5318,30 +5344,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-sjcwrl"
-   ]
-  },
-  {
-   "id": "gn-njowjh",
-   "kat": "Güney",
-   "b": "Diş fırçalarken diş etleriniz kanıyor mu? Bu belirtiyi görmezden gelmeyin",
-   "s": "Diş fırçalarken görülen kanamalar genellikle önemsenmese de diş eti hastalıklarının ilk belirtisi olabilir. Uzmanlar, bu durumun ihmal edilmemesi ve gerekli önlemlerin alınması konusunda uyarıyor.",
-   "p": [
-    "Diş fırçasında veya ağzı çalkalarken görülen birkaç damla kan, birçok insan tarafından genellikle dişlerin sert fırçalanmasına bağlanarak önemsenmiyor. Ancak diş eti kanaması, dişlerin etrafında mikrobiyal plak birikimiyle sıklıkla ilişkilendirilen bir iltihaplanma olan diş eti iltihabının (jinjivit) ilk işaretlerinden biri olabilir.",
-    "İngiliz Ulusal Sağlık Sistemi'ne (NHS) göre, diş eti hastalıklarının karakteristik belirtileri arasında kanama önemli bir yer tutmaktadır. Eğer bu iltihaplanma tedavi edilmezse, durum dişleri destekleyen dokuları etkileyen periodontitise dönüşebilir. Bu ilerlemiş vakalarda, diş kaybına kadar varan ciddi sonuçlar ortaya çıkabilmektedir.",
-    "Fırçalama sırasında kan görülmesi, diş temizliğini bırakmak için bir neden değildir. Aksine, doğru günlük ağız hijyeninin sürdürülmesi bu süreçte büyük önem taşımaktadır. Düzenli bakım, diş eti sağlığının korunması ve hastalığın ilerlemesinin durdurulması için temel bir gerekliliktir.",
-    "Diş eti kanaması, şişlik, ağrı ve geçmeyen ağız kokusu gibi durumlar, bir diş hekimine başvurulması gerektiğini gösteren temel belirtilerdir. Özellikle diş etlerinde şiddetli şişlik ve ağrı hissedildiğinde veya dişlerde sallanma gözlemlendiğinde daha acil bir değerlendirme yapılması gerekmektedir.",
-    "Diş eti hastalıklarına karşı zamanında müdahale edilmesi, sorunların büyümesini ve daha ciddi ağız sağlığı problemlerinin oluşmasını engelleyebilir. Erken teşhis ve tedavi, hem dişlerin korunması hem de genel ağız sağlığının sürdürülebilirliği açısından kritik bir rol oynamaktadır."
-   ],
-   "n": [
-    "Diş eti kanamasının sadece basit bir fırçalama hatası değil, ciddi diş eti hastalıklarının habercisi olabileceğini anlamak.",
-    "Periodontitis gibi diş kaybına yol açabilecek hastalıklardan korunmak için erken teşhisin önemini kavramak.",
-    "Hangi belirtilerin diş hekimine gitmeyi gerektirdiğini öğrenerek doğru zamanda müdahale imkanı sağlamak."
-   ],
-   "t": "2026-12-07T04:30:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/dontia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-njowjh"
    ]
   }
  ]
