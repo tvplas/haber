@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-08T08:12:35.151Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-08T08:28:16.625Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1nqm8rr",
+   "kat": "Güney",
+   "b": "Sosyal emeklilik 15 yıl boyunca Sosyal Sigortalar Fonu dışında kalacak",
+   "s": "Güney Kıbrıs'taki emeklilik reformunda yaşanan hukuki engel nedeniyle sosyal emeklilik, 15 yıllık geçiş süreci boyunca mevcut yasal çerçevede kalmaya devam edecek.",
+   "p": [
+    "Güney Kıbrıs'ta planlanan emeklilik reformu, Avrupa Birliği düzenlemeleriyle ilgili ortaya çıkan bir hukuki engel nedeniyle değişikliğe uğradı. Karşılıksız ödemelerin ihracına ilişkin Avrupa Birliği yönetmelikleri, sosyal emekliliğin Sosyal Sigortalar Fonu'na (TKA) doğrudan entegre edilmesini imkansız kıldı.",
+    "Çalışma İstişare Kurulu'nda gündeme gelen bilgilere göre, sosyal emekliliğin ayrı bir ödeme kalemi olmaktan çıkarılıp reformun 1. Sütununa dahil edilmesini öngören ilk planlama rafa kaldırıldı. Bu durum, reformun başlangıçtaki tasarımında önemli bir değişikliğe yol açtı.",
+    "Yeni düzenleme kapsamında sosyal emeklilik, 15 yıllık bir geçiş dönemi boyunca mevcut yasal çerçeve içerisinde ve Sosyal Sigortalar Fonu'nun dışında tutulacak. Bu sürenin sonunda ise sosyal emekliliğin reformun 1. Sütununa entegre edilmesi hedefleniyor.",
+    "Söz konusu değişikliğin 25 milyon Euro tutarında ek bir maliyet getirdiği belirtildi. Bu maliyetin Rum Maliye Bakanlığı tarafından karşılanacağı ifade edilirken, 25 milyon Euro'luk tutarın yıllık mı yoksa toplam maliyeti mi ifade ettiğine dair bir açıklama yapılmadı.",
+    "Mevcut durumda sosyal emeklilik, tam temel emeklilik maaşının yüzde 81'ine tekabül ediyor. Hukuki engelin, karşılıksız ödemelerin Avrupa Birliği düzenlemeleri çerçevesinde dışa aktarılmasıyla ilgili olduğu vurgulandı."
+   ],
+   "n": [
+    "Emeklilik reformunun kapsamı ve finansal yükümlülükleri değişti.",
+    "Sosyal emeklilik haklarının statüsü 15 yıl boyunca mevcut yasal düzenlemelere bağlı kalacak.",
+    "Reformun getirdiği ek maliyetin Rum Maliye Bakanlığı bütçesinden karşılanması kararlaştırıldı."
+   ],
+   "t": "2026-12-08T08:04:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572021/pension_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1nqm8rr"
+   ]
+  },
+  {
+   "id": "gn-jc7w9x",
+   "kat": "Güney",
+   "b": "Tanker saldırıları denizcilik sektöründe endişeyi artırdı",
+   "s": "Birleşik Arap Emirlikleri açıklarında ticari tankerlere düzenlenen saldırılar sonucu bir denizci hayatını kaybetti; bölgedeki toplam olay sayısı 154'e ulaştı.",
+   "p": [
+    "Güney Kıbrıs denizcilik sektörü, Orta Doğu'da faaliyet gösteren gemilerin güvenliği konusunda yeniden belirsizlik yaşıyor. Birleşik Arap Emirlikleri açıklarında ticari tankerlere yönelik düzenlenen bir dizi saldırı, bir denizcinin ölümüne yol açarken, Hürmüz Boğazı dışındaki petrol sevkiyatlarının güvenliğine dair endişeleri de beraberinde getirdi.",
+    "Uluslararası Denizcilik Örgütü (IMO), 28 Şubat 2026'da İran'ın dahil olduğu savaşın başlamasından bu yana bölgede 154 denizcilik olayı yaşandığını ve 26 denizcinin hayatını kaybettiğini doğruladı. 7 Aralık itibarıyla güncellenen verilere göre, 1 Aralık'ta 148 olan olay sayısı kısa sürede 154'e yükseldi. Bu veriler Basra Körfezi, Hürmüz Boğazı ve Umman Körfezi'ni kapsıyor.",
+    "5 Aralık Cumartesi günü, bölgenin en önemli petrol ticareti ve yakıt ikmal merkezlerinden biri olan Füceyre açıklarında Yunan kontrolündeki 'Nave Andromeda' adlı tankere düzenlenen saldırıda Filipinli bir denizci yaşamını yitirdi. New York borsasında işlem gören Navios Maritime Partners filosuna ait olan ve Angeliki Frangou tarafından yönetilen gemideki saldırıda, bir Rumen ticaret donanması subayı ve bir diğer Filipinli denizci de yaralandı. Romanya Dışişleri Bakanlığı, Dubai'deki başkonsolosun yaralı subayı Füceyre'deki Şeyh Halife Hastanesi'nde ziyaret ettiğini belirtti.",
+    "Liberya bayraklı 2011 yapımı 75 bin dedveyt tonluk 'Nave Andromeda' tankeriyle ilgili şirket, gemide kritik bir hasar oluşmadığını ve deniz kirliliği yaşanmadığını açıkladı. Ortak Denizcilik Bilgi Merkezi (JMIC), 6 Aralık tarihli güvenlik raporunda 4-6 Aralık tarihleri arasında beş tanker saldırısı kaydedildiğini belirterek bölgedeki denizcilik tehdit seviyesini 'ciddi' olarak korudu. Etkilenen gemiler arasında, Hindistan devletine ait Shipping Corporation of India tarafından işletilen 'Desh Viraat' adlı ham petrol tankeri de yer aldı; gemideki 33 mürettebatın güvende olduğu ve yangının söndürüldüğü bildirildi.",
+    "Saldırılar, Körfez'in petrol ihracat ticaretinin devam eden çatışmalara rağmen toparlanmasını sağlayan düzenlemeleri tehdit ediyor. Füceyre'deki demirleme sahasının artık ticari denizcilik için güvenli kabul edilemeyeceği uyarısı yapılırken, sigorta maliyetlerinin artması ve navlun ücretlerinin yükselmesi bekleniyor. Temmuz ayında savaş riski primleri gemi değerinin yüzde 7,5 ila 10'una kadar çıkmıştı.",
+    "Güney Kıbrıs için bu riskler, uluslararası bir gemi işletmeciliği merkezi olması ve Yunan denizciliğiyle olan ticari bağları nedeniyle büyük önem taşıyor. Temmuz ayında 'GFS Galaxy' adlı Güney Kıbrıs bayraklı konteyner gemisine düzenlenen ve bir denizcinin ölümüyle sonuçlanan saldırı, adanın çatışmanın insani maliyetini daha önce yaşadığını gösteriyor. IMO Genel Sekreteri Arsenio Dominguez, hükümetleri uluslararası denizcilik düzenlemelerini uygulamaya çağırarak, şirketleri ticari çıkarları mürettebat güvenliğinin önüne koymamaları konusunda uyardı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın uluslararası bir gemi işletmeciliği merkezi olması nedeniyle bölgedeki güvenlik riskleri doğrudan ada ekonomisini ve denizcilik sektörünü etkiliyor.",
+    "Artan saldırılar ve yükselen sigorta primleri, enerji tedarik zincirinde maliyet artışlarına ve lojistik aksamalara neden olma potansiyeli taşıyor.",
+    "Denizcilerin can güvenliği, çatışmaların devam ettiği bölgede hem uluslararası hukuki sorumluluklar hem de insani açıdan kritik bir öncelik oluşturuyor."
+   ],
+   "t": "2026-12-08T08:00:20.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/2026-10-26T040011Z_1015270531_RC25SNAOPR60_RTRMADP_3_MYANMAR-CONFLICT-JET-FUEL.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-jc7w9x"
+   ]
+  },
+  {
+   "id": "gn-1c2qnke",
+   "kat": "Güney",
+   "b": "Candlelight konserleri Limasol'a geliyor ve Lefkoşa'ya geri dönüyor",
+   "s": "Binlerce mumun eşlik ettiği Candlelight konser serisi, aralık ayında hem Limasol'da hem de Lefkoşa'da müzikseverlerle buluşacak.",
+   "p": [
+    "Ada genelinde yeni bir konser serisi müzikseverlerin beğenisine sunuluyor. Sahnedeki enstrümanlara binlerce mumun eşlik ettiği Candlelight konserleri, Lefkoşa'daki etkinliklerin ardından artık Limasol'a da taşınıyor.",
+    "Aralık ayı programı kapsamında sevilen Noel şarkıları ve festival dönemine ait popüler eserler seslendirilecek. Fusionia Quartet grubu, The GrandResort Limited Edition by Leonardo Hotels ve Pallas Tiyatrosu'nda sezonun ruhunu yansıtan ezgileri dinleyicilerle buluşturacak.",
+    "Kültür ve canlı eğlence keşif platformu Fever tarafından sunulan Candlelight konserleri, klasik müziği herkes için erişilebilir kılmayı hedefliyor. Londra, Paris ve New York gibi dünya şehirlerinde izleyicileri büyüleyen bu sürükleyici deneyim, Güney Kıbrıs'ın başkentinden sonra şimdi de Limasol'a genişliyor.",
+    "18 Aralık Cuma günü, The GrandResort Limited Edition by Leonardo Hotels, otelin balo salonunda düzenlenecek bu sıcak atmosferli konsere ev sahipliği yapacak. Bir sonraki akşam ise konser, Lefkoşa'daki Pallas Tiyatrosu'nda tekrar sahnelenecek.",
+    "Her iki konserde de Fusionia Quartet, Çaykovski'nin 'Şeker Perisi'nin Dansı'ndan 'Carol of the Bells'e kadar uzanan klasik Noel şarkılarını ve sevilen festival melodilerini icra edecek.",
+    "Candlelight: Noel Klasikleri başlıklı etkinlikler, 18 Aralık'ta Limasol'daki The GrandResort Limited Edition by Leonardo Hotels'de, 19 Aralık'ta ise Lefkoşa'daki Pallas Tiyatrosu'nda saat 20.30'da başlayacak."
+   ],
+   "n": [
+    "Klasik müziği alışılagelmişin dışında, görsel bir şölenle birleştiren özgün bir deneyim sunuyor.",
+    "Lefkoşa'nın ardından Limasol'a da taşınarak kültürel etkinliklerin ada genelinde yaygınlaşmasına katkı sağlıyor."
+   ],
+   "t": "2026-12-08T08:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/candles1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1c2qnke"
+   ]
+  },
   {
    "id": "gn-uq1b41",
    "kat": "Güney",
@@ -132,6 +205,30 @@
    ]
   },
   {
+   "id": "gn-1fshkq0",
+   "kat": "Güney",
+   "b": "Vasiliko skandalında Yunan iş insanının tutukluluk süresi uzatıldı",
+   "s": "Avrupa Savcılığı tarafından yürütülen Vasiliko skandalı soruşturması kapsamında gözaltına alınan Yunan iş insanı Yannis Kontonis'in tutukluluk süresi beş gün daha uzatıldı.",
+   "p": [
+    "Avrupa Savcılığı'nın yürüttüğü Vasiliko skandalı soruşturması çerçevesinde tutuklanan 64 yaşındaki Yunan iş insanı Yannis Kontonis'in gözaltı süresi, Lefkoşa Kaza Mahkemesi tarafından beş gün daha uzatıldı. Mahkeme, soruşturma sürecinin tamamlanması için incelenmesi gereken çok miktarda tanık ve delil materyali bulunduğunu gerekçe göstererek bu kararı aldı.",
+    "Soruşturma kapsamında, iş insanının evinden ve ofisinden, ayrıca kendisine hizmet veren Limasol'daki şirketlerin ofislerinden el konulan onlarca dosya ve belge inceleniyor. Yetkililer, eldeki belgelerin hacminin geniş olması nedeniyle incelemelerin devam ettiğini belirtti.",
+    "İş insanının avukatı İlias Stefanu, müvekkilinin tutukluluk süresinin uzatılmasına itiraz etmedi. Avukat Stefanu, müvekkilinin sürecin bir an önce tamamlanması ve yaşananların netleşmesi adına yetkililerle iş birliği yapmaya hazır olduğunu ifade etti.",
+    "Mahkemeye sunulan bilgilere göre, şu ana kadar yaklaşık 100 ifade alındı ve 25 ifadenin daha alınması planlanıyor. Soruşturma kapsamında, tutuklu iş insanının şirketinin Avrupa fonlarından ödenek aldığı ancak bu fonların amacına uygun kullanılmadığına dair şüpheler bulunuyor.",
+    "Yetkililer, söz konusu şirketin soruşturma konusu olan suçlarla bağlantılı olduğunu değerlendiriyor. Bu süreçte, diğer ülkelerden de hukuki yardım talep edileceği ve ele geçirilen belgelerin detaylı incelemesinin sürdüğü kaydedildi.",
+    "Avrupa Savcılığı, Vasiliko skandalıyla ilgili olarak aralarında siyasetçilerin, kamu görevlilerinin ve enerji sektörü temsilcilerinin de bulunduğu altı kişiyi rüşvet iddiaları kapsamında soruşturuyor."
+   ],
+   "n": [
+    "Avrupa Birliği fonlarının kötüye kullanımı ve enerji sektöründeki yolsuzluk iddialarının boyutlarını ortaya koyması açısından kritik bir öneme sahip.",
+    "Soruşturmanın üst düzey siyasetçileri ve kamu görevlilerini de kapsıyor olması, Güney Kıbrıs'taki kamu yönetimi ve enerji politikaları üzerindeki denetim mekanizmalarını tartışmaya açıyor."
+   ],
+   "t": "2026-12-08T07:30:12.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/09/basiliko-termatiko-nayagio-kommata-efthines-e1759406233610.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1fshkq0"
+   ]
+  },
+  {
    "id": "gh-z7k1u6",
    "kat": "Kıbrıs",
    "b": "4. Acapulco Sanat Çalıştayı \"Yeni Dünya\" Temasıyla Çatalköy'de Başladı",
@@ -156,28 +253,29 @@
    ]
   },
   {
-   "id": "gh-1u004hk",
-   "kat": "Kıbrıs",
-   "b": "Filiz Besim: Şimdi daha fazla çalışma ve üretme zamanı",
-   "s": "CTP Milletvekili Filiz Besim, 6 Aralık Milletvekilliği Erken Genel Seçimi'nin ardından yaptığı açıklamada, yeniden seçilmesinin ve partisinin birinci olmasının kendisine büyük bir sorumluluk yüklediğini belirtti.",
+   "id": "gn-14fa4ut",
+   "kat": "Güney",
+   "b": "Limasol'daki Şehir Planlama Dairesi binası için tahliye kararı",
+   "s": "Limasol'da Şehir Planlama Dairesi'ne ev sahipliği yapan binanın yapısal olarak güvensiz olduğu ve Limasol Metropolitliği'nin iki yıldır tahliye talep ettiği ortaya çıktı.",
    "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Milletvekili Filiz Besim, 6 Aralık tarihinde gerçekleştirilen Milletvekilliği Erken Genel Seçimi sonrasında değerlendirmelerde bulundu. Besim, yeniden milletvekili olarak seçilmesinin ve partisinin seçim sonuçlarına göre birinci sırada yer almasının kendisine ciddi bir sorumluluk yüklediğini ifade etti.",
-    "Sosyal medya hesabı üzerinden bir teşekkür mesajı paylaşan Besim, yeni çalışma döneminde ülke ve toplum adına daha yoğun bir çaba sarf edeceklerini dile getirdi. Seçim süreci boyunca ülkenin dört bir yanını gezerek vatandaşlarla bir araya geldiklerini hatırlatan Besim, yaşadıkları mutluluğun yanı sıra kendilerine tevdi edilen sorumluluğun bilincinde olduklarını vurguladı.",
-    "Besim, açıklamasında şu ifadelere yer verdi: “Bugün partimizin birinci parti olmasının ve yeniden milletvekili seçilmenin mutluluğunu yaşarken, bana ve partimize duyulan güvenin büyük sorumluluğunu da yüreğimde hissediyorum”. Milletvekili, kendisine ve partisine duyulan güvenin sorumluluğunu yüreğinde hissettiğini belirtti.",
-    "Görevini vicdanı ve tüm gücüyle yerine getireceğini belirten Filiz Besim, çalışmalarını yürütürken herhangi bir siyasi tercih ayrımı yapmayacağının altını çizdi. Besim, “Bana emanet edilen bu görevi büyük bir sorumluluk bilinciyle, vicdanımla ve tüm gücümle yerine getirmek için çalışacağım. Bize oy veren, vermeyen tüm insanlarımız için, ülkemiz ve çocuklarımızın geleceği için…” şeklinde konuştu.",
-    "Yeni dönemde daha fazla emek verilmesi gerektiğine dikkat çeken Besim, “Şimdi çok daha fazla çalışma, üretme ve bize duyulan güvene layık olma zamanı” dedi. Milletvekili, bu sürecin çalışma ve üretme odaklı geçmesi gerektiğini vurguladı.",
-    "Seçim sürecinde kendisine destek veren tüm vatandaşlara, gece gündüz demeden çalışan parti üyelerine ve seçimlerde görev alarak demokratik sürece katkı sağlayan herkese teşekkürlerini iletti. Besim, mesajını “İyi ki varsınız. Hepinize sevgilerimle” sözleriyle noktaladı."
+    "Limasol'da Şehir Planlama Dairesi'nin de içinde bulunduğu binanın, yapısal olarak uygunsuz olduğu tespit edildi. Binanın sahibi olan Limasol Metropolitliği, mülkün boşaltılması için Şehir Planlama Dairesi'ne iki yıl önce bir tahliye yazısı gönderdi.",
+    "Metropolitlik tarafından görevlendirilen bağımsız bir uzman, binada yaptığı incelemeler sonucunda ciddi yapısal sorunlar saptadı. Raporda, binanın çeşitli noktalarında yoğun nemlenme, çatı parapetlerinde beton ve sıva dökülmeleri ile bodrum katındaki sismik derz boyunca ciddi hasarlar olduğu kaydedildi.",
+    "Uzman raporunda, binanın mevcut durumuyla olası bir depremde kendi ağırlığını bile taşıyamayabileceği vurgulandı. Bu durumun, zamanla malzemelerin dayanıklılığının azalmasından ve binanın geometrik yapısının yetersizliğinden kaynaklandığı belirtildi.",
+    "Binanın bodrum katındaki otopark alanında, kırık borulardan kaynaklanan belirgin nem izleri görülürken, binayı destekleyen kolonlardaki bazı hasarlı noktaların ise üzerinin kapatıldığı tespit edildi. Ayrıca, bodrum katındaki otopark üzerinden binaya girişin çok kolay olması, güvenlik zafiyetlerine yol açıyor.",
+    "Geçtiğimiz hafta binaya giren evsiz bir kadının ortak alanları kilitlemesi üzerine Şehir Planlama Dairesi çalışanları polise başvurmak zorunda kaldı. Kapının kırılarak açıldığı olayda evsiz kadın bulunamazken, daha önce de benzer izinsiz giriş vakalarının yaşandığı ifade edildi.",
+    "Şehir Planlama Dairesi yetkilileri, uzun süredir yeni bir yer arayışında olduklarını ancak devletin bütçesinin talep edilen kira bedellerini karşılamakta zorlandığını belirtti. Yetkililer, yeni yer bulma sürecinin ileri bir aşamada olduğunu kaydetti.",
+    "Limasol Metropolitliği ise binada herhangi bir onarım yapmayı düşünmüyor. Binanın onarımı için 2,5 milyon Euro'dan fazla bir harcama gerektiği tahmin edilirken, klima sistemlerinin çalışmaması ve ortak alanlardaki aydınlatmaların bozuk olması gibi sorunlar nedeniyle Metropolitlik binayı yıkmayı planlıyor."
    ],
    "n": [
-    "CTP'nin seçimlerde birinci parti olarak çıkması ve Filiz Besim'in yeniden seçilmesi siyasi temsil açısından önem taşıyor.",
-    "Milletvekilinin siyasi ayrım gözetmeksizin tüm toplum için çalışma taahhüdü vermesi dikkat çekiyor.",
-    "Seçim sonrası üretim ve çalışma odaklı bir vizyonun vurgulanması toplumsal beklentiler açısından kritik."
+    "Binanın sismik dayanıklılığının olmaması, hem çalışanlar hem de vatandaşlar için ciddi bir güvenlik riski oluşturuyor.",
+    "Kamu hizmeti veren bir kurumun, iki yıldır tahliye kararı bulunan ve yıkılması planlanan bir binada faaliyet göstermesi idari bir krize işaret ediyor.",
+    "Binadaki güvenlik zafiyetleri, kamu binasına izinsiz girişlerin kolaylaşmasına ve çalışma ortamının huzurunun bozulmasına neden oluyor."
    ],
-   "t": "2026-12-08T07:28:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2025/05/arsiv-stok-gorseller/resim-2025-05-06-120021534.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "t": "2026-12-08T07:27:37.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/poleodomia-akatallilo-ktirio-lemeos.png",
+   "gk": "Fotoğraf: Alpha News",
    "u": [
-    "1u004hk"
+    "gn-14fa4ut"
    ]
   },
   {
@@ -207,30 +305,6 @@
    ]
   },
   {
-   "id": "gh-10rjuve",
-   "kat": "Kıbrıs",
-   "b": "KKTC Serbest Piyasa Döviz Kurları Belirlendi",
-   "s": "KKTC serbest piyasasında dolar, euro ve sterlin için güncel alış ve satış rakamları açıklandı.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'ndeki serbest piyasada döviz kurları güncellendi. Güncel rakamlara göre sterlin, euro ve dolar farklı seviyelerden işlem görüyor.",
-    "Serbest piyasada euro için belirlenen rakamlar netleşti. Euro, 55,35 TL seviyesinden alınırken satış fiyatı 55,70 TL olarak kaydedildi.",
-    "Sterlin kurunda da güncel rakamlar belli oldu. Sterlinin alış fiyatı 66,15 TL olarak belirlenirken, satış fiyatı 66,60 TL seviyesine ulaştı.",
-    "Amerikan doları için belirlenen güncel işlem rakamları da açıklandı. Dolar, 50,95 TL'den alınırken 51,25 TL'den satılıyor.",
-    "Söz konusu döviz kurları serbest piyasada saat 08.40 itibarıyla geçerli olan rakamlardır. Bu saat itibarıyla piyasadaki işlem hacimleri bu seviyeler üzerinden gerçekleşmektedir."
-   ],
-   "n": [
-    "Güncel döviz kurlarının takibi sağlanmaktadır.",
-    "KKTC serbest piyasa hareketliliği gözlemlenmektedir.",
-    "Finansal işlemler için güncel veri sunulmaktadır."
-   ],
-   "t": "2026-12-08T07:05:10.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/179671254424717960200839421795675220632179550444828817944660641151794381093333british-pound-coin1111.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "10rjuve"
-   ]
-  },
-  {
    "id": "gh-1c7s33b",
    "kat": "Kıbrıs",
    "b": "8 Aralık 2026 Kuzey Kıbrıs Hava Durumu",
@@ -252,31 +326,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "1c7s33b"
-   ]
-  },
-  {
-   "id": "gh-74l6uy",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de fırtınamsı rüzgâr ve hafif sağanak yağış bekleniyor",
-   "s": "Meteoroloji Dairesi, 8 Aralık Salı günü KKTC genelinde kuvvetli rüzgârların ve yer yer hafif sağanak yağışların etkili olacağını duyurdu.",
-   "p": [
-    "Meteoroloji Dairesi tarafından yapılan açıklamaya göre, 8 Aralık Salı günü KKTC genelinde kuvvetli ve yer yer fırtınamsı rüzgârların etkili olması bekleniyor. Bölgenin, alçak basınç ve buna bağlı olarak gelişen cephe sisteminin etkisi altında kalacağı belirtildi.",
-    "Bugün rüzgârın kuzey ve batı yönlerden orta kuvvette esmesi, zaman zaman ise kuvvetli ve yer yer fırtınamsı seviyelere ulaşması öngörülüyor. Gökyüzünün parçalı bulutlu olacağı, günün ilk saatlerinde ise hafif sağanak yağmurların görüleceği tahmin ediliyor.",
-    "Hava sıcaklıklarının ise farklı bölgelerde farklılık göstermesi bekleniyor. İç kesimlerde sıcaklıkların 11-14, sahillerde 12-15, dağlık kesimlerde ise 6-9 derece dolaylarında seyredeceği açıklandı.",
-    "8-14 Aralık tarihlerini kapsayan haftalık hava tahmin raporuna göre, 9 Aralık Çarşamba sabahı yer yer don olayının yaşanabileceği bildirildi. Perşembe, cuma ve cumartesi günleri boyunca yer yer yağmurların etkili olması bekleniyor.",
-    "Pazar günü sağanak yağışların görülmesi tahmin edilirken, 14 Aralık Pazartesi günü yağışların ardından havanın az bulutlu bir yapıya bürüneceği öngörülüyor.",
-    "Haftanın diğer günlerinde rüzgârın genellikle güney ve batı yönlerden orta kuvvette esmesi bekleniyor. Rüzgârın zaman zaman kuvvetli şekilde esmeye devam edeceği tahmin ediliyor."
-   ],
-   "n": [
-    "Fırtınamsı rüzgârlar ve ani hava değişimleri günlük yaşamı ve ulaşımı etkileyebilir.",
-    "Dağlık bölgelerdeki düşük sıcaklıklar ve beklenen don olayı tarımsal faaliyetler için risk oluşturabilir.",
-    "Haftalık yağış takvimi, önlemlerin alınması ve planlamalar açısından önem taşımaktadır."
-   ],
-   "t": "2026-12-08T07:01:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/02/gorsel-2026-02-17-180410132.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "74l6uy"
    ]
   },
   {
@@ -472,31 +521,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-hn2rl6"
-   ]
-  },
-  {
-   "id": "gh-1pjydjf",
-   "kat": "Kıbrıs",
-   "b": "Özdemir Berova: Muhalefet Döneminin Geçici Olduğuna İnanıyoruz",
-   "s": "Yeniden milletvekili seçilen UBP Milletvekili Özdemir Berova, Cumhuriyet Meclisi'ndeki ana muhalefet görevini birlik ve dayanışma içerisinde yürüteceklerini açıkladı.",
-   "p": [
-    "Ulusal Birlik Partisi (UBP) Milletvekili Özdemir Berova, 6 Aralık tarihinde gerçekleştirilen Milletvekilliği Erken Genel Seçimi'nin ardından kamuoyuna açıklamalarda bulundu. Berova, partisinin Cumhuriyet Meclisi'nde üstleneceği ana muhalefet görevini birlik ve dayanışma içerisinde yürüteceklerini belirtti.",
-    "Seçim sonuçlarının ardından yeniden milletvekili seçilme başarısı gösteren Berova, seçim süreci boyunca kendisine destek veren vatandaşlara teşekkürlerini sundu. Yeni döneme ilişkin değerlendirmelerini paylaşan Berova, partinin Meclis'teki konumuna dair mesajlar verdi.",
-    "UBP'nin muhalefette geçireceği dönemin kalıcı olmadığına dikkat çeken Berova, bu sürecin geçici olduğuna inandıklarını ifade etti. Partisinin Meclis'teki görevini yerine getirirken sorumluluk bilincini ön planda tutacaklarını vurguladı.",
-    "Berova, konuyla ilgili yaptığı açıklamada şu sözlere yer verdi: “Ulusal Birlik Partisi olarak muhalefet döneminin geçici olduğu inancı ile Kuzey Kıbrıs Türk Cumhuriyeti Meclisi'nde ana muhalefet görevimizi birlik ve dayanışma içinde, sorumluluk bilinciyle sürdüreceğiz.”",
-    "Yeniden milletvekili seçilmesine önemli katkılar sağlayan UBP örgütlerine ve parti üyelerine teşekkür eden Berova, kendisine güven duyarak oy veren tüm seçmenlere şükranlarını iletti. Parti içi dayanışmanın önemine değinen Berova, destekçilerine teşekkür etti.",
-    "Seçim maratonu boyunca yanında olan ailesine, çalışma arkadaşlarına ve desteğini esirgemeyen tüm vatandaşlara teşekkürlerini sunan Berova, şükranlarını dile getirdi. Berova, açıklamalarını seçim sonuçlarının halka hayırlı olması temennisiyle noktaladı."
-   ],
-   "n": [
-    "UBP'nin yeni dönemdeki ana muhalefet stratejisinin ve bakış açısının belirlenmesi.",
-    "Seçim sonrası KKTC Meclisi'ndeki siyasi dengelerin ve partinin konumunun netleşmesi.",
-    "Yeniden seçilen bir milletvekilinin seçim sonrası ilk değerlendirmelerinin paylaşılması."
-   ],
-   "t": "2026-12-08T06:26:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2025/05/arsiv-stok-gorseller/resim-2025-05-06-124042886.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1pjydjf"
    ]
   },
   {
@@ -1632,29 +1656,6 @@
    ]
   },
   {
-   "id": "gh-1dm17qg",
-   "kat": "Kıbrıs",
-   "b": "Yüksek Seçim Kurulu Başkanı Bertan Özerdağ milletvekili seçim sonuçlarını duyurdu",
-   "s": "Yüksek Seçim Kurulu Başkanı Bertan Özerdağ, 998 sandıktan gelen resmi verilere dayanarak Cumhuriyet Meclisi'ne girmeye hak kazanan yeni milletvekillerini kamuoyuna açıkladı.",
-   "p": [
-    "Lefkoşa'da 7 Aralık 2026 tarihinde gerçekleştirilen açıklamada, Yüksek Seçim Kurulu (YSK) Başkanı Bertan Özerdağ, seçim sürecine dair önemli bilgiler paylaştı. Toplam 998 sandıktan gelen resmi sonuçların tamamlandığını belirten Özerdağ, Cumhuriyet Meclisi'nde görev yapacak milletvekillerinin isimlerini tek tek duyurdu.",
-    "YSK Başkanı Özerdağ, milletvekili sonuçlarının yanı sıra seçim sürecinin diğer aşamalarına da değindi. YSK sistemine veri girişi devam eden belediye meclis üyeliği, muhtarlık ve ihtiyar heyeti üyeliği sonuçlarının da kısa bir süre içerisinde açıklanacağını ifade etti.",
-    "Açıklanan resmi sonuçlara göre Lefkoşa bölgesinden seçilen isimler; Sıla Usar İncirli, Devrim Barçın, Sami Özuslu, Doğuş Derya, Emine Dizdarlı, Ürün Solyalı, Filiz Besim, Olgun Amcaoğlu, Faiz Sucuoğlu, Hasan Taçoy, Sadık Gardiyanoğlu, Alişan Şan, Ahmet Savaşan, Zeki Çeler, Eda Yenen ve Hasan Tosunoğlu oldu.",
-    "Gazimağusa bölgesinde ise Asım Akansoy, Erkut Şahali, Teberrüken Uluçay, Şifa Çolakoğlu, Ayşegül Baybars, Mine Karaca, Oğuzhan Hasipoğlu, Dursun Oğuz, Sunat Atun, Hüseyin Çavuş, Tacan Reynar ve Talip Atalay milletvekili olarak belirlendi. Girne bölgesinden meclise giren isimler ise Ongun Talat, Mehmet Kale Kişi, Fazilet Özdenefe, Fikri Toros, Jale Refik Rogers, Tunç Adanır, Kutlu Evren, Ünal Üstel, Hasan Küçük, Özdemir Berova, Ayşe Öztabay ve Mehmet Tunçtürk olarak açıklandı.",
-    "Güzelyurt bölgesinde Aslı Murat, Armağan Candan ve Ali Pilli milletvekili seçilirken, İskele bölgesinde ise Fide Kürşat, Hamit Caner, Biray Hamzaoğulları, Yasemi Öztürk ve Nazım Çavuşoğlu Cumhuriyet Meclisi'ne girmeye hak kazandı."
-   ],
-   "n": [
-    "Resmi seçim sonuçlarının açıklanmasıyla birlikte Cumhuriyet Meclisi'nin yeni dönemdeki yapısı netleşmiş oldu.",
-    "Seçim sürecinin tamamlanması, yerel yönetim organlarının belirlenmesi aşamasına geçilmesine olanak sağladı."
-   ],
-   "t": "2026-12-08T01:05:12.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796649058216YSK-Baskan-Bertan-Ozerdag-bas-n-ac-klamas-1-so-scaled.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1dm17qg"
-   ]
-  },
-  {
    "id": "gh-1sng7ti",
    "kat": "Kıbrıs",
    "b": "Yüksek Seçim Kurulu Tüm Sandıkların Sayımının Tamamlandığını Açıkladı",
@@ -2024,30 +2025,6 @@
    ]
   },
   {
-   "id": "gh-ytb169",
-   "kat": "Kıbrıs",
-   "b": "Berova, Ana Muhalefet Görevini Birlik ve Dayanışma İçinde Yürüteceklerini Belirtti",
-   "s": "UBP'li Berova, seçim sonrası yaptığı açıklamalarda ana muhalefet görevini sorumluluk bilinciyle sürdüreceklerini ve bu dönemin geçici olduğunu vurguladı.",
-   "p": [
-    "Berova, seçim sürecinin tamamlanmasının ardından bir teşekkür mesajı yayımladı. Bu kapsamda öncelikle UBP örgütlerine ve partinin tüm üyelerine şükranlarını sundu.",
-    "Kendisine güvenen seçmenlere, ailesine ve çalışma arkadaşlarına teşekkürlerini ileten Berova, seçim sürecinde desteklerini esirgemeyen tüm vatandaşlara minnettar olduğunu belirtti.",
-    "UBP'nin mevcut siyasi konumuna değinen Berova, muhalefet döneminin geçici olduğu inancını taşıdıklarını ifade etti. Bu sürecin kalıcı olmadığına dair görüşlerini paylaştı.",
-    "Cumhuriyet Meclisi'ndeki faaliyetlerine ilişkin açıklamalarda bulunan Berova, ana muhalefet görevini birlik ve dayanışma içerisinde sürdüreceklerini söyledi. Bu görevin yüksek bir sorumluluk bilinciyle yerine getirileceğini vurguladı.",
-    "Berova, yaptığı açıklamaların sonunda seçim sonuçlarına yönelik temennilerini dile getirdi. Seçim sonuçlarının tüm halk için hayırlı olmasını diledi."
-   ],
-   "n": [
-    "UBP'nin ana muhalefet dönemindeki stratejisinin belirlenmiş olması.",
-    "Parti içi birlik ve beraberlik mesajının kamuoyuna duyurulması.",
-    "Seçim sonrası siyasi sürecin nasıl yönetileceğine dair temel yaklaşımın paylaşılması."
-   ],
-   "t": "2026-12-07T20:35:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2025/11/berovameclis-1.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "ytb169"
-   ]
-  },
-  {
    "id": "gn-mp79v5",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta 500 bin haneye su tasarrufu kiti dağıtıldı",
@@ -2074,32 +2051,6 @@
    ]
   },
   {
-   "id": "gh-11zhcif",
-   "kat": "Kıbrıs",
-   "b": "Zeki Çeler: \"TDP Küllerinden Yeniden Doğdu\"",
-   "s": "Toplumcu Demokrasi Partisi Genel Başkanı Zeki Çeler, 6 Aralık Milletvekilliği Erken Genel Seçimi'nin ardından yayımladığı mesajda partinin yeniden Meclis'te temsil edilmesine değindi.",
-   "p": [
-    "Toplumcu Demokrasi Partisi (TDP) Genel Başkanı Zeki Çeler, 6 Aralık tarihinde gerçekleştirilen Milletvekilliği Erken Genel Seçimi'nin ardından sosyal medya hesabı üzerinden bir açıklama yaptı. Çeler, paylaştığı mesajına “Teşekkürler Kıbrıs Türk halkı” başlığını verdi.",
-    "Seçim sürecinde ortaya koydukları mücadele ve emeklerin halk tarafından takdir edildiğini belirten Çeler, seçmenlerin desteğine vurgu yaptı. Genel Başkan, bu durumu “TDP’nin güvercinini Meclis’e doğru kanatlandırdınız” sözleriyle ifade etti.",
-    "Geçmiş yedi yıllık dönemi liyakatsizlik, yolsuzluk, haksızlık ve kötü yönetim üzerinden eleştiren Zeki Çeler, seçmenlerin değişim yönünde bir irade ortaya koyduğunu dile getirdi.",
-    "Halkın, Toplumcu Demokrasi Partisi'nin hazırladığı programı benimsediğini ve partisine güvendiğini kaydeden Çeler, bundan sonraki temel sorumluluklarının bu güvenin hakkını vermek olduğunu belirtti.",
-    "TDP'nin yeniden Meclis'te temsil edilmesine dikkat çeken Çeler, “TDP küllerinden yeniden doğdu, güvercin Meclis’e, bu halkın kalbine kondu” ifadelerini kullandı.",
-    "Meclise seçilen temsilciler ve parti kadrolarıyla yeni döneme hazır olduklarını belirten Çeler, ülkeyi daha iyiye taşımak için çalışacaklarını söyledi. Ayrıca hesap sormak ve umudu yeniden yeşertmek adına faaliyet göstereceklerini ifade etti.",
-    "Halkın gösterdiği güvenin değerini bileceklerini vurgulayan Zeki Çeler, açıklamasını “Biz bu ülkeye iyi geleceğiz” sözleriyle tamamladı."
-   ],
-   "n": [
-    "TDP'nin yeniden Meclis'te temsil edilmeye başlaması.",
-    "Seçmenlerin mevcut yönetime karşı değişim iradesi göstermesi.",
-    "Partinin yeni dönemde hesap sorma ve ülkeyi iyileştirme hedefi."
-   ],
-   "t": "2026-12-07T20:19:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/akinci-celer-ve-harmanci-lefkosada-birlikte-yurudu.jpeg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "11zhcif"
-   ]
-  },
-  {
    "id": "gh-s8mbl6",
    "kat": "Kıbrıs",
    "b": "AK Parti Genel Başkan Yardımcısı Zorlu, KKTC seçimlerinin hayırlı olmasını diledi",
@@ -2119,53 +2070,6 @@
    "gk": "Fotoğraf: Anadolu Ajansı",
    "u": [
     "s8mbl6"
-   ]
-  },
-  {
-   "id": "gh-1o909ip",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de Seçim Sonuçları Belli Oldu: İktidar Sola Kayıyor",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yapılan seçimlerde CTP 25 milletvekiliyle birinci oldu. Sonuçlar, iktidarın sağdan sola geçeceği yeni bir siyasi dönemi başlattı.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'nde gerçekleştirilen seçimlerin ardından sandıktan çıkan sonuçlar netleşti. Bu tablo, ülkedeki iktidarın sağ kanattan sol kanada taşınacağı yeni bir siyasi dönemin kapılarını araladı.",
-    "Seçim sonuçlarına göre Cumhuriyetçi Türk Partisi (CTP) toplamda 25 milletvekili çıkararak birinci parti olmayı başardı.",
-    "Sağ koalisyonun içerisinde yer alan iki küçük ortağın durumu ise seçim sonrası süreçte öne çıktı.",
-    "Söz konusu küçük ortakların liderle olan ilişkileri ve süreçleri gündemdeki yerini korudu."
-   ],
-   "n": [
-    "KKTC'de yönetim anlayışının sağdan sola geçiş yapması.",
-    "CTP'nin 25 milletvekiliyle birinci parti olarak yeni döneme damga vurması."
-   ],
-   "t": "2026-12-07T20:00:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.8IEHpp40XIiFH6E48tparg&pid=News",
-   "gk": "Fotoğraf: Hürriyet on MSN",
-   "u": [
-    "1o909ip"
-   ]
-  },
-  {
-   "id": "gh-tmgbws",
-   "kat": "Kıbrıs",
-   "b": "Seçim kutlamasının yeri hava koşulları nedeniyle değiştirildi",
-   "s": "6 Aralık'ta gerçekleştirilen genel ve yerel seçimlerin ardından yapılacak kutlama etkinliğinin yeri, hava şartları sebebiyle güncellendi.",
-   "p": [
-    "6 Aralık tarihinde gerçekleştirilen genel ve yerel seçimlerin tamamlanmasının ardından düzenlenmesi planlanan kutlama etkinliğine dair yeni bir duyuru yayımlandı. Söz konusu bilgilendirme ile organizasyonun detaylarında değişikliğe gidildiği kamuoyuna aktarıldı.",
-    "Kutlama alanının değiştirilme nedeni olarak bölgedeki hava koşulları gösterildi. Olumsuz hava şartlarının etkilerini önlemek amacıyla etkinlik mekanının güncellenmesine karar verildiği belirtildi.",
-    "Yeni planlamaya göre kutlama etkinliği, 8 Aralık Salı günü gerçekleştirilecek. Programın başlangıç saati ise saat 18.00 olarak belirlendi.",
-    "Etkinliğin düzenleneceği yeni mekan olarak Lefkoşa'da bulunan Hidden Garden seçildi. Katılımcıların belirtilen gün ve saatte bu adreste toplanmaları bildirildi.",
-    "Yayımlanan duyuruda, halkın hem yerel hem de genel seçimlerde gösterdiği güvene vurgu yapıldı. Bu güvenin beraberinde getirdiği sorumluluğun bilinciyle hareket edildiği ifade edildi.",
-    "Birliktelik mesajlarının ön plana çıkarıldığı duyuruda, seçim başarısının ortak bir kazanım olduğu belirtildi. Metinde, “Hep birlikte kazandık, hep birlikte kutluyoruz!” ifadelerine yer verildi."
-   ],
-   "n": [
-    "Seçim sonrası kutlama programındaki mekan ve zaman değişikliğinin duyurulması.",
-    "Hava koşulları nedeniyle organizasyon planında yapılan zorunlu güncelleme.",
-    "Seçim sonuçlarının ardından halkla buluşma noktasının netleşmesi."
-   ],
-   "t": "2026-12-07T19:42:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/secim-kutlamasinin-yeri-hava-kosullari-nedeniyle-degistirildi-1.jpeg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "tmgbws"
    ]
   },
   {
@@ -2265,32 +2169,6 @@
    ]
   },
   {
-   "id": "gh-1m8nrs9",
-   "kat": "Kıbrıs",
-   "b": "Güney Kıbrıs'ın Schengen Üyeliği Süreci ve Kıbrıslı Türkler Üzerindeki Etkileri",
-   "s": "Avrupa Komisyonu'nun Güney Kıbrıs'ın Schengen üyeliği için gerekli koşulları sağladığını açıklamasıyla birlikte, adadaki geçişler ve seyahat sınırlamaları yeniden gündeme geldi.",
-   "p": [
-    "Avrupa Komisyonu, 1 Aralık 2026 tarihinde Güney Kıbrıs’ın Schengen üyeliği için gereken şartları tamamladığını duyurdu. Üyeliğin resmileşmesi için AB Konseyinin oy birliğiyle karar alması bekleniyor.",
-    "Yeni düzenlemeyle birlikte Ercan Havalimanı, Girne veya Gazimağusa limanlarından adaya giriş yapan üçüncü ülke vatandaşları için sınırlamalar geliyor. Gerekli Schengen giriş işlemlerini tamamlamayan bu kişiler, Güney Kıbrıs üzerinden diğer Schengen ülkelerine doğrudan seyahat edemeyecek. Ayrıca Yeşil Hat üzerinden geçiş yapmak, tek başına Schengen ülkelerine seyahat hakkı tanımayacak.",
-    "Kıbrıs Cumhuriyeti vatandaşlığına sahip Kıbrıslı Türkler, AB vatandaşlığından gelen serbest dolaşım haklarını kullanmaya devam edecek. Bu kapsamda, Güney Kıbrıs’tan diğer Schengen ülkelerine gidecek AB vatandaşları için klasik pasaport kontrolü yerine kimlik doğrulaması yapılması planlanıyor. Ercan üzerinden giriş yapan üçüncü ülke vatandaşlarına getirilen kısıtlamalar, AB vatandaşı olan Kıbrıslı Türkleri etkilemeyecek.",
-    "Kıbrıs Cumhuriyeti vatandaşlığı bulunmayan aile bireyleri için eğitim, sağlık, çalışma ve günlük yaşam amaçlı mevcut geçiş kolaylıklarının korunması öngörülüyor. Ancak bu kolaylıklar, AB vatandaşlığı olmayan kişilere diğer Schengen ülkelerine seyahat için otomatik bir hak sağlamayacak. Bu süreçte AB hukukundan doğan özel serbest dolaşım hakları ayrıca dikkate alınacak.",
-    "Türkiye Cumhuriyeti vatandaşlarından yeşil pasaport veya Schengen vizesi sahibi olanlar ancak Schengen ülkelerinde oturma izni yoksa, Ercan üzerinden giriş yaptıklarında Güney Kıbrıs üzerinden diğer Schengen ülkelerine doğrudan geçemeyecek. Buna karşın, geçerli bir Schengen oturma izni bulunan Türkiye vatandaşlarının, yasal koşulları karşılamaları durumunda bu sınırlamanın dışında tutulması planlanıyor.",
-    "Avrupa Komisyonu, Yeşil Hat'ın AB'nin dış sınırı olmadığını belirterek mevcut Yeşil Hat Tüzüğü'nün değiştirilmesinin öngörülmediğini açıkladı. Geçiş noktalarının kapatılması planlanmazken, kimlik ve güvenlik kontrollerinin Schengen standartlarına uygun hale getirilmesi hedefleniyor. Larnaka ve Baf havalimanları ile limanlarda ise biyometrik verileri kapsayan Giriş-Çıkış Sistemi (EES) üzerinden yeni kontroller uygulanacak.",
-    "Cumhurbaşkanı Tufan Erhürman, 2 Aralık'taki açıklamasında Kıbrıs Türk halkının haklarını korumak için Avrupalı yetkililerle görüştüğünü ve süreci yakından takip ettiğini belirtti. Öte yandan, Estonya Komisyonun değerlendirmesini desteklerken, Almanya İçişleri Bakanlığı Sözcüsü Yeşil Hat ile ilgili iki öncelikli konunun çözülmesi gerektiğini vurguladı. AB Adalet ve İçişleri Konseyinin bir sonraki toplantısının Mart 2027'de yapılması bekleniyor."
-   ],
-   "n": [
-    "Ercan Havalimanı ve limanlar üzerinden adaya gelenlerin Avrupa seyahatlerinde yeni kısıtlamalarla karşılaşabilecek olması.",
-    "Yeşil pasaport ve Schengen vizesi sahiplerinin Güney Kıbrıs üzerinden diğer Avrupa ülkelerine geçiş şartlarının değişme ihtimali.",
-    "Kıbrıs Cumhuriyeti vatandaşlığı olmayan aile bireylerinin ve günlük geçiş yapanların durumunun belirlenmesi."
-   ],
-   "t": "2026-12-07T19:13:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/schengen-uyeligi-kibrisli-turkleri-nasil-etkileyecek.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1m8nrs9"
-   ]
-  },
-  {
    "id": "gn-1sgjggm",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta cinsiyet eşitliği konusunda başarılı olan kurumlar ödüllendirildi",
@@ -2312,57 +2190,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1sgjggm"
-   ]
-  },
-  {
-   "id": "gh-7g7amr",
-   "kat": "Kıbrıs",
-   "b": "CTP'nin yeni dönem kutlamasının yeri hava koşulları nedeniyle değişti",
-   "s": "CTP, 8 Aralık Salı günü gerçekleştireceği yeni dönem kutlamasının mekanını hava şartları sebebiyle Lefkoşa’daki Hidden Garden olarak güncelledi.",
-   "p": [
-    "CTP, yeni dönemin başlangıcını kutlamak amacıyla organize ettiği etkinliğin detaylarını kamuoyuyla paylaştı. Hava koşullarının etkili olması sebebiyle, 8 Aralık Salı günü yapılacak olan kutlamanın yerinde değişikliğe gidildiği duyuruldu.",
-    "Yapılan yeni düzenleme ile birlikte söz konusu kutlama etkinliği, Lefkoşa’da yer alan Hidden Garden’da gerçekleştirilecek. Katılımcıların belirlenen bu yeni adreste bir araya gelmesi planlanıyor.",
-    "CTP tarafından yayımlanan resmi duyuruda, halkın partiye olan güvenine özellikle vurgu yapıldı. Hem yerel hem de genel düzeyde partiye duyulan bu güvenin sorumluluğunun taşındığı belirtildi.",
-    "Partiden yapılan açıklamada birliktelik ve ortak başarı mesajı verilerek, “Hep birlikte kazandık, hep birlikte kutluyoruz” ifadeleri kullanıldı. Bu sözlerle elde edilen başarının ortak olduğu ifade edildi.",
-    "Düzenlenecek etkinlik kapsamında demokrasinin gücü ve halkın iradesi ön plana çıkarılacak. Ayrıca geleceğe yönelik duyulan umutların da bu kutlama ile birlikte vurgulanacağı kaydedildi.",
-    "Yeni dönem kutlamaları için belirlenen program, saat 18.00 itibarıyla başlayacak. Etkinliğin tüm detayları bu zamanlama ve mekan çerçevesinde netleştirildi."
-   ],
-   "n": [
-    "CTP'nin yeni dönem kutlamasının güncel yeri ve saati belirlendi.",
-    "Hava koşulları nedeniyle yapılan mekan değişikliği katılımcılar için kritik bilgi taşıyor.",
-    "Partinin demokrasi ve halk iradesine yönelik mesajları ön plana çıktı."
-   ],
-   "t": "2026-12-07T18:56:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155064.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "7g7amr"
-   ]
-  },
-  {
-   "id": "gh-12ylp0m",
-   "kat": "Kıbrıs",
-   "b": "KKTC Maliye Bakanlığı üç farklı para birimi üzerinden borçlanmaya gidiyor",
-   "s": "KKTC Maliye Bakanlığı, Merkez Bankası aracılığıyla toplamda 4 milyar Türk lirası, 10 milyon ABD doları ve 10 milyon İngiliz sterlini tutarında iç borçlanma gerçekleştirecek.",
-   "p": [
-    "KKTC Merkez Bankası, 7 Aralık 2026 tarihinde yaptığı duyuruyla yeni bir iç borçlanma sürecini başlattı. Borç Yönetim Komitesi tarafından belirlenen şartlar çerçevesinde, 10 Aralık Perşembe günü üç ayrı borçlanma ihalesi düzenlenecek.",
-    "Söz konusu ihaleler kapsamında toplamda 4 milyar Türk lirası, 10 milyon ABD doları ve 10 milyon İngiliz sterlini tutarında borçlanma hedefleniyor. Bu işlemler hazine bonosu ihracı yoluyla gerçekleştirilecek.",
-    "Merkez Bankası tarafından yapılan açıklamada, Hazinenin kur riskiyle karşılaşmaması için özel bir yöntem izleneceği belirtildi. Borçlanılan döviz tutarları, SWAP işlemi uygulanarak Türk lirasına dönüştürülecek ve bu şekilde kullanılacak.",
-    "Türk lirası cinsinden yapılacak olan 4 milyar TL'lik borçlanmanın vadesi 119 gün olarak kararlaştırıldı. Bu borcun geri ödeme tarihi ise 9 Nisan 2027 olarak belirlendi.",
-    "ABD doları ve İngiliz sterlini üzerinden yapılacak borçlanmalar için ise vade süresi 147 gün olarak açıklandı. Bu iki para birimi cinsinden olan borçların geri ödemesi 7 Mayıs 2027 tarihinde yapılacak.",
-    "İhaleler için tekliflerin 10 Aralık günü saat 10.00 ile 12.00 arasında toplanacağı bildirildi. Senetlerin resmi ihraç tarihi ise 11 Aralık 2026 olacak.",
-    "Borçlanma sürecine katılım şartları da netleştirildi. Gerçek ve tüzel kişilerin, bankalar aracılığıyla bu ihalelere katılabilecekleri ifade edildi."
-   ],
-   "n": [
-    "KKTC'nin finansman ihtiyacını karşılamak amacıyla iç borçlanma yoluna gitmesi.",
-    "Kur riskini önlemek amacıyla döviz borçlarının SWAP işlemiyle Türk lirasına dönüştürülmesi.",
-    "Yatırımcılar için farklı para birimlerinde hazine bonosu imkanı sunulması."
-   ],
-   "t": "2026-12-07T18:49:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/09/gorsel-2026-09-02-131535977.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "12ylp0m"
    ]
   },
   {
@@ -2439,31 +2266,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1poffk5"
-   ]
-  },
-  {
-   "id": "gh-10e1rvd",
-   "kat": "Kıbrıs",
-   "b": "Ziya Öztürkler'den Seçim Sonrası Açıklama: Ülkeme Hizmet Kararlılığım Sürecek",
-   "s": "6 Aralık Milletvekilliği Erken Genel Seçimi'nin ardından bir açıklama yapan Ziya Öztürkler, sandıktaki iradeye saygı duyduğunu ve ülkesine hizmet etme azminin devam edeceğini belirtti.",
-   "p": [
-    "Ziya Öztürkler, 6 Aralık tarihinde gerçekleştirilen Milletvekilliği Erken Genel Seçimi'nin tamamlanmasının ardından sosyal medya hesabı üzerinden kamuoyuna hitap etti. Öztürkler, seçim süreci boyunca kendisine güven gösteren, destek veren ve çeşitli emekler harcayan tüm vatandaşlara teşekkürlerini iletti.",
-    "Açıklamasında şükran duygularını dile getiren Öztürkler, Ulusal Birlik Partisi (UBP) camiasına da ayrıca teşekkür etti. Siyasi yolculuğunda kendisine eşlik eden ve destek olan partililere karşı minnettarlığını vurguladı.",
-    "Güzelyurt milletvekili ve Cumhuriyet Meclisi Başkanı olarak görev yapmanın, siyasi yaşamının en büyük onurlarından biri olduğunu ifade eden Öztürkler, halkın sandıkta ortaya koyduğu iradeye saygısının sonsuz olduğunu belirtti.",
-    "Siyasi hayatı boyunca benimsediği sorumluluk bilincinin, ülkesine hizmet etme konusundaki kararlılığının ve Ulusal Birlik Partisi'ne olan bağlılığının gelecekte de süreceğini dile getirdi.",
-    "Öztürkler, görev ve makamların geçici olduğunu belirterek, “Makamlar ve görevler değişebilir; ancak devletimize, halkımıza ve siyasi değerlerimize karşı taşıdığımız sorumluluk değişmez.” şeklinde konuştu.",
-    "Paylaşımının sonunda, seçim sürecinin her aşamasında yanında yer alan ve emek veren herkese bir kez daha teşekkür ederek mesajını noktaladı."
-   ],
-   "n": [
-    "Cumhuriyet Meclisi Başkanı'nın seçim sonuçlarına yönelik tutumunu göstermesi.",
-    "Siyasi liderin UBP'ye olan bağlılığını ve hizmet kararlılığını teyit etmesi.",
-    "Demokratik süreç sonrası sandık iradesine verilen önemin vurgulanması."
-   ],
-   "t": "2026-12-07T18:19:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/11/ziya-ozturkler-10.webp",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "10e1rvd"
    ]
   },
   {
