@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-08T22:10:05.928Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-08T22:20:58.769Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-kbe3p2",
@@ -791,6 +791,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-120z6yn"
+   ]
+  },
+  {
+   "id": "gh-1b3h6ef",
+   "kat": "Kıbrıs",
+   "b": "Dışişleri Bakanı Hakan Fidan, Marco Rubio ile bir araya geldi",
+   "s": "Dışişleri Bakanı Hakan Fidan, temaslarda bulunmak üzere gerçekleştirdiği görüşmeler kapsamında Marco Rubio ile bir araya geldi.",
+   "p": [
+    "Dışişleri Bakanı Hakan Fidan, 8 Aralık 2026 tarihinde gerçekleştirdiği diplomatik temaslar kapsamında Marco Rubio ile önemli bir görüşme gerçekleştirdi. İstanbul'da yürütülen bu görüşme, iki taraf arasındaki mevcut ilişkilerin ve güncel bölgesel konuların ele alınması açısından önem taşıyor.",
+    "Görüşmenin detaylarına ilişkin resmi kaynaklardan kapsamlı bir açıklama yapılmazken, tarafların ikili ilişkiler ve uluslararası gündemdeki başlıkları değerlendirdiği belirtildi. Diplomatik kanallar üzerinden yürütülen bu tür temaslar, Türkiye'nin dış politika hedefleri doğrultusunda kritik bir rol oynuyor.",
+    "Bakan Fidan'ın gerçekleştirdiği bu görüşme, bölgedeki siyasi hareketliliğin arttığı bir dönemde gerçekleşmesiyle dikkat çekiyor. Görüşme, Türkiye'nin dış dünyayla olan diplomatik trafiğinin yoğunlaştığı bir süreçte yapıldı.",
+    "Söz konusu görüşme, Türkiye'nin dış politika ajandasındaki güncel gelişmeleri takip eden çevreler tarafından yakından izleniyor. Taraflar arasındaki diyaloğun devamlılığı, bölgesel istikrar ve iş birliği açısından belirleyici bir unsur olarak değerlendiriliyor."
+   ],
+   "n": [
+    "Türkiye ile uluslararası aktörler arasındaki diplomatik ilişkilerin seyrini belirlemesi açısından kritik bir öneme sahiptir.",
+    "Bölgesel ve küresel konularda Türkiye'nin izlediği dış politika stratejisinin yansımalarını göstermektedir."
+   ],
+   "t": "2026-12-08T17:19:02.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/hakan-fidan-ve-rubioaa-2359613.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1b3h6ef"
    ]
   },
   {
@@ -5348,32 +5370,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-wisnh0"
-   ]
-  },
-  {
-   "id": "gn-1nkz588",
-   "kat": "Güney",
-   "b": "Vasilikos LNG Terminali'nde Yedi Yıllık Şirket Karmaşası",
-   "s": "Güney Kıbrıs'taki Vasilikos sıvılaştırılmış doğal gaz terminali projesi, inşaat ve işletme aşamalarında ortaklık yapısındaki sürekli değişiklikler ve ticari krizlerle karşı karşıya kaldı.",
-   "p": [
-    "Vasilikos'taki sıvılaştırılmış doğal gaz terminali projesi, Londra'daki tahkim sürecine girmeden ve Avrupa Savcılığı'nın incelemesine takılmadan önce ciddi ticari sorunlar yaşadı. Projenin inşaatı ve işletilmesini üstlenecek konsorsiyumun yapısında meydana gelen değişiklikler, işleyişte büyük aksaklıklara yol açtı.",
-    "2019 yılında projeyi üstlenen ve başında Çinli China Petroleum Pipeline Engineering (CPP) şirketinin bulunduğu konsorsiyum başlangıçta beş şirketten oluşuyordu. Ancak 13 Aralık 2019'daki sözleşme imzasından önce, Denetim Ofisi'nin müdahalesiyle Yunan şirketi AKTOR yapıdan çıkarıldı. Sözleşmeyi imzalayan dörtlü yapıya CPP'nin yanı sıra Yunan METRON, Çinli Hudong-Zhonghua Shipbuilding ve Norveçli Wilhelmsen Ship Management şirketleri dahil oldu.",
-    "Toplam değeri yaklaşık 500 milyon avro olan sözleşmenin 289,6 milyon avroluk kısmı inşaatı, geri kalan kısmı ise terminalin işletme ve bakım süreçlerini kapsıyordu. Konsorsiyum içindeki sorunlar sadece ana ortaklarla sınırlı kalmadı, alt yüklenicilerle olan ilişkilerde de krizler yaşandı. Kasım 2022'de VPSM konsorsiyumu aracılığıyla Multimarine ve Spanopoulos şirketleri iskele inşaatı için göreve getirildi ancak bu iş birliği Mart 2024'te sona erdi.",
-    "Rum Yönetimi, iskelenin tamamlanması için alt yüklenicilerle doğrudan çalışma seçeneğini \"B planı\" olarak değerlendirirken, Temmuz 2024'te ERDAMIS ile CPP-METRON arasındaki ortaklık tamamen sona erdi. Bu süreçte Rum Enerji Bakanı Giorgos Papanastasiou'nun önerisiyle kurulan Proje İzleme Birimi ve iki Avrupalı uzman, gecikmeleri önlemek adına yüklenicinin çalışmalarını denetlemeye çalıştı.",
-    "Kara altyapı çalışmalarının yeniden başlatılması için Rum Enerji ve Dışişleri Bakanlıkları, yüklenici firmanın talebi üzerine Çin'den gelecek 120 teknisyen için vize işlemlerini hızlandırdı. Buradaki temel amaç, Avrupa Birliği finansmanını kaybetmemek adına çalışmaları yoğunlaştırarak projeyi 2024 yılı sonuna kadar tamamlamaktı.",
-    "Projenin en maliyetli parçası olan ve yaklaşık 220 milyon avro değerindeki \"Prometheus\" yüzer depolama ve yeniden gazlaştırma ünitesinde de plan değişiklikleri yaşandı. 2020 yılında ERDAMIS tarafından sunulan ilk planda geminin konsorsiyum ortağı Hudong tersanelerinde dönüştürülmesi öngörülürken, işlemler nihayetinde Şanghay'daki COSCO tersanelerinde gerçekleştirildi.",
-    "Aralık 2022'de CPP, diğer üç ortağın konsorsiyumdan ayrılması ve tüm sorumlulukların tek başına üstlenmesi için ERDAMIS'e talepte bulundu. Denetim Ofisi raporuna göre CPP, gemi inşa uzmanlığı için bildirilen şirketin aktif rol almadığını, Wilhelmsen'in iş alanını değiştirdiğini ve diğer ortağın ayrılmak istediğini iddia etti ancak ERDAMIS bu talebi reddetti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın enerji stratejisinin merkezindeki terminal projesinin neden yıllardır tamamlanamadığına ışık tutuyor.",
-    "Milyonlarca avroluk kamu yatırımının yönetimsel hatalar ve ortaklık krizleri nedeniyle nasıl risk altına girdiğini gösteriyor.",
-    "AB finansmanının kaybedilme riskini ve uluslararası şirketlerle yaşanan hukuki süreçlerin boyutunu ortaya koyuyor."
-   ],
-   "t": "2026-12-08T04:11:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/termatiko-aerio.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1nkz588"
    ]
   }
  ]
