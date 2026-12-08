@@ -1211,10 +1211,22 @@ function mansetSay() {
   clearTimeout(mansetZaman);
   if (mansetler.length > 1) mansetZaman = setTimeout(() => { if (!mansetDur && !document.hidden && !detay.open) mansetGoster(mansetNo + 1); else mansetSay(); }, MANSET_SURE);
 }
+// 2026-12-08 kullanıcı: "manşet haberlerinde sadece Kıbrıs (KKTC) haberleri olmalı". Kıbrıs sitelerinin Türkiye futbolu,
+// TC Merkez Bankası gibi haberleri de Kıbrıs menüsüne düşüyor; manşete yalnızca konusu KKTC olan haber girer
+// (video_haber.py kktc_mi ile aynı kural: başlıkta/girişte KKTC'ye özgü kelime, yoksa genel kelime ve hiç yabancı ad).
+const KKTC_KELIME = /kktc|kuzey k[ıi]br[ıi]s|k[ıi]br[ıi]sl[ıi] t[üu]rk|k[ıi]br[ıi]s t[üu]rk|t[üu]rk cemaat|lefko[şs]a|girne|ma[ğg]usa|g[üu]zelyurt|iskele\b|\blefke|de[ğg]irmenlik|ercan|\bctp\b|\bubp\b|\bdp\b|\bhp\b|\bydp\b|\btdp\b|[üu]stel|erh[üu]rman|\btatar\b|[öo]ztürkler|incirli|cumhuriyet meclisi|bakanlar kurulu|kt[öo]e[öo]s|ktams|ktmmob|el-sen|kamu-sen|k[ıi]b-?tek|polis genel m[üu]d[üu]rl|karpaz|lapta|alsancak|tatl[ıi]su|mehmet[çc]ik|g[öo]nyeli|hamitk[öo]y|haspolat|alayk[öo]y|dikmen|akdo[ğg]an|beyarmudu|pile\b|[çc]atalk[öo]y|esentepe|arucad|\bda[üu]\b|\byd[üu]\b|\bla[üu]\b|yak[ıi]n do[ğg]u [üu]niversitesi|do[ğg]u akdeniz [üu]niversitesi/i;
+const KKTC_GENEL = /belediye|\bbakan|milletvekili|ba[şs]bakan|cumhurba[şs]kan|kooperatif|sendika|hastane|polis/i;
+const KKTC_DISI = /\b(iran|fransa|abd|amerika|rusya|ukrayna|israil|gazze|almanya|polonya|[İi]ngiltere|trump|putin|macron|netanyahu|zelenski|[çc]in\b|rum (y[öo]netimi|lider|bas[ıi]n)|hristodulidis|limasol|larnaka|baf\b|ayia napa|g[üu]ney k[ıi]br[ıi]s|t[üu]rkiye|ankara|[İiı]stanbul|izmir|erdo[ğg]an|tbmm|fenerbah[çc]e|galatasaray|be[şs]ikta[şs]|trabzonspor|s[üu]per lig|[çc]orum|tcmb|merkez bankas)/i;
+function kktcMi(h) {
+  const baslik = h.b || "", metin = (h.o || "") + " " + (Array.isArray(h.p) ? h.p.join(" ") : (h.tm || ""));
+  const bas = baslik + " " + metin.slice(0, 600);
+  if (KKTC_KELIME.test(bas)) return !(KKTC_DISI.test(baslik) && !KKTC_KELIME.test(baslik + " " + metin.slice(0, 250)));
+  return KKTC_GENEL.test(bas) && !KKTC_DISI.test(bas);
+}
 function mansetCiz(yeniden) {
   if (!yeniden) {
     const onceki = mansetler[mansetNo];
-    mansetler = haberler.filter(h => h.kat === "Kıbrıs" && h.g && (!h.v || h.tur === "TVplas") && /^https?:/i.test(h.g))   // 2026-11-24: manşete yalnızca Kıbrıs haberleri girer; "Manşette de göster" işaretli başka menü haberleri artık manşette çıkmaz
+    mansetler = haberler.filter(h => h.kat === "Kıbrıs" && h.g && (!h.v || h.tur === "TVplas") && /^https?:/i.test(h.g) && kktcMi(h))   // 2026-11-24: manşete yalnızca Kıbrıs haberleri girer; "Manşette de göster" işaretli başka menü haberleri artık manşette çıkmaz
         
       .sort((x, y) => (y.t || "").localeCompare(x.t || "")).slice(0, MANSET_SAYI);
     const ayni = onceki && mansetler.findIndex(h => kimlik(h) === kimlik(onceki));
