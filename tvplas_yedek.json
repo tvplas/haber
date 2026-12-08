@@ -1,7 +1,125 @@
 {
- "guncel": "2026-12-08T09:20:15.802Z",
+ "guncel": "2026-12-08T09:41:14.659Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1oq969y",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik arzında kritik saatler: Vasiliko'da arıza onarımı sürüyor",
+   "s": "Güney Kıbrıs'ta soğuk hava dalgası nedeniyle elektrik talebi artarken, Vasiliko'daki arıza arz güvenliğini riske atıyor.",
+   "p": [
+    "Kıbrıs İletim Sistemi Operatörü (TSOC) sözcüsü, Salı sabahı yaşanan elektrik kesintisi sorunlarının çözüldüğünü duyurdu. Ancak Vasiliko'daki Rum Elektrik Kurumu (AHK) ünitesinde meydana gelen arızanın gün içerisinde giderilememesi halinde, elektrik talebinin karşılanmasında ciddi sıkıntılar yaşanabileceği belirtildi.",
+    "Özellikle akşam saatlerinde güneş enerjisi santrallerinin devre dışı kalmasıyla birlikte, elektrik ihtiyacının sadece AHK'nın geleneksel santralleri tarafından karşılanması gerekecek. Hava sıcaklıklarının oldukça düşük seyretmesi, akşam saatlerinde elektrik tüketiminin önemli ölçüde artmasına yol açıyor.",
+    "Vasiliko'daki arızalı ünitenin devreye alınamaması durumunda, mevcut üretim kapasitesinin öngörülen tüketim seviyesine yakın veya onun altında kalacağı tahmin ediliyor. Bu durum, sistemin arz güvenliği açısından kritik bir eşikte olduğunu gösteriyor.",
+    "İletim Sistemi Operatörü'nün verilerine göre, gün için planlanan 1100 megavatlık üretim kapasitesine karşın şu anki maksimum kullanılabilir üretim 980 megavat seviyesinde bulunuyor. Sabah saatlerinde yaşanan arızanın, toplamda 120 megavatlık bir üretim kaybına neden olduğu ifade edildi.",
+    "Geçtiğimiz akşam saat 20.00 civarında elektrik tüketimi yaklaşık 1055 megavat olarak kaydedilmişti. O saatlerde rüzgar türbinlerinin sisteme yaklaşık 80 megavatlık bir katkı sağladığı belirtildi."
+   ],
+   "n": [
+    "Elektrik arzındaki kısıtlı kapasite, akşam saatlerinde planlı veya plansız kesintilerin yaşanma riskini artırıyor.",
+    "Soğuk hava koşulları nedeniyle ısınma ihtiyacının yükselmesi, elektrik şebekesi üzerindeki yükü daha da ağırlaştırıyor."
+   ],
+   "t": "2026-12-08T09:27:23.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/revma-xeimwnas.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1oq969y"
+   ]
+  },
+  {
+   "id": "gn-x3qvef",
+   "kat": "Güney",
+   "b": "GeSY kapsamında kişisel doktorlara 1.600 Euro'luk kalite ödemesi",
+   "s": "Güney Kıbrıs Sağlık Sigortası Örgütü, kişisel doktorların 2026 yılındaki performans kriterlerine dayalı 1.600 Euro'luk ödeme sürecini ve ek süreleri duyurdu.",
+   "p": [
+    "Güney Kıbrıs'ta Genel Sağlık Sistemi (GeSY) bünyesinde görev yapan kişisel doktorlar, yeni yılın gelişiyle birlikte Sağlık Sigortası Örgütü'nden (OAY) 1.600 Euro tutarında bir ödeme talep etme hakkı kazanacak. Bu ödemeden yararlanabilmek için doktorların 2026 yılı boyunca düzenlenen eğitim seminerlerine katılmış olmaları ve sundukları hizmetlerin kalitesini artırmaya yönelik tıbbi vaka sunumları gerçekleştirmiş olmaları şart koşuluyor.",
+    "Kişisel doktorlar, söz konusu ödeme için taleplerini 1 Ocak 2027 ile 31 Ocak 2027 tarihleri arasında iletebilecekler. 2026 yılına ait bu talepler, OAY tarafından Nisan 2025'te duyurulan artırılmış miktarlar üzerinden ödenecek. Ödemelerin, talep başvurusunun yapıldığı ayı takip eden ay içerisinde gerçekleştirilmesi planlanıyor.",
+    "Öte yandan, daha önce iki farklı kalite kriteri için başvurularını zamanında yapamayan doktorlara yıl sonuna kadar ek süre tanındı. Bu kriterler, doktorların muayenehanelerinde acil durumlar için gerekli ilaçların bulundurulması ve yıllık eğitim planlarının hazırlanmasını kapsıyor. Söz konusu taleplerin normal şartlarda 2026 yılının ilk yarısında yapılmış olması gerekiyordu.",
+    "31 Aralık tarihine kadar sürecek olan bu ek başvuru dönemi, daha önce başvuru yapıp talepleri reddedilen doktorlar için de geçerli olacak. OAY, özellikle ilaçların son kullanma tarihi nedeniyle reddedilen başvurular konusunda uyarıda bulunarak, yeni başvuru tarihinde muayenehanede hiçbir şekilde son kullanma tarihi geçmiş ilaç bulunmaması gerektiğini vurguladı.",
+    "OAY, başvuru süreciyle ilgili olarak doktorlara resmi bir bilgilendirme yaptı ve gerekli 20 puanın tamamlanması için hangi eğitim seminerlerinin kabul edileceğini açıkladı. Kurum ayrıca, yapılacak kontroller neticesinde haksız yere ödeme yapıldığı tespit edilen tutarların, doktorlara yapılacak bir sonraki ödemelerden mahsup edileceğini belirtti."
+   ],
+   "n": [
+    "Kişisel doktorların sunduğu sağlık hizmetlerinin kalitesini artırmak için teşvik edici bir mekanizma oluşturuluyor.",
+    "Eğitim ve acil durum hazırlığı gibi kriterler, GeSY sistemindeki hasta güvenliğini ve hizmet standardını doğrudan etkiliyor.",
+    "Başvuru süreçlerindeki şeffaflık ve denetim mekanizmaları, kamu kaynaklarının verimli kullanımı açısından önem taşıyor."
+   ],
+   "t": "2026-12-08T09:27:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/gesy123-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-x3qvef"
+   ]
+  },
+  {
+   "id": "gn-1lfm8hc",
+   "kat": "Güney",
+   "b": "Vatandaşlık davasında yeni erteleme: Karar 9 Aralık'ta açıklanacak",
+   "s": "Lefkoşa Ağır Ceza Mahkemesi'nde görülen istisnai vatandaşlıklar davası, savunma tarafının talebi üzerine 9 Aralık tarihine ertelendi.",
+   "p": [
+    "Lefkoşa Daimi Ağır Ceza Mahkemesi'nde devam eden istisnai vatandaşlıklar davasında yeni bir gelişme yaşandı. Mahkeme süreci, savunma tarafının sunduğu talepler doğrultusunda 9 Aralık tarihine ertelendi.",
+    "Mahkemenin, 9 Aralık günü saat 09.30'da toplanması bekleniyor. Bu oturumda, savunma makamının 'dava içinde dava' (trial within a trial) sürecinin birleştirilmesi yönündeki talebi hakkında nihai kararın açıklanması öngörülüyor.",
+    "Söz konusu dava, yabancı yatırımcılara sağlanan istisnai vatandaşlıklar ile ilgili yürütülen hukuki süreci kapsıyor. Mahkeme heyeti, tarafların argümanlarını değerlendirdikten sonra usule ilişkin bu kritik kararı verecek.",
+    "Dava dosyasında aralarında eski Ulaştırma Bakanı Marios Dimitriadis'in de bulunduğu çok sayıda kişi sanık sıfatıyla yer alıyor. Sanıklar arasında ayrıca Andreas Dimitriadis, Dimitris Dimitriadis, Yorgos Dimitriadis, Eleni Simillidi, Jing Wang, Josef Friedrich Santin ve Vasiliki Yeoryiu Santin bulunuyor.",
+    "Gerçek kişilerin yanı sıra, tüzel kişilik olarak Andreas Demetriades & Co LLC ve Delsk (Cyprus) Business Services Ltd adlı iki şirket de sanıklar listesinde yer alıyor. Yargılama süreci, bu isimler ve şirketler üzerinden yürütülmeye devam ediyor."
+   ],
+   "n": [
+    "Dava, Güney Kıbrıs'ta geçmiş yıllarda uygulanan tartışmalı vatandaşlık programının hukuki sonuçlarını ortaya koyması açısından önem taşıyor.",
+    "Eski bir bakanın da aralarında bulunduğu sanık listesi, davanın üst düzey siyasi ve ticari bağlantıları nedeniyle kamuoyunda yakından takip edilmesine neden oluyor."
+   ],
+   "t": "2026-12-08T09:26:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572060/dikastirio.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1lfm8hc"
+   ]
+  },
+  {
+   "id": "gn-1l7eha2",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'taki tüm limanlarda 18 Aralık'ta grev kararı",
+   "s": "Güney Kıbrıs'taki liman işçileri ve kayıt memurları, toplu iş sözleşmelerinin yenilenmemesi nedeniyle 18 Aralık 2026 tarihinde 24 saatlik greve gidiyor.",
+   "p": [
+    "Güney Kıbrıs'taki tüm limanlarda görev yapan liman işçileri ve kayıt memurları, 18 Aralık 2026 Cuma günü 24 saatlik bir grev başlatma kararı aldı. Çalışanların bu eylemi, 31 Aralık 2025 tarihinde sona eren Toplu İş Sözleşmesi'nin yenilenmesi talebine dayanıyor.",
+    "Söz konusu grev kararı, OMEPEGE SEK ve SEGDAMELIN PEO sendikaları tarafından kamuoyuna duyuruldu. Sendikalar, aradan geçen uzun süreye rağmen müzakerelerde hiçbir ilerleme kaydedilemediğini ve görüşmelerin tıkandığını ifade etti.",
+    "Sendika temsilcileri, Endüstriyel İlişkiler Yasası'nda öngörülen tüm prosedürlerin tüketildiğini belirtti. Bu süreç içerisinde Rum Çalışma ve Sosyal Güvenlik Bakanlığı'nın arabuluculuk mekanizmasının da devreye girdiği ancak sonuç alınamadığı vurgulandı.",
+    "Rum Çalışma Bakanı tarafından sunulan arabuluculuk önerisi, sendikalar tarafından reddedildi. Sendikalar, sunulan teklifin çalışanların taleplerini ve beklentilerini karşılamaktan uzak olduğunu savundu.",
+    "Sendikal örgütler, greve gitmenin bir amaç olmadığını, ancak sosyal diyalogdan sonuç alınamadığı durumlarda başvurulan son çare olduğunu belirtti. Liman işçileri ve kayıt memurlarının, liman operasyonlarının ve genel olarak Güney Kıbrıs ekonomisinin vazgeçilmez bir parçası olduğu hatırlatıldı.",
+    "Çalışanlar, adil ve onurlu çalışma koşullarının sağlanmasını talep ediyor. OMEPEGE SEK ve SEGDAMELIN PEO, grev uygulamasına geçilmesini önlemek adına son ana kadar karşılıklı kabul edilebilir bir çözüm için diyaloğa açık olduklarını ifade etti."
+   ],
+   "n": [
+    "Limanlardaki 24 saatlik iş bırakma eylemi, Güney Kıbrıs'taki lojistik ve ticaret faaliyetlerinin tamamen durmasına yol açabilir.",
+    "Toplu iş sözleşmesi krizi, ülkenin ekonomik işleyişi ve liman çalışanlarının hakları açısından kritik bir dönemeçte bulunuyor."
+   ],
+   "t": "2026-12-08T09:25:23.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/01/limenergates.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1l7eha2"
+   ]
+  },
+  {
+   "id": "gn-2aglde",
+   "kat": "Güney",
+   "b": "217 kiloluk uyuşturucu davasında cep telefonu mesajları sanığı yeniden cezaevine gönderdi",
+   "s": "Güney Kıbrıs'ta 217 kilogram uyuşturucuyla ilgili davada, Rum Başsavcılığı'nın itirazını kabul eden Temyiz Mahkemesi, tutuksuz yargılanan sanığın yeniden cezaevine gönderilmesine karar verdi.",
+   "p": [
+    "Güney Kıbrıs'ta Şubat 2026'da Lefkoşa'da bir depoda ele geçirilen 217 kilogramı aşkın uyuşturucu maddeyle ilgili davada önemli bir gelişme yaşandı. Temyiz Mahkemesi, Rum Başsavcılığı'nın yaptığı itirazı kabul ederek, daha önce şartlı tahliye edilen dört sanıktan birinin serbest bırakılması kararını iptal etti.",
+    "Söz konusu uyuşturucu operasyonunda 153 kilogram 443 gram kenevir, 63 kilogram 689 gram kokain, 4 kilogram 329 gram kenevir reçinesi, 380 gram kannabidiol ve uyuşturucu emdirilmiş altı kağıt ele geçirilmişti. Aynı depoda ayrıca bir tabanca, mermiler, iki el yapımı patlayıcı ve çok sayıda maytap bulunmuştu. Sanığın, uyuşturucuların depolanması, taşınması ve üçüncü şahıslara teslim edilmesi süreçlerinde görev aldığı iddia ediliyor.",
+    "Temyiz Mahkemesi, sanığın cep telefonunda yapılan incelemelerde uyuşturucu alım-satımı, depolanması, nakliyesi ve para transferlerine dair deliller bulunduğunu belirtti. Mahkeme, ilk derece mahkemesinin bu delilleri yanlış değerlendirdiğini ve sanığın mahkumiyet ihtimalini göz ardı ettiğini vurguladı.",
+    "Kararda, sanığın daha önce de uyuşturucu suçlarından sabıkası olduğu hatırlatılarak, yeni suç işleme riskinin tutuklama için yeterli bir gerekçe oluşturduğu ifade edildi. Savunma tarafının sanığın yetkililerle iş birliği yaptığı ve sekiz aydır kaçmadığı yönündeki argümanları ise Temyiz Mahkemesi tarafından reddedildi.",
+    "Mahkeme, sanığın uyuşturucu trafiğiyle olan bağlantısının çok yakın bir tarihte tespit edildiğine dikkat çekerek, kişisel durumunun kaçma veya yeni suç işleme riskini ortadan kaldırmadığını kaydetti. Bu gerekçelerle sanığın 28 Ocak 2027 tarihine kadar tutuklu kalmasına ve bu tarihte Lefkoşa Ağır Ceza Mahkemesi huzuruna çıkarılmasına hükmedildi."
+   ],
+   "n": [
+    "Büyük miktarda uyuşturucu kaçakçılığı davasında delillerin yeniden değerlendirilmesiyle yargı sürecinin seyri değişti.",
+    "Temyiz Mahkemesi'nin kararı, uyuşturucu suçlarında 'yeni suç işleme riski'nin tutuklama için temel bir kriter olduğunu bir kez daha teyit etti.",
+    "Dijital delillerin (cep telefonu mesajları) uyuşturucu ağlarının deşifre edilmesindeki kritik rolü vurgulandı."
+   ],
+   "t": "2026-12-08T09:23:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572059/eparkhiako_dikastirio_lefkosias_2.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-2aglde"
+   ]
+  },
   {
    "id": "gn-ezxd9q",
    "kat": "Güney",
@@ -5305,125 +5423,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-ga8f5s"
-   ]
-  },
-  {
-   "id": "gn-w01ktb",
-   "kat": "Güney",
-   "b": "Uluslararası Denizcilik Örgütü'nde yeşil denizcilik yatırımları için anlaşma beklentisi",
-   "s": "Uluslararası Denizcilik Örgütü'nün 85. Deniz Çevresini Koruma Komitesi toplantısında sera gazı emisyonlarını azaltmaya yönelik yeni bir çerçeve üzerinde uzlaşı sağlanamadı.",
-   "p": [
-    "Uluslararası Denizcilik Örgütü'nün (IMO) Deniz Çevresini Koruma Komitesi'nin (MEPC 85) 85. oturumu sona erdi. Uluslararası Denizcilik Odası (ICS) Genel Sekreteri Thomas A. Kazakos, üye devletlerin uluslararası denizcilikte sera gazı emisyonlarını azaltmaya yönelik yeni bir düzenleyici çerçeveyi nihai hale getirememesinden duyduğu hayal kırıklığını dile getirdi.",
-    "Kazakos, toplantı sonucunda nihai bir anlaşmaya varılamamış olsa da kaydedilen ilerlemeyi olumlu bulduklarını belirtti. \"Üye devletlerin bu hafta orta vadeli sera gazı azaltım önlemlerine ilişkin yeni bir küresel çerçeveyi nihai hale getirememesinden dolayı hayal kırıklığına uğradık\" diyen Kazakos, buna rağmen IMO bünyesinde diplomasi ve iş birliğinin yeniden tesis edildiğini vurguladı.",
-    "Denizcilik sektörünün karbonsuzlaşma hedefine olan bağlılığını yineleyen Kazakos, hükümetlerle yapıcı bir şekilde çalışmaya hazır olduklarını ifade etti. Sektörün, 2029 yılına kadar dünya genelinde yürürlüğe girebilecek, amaca uygun bir çerçevenin benimsenmesi için çaba gösterdiğini belirten Kazakos, bu sürecin kritik önemine dikkat çekti.",
-    "Kazakos, yeni yeşil yakıt kullanan gemilere yapılacak milyarlarca dolarlık yatırımın önünün açılması için düzenleyici kesinliğin şart olduğunu vurguladı. Deniz enerjisi üreticilerinin yatırım yapabilmesi için bu kesinliğin gerekli olduğunu belirten Kazakos, denizcilik sektörünün 2050 yılına kadar net sıfır emisyona ulaşabilmesi için bu adımların hayati olduğunu kaydetti.",
-    "Ekonomik boyuta da değinen Kazakos, gemilerin merkezi bir IMO fonuna ödeme yapması kavramının ilerletilmesinin olası görünmediğini belirtti. Hükümetlerin, yeni çerçevenin ekonomik unsurlarının nasıl şekilleneceği konusunda bu hafta kaydedilen ilerlemeyi temel alması gerektiğini ifade eden Kazakos, mükerrer karbon fiyatlandırma önlemlerinden kaçınılması gerektiğini savundu.",
-    "Uluslararası bir endüstrinin küresel kurallara ihtiyacı olduğunu belirten Kazakos, IMO önlemleri yürürlüğe girdiğinde, bunların mevcut tek taraflı karbon fiyatlandırma uygulamalarının yerini alması gerektiğini söyledi. Kazakos, gemilerin aynı emisyonlar için birden fazla kez cezalandırılmasının önüne geçilmesi gerektiğinin altını çizdi."
-   ],
-   "n": [
-    "Denizcilik sektöründe yeşil yakıt ve yeni teknolojilere yapılacak milyarlarca dolarlık yatırımın önündeki belirsizliklerin giderilmesi hedefleniyor.",
-    "Küresel denizcilik kurallarının tek bir çatı altında toplanması, sektörün 2050 net sıfır emisyon hedefine ulaşması için kritik bir adım olarak görülüyor."
-   ],
-   "t": "2026-12-07T09:35:24.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/04/Thomas-Kazakos-upscaled.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-w01ktb"
-   ]
-  },
-  {
-   "id": "gn-flwqgb",
-   "kat": "Güney",
-   "b": "Limasol derbisinde olaylı gece: Zivaniya, havai fişekler ve bir yaralı",
-   "s": "Limasol'da oynanan AEL ve Apollon derbisinde stada sokulmaya çalışılan çok sayıda patlayıcı madde ele geçirildi, bir kişi yaralandı.",
-   "p": [
-    "Limasol'da dün oynanan AEL ve Apollon derbisi, güvenlik güçlerinin müdahale ettiği olaylara sahne oldu. Polis ekipleri, stadyuma girmeye çalışan 26 yaşındaki bir şahsı, üzerinde bir adet el maytabı ve bir şişe zivaniya ile yakalayarak gözaltına aldı.",
-    "Maç öncesinde gerçekleştirilen detaylı kontroller sırasında, stadyumun güney tribününün arkasındaki çatı kısmında gizlenmiş iki sırt çantası bulundu. Dedektör köpeklerin yardımıyla yapılan aramalarda, çantaların içerisinde 102 adet el maytabı ve 18 adet havai fişek ele geçirildi.",
-    "Güvenlik önlemleri kapsamında yapılan diğer bir aramada ise Apollon taraftarlarının stada girişi sırasında dikkat çekici bir yöntem ortaya çıkarıldı. Kuzey tribünü girişinde bulunan bir müzik davulunun içine gizlenmiş vaziyette 38 adet daha el maytabı tespit edildi.",
-    "Müsabaka sırasında yaşanan olaylarda ise 25 yaşındaki bir taraftar yaralandı. Kuzey tribününde patlatılan bir maytap nedeniyle bacağında ikinci derece yanıklar oluşan şahıs, olay yerine çağrılan ambulansla hastaneye kaldırıldı.",
-    "Hastanede ilk müdahalesi yapılan 25 yaşındaki yaralının tedavisinin ardından taburcu edildiği bildirildi. Polis ekipleri, stadyum çevresinde ele geçirilen toplam 140 el maytabı ve 18 havai fişekle ilgili soruşturmasını sürdürüyor."
-   ],
-   "n": [
-    "Stadyumlarda alınan güvenlik önlemlerinin yetersizliği ve taraftarların yasaklı maddeleri içeri sokma yöntemleri tartışılıyor.",
-    "Spor müsabakalarında yaşanan şiddet olaylarının taraftar sağlığı ve güvenliği üzerindeki doğrudan etkileri gözler önüne seriliyor."
-   ],
-   "t": "2026-12-07T09:32:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/571560/whatsapp_image_2026_12_07_at_113140.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-flwqgb"
-   ]
-  },
-  {
-   "id": "gn-1f5af86",
-   "kat": "Güney",
-   "b": "Eurobank beş günde yaklaşık 24 milyon euroluk hisse geri alımı yaptı",
-   "s": "Eurobank, devam eden hisse geri alım programı kapsamında 30 Kasım ile 4 Aralık tarihleri arasında yaklaşık 5 milyon adet hissesini geri topladı.",
-   "p": [
-    "Eurobank, pazartesi günü yaptığı açıklamada, devam eden hisse geri alım programı çerçevesinde beş işlem gününde toplam 23,89 milyon euro değerinde hisse geri alımı gerçekleştirdiğini duyurdu. Banka, 30 Kasım ile 4 Aralık tarihleri arasında Euronext Atina borsasında toplam 4 milyon 958 bin 921 adet hisseyi portföyüne kattı.",
-    "Söz konusu işlemler, Eurobank Equities Single Member Investment Firm aracılığıyla yürütüldü ve hisse başına ortalama fiyat 4,8184 euro olarak gerçekleşti. Geri alımlar için yapılan toplam harcama ise 23 milyon 894 bin 12,26 euro oldu.",
-    "İşlemlerin günlük dökümüne bakıldığında, en yüksek hacimli alım 1 Aralık tarihinde gerçekleşti. Banka, bu tarihte hisse başına ortalama 4,8004 euro fiyattan 1 milyon 260 bin 886 adet hisseyi 6,05 milyon euro karşılığında satın aldı.",
-    "Diğer günlerdeki işlemler ise şu şekilde sıralandı: 30 Kasım'da 4,7301 euro ortalama fiyatla 933 bin 773 hisse (4,42 milyon euro), 2 Aralık'ta 4,8672 euro ortalama fiyatla 869 bin 727 hisse (4,23 milyon euro), 3 Aralık'ta 4,8659 euro ortalama fiyatla 933 bin 18 hisse (4,54 milyon euro) ve 4 Aralık'ta 4,8374 euro ortalama fiyatla 961 bin 517 hisse (4,65 milyon euro) alındı.",
-    "Beş günlük süreçte kaydedilen en yüksek hisse alım fiyatı 3 Aralık'ta 4,98 euro olurken, en düşük fiyat ise 30 Kasım'da 4,701 euro olarak kayıtlara geçti. Bu son işlemlerin ardından Eurobank'ın elinde bulunan toplam kendi hissesi sayısı 46 milyon 726 bin 453 adede ulaştı.",
-    "Hisse geri alım programı, 28 Nisan 2026 tarihinde gerçekleştirilen yıllık genel kurul toplantısında, 4548/2018 sayılı Yunan yasasının 49. maddesi uyarınca onaylanmıştı. Yönetim kurulu, genel kurulun ertesi günü bu konuda bir karar alırken, programın başlatıldığına dair resmi duyuru ise 10 Haziran 2026 tarihinde yapılmıştı."
-   ],
-   "n": [
-    "Banka hisselerinin geri alımı, şirketin piyasa değerine olan güvenini ve sermaye yapısını optimize etme stratejisini yansıtır.",
-    "Yatırımcılar için hisse geri alımları, genellikle hisse başına düşen kârın artabileceği ve şirket yönetiminin finansal istikrara yönelik olumlu bir sinyali olarak değerlendirilir."
-   ],
-   "t": "2026-12-07T09:31:50.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/3-Eurobank-Ltd_Headquarters_Main-Entrance.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1f5af86"
-   ]
-  },
-  {
-   "id": "gn-13xhyh8",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta 1974 darbesine karşı 'demokratik direniş' günü anılıyor",
-   "s": "Güney Kıbrıs, Başpiskopos Makarios'un 7 Aralık 1974'te adaya dönüşünün yıl dönümünde 'demokratik direniş' gününü anıyor.",
-   "p": [
-    "Güney Kıbrıs, 15 Temmuz 1974 tarihinde Yunanistan'daki askeri cunta ve EOKA B destekli Ulusal Muhafız subaylarının gerçekleştirdiği darbenin ardından yaşanan süreci ve Başpiskopos Makarios'un 7 Aralık 1974'te adaya dönüşünü 'demokratik direniş' günü olarak anıyor. Darbe girişimi, cunta lideri Dimitrios İoannidis'in emriyle başlatılmış ve Ulusal Muhafızlar tarafından başkanlık sarayının ele geçirilip ateşe verilmesiyle sonuçlanmıştı. Darbeciler, sabah saatlerinde devlet radyosundan Makarios'un öldüğünü duyurmuştu.",
-    "Baf'ta bulunan Makarios, özel bir istasyon üzerinden halka seslenerek, \"Ben Makarios, hayattayım!\" diyerek darbecilerin planlarını boşa çıkardı. Bu gelişme üzerine sol görüşlü ve komünist savaşçılar, özellikle AKEL üyeleri, Makarios'a sadık güçlerle birlikte silahlandı. 16 Temmuz öğleden sonra İngilizler tarafından adadan alınan Makarios, Akrotiri üzerinden Malta'ya, ardından Londra'ya götürülerek İngiltere Başbakanı Harold Wilson ve Dışişleri Bakanı James Callaghan tarafından karşılandı.",
-    "Darbenin ardından sağcı Machi gazetesinin editörü Nikos Sampson başkan ilan edildi. Makarios ile Yunan cuntası arasındaki ilişkiler, 3 Mayıs'ta Makarios'un Atina'ya gönderdiği ve adadaki Yunan subayların hükümetini baltaladığını belirttiği mektup sonrası kopma noktasına gelmişti. Makarios'un 2 Temmuz'da tüm Yunan subaylarının 19 gün içinde adayı terk etmesini talep etmesi ve ardından gelen uzlaşma çabalarının başarısızlığı, darbenin zeminini hazırladı.",
-    "Makarios'un muhalifleri, onu otokratik yönetimle, yolsuzlukla ve kendi çevresinde silahlı güçler oluşturmakla suçluyordu. Vassos Lisaridis tarafından kurulan EDEK'in 'Kırmızı Bereliler' adlı paramiliter grubu ve 1972'de kurulan yedek birlikler, Makarios'un muhaliflerine karşı kullandığı araçlar olarak görülüyordu. İoannidis ise Makarios'un Bağlantısızlar Hareketi ile yakınlığını ve komünist sempatilerini gerekçe göstererek bu müdahaleyi gerçekleştirdi.",
-    "Darbe sırasında ABD yönetimi Watergate skandalıyla meşguldü ve dış politika Henry Kissinger'ın kontrolündeydi. ABD, darbeyi 'iç mesele' olarak nitelendirirken, Türkiye 20 Temmuz'da 1960 Garanti Antlaşması'na dayanarak askeri müdahalede bulundu. 1975 tarihli bir İngiliz raporu, Türk toplumunun tehlikede olmadığını ve Türkiye'nin müdahale için gerçek bir gerekçesi bulunmadığını öne sürdü.",
-    "Sampson 23 Temmuz'da istifa etti, Yunanistan'daki cunta çöktü ve Glafkos Klerides geçici başkan oldu. Ancak Türkiye, Ağustos ayında ikinci bir harekatla adanın yaklaşık yüzde 36'sını kontrol altına aldı. Makarios, Londra'da geçirdiği beş ayın ardından 7 Aralık 1974'te adaya döndü ve kaybettiği toprakları geri alma hedefiyle çalışmalarına başladı."
-   ],
-   "n": [
-    "1974 darbesi ve sonrasında yaşananlar, adanın bölünmüşlüğünün temelini oluşturan tarihi kırılma noktasıdır.",
-    "Makarios'un dönüşü ve sonrasındaki siyasi süreç, Güney Kıbrıs'ın bugünkü dış politika ve yönetim anlayışının şekillenmesinde belirleyici olmuştur."
-   ],
-   "t": "2026-12-07T09:30:12.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Makarios-returns.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-13xhyh8"
-   ]
-  },
-  {
-   "id": "gn-1opatso",
-   "kat": "Güney",
-   "b": "İsotita Sendikası'ndan itfaiyeciler için yeni şube kararı",
-   "s": "Güney Kıbrıs'ta faaliyet gösteren İsotita Sendikası, itfaiyecilerin haklarını korumak ve çalışma koşullarını iyileştirmek amacıyla yeni bir İtfaiyeciler Şubesi kurulduğunu duyurdu.",
-   "p": [
-    "Güney Kıbrıs'ta faaliyet gösteren İsotita Sendikası, Pazartesi günü yaptığı açıklamayla yeni bir İtfaiyeciler Şubesi'nin kurulduğunu kamuoyuna duyurdu. Bu yeni oluşumun temel hedefleri arasında, itfaiye teşkilatı mensuplarının onurlu çalışma koşullarına kavuşması, adil ücretlendirme alması ve sendikal düzeyde temsil edilmesi yer alıyor.",
-    "İsotita Sendikası İtfaiyeciler Şube Konseyi Başkanı Yorgos Panayi, kurulun sadece hak arayışıyla sınırlı kalmayacağını belirtti. Panayi, yeni şubenin itfaiyecilere güvenlik, sağlık ve mesleki gelişim konularında da kapsamlı destek sağlayacağını ifade etti.",
-    "Konuyla ilgili açıklamasında sendikal temsilin önemine vurgu yapan Yorgos Panayi, \"Hiçbir çalışan sese, desteğe ve temsile sahip olmadan bırakılmamalıdır\" ifadelerini kullandı. Panayi, bu girişimin itfaiyecilerin çalışma hayatındaki yalnızlığını gidermeyi amaçladığını belirtti.",
-    "Yeni şubenin yasal dayanaklarına da değinen Panayi, 2021 tarihli İtfaiye Teşkilatı Yasası'nın 44. maddesine atıfta bulundu. Söz konusu yasanın, itfaiye mensuplarına sendika üyesi olma hakkını açıkça tanıdığını belirten Panayi, sendikal faaliyetlerin hem ulusal hem de uluslararası hukuk çerçevesinde koruma altında olduğunu hatırlattı.",
-    "Sendikanın, sendikal kimlik veya faaliyetler nedeniyle yaşanabilecek her türlü olumsuz muameleye karşı yasal yollarla mücadele edeceğinin altı çizildi. Ayrıca, yeni kurulan şubenin İtfaiye Teşkilatı'nın görev ve misyonuna tam bir saygı içerisinde faaliyet göstereceği vurgulandı.",
-    "Açıklamasının sonunda tüm itfaiyecilere çağrıda bulunan Yorgos Panayi, meslektaşlarını yeni kurulan şubeye katılmaya davet etti. Panayi, kolektif hak arayışının ve sendikal dayanışmanın gücüne dikkat çekerek, itfaiyecilerin birlik olması gerektiğini belirtti."
-   ],
-   "n": [
-    "İtfaiye teşkilatı çalışanlarının çalışma koşulları ve özlük hakları konusunda yeni bir temsil mekanizması oluşturuldu.",
-    "Yasal dayanaklar çerçevesinde itfaiyecilerin sendikal örgütlenme hakları pekiştirilerek, mesleki güvenlik ve sağlık konularında destek mekanizması kuruldu."
-   ],
-   "t": "2026-12-07T09:29:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/571553/pyrosbestikh.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1opatso"
    ]
   }
  ]
