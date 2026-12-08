@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-08T22:20:58.769Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-08T23:25:38.693Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gh-1f3ixi1",
+   "kat": "Kıbrıs",
+   "b": "Halkın Partisi'nde Kudret Özersay ve MYK Üyeleri Görevlerini Bıraktı",
+   "s": "6 Aralık genel seçimlerinin ardından Halkın Partisi Genel Başkanı Kudret Özersay ve Merkez Yürütme Kurulu üyeleri görevlerini iade etti.",
+   "p": [
+    "Halkın Partisi'nde seçim sonuçlarının ardından yönetim kademesinde önemli bir değişim yaşandı. Genel Başkan Kudret Özersay ve Merkez Yürütme Kurulu üyeleri, mevcut görevlerinden ayrılma kararı aldı.",
+    "Söz konusu görev iadeleri, 6 Aralık tarihinde gerçekleştirilen genel seçimlerde elde edilen sonuçların ardından gerçekleşti. Seçim sürecinin tamamlanmasıyla birlikte yönetim kurulu üyeleri görevlerini iade etti.",
+    "Partinin yönetim boşluğunu gidermek amacıyla yeni bir seçim takvimi belirlendi. Bu doğrultuda, önümüzdeki hafta partinin yeni Merkez Yürütme Kurulu ve genel sekreteri seçilecek.",
+    "Yeni genel başkan seçimi tamamlanana kadar partinin liderlik süreci geçici olarak yönetilecek. Bu süre zarfında genel başkanlık görevini, mevcut Genel Sekreter Turgut Alas yürütecek."
+   ],
+   "n": [
+    "Halkın Partisi'nde seçim sonrası yönetim değişikliğine gidilmesi.",
+    "Partinin yeni yönetim kadrosunun önümüzdeki hafta belirlenecek olması.",
+    "Turgut Alas'ın geçici olarak genel başkanlık görevini üstlenmesi."
+   ],
+   "t": "2026-12-08T22:04:05.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796763096932IMG-20261123-WA0024.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1f3ixi1"
+   ]
+  },
+  {
+   "id": "gh-14weuc9",
+   "kat": "Kıbrıs",
+   "b": "Dışişleri Bakanlığı Husilerin Suudi Arabistan'a Yönelik Saldırılarını Kınadı",
+   "s": "Dışişleri Bakanlığı, Husilerin Suudi Arabistan'ın çeşitli bölgelerine düzenlediği saldırıları kınayarak Türkiye'nin Suudi Arabistan ile tam dayanışma içinde olduğunu açıkladı.",
+   "p": [
+    "Dışişleri Bakanlığı tarafından konuyla ilgili yazılı bir açıklama yayımlandı. Söz konusu açıklamada, Husilerin son dönemde Suudi Arabistan'ın farklı bölgelerine yönelik gerçekleştirdiği saldırılar ele alındı.",
+    "Bakanlık, gerçekleştirilen bu saldırıları en güçlü şekilde kınadığını bildirdi. Ayrıca saldırılar sonucunda yaralanan kişilere acil şifalar dileyen bir mesaj paylaşıldı.",
+    "Açıklamada sivil hedeflere yönelik saldırıların kabul edilemez olduğu altı çizildi. Bakanlık, \"Sivillerin ve sivil altyapının hedef alınması kabul edilemez\" ifadelerini kullandı.",
+    "Saldırıların Suudi Arabistan'ın egemenliğini ihlal ettiği vurgulandı. Bölgedeki gerilimi daha da tırmandıran bu eylemlerin bir an evvel sona erdirilmesi gerektiği kaydedildi.",
+    "Türkiye'nin bu süreçteki diplomatik tutumu da net bir şekilde ifade edildi. Yapılan açıklamada, Türkiye'nin Suudi Arabistan ile tam bir dayanışma içerisinde olduğu belirtildi."
+   ],
+   "n": [
+    "Türkiye'nin bölgesel istikrar ve devletlerin egemenlik haklarına verdiği önemi göstermesi.",
+    "Suudi Arabistan ile olan diplomatik dayanışmanın resmi düzeyde vurgulanması.",
+    "Sivil altyapıya yönelik saldırıların uluslararası hukuk çerçevesinde kınanması."
+   ],
+   "t": "2026-12-08T21:49:02.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/07/disisleri-bakanligi-1567492.jpg",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "14weuc9"
+   ]
+  },
   {
    "id": "gn-kbe3p2",
    "kat": "Güney",
@@ -5320,56 +5367,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1djnxdr"
-   ]
-  },
-  {
-   "id": "gn-16ovpxj",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ın Dağlık Bölgelerinde Kar ve Buzlanma: 14 Yolda Sınırlama Getirildi",
-   "s": "Güney Kıbrıs'ın dağlık bölgelerinde etkili olan kar yağışı ve buzlanma nedeniyle polis, 14 yolda araç geçişlerine kısıtlama getirdi.",
-   "p": [
-    "Güney Kıbrıs'ın dağlık bölgelerinde meydana gelen kar yağışı ve buzlanma, bölgedeki karayolu ağını olumsuz etkiledi. Bu durum üzerine polis ekipleri, araç trafiğinin güvenliğini sağlamak amacıyla ulaşım kısıtlamaları olduğunu duyurdu.",
-    "Yapılan açıklamaya göre, belirlenen 14 yol sadece dört tekerlekten çekişli (4x4) araçların geçişine açıldı. Ayrıca, bu yolları kullanacak araçların mutlaka kaymayı önleyici zincirlerle donatılmış olması gerekiyor.",
-    "Polis, bölgeden geçiş yapan sürücülerin trafik güvenliği için azami dikkat göstermeleri gerektiğini vurguladı. Sürücülerin araçlarını güvenli ve düşük hızlarda kullanmaları istendi.",
-    "Güvenlik önlemleri kapsamında, sürücülerin önlerinde seyreden araçlarla aralarındaki güvenli takip mesafesini korumaları gerektiği hatırlatıldı. Yol yüzeyinin kaygan olduğu belirtildi.",
-    "Yayınlanan güncel bilgilerin, haberin servis edildiği anki yol durumunu yansıttığı ifade edildi. Hava şartlarının değişkenliği nedeniyle yol durumunun zamanla farklılık gösterebileceği kaydedildi."
-   ],
-   "n": [
-    "Dağlık bölgelerdeki ulaşım güvenliğinin sağlanması.",
-    "Sürücülerin olumsuz hava koşullarına karşı uyarılması.",
-    "Kısıtlı yollarda sadece uygun donanıma sahip araçların geçişine izin verilmesi."
-   ],
-   "t": "2026-12-08T04:18:11.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/dromoi-troodos.jpeg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-16ovpxj"
-   ]
-  },
-  {
-   "id": "gn-wisnh0",
-   "kat": "Güney",
-   "b": "Mazotos'ta Tuzsuzlaştırma Tesisi İçin Kapsamlı Destek Paketi Açıklandı",
-   "s": "Rum Yönetimi, Mazotos bölgesine kurulacak mobil tuzsuzlaştırma ünitesi karşılığında yerel topluluğun tüm taleplerini karşılamayı kabul etti.",
-   "p": [
-    "Rum Yönetimi, Mazotos'un Petoundas bölgesinde kurulacak mobil tuzsuzlaştırma ünitesinin işletilmesi için yüklenici firma ile son imzaların atılmasını beklerken, yerel topluluk konseyinin tüm taleplerini karşılamaya hazırlanıyor. Rum Tarım, Kırsal Kalkınma ve Çevre Bakanı Hristos Seneki'nin konsey başkanına ve üyelerine yazdığı mektupta, geniş kapsamlı bir tazminat ve fayda paketinin onaylandığı teyit edildi. Hükümet ile konsey, taahhütlerin hızla somut altyapı projelerine dönüşmesi için uygulama takvimini belirlemek üzere görüşmelerini sürdürüyor.",
-    "Bakanlık tarafından gönderilen mektupta, Mazotos'taki tuzsuzlaştırma ünitesinin işletilmesinin, ülkenin su güvenliğini artırma ve uzun süreli kuraklığın etkileriyle mücadele etme yönündeki ulusal çabaların kritik bir parçası olduğu vurgulandı. Rum Yönetimi, topluluğun yapıcı iş birliğine teşekkür ederek, Mazotos'un ulusal katkısının yanı sıra yerel halkın sorunlarına etkili çözümler getirilmesi gerekliliğini kabul ettiğini belirtti. Bu kapsamda gelişim, çevre, eğitim, spor ve altyapı ihtiyaçlarını karşılayan bütüncül bir müdahale paketi hayata geçirilecek.",
-    "Altyapı ve ulaşım projeleri kapsamında, \"Agiasmata\" bölgesindeki yolun tescili ve inşası ile Mazotos-Kivisiliou-Alethrikou yolunun yapımı gerçekleştirilecek. Ayrıca, topluluk meydanının 4. aşama inşaatının hızlandırılması planlanıyor. Çevresel önlemler çerçevesinde ise kıyı erozyonuyla mücadele etmek ve sahili korumak amacıyla önümüzdeki üç yıl içinde Akra Petoundas'tan Pouzi nehri ağzına kadar ayrık dalgakıranlar inşa edilecek.",
-    "Su kaynakları yönetimi ve tarım alanında, su kayıplarını ciddi oranda azaltmak amacıyla mevcut su sayaçları akıllı sayaçlarla değiştirilecek, telemetri sistemi kurulacak ve akışlar onarılacak. Aynı zamanda Mazotos-Anafotia-Alaminos bölgesinde sulamalı ağaçlandırma çalışmaları teşvik edilecek. Eğitim ve spor alanındaki yatırımlar kapsamında ise bölgeye iki derslikli bir anaokulu inşa edilecek.",
-    "Su Geliştirme Dairesi (TAY) Direktörü Eliana Tofa, su güvenliğinin yağışların belirsizliğine bırakılamayacağını belirterek, \"Geleneksel olmayan kaynakları güçlendirmeli ve yağışlara olan bağımlılığımızı azaltmalıyız. Mazotos mobil ünitesi, devletin su güvenliğini anında artırma planının bir parçasıdır. Yedi yıl boyunca günde 40 bin metreküpe kadar içme suyu üretecektir\" açıklamasında bulundu. Ünite; Larnaka, Lefkoşa'nın güneyi ve Gazimağusa bölgelerinin artan yıllık ihtiyaçlarını ve aylık 6 milyon metrekübü aşan zirve dönem taleplerini karşılayacak.",
-    "TAY tarafından yapılan değerlendirmede; Softades, Maroni, Psematismenos ve Mazotos olmak üzere dört farklı konum incelenmiş; imar, çevre, arazi uygunluğu ve teknik bağlantı kriterlerinin tamamını karşılayan tek yerin Mazotos olduğu belirlenmiş. Halihazırda Kissonerga, Episkopi, Garyllis, Limasol Limanı ve Moni'de beş mobil ünite tamamlanmış durumda. Mazotos ünitesi, 2 Eylül 2026'da onaylanan 2025-2031 Altı Yıllık Tuzsuzlaştırma Planı kapsamındaki Agia Thekla, Dekeleia, Doğu Limasol ve Polis Chrysous'taki kalıcı tesisler devreye girene kadar \"köprü proje\" olarak hizmet verecek.",
-    "Rum Bakanlar Kurulu'nun 22 Ocak 2026 tarihli kararıyla, kuraklıkla mücadele kapsamında Rum İçişleri Bakanı'na, mobil ünitelerin kurulacağı araziler için özel bir gelişim kararnamesi çıkarma yetkisi verildi. Bu sayede projeler, Planlama ve Konut Dairesi müdürünün onay sürecinden muaf tutuldu ve bazı çevresel etki değerlendirme prosedürlerinde istisnalar tanındı. Mazotos projesi için ise Çevresel Etki Değerlendirmesi, Bilgi Raporu, Deniz Ekoloji Çalışması ve Tuzluluk Yayılım Çalışması hazırlanarak süreç tamamlandı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın yağışlara olan bağımlılığını azaltarak su güvenliğini artırmayı hedeflemesi.",
-    "Larnaka ve Lefkoşa'nın güneyi gibi bölgelerdeki yüksek su talebinin karşılanması.",
-    "Kalıcı tuzsuzlaştırma tesisleri kurulana kadar geçici çözümlerle su krizinin önlenmesi."
-   ],
-   "t": "2026-12-08T04:12:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mazotos.jpeg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-wisnh0"
    ]
   }
  ]
