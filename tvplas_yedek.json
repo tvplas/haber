@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-08T23:25:38.693Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-09T02:35:39.653Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-mte7ps",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın elektrik geleceği: Güneş enerjisi, bataryalar ve ara bağlantı",
+   "s": "Güney Kıbrıs, güneş enerjisi potansiyelini verimli kullanmak için altyapı, depolama ve şebeke modernizasyonunu bir bütün olarak planlamak zorunda.",
+   "p": [
+    "Güney Kıbrıs, bol güneş ışığına ve hızla büyüyen güneş enerjisi kapasitesine sahip olmasına rağmen, yenilenebilir enerjiyi verimli kullanamıyor. Kasım ayındaki Enerji Sempozyumu'nda Rum Enerji Bakanı, kurulu güneş enerjisi kapasitesinin 1.040 MW'ı aştığını açıkladı. Ancak sistem, güneşin yoğun olduğu saatlerde üretilen fazla elektriği ememediği için ciddi bir kesinti yaşanırken, gece saatlerinde ise yüksek maliyetli ithal petrole bağımlılık devam ediyor.",
+    "Güneş enerjisi kesintileri, sistemin güvenli veya ekonomik olarak kaldıramadığı potansiyel üretimin kasıtlı olarak azaltılması anlamına geliyor. 2026 yılı için 458 GWh yenilenebilir elektriğin kesintiye uğrayabileceği tahmin edilirken, 2026'nın ilk beş ayında kesinti oranlarının yüzde 65'e ulaştığı rapor edildi. Bu durum, düşük maliyetli yenilenebilir potansiyelin boşa gitmesine ve yatırımcı getirilerinin düşmesine neden oluyor.",
+    "Batarya projeleri somutlaşmaya başlasa da, bunların zamanında devreye alınması kritik önem taşıyor. İletim Sistemi Operatörü 2027 yazına kadar 120 MW/400 MWh depolama kapasitesi beklerken, Rum Elektrik Kurumu (EAC) Dikelya'da 80 MW/160 MWh ve Moni'de 100 MW/200 MWh kapasiteli projeler geliştiriyor. Ancak şebeke bağlantıları hala bir darboğaz oluşturmaya devam ediyor.",
+    "Depolama sistemlerinin tam verimle çalışması için şebekelerin güçlendirilmesi şarttır. Kıbrıs Enstitüsü tarafından yapılan modellemeler, batarya kurulumları ile iletim ve dağıtım şebekesi iyileştirmelerinin eş zamanlı ilerlemesi gerektiğini vurguluyor. Ayrıca elektrikli araç şarjı ve su pompalama gibi alanlarda talep esnekliği sağlanarak, öğle saatlerindeki güneş enerjisi fazlası daha verimli kullanılabilir.",
+    "Great Sea Interconnector (GSI) projesi, Güney Kıbrıs'ın elektrik izolasyonunu sona erdirerek Yunanistan ve Avrupa pazarlarına bağlanmasını sağlayabilir. Ancak projenin tamamlanma hedefi Ocak 2031'e ertelendiği için, 2030 yılındaki kapasite açığına çözüm sunması beklenmiyor. GSI'nın sağlayacağı faydalar, tüketicilerin üstleneceği maliyetlerle dikkatlice kıyaslanmalıdır.",
+    "Güney Kıbrıs, 2029 sonunda yaşlanan ünitelerin muafiyetlerinin sona ermesiyle ciddi bir kapasite sorunuyla karşı karşıya kalacak. 2027-2035 yılları arasını kapsayan bağımsız saatlik modellemeler; talep, güneş üretimi, depolama süresi ve şebeke kısıtlamalarını gerçekçi senaryolarla test etmelidir. 2031 yılına kadar yüzde 50 yenilenebilir enerji hedefine ulaşmak, depolama ve şebeke yatırımlarında koordineli bir ilerlemeyi zorunlu kılıyor."
+   ],
+   "n": [
+    "Yenilenebilir enerji kesintilerinin azaltılması, tüketicilerin yüksek maliyetli ithal yakıt faturalarından kurtulmasını sağlayabilir.",
+    "Şebeke ve depolama yatırımlarının bir bütün olarak planlanması, enerji arz güvenliğini ve sistem verimliliğini artıracaktır.",
+    "2029 sonrası yaşanacak kapasite açığı, enerji politikalarının uzun vadeli ve gerçekçi modellemelerle yönetilmesini gerektiriyor."
+   ],
+   "t": "2026-12-09T02:25:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/03/comment-tim-Shutdowns-which-block-solar-power-production-from-homes-and-businesses-have-become-a-regular-occurrence-DepositPhotos.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-mte7ps"
+   ]
+  },
   {
    "id": "gh-1f3ixi1",
    "kat": "Kıbrıs",
@@ -5341,32 +5366,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-176xrlf"
-   ]
-  },
-  {
-   "id": "gn-1djnxdr",
-   "kat": "Güney",
-   "b": "Bulgur: Vitaminler, Magnezyum ve Bağırsak Sağlığına Katkıları",
-   "s": "Güney Kıbrıs mutfağının temel gıdalarından biri olan bulgur, yüksek besin değerleri ve bağırsak sağlığına olan faydalarıyla öne çıkıyor.",
-   "p": [
-    "Domates, soğan, zeytinyağı ve zaman zaman şehriye ile hazırlanan bulgur, nesiller boyunca Güney Kıbrıs sofralarının en basit, ekonomik ve doyurucu yemeklerinden biri olmuştur. Günümüzde de lif, bitkisel proteinler, vitaminler ve mineraller bakımından zengin olması sayesinde Akdeniz diyetinde önemli bir yer tutmaya devam etmektedir.",
-    "Bu gıda, ısıl işlem gören, kurutulan ve ardından parçalanan buğdaydan elde edilmektedir. Çok fazla işlem görmüş tahılların aksine, tam tahıllı bulgur, orijinal tanenin besleyici bileşenlerinin büyük bir kısmını korumaktadır.",
-    "Besinsel bileşim verilerine göre, yaklaşık 182 gram olan bir fincan haşlanmış bulgur; demir, manganez ve B kompleks vitaminleri içermektedir. Belirtilen bu değerler sade haşlanmış bulgur için geçerli olup, zeytinyağı veya şehriye eklenen geleneksel pilavların besin değerleri farklılık göstermektedir.",
-    "Bulgurun en belirgin özelliklerinden biri yüksek lif içeriğidir. Yeterli lif alımı bağırsakların düzenli çalışmasına yardımcı olurken, tam tahılların düzenli tüketimi daha iyi bir kardiyometabolik sağlıkla ilişkilendirilmektedir.",
-    "Dengeli bir öğünün parçası olarak sebzeler, baklagiller, yoğurt, balık veya et ile birlikte tüketilebilmektedir. Ancak buğdaydan üretildiği için glüten içerdiğinden, çölyak hastaları için uygun bir seçenek değildir.",
-    "Kıbrıs Yiyecek ve Beslenme Müzesi'nin kayıtları, bulgurun Güney Kıbrıs'taki aileler tarafından hazırlanma yöntemlerine dair detaylar sunmaktadır. Müze kayıtlarında; bulgur, domates, soğan ve zeytinyağının temel malzemeler olduğu, bazı tariflere şehriye de eklendiği geleneksel pilav versiyonları yer almaktadır.",
-    "Bulgur ayrıca çorba yapımında kullanılmış ve çeşitli geleneksel Güney Kıbrıs yemeklerine eşlik etmiştir. Yerel ürünleri değerlendirme ihtiyacından doğan bu gıda, günümüzde hala günlük sofralar için besleyici ve ekonomik bir tercih olmayı sürdürmektedir."
-   ],
-   "n": [
-    "Akdeniz diyetinin temel taşlarından birinin besinsel değerlerini ortaya koyması.",
-    "Lifli gıdaların bağırsak ve kalp sağlığı üzerindeki etkilerini vurgulaması.",
-    "Yerel ve ekonomik gıdaların sağlıklı beslenmedeki rolünü göstermesi."
-   ],
-   "t": "2026-12-08T04:20:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/pourgouri.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1djnxdr"
    ]
   }
  ]
