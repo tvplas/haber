@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-09T19:22:16.902Z",
+ "guncel": "2026-12-09T19:27:59.814Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -314,6 +314,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1kszlmt"
+   ]
+  },
+  {
+   "id": "gn-1nqvfab",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik kesintileri kaosa yol açtı",
+   "s": "Güney Kıbrıs'ta dün akşam saatlerinde yaşanan elektrik kesintileri, hastaların oksijen cihazlarının durmasına, asansörde mahsur kalmalara ve vatandaşların büyük tepkisine neden oldu.",
+   "p": [
+    "Güney Kıbrıs'ta dün akşam saat 18.00 ile 21.00 arasında uygulanan dönüşümlü elektrik kesintileri hayatı felç etti. Başkentte hava sıcaklığının 0 dereceye düştüğü dondurucu soğuklarda binlerce hane karanlıkta kalırken, trafik ışıklarının çalışmaması nedeniyle yollarda büyük bir kaos yaşandı. Birçok vatandaş asansörlerde mahsur kalarak zor anlar yaşadı.",
+    "Elektrik kesintileri öncesinde herhangi bir bilgilendirme yapılmaması, sosyal medya üzerinden vatandaşların sert tepkisine yol açtı. Birçok kişi, 'CY Alert' üzerinden mesaj gönderilmemesini eleştirerek, 2026 yılında kış ortasında yaşanan bu durumu 'kabul edilemez' olarak nitelendirdi. Vatandaşlar, yüksek elektrik faturalarına rağmen temel ihtiyaçların karşılanamamasından duydukları öfkeyi dile getirdi.",
+    "Kıbrıs Elektrik İletim Sistemi Operatörü (DSMK) Basın Sözcüsü Hara Kusiapa, kesintilerin 30 dakikayı geçmemesinin hedeflendiğini ancak sistemdeki sorunlar nedeniyle bazı bölgelerde bu sürenin 38 dakikaya kadar çıktığını belirtti. Elektrik Mühendisi ve Enerji Danışmanı Hristos Hatzilau ise, kış aylarında elektrik kesintisi yaşanmasının Güney Kıbrıs için bir ilk olduğunu ve durumun 'tam bir kaos' olduğunu ifade etti. Saat 17.45 itibarıyla elektrik talebi 1.064 megavata ulaşarak üretim kapasitesini zorladı.",
+    "Kesintilerden en çok etkilenenler ise tıbbi cihazlara bağımlı hastalar oldu. Oksijen cihazı elektrikle çalışan bir hasta, 'Taşınabilir cihazım olduğu için şanslıydım ancak çok mağdur oldum' derken, yatağa bağımlı bir hastanın yakını ise jeneratör ve oksijen tüplerini devreye sokmak için büyük bir panik yaşadıklarını anlattı. İtfaiye Basın Ofisi yetkilisi Kula Mesaritu, Lefkoşa, Limasol, Larnaka ve Baf bölgelerinden toplam 38 yardım çağrısı aldıklarını, en yoğun talebin Lefkoşa'dan geldiğini açıkladı.",
+    "Elektrik İdaresi (AHK), kesintilerin Vasiliko ve Dekelya'daki dört üretim ünitesinde aynı anda meydana gelen arızalardan kaynaklandığını duyurdu. Yedek ünitelerin açığı kapatamaması üzerine zorunlu kesintilere gidildiği belirtildi. DSMK sözcüsü Kusiapa, arızanın öğleden sonra belli olduğunu ve web siteleri üzerinden duyuru yaptıklarını savunsa da, vatandaşlar bilgilendirme eksikliğinden şikayetçi olmaya devam etti.",
+    "Yaşanan olaylar sonrası tepkiler dinmezken, yeni doğan bebekli aileler ve spor salonu işletmecileri gibi birçok kesim, önceden haber verilmeden yapılan kesintilerin yarattığı güvenlik risklerine dikkat çekti. Çarşamba akşamı itibarıyla sistemin hala riskli bölgede olduğu ve saat 21.00'e kadar yeni kesintilerin yaşanabileceği uyarısı yapıldı."
+   ],
+   "n": [
+    "Elektrik altyapısındaki yetersizliklerin kış şartlarında sağlık ve güvenlik risklerini nasıl artırdığını göstermektedir.",
+    "Kritik altyapı arızalarında kamuoyunun bilgilendirilme süreçlerinin yetersizliği, vatandaşların mağduriyetini derinleştirmektedir.",
+    "Tıbbi cihazlara bağımlı hastalar gibi hassas grupların enerji kesintilerinden korunması için acil durum protokollerinin gerekliliğini ortaya koymaktadır."
+   ],
+   "t": "2026-12-09T18:08:28.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/diakopes_reymatos.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1nqvfab"
    ]
   },
   {
@@ -5239,30 +5264,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-ijv0lx"
-   ]
-  },
-  {
-   "id": "gn-143dxky",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta elektrik santrallerinde art arda arızalar: Kesintiler yaşandı",
-   "s": "Vasiliko ve Dikelya elektrik üretim santrallerinde meydana gelen dört ayrı arıza nedeniyle Güney Kıbrıs'ta elektrik kesintileri uygulandı. Ekipler üç üniteyi yeniden devreye almak için yoğun çaba gösteriyor.",
-   "p": [
-    "Güney Kıbrıs'ta Vasiliko ve Dikelya elektrik santrallerindeki üretim ünitelerinde meydana gelen dört arıza, salı gecesi elektrik arzında kesintilere yol açtı. Rum Elektrik İdaresi (AİK) Sözcüsü Hristina Papadopulu, üretimdeki eş zamanlı kaybın çok yüksek olması sebebiyle yedek ünitelerin ihtiyacı karşılamaya yetmediğini ve bu nedenle İletim Sistemi İşletmecisi'nin (DSMK) elektrik kesintilerine gitmek zorunda kaldığını açıkladı.",
-    "AİK Sözcüsü Papadopulu'nun verdiği bilgilere göre, Vasiliko Santrali'nde günlerdir arızalı olan 220 megavatlık ana ünitenin yanı sıra, aynı tesiste 115 megavatlık bir başka ünitede daha arıza meydana geldi. Bunlara ek olarak, Dikelya Elektrik Santrali'nde bulunan iki ayrı üretim ünitesinde de teknik aksaklıklar baş gösterdi.",
-    "AİK teknik ekipleri salı günü devre dışı kalan arızaları gidermek ve bu dört üniteden üçünü yeniden faaliyete geçirmek amacıyla çalışmalarını aralıksız sürdürüyor. Papadopulu, arızaların ne zaman giderilebileceğinin tespiti konusunda AİK'in durumu anbean ve yakından takip ettiğini bildirdi.",
-    "Vasiliko Santrali'nde günlerdir devre dışı durumda bulunan 220 megavatlık büyük ünitenin onarımı ise daha uzun bir süreç gerektiriyor. Ünitenin bir parçasının üretici firma tarafından tamir edilmek üzere yurt dışına gönderilmesi gerektiği belirtildi. Papadopulu, bu ünitenin Güney Kıbrıs'ta yaz aylarında ortaya çıkacak yüksek enerji talebini karşılayabilmesi için zamanında devreye alınmasının hedeflendiğini aktardı.",
-    "Öte yandan Papadopulu, Vasiliko'daki 160 megavat gücündeki bir başka ünitenin yaklaşık iki yıldır atıl kaldığını da hatırlattı. Bu yatırımın doğalgaz kullanımı perspektifiyle yapıldığını açıklayan sözcü, ünitenin doğrudan doğalgazla çalışacak standartlarda sipariş edildiğini ve montajının bu şekilde tamamlandığını belirtti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta üretim altyapısındaki eş zamanlı arızalar nedeniyle enerji iletiminde zorunlu kesintiler yaşandı.",
-    "Vasiliko'daki en büyük ünitelerden birinin parçasının yurt dışına gönderilecek olması, onarım sürecinin uzayacağını gösteriyor.",
-    "Doğalgaz tedariki sağlanamadığı için 160 megavatlık modern bir ünitenin yaklaşık iki yıldır çalıştırılamadığı teyit edildi."
-   ],
-   "t": "2026-12-09T08:01:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572484/hlektriko_refma.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-143dxky"
    ]
   }
  ]
