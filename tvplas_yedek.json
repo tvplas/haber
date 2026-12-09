@@ -1,7 +1,125 @@
 {
- "guncel": "2026-12-09T10:10:14.354Z",
+ "guncel": "2026-12-09T10:23:53.482Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-z47f32",
+   "kat": "Güney",
+   "b": "Baf'taki kiralık katil davasında sürpriz gelişme: 35 yaşındaki Ukraynalı serbest bırakıldı",
+   "s": "Baf'ta ortaya çıkarılan kiralık katil davasında gözaltında tutulan 35 yaşındaki Ukraynalı şüpheli, hakkındaki suçlamaların düşürülmesiyle serbest bırakıldı.",
+   "p": [
+    "Baf'ta yürütülen kiralık katil soruşturması kapsamında gözaltında bulunan 35 yaşındaki Ukrayna uyruklu şahıs, hakkındaki kiralık katil davasıyla ilgili suçlamalardan aklanarak serbest bırakıldı. İki günlük tutukluluk süresinin dolmasının ardından, Hukuk Dairesi'nin talimatları doğrultusunda polis tarafından serbest bırakılmasına karar verildi.",
+    "Polis ekipleri, şahsın kiralık katil davasıyla doğrudan bağlantısını kanıtlayacak yeterli delil bulunamadığını belirtti. Ancak şahsın cep telefonunda yapılan incelemelerde, davayla ilgili tutuklu bulunan iki İsveç vatandaşına ait fotoğraflar tespit edildi. Bu bulgu üzerine, Hukuk Dairesi'nin talimatıyla şahıs hakkında kişisel verilerin ihlali suçlamasıyla yeni bir dava dosyası hazırlandı.",
+    "35 yaşındaki Ukraynalı şüpheli, 20 bin Euro kefalet ödemesi şartıyla serbest bırakıldı. Şahsın, kişisel verilerin ihlali suçlamasıyla önümüzdeki Haziran ayında mahkemeye çıkarılacağı bildirildi. Söz konusu fotoğrafların, şahsın doğrudan suç faaliyetleriyle ilişkisini kanıtlamaya yetmediği vurgulandı.",
+    "Yetkililerin olayla ilgili soruşturması geniş çaplı olarak devam ediyor. Soruşturma kapsamında, davanın beyni olduğu değerlendirilen ve yurt dışında bulunduğu tahmin edilen 26 yaşındaki Arap asıllı İsveç vatandaşının yakalanması için çalışmalar sürüyor. Diğer üç şüphelinin tutukluluk süreleri ise önümüzdeki günlerde sona erecek.",
+    "Tutuklu bulunan 24 yaşındaki İsveç vatandaşı, geçen Cuma akşamı gözaltına alınmasının ardından suçunu itiraf ederek olaydaki rolünü açıkladı. 22 yaşındaki kız arkadaşı ise sadece sürücü ehliyeti olmayan şüpheliye şoförlük yaptığını, cinayet planlarından haberdar olmadığını iddia etti. Davada tutuklu bulunan 23 yaşındaki Kıbrıslı şüpheli ise, kendisine ait aracın uzun süredir Koni bölgesinde terk edilmiş halde bulunduğunu ve aracın bu süreçte nasıl kullanıldığından haberi olmadığını savundu."
+   ],
+   "n": [
+    "Baf bölgesinde büyük yankı uyandıran kiralık katil çetesine yönelik soruşturmanın seyrini değiştiren bir gelişmedir.",
+    "Soruşturmanın kilit isimlerinden birinin serbest kalması, olayın hukuki sürecinin karmaşıklaştığını göstermektedir.",
+    "Uluslararası bağlantıları olan suç örgütlerinin Güney Kıbrıs'taki faaliyetlerine dair önemli bir örnektir."
+   ],
+   "t": "2026-12-09T10:19:36.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/images-5-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-z47f32"
+   ]
+  },
+  {
+   "id": "gn-1vgala3",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta emeklilik reformu tasarısının görüşülmesi ertelendi",
+   "s": "Güney Kıbrıs'ta emeklilik reformuna ilişkin yasa tasarısının Bakanlar Kurulu'ndaki görüşmesi, zaman darlığı nedeniyle 16 Aralık Çarşamba gününe ertelendi.",
+   "p": [
+    "Güney Kıbrıs'ta emeklilik reformunu içeren yasa tasarısının Bakanlar Kurulu'na sunulması ve görüşülmesi ileri bir tarihe bırakıldı. Tasarının bugün yapılması planlanan Bakanlar Kurulu toplantısında ele alınması bekleniyordu.",
+    "Ancak toplantının gündemindeki yoğunluk ve kısıtlı zaman dilimi, tasarının detaylı bir şekilde değerlendirilmesine imkan tanımadı. Bu nedenle görüşmenin 16 Aralık Çarşamba gününe ertelenmesine karar verildi.",
+    "Söz konusu erteleme kararının alınmasında, Rum Yönetimi Başkanı Nikos Hristodulidis'in New York'a gerçekleştireceği seyahatin de etkili olduğu belirtildi. Başkan'ın programı nedeniyle bugünkü toplantının süresi oldukça kısıtlı tutuldu.",
+    "Bakanlar Kurulu gündemindeki diğer konuların fazlalığı da göz önüne alınarak, emeklilik reformu gibi kritik bir konunun aceleye getirilmemesi hedeflendi. Yetkililer, tasarının sağlıklı bir şekilde tartışılabilmesi için daha fazla zamana ihtiyaç duyulduğunu vurguladı.",
+    "Emeklilik reformu tasarısının, önümüzdeki hafta yapılacak olan toplantıda kapsamlı bir şekilde ele alınması ve gerekli değerlendirmelerin tamamlanması planlanıyor."
+   ],
+   "n": [
+    "Emeklilik reformu, Güney Kıbrıs'taki sosyal güvenlik sisteminin geleceği açısından kritik bir öneme sahip.",
+    "Tasarının Bakanlar Kurulu'ndan geçmesi, yasal sürecin ilerlemesi ve reformun hayata geçirilmesi için atılması gereken ilk adımı temsil ediyor."
+   ],
+   "t": "2026-12-09T10:17:02.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/09/syntaxiodotiko.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1vgala3"
+   ]
+  },
+  {
+   "id": "gn-j60r21",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta dondurucu soğuklar yerini yağışlı havaya bırakıyor",
+   "s": "Güney Kıbrıs'ta etkili olan aşırı soğuk hava kütlesi yerini kademeli olarak mevsim normallerine bırakırken, hafta sonuna doğru yağışlı ve fırtınalı bir hava bekleniyor.",
+   "p": [
+    "Güney Kıbrıs'ı etkisi altına alan soğuk hava kütlesinin çekilmesiyle birlikte sıcaklıklar kademeli olarak yükselmeye başlıyor. Meteoroloji Dairesi yetkilisi Andreas Hrisanthu, sıcaklıkların hafta sonuna kadar mevsim normallerine döneceğini ancak yağışlı havanın etkisini sürdüreceğini belirtti. Cuma gününden itibaren önemli yağışların beklendiğini ifade eden Hrisanthu, pazar günü ise yeni bir hava hareketliliğinin bölgeyi etkileyebileceği uyarısında bulundu.",
+    "Salı gecesi Trodos Dağları'nın en yüksek zirvelerinde sıcaklık sıfırın altında 9 dereceye kadar düşerek Meteoroloji Dairesi istasyonlarının kaydettiği en düşük değer oldu. İç kesimlerde sıcaklık sıfırın altında 1 dereceye, doğu ve güneydoğu kıyılarında yaklaşık 2 dereceye, diğer kıyı bölgelerinde ise 4 ile 5 dereceye kadar geriledi. Trodos Meydanı'ndaki kar kalınlığı ise bültenin hazırlandığı sırada 10 santimetre olarak ölçüldü.",
+    "Bugünden itibaren özellikle batı ve kuzey kesimlerde yağışlar beklenirken, dağlık bölgelerde kar veya karla karışık yağmur ihtimali bulunuyor. Perşembe günü batı ve dağlık bölgelerde yağışların süreceği, yüksek kesimlerde kar yağışının devam edeceği tahmin ediliyor. Cuma ve Cumartesi günleri ise yerel yağışlar ve münferit fırtınalar bekleniyor.",
+    "Pazar günü batıdan yaklaşması beklenen yeni bir hava kütlesi, ada genelinde yağışlara ve fırtınalara yol açacak. Hrisanthu, bu sistemin etkilerinin önümüzdeki günlerde daha net değerlendirileceğini ve gerekirse hava durumu uyarılarının yayımlanabileceğini belirtti. Pazar günü yaşanacak fırtınalarda dolu yağışı ihtimali de bulunuyor.",
+    "Hafta sonuna doğru sıcaklıkların iç kesimlerde ve kıyılarda 17 ile 18 dereceye çıkması öngörülüyor. Gece sıcaklıklarının iç kesimlerde 6 ile 8, hafta sonu ise 8 ile 10 derece civarında seyretmesi, dağlık bölgelerde ise 5 ile 6 derece civarında kalması bekleniyor. Dağlık, yarı dağlık ve bazı düzlük alanlarda don olaylarının yaşanabileceği belirtiliyor."
+   ],
+   "n": [
+    "Hafta sonu beklenen şiddetli yağışlar ve fırtınalar nedeniyle ulaşımda aksamalar yaşanabilir.",
+    "Dağlık bölgelerde devam eden don ve kar yağışı, sürücülerin dikkatli olması gerektiğini gösteriyor.",
+    "Pazar günü için öngörülen olası hava durumu uyarıları, vatandaşların güncel meteorolojik raporları takip etmesini zorunlu kılıyor."
+   ],
+   "t": "2026-12-09T10:16:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572598/krio_kairos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-j60r21"
+   ]
+  },
+  {
+   "id": "gn-12pl7kr",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta emeklilik reformu yasa tasarısı gelecek haftaya ertelendi",
+   "s": "Rum Bakanlar Kurulu, gündem yoğunluğu ve Rum Yönetimi Başkanı Nikos Hristodulidis'in New York ziyareti sebebiyle emeklilik reformu yasa tasarısının görüşülmesini gelecek haftaya erteledi.",
+   "p": [
+    "Güney Kıbrıs'ta Bakanlar Kurulu'nun gündeminde yer alan emeklilik reformu yasa tasarısına ilişkin toplantı ve değerlendirme süreci gelecek haftaya ertelendi. Tasarının ilk olarak çarşamba günü gerçekleştirilen bakanlar düzeyindeki oturumda ele alınması öngörülüyordu.",
+    "Söz konusu erteleme kararının temel nedenlerinden birini, Rum Yönetimi Başkanı Nikos Hristodulidis'in New York'ta gerçekleştirilecek üçlü görüşme için adadan ayrılacak olması oluşturdu. Bu seyahat nedeniyle çarşamba günkü Bakanlar Kurulu toplantısının süresi oldukça sınırlı tutuldu.",
+    "Toplantı süresinin kısıtlı olmasının yanı sıra Rum Bakanlar Kurulu'nun gündeminde görüşülmeyi bekleyen çok sayıda farklı konunun yer aldığı belirtildi. Bu yoğunluk çerçevesinde kabine üyeleri, kapsamlı bir içeriğe sahip olan emeklilik reformunun aceleye getirilmemesini kararlaştırdı.",
+    "Yetkililer, yasa tasarısının ayrıntılı bir biçimde incelenmesine ve maddeler üzerinde kapsamlı değerlendirmeler yapılmasına imkân tanıyacak yeterli zamanın sağlanması amacıyla görüşmeyi bir sonraki Bakanlar Kurulu toplantısına bırakmayı daha uygun buldu."
+   ],
+   "n": [
+    "Emeklilik sisteminde yapılması planlanan reformun hükümet düzeyindeki değerlendirme takvimi bir hafta sarktı.",
+    "Görüşmenin ertelenmesi, Rum Yönetimi Başkanı Hristodulidis'in New York'taki kritik üçlü görüşmesi ve kabinenin yoğun gündemi nedeniyle gerçekleşti."
+   ],
+   "t": "2026-12-09T10:13:24.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/07/Council-of-ministers-2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-12pl7kr"
+   ]
+  },
+  {
+   "id": "gn-vvql9o",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta altı okulun kaçak faaliyet gösterdiği ortaya çıktı",
+   "s": "Güney Kıbrıs'ta Limasol ve Baf bölgelerinde izinsiz faaliyet gösteren altı okul tespit edildi. Rum Eğitim Bakanlığı, söz konusu okulların verdiği diplomaları tanımadığını ve konuyu polise taşıdığını açıkladı.",
+   "p": [
+    "Güney Kıbrıs'ta yasal izinleri bulunmadan faaliyet gösteren altı okulun varlığı, Rum Temsilciler Meclisi Eğitim Komitesi'nde gündeme geldi. Özel okulların işleyişinin tartışıldığı toplantıda, Rum Eğitim Bakanlığı'nın bu okulların varlığından haberdar olduğu ve bazı vakalar için polise şikayette bulunduğu açıklandı. Bu durum, öğrencilerin güvenliği ve devletin denetim sorumluluğu konusunda ciddi soru işaretleri yarattı.",
+    "Rum Ortaöğretim Genel Eğitim Müdür Vekili Yorgos Kutsidis, söz konusu okulların Limasol ve Baf bölgelerinde bulunduğunu belirtti. Kutsidis, Bakanlığın bazen okullar faaliyete geçtikten sonra durumdan haberdar olduğunu, bazı kurumların ise ilkokul seviyesinde izin alıp daha sonra gerekli onayları almadan ortaöğretim seviyesine genişlediklerini ifade etti. Bakanlık, bu yasa dışı okulların verdiği diplomaların geçerliliği olmadığını vurguladı.",
+    "Öğrencilerin güvenliği konusunda büyük endişeler dile getiriliyor; zira bir okulun yasal olarak faaliyet gösterebilmesi için şehir planlama izni, yapı ruhsatı, yangın güvenliği sertifikası, sağlık ve elektromekanik kontrollerden geçmesi gerekiyor. Kutsidis, bu standartlara sahip olmayan okulların sunduğu belgelerin Bakanlık tarafından tanınmadığını net bir şekilde belirtti.",
+    "AKEL Milletvekili Hristos Hristofidis, devletin sorumluluklarını sorgulayarak, bu okullarda eğitim gören çocukların başına bir şey gelmesi durumunda sorumluluğu kimin alacağını sordu. Hristofidis, Rum Eğitim Bakanlığı'ndan yasal mevzuatın uygulanması için atılacak adımlara dair önümüzdeki günlerde yazılı bir bilgilendirme talep etti.",
+    "Mevcut yasalar, izinsiz okul işletenlere karşı oldukça ağır yaptırımlar öngörüyor. İlk mahkumiyette 50.000 Euro'ya kadar para cezası veya altı aya kadar hapis cezası, hatta her ikisi birden uygulanabiliyor. İkinci veya daha sonraki mahkumiyetlerde ise para cezası 100.000 Euro'ya, hapis cezası ise 12 aya kadar çıkabiliyor; ayrıca mahkeme okulun faaliyetlerinin durdurulmasına karar verebiliyor.",
+    "Özel Okullar Birliği de konuya ilişkin bir açıklama yaparak, okul adı altında yasa dışı faaliyet gösteren işletmelerin örnek teşkil edecek şekilde cezalandırılmasını ve faaliyetlerine son verilmesini talep etti. Birlik, kendilerinin bu tür işletmelerle hiçbir bağları olmadığını vurguladı."
+   ],
+   "n": [
+    "Eğitim kurumlarının yasal denetimden yoksun olması, öğrencilerin fiziksel ve akademik güvenliğini doğrudan tehdit ediyor.",
+    "Diplomaların tanınmaması, bu okullarda eğitim gören öğrencilerin gelecekteki eğitim ve kariyer süreçlerini riske atıyor.",
+    "Devletin denetim mekanizmalarındaki boşluklar, yasa dışı ticari faaliyetlerin eğitim adı altında sürmesine olanak tanıyor."
+   ],
+   "t": "2026-12-09T10:09:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572586/sxolio_mathhtes_taksh.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-vvql9o"
+   ]
+  },
   {
    "id": "gn-19i8ngd",
    "kat": "Güney",
@@ -5225,127 +5343,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1b0ew6z"
-   ]
-  },
-  {
-   "id": "gn-15iqhua",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta araç tescilleri yüzde 8,6 arttı: Hibritler öne çıkıyor",
-   "s": "Güney Kıbrıs'ta 2026 yılının ilk on bir ayında araç tescilleri yükseliş gösterirken, hibrit araçlar pazarın yarısından fazlasını oluşturdu.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi tarafından açıklanan verilere göre, 2026 yılının Ocak-Kasım döneminde motorlu araç tescilleri bir önceki yılın aynı dönemine kıyasla yüzde 8,6 oranında artış kaydetti. 2025 yılının aynı döneminde 48 bin 904 olan tescil sayısı, 2026'da 53 bin 121'e yükseldi.",
-    "Binek salon tipi otomobillerin tescilinde de belirgin bir artış yaşandı. 2026 yılının ilk on bir ayında bu kategorideki tesciller yüzde 9,5 oranında artarak 37 bin 977'den 41 bin 570'e ulaştı. Buna karşılık, kiralık araç tescillerinde yüzde 18,5 oranında bir düşüş gözlendi ve sayı 5 bin 52'den 4 bin 118'e geriledi.",
-    "Piyasadaki yakıt türü tercihlerinde önemli değişimler yaşanıyor. Hibrit araçlar, binek otomobil tescillerinin yarısından fazlasını oluşturarak pazar paylarını güçlendirdi. Benzinli, dizel ve elektrikli araçların pazar paylarında ise düşüş kaydedildi.",
-    "Diğer araç kategorilerinde de hareketlilik gözlendi. Otobüs tescilleri 2025'teki 172 seviyesinden 219'a yükselirken, yük taşıma araçları yüzde 7,7 artışla 5 bin 694'ten 6 bin 130'a çıktı. 50 cc altındaki moped tescilleri 197'den 128'e düşerken, 50 cc üzerindeki motosiklet tescilleri yüzde 2,5 artışla 4 bin 372'ye ulaştı.",
-    "Kasım 2026 verileri de genel yükseliş eğilimini destekledi. Kasım ayında toplam motorlu araç tescilleri, 2025 yılının aynı ayındaki 4 bin 172 seviyesinden yüzde 7,8 artışla 4 bin 497'ye çıktı. Aynı ay içerisinde binek salon tipi otomobil tescilleri ise yüzde 11,5 artarak 3 bin 195'ten 3 bin 564'e yükseldi."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki otomobil pazarındaki güncel eğilimleri ve tüketici tercihlerinin hibrit araçlara yöneldiğini ortaya koymaktadır.",
-    "Ulaşım sektöründeki büyüme verileri, bölgedeki ekonomik hareketliliğin ve araç sahipliği alışkanlıklarının bir göstergesidir."
-   ],
-   "t": "2026-12-08T10:59:58.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/04/ilektrika-autokinita-ellada-22-11-2019_ID_870303.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-15iqhua"
-   ]
-  },
-  {
-   "id": "gn-1jvq7es",
-   "kat": "Güney",
-   "b": "Avukat Hristu'dan Vasiliko skandalı açıklaması: Hukuk Dairesi soruşturma yapabilir miydi?",
-   "s": "Avukat Andreas Hristu, Vasiliko'daki doğal gaz terminali skandalıyla ilgili Hukuk Dairesi'nin tutumunu eleştirerek, Avrupa Savcılığı'nın devreye girmesinden önce ulusal makamların harekete geçmesi gerektiğini savundu.",
-   "p": [
-    "Avukat Andreas Hristu, Vasiliko'daki doğal gaz terminali projesinde yaşanan skandala ilişkin Hukuk Dairesi'nin yürüttüğü süreç hakkında önemli soru işaretleri ortaya koydu. Hukuk Dairesi'nin, Sayıştay'ın bulgularına rağmen neden kendiliğinden bir soruşturma başlatmadığına dair yaptığı açıklamayı değerlendiren Hristu, Avrupa Savcılığı'nın Avrupa Birliği fonlarını ilgilendiren suçlarda yetkili olduğunu kabul etti.",
-    "Hristu, Avrupa Savcılığı'nın yetkili olduğu durumlarda ulusal makamların paralel soruşturma yürütemeyeceği görüşüne katıldığını belirtti. Ancak avukat, bu durumun Güney Kıbrıs makamlarının daha önce harekete geçmesine engel teşkil etmediğini vurguladı. Hristu, \"Eğer suç unsurları ortaya çıkıyorsa, Hukuk Dairesi ve Polis harekete geçmek zorundadır\" ifadelerini kullandı.",
-    "Sayıştay'ın raporunun sadece Avrupa Birliği fonlarıyla sınırlı olmadığını, başka bulguları da içerdiğini belirten Hristu, bu noktada Hukuk Dairesi'nin sorumluluğuna dikkat çekti. Hristu, \"Eğer bu rapordan Avrupa fonları dışında başka suçlar da ortaya çıkıyorsa, Hukuk Dairesi önlemlerini almalı ve gerekli soruşturmayı başlatmalıydı\" dedi. Sayıştay'ın bulguları suç olarak nitelendirme yetkisi olmadığını, bu değerlendirmenin kolluk kuvvetlerine ait olduğunu hatırlattı.",
-    "Avrupa Birliği düzenlemelerinin 5. maddesine atıfta bulunan Hristu, Avrupa Savcılığı dosyayı devralmadan önce ulusal makamların soruşturma başlatabileceğini ve hatta başlatması gerektiğini savundu. Hristu, \"Ülke, Avrupa Savcılığı devralmadan önce işlem yapabilir; hatta yapmalıdır. Eğer belirli suçlar ortaya çıkıyorsa, bu bir takdir yetkisi değil, bir zorunluluktur\" şeklinde konuştu.",
-    "Hristu, Başsavcı'nın anayasal yetkilerine de değinerek, cezai kovuşturmaları başlatma veya durdurma konusundaki geniş yetkilerinin tartışılması gerektiğini belirtti. Başsavcı'nın kararlarının denetlenemez olmasının şeffaflık ilkeleriyle bağdaşmadığını ifade eden Hristu, bu konuda yasal güvenceler ve denetim mekanizmaları oluşturulması gerektiğini vurguladı.",
-    "Son olarak Hristu, bu tartışmanın kamuoyunda uzun süredir devam ettiğini ancak henüz kurumsal bir değişikliğe veya somut bir sonuca ulaşmadığını kaydetti. Kendisinin raporun tamamına sahip olmadığını belirten avukat, hangi suç unsurlarının tam olarak ortaya çıktığını kesin olarak bilmediğini de sözlerine ekledi."
-   ],
-   "n": [
-    "Vasiliko skandalının hukuki sorumlulukları ve Hukuk Dairesi'nin denetim mekanizması üzerindeki tartışmaları yansıtır.",
-    "Avrupa Savcılığı ile ulusal makamlar arasındaki yetki paylaşımı ve soruşturma süreçlerinin işleyişine dair önemli bir hukukçu görüşü sunar.",
-    "Başsavcı'nın yetkilerinin denetlenebilirliği konusundaki güncel tartışmaları özetler."
-   ],
-   "t": "2026-12-08T10:55:42.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/andreas-christou-vasiliko-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1jvq7es"
-   ]
-  },
-  {
-   "id": "gn-1q4v8b7",
-   "kat": "Güney",
-   "b": "Diplaros: Averof'a özerklik var ancak DİSİ ideolojisinden taviz vermeyecek",
-   "s": "DİSİ Başkan Vekili Efthimios Diplaros, 2028 başkanlık seçimleri adayı Averof Neofitu'nun hareket alanını genişletirken, partinin temel ilkelerine bağlı kalacağını vurguladı.",
-   "p": [
-    "DİSİ Başkan Vekili Efthimios Diplaros, partinin 2028 başkanlık seçimleri için aday gösterdiği eski başkan Averof Neofitu ile parti yönetimi arasındaki ilişkiyi netleştirdi. Diplaros, Neofitu'nun aday olarak hareket kabiliyetine ve özerkliğe ihtiyaç duyduğunu kabul ederken, DİSİ'nin kuruluş ilkelerinden ve ideolojisinden ödün vermeyeceğinin altını çizdi. İki taraf arasında, geçmişte Rusya'ya yönelik yaptırımlar konusunda yaşanan yanlış anlaşılmalar gibi durumların tekrarlanmaması için günlük iletişim kurulması kararlaştırıldı.",
-    "Diplaros, Neofitu'nun adaylığıyla ilgili olarak partinin tabanını konsolide etme ve seçim programını hazırlama görevini üstleneceğini belirtti. Neofitu'nun ise ikinci tura kalabilmek için gerekli olan geniş ittifakları kurmaya odaklanacağını ifade etti. DİSİ'nin tek başına seçimi kazanmasının zor olduğunu vurgulayan Diplaros, Neofitu'nun sosyalistler ve bağımsızlar gibi farklı kesimlere açılma stratejisini desteklediğini ancak partinin bu süreçte kırmızı çizgilerini koruyacağını dile getirdi.",
-    "Olası iş birlikleri konusunda DİKO, DİPA ve EDEK gibi partileri işaret eden Diplaros, Neofitu'nun kişisel profili sayesinde farklı siyasi güçlerle de yakınlaşabileceğini belirtti. Volt hareketiyle yaşanan gerginliğe de değinen Diplaros, partisine liberalizm dersi verilmesine izin vermeyeceklerini vurguladı. AKEL ile olan görüş ayrılıklarına da değinen Diplaros, iki partinin Kıbrıs sorununun çözümünde federal bir yapı konusunda hemfikir olduğunu ancak sorumlulukların paylaşımı konusunda taban tabana zıt görüşlere sahip olduklarını ifade etti.",
-    "28 Kasım'da gerçekleştirilen ve 14.509 üyenin oy kullandığı iç seçimde yüzde 71 oy oranıyla adaylığı kesinleşen Neofitu'nun süreci hakkında konuşan Diplaros, parti içindeki birliğin korunması gerektiğini savundu. Parti başkanı Annita Dimitriyu'nun aday olmama kararının tamamen kendi tercihi olduğunu belirten Diplaros, seçimlere katılım oranının beklentilerin altında kaldığını kabul etti. Seçimde kaybeden taraf olan Yorgos Pamboridis'in ise Neofitu'yu tebrik etmesine rağmen aktif destek konusunda bir taahhütte bulunmadığı kaydedildi.",
-    "Vasiliko'daki LNG terminali projesiyle ilgili Avrupa Savcılığı tarafından yürütülen soruşturmaya da değinen Diplaros, konunun son derece ciddi olduğunu ve sorumluların adalet önüne çıkarılması gerektiğini söyledi. DİSİ'nin yolsuzlukla ilişkilendirilmesine karşı çıkan Diplaros, projenin yürütülmesi sırasında hatalar yapıldığını kabul etti ancak partisini savunmaya devam etti. Projeye ilişkin incelemelerin 2024 yılından bu yana Denetim Dairesi tarafından gündeme getirildiği ve soruşturmanın hem Güney Kıbrıs hem de Yunanistan'da devam ettiği belirtildi."
-   ],
-   "n": [
-    "DİSİ'nin 2028 seçim stratejisi ve aday ile parti arasındaki dengeyi nasıl kuracağı, Güney Kıbrıs siyasetinin geleceği açısından belirleyici olacak.",
-    "Rusya yaptırımları ve LNG terminali gibi tartışmalı konular, DİSİ'nin seçim kampanyası boyunca yönetmek zorunda kalacağı temel kriz alanlarını oluşturuyor.",
-    "Parti içindeki birlik arayışı ve geniş ittifak kurma çabaları, DİSİ'nin ikinci tura kalma hedefi için kritik bir öneme sahip."
-   ],
-   "t": "2026-12-08T10:55:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572098/averof_diplaros_dhsy.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1q4v8b7"
-   ]
-  },
-  {
-   "id": "gn-czu1zh",
-   "kat": "Güney",
-   "b": "Lofou'da yangın sonrası toparlanma: Elitzi Yolu yenilendi",
-   "s": "Güney Kıbrıs'ın Limasol bölgesindeki Lofou köyünde, yıkıcı yangınların ardından Elitzi Yolu ve köyün seyir noktası kapsamlı çalışmalarla restore edildi.",
-   "p": [
-    "Limasol'un dağlık kesiminde meydana gelen yıkıcı yangının ardından Lofou köyünde yaraların sarılması adına önemli bir adım atıldı. Elitzi Yolu ve köyün seyir noktası, tamamlanan restorasyon çalışmalarının ardından yeniden hizmete açıldı.",
-    "Proje, AKTI Araştırma ve Çalışmalar Merkezi'nin girişimi ve bilimsel rehberliğinde, yerel toplulukla iş birliği içinde ve Chevron Kıbrıs'ın finansal desteğiyle hayata geçirildi. 1.800 metre uzunluğundaki 'Elitzi Çeşmesi' yolu, Lofou ile Siliku köylerini birbirine bağlıyor ve yıllık 10.000'den fazla ziyaretçiyi ağırlayarak bölgenin önemli bir ekoturizm noktası olma özelliğini taşıyor.",
-    "Yürütülen çalışmalar kapsamında güzergahın ve tarihi çeşmenin restorasyonu yapıldı, köprüler ve bilgilendirme tabelaları onarıldı, yeni oturma alanları yerleştirildi. Ayrıca güzergah boyunca İtfaiye Teşkilatı'nın olası bir yangın durumunda kullanabileceği yeni bir su ve sulama sistemi kuruldu.",
-    "Orman Dairesi'nin rehberliğinde badem, asma, çalı ve çınar ağaçları dikildi; özellikle çeşme yakınına dikilen çınarların doğal bir yangın bariyeri oluşturması hedefleniyor. Köyün seyir noktasına bir çardak yerleştirilirken, yangınlarda hasar gören iki duvar da olası yeni yangınlara karşı engel teşkil edecek şekilde onarıldı.",
-    "Chevron Kıbrıs Direktörü Basil Allam, bu restorasyonun bölge sakinleri için büyük önem taşıyan bir alanın iyileştirilmesine ve köyün toparlanmasına katkı sağladığını belirtti. AKTI Başkanı Ksenia Loizidu ise yapılan müdahalelerin bölgenin yangınlara karşı dayanıklılığını artırdığını ve yerel ihtiyaçlara yanıt verdiğini vurguladı.",
-    "Lofou Muhtarı Yannis Neofitu, tamamlanan projeden duydukları memnuniyeti dile getirerek AKTI ve Chevron Kıbrıs'a teşekkürlerini iletti. Neofitu, 'Gerçekten onlara teşekkür ediyoruz çünkü yol eskisinden daha iyi oldu. Planlı ve doğru bir çalışma yapıldı' ifadelerini kullandı."
-   ],
-   "n": [
-    "Bölgedeki ekoturizm faaliyetlerinin yangın sonrası yeniden canlandırılması.",
-    "Yangın önleme altyapısının (su sistemleri ve doğal bariyerler) güçlendirilmesi.",
-    "Yerel topluluk, özel sektör ve sivil toplum iş birliğiyle sürdürülebilir kalkınma örneği."
-   ],
-   "t": "2026-12-08T10:49:57.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/DOC.20261208.11322088.mainphoto-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-czu1zh"
-   ]
-  },
-  {
-   "id": "gn-17hzpah",
-   "kat": "Güney",
-   "b": "Yunanistan Dışişleri Bakanı Gerapetritis'ten elektrik bağlantısı açıklaması",
-   "s": "Yunanistan Dışişleri Bakanı Yorgos Gerapetritis, Yunanistan ile Güney Kıbrıs arasındaki elektrik bağlantısı için kablo döşeme çalışmalarının kısa süre içinde başlayacağını duyurdu.",
-   "p": [
-    "Yunanistan Dışişleri Bakanı Yorgos Gerapetritis, Yunanistan ile Güney Kıbrıs arasındaki elektrik bağlantısı projesine ilişkin önemli açıklamalarda bulundu. Gerapetritis, kablo döşeme çalışmalarının çok kısa bir süre içerisinde başlayacağını belirterek, araştırmaların \"normal ve kesintisiz\" bir şekilde devam ettiğini ifade etti. Bakan, projenin Yunanistan'ın verdiği izinler ve Yunanistan tarafından yayınlanan NAVTEX ile ilerlediğini vurguladı.",
-    "Atina'da düzenlenen \"Avrupa Tehlikede mi?\" başlıklı konferansta konuşan Gerapetritis, çalışmaların hem Yunanistan hem de Güney Kıbrıs'ın kıta sahanlığını kapsadığını belirtti. Projenin tamamlanmasıyla Güney Kıbrıs'ın enerji izolasyonunun sona ereceğini kaydeden Bakan, projenin teknik ve ekonomik sürdürülebilirliğiyle ilgili sorunların yeni çalışmalar ve Fransız sermayeli şirketlerin projeye dahil olmasıyla çözüldüğünü aktardı. Gerapetritis, yaşanan gecikmenin aslında projenin güçlenmesine katkı sağladığını savundu.",
-    "Mısır ile yürütülen enerji iş birliğine de değinen Gerapetritis, önümüzdeki aylarda Mısır ile Münhasır Ekonomik Bölge (MEB) sınırlandırmasının hem doğu hem de batı yönünde genişletilmesi için teknik görüşmelere başlanacağını duyurdu. Yunanistan ile Mısır arasındaki elektrik bağlantısının yeşil enerji akışına imkan tanıyacağını belirten Bakan, \"Dikey Koridor\"un Yunanistan'ın jeopolitik rolünü güçlendirdiğini ve enerji kaynaklarının çeşitlendirilmesine katkı sağladığını ifade etti. Kahire ile üst düzey temasların neredeyse günlük olarak sürdüğünü ekledi.",
-    "Yunanistan'ın karasularını genişletme konusundaki tutumunu da yineleyen Gerapetritis, bu adımın Yunan devletinin seçeceği zaman ve yöntemle gerçekleşeceğini belirtti. Uluslararası Deniz Hukuku uyarınca 12 deniz miline kadar genişletme hakkına sahip olduklarını hatırlatan Bakan, İyon Denizi'nde bu uygulamanın yapıldığını anımsattı. Türkiye'nin deniz yetki alanlarına ilişkin hazırladığı yasa tasarısı hakkında ise içeriğin henüz bilinmediğini, ancak Atina'nın gelişmeleri yakından takip ederek müttefiklerini bilgilendirdiğini söyledi.",
-    "2024 yılında Kasos adası civarında yaşanan gerilime ilişkin soruları yanıtlayan Gerapetritis, o dönemdeki araştırmaların ilgili şirketlerin beyan ettiği gibi planlandığı şekilde tamamlandığını savundu. Yunan hükümetinin uluslararası hukuk temelinde ulusal haklarını savunma görevi olduğunu belirten Bakan, Türkiye'nin olası hamlelerine karşı ise \"zamanı geldiğinde ve içeriği öğrendiğimizde uygun yanıtları vereceğiz\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın enerji izolasyonunu bitirmesi beklenen projenin takvimi netleşiyor.",
-    "Yunanistan ve Mısır arasındaki MEB sınırlandırma görüşmeleri Doğu Akdeniz'deki dengeleri etkileyebilir.",
-    "Yunanistan'ın karasularını genişletme hakkı ve Türkiye ile olan deniz yetki alanı tartışmaları bölgedeki diplomatik gerilimin ana başlıklarını oluşturuyor."
-   ],
-   "t": "2026-12-08T10:45:32.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/05/Giorgos-Gerapetritis-2.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-17hzpah"
    ]
   }
  ]
