@@ -1,7 +1,62 @@
 {
- "guncel": "2026-12-09T12:09:25.869Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-09T12:29:44.728Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1u89ov1",
+   "kat": "Güney",
+   "b": "Κyriakos Tafounas'tan 2029 Uyarısı: 750 Megavatlık Kayıp Yaşanacak",
+   "s": "EPOPAI Başkanı Kyriakos Tafounas, 2029 yılında çevre kirliliği nedeniyle devreden çıkarılacak 9 santral ünitesi yüzünden Güney Kıbrıs'ın yaklaşık 750 megavat kaybedeceğini belirterek, elektrik arzında çok daha kötü koşulların yaşanabileceği konusunda uyardı.",
+   "p": [
+    "EPOPAI Başkanı Kyriakos Tafounas, 2029 yılında yaklaşık 750 megavatlık üretim kapasitesinin kaybolmasının olumsuz etkileri konusunda uyarıda bulunarak, Güney Kıbrıs'ta elektrik arzı güvenliğinin sağlanması ve çok daha ciddi elektrik kesintisi sorunlarının önlenmesi için derhal kararlar alınması gerektiğini vurguladı.",
+    "Radyo programında değerlendirmelerde bulunan Tafounas, 2029 yılının, Avrupa Komisyonu tarafından Dekelya elektrik üretim istasyonundaki altı üretim ünitesinin kirlilik nedeniyle kapatılması yönünde belirlenen son süre sınırı olduğunu açıkladı. Belirtilen bu durumun, Vasiliko'daki 1, 2 ve 3 numaralı üniteler için de geçerli olduğunu ifade etti.",
+    "Tafounas'a göre, söz konusu ünitelerin toplam gücü yaklaşık 750 megavatı bulurken, yedekler dahil mevcut kurulu güç ise yaklaşık 1.400 megavat seviyesinde bulunmaktadır. \"Eğer bugün yedekler ve tüm makineler hesaba katıldığında 1.400 megavat kurulu gücümüz varsa ve bazı arızalar nedeniyle 1.100 megavat kullanılabilir durumdaysa, 2029'da eksi 750 megavatımız olacağını hayal edin. Biz nasıl koşullar yaşayacağız?\" şeklinde konuştu.",
+    "Üretim ünitelerindeki arızalara ve elektrik kesintilerine değinen Tafounas, arızaların makinelerin çalışması sırasında normal bir olgu olduğunu ve asıl sorunun elektrik üretimindeki yetersizlik olduğunu kaydetti. Açıklamasında, yeterliliğin, en büyük üretim ünitesi arıza nedeniyle devre dışı kalsa bile, en yüksek talebi karşılamak için her an kullanılabilir makinelerin ve yakıtın bulunması anlamına geldiğini belirtti.",
+    "Bağımsız kurumları, Enerji Bakanlığını ve devleti, bugünkü durumun yönetiminin ötesinde, 2029'da ortaya çıkması beklenen sorunların çözümüne odaklanmaya çağırdı. EPOPAI Başkanı, elektrik piyasasının işleyişi kapsamında enerji sektöründeki yetkilerin farklı bağımsız kurumlar arasında parça parça dağıtıldığını dile getirdi.",
+    "Kıbrıs Enerji Düzenleme Kurumuna (RAEK) karşı oldukça eleştirel bir tutum sergileyen Tafounas, kurumun hem arz güvenliğinin sağlanması hem de piyasanın tüketicilerin yararına çalışması hususundaki sorumluluklarını yerine getirmediğini savundu. \"RAEK, arzın ve tüketicinin yararına bir piyasanın işleyişinin sorumluluğunu taşımaktadır. Her iki hususta da tamamen başarısız olmuştur\" ifadelerini kullandı.",
+    "Aynı zamanda devletin elektrik piyasasına geçiş planlamalarının, bu alandaki esas uzman kurum olan Kıbrıs Elektrik İdaresini (AİK) dışarıda bıraktığını öne sürdü. AİK'in yenilenebilir enerji kaynaklarından dışlanmasına özel bir vurgu yaparak, bu kaynakların tüketiciler için toplam elektrik maliyetini düşürmenin yegane yolu olduğunu savundu.",
+    "Tafounas, atanmış ve seçilmiş yetkililerin sorumluluklarının soruşturulması gerektiğini de gündeme getirerek, kararlarının kamu yararına hizmet edip etmediğinin tespit edilmesini istedi. Vasiliko davasına atfta bulunarak, ne yazık ki araştırmaların ancak konular Avrupa Başsavcılığına intikal ettiğinde yapıldığına dikkat çekti.",
+    "Çalışanların, Dekelya'nın korunması gerekliliğini ortaya koymak ve Güney Kıbrıs'ın bugün karşı karşıya olduğu arz sorunları konusunda uyarıda bulunmak amacıyla halihazırda 2022 yılında eylemler gerçekleştirdiğini hatırlattı. Çalışanların, enerji sektörünün izlediği rota konusunda farkındalık yaratmayı hedefleyen grev tedbirleri nedeniyle bu ay maaşlarında kesintiler yaşandığını ekledi.",
+    "Yetkili devlet kurumları ve özellikle Enerji Bakanlığı tarafından daha kötü durumların önlenmesi amacıyla bugün hangi adımların atıldığını sorgulayan Tafounas, düşük sıcaklıkların olduğu günlerin geçmesinin ve arızaların giderilmesinin ardından sistemin marjinal bir yeterlilik koşuluna geri döneceğini öngördü. \"Makineleri onarabileceğiz ve yeniden sınırda olacağız ve en kötü durum gelene kadar her şey unutulup gidecek\" diyerek sözlerini tamamladı."
+   ],
+   "n": [
+    "2029 yılında 9 santral ünitesinin kapanmasıyla yaşanacak 750 megavatlık büyük kapasite kaybının elektrik kesintilerini artıracak olması.",
+    "Enerji sektöründeki yetersizlikler ve RAEK'in politikaları nedeniyle elektrik maliyetlerinin ve arz güvenliği risklerinin tüketicileri doğrudan etkilemesi.",
+    "Devletin enerji planlamalarında ve yenilenebilir kaynaklarda Kıbrıs Elektrik İdaresi'nin (AİK) dışlanmasının yarattığı yapısal sorunlar."
+   ],
+   "t": "2026-12-09T12:08:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572673/refma_ilektrismos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1u89ov1"
+   ]
+  },
+  {
+   "id": "gn-g8oedj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 41,75 Kilogram Uyuşturucu Ele Geçirildi: 6 Gözaltı",
+   "s": "Güney Kıbrıs'ta yürütülen uyuşturucu ithalatı ve kaçakçılığı soruşturması kapsamında düzenlenen operasyonlarda toplam 41,75 kilogram afyon türevi uyuşturucu madde ele geçirilirken, 6 kişi gözaltına alındı.",
+   "p": [
+    "Güney Kıbrıs polisi Çarşamba günü yaptığı açıklamada, uyuşturucu maddelerin ithalatı ve ticaretiyle ilgili yürütülen bir soruşturma çerçevesinde dört ayrı olayda toplam 41,75 kilogram afyon türevi uyuşturucu madde ele geçirildiğini bildirdi. Bu operasyonlar sonucunda yaşları 19 ile 31 arasında değişen toplam altı kişi yakalanarak gözaltına alındı.",
+    "Organize Suçlarla Mücadele Müdürlüğü (Daoe-Ykan) tarafından yürütülen soruşturmanın 3 Aralık tarihinde başladığı belirtildi. Operasyonun başlangıç noktası, Larnaka Havalimanı'nda içinde 17,3 kilogram şüpheli uyuşturucu madde bulunan üç adet posta paketinin tespit edilmesi oldu.",
+    "Gümrük dairesi ile koordineli bir şekilde çalışan polis ekipleri, söz konusu paketlerle bağlantılı olan şüphelilerin kimliklerini belirledi. Bu çalışmalar neticesinde 19, 23 ve 25 yaşlarındaki üç şüpheli yakalanarak gözaltına alındı.",
+    "Soruşturmanın devamında 4 Aralık tarihinde gerçekleştirilen takip operasyonlarında yeni bulgulara ulaşıldı. Bu kapsamda, içinde 24,45 kilogram uyuşturucu madde bulunan beş adet posta paketi daha ele geçirildi.",
+    "İkinci aşamadaki bu tespitlerin ardından soruşturmayı derinleştiren ekipler, üç şüpheliyi daha yakaladı. Gözaltına alınan bu kişilerin yaşlarının 20, 27 ve 31 olduğu açıklandı.",
+    "Polis tarafından yapılan detaylı incelemeler sonucunda, ele geçirilen paketlerin içeriğinin afyon türevi uyuşturucu maddeler sınıfına giren kurutulmuş haşhaş sapları olduğu kesinleşti.",
+    "Güney Kıbrıs genelinde koordineli operasyonlar şeklinde yürütülen soruşturma süreci devam ediyor. Yetkililer, uyuşturucu madde ithalatını engellemek ve diğer şüphelileri belirlemek için çalışmalarını sürdürüyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki uyuşturucu kaçakçılığına karşı yürütülen mücadelenin boyutlarını göstermesi.",
+    "Havalimanı ve posta yoluyla yapılan uyuşturucu sevkiyatlarının tespit edilmesi.",
+    "Genç yaş grubundaki kişilerin uyuşturucu ticaretine karıştığının ortaya çıkması."
+   ],
+   "t": "2026-12-09T12:07:26.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2021/08/handcuffs-6.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-g8oedj"
+   ]
+  },
   {
    "id": "gn-1r1j9np",
    "kat": "Güney",
@@ -241,6 +296,32 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-hbtw2i"
+   ]
+  },
+  {
+   "id": "gn-hip51j",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs İtfaiye Teşkilatı'ndan Elektrik Kesintileri İçin Önemli Uyarılar",
+   "s": "Güney Kıbrıs İtfaiye Teşkilatı, elektrik kesintileri sırasında asansör kullanımından kaçınılması ve yangın riskine karşı elektrikli cihazların kapatılması konusunda vatandaşları uyardı.",
+   "p": [
+    "İtfaiye Teşkilatı, elektrik kesintilerinin yaşanabileceği saatlerde vatandaşların asansör kullanmamalarını tavsiye etti. Ayrıca kesintiler sırasında elektrikli cihazların kapatılması ve trafik ışıklarının çalışmadığı yollarda ekstra dikkatli olunması gerektiği vurgulandı.",
+    "İtfaiye Teşkilatı adına konuşan Koulla Mesaritou, elektrik kesintisi yaşanacağı bilinen saatlerde, sorun giderilene kadar asansörlerin kullanılmaması gerektiğini belirtti. Mesaritou, asansörlerde mahsur kalma riskinin yanı sıra elektrikli cihazların kullanımına da dikkat çekilmesi gerektiğini ifade etti.",
+    "Televizyon ve klima gibi birçok cihazın elektrik kesildiğinde açık veya bekleme modunda kaldığını açıklayan Mesaritou, bu cihazların mümkünse kapatılmasını önerdi. Geçmişte elektriğin geri gelmesi sırasında yangın vakalarının kaydedildiğini belirten Mesaritou, \"Böyle bir durum yaşandığında, elektrik geri geldiğinde yangın çıkma riskini önlemek için elektrikli cihazlarımızı kapatmamız iyi olur\" şeklinde konuştu.",
+    "Sürücülerin, elektrik kesintileri nedeniyle devre dışı kalabilecek trafik ışıklarının bulunduğu noktalarda çok dikkatli olmaları istendi. Trafik kazalarını önlemek amacıyla sabırlı ve sakin olunması, ani hareketlerden kaçınılması tavsiye edildi.",
+    "Dün gerçekleşen planlı elektrik kesintileriyle ilgili olarak İtfaiye Teşkilatı'na asansörde mahsur kalma nedeniyle toplam 38 çağrı geldiği açıklandı. Bu vakaların 21'i Lefkoşa'nın güneyinde yaşanırken, geri kalan çağrılar Limasol, Larnaka ve Baf bölgelerinden kaydedildi.",
+    "Mesaritou, bazı asansörlerin elektrik geldiğinde otomatik olarak çalışıp ilgili kata ulaştığını ancak eski tip asansörlerde veya uzun süreli kesintilerde mahsur kalma riskinin sürdüğünü belirtti. Mevzuat gereği normal asansör kurtarma işlemlerinin kurulum ve bakım şirketlerinin sorumluluğunda olduğunu hatırlattı.",
+    "Ancak planlı kesintiler gibi toplu ve çok sayıda çağrının geldiği acil durumlarda İtfaiye Teşkilatı'nın destek vermeye devam edeceğini belirten Mesaritou, \"Vatandaşın güvenliği için buradayız. Kanun uygulandığında herhangi bir vatandaşımızın yardımsız kalacağı veya tehlikeye gireceği anlamına gelmez\" ifadelerini kullandı."
+   ],
+   "n": [
+    "Elektrik kesintileri sırasında asansörde mahsur kalma ve yangın risklerine karşı alınması gereken önlemler hatırlatıldı.",
+    "Trafik ışıklarının çalışmadığı bölgelerde kaza riskinin artması nedeniyle sürücüler uyarıldı.",
+    "Acil durumlarda itfaiyenin müdahale kapasitesi ve sorumluluk alanları hakkında bilgi verildi."
+   ],
+   "t": "2026-12-09T11:34:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572658/anelkysthras.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-hip51j"
    ]
   },
   {
@@ -5282,84 +5363,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-n9jzmp"
-   ]
-  },
-  {
-   "id": "gh-1b86lru",
-   "kat": "Kıbrıs",
-   "b": "Karpaz ve Erenköy-Karpaz Belediyesi'nde Seçim Sonrası Siyasi Durum",
-   "s": "Ada genelinde hissedilen değişim rüzgârının İskele ve Orta Karpaz'da karşılık bulmasına rağmen, 14 köyü kapsayan Erenköy-Karpaz Belediyesi'nde aynı sonucun yaşanmaması dikkat çekti.",
-   "p": [
-    "Ada genelinde aylardır süregelen bir değişim rüzgârı etkisini gösteriyor. Siyasetteki gelişmeler, hükümetin icraatları ve toplumda biriken beklentiler ile rahatsızlıklar bu durumun temel nedenleri arasında yer alıyor. Özellikle iktidar partisinin son dönemdeki faaliyetleri ve eksiklikleri, seçmenlerin değerlendirmelerini doğrudan etkileyen unsurlar oldu.",
-    "Bu değişim havası İskele ve Karpaz bölgesinde de hissedilirken, İskele merkezinde ve Orta Karpaz’da somut sonuçlar alındı. Ancak 14 köyü kapsayan Erenköy-Karpaz Belediyesi'nde benzer bir tablo ortaya çıkmadı. Ada genelindeki değişim dalgasının bu belediyede neden karşılık bulmadığı önemli bir soru olarak öne çıkıyor.",
-    "Değişim yönündeki hareketlilik ve ivme, Erenköy-Karpaz'da sandığa somut bir sonuç olarak yansımadı. Bunun nedenleri arasında yıllar içinde oluşmuş kalıplaşmış siyasi yapı ve uzun süre iktidar dışında kalmanın getirdiği imkân ve destek eksikliği bulunuyor. Yerel siyasetin dengeleri, bu durumun yarattığı dezavantajları beraberinde getirdi.",
-    "Ülke genelindeki siyasi gelişmelerin Karpaz'da aynı ölçüde karşılık bulmaması, merkez gündemi ile kırsal gündemin farklılığından kaynaklanıyor. Kırsalda yaşayan insanların önceliği büyük siyasi tartışmalardan ziyade yol, su, sağlık, ulaşım, geçim, iş imkânı ve belediye hizmetleri gibi somut meselelerdir. Ayrıca seçmenle kurulan bireysel ilişkiler ve temsil gücü belirleyici rol oynuyor.",
-    "Karpaz'da seçmen davranışını belirleyen temel unsurlar; yıllar içinde gelişen ilişkiler, bireysel temaslar ve hizmet anlayışıdır. Bölgede söylenenlerden ziyade yapılanların daha fazla karşılık bulduğu ve verilen sözlerin tutulmasının kritik olduğu görülüyor. Seçim döneminde ortaya çıkmak ile seçim sonrasında da vatandaşın yanında olmak arasında ciddi bir fark bulunuyor.",
-    "Mevcut siyasi yapının ve dengelerin doğru okunması, iktidarın getirdiği imkânların nasıl kullanılacağı konusunda belirleyici olacak. Yeni bir güven ortamı oluşturmak ve farklı bir yönetim anlayışını hayata geçirmek için köyler arasında ayrım yapmadan hizmet götürülmesi gerekiyor. Kaynakların adil kullanımı, sorunların yerinde tespiti ve verilen sözlerin takibi bu sürecin temelini oluşturmalı.",
-    "Saha analizi, birebir temas, güçlü temsiliyet ve liyakat, dönemin en önemli başlıkları olarak öne çıkıyor. Bugün atılacak adımlar ve kurulacak ilişkiler, gelecek dönemin siyasi tablosunu şekillendirecek. Amaç, 14 köyün geleceğini belirlemek ve değişimi yalnızca sandıkla sınırlı tutmayıp yönetim anlayışına, hizmete ve temsiliyete yansıtmak olarak belirlendi."
-   ],
-   "n": [
-    "Kırsal bölgelerdeki seçmen davranışlarının merkez siyasetten farklı dinamiklere sahip olduğunun ortaya çıkması.",
-    "Yerel yönetimlerde hizmetin adil dağılımı ve birebir temasın siyasi başarıdaki kritik rolü.",
-    "Erenköy-Karpaz bölgesindeki 14 köyün gelecekteki yönetim anlayışının ve hizmet kalitesinin belirlenecek olması."
-   ],
-   "t": "2026-12-08T13:14:34.000Z",
-   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/ozgur_gazete_kibris_firat_borak_karpaz.jpg",
-   "gk": "Fotoğraf: Özgür Gazete",
-   "u": [
-    "1b86lru"
-   ]
-  },
-  {
-   "id": "gh-2t7j12",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıslı Türkler Sandıkta Sola Yöneldi: CTP Seçimlerin Birincisi Oldu",
-   "s": "Kıbrıs'ın kuzeyinde gerçekleşen seçimlerde CTP birinci parti olurken, seçmenlerin kamu yönetimindeki sorunlar ve ekonomik kriz nedeniyle sola yöneldiği görülüyor.",
-   "p": [
-    "Kıbrıslı Türk seçmenler, geçtiğimiz yıl Tufan Erhürman'ı yüzde 62'yi aşan bir oy oranıyla Cumhurbaşkanlığına taşıdıktan sonra 6 Aralık'ta sosyal demokrat Cumhuriyetçi Türk Partisi'ni (CTP) birinci parti yaptı. Mevcut sonuçlar, CTP ile solda siyaset yapan Toplumcu Demokrasi Partisi'nin (TDP) kurabileceği bir koalisyon ihtimalini ön plana çıkarıyor.",
-    "Son beş yıllık üç partili sağ koalisyon döneminde kamu yönetimindeki nitelik kaybı, sahte diploma soruşturmaları ve liyakatsiz istihdamlar tartışmaların odağındaydı. Yolsuzluk iddiaları, kamu kaynaklarının kullanımı, partizanlık ve kamusal hizmetlerdeki gerileme ile derinleşen ekonomik sorunlar gündelik hayatın bir parçası haline geldi.",
-    "Basın ve ifade özgürlüğüne yönelik yasal düzenlemeler ile gazetecilerin çalışma alanlarının daralması siyasi hafızaya kaydedildi. Türk lirası kullanımı, ithalata dayalı yapı ve uluslararası tanınmamışlık ekonomik kırılganlığı artırırken; alkollü mama skandalı nedeniyle bir bebeğin ölümü ve FiloJet faciası seçmenin kararında etkili oldu.",
-    "Kıbrıslı Türklerin siyasi kültüründe sendikal mücadele, örgütlü toplum, barış hareketleri ve eleştirel düşünce önemli bir yere sahip. Sol siyasetin bölgedeki tarihsel karşılığı bu birikimle bağlantılıyken, sola yönelimin Türkiye karşıtlığı olarak okunmaması gerektiği vurgulanıyor.",
-    "CTP Genel Başkanı Sıla Usar İncirli, Türkiye ile ilişkilerin kişiler üzerinden değil, kurumsal bir zeminde yürütülmesi gerektiğini belirtti. Ankara'dan gelen ilk açıklamalarda ise seçim sonuçları selamlanarak Kıbrıs Türk halkının iradesine vurgu yapıldı ve ilişkilerin geleceğine dair olumlu mesajlar verildi.",
-    "CTP birinci parti olsa da tek başına hükümet kuracak çoğunluğa ulaşamadı ve TDP'nin yeniden Meclis'te temsil edilmesi uzlaşmayı zorunlu kılıyor. Yeni dönemin gündeminde yolsuzluk iddiaları, mali enkazın kaldırılması, liyakat, basın özgürlüğü ve ekonomik politikaların hayata geçirilmesi gibi kritik sorular yer alıyor.",
-    "Seçmenlerin beklentileri ideolojik kimliklerin ötesinde, kamu yönetimine duyulan güvenin yeniden tesisi ve gündelik hayatın iyileştirilmesi üzerine yoğunlaşıyor. Sandıktaki tercih, halkın nasıl bir ülkede yaşamak ve nasıl yönetilmek istediğine dair net bir mesaj taşıyor."
-   ],
-   "n": [
-    "Kıbrıs'ın kuzeyinde bir yıl içinde hem Cumhurbaşkanlığı hem de Meclis düzeyinde gerçekleşen siyasi değişim, toplumun yönetim anlayışına bakışını yansıtıyor.",
-    "Seçmenlerin ekonomik kriz, liyakatsizlik ve kamu hizmetlerindeki aksaklıklar nedeniyle sağ koalisyondan sola yönelmesi dikkat çekiyor.",
-    "Türkiye ile ilişkilerin kişisel temellerden ziyade kurumsal bir zemine taşınması hedefi, önümüzdeki dönemin temel gündem maddesi olacak."
-   ],
-   "t": "2026-12-08T13:08:05.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2025/04/Nazar-Eriskin-kose-gorsel-2025-son.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "2t7j12"
-   ]
-  },
-  {
-   "id": "gh-c9t0vf",
-   "kat": "Kıbrıs",
-   "b": "YSK Başkanı Bertan Özerdağ seçim sürecine ilişkin değerlendirmelerde bulundu",
-   "s": "Yüksek Seçim Kurulu Başkanı Bertan Özerdağ, 6 Aralık'ta gerçekleştirilen erken genel ve yerel kuruluş organları seçimlerinin ardından sürecin detaylarını paylaştı.",
-   "p": [
-    "Yüksek Seçim Kurulu Başkanı Bertan Özerdağ, 6 Aralık tarihinde gerçekleştirilen Milletvekilliği Erken Genel Seçimi ile Yerel Kuruluş Organları Genel Seçimlerinin tamamlanmasının ardından açıklamalarda bulundu. Özerdağ, ülke tarihinde en yüksek seçmen katılımının yaşandığı ve ilk defa beraber yürütülen bu seçimlerin başarıyla sonuçlanmasından dolayı memnuniyet duyduklarını dile getirdi.",
-    "Seçimlerin katılım oranlarına değinen Özerdağ, 2009 yılından bu yana kaydedilen en yüksek katılım seviyesine ulaşıldığını belirtti. Kurul Başkanı, seçmenlerin sandıklara yoğun ilgi gösterdiğini vurguladı.",
-    "Geçersiz oylardaki düşüşe dikkat çeken Bertan Özerdağ, karma oyun kaldırılması ve seçmenlerin daha iyi bilgilendirilmesinin sonuçlara olumlu yansıdığını ifade etti. Bu düzenlemeler sayesinde geçersiz oy oranının yüzde 9,91 seviyesinden yüzde 5,45'e gerilediğini açıkladı.",
-    "Milletvekilliği seçimlerinin sonuçlarıyla ilgili olarak değerlendirmelerde bulunan Özerdağ, seçim sonucunu değiştirebilecek nitelikte herhangi bir itirazın bulunmadığını bildirdi. Sürecin sorunsuz bir şekilde ilerlediği kaydedildi.",
-    "İlçe seçim kurullarının yaptığı değerlendirmelerin tamamlanmasının ardından kesin sonuçların ilan edileceği belirtildi. Bu sonuçların bugün veya yarın Resmi Gazete'de yayımlanmasının öngörüldüğü aktarıldı.",
-    "Seçim takviminin devamına ilişkin bilgi veren Özerdağ, sonuçların Resmi Gazete'de yayımlanmasını takip eden 10'uncu günde Cumhuriyet Meclisi'nin toplanacağını söyledi. Meclis üyeleri bu toplantıda ant içerek resmi görevlerine başlayacaklar.",
-    "Milletvekillerinin görev başlangıcının ardından yeni hükümetin kurulması için gerekli olan yasal süreç işletilecek. Böylece seçim sonrası yönetim mekanizmasının oluşturulması aşamasına geçilecek."
-   ],
-   "n": [
-    "Ülke tarihinin en yüksek seçmen katılımının gerçekleşmesi ve seçimlerin ilk kez birlikte yapılması.",
-    "Geçersiz oy oranındaki belirgin düşüş ve seçim sonuçlarının kesinleşme takvimi.",
-    "Cumhuriyet Meclisi'nin toplanma tarihi ve yeni hükümetin kurulma süreci."
-   ],
-   "t": "2026-12-08T13:04:03.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796733040265-ZERDA-TAK-A-DE-ERLEND-RME-ERO-3-.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "c9t0vf"
    ]
   }
  ]
