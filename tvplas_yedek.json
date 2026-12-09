@@ -1,7 +1,134 @@
 {
- "guncel": "2026-12-09T14:18:44.126Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-09T14:51:18.439Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1l36rid",
+   "kat": "Güney",
+   "b": "Rum Yönetimi Polis Teşkilatında Yeniden Yapılanma Süreci Başlıyor",
+   "s": "Rum Adalet Bakanı Konstantinos Fyrtiris, polis teşkilatında çalışma saatlerinden terfilere kadar geniş kapsamlı bir yeniden yapılandırma planı açıkladı. Plan, personelin görev zorluğuna göre puanlanmasını ve erken emeklilik imkanlarını içeriyor.",
+   "p": [
+    "Rum Adalet Bakanı Konstantinos Fyrtiris, Rum Temsilciler Meclisi Hukuk Komitesi'ne polis teşkilatının işleyiş modelindeki revizyon planını sundu. Plan kapsamında personel dağılımı, çalışma saatleri, terfiler ve ödüllendirme sisteminde köklü değişiklikler yapılması hedefleniyor. Bakan Fyrtiris, polislerin görev yaptıkları birimin zorluk derecesine göre puanlanacağını, erken emeklilik ve yatay sigorta kapsamının genişletilmesi konusundaki olumlu yaklaşımını belirtti.",
+    "Bakan Fyrtiris, önerilen değişikliklerin öncelikle Larnaka Polis Müdürlüğü'nde pilot olarak uygulanacağını, burada tespit edilen eksikliklerin giderilmesinin ardından modelin tüm Güney Kıbrıs'a yayılacağını ifade etti. Zor şartlarda çalışan ve daha fazla risk alan polislerin emeğinin tanınması gerektiğini vurgulayan Bakan, \"Her bir hizmetin zorluk derecesine göre puanlama ile ilerlemek istiyorum\" dedi ve liyakat esaslı terfi düzenlemelerinin getirileceğini ekledi. Rum Polis Şefi Themistos Arnaoutis ise \"Polis 2030\" modernizasyon programı çerçevesinde teşkilat üyelerinden 200'den fazla öneri geldiğini ve bunların çoğunun insan kaynakları yönetimiyle ilgili olduğunu açıkladı.",
+    "Erken emeklilik konusundaki görüşlerini paylaşan Bakan Fyrtiris, uygulama yönteminin belirlenmesi ve gerekli yasal düzenlemelerin yapılması gerektiğini belirtti. Bakan, \"60 yaşındaki bir polisin genç bir suçluyu kovalaması mümkün değildir. Biyolojik olarak buna yanıt veremez\" şeklinde konuştu. Sigorta konusunda ise sigorta şirketleriyle temas kurulduğunu belirten Fyrtiris, alternatif olarak Ulusal Muhafızlar'ın belirli personel kategorilerine uygulanan sigorta modelinin uyarlanabileceğini söyledi.",
+    "Toplantı sonrası açıklamalarda bulunan Nikos Loizidis, polis teşkilatının \"yaşlandığını\" belirterek yaşça yenilenme ihtiyacına dikkat çekti. Uzun süreli vardiyaların, uyku bozukluklarının ve görev sırasındaki yaralanmaların etkilerine değinen Loizidis, meclisteki bazı kıyaslamalardan rahatsız olduğunu ifade etti. Loizidis, \"Meclis'e gelip bahçıvanlarla güvenlik güçlerini kıyaslamak utanç vericidir\" dedi.",
+    "Çalışma saatleri ve günlük ücretler konusu hala tartışılmaya devam ederken, Isotita sendikasının Polis Teşkilatı Şubesi Başkanı Nikos Loizidis, 1 Ocak 2027'den önce bir çözüme ulaşılması çağrısında bulundu. Halihazırda 1.300 polisin etkilendiği değişikliklerin 2.000'den fazla üyeye daha yayılmasından endişe eden Loizidis, polis teşkilatının kendi çalışmasına dayanarak çalışma saatlerinin azaltılması için 364 yeni üyeye ihtiyaç olduğunu belirtti. Loizidis, mevcut verilerle 1 Ocak sonrası sürecin olumsuz sonuçlar doğuracağı uyarısında bulunarak Adalet Bakanlığı, Polis Genel Müdürlüğü ve sendikalar arasında belirli takvimleri olan üçlü görüşmeler yapılmasını istedi.",
+    "Avrupa Polis Federasyonu'nun (EuroCOP), Güney Kıbrıs polisinin mevcut koşullarda Schengen Bölgesi gereksinimlerini karşılayıp karşılayamayacağı konusunda sorular sorduğunu belirten Loizidis, bu soruların henüz yanıtlanmadığını ekledi. Bakan Fyrtiris ise haftalık 37,5 saatlik çalışma süresine ve fazla mesailer için ayrılan yıllık 15 milyon avroluk üst sınıra işaret ederek, personelin her bölgenin ihtiyacına ve risk durumuna göre daha rasyonel dağıtılması gerektiğini vurguladı. Bakan, ek ödenek ve personel gereksinimi nedeniyle ideal çözüme ulaşmanın zor olduğunu kabul etti.",
+    "Rum Polis Şefi Themistos Arnaoutis, Ocak başında yaklaşık 175 yeni personelin işe alınacağını ve teşkilat gücünün yaklaşık yarısının 2017 sonrası işe girenlerden oluştuğunu açıkladı. Ekim ayında 4.000'den fazla polisin katıldığı 16 modernizasyon sunumu yapıldığını belirten Arnaoutis, yapay zekanın kullanımı ve ilk aşaması Nisan 2027'de tamamlanacak olan tek bir ada genel koordinasyon merkezinin kurulmasının planlandığını söyledi. Öte yandan Kıbrıs Polis Birliği sözcüsü, aşırı yorgunluğun kamu güvenliğini tehlikeye attığını belirterek, \"Aşırı yorgunluk ciddi bir olaya yol açarsa sorumluluğu kim üstlenecek?\" sorusunu sordu ve devletin trajik bir olay yaşanmadan önlem almasını talep etti."
+   ],
+   "n": [
+    "Güney Kıbrıs polis teşkilatındaki personel tükenmişliği ve çalışma saatleri krizinin kamu güvenliğini tehdit etme riski.",
+    "Polislerin çalışma koşullarının iyileştirilmesi için planlanan liyakat ve görev zorluğuna dayalı yeni ödüllendirme sisteminin detayları.",
+    "Güney Kıbrıs polisinin Schengen Bölgesi standartlarına uyum sağlama konusundaki uluslararası endişeler."
+   ],
+   "t": "2026-12-09T14:26:12.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/02/fytiris-dikaiosinis-2-1068x657-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1l36rid"
+   ]
+  },
+  {
+   "id": "gn-1o5km00",
+   "kat": "Güney",
+   "b": "Limasol ve Baf'ta Lisanssız Çalışan Altı Özel Okul Tespit Edildi",
+   "s": "Rum Temsilciler Meclisi Eğitim Komitesi, Limasol ve Baf şehirlerinde altı özel okulun lisanssız olarak faaliyet gösterdiğini belirledi.",
+   "p": [
+    "Rum Temsilciler Meclisi Eğitim Komitesi'nde çarşamba günü yapılan görüşmelerde, Limasol ve Baf'ta altı özel okulun lisanssız çalıştığı ortaya çıktı. Komite Başkanı ve Diko milletvekili Hrisantos Savvides, eğitim bakanlığının bu durumu kabul ettiğini ancak mevcut yasadaki eksikliklerin bakanlığın etkili önlem almasını engellediğini belirtti.",
+    "Söz konusu okulların hem ilkokul hem de ortaokul düzeyinde eğitim verdiğini ve çoğunun İngilizce eğitim benimsediğini ifade eden Savvides, bakanlığın daha fazla detay paylaşmadığını aktardı. Savvides, bu okullarda eğitim gören öğrencilerin, okul ayrılış belgesine ihtiyaç duymadan uluslararası geçerliliği olan sınavlar ve yeterliliklerle üniversitelere girebildiklerini açıkladı.",
+    "Eğitim bakanlığının bu tür durumlarla mücadele edebilmesi için yasaların değiştirilmesi gerektiğini vurgulayan Savvides, okulların isimleri ve öğrenci sayıları hakkında bilgi verilmediğini söyledi. Bakanlıktan verileri talep ettiklerini belirten Savvides, \"2 bin, 1 bin 500 veya 2 bin 500 öğrenci olabilir, veriler elimizde olmadığı için bilmiyorum\" şeklinde konuştu.",
+    "Lisanssız okullar tarafından verilen belgelerin tanınıp tanınmadığı konusundaki soruları yanıtlayan Savvides, eğitim bakanlığına kayıtlı olmayan okulların nasıl belge düzenleyebildiğini sorguladı. Güney Kıbrıs'taki ortaöğretim öğrencilerinin yaklaşık yüzde 23'ünün özel okullara gittiğini belirten Savvides, \"Yıl be yıl bu okulları seçenlerin oranı artıyor. Neredeyse her dört öğrenciden biri özel eğitimi tercih ediyor\" dedi.",
+    "Disy milletvekili Prodromos Alambritis, denetimlerin nasıl yapıldığını belirlemek amacıyla konunun komiteye taşındığını ifade etti. Lisanslı özel okulların sıkı standartlara uyup denetlendiği bir ortamda, bazı eğitim kurumlarının tamamen lisanssız çalışmasının kabul edilemez olduğunu söyleyen Alambritis, \"Önceliğimiz çocukların güvenliğidir\" dedi.",
+    "Komite; okul binalarının uygunluğu, yangın güvenlik belgeleri, gerekli onaylar ve yetkili makamlar arasındaki iş birliği hakkında detaylı yanıtlar talep etti. Akel milletvekili Hristos Hristofides ise bulguları şok edici ve hayal kırıklığı yaratıcı olarak nitelendirerek, lisanssız faaliyetlerin güvenlik ve zorunlu eğitim yasalarına uyum konusunda ciddi sorular doğurduğunu belirtti.",
+    "Hristofides ayrıca, resmi olarak okul sayılmayan kurumlarda öğrencilerin nasıl bir eğitim aldığını ve bunun etkilerini sorguladı. Komiteye sunulan bilgilerde ayrıca özel eğitimde özellikle matematik, İngilizce, ilkokul ve okul öncesi eğitim alanlarında öğretmen eksikliği yaşandığı bildirildi. Savvides, talep olmasına rağmen öğretmen bulunamadığını ve bu durumun bazı branşlarda iyi istihdam fırsatları olduğunu gösterdiğini ekledi. Savvides, öğretmen eksikliği nedeniyle sınıflara 30, 35 hatta 40 öğrencinin konulmak zorunda kalınabileceğinin şaka yollu söylendiğini ancak bunun korkutucu olduğunu ifade etti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta eğitim standartlarının ve çocuk güvenliğinin denetim eksikliği nedeniyle risk altında olması.",
+    "Lisanssız okulların uluslararası sınavlar aracılığıyla üniversiteye geçiş imkanı sunarak denetim mekanizmalarını aşması.",
+    "Özel eğitim sektöründe ciddi öğretmen açığı yaşanması ve sınıf mevcutlarının aşırı artma riski."
+   ],
+   "t": "2026-12-09T14:21:32.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/02/children-4526384_1280.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1o5km00"
+   ]
+  },
+  {
+   "id": "gn-1pouq7i",
+   "kat": "Güney",
+   "b": "Altın pasaport davasında elektronik delillerin geçerliliği incelenecek",
+   "s": "Lefkoşa Ceza Mahkemesi, eski Rum Ulaştırma Bakanı Marios Hristodulidis'in de yargılandığı altın pasaport davasında, elektronik delillerin dava konusuyla ilgisinin öncelikle belirlenmesine hükmetti.",
+   "p": [
+    "Lefkoşa Ceza Mahkemesi, eski Rum Ulaştırma Bakanı Marios Hristodulidis'in de sanıkları arasında yer aldığı altın pasaport davasında önemli bir ara karara imza attı. Mahkeme, dosyaya giren elektronik delillerin yasallığının incelenmesinden önce, bu delillerin dava konusu suçlamalarla olan ilgisinin kanıtlanması gerektiğine karar verdi.",
+    "Mahkeme, bu aşamanın ardından söz konusu delillerin hukuka uygun yollarla elde edilip edilmediğinin belirlenmesi için ayrı bir duruşma yapılıp yapılmayacağına karar verecek. Savunma tarafının itirazlarını değerlendiren mahkeme heyeti, savcılıktan '231 numaralı delil' olarak tanımlanan harici sabit diski mahkemeye sunmasını istedi. Taraflar, bu diskte yer alan verilerin dava ile ilgisi konusunda görüşlerini sunmaya davet edildi.",
+    "Savunma avukatı Elias Stefanu, sürecin işleyişi sırasında anayasal hakların ve mesleki gizlilik ilkelerinin nasıl korunacağını hazırlamak için mahkemeden süre talep etti. Avukat Stefanu, delillerin alaka düzeyinin tespiti aşamasında uygun güvencelerin nasıl sağlanacağına dair önerilerini sunmak üzere zaman istedi.",
+    "Savcılık temsilcisi Haris Karaolidu, savunma tarafının bu talebine onay verdi. Mahkeme heyeti talebi kabul ederek bir sonraki duruşmanın 15 Aralık Salı günü saat 09.30'da yapılmasına karar verdi.",
+    "Dava, Güney Kıbrıs'ın yatırım programı kapsamında yabancı yatırımcıların vatandaşlık başvurularının onaylanması sürecindeki usulsüzlükleri konu alıyor. Toplamda sekiz kişi ve iki şirket olmak üzere on sanık, yolsuzluk, rüşvet, nüfuz ticareti, dolandırıcılık amaçlı komplo, KDV ile ilgili vergi suçları ve kara para aklama gibi ciddi suçlamalarla karşı karşıya bulunuyor.",
+    "Sanıklar arasında eski bakan Marios Hristodulidis'in yanı sıra babası Andreas Hristodulidis, Demetris Hristodulidis, Yorgos Hristodulidis, Eleni Simillidi, Jing Wang, Josef Friedrich Santin ve Vasiliki Georgiou Santin yer alıyor. Ayrıca Andreas Hristodulidis & Co LLC ve Delsk (Kıbrıs) Business Services Ltd adlı iki şirket de sanık listesinde bulunuyor. Tüm sanıklar, mahkeme tarafından suçlu bulunana kadar masumiyet karinesinden yararlanıyor.",
+    "Bu dava, altın pasaport programı ile ilgili açılan dört ayrı davadan biri olma özelliğini taşıyor. Söz konusu programla ilgili en dikkat çekici dava, eski Rum Meclis Başkanı Demetris Silluris ve eski AKEL milletvekili Hristakis Giovani'nin yargılandığı dava olmuş ve bu dava şubat ayında beraat kararlarıyla sonuçlanmıştı."
+   ],
+   "n": [
+    "Altın pasaport programındaki usulsüzlüklerin yargı sürecindeki delil toplama yöntemlerinin hukuki sınırlarını belirlemesi açısından önem taşıyor.",
+    "Eski bir bakanın da dahil olduğu davanın seyri, Güney Kıbrıs'taki yolsuzlukla mücadele süreçlerinin geleceği hakkında ipuçları veriyor."
+   ],
+   "t": "2026-12-09T14:15:20.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/03/nicosia_courts02.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1pouq7i"
+   ]
+  },
+  {
+   "id": "gn-1m9jtyh",
+   "kat": "Güney",
+   "b": "Rum Hukuk Servisi, Vasilikos Davasında Rena Papaeti'yi Savundu",
+   "s": "Rum Hukuk Servisi, Vasilikos doğal gaz terminali projesiyle ilgili olarak Savcı Rena Papaeti'ye yönelik eleştirilerin haksız ve dayanaksız olduğunu açıkladı.",
+   "p": [
+    "Rum Hukuk Servisi, Vasilikos doğal gaz terminali projesi kapsamında görev yapan Savcı Rena Papaeti'ye verdiği desteği duyurdu. Servis, Papaeti'nin yürüttüğü çalışmalar nedeniyle haksız ve dayanaksız bir şekilde hedef alındığını belirtti.",
+    "Yayınlanan açıklamada, son günlerde Savcı Papaeti'nin görevlerini yerine getirirken ifade ettiği hukuki görüşler nedeniyle sürekli olarak hedef gösterildiği vurgulandı. Rum Hukuk Servisi, Papaeti'ye yöneltilen eleştirilerin gerçeklerle bağdaşmadığını ifade ederek bu durumdan duyduğu derin rahatsızlığı dile getirdi.",
+    "Savcı Papaeti'nin, dönemin Rum Başsavcısı adına hareket ettiği açıklandı. Ayrıca, Papaeti tarafından hazırlanan hukuki görüşün, projenin tamamlanması için herhangi bir ek ödeme yapılmasını onaylamadığı ve böyle bir onayı verme yetkisinin de bulunmadığı belirtildi.",
+    "Söz konusu dönemde Rum Hukuk Servisi'nin başında Kostas Kliridis'in bulunduğu hatırlatıldı. Papaeti'nin hazırladığı görüşün, yalnızca ilgili bakanlık tarafından iletilen belirli bir hukuki soruya yanıt vermek amacıyla hazırlandığı kaydedildi.",
+    "Bu hukuki sorunun, kamu ihalesi yoluyla imzalanmış olan mevcut bir sözleşmenin değiştirilme imkanına ilişkin olduğu detaylandırıldı. Savcı Papaeti'nin, yalnızca yürürlükteki hukuki çerçeve hakkında rehberlik sağlayarak tamamen resmi görevlerini yerine getirdiği altı çizildi.",
+    "Rum Hukuk Servisi, Savcı Papaeti'ye ilgili kararın alınmasında belirleyici bir rol yüklendiğini ifade etti. Servis, bu durumun hem gerçeklerin hem de hazırlanan hukuki görüşün çarpıtılması olduğunu savunarak açıklamasını tamamladı."
+   ],
+   "n": [
+    "Vasilikos doğal gaz terminali projesindeki hukuki süreçlerin ve sorumlulukların tartışılması.",
+    "Rum Yönetimi'nin üst düzey hukuk yetkilileri arasındaki görev dağılımı ve yetki sınırlarının netleştirilmesi.",
+    "Kamu ihaleleriyle yapılan sözleşmelerin değiştirilme süreçlerine dair hukuki tartışmalar."
+   ],
+   "t": "2026-12-09T14:14:10.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/rena-papaeti-vasiliko-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1m9jtyh"
+   ]
+  },
+  {
+   "id": "gn-11dwkw8",
+   "kat": "Güney",
+   "b": "Rum Hukuk Servisi'nden Savcı Rena Papaeti'ne Yönelik Hedef Göstermelere Tepki",
+   "s": "Rum Hukuk Servisi, Vasiliko terminali projesiyle ilgili olarak Savcı Rena Papaeti'nin hedef gösterilmesine sert tepki göstererek, söz konusu saldırıların haksız ve gerçek dışı olduğunu açıkladı.",
+   "p": [
+    "Rum Hukuk Servisi, Güney Kıbrıs'taki Vasiliko terminali projesi kapsamında Savcı Rena Papaeti'ye yönelik gerçekleştirilen hedef göstermelerden duyduğu derin rahatsızlığı dile getirdi. Kurum tarafından yapılan açıklamada, savcıya yönelik saldırıların haksız ve dayanaksız olduğu, ayrıca gerçeklerle örtüşmediği vurgulandı.",
+    "Açıklamada, Rena Papaeti'nin görevlerini yürütürken dönemin Rum Başsavcısı adına hareket ettiği belirtildi. Savcının, Vasiliko'daki projenin tamamlanması için herhangi bir ek ödeme yapılmasına onay vermediği ve böyle bir onay verme yetkisinin de bulunmadığı net bir şekilde ifade edildi.",
+    "Son günlerde Rena Papaeti'nin, söz konusu proje çerçevesinde yürüttüğü görevleri sırasında dile getirdiği hukuki görüşler nedeniyle sürekli olarak hedef alındığı gözlemleniyor. Hukuk Servisi, bu durumun kabul edilemez olduğunu ve gerçeklerin çarpıtıldığını savundu.",
+    "Gerçeklerin ortaya çıkarılması amacıyla yapılan açıklamada, Savcı Papaeti'nin yalnızca ilgili bakanlık tarafından iletilen belirli bir hukuki soruya yanıt verdiği belirtildi. Bu sorunun, kamu ihalesi yoluyla imzalanmış olan mevcut bir sözleşmenin değiştirilme imkanıyla ilgili olduğu aktarıldı.",
+    "Rena Papaeti'nin faaliyetlerinin tamamen mesleki görevleri kapsamında kaldığı ve sadece uygulanması gereken hukuki çerçeve hakkında rehberlik sağladığı kaydedildi. Savcının rolünün sadece hukuki görüş sunmakla sınırlı olduğu hatırlatıldı.",
+    "İlgili kararın alınmasında Savcı Papaeti'ye belirleyici bir rol atfedilmesinin, hem olayların akışının hem de Hukuk Servisi'nin sunduğu görüşün çarpıtılması olduğu ifade edildi. Kurum, bu tür iddiaların gerçeği yansıtmadığını yineledi."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki kritik bir altyapı projesi olan Vasiliko terminaliyle ilgili hukuki tartışmaların sürdüğünü gösteriyor.",
+    "Rum Yönetimi'nin hukuk mekanizması içindeki yetki dağılımı ve karar alma süreçlerindeki tartışmaları ortaya koyuyor.",
+    "Yüksek düzeydeki hukuk görevlilerinin idari süreçler nedeniyle hedef alınması ve kurumları tarafından savunulması dikkat çekiyor."
+   ],
+   "t": "2026-12-09T14:10:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572743/nomike_yperesia_1.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-11dwkw8"
+   ]
+  },
   {
    "id": "gn-1r5s063",
    "kat": "Güney",
@@ -5223,128 +5350,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1icn4bn"
-   ]
-  },
-  {
-   "id": "gh-1jux840",
-   "kat": "Kıbrıs",
-   "b": "İtfaiye Müdürlüğü'nden yangın ve felaketlere karşı kritik tedbir uyarıları",
-   "s": "Polis Genel Müdürlüğü İtfaiye Müdürlüğü, yangınların önlenmesi ve olası felaketlerin önüne geçilmesi için vatandaşlara yönelik kapsamlı bir uyarı listesi yayımladı.",
-   "p": [
-    "Polis Genel Müdürlüğü bünyesindeki İtfaiye Müdürlüğü, “Tedbir al, yangını ve felaketi önle. Yangını önlemek, yangını söndürmekten daha kolaydır.” ifadesini kullanarak önlemlerin kritik önemine dikkat çekti. Müdürlük, temizlik amacıyla dahi olsa ateş yakmanın yasak olduğunu hatırlattı. Duman veya ateş görenlerin 199 İtfaiye İhbar Hattı, 177 Orman Yangını İhbar Hattı ya da 155 Polis İmdat Hattı üzerinden bildirim yapması istendi.",
-    "Su baskınlarına karşı alınacak önlemler konusunda da uyarılarda bulunan kurum, yağmur suyu tahliye borularının, olukların ve ızgaraların temiz tutulması gerektiğini belirtti. Yağmur suyunun sorunsuz tahliyesinin önemine değinildi. Ayrıca ihtiyaç durumunda suyun eve girişini engellemek ve set kurmak amacıyla kum torbalarının hazır bulundurulması tavsiye edildi.",
-    "Isınma araçlarının kullanımıyla ilgili olarak, elektrikli veya gazlı ısıtıcıların yanı sıra odun sobası ve şöminelerin çevresinde kolayca alev alabilecek malzemelerin bulundurulmaması gerektiği vurgulandı. Açıklamada, “Uykuya geçmeden önce ısıtıcıları mutlaka kapatınız, soba veya şöminenin ise ateşini söndürünüz. Şömine ve odun sobasını tutuşturmak için benzin, tiner veya mazot gibi yanıcı ve parlayıcı maddeler kullanmayınız. Şömine ve odun sobasından çıkabilecek kıvılcımlara karşı gerekli güvenlik tedbirlerini alınız.” denildi.",
-    "Açık alanlarda ateş yakmanın risklerine değinilen açıklamada, uygun olmayan yerlerde yakılan ateşlerin kontrolden çıkarak yangına yol açabileceği hatırlatıldı. Bu kapsamda “Arazi Yangınları ile Mücadele Yasası” kurallarına uyulması gerektiği belirtildi. Ayrıca anız yakmanın hem toprağa hem de çevreye ciddi zararlar verdiği ifade edildi.",
-    "Seyir halindeki araçlarda veya çevre gezintilerinde yol kenarlarına, ormanlık bölgelere ve arazilere sigara izmariti atılmaması istendi. Sigara izmaritleri ile mangal kömürlerinin tamamen söndüğünden emin olunmadan çöp kutularına veya yanıcı maddelerin üzerine bırakılmaması gerektiği konusunda uyarı yapıldı.",
-    "Elektrik kaynaklı tehlikeler için trafo merkezleri, elektrik direkleri, temas eden teller ve kötü hava koşullarında tellere düşen ağaç dallarının 188 Elektrik Arıza Hattı’na bildirilmesi gerektiği aktarıldı. Priz çoğaltıcılarına yüksek akım tüketen birden fazla cihaz bağlanmasının yangın riskini artırdığı, bu cihazların doğrudan duvar prizine takılması gerektiği belirtildi. Deforme olmuş uzatma kablolarının kullanılmaması ve elektrikli cihazların çalışır halde unutulmaması gerektiği eklendi.",
-    "Son olarak, konutlarda, iş yerlerinde ve motorlu araçlarda uygun yangın söndürme cihazlarının bulundurulması ve bunların kullanımının öğrenilmesi gerektiği vurgulandı. Özel araçlar, toplu taşıma araçları, akaryakıt taşıyan araçlar ve tarımsal araçların servis, bakım, egzoz ve lastik kontrollerinin zamanında yaptırılmasının önemi hatırlatıldı."
-   ],
-   "n": [
-    "Yangınların önlenmesi için alınması gereken temel güvenlik önlemlerini detaylandırıyor.",
-    "Su baskınları ve elektrik kaynaklı risklere karşı pratik çözüm yolları sunuyor.",
-    "Acil durumlarda aranması gereken resmi ihbar hatlarını hatırlatıyor."
-   ],
-   "t": "2026-12-08T16:04:04.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1796732117119-TFA-YE-AR-V-FOTO-1-scaled.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1jux840"
-   ]
-  },
-  {
-   "id": "gh-17vvkz9",
-   "kat": "Kıbrıs",
-   "b": "İrem Derici Kıbrıs'ta Hastaneye Kaldırıldıktan Sonra Taburcu Oldu",
-   "s": "Kıbrıs'ta sağlık sorunları nedeniyle hastaneye kaldırılan İrem Derici, tedavi sürecinin ardından taburcu edildi.",
-   "p": [
-    "İrem Derici, Kıbrıs'ta bulunduğu sırada hastaneye kaldırıldı. Sanatçının sağlık durumu nedeniyle tıbbi müdahale alması gerekti.",
-    "Kıbrıs'ta gerçekleşen olay neticesinde Derici, hastane ortamında tedavi gördü. Bu süreçte sağlık ekiplerinin gözetiminde kaldı.",
-    "Tedavi sürecini tamamlayan İrem Derici'nin taburcu olduğu açıklandı. Sanatçının hastaneden ayrılış işlemleri gerçekleştirildi.",
-    "Kıbrıs'taki hastaneden taburcu olan Derici, böylece tedavi sürecini sonlandırmış oldu. Sanatçının taburcu olduğu bilgisi paylaşıldı."
-   ],
-   "n": [
-    "İrem Derici'nin sağlık durumuyla ilgili güncel gelişmenin aktarılması.",
-    "Sanatçının hastaneden taburcu olduğunun doğrulanması."
-   ],
-   "t": "2026-12-08T16:02:53.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.B7YYfmOe_e8nwsXKFIJTuw&pid=News",
-   "gk": "Fotoğraf: Bölge Gündemi",
-   "u": [
-    "17vvkz9"
-   ]
-  },
-  {
-   "id": "gh-1l954fd",
-   "kat": "Kıbrıs",
-   "b": "El-Sen: Elektrik kesintileri üretim yetersizliği nedeniyle dönüşümlü yapılıyor",
-   "s": "Kıbrıs Türk Elektrik Çalışanları Sendikası (El-Sen), ülke genelindeki elektrik kesintilerinin üretim yetersizliğinden kaynaklandığını ve bölgelere göre 1,5 saat sürdüğünü açıkladı.",
-   "p": [
-    "Kıbrıs Türk Elektrik Çalışanları Sendikası (El-Sen), ülke genelinde etkili olan elektrik kesintilerine yönelik resmi bir açıklama yaptı. Sendika tarafından yapılan bilgilendirmede, söz konusu kesintilerin temel sebebinin üretim yetersizliği olduğu açıkça ifade edildi.",
-    "Elektrik kesintilerinin uygulama biçimine değinen El-Sen, sürecin belirli bir plan dahilinde yürütüldüğünü belirtti. Kesintilerin bölgelere göre dönüşümlü bir şekilde gerçekleştirildiği ve her bir bölgedeki kesinti süresinin 1,5 saat olduğu kaydedildi.",
-    "Kıb-Tek Çağrı Merkezi'nde yaşanan yoğunluğa dikkat çeken sendika, sistemin ciddi şekilde tıkandığını duyurdu. Gelen çağrıların fazlalığı sebebiyle bekleme sırasındaki kişi sayısının 60 kişinin üzerine çıktığı bilgisi paylaşıldı.",
-    "Vatandaşların kesinti bilgisi edinmek amacıyla çağrı merkezini aramamaları yönünde çağrıda bulunuldu. Bu tür aramaların hattaki yoğunluğu artırarak gerçek acil durumların yönetilmesini zorlaştırdığına işaret edildi.",
-    "El-Sen, çağrı merkezinin kullanım önceliklerini yeniden hatırlattı. Hattın sadece zorunlu arıza durumlarında ve acil vakalarda kullanılması gerektiği vurgulanarak vatandaşların bu konuda hassasiyet göstermesi istendi."
-   ],
-   "n": [
-    "Elektrik kesintilerinin nedeni ve uygulama süresi hakkında bilgi verilmesi.",
-    "Acil durum hatlarının meşgul edilmemesinin operasyonel önemi.",
-    "Ülke genelindeki enerji üretim kapasitesindeki yetersizliğin ortaya çıkması."
-   ],
-   "t": "2026-12-08T16:02:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.G2buKD3VtFAkNIR5nM-2lg&pid=News",
-   "gk": "Fotoğraf: Kıbrıs Postası",
-   "u": [
-    "1l954fd"
-   ]
-  },
-  {
-   "id": "gn-q81win",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Sağlık Sisteminin Siber Güvenliği İçin Avrupa Platformu Denendi",
-   "s": "Güney Kıbrıs'ta, Genel Sağlık Sistemi'nin (GeSY) yazılım tedarik zincirini korumak amacıyla Avrupa merkezli SYNAPSE projesi kapsamında yeni bir siber güvenlik platformunun pilot uygulaması gerçekleştirildi.",
-   "p": [
-    "Güney Kıbrıs'ta, Genel Sağlık Sistemi'nin (GeSY) yazılım tedarik zincirini korumaya yönelik yeni bir Avrupa siber güvenlik platformunun pilot uygulaması gerçekleştirildi. Dijital Güvenlik Kurumu'nun (ΑΨΑ) katıldığı Avrupa araştırma projesi SYNAPSE çerçevesinde yürütülen bu uygulama, izole bir ortamda yapıldı. Süreç boyunca gerçek hasta verileri kullanılmadı ve GeSY'nin sunduğu hizmetlerin işleyişi herhangi bir şekilde etkilenmedi.",
-    "Uygulama kapsamında, kaynak kodun yetkisiz şekilde değiştirilmesi ve yazılım kurulum sürecinin ele geçirilmesi gibi olası siber saldırı senaryoları incelendi. Tehditlerin erken tespiti, olaylara müdahale, etkilerin sınırlandırılması, üçüncü taraf tedarikçilerden kaynaklanan risklerin yönetimi ve olay raporlama kapasiteleri değerlendirildi. Çalışmalar, GeSY'nin temel teknik sistemlerini geliştiren ve bakımını üstlenen Nodalpoint Systems firması ile iş birliği içinde yürütüldü; zira GeSY'nin sürekli güncellenen yazılımlara dayanması, sağlık hizmetlerinin kesintisiz sunumu için bu süreçlerin güvenliğini kritik hale getiriyor.",
-    "Dijital Güvenlik Kurumu, olayların bildirileceği yetkili makam olarak katılım sağlayarak platformun ürettiği raporların eksiksiz, zamanında ve mevzuata uygun olup olmadığını denetledi. Kurum ayrıca, projenin sunduğu çözümlerin kritik sektörlerdeki kuruluşlar tarafından kullanılıp kullanılamayacağını ve ulusal makamların denetim ile uyum izleme çalışmalarını destekleyip desteklemediğini analiz etti. \"Horizon Europe\" programı tarafından finanse edilen ve Aralık 2026'da tamamlanacak olan SYNAPSE projesi, sekiz Avrupa ülkesinden 14 ortağın oluşturduğu bir konsorsiyum tarafından kapsamlı bir risk yönetimi platformu geliştirmek ve siber dayanıklılığı artırmak amacıyla yürütülüyor.",
-    "Yapay zekayı kullanan platform; siber tehdit analizleri, erken uyarı sistemleri ve tehdit tespiti imkanları sunarken, olaylara müdahalenin otomatikleştirilmesini ve operasyonel sürekliliğin yönetimini destekliyor. Sistem aynı zamanda teknik ve mali risk değerlendirme araçlarının yanı sıra kurumlar ve üye devletler arasında bilgi ve rapor paylaşımı imkanı sağlıyor. Dijital Güvenlik Kurumu ise projede ulusal siber güvenlik yetkili makamı, denetleyici kurum ve Ulusal CSIRT-CY deneyimlerini kullanarak araştırma ve danışmanlık rolü üstlendi. Kurum, platformun olay bildirim fonksiyonlarının gerçek yükümlülüklere uygun olması için Avrupa NIS2 Direktifi gerekliliklerini konsorsiyuma iletti ve kurumlar arası bilgi paylaşımı ile erken uyarı süreçlerinin tasarımına katkı sağladı.",
-    "İletişim Komiseri Marios Pieri, \"Yazılım tedarikçileri üzerinden gerçekleştirilen saldırılar, günümüzde kritik hizmetler için en ciddi tehditlerden biridir\" diyerek, \"SYNAPSE'e katılımımızla, her vatandaşı ilgilendiren bir sistem olan GeSY'nin korunması ve olayların erken raporlanması konusunda kuruluşlarla iş birliği yaparak pratik deneyim kazandık\" ifadelerini kullandı. Projenin tamamlanmasıyla birlikte, sağlık sektörü dahil olmak üzere pilot ortamlarda doğrulanan ve aşamalı versiyonlarla geliştirilen kapsamlı bir platform teslim edilecek. Bu süreç, Güney Kıbrıs için kritik bir ulusal sağlık hizmetinin yazılım tedarik zincirini koruma metodolojisi ve NIS2 uyumu için araçların değerlendirilmesi konusunda önemli bir deneyim sağladı."
-   ],
-   "n": [
-    "Kritik sağlık altyapısının siber saldırılara karşı korunması hedefleniyor.",
-    "Yapay zeka destekli erken uyarı ve müdahale sistemleri test ediliyor.",
-    "Avrupa Birliği'nin NIS2 Direktifi'ne uyum süreci hızlandırılıyor."
-   ],
-   "t": "2026-12-08T16:00:50.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2024/09/gesi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-q81win"
-   ]
-  },
-  {
-   "id": "gn-ifs41a",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs Merkez Bankası'ndan bankalara nakit erişimini koruma çağrısı",
-   "s": "Güney Kıbrıs Merkez Bankası, finans sektörünün dijitalleşmesiyle birlikte halkın nakit paraya ve temel bankacılık hizmetlerine erişimini korumak için yeni politika önlemleri veya yasal değişiklikler üzerinde çalışıyor.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası, finansal sektörün giderek daha dijital hale gelmesi nedeniyle, kamuoyunun nakit paraya ve temel bankacılık hizmetlerine erişimini korumak için yeni politika önlemlerine veya mevzuat değişikliklerine ihtiyaç olup olmadığını inceliyor. Kurum tarafından yapılan açıklamada, özellikle nakit imkanları başta olmak üzere bankacılık hizmetlerine erişimi etkileyen gelişmelerin yakından takip edildiği belirtildi.",
-    "Açıklamada, uzak ve kırsal bölgeler de dahil olmak üzere ülke genelinde güvenilir hizmetlerin sürdürülmesinin gerekliliği vurgulandı. Merkez bankası, nakit paranın insanların temel finansal hizmetlere erişimini sağlamada kritik bir rol oynamaya devam ettiğini ifade etti. Ayrıca nakdin, toplulukların ve genel ekonominin acil durumlarda veya elektronik ödeme sistemlerindeki kesintilerle başa çıkmasına yardımcı olduğu kaydedildi.",
-    "Güney Kıbrıs Merkez Bankası konuyla ilgili olarak, “Nakde erişim yeteneği; sosyal uyum, finansal kapsayıcılık ve ekonominin operasyonel dayanıklılığı açısından önemli bir faktör olmaya devam etmektedir” açıklamasında bulundu. Bu durumun, özellikle elektronik ödeme yöntemlerinin kullanılabilirliğini etkileyebilecek koşullarda daha da önem kazandığı eklendi.",
-    "Kredi kurumlarının, şube ağları ve temel bankacılık hizmetlerinin sunumuyla ilgili kararlar alırken yerel toplulukların ihtiyaçlarını göz önünde bulundurmaları gerektiği çağrısı yapıldı. Merkez bankası, bankaların nakit hizmetlerine erişim de dahil olmak üzere yeterli coğrafi kapsama alanını koruma gerekliliğini değerlendirmeleri gerektiğini belirtti.",
-    "Finansal hizmetlerin dijital dönüşümüne yanıt olarak bankaların fiziksel ağlarını yeniden düzenlemesiyle birlikte bu konu daha fazla önem kazandı. Güney Kıbrıs Merkez Bankası, ilgili makamlarla iş birliği içinde uygun önlemler getirme olasılığını incelemeyi planladığını bildirdi.",
-    "Diğer Avrupa Birliği üye devletlerinin deneyimlerinden yararlanan kurum, “uygun politika önlemlerinin formüle edilip benimsenmesinin ve/veya yasal çerçevenin güçlendirilmesinin gerekli olup olmadığını” araştıracağını açıkladı. Ayrıca, nakde ve temel bankacılık hizmetlerine erişimi korumak için diğer AB ülkelerinde halihazırda uygulanan yöntemlerin de değerlendirileceği ifade edildi.",
-    "Dijital bankacılığa geçişin, nüfusun belirli kesimlerini temel finansal hizmetlere pratik erişimden yoksun bırakmamasının önemi vurgulandı. Şube ağları ve hizmet sunumuna ilişkin tavsiyelerine atıfta bulunan Merkez Bankası, “Bankalardan yerel toplulukların ihtiyaçlarını dikkate almaları istendi” dedi. Nakde erişimin sürdürülmesinin, elektronik sistemlerin çalışmadığı durumlarda iş sürekliliği ve ekonomik dayanıklılık için de kritik olduğu hatırlatıldı."
-   ],
-   "n": [
-    "Dijitalleşme sürecinde yaşlılar veya kırsal bölgelerde yaşayanların finansal hizmetlerden dışlanmasını önlemek.",
-    "Elektronik sistemlerde yaşanabilecek olası arıza veya kesintilerde ekonomik faaliyetlerin durmamasını sağlamak.",
-    "Finansal kapsayıcılığı artırarak sosyal uyumu ve ekonomik dayanıklılığı korumak."
-   ],
-   "t": "2026-12-08T15:51:11.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/euro-cash-money-ATM-banking-machine.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-ifs41a"
    ]
   }
  ]
