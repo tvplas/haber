@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-09T02:35:39.653Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-09T03:35:58.164Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-ewvz3h",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Sermaye Piyasaları Komisyonu'nun yaptırım yetkileri genişletiliyor",
+   "s": "Güney Kıbrıs'ta, Sermaye Piyasaları Komisyonu'nun idari yaptırımlar uygulama yetkilerini netleştiren ve güçlendiren yeni bir yasa tasarısı kamu görüşüne açıldı.",
+   "p": [
+    "Güney Kıbrıs'ta, Sermaye Piyasaları Komisyonu'nun yetkilerini açıkça belirleyen ve güvence altına alan bir düzenleme süreci başlatıldı. 2026 tarihli (Tadil) Kanun olarak adlandırılan bu tasarı, komisyonun idari yaptırım uygulama kapasitesini artırmayı hedefliyor.",
+    "Kamu görüşüne açılan bu kanun tasarısı, komisyonun sahip olduğu yetkilerin daha şeffaf ve kesin bir şekilde tanımlanmasını sağlıyor. Düzenleme ile idari yaptırımların hangi durumlarda uygulanacağı net bir çerçeveye oturtuluyor.",
+    "Tasarıya göre, Sermaye Piyasaları Komisyonu, yanlış veya yanıltıcı beyanlarda bulunan taraflara karşı idari yaptırımlar uygulama yetkisine sahip olacak. Bu adım, piyasadaki bilgi kirliliğinin önüne geçilmesini amaçlıyor.",
+    "Ayrıca, denetim ve soruşturma süreçlerinin engellenmesi durumunda da yaptırımlar devreye girecek. Bilgi ve belgelerin gizlenmesi veya incelemelerin zorlaştırılması, komisyonun müdahale yetkisi kapsamında değerlendirilecek.",
+    "Söz konusu düzenleme, Sermaye Piyasaları Komisyonu'nun denetim gücünü yasal olarak zırhlandırmayı amaçlayan bir yapıya sahip. Şu an kamuya açık olan tasarı, ilgili mevzuatın güncellenmesi adına kritik bir adım olarak görülüyor."
+   ],
+   "n": [
+    "Güney Kıbrıs sermaye piyasalarındaki denetimlerin daha sıkı ve etkin hale gelmesi sağlanıyor.",
+    "Yanıltıcı beyanlar ve denetim engellemelerine karşı caydırıcı idari yaptırımlar getiriliyor.",
+    "Sermaye Piyasaları Komisyonu'nun yasal yetkileri tartışmaya yer bırakmayacak şekilde netleştiriliyor."
+   ],
+   "t": "2026-12-09T03:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572359/epitropi_kefalaiaghoras_neo_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-ewvz3h"
+   ]
+  },
   {
    "id": "gn-mte7ps",
    "kat": "Güney",
@@ -5341,31 +5365,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-hchshq"
-   ]
-  },
-  {
-   "id": "gn-176xrlf",
-   "kat": "Güney",
-   "b": "Üniversite klinikleri yasası Rum Temsilciler Meclisi Genel Kurulu'na taşındı",
-   "s": "Rum Temsilciler Meclisi Sağlık Komisyonu, klinik direktörlerinin onay yetkisini içeren üniversite klinikleri yasasını Genel Kurul'a sevk etti. Yasa tasarısı üzerindeki tartışmalar, akademik ve hastane doktorları arasındaki yetki ve maaş anlaşmazlıklarıyla derinleşiyor.",
-   "p": [
-    "Rum Temsilciler Meclisi bünyesindeki Sağlık Komisyonu, üniversite klinikleriyle ilgili hazırlanan yasa tasarısını gerçekleştirdiği görüşmelerin ardından Genel Kurul'a sevk etti. Komisyon, klinik direktörlerinin onayının alınmasını zorunlu kılan mevcut düzenlemeyi koruyarak tasarıyı ileriye taşıdı.",
-    "Siyasi kanatta ise tasarının içeriğine yönelik önemli stratejik değişiklikler yaşanıyor. DISY partisi, klinik direktörlerinin onay şartının kaldırılarak bunun yerine bir danışma sürecinin getirilmesini öngören DIKO'nun sunduğu değişikliği destekleme kararı aldı.",
-    "Söz konusu değişikliğe verilen destek sadece DISY ve DIKO ile sınırlı kalmadı. OSAK ve PASIN da klinik direktörlerinin onay yetkisinin danışma mekanizmasına dönüştürülmesi yönündeki bu değişikliğin yanındalar.",
-    "Yasa tasarısının yasallaşmasına kısa bir süre kala, akademik doktorlar ile hastane doktorları arasındaki gerginlik kamuoyuna yansıdı. İki grup arasındaki anlaşmazlıklar, sadece klinik direktörlerinin yetkileriyle sınırlı kalmayıp daha geniş bir alana yayıldı.",
-    "Tartışmaların odağında, klinik direktörlerine otomatik olarak akademik unvan verilmesi ve bu unvanlara bağlı olarak belirlenen maaş ödemeleri yer alıyor. Bu durum, sağlık camiasında ciddi tepkilere neden olan bir diğer konu olarak öne çıkıyor.",
-    "Sağlık Komisyonu, akademik ve hastane doktorlarını doğrudan karşı karşıya getiren ve ciddi tartışmalara yol açan hükmü değiştirmeden tasarıyı Genel Kurul'a gönderdi. Böylece klinik direktörlerinin yetkileri üzerindeki mücadele artık meclisin genel oturumunda netleşecek."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki sağlık sisteminde akademik ve hastane doktorları arasındaki yetki çatışmasını ortaya koyması.",
-    "Klinik direktörlerinin veto yetkisinin kaldırılmasına yönelik siyasi partilerin tutumlarının belirlenmesi.",
-    "Akademik unvanların verilme yöntemi ve maaş düzenlemelerinin sağlık personeli arasında huzursuzluk yaratması."
-   ],
-   "t": "2026-12-08T04:21:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/571921/ghiatros.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-176xrlf"
    ]
   }
  ]
