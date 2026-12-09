@@ -1,7 +1,81 @@
 {
- "guncel": "2026-12-09T13:43:25.561Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-09T14:04:14.987Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-d9i8mb",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Elektrik Kesintileri Devam Ediyor",
+   "s": "Vasiliko elektrik santralindeki jeneratör arızaları nedeniyle Güney Kıbrıs genelinde Çarşamba akşamı planlı elektrik kesintileri uygulanacak.",
+   "p": [
+    "Rum İletim Sistemi Operatörü (TSO), Vasiliko elektrik santralinde dört jeneratörün arızalanması üzerine elektrik şebekesinin güvenli çalışmasını sağlamak amacıyla Çarşamba günü ada genelinde dönüşümlü elektrik kesintileri yapılacağını duyurdu. Kesintilerin, talebin arttığı saat 17.15 ile 21.00 arasında gerçekleşmesi bekleniyor.",
+    "Rum Elektrik Kurumu'nun (EAC), Vasiliko ünitesinin Perşembe günü yeniden sisteme entegre edilmesi için çalışmalarını sürdürdüğü belirtildi. Bu süreçte Dhekelya elektrik santralinin Çarşamba günü en az bir adet 15 megavatlık üniteyi devreye alması, ardından ikinci bir ünitenin daha eklenmesinin mümkün olduğu ifade edildi.",
+    "TSO tarafından paylaşılan programa göre, kesintilerin uygulanması durumunda ilk olarak 16. grup etkilenecek ve yaklaşık 30 dakikalık bir kesinti yaşanacak. 16. grubun elektriği saat 17.15'te kesilecek ve 17.45'te yeniden verilecek. Ardından 17. ve 18. gruplar 17.45 ile 18.15 saatleri arasında, 19. grup ise saat 18.00'de kesilip yine 18.00'de geri verilecek şekilde planlandı.",
+    "Kesinti takvimine göre 20. grup 18.15 ile 18.45 arasında, 21. ve 22. gruplar ise 18.30 ile 19.00 saatleri arasında elektriksiz kalacak. Saat 18.45'te kesintiye uğrayacak olan 1. grubun elektriği 19.15'te geri dönecek. 2. ve 3. gruplarda kesintilerin 19.00'da başlayıp 19.30'da sona ermesi bekleniyor.",
+    "Programın devamında 4. grup 19.15 ile 19.45 arasında, 5. ve 6. gruplar ise 19.30 ile 20.00 saatleri arasında kesintiye uğrayacak. 7. grubun elektriği 19.45'te kesilip 20.15'te verilecekken, 8. ve 9. gruplarda kesintiler 20.00 ile 20.30 saatleri arasında gerçekleşecek.",
+    "Son olarak 10. grubun 20.15 ile 20.45 arasında, 11. grubun ise 20.30 ile 20.45 saatleri arasında elektrik kesintisi yaşaması öngörülüyor. Etkilenen gruplar ve kesinti saatlerine ilişkin detaylı bilgilere TSO'nun internet sitesinden ulaşılabileceği belirtildi.",
+    "Her bir grubun hangi bölgelere karşılık geldiği bilgisi, Rum Elektrik Kurumu'nun (EAC) \"Dönüşümlü Yük Atma Planı\"nda yer alıyor. Salı akşamı da Vasiliko'daki dört jeneratör arızası ve soğuk hava nedeniyle artan talep sonucunda ada genelinde kontrollü elektrik kesintileri uygulanmıştı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta enerji altyapısındaki arızalar nedeniyle günlük yaşamın aksaması.",
+    "Vasiliko elektrik santralindeki ciddi teknik sorunlar ve kapasite kaybı.",
+    "Soğuk hava şartlarının enerji talebini artırarak şebeke üzerindeki baskıyı yoğunlaştırması."
+   ],
+   "t": "2026-12-09T13:48:37.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/09/comment-ellinas-A-fully-implemented-hybrid-model-could-potentially-reduce-electricity-prices-by-as-much-as-10-15-per-cent-compared-with-todays-levels-Depositphotos.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-d9i8mb"
+   ]
+  },
+  {
+   "id": "gn-2jpax1",
+   "kat": "Güney",
+   "b": "ASTEPAHK'tan elektrik kesintileri açıklaması: Kurum günah keçisi ilan edilemez",
+   "s": "Güney Kıbrıs'ta 8 Aralık Salı günü yaşanan elektrik kesintilerinin ardından ASTEPAHK sendikası, enerji planlamasındaki kronik eksikliklere dikkat çekerek altı maddelik bir çözüm planı talep etti.",
+   "p": [
+    "Bağımsız Teknik ve İşçi Personel Sendikası (ASTEPAHK), 8 Aralık Salı günü meydana gelen elektrik kesintilerinin ardından yaptığı açıklamada, Güney Kıbrıs'ın enerji planlamasındaki kronik zayıflıklara vurgu yaptı. Sendika, kamuoyundaki tartışmaların sürekli olarak Kıbrıs Elektrik Kurumu (AHK) üzerinde yoğunlaşmasını eleştirerek, elektrik sistemindeki genel eksiklikler için sorumluluk alınmadığını belirtti.",
+    "ASTEPAHK, \"AHK, enerji planlamasındaki kronik zayıflıklar için bir günah keçisine dönüştürülemez\" ifadesini kullanarak, kurum çalışanlarının devletin enerji politikasını belirlemediğini veya yatırım, lisanslama ve altyapı kararlarını tek başlarına almadıklarını hatırlattı. Çalışanların, zorlu koşullara rağmen toplumun elektrik ihtiyacını karşılamak için günlük olarak büyük çaba sarf ettiği vurgulandı.",
+    "Sendika, AHK'nın operasyonel sorumlulukları olduğunu kabul etmekle birlikte, üretim tesislerinin işletilmesi ve bakımı ile genel enerji planlaması ve yeterli üretim kapasitesinin sağlanması arasındaki farkın gözetilmesi gerektiğini savundu. Özellikle Dikelya Elektrik Santrali'ndeki eski, yüksek emisyonlu ve düşük verimli üretim birimlerinin acilen değiştirilmesi gerektiği belirtildi.",
+    "ASTEPAHK, bu birimlerin sınırlamalarla karşılaşacağının 2008 yılından beri bilindiğini ve ülkenin üretim kapasitesini zamanında yenilemesi gerektiğini hatırlattı. Ayrıca, Güney Kıbrıs'ın enerji güvenliği ve elektrik üretim maliyetlerinin düşürülmesi için stratejik öneme sahip olduğu belirtilen Vasiliko'daki doğal gaz terminali projesiyle ilgili de net yanıtlar talep edildi.",
+    "Enerji yeterliliği sorunlarını çözmek için altı maddelik bir plan sunan sendika, vatandaşların güvenilir ve kesintisiz elektrik hakkı olduğunu belirtti. Elektrik enerjisinin ekonomi, hastaneler, sanayi ve devlet hizmetleri için temel bir sosyal altyapı olduğunu vurgulayan ASTEPAHK, enerji yeterliliğinin şansa bırakılamayacağını ifade etti.",
+    "Sendika, kamu elektriğinin ticari deneyler veya spekülasyon alanı haline getirilmesine karşı çıkarak, AHK'nın ve çalışanlarının hedef gösterilmesini kabul etmeyeceklerini açıkladı. Açıklamada, \"Kıbrıs'ın enerji güvenliğinden devlet sorumludur ve bu sorumluluk ne çalışanlara ne de tüketicilere devredilebilir\" denildi."
+   ],
+   "n": [
+    "Elektrik kesintilerinin temelinde yatan yapısal ve siyasi sorunların kamuoyu tarafından anlaşılmasını sağlar.",
+    "Enerji altyapısının yenilenmesi ve stratejik projelerin akıbeti konusundaki eksiklikleri gözler önüne serer.",
+    "Kurumsal sorumluluk ile devletin enerji politikası arasındaki ayrımı netleştirir."
+   ],
+   "t": "2026-12-09T13:43:29.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/06/aik-proagwges-1024x630-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-2jpax1"
+   ]
+  },
+  {
+   "id": "gn-pfwyb9",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik kesintileri için Enerji Komitesi olağanüstü toplanıyor",
+   "s": "Güney Kıbrıs'ta yaşanan son elektrik kesintileri ve kesintisiz enerji arzının sağlanması için alınacak önlemler, Rum Temsilciler Meclisi Enerji Komitesi'nin gündemine taşınıyor.",
+   "p": [
+    "Rum Temsilciler Meclisi Enerji Komitesi, son dönemde meydana gelen elektrik kesintilerini ve enerji arzında sürekliliği sağlamaya yönelik tedbirleri görüşmek üzere 10 Aralık Perşembe günü olağanüstü bir toplantı gerçekleştirecek.",
+    "Komitenin gündeminde, elektrik şebekesinde yaşanan aksaklıkların nedenlerinin irdelenmesi ve gelecekte benzer durumların yaşanmaması için atılacak adımların değerlendirilmesi yer alıyor.",
+    "Toplantı kapsamında, Kıbrıs İletim Sistemi Operatörü'nden (DSMK) yaşanan kesintilere ilişkin detaylı bir bilgilendirme talep edilecek. İletim sistemi yetkilileri, mevcut durumun analizi ve sistemin güvenliğine dair sunum yapacak.",
+    "Enerji arzının kesintisiz ve sorunsuz bir şekilde devam etmesi için planlanan teknik ve idari önlemler de komite üyeleri tarafından masaya yatırılacak. Elektrik şebekesinin istikrarı için atılması gereken adımlar üzerinde durulacak.",
+    "Olağanüstü toplantıya, ilgili kurum ve kuruluşların temsilcileri de davet edildi. Söz konusu temsilcilerin, enerji altyapısındaki sorunlara ilişkin görüşlerini paylaşmaları ve çözüm önerilerini sunmaları bekleniyor."
+   ],
+   "n": [
+    "Elektrik kesintilerinin nedenleri ve çözüm yolları, enerji arz güvenliği açısından kritik önem taşıyor.",
+    "İlgili kurumların alacağı önlemler, Güney Kıbrıs'taki elektrik şebekesinin gelecekteki istikrarını doğrudan etkileyecek."
+   ],
+   "t": "2026-12-09T13:38:47.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/olomeleia-vouli-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-pfwyb9"
+   ]
+  },
   {
    "id": "gn-ain3pd",
    "kat": "Güney",
@@ -119,6 +193,55 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1dk93gs"
+   ]
+  },
+  {
+   "id": "gn-opdqc9",
+   "kat": "Güney",
+   "b": "\"Beni Duyan?\" Dans Dramasıyla Kadına Yönelik Şiddete Karşı Ortak Çığlık",
+   "s": "Lefkoşa'da sahnelenen \"Μ’ Ακούς; – Beni Duyan?\" adlı iki toplumlu dans draması, kadına yönelik şiddete dikkat çekerek izleyicilerden büyük beğeni topladı.",
+   "p": [
+    "Lefkoşa'daki Pallas Tiyatrosu'nda 5 ve 6 Aralık 2026 tarihlerinde sahnelenen \"Μ’ Ακούς; – Beni Duyan?\" adlı iki toplumlu dans draması, yüzlerce izleyiciyi etkiledi. Eser; korkudan kaynaklanan sessizliği, bedenin bir güç uygulama alanı olarak kullanılmasını ve yaşam hakkı talebiyle gelen özgürleşmeyi merkezine aldı.",
+    "Sahnede altı Kıbrıslı Rum ve altı Kıbrıslı Türk dansçı, toplumsal cinsiyete dayalı şiddetin acımasız gerçekliğiyle mücadele etti. Koreografik kurguyla fiziksel şiddetin vahşeti ile manipülasyon, psikolojik baskı ve örtülü tehditler gibi sinsi şiddet biçimleri işlendi. Dansçıların sahnedeki birlikteliği, kadının özgürlük, eşitlik ve onur talebinin evrensel boyutunu gözler önüne serdi.",
+    "İzleyicilerin uzun süreli alkışlarıyla sona eren etkinlikte, bilet satışlarından elde edilen tüm net gelirler SPAVO ve KAYAD kuruluşlarına eşit olarak paylaştırılacak. Bu destekle, Güney Kıbrıs'ın iki toplumunda da şiddet mağduru kadınların korunması, desteklenmesi ve güçlendirilmesi çalışmaları artırılacak.",
+    "Avrupa Parlamentosu himayesinde, Akdeniz Toplumsal Cinsiyet Çalışmaları Enstitüsü (MIGS) ve İşbirliği Evi (Home for Cooperation) tarafından sunulan gösterime geniş bir katılım sağlandı. Etkinliğe diplomatik camia, Birleşmiş Milletler ve sivil toplum temsilcilerinin yanı sıra BM Genel Sekreterinin Kıbrıs'taki Özel Temsilcisi Khassim Diagne de katıldı.",
+    "İki gösterimin yarattığı yankı, organizatörlerin eseri Kıbrıs dışına taşıyarak Brüksel'deki Avrupa Parlamentosu'nda sergileme vizyonunu güçlendirdi. Bu amaçla; Rum Yönetimi'ne, kuruluşlara ve diplomatik misyonlara, evrensel içerikli bu iki toplumlu sanat eserinin Avrupa'nın kalbine taşınması için destek çağrısında bulunuldu.",
+    "Koreograf Yorgos Dimopulos ve dans terapisti Maria Haralambus'un \"20 artı BİR\"den dört yıl sonra yeniden bir araya geldiği eserin dramaturjisini Angelina Mitka, kostümlerini Marilena Fukaridu üstlendi. Müziği Yorgos Kolias'a (anısına) ait olan yapımın fotoğrafları Haris Kiprianu tarafından çekilirken, görsel kimliği Mia Solu tarafından oluşturuldu.",
+    "Sahnede Zehra Koccat, Stavrina Haralambus, Dila Oranli, Stavriani Tsanti, Selsu Solman, Harris Georgiou, Hayal Gezer, Maria Andreou, Peren Varanogullari, Angelina Anastasiadou, Doğa Arifoğlu ve Stephani Pastella yer aldı. \"Toplumsal Cinsiyete Dayalı Şiddete Karşı 16 Günlük Eylem\" kampanyası kapsamında gerçekleştirilen etkinlik; UNFICYP, Kadına Yönelik Şiddetin Önlenmesi ve Mücadele ile İlgili Ulusal Koordinasyon Mekanizması, Aridemi Vakfı, Kanada Yüksek Komiserliği, İtalya Büyükelçiliği, İngiltere Yüksek Komiserliği, Hindistan Yüksek Komiserliği, Kıbrıs Dans Terapi Derneği ve The Dance Central Dans Okulu'nun desteğiyle yapıldı. MIGS tarafından yürütülen bazı faaliyetler ise Civic Space'in Grow Civic aracılığıyla Avrupa Birliği'nin Kıbrıslı Türk toplumuna yönelik Yardım Programı tarafından finanse edildi. İletişim ve halkla ilişkiler süreçleri Avaton Communications ve Cherry Red Advertising tarafından yönetildi."
+   ],
+   "n": [
+    "İki toplumdan kadın dansçıların toplumsal cinsiyete dayalı şiddete karşı ortak bir sanatsal dilde buluşması.",
+    "Etkinlik gelirlerinin şiddet mağduru kadınlara destek veren SPAVO ve KAYAD kuruluşlarına aktarılması.",
+    "Eserin uluslararası platformlarda, özellikle Brüksel'deki Avrupa Parlamentosu'nda sergilenme hedefi."
+   ],
+   "t": "2026-12-09T13:23:04.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Photo-1-1-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-opdqc9"
+   ]
+  },
+  {
+   "id": "gn-1e2rxhu",
+   "kat": "Güney",
+   "b": "DİSİ'de Kasulidis'in açıklamaları sonrası hareketlilik",
+   "s": "DİSİ Başkanı Annita Dimitriu, eski Dışişleri Bakanı Yoannis Kasulidis'in AKEL etkinliğindeki sözlerinin ardından parti içi çizginin yönetim tarafından belirlendiğini vurguladı.",
+   "p": [
+    "Güney Kıbrıs'ta Demokratik Seferberlik Partisi (DİSİ) içerisinde, eski Dışişleri Bakanı Yoannis Kasulidis'in bir AKEL etkinliğinde yaptığı açıklamalar sonrasında hareketli saatler yaşanıyor. Kasulidis'in ifadelerinin parti içerisinde çeşitli tepkilere yol açtığı ve basına yansıdığı belirtiliyor.",
+    "DİSİ Başkanı Annita Dimitriu, konuyla ilgili yaptığı değerlendirmede, herkesin kişisel görüşlere sahip olma hakkı bulunduğunu ifade etti. Ancak Dimitriu, bu kişisel görüşlerin parti politikasıyla karıştırılmaması gerektiğinin altını çizdi.",
+    "Dimitriu, parti çizgisinin nasıl belirlendiğine dair yaptığı açıklamada, \"Benim söyleyebileceğim şey, diğer durumlarda olduğu gibi, parti çizgisinin tam olarak yönetimin söylediği şey olduğudur; bu, parlamento grubumuzla birlikte ortaklaşa karar verdiğimiz bir konudur\" dedi.",
+    "DİSİ Başkanı, partinin temel ilkelerinin ve değerlerinin zamansız ve değişmez olduğunu vurgulayarak, parti içi disipline dikkat çekti. Dimitriu, \"İlkelerimiz ve değerlerimiz zamansız ve değişmezdir. Sabırlı olun, her şeyi çözeceğiz\" ifadelerini kullandı.",
+    "9 Aralık 2026 tarihinde gündeme gelen bu tartışma, DİSİ içerisindeki farklı görüşlerin parti yönetimi tarafından nasıl dengeleneceği sorusunu yeniden akıllara getirdi. Kasulidis'in açıklamalarının yarattığı etkinin parti içi dengeler üzerindeki yansımaları yakından takip ediliyor."
+   ],
+   "n": [
+    "DİSİ gibi ana muhalefet partilerinden birinde yaşanan görüş ayrılıkları, Güney Kıbrıs'ın siyasi istikrarı açısından önem taşıyor.",
+    "Parti içi disiplin ve karar alma süreçlerine dair yapılan bu açıklamalar, DİSİ'nin gelecekteki siyasi duruşunu anlamak adına kritik bir gösterge niteliğinde."
+   ],
+   "t": "2026-12-09T13:18:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572716/annita_2.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1e2rxhu"
    ]
   },
   {
@@ -5217,131 +5340,6 @@
    "gk": "Fotoğraf: وكالة الانباء الاردنية",
    "u": [
     "1gn0z7h"
-   ]
-  },
-  {
-   "id": "gh-yj8qp4",
-   "kat": "Kıbrıs",
-   "b": "YSK Başkanı Özerdağ: Kesin Seçim Sonuçları Bugün veya Yarın Açıklanacak",
-   "s": "YSK Başkanı Bertan Özerdağ, KKTC tarihinde en yüksek seçmen katılımının sağlandığı 6 Aralık seçimlerinin ardından kesin sonuçların ilan edilme sürecine dair detayları paylaştı.",
-   "p": [
-    "YSK Başkanı Bertan Özerdağ, 6 Aralık'ta gerçekleştirilen seçimlerin ardından kesin sonuçların bugün veya yarın Resmî Gazete’de yayımlanmasının öngörüldüğünü belirtti. Sonuçların yayımlanmasını takip eden 10’uncu günde Cumhuriyet Meclisi toplanacak ve milletvekilleri ant içerek görevlerine başlayacak, ardından yeni hükümetin kurulması için süreç işletilecek.",
-    "İlçe seçim kurullarının itirazları değerlendirdiğini ifade eden Özerdağ, muhtarlık ve ihtiyar heyeti üyeliği seçimlerine yönelik bazı itirazlar olsa da milletvekilliği genel seçim sonucunu etkileyebilecek bir itirazın bulunmadığını söyledi. Kesin sonuçların Resmî Gazete’de yayımlanmasının hemen ardından seçilen kişilere mazbatalarının verileceğini ekledi.",
-    "Ülkede ilk kez milletvekilliği, belediye başkanlığı, belediye meclis üyeliği, muhtarlık ve ihtiyar heyeti üyeliği olmak üzere beş farklı seçimin aynı anda yapıldığını belirten Özerdağ, aday belirleme ve propaganda sürecinden pusula basımına kadar yoğun bir çalışma yürütüldüğünü kaydetti. 161 bin 632 seçmenin oy kullandığı 6 Aralık seçimlerinin KKTC tarihindeki en yüksek seçmen sayısı olduğunu ve yüzde 71’lik katılım oranıyla 2009’dan beri en yüksek orana ulaşıldığını açıkladı.",
-    "Bir önceki milletvekilliği genel seçiminde 117 bin 5 seçmenin oy kullandığını hatırlatan Özerdağ, bu seçimde yaklaşık 45 bin daha fazla seçmenin sandığa gittiğini belirterek, “Bu seçimleri büyük bir başarı ile tamamladığımız için de memnuniyet duymaktayız” dedi. 2022 yılındaki yüzde 9,91’lik geçersiz oy oranının bu seçimde yüzde 5,45’e gerilediğini ve toplam 8 bin 808 oyun geçersiz sayıldığını bildirdi.",
-    "Önceki oranın devam etmesi durumunda yaklaşık 16 bin oyun geçersiz olacağına dikkat çeken Özerdağ, beş ayrı pusula kullanılmasına rağmen karma oyun kaldırılması ve bilgilendirme çalışmaları sayesinde önemli bir düşüş yaşandığını vurguladı. KKTC’de ilk kez oy verme kabinlerine tercih haklarını ve oy verme yöntemlerini anlatan afişlerin asıldığını ifade etti.",
-    "Katılımın sabah saatlerinde düşük olduğunu ancak saat 11.00’den sonra yükseldiğini belirten Özerdağ, “Seçmen sayısındaki artış ve beş ayrı oy pusulasının kullanılması nedeniyle bazı sandıklarda yoğunluk yaşanmasına rağmen tüm seçmenlerin oylarını rahatlıkla kullanıp iradelerini demokratik bir şekilde ortaya koyduğu bir seçim oldu” şeklinde konuştu. Pusulaların yırtılması ve fotoğraflarının çekilmesi gibi münferit olaylar dışında, propaganda döneminde ve seçim günü asayişi bozucu bir durumla karşılaşılmadığını ekledi.",
-    "Beş ayrı pusulanın sayımı ve bazı sandıklardaki aksaklıkların sonuçların açıklanmasını geciktirdiğini söyleyen Özerdağ, sürecin şeffaf yürütüldüğünü ve kamuoyunun düzenli bilgilendirildiğini belirtti. Basın kuruluşlarının yayın yasaklarına uyması nedeniyle teşekkür eden Özerdağ, seçim günü yarım saatlik aralıklarla bilgi verildiğini ve basın mensuplarına mahkeme binasında oda tahsis edildiğini söyledi. Son olarak YSK çalışanlarına, ilçe seçim kurulu başkan ve üyelerine, sandık görevlilerine, polis mensuplarına ve tüm görevlilere teşekkürlerini iletti."
-   ],
-   "n": [
-    "KKTC tarihinde ilk kez beş farklı seçim aynı anda yapıldı ve en yüksek seçmen katılımına ulaşıldı.",
-    "Geçersiz oy oranındaki belirgin düşüş, seçmen bilgilendirme çalışmalarının ve yöntem değişikliklerinin etkisini gösterdi.",
-    "Kesin sonuçların açıklanmasıyla birlikte yeni Cumhuriyet Meclisi'nin göreve başlama takvimi netleşmiş oldu."
-   ],
-   "t": "2026-12-08T15:07:51.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/828806a2-87d1-4e7c-8f42-9fe9593fc715.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "yj8qp4"
-   ]
-  },
-  {
-   "id": "gn-1jzpw4h",
-   "kat": "Güney",
-   "b": "Rum Yönetimi'nde CySEC, Ayers Alliance Financial Group'un yatırım lisansını iptal etti",
-   "s": "Rum Menkul Kıymetler ve Borsa Komisyonu (CySEC), müşteri fonlarını ve finansal araçlarını koruma yükümlülüklerini yerine getirmeyen Ayers Alliance Financial Group Ltd'nin lisansını geri çekti.",
-   "p": [
-    "Rum Menkul Kıymetler ve Borsa Komisyonu (CySEC), Ayers Alliance Financial Group Ltd şirketinin yatırım hizmetleri lisansını iptal etti. Kararın gerekçesi olarak, müşteri fonlarının ve finansal araçlarının korunması amacıyla belirlenen organizasyonel gerekliliklerin yerine getirilmemesi gösterildi.",
-    "Söz konusu karar, şirketin daha önce 230/14 lisans numarası ile aldığı Kıbrıs Yatırım Firması (CIF) yetkilendirmesini kapsıyor. CySEC, şirketin yetkilendirme sürecinde sunulan şartlara uymadığını tespit etti.",
-    "Yapılan incelemeler sonucunda, firmanın 2017 tarihli Yatırım Hizmetleri, Faaliyetleri ve Düzenlenmiş Piyasalar Yasası'nın 22(1). maddesini ihlal ettiği belirlendi. Düzenleyici kurum, Ayers Alliance Financial Group'un mevzuatın 17(8) ve 17(9). maddelerinde belirtilen organizasyonel gereklilikleri karşılamadığını saptadı.",
-    "Söz konusu yasal hükümler, yatırım firmalarının şirket tarafından tutulan müşteri fonlarını ve finansal araçlarını korumak için uygulaması gereken düzenlemeleri kapsıyor. Lisansın geri çekilme işlemi, yasada yer alan 71(6)(c) ve 8(1)(c) maddeleri uyarınca gerçekleştirildi.",
-    "Alınan kararın ardından şirket, tüm web siteleri üzerinden kamuoyunu yetkilendirmesinin geri çekildiği konusunda bilgilendiren bir duyuru yayınlamakla yükümlü kılındı. Komisyon ayrıca, firmanın müşterileri tarafından sunulan tüm şikayetleri titizlikle incelemesini ve bu sorunları çözüme kavuşturmasını istedi.",
-    "Ayers Alliance Financial Group'un yatırım ve yardımcı hizmetler sunması tamamen yasaklandı. Bu yasak, yalnızca şirkete veya müşterilerine ait bekleyen işlemlerin tamamlanması için kesinlikle gerekli olan durumlar ve müşteri talimatları çerçevesinde yapılan işlemler için istisna taşıyor.",
-    "Alınan karar doğrultusunda firmanın, normal yatırım hizmetlerini sürdürmek yerine, mevcut işlerini ve müşteriyle ilgili bekleyen meseleleri çözmeye odaklanması gerekiyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki finansal denetimlerin ve müşteri koruma standartlarının sıkılaştırıldığını gösteriyor.",
-    "Yatırım firmalarının müşteri fonlarını koruma konusundaki yasal yükümlülüklerinin önemini vurguluyor.",
-    "Lisansı iptal edilen firmanın müşterilerinin mağduriyetlerini giderme sürecini başlatıyor."
-   ],
-   "t": "2026-12-08T15:06:22.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2021/08/CySEC.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1jzpw4h"
-   ]
-  },
-  {
-   "id": "gh-1p2j8jw",
-   "kat": "Kıbrıs",
-   "b": "Alişan Şan'dan Seçim Sonrası Teşekkür ve Hizmet Mesajı",
-   "s": "Seçim sonuçlarının ardından bir açıklama yapan Alişan Şan, halkına hizmet etmeye devam edeceğini belirterek destekçilerine teşekkür etti.",
-   "p": [
-    "Alişan Şan, ülkesine ve halkına yönelik hizmet faaliyetlerini her zaman temel bir sorumluluk olarak gördüğünü ifade etti. Bu hizmet anlayışının kendisi için taşıdığı önemi vurguladı.",
-    "Gelecek dönemdeki çalışma prensipleri hakkında bilgi veren Şan, “Bundan sonra da aynı inanç ve kararlılıkla, insanımızı dinlemeye, sorunlarına çözüm üretmek için çalışmaya ve her zaman yanınızda olmaya devam edeceğim” şeklinde konuştu.",
-    "Gerçekleşen seçim sonuçlarının hem ülke genelinde hem de halk nezdinde hayırlı olmasını temenni eden Şan, sürecin olumlu sonuçlar getirmesini diledi.",
-    "Seçim sürecinde emeği geçen tüm isimlere şükranlarını sunan Şan, bu yolda kendisiyle birlikte yürüyenlerin katkılarını belirtti.",
-    "Kendisine gönülden destek veren herkese bir kez daha teşekkürlerini ileten Şan, kararlılığının sürdüğünü dile getirdi."
-   ],
-   "n": [
-    "Alişan Şan'ın seçim sonrası tutumunu ve gelecek vizyonunu ortaya koyması.",
-    "Halkla olan iletişimini sürdürme ve sorunlara çözüm üretme taahhüdü vermesi.",
-    "Demokratik süreç sonrası destekçilerine yönelik teşekkür mesajı yayınlaması."
-   ],
-   "t": "2026-12-08T15:05:25.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/cc8e5d8b-ac4e-4f19-adde-73c2e53781ab.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1p2j8jw"
-   ]
-  },
-  {
-   "id": "gh-1ih94g2",
-   "kat": "Kıbrıs",
-   "b": "8 Aralık 2026 Tarihli Kuzey Kıbrıs Nöbetçi Eczaneler Listesi",
-   "s": "Kuzey Kıbrıs genelinde 8 Aralık 2026 tarihinde hizmet verecek olan nöbetçi eczanelerin listesi belli oldu.",
-   "p": [
-    "8 Aralık 2026 tarihinde Kuzey Kıbrıs genelinde sağlık hizmetlerinin kesintisiz sürmesi amacıyla nöbetçi eczaneler belirlendi. Söz konusu tarihte hizmet sunacak olan eczanelerin listesi paylaşıldı.",
-    "Nöbetçi eczanelere dair tüm detaylar ve güncel veriler Kıbrıs Türk Eczacılar Birliği (KTEB) tarafından sağlandı. Birliğin ilettiği bilgiler doğrultusunda nöbet çizelgesi oluşturuldu.",
-    "İlgili tarihte hizmet verecek eczanelerin listesi, vatandaşların ilaç ihtiyaçlarına hızlıca erişebilmesi için yayınlandı. Kuzey Kıbrıs genelindeki tüm nöbetçi eczaneler bu liste kapsamında yer alıyor.",
-    "Nöbet saatleri ve eczane bilgilerinde çeşitli değişiklikler meydana gelebilir. Bu sebeple, güncel bilgi edinmek amacıyla eczaneye gitmeden önce ilgili eczaneyi aramak gerekiyor."
-   ],
-   "n": [
-    "Acil ilaç ihtiyaçlarının karşılanmasını sağlar.",
-    "Sağlık hizmetlerine erişimin sürekliliğini destekler.",
-    "Güncel nöbetçi eczane bilgilerine ulaşım imkanı sunar."
-   ],
-   "t": "2026-12-08T15:00:33.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/08/kg-nobetci-eczane.webp",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1ih94g2"
-   ]
-  },
-  {
-   "id": "gn-1rof0s3",
-   "kat": "Güney",
-   "b": "Rum Dışişleri Bakanı Kombos ve Çekya Dışişleri Bakanı Macinka Görüştü",
-   "s": "Rum Yönetimi Dışişleri Bakanı Constantinos Kombos ve Çekya Dışişleri Bakanı Petr Macinka, Güney Kıbrıs'ın Schengen bölgesine katılımı ve AB'nin 2028-2034 dönemi bütçesini ele aldı.",
-   "p": [
-    "Rum Yönetimi Dışişleri Bakanı Constantinos Kombos ile Çekya Dışişleri Bakanı Petr Macinka Salı günü bir araya geldi. Görüşmede, Güney Kıbrıs'ın Avrupa'nın sınırsız seyahat bölgesi olan Schengen'e katılım çabaları ile Avrupa Birliği'nin 2028 ve 2034 yılları arasını kapsayan uzun vadeli bütçesi olan çok yıllı mali çerçeve tartışıldı.",
-    "Toplantı sonrası açıklamalarda bulunan Kombos, Macinka ile \"karşılıklı ilgi alanları olan özellikle kültür, sivil koruma, savunma ve ekonomik değerler alanlarında ikili iş birliğinin daha da geliştirilmesi\" konusunda \"verimli görüşmeler\" gerçekleştirdiklerini belirtti. Schengen bölgesiyle ilgili olarak Çek Cumhuriyeti'nin \"yapıcı desteğine takdirlerini sunduğunu\" ifade eden Kombos, konunun şu an Avrupa Birliği Konseyi'nde görüşüldüğünü ve \"iş birliğinin devam etmesini\" beklediğini söyledi.",
-    "Güney Kıbrıs'ın Schengen'e kabul edilebilmesi için, Avrupa Komisyonu'nun adanın hazır olduğunu beyan etmesinin ardından, Çek Cumhuriyeti de dahil olmak üzere Schengen bölgesine üye olan 25 AB üyesinin tamamının oy birliğiyle karar vermesi gerekiyor. Ayrıca, adanın iki tarafını ayıran Yeşil Hat için özel düzenlemeler yapılmış durumda.",
-    "Schengen konusunun yanı sıra Kombos, Macinka ile \"genişleme, çok yıllı mali çerçeve, uyum politikası, enerji ve iklim politikası dahil olmak üzere ortak Avrupa Birliği önceliklerini\" görüştüklerini açıkladı. AB'nin 27 üye devletinin liderleri, ay sonundan önce bir anlaşmaya varma umuduyla önümüzdeki hafta Brüksel'de yeniden toplanacak. Fransa Cumhurbaşkanı Emmanuel Macron, müzakereleri bu yılın sonundan sonrasına taşımayacağını belirtti.",
-    "Nisan ayında Fransa'da cumhurbaşkanlığı seçimleri yapılacağı için Macron, yaklaşan seçimler nedeniyle Fransa adına müzakerelere devam etmeyi \"siyasi açıdan çok hassas\" buluyor. Aşırı sağcı aday Marine Le Pen'in Nisan seçimlerini kazanma ihtimalinin yüksek olması nedeniyle Avrupa liderleri, Le Pen göreve gelmeden önce bir anlaşma sağlamaya çalışıyor. Yunan hükümetine yakın üst düzey kaynaklar, Aralık toplantısı üzerindeki baskının arttığını ve mevcut koşulların bu tarihi son mühlet olarak belirlediğini ifade etti.",
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Avrupa Konseyi Başkanı Antonio Costa'nın kendilerine, \"Aralık ayında buluştuğumuzda, bütçe kararlaştırılıp hazır hale getirilene kadar kimsenin ayrılmayacağını ve Noel kutlaması olmayacağını\" söylediğini aktardı. Bu nedenle, liderlerin bütçe anlaşmasını netleştirmeye çalışacağı önümüzdeki zirvenin dört veya beş gün sürmesi bekleniyor.",
-    "Ancak uzun sürecek bir zirve, anlaşma garantisi taşımıyor. Geçen ayki Avrupa Konseyi zirvesi, Avusturya, Belçika, Danimarka, Finlandiya, Almanya, Hollanda ve İsveç gibi \"tutumlu\" devletlerin liderlerinin, Costa tarafından organize edilen küçük grup toplantılarını boykot etmesiyle gerginlikle sonuçlanmıştı. Costa'nın Cuma günü \"müzakere kutusu\" olarak bilinen yeni bir bütçe teklifi yayınlaması bekleniyor. Bu teklif, daha önce Rum Yönetimi ve İrlanda hükümetlerinin sunduğu tekliflerin ardından toplamda dördüncü, Costa'nın ise ikinci teklifi olacak. Bütçede, Avrupa Komisyonu'nun geçen yılki ilk teklifine kıyasla 200 milyar avronun üzerinde kesintiler yapılması öngörülüyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Schengen bölgesine katılımı için 25 AB üyesinin oy birliği şartı bulunuyor.",
-    "AB'nin 2028-2034 bütçesi için belirlenen kritik mühlet, Fransa'daki seçimler nedeniyle Aralık ayı sonu olarak belirlendi.",
-    "Yeni bütçe tekliflerinde, ilk taslağa oranla 200 milyar avroyu aşan ciddi kesintiler bekleniyor."
-   ],
-   "t": "2026-12-08T14:48:55.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/kombos-and-the-czech.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1rof0s3"
    ]
   }
  ]
