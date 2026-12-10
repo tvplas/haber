@@ -1,7 +1,50 @@
 {
- "guncel": "2026-12-10T10:28:20.639Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-10T10:52:56.941Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-3wzs6r",
+   "kat": "Güney",
+   "b": "Mağusa'da sahte kaza ve sigorta dolandırıcılığı operasyonu",
+   "s": "Mağusa'da sigorta şirketinden tazminat almak amacıyla sahte kaza düzenledikleri belirlenen altı kişi gözaltına alındı.",
+   "p": [
+    "Güney Kıbrıs'ta Organize Suçlarla Mücadele Müdürlüğü tarafından yürütülen operasyon kapsamında, Mağusa bölgesinde skenoterize edilmiş (düzenlenmiş) bir trafik kazasıyla ilgili altı kişi tutuklandı. Söz konusu operasyon, sigorta şirketinden tazminat elde etmek amacıyla gerçekleştirilen bir dolandırıcılık vakasına yönelik istihbaratın değerlendirilmesi sonucunda hayata geçirildi.",
+    "Gerçekleştirilen soruşturmaya göre, kaza 2 Kasım tarihinde Kavo Greko Caddesi'nde meydana geldi. Olay sırasında 41 yaşındaki bir kadına ait olan ve 43 yaşındaki eşi tarafından sürülen otomobil, 35 yaşındaki bir şahsın kullandığı kiralık bir araçla çarpıştı."
+   ],
+   "n": [
+    "Sigorta dolandırıcılığı gibi organize suç girişimlerinin kolluk kuvvetleri tarafından nasıl tespit edildiğini gösterir.",
+    "Sahte kaza düzenleyerek haksız kazanç elde etmeye çalışan kişilere yönelik yasal yaptırımların önemini vurgular."
+   ],
+   "t": "2026-12-10T10:26:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573126/astynomia_peripoliko_lemessos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-3wzs6r"
+   ]
+  },
+  {
+   "id": "gn-x1l3cb",
+   "kat": "Güney",
+   "b": "CDB müşterilerinin Tράπεζα Κύπρου'na entegrasyonu son aşamada",
+   "s": "CDB müşterilerinin Tράπεζα Κύπρου'na teknik entegrasyon süreci kapsamında 10 ve 12 Aralık tarihlerinde önemli hizmet kesintileri ve geçiş adımları uygulanıyor.",
+   "p": [
+    "CDB müşterilerinin Tράπεζα Κύπρου'na entegrasyon süreci son aşamaya girerken, 10 Aralık ve 12 Aralık tarihleri geçiş sürecinde iki kritik tarih olarak belirlendi. Yapılacak olan bu değişiklikler temel olarak banka hesaplarına erişimi, ödemelerin gerçekleştirilmesini ve banka kartlarının kullanımını kapsıyor. Bu kapsamda bankacılık işlemlerinde ve kart kullanımında önemli değişiklikler yaşanıyor.",
+    "Tράπεζα Κύπρου tarafından yapılan bilgilendirmeye göre, 10 Aralık Perşembe günü saat 14:30'da CDB'nin şubeleri ve elektronik bankacılık hizmetleri üzerinden müşteri hizmetleri sonlandırılacak. Aynı saat itibarıyla banka aracılığıyla ödeme alma ve gönderme olacağı da durdurulacak. Müşterilerin işlemlerini ve ödemelerini zamanında tamamlamaları, ayrıca gerek duyacakları bilgileri saklamaları isteniyor.",
+    "Belirtilen saatten, yani saat 14:30'dan sonra CDB hesaplarına gelen gelen ödemeler reddedilecek ve paralar gönderenlere iade edilecek. Aynı günün saat 15:00'inde ise CDB'nin kartları tamamen çalışmayı durduracak. Müşteriler, 10 Aralık Perşembe gününü 23:00'ten itibaren, yeni kartlarının aktivasyonunu tamamlamış ve PIN kodlarını almış olmaları koşuluyla POS cihazlarında alışveriş ve ATM'lerden nakit çekim için yeni Tράπεζα Κύπρου kartlarını kullanabilecekler.",
+    "Yapılacak işlemler, yeni karta aktarılan kullanılabilir tutar bazında gerçekleştirilecek. CDB müşterilerinin teknik entegrasyonu 12 Aralık Cumartesi günü saat 08:00 itibarıyla tamamlanacak. Bu saatten itibaren müşteriler, artık yeni IBAN numaralarını kullanarak Tράπεζα Κύπρου'nun 1bank elektronik bankacılık sistemi üzerinden hizmet alabilecekler."
+   ],
+   "n": [
+    "CDB müşterilerinin Tράπεζα Κύπρου'na geçiş sürecindeki kritik saatleri ve kesintileri öğrenmek için önemlidir.",
+    "Yeni IBAN ve 1bank dijital bankacılık sistemine geçiş için yapılacak işlemler hakkında rehberlik eder.",
+    "Yeni kartların kullanımı, PIN aktivasyonu ve tüzel kişilerin abonelik süreçleri hakkında bilgi sağlar."
+   ],
+   "t": "2026-12-10T10:24:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573125/boch_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-x1l3cb"
+   ]
+  },
   {
    "id": "gn-1xjb7db",
    "kat": "Güney",
@@ -70,6 +113,57 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-e3q077"
+   ]
+  },
+  {
+   "id": "gn-1gjrydm",
+   "kat": "Güney",
+   "b": "EACVI 2026 Kongresi'nde Kardiyovasküler Görüntüleme Yöntemlerinin Kombine Kullanımı Ele Alındı",
+   "s": "Milano'da düzenlenen EACVI 2026 kongresinde, tanısal doğruluğu ve hasta yönetimini artırmak amacıyla farklı kardiyovasküler görüntüleme yöntemlerinin birlikte kullanılmasına odaklanıldı.",
+   "p": [
+    "Milano şehrinde gerçekleştirilen EACVI 2026 kongresinin ana odak noktası, kardiyovasküler görüntüleme yöntemlerinin kombinasyon yoluyla etkin kullanımı oldu. Farklı tanısal metodların bir arada uygulanmasının, teşhis süreçlerindeki doğruluğu en üst seviyeye çıkarması ve hastaların klinik yönetimini daha başarılı hale getirmesi üzerinde duruldu.",
+    "Kongrenin oldukça kapsamlı olan bilimsel programı, toplamda 105 farklı bilimsel oturumdan meydana geldi. Program dahilinde ayrıca 110 adet pratik atölye çalışması organize edilirken, en yeni ve kritik bilimsel verilerin paylaşıldığı üç özel sunum oturumu da katılımcılarla buluşturuldu.",
+    "Etkinlik süresince, kardiyovasküler görüntüleme alanında temel teşkil eden dört ana yöntemin kullanımı üzerine özel bir vurgu yapıldı. Bu temel yöntemlerin klinik uygulama süreçlerindeki önemi ve bu metodların birbirini nasıl tamamladığı detaylı bir biçimde analiz edildi.",
+    "Kongre kapsamında tartışılan ana temalar arasında kalp yetmezliği, kardiyomiyopatiler ve kalp kapak hastalıkları gibi hayati sağlık sorunları yer aldı. Bunun yanı sıra, teşhis edilmesi oldukça zor olan karmaşık vakalar ile nadir görülen tanısal durumların araştırılmasına yönelik bilimsel yaklaşımlar kapsamlıca değerlendirildi.",
+    "Bilimsel programda, özellikle akut vakaların yönetiminde koroner BT anjiyografinin nasıl daha etkin kullanılabileceğine dair ayrı bilimsel oturumlar gerçekleştirildi. Bununla birlikte, antikanser tedavilerin sonucunda ortaya çıkabilen kardiyovasküler komplikasyonların değerlendirilmesi amacıyla kullanılan ileri görüntüleme teknikleri incelendi.",
+    "Avrupa Kardiyovasküler Görüntüleme Derneği, kongre boyunca sunulan tüm bilimsel çalışmaları ve akademik sunumları dijital bir platformda bir araya getirdi. Hazırlanan bu kapsamlı bilimsel içerikler, ESC 365 isimli elektronik platform üzerinden tüm sağlık profesyonellerinin ve ilgililerin erişimine açıldı."
+   ],
+   "n": [
+    "Kardiyovasküler hastalıklarda tanı doğruluğunun artırılması hedefleniyor.",
+    "Kanser tedavilerinin kalp üzerindeki yan etkilerinin izlenmesi için yeni yöntemler sunuluyor.",
+    "Modern görüntüleme tekniklerinin kombinasyonuyla hasta yönetiminde daha etkili stratejiler geliştiriliyor."
+   ],
+   "t": "2026-12-10T10:15:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kardiaggeiaki_apeikonisi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1gjrydm"
+   ]
+  },
+  {
+   "id": "gn-h681ny",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs biyokütle geri dönüşümünde AB lideri ancak genel döngüsellik oranı düşüyor",
+   "s": "Güney Kıbrıs, 2025 yılında biyokütle geri dönüşümünde Avrupa Birliği'nde birinci sıraya yerleşirken, genel döngüsel malzeme kullanım oranı üst üste üçüncü kez gerileyerek yüzde 6,2'ye düştü.",
+   "p": [
+    "Eurostat verilerine göre Güney Kıbrıs'ın döngüsel malzeme kullanım oranı, 2022 yılında ulaştığı yüzde 8,3'lük zirvenin ardından düşüş eğilimine girdi. Bu oran 2023 yılında yüzde 7,5, 2024 yılında yüzde 6,5 ve 2025 yılında ise yüzde 6,2 olarak kaydedildi. Ekonomide geri dönüştürülmüş kaynakların kullanımındaki zorluklar bu rakamlarla ortaya çıktı.",
+    "Döngüsellik oranı, bir ekonomide kullanılan malzemelerin ne kadarının geri dönüştürülmüş kaynaklardan geldiğini ölçerek ham maddeye bağımlılığı gösteriyor. Güney Kıbrıs'ın uzun vadeli performansına bakıldığında, oran 2017'de yüzde 2,4, 2020'de yüzde 3,8 ve 2021'de yüzde 5,8 olarak gerçekleşmişti. Buna rağmen ada, yüzde 10,9 ile yüzde 12,3 arasında değişen Avrupa Birliği ortalamasının oldukça altında kaldı.",
+    "Avrupa Birliği genelinde 2025 yılında kullanılan malzemelerin yüzde 11,8'i geri dönüştürülmüş kaynaklardan geldi ve bu oran 2024'e göre 0,5 puan azaldı. Birliğin genel oranı, geri dönüştürülmüş malzemelerin toplam kullanımın yüzde 11,2'sini oluşturduğu 2015 yılına göre daha yüksek seyrediyor. Bu veriler, üretim ve tüketimle ilgili çevresel maliyetleri sınırlamak için malzemelerin geri kazanıldığı bir ekonomik modele geçişin önemini vurguluyor.",
+    "İş dünyası için döngüselliğin artması, atığa dönüşecek malzemelerden değer elde etme imkanı sunarken yeni ham madde tedarik risklerini ve maliyetlerini azaltıyor. AB genelinde en yüksek döngüsellik oranına yüzde 29,5 ile Hollanda sahip olurken, onu yüzde 23,5 ile Belçika ve yüzde 21,8 ile Malta izledi. Listenin sonunda ise yüzde 1,4 ile Romanya, yüzde 2,2 ile İrlanda ve yüzde 3,4 ile Portekiz yer aldı.",
+    "2015 ile 2025 yılları arasındaki on yıllık süreçte, 22 AB üye ülkesinde döngüsellik oranları artsa da ilerleme farklılıklar gösterdi. En büyük artış yüzde 17,2 ile Malta'da, ikinci büyük artış ise yüzde 10 ile Estonya'da kaydedildi. İsveç'in oranı yüzde 6,7 ile sabit kalırken; Polonya 5,1 puan, Finlandiya 1,6 puan, Fransa 0,9 puan ve Romanya 0,3 puanlık düşüşler yaşadı.",
+    "Malzeme türlerine göre bakıldığında Güney Kıbrıs, 2025 yılında yüzde 26,8 ile biyokütle döngüselliğinde AB'nin zirvesine yerleşti. Bu durum, Güney Kıbrıs ekonomisinde kullanılan biyokütle malzemelerinin dörtte birinden fazlasının geri dönüştürülmüş kaynaklardan geldiğini gösteriyor. Ancak bu başarı, genel döngüsellik performansının zayıflığıyla tezat oluşturuyor.",
+    "AB genelinde malzeme bazlı oranlarda metal cevherleri yüzde 23,1 ile ilk sırada, ardından metal dışı mineraller yüzde 13,8, biyokütle yüzde 9,2 ve fosil enerji malzemeleri yüzde 3,8 ile geliyor. Metal cevherlerinde Macaristan yüzde 97,9 ile, metal dışı minerallerde Hollanda yüzde 53,9 ile ve fosil enerji malzemelerinde Letonya yüzde 10,6 ile lider oldu. Güney Kıbrıs için temel hedef, biyokütledeki başarısını genel döngüsellik oranına yansıtmak olacaktır."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın biyokütle geri dönüşümünde AB lideri olması, belirli sektörlerdeki yüksek potansiyelini kanıtlıyor.",
+    "Genel döngüsellik oranındaki sürekli düşüş, ekonominin ham maddeye bağımlılığının devam ettiğini gösteriyor.",
+    "Döngüsel ekonomi modelleri, işletmeler için maliyetleri düşürme ve çevresel etkileri azaltma fırsatı sunuyor."
+   ],
+   "t": "2026-12-10T10:13:25.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/recycling.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-h681ny"
    ]
   },
   {
@@ -194,6 +288,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-15elxmb"
+   ]
+  },
+  {
+   "id": "gn-le7mo7",
+   "kat": "Güney",
+   "b": "Posta paketlerinde ve havalimanlarında tabanca ve uyuşturucu ele geçirildi",
+   "s": "Güney Kıbrıs'ta Gümrük Dairesi ile Uyuşturucularla Mücadele Birimi ortak operasyon düzenleyerek posta paketleri ve yolcu bagajlarında yasaklı maddeler ve silah buldu.",
+   "p": [
+    "Güney Kıbrıs'ta Gümrük Dairesi, Uyuşturucularla Mücadele Birimi (YKAN) ile iş birliği içinde ortak bir haftalık operasyon gerçekleştirdi. 30 Kasım 2026 Pazartesi gününden 4 Aralık 2026 Cuma gününe kadar süren bu operasyon 'POST & PARCELS' adıyla yürütüldü. Operasyon, ülkeye uyuşturucu madde sokulmasını önlemeye yönelik koordine eylemler kapsamında hayata geçirildi.",
+    "Operasyonun birincil hedefi posta ve kurye şirketlerine ait paketlerin denetlenmesiydi. Ancak kontroller bununla sınırlı kalmayarak Larnaka ve Baf havalimanlarındaki yolcu kontrollerini de kapsayacak şekilde genişletildi. Başarıyla sonuçlanan operasyon sırasında, risk analizine dayalı olarak koliler ile yolcu bagajlarına yönelik yoğun X-ray ve fiziki kontroller gerçekleştirildi.",
+    "Yapılan bu denetimler sonucunda elde edilen en önemli bulgular arasında çeşitli yasaklı ve kaçak maddeler yer aldı. Yetkililer operasyon süresince tespit edilen bulguların detaylarını kamuoyuyla paylaştı. Gerçekleştirilen bu sıkı denetimler, yasa dışı faaliyetlerin boyutlarını bir kez daha gözler önüne serdi.",
+    "Söz konusu operasyonun sonuçları, yasaklı maddelerin veya gümrüksüz ürünlerin ithalatı ile nakli girişimlerinin günlük bir olgu olduğunu kanıtladı. Bu yasa dışı eylemlere karışan kişilerin, sevkiyatları yasadışı bir şekilde gerçekleştirmek için her türlü aracı ve yöntemi kullandığı görüldü.",
+    "Diğer taraftan Gümrük Dairesi, Uyuşturucularla Mücadele Birimi ile sıkı bir iş birliği ve ortak hedefler doğrultusunda hareket ettiğini belirtti. İki kurum, toplumun korunması ve devlet gelirlerinin güvence altına alınması amacıyla giriş ve çıkış noktalarındaki bu faaliyetleri sınırlama konusunda kararlılıklarını vurguladı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki havalimanları ve posta merkezlerinde güvenlik önlemlerinin ve denetimlerin artırıldığını gösterir.",
+    "Uyuşturucu ve kaçakçılıkla mücadelede kurumlar arası iş birliğinin önemini ve kararlılığını ortaya koyar.",
+    "Yasa dışı ürün sevkiyatında kullanılan yöntemlerin çeşitliliğine karşı yürütülen operasyonların sonuçlarını özetler."
+   ],
+   "t": "2026-12-10T09:44:00.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/Operation-POST-PARCELS_CUSTOMS_DAOE-YKAN_20261210.jpg-e1796895739592.jpeg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-le7mo7"
    ]
   },
   {
@@ -5122,129 +5240,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-11dwkw8"
-   ]
-  },
-  {
-   "id": "gh-1ot4gvs",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da Uluslararası Savaş Karşıtı Kısa Filmler Festivali düzenleniyor",
-   "s": "Baraka Kültür Merkezi, 12 ülkeden 11 kısa filmin yer alacağı savaş karşıtı temalı özel bir festivale ev sahipliği yapmaya hazırlanıyor.",
-   "p": [
-    "Baraka Kültür Merkezi, dünya genelinde barış mesajı veren yapımları izleyiciyle buluşturmak amacıyla Uluslararası Savaş Karşıtı Kısa Filmler Festivali'ni organize ediyor. Etkinlik kapsamında toplamda 12 farklı ülkeden seçilen 11 kısa film beyaz perdeye yansıtılacak.",
-    "Festival kapsamındaki film gösterimleri Lefkoşa'da gerçekleştirilecek. Etkinlik takvimi 12 Aralık Cumartesi ve 15 Aralık Salı akşamları olmak üzere iki ayrı oturum şeklinde planlandı.",
-    "Gösterimlerin her iki akşamda da saat 19.00'da Baraka Kültür Merkezi'nde başlaması öngörülüyor. İzleyiciler için herhangi bir bilet veya ücret uygulaması bulunmuyor; etkinlik tamamen ücretsiz olarak takip edilebilecek.",
-    "Festival programında Fransa, Makedonya, Çin, Almanya, Romanya, Rusya-Özbekistan, Türkiye, Polonya, Afganistan, İran ve Sudan gibi ülkelerden gelen yapımlar yer alıyor. Bu geniş yelpazeli seçki, savaşın farklı coğrafyalardaki etkilerini sinematik bir dille ele almayı hedefliyor.",
-    "Film gösterimlerinin ardından izleyicilerin katılımıyla söyleşi programları düzenlenecek. Bu oturumlar, izlenen filmlerin temaları üzerine derinlemesine tartışma ve değerlendirme yapma imkânı sunacak."
-   ],
-   "n": [
-    "Farklı ülkelerden gelen yapımlarla savaşın küresel etkilerine dair sinematik bir bakış açısı sunuyor.",
-    "Ücretsiz ve söyleşi destekli yapısıyla sanatseverlere interaktif bir izleme deneyimi vadediyor."
-   ],
-   "t": "2026-12-09T14:09:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155140.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1ot4gvs"
-   ]
-  },
-  {
-   "id": "gn-1v4ii3n",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yapay zeka kullanımı bir yılda iki katından fazla arttı",
-   "s": "Güney Kıbrıs'taki işletmelerde yapay zeka kullanımı 2025'te yüzde 9,3 iken 2026'da yüzde 20,2'ye yükseldi.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi tarafından açıklanan verilere göre, işletmelerde yapay zeka teknolojilerinin kullanımı bir yıl içerisinde önemli bir artış gösterdi. 2025 yılında yüzde 9,3 olan kullanım oranı, 2026 itibarıyla yüzde 20,2 seviyesine ulaştı. Bilişim teknolojileri ve e-ticaret kullanımı üzerine yapılan araştırma, her ölçekten işletmenin dijitalleşme sürecini hızlandırdığını, ancak büyük ölçekli firmaların kullanım oranlarında başı çektiğini ortaya koydu.",
-    "Yapay zeka teknolojileri; metin analizi, bilgisayarlı görü, konuşma tanıma, doğal dil işleme, makine öğrenimi ve derin öğrenme gibi alanları kapsıyor. İşletmeler bu teknolojileri özellikle veri analizi, tahminleme ve karar destek süreçlerinde kullanıyor. Yapay zekanın en yaygın kullanım alanı yüzde 9,7 ile yönetim ve idari süreçlerin organizasyonu olurken, bunu yüzde 9,4 ile pazarlama ve satış faaliyetleri takip ediyor.",
-    "İşletmelerin dijitalleşme süreçlerinde bulut bilişim hizmetleri de önemli bir yer tutuyor. 2026 yılında işletmelerin yüzde 56,8'i bulut bilişim hizmetlerinden yararlandı. En çok tercih edilen bulut hizmetleri arasında yüzde 55,4 ile e-posta, yüzde 51,5 ile güvenlik yazılımları, yüzde 50,5 ile ofis yazılımları ve yüzde 48,5 ile dosya depolama çözümleri öne çıkıyor.",
-    "Siber güvenlik önlemleri konusunda işletmelerin büyük çoğunluğu temel tedbirleri uyguluyor. Firmaların yüzde 86,2'si güçlü şifreler kullanırken, yüzde 71,7'si yedekleme yapıyor, yüzde 65,2'si ağ erişim kontrolü sağlıyor ve yüzde 52,1'i VPN kullanıyor. Ancak çok faktörlü kimlik doğrulama, veri şifreleme ve biyometrik yöntemler gibi daha ileri düzey güvenlik önlemlerinin kullanım oranları henüz daha düşük seviyelerde kalıyor.",
-    "E-ticaret faaliyetlerinde ise 2025 yılında işletmelerin yüzde 24,1'i elektronik sipariş aldı. Bu siparişlerin yüzde 23,7'si web siteleri veya uygulamalar üzerinden, yüzde 1,4'ü ise elektronik veri değişimi (EDI) sistemleri aracılığıyla gerçekleşti. Siparişlerin yüzde 22,4'ü bireysel tüketicilerden, yüzde 10,8'i ise diğer işletmelerden veya kamu kurumlarından geldi.",
-    "İşletme yazılımları kullanımında ise ERP (Kurumsal Kaynak Planlaması) yüzde 46,5 ile ilk sırada yer alıyor. Bunu yüzde 38,7 ile CRM (Müşteri İlişkileri Yönetimi) ve yüzde 24 ile BI (İş Zekası) yazılımları takip ediyor. Ayrıca işletmelerin yüzde 32,5'i kendi personeli aracılığıyla veri analizi yaparken, yüzde 15,1'i bu hizmeti dış kaynaklardan temin ediyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki işletmelerin dijital dönüşüm hızını ve teknolojik adaptasyon kapasitesini gösterir.",
-    "Yapay zeka ve bulut bilişim gibi modern teknolojilerin iş dünyasındaki yaygınlığını ve sektörel önceliklerini ortaya koyar.",
-    "İşletmelerin siber güvenlik konusundaki mevcut durumunu ve dijitalleşme ile birlikte artan risk yönetimi ihtiyacını vurgular."
-   ],
-   "t": "2026-12-09T14:06:35.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/09/texniti_noimosini_shutterstock.jpg.webp",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1v4ii3n"
-   ]
-  },
-  {
-   "id": "gh-6dmxyx",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da uyuşturucu operasyonu: Bir kişi cezaevine gönderildi",
-   "s": "Lefkoşa'da gerçekleştirilen ev aramasında 60 gram şüpheli madde ele geçirildi; zanlı, yasal statüsünün bulunmaması nedeniyle cezaevine gönderildi.",
-   "p": [
-    "Lefkoşa'da kanunsuz uyuşturucu madde alma ve tasarruf suçlamalarıyla gözaltına alınan M.A. isimli şahıs, yeniden hakim karşısına çıkarıldı. Mahkeme, zanlının iki ayı aşmamak kaydıyla cezaevine gönderilmesine karar verdi.",
-    "Polis ekipleri, 27 Kasım 2026 tarihinde saat 13.00 ile 13.50 saatleri arasında zanlının Lefkoşa'daki ikametgahında mahkeme emriyle bir arama gerçekleştirdi. Yapılan detaylı incelemeler sonucunda çok sayıda şüpheli madde ele geçirildi.",
-    "Zanlının sırt çantasında yapılan aramada, satışa hazır olduğu değerlendirilen 26 paket içerisinde yaklaşık 30 gram ve iki ayrı poşette yaklaşık 20 gram Hint keneviri türü uyuşturucu olduğuna inanılan madde bulundu. Ayrıca zanlının yatak odasında yapılan aramalarda beş ayrı paket içerisinde yaklaşık 10 gram daha şüpheli madde tespit edildi.",
-    "Ele geçirilen toplam 60 gramlık maddeler polis tarafından emare olarak alındı. Polis ekipleri, maddelerin analiz edilmek üzere, ambalajların ise parmak izi incelemesi için ilgili birimlere gönderildiğini ifade etti.",
-    "Daha önce iki kez mahkemeye çıkarılan ve toplam 11 gün ek tutukluluk süresi verilen zanlının, ülkede ikamet izni olmadan bulunduğu tespit edildi. Soruşturmanın zanlının etki edebileceği kısmının tamamlandığını belirten polis, dava dosyasının hazırlanması için iki ayı aşmayan bir süre talep etti.",
-    "Zanlının avukatı talep edilen süreye itiraz ederken, polis birimleri inceleme yapan merkezlerdeki yoğunluk nedeniyle bu süreye ihtiyaç duyulduğunu vurguladı. Mahkeme, sunulan şahadeti değerlendirerek zanlının iki ayı aşmayan bir süreyle cezaevine gönderilmesine hükmetti."
-   ],
-   "n": [
-    "Lefkoşa genelinde uyuşturucu madde ticaretine yönelik yürütülen denetimlerin kapsamını göstermektedir.",
-    "Ülkede yasal ikamet izni bulunmayan şahısların karıştığı suçların yargı sürecindeki işleyişi hakkında bilgi vermektedir."
-   ],
-   "t": "2026-12-09T14:05:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/lefkosa-cezaevi.jpg",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "6dmxyx"
-   ]
-  },
-  {
-   "id": "gn-1r5s063",
-   "kat": "Güney",
-   "b": "Avrupa Gastrointestinal Endoskopi Derneği'nden endoskopi için yeni kılavuz",
-   "s": "Avrupa Gastrointestinal Endoskopi Derneği (ESGE), hangi durumlarda endoskopik incelemelerin klinik bir fayda sağlamayacağını belirleyen güncellenmiş bir bildiri yayımladı.",
-   "p": [
-    "Avrupa Gastrointestinal Endoskopi Derneği (ESGE), endoskopik incelemelerin klinik açıdan ek bir fayda sağlamadığı durumları detaylandıran güncellenmiş bir pozisyon bildirisi yayımladı. Endoscopy dergisinde yer alan bu bilimsel metin, derneğin 2020 yılında başlattığı benzer bir girişimin güncellenmiş halini oluşturuyor.",
-    "Yayımlanan yeni tavsiyeler oldukça geniş bir yelpazeyi kapsıyor. Bu kapsamda gastroskopi, kolonoskopi, endoskopik ultrasonografi, kapsül endoskopisi ve endoskopik retrograd kolanjiyopankreatografi (ERCP) gibi yöntemlerin yanı sıra çeşitli tedavi edici endoskopik işlemler de değerlendirmeye alınıyor.",
-    "Bilimsel ekip, mevcut kanıta dayalı tavsiyeleri endoskopinin gerekli olmayabileceği dört ana kategori altında topladı. Bu sınıflandırma, hangi vakalarda işlemin gereksiz görülebileceğine dair net bir çerçeve sunmayı amaçlıyor.",
-    "Düşük klinik değere sahip endoskopik incelemelerin önlenmesi, hastaların gereksiz yere yaşadığı sıkıntıların azaltılmasına yardımcı olabilir. Ayrıca bu yaklaşım, hastaların invaziv işlemlerle ilişkili risklere maruz kalmasını engellerken sağlık hizmetleri üzerindeki yükü de hafifletmeyi hedefliyor.",
-    "ESGE, konuyu çevresel bir perspektifle de ele alıyor. Gereksiz endoskopilerin önlenmesinin, sarf malzemesi tüketimini, enerji kullanımını ve diğer tıbbi kaynakların harcanmasını sınırlandıracağı vurgulanıyor.",
-    "Derneğin sunduğu bu tavsiyelerin temel hedefi, gerekli incelemelere erişimi kısıtlamak değildir. Aksine, bu işlemlerden gerçek anlamda fayda görmesi beklenen hastaların kanıta dayalı yöntemlerle belirlenmesi amaçlanmaktadır."
-   ],
-   "n": [
-    "Gereksiz tıbbi müdahalelerin önlenmesiyle hastaların invaziv işlemlerden kaynaklanan risklere maruz kalması engelleniyor.",
-    "Sağlık sistemlerindeki iş yükünün azaltılması ve kaynakların daha verimli kullanılması hedefleniyor.",
-    "Tıbbi atıkların ve enerji tüketiminin azaltılmasıyla sağlık hizmetlerinin çevresel etkileri minimize ediliyor."
-   ],
-   "t": "2026-12-09T14:05:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/gastrointestinal-endoscopy-.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1r5s063"
-   ]
-  },
-  {
-   "id": "gn-1czvrc6",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Bakanlar Kurulu Yeni Öğretmen Atama Yasasını Onayladı",
-   "s": "Rum Yönetimi Bakanlar Kurulu tarafından onaylanan yeni öğretmen atama yasası, 2028-2029 eğitim öğretim yılından itibaren uygulanmaya başlanacak.",
-   "p": [
-    "Rum Yönetimi Bakanlar Kurulu, yeni öğretmen atama yasasını onayladı. Söz konusu yasa ve düzenlemeler Rum Temsilciler Meclisi'ne sevk edilirken, uygulama süreci 2028-2029 eğitim öğretim yılından itibaren başlayacak.",
-    "Bakanlar Kurulu toplantısının ardından açıklamalarda bulunan Rum Eğitim Bakanı Athena Mihailidu, alınan kararı eğitim sisteminin modernleşmesi yolunda bir adım ve \"önemli bir kurumsal müdahale\" olarak tanımladı. Mihailidu, öğretmen seçimine yönelik yeni yöntemin sistemin etkinliği için belirleyici bir faktör olduğunu ve öncelikle sunulan eğitimin kalitesini ilgilendirdiğini belirtti.",
-    "Rum Eğitim Bakanı Mihailidu, 2015 tarihli mevzuatın aday listesini yani atama bekleme listesini Eylül 2027'de sona erdirdiğini hatırlattı. Personel istihdamında sorunsuz bir geçiş sağlamak ve yeni sistemin uygulanmasında tespit edilen zayıflıkları gidermek için hükümetin bu düzenlemeyi yapmaya mecbur olduğunu ifade etti.",
-    "Bakanlığın önerisinin, halihazırda kamu okullarında görev yapan öğretmenlerin katkı ve deneyimlerini tanıdığını belirten Mihailidu, aynı zamanda sistemin liyakat esaslı yapısının ve yeni nesil öğretmenlerin fırsatlara erişiminin korunduğunu söyledi. Yasadaki temel değişikliklerin, liyakat, eşit muamele ve yasallık ilkelerine dayalı atama listesi üzerinden yürütülecek tek bir kalıcı atama prosedürünü içerdiğini ekledi.",
-    "Rum Yönetimi'nin ayrıca, deneyimli öğretmenlerin acil ihtiyaçları karşılamak amacıyla kamu okullarında çalışmaya devam edebilmesi için daha geniş kapsama kriterleri içeren kapalı bir öğretmen sicili oluşturacağını açıkladı. Diğer değişiklikler arasında 2036 yılından itibaren yapılacak yazılı sınavlarda istatistiksel işlemin kaldırılması, sınavların üç yılda bir yapılması ve notlandırma sisteminin altı yıl geçerli olması yer alıyor. Ayrıca adayların sadece performanslarını artırmak istedikleri derslerden yeniden sınava girebilmeleri sağlanacak.",
-    "Önerilen yasanın aylarca süren istişarelerin sonucu olduğunu vurgulayan Mihailidu, reformun temel felsefesini, anayasal ve yasal çerçeveye saygıyı koruyarak ilgili kurumların önerilerinin önemli bir kısmının yasaya dahil edildiğini belirtti. \"Yasa ve düzenlemelerin Meclis'e sunulmasıyla birlikte diyalog aktif kalmaya devam ediyor\" diyen Bakan, eğitim örgütleri ve diğer kurumların önerilerine açık olduklarını ve zamanın sınavına dayanacak \"yasal olarak güvence altına alınmış, adil çözümler\" bulmayı hedeflediklerini ekledi.",
-    "Öğretmen sendikalarının güçlü tepkileri karşısında yeni sistemin uygulanıp uygulanamayacağı sorusuna yanıt veren Mihailidu, \"1 Eylül 2027 tarihine kadar yeni sistemden hiçbir şey uygulanmayacak\" açıklamasını yaptı. 2015 mevzuatına göre tüm ihtiyaçların Ağustos 2027'ye kadar mevcut sistemle karşılanacağını, yeni yasanın ise 2027'yi değil, 2028 eğitim yılının ihtiyaçlarını kapsayacağını belirtti. Eylül 2027'de başlayacak eğitim yılı ihtiyaçlarının mevcut mevzuatla karşılanacağını, ancak 1 Eylül 2027'den sonra ortaya çıkacak ve genellikle toplam ihtiyaçların yaklaşık yüzde 10'una tekabül eden acil ihtiyaçların yeni düzenleme ile karşılanacağını söyledi. İlgili sınavların mevzuatta öngörüldüğü üzere Kasım 2027'de yapılacağını belirten Mihailidu, \"Tüm bunlar 2015'ten beri bilinmektedir\" dedi ve sendikaların geçmişte sunduğu değişiklik taleplerinin büyük bir kısmının zaten yasaya dahil edildiğini ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki öğretmen atama sisteminde liyakat esaslı köklü bir değişikliğe gidiliyor.",
-    "2027 yılında sona erecek olan bekleme listesi sonrası personel istihdamında süreklilik hedefleniyor.",
-    "Sınav sisteminde geçerlilik süreleri ve yeniden sınav imkanları gibi önemli düzenlemeler yapılıyor."
-   ],
-   "t": "2026-12-09T14:02:34.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/09/Education-Minister-Athena-Michaelidou-Apostolos-Loukas-Special-School-2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1czvrc6"
    ]
   }
  ]
