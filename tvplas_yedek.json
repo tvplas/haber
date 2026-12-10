@@ -1,7 +1,127 @@
 {
- "guncel": "2026-12-10T04:08:23.511Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-10T04:23:33.392Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-11d65uz",
+   "kat": "Güney",
+   "b": "Kış aylarında parmaklarda oluşan şişlik ve kaşıntı: Soğuk ısırığı nedir?",
+   "s": "Kış aylarında soğuğa maruz kaldıktan sonra parmaklarda görülen kızarıklık, şişlik ve kaşıntı hissi, soğuk ısırığı olarak bilinen bir cilt reaksiyonuna işaret ediyor.",
+   "p": [
+    "Kış aylarında soğuk havaya maruz kaldıktan sonra sıcak bir ortama girildiğinde el veya ayak parmaklarında kızarıklık, şişme, kaşıntı ve rahatsız edici bir yanma hissi oluşabilmektedir. Bu belirtiler, soğuk ısırığı olarak adlandırılan ve genellikle kış aylarında gözlemlenen bir cilt reaksiyonu ile ilişkilendirilmektedir.",
+    "Soğuk ısırığı, cildin altındaki küçük kan damarlarının soğuğa ve ardından tekrar ısınmaya verdiği tepki sonucunda meydana gelmektedir. Bu durum, düşük sıcaklıklara maruz kaldıktan birkaç saat sonra ortaya çıkabilmektedir.",
+    "Söz konusu reaksiyon en sık el ve ayak parmaklarında görülmekle birlikte, vücudun diğer bölgelerinde de ortaya çıkması mümkündür. Genellikle herhangi bir müdahaleye gerek kalmadan iki ila üç hafta içerisinde kendiliğinden iyileşme göstermektedir.",
+    "Tıbbi değerlendirme, belirtilerin geçmediği, sık sık tekrarladığı veya irin oluşumu ya da ateş gibi enfeksiyon belirtilerinin görüldüğü durumlarda gereklidir. Özellikle şeker hastalığı olan bireylerin bu konuda daha dikkatli olmaları önem arz etmektedir."
+   ],
+   "n": [
+    "Kış aylarında sıkça karşılaşılan soğuk ısırığı belirtilerinin doğru tanımlanmasını sağlar.",
+    "Hangi durumlarda tıbbi yardım alınması gerektiği konusunda rehberlik eder.",
+    "Diyabet hastaları gibi risk grubundaki bireyler için uyarıcı bilgiler içerir."
+   ],
+   "t": "2026-12-10T04:20:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/hionistres.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-11d65uz"
+   ]
+  },
+  {
+   "id": "gn-1xgiwib",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta kış geri döndü: Soğuk hava, don ve fırtına uyarısı",
+   "s": "Güney Kıbrıs genelinde etkili olan soğuk hava dalgasıyla birlikte yüksek kesimlerde kar yağışı görülürken, hafta sonuna doğru fırtınalı bir hava bekleniyor.",
+   "p": [
+    "Güney Kıbrıs'ta etkili olan zayıf yüksek basınç sistemi nedeniyle hava durumu kış koşullarına döndü. Bugün parçalı bulutlu bir havanın hakim olması beklenirken, yer yer yağışlar görülecek; yüksek kesimlerde ise karla karışık yağmur veya kar yağışı ihtimali bulunuyor.",
+    "Gün içerisinde sıcaklıkların iç kesimlerde 16, kıyı bölgelerinde 18 ve yüksek dağlık kesimlerde 6 derece civarında seyretmesi öngörülüyor. Rüzgarların güneybatıdan kuzeybatıya doğru esmesi ve 3 ile 4 Beaufort şiddetinde olması beklenirken, denizlerin ise hafif dalgalı olacağı tahmin ediliyor.",
+    "Akşam saatlerinde hava parçalı bulutlu olacak, özellikle güney ve doğu bölgelerinde yerel yağışlar görülecek. Gece sıcaklıkları iç kesimlerde 3, kıyılarda 7 ve yüksek dağlık kesimlerde 1 dereceye kadar düşecek; dağlık, yarı dağlık ve iç kesimlerin bazı noktalarında don olayı yaşanması bekleniyor.",
+    "Cuma ve Cumartesi günleri hava zaman zaman çok bulutlu olacak, özellikle batı ve dağlık bölgelerde yerel yağışlar ve münferit fırtınalar görülecek. Pazar günü ise havanın genel olarak bulutlu olması ve öğleden sonra yer yer şiddetli yağışlar ile fırtınaların etkili olması tahmin ediliyor.",
+    "Sıcaklıkların Cuma günü bir miktar artması ve hafta sonu boyunca iklimsel ortalamalar seviyesinde seyretmesi bekleniyor. Meteorolojik verilerin açıklandığı sırada Trodos Meydanı'ndaki kar kalınlığının 5 santimetreye ulaştığı kaydedildi."
+   ],
+   "n": [
+    "Yüksek kesimlerdeki don ve kar yağışı nedeniyle sürücülerin ve bölge sakinlerinin dikkatli olması gerekiyor.",
+    "Hafta sonu beklenen fırtınalı hava koşulları, dış mekan planlamaları için önem arz ediyor."
+   ],
+   "t": "2026-12-10T04:15:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572892/kryo.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1xgiwib"
+   ]
+  },
+  {
+   "id": "gn-hgtng1",
+   "kat": "Güney",
+   "b": "Lakatamia'da Araç Yakma Olayıyla İlgili Dört Kişi Gözaltına Alındı",
+   "s": "Güney Kıbrıs'ın Lakatamia bölgesinde bir aracın yakılmasıyla ilgili yürütülen soruşturma kapsamında dört kişi yakalandı.",
+   "p": [
+    "Güney Kıbrıs'ta yer alan Lakatamia bölgesinde meydana gelen bir araç yakma olayıyla ilgili emniyet güçleri tarafından operasyon düzenlendi. Yürütülen soruşturmalar sonucunda olayla bağlantılı olduğu belirlenen toplam dört kişi gözaltına alındı.",
+    "Söz konusu araç yakma eyleminin 27 Kasım 2026 tarihinde Lakatamia bölgesinde gerçekleştirildiği kaydedildi. Emniyet birimleri, olayın ardından faillerin tespit edilmesi için kapsamlı bir inceleme başlattı.",
+    "Soruşturma çerçevesinde, mahkeme tarafından çıkarılan yakalama kararları doğrultusunda dün üç kişi daha yakalanarak gözaltına alındı. Gözaltına alınan bu kişilerin yaşlarının iki tanesinin 18, bir tanesinin ise 22 olduğu açıklandı.",
+    "Yakalanan şüphelilerin bugün Lefkoşa'nın güneyindeki Bölge Mahkemesi'ne çıkarılması bekleniyor. Mahkemede, şüpheliler hakkında tutuklama emirlerinin düzenlenmesi talebiyle işlem yapılacak."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta kamu güvenliğini tehdit eden kundaklama olaylarına karşı yürütülen adli sürecin detaylarını ortaya koyması.",
+    "Lakatamia bölgesinde gerçekleşen suçla ilgili şüphelilerin yakalanarak yargı sürecine aktarılması."
+   ],
+   "t": "2026-12-10T04:12:18.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/08/b_bemprismos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-hgtng1"
+   ]
+  },
+  {
+   "id": "gn-yhj6z2",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta oyun sektörü ile üniversite iş birliği güçleniyor",
+   "s": "Beyrut Amerikan Üniversitesi – Mediterraneo ve Kıbrıs Oyun Yapımcıları Derneği, öğrencilerin sektörle bağlarını güçlendirmek için stratejik bir iş birliği anlaşması imzaladı.",
+   "p": [
+    "Beyrut Amerikan Üniversitesi – Mediterraneo (AUB Mediterraneo) ile Kıbrıs Oyun Yapımcıları Derneği (CYGMA), üniversite öğrencileri ile Güney Kıbrıs'taki video oyun sektörü arasındaki bağları güçlendirmek amacıyla bir anlaşma imzaladı. Bu iş birliği, öğrencilere staj imkanları, uygulamalı projeler ve ortak araştırma fırsatları sunmayı hedefliyor.",
+    "İmzalanan mutabakat zaptı, üniversite ile Güney Kıbrıs'taki oyun şirketlerini temsil eden ve onları uluslararası oyun endüstrisiyle buluşturan kâr amacı gütmeyen dernek arasındaki iş birliği için bir çerçeve oluşturuyor. Anlaşma kapsamında, öğrencilerin CYGMA üyesi şirketlerde staj yapma olanakları araştırılacak ve oyun geliştiricileri, konuk konuşmacı veya atölye lideri olarak üniversite eğitimine katkıda bulunmaya davet edilecek.",
+    "Öğrenciler, sektör profesyonellerinin rehberliğinde projeler üzerinde çalışma şansı bularak oyun geliştirme süreçlerinin pratik gereksinimlerini yakından tanıyacaklar. Ayrıca üniversite ve oyun şirketleri, işverenlerin yeni personel alımlarında aradığı beceri ve deneyimler üzerine düzenli istişarelerde bulunacaklar.",
+    "İş birliğinin bir diğer önemli ayağını ise oyunlar ve interaktif medya üzerine yapılacak ortak araştırmalar oluşturuyor. Bu kapsamda oyun tasarımı, genişletilmiş gerçeklik ve oyunlarda yapay zeka kullanımı gibi konuların araştırılması planlanıyor.",
+    "AUB Mediterraneo Rektörü Wassim El Hajj, üniversite olarak yerel endüstrilerle hem araştırmacıları hem de uygulayıcıları ilgilendiren konularda ilişkiler kurmanın görevlerinin bir parçası olduğunu belirtti. El Hajj, CYGMA ile birlikte oyun geliştiricilerinin uzmanlığını öğrenci projelerine taşımayı ve yerel stüdyolarla oyun geliştirme süreçlerindeki pratik sorular üzerine araştırmalar yapmayı hedeflediklerini ifade etti.",
+    "CYGMA Genel Müdürü Andrey Ivashentsev ise anlaşmanın, üniversiteye sektörde faaliyet gösteren şirketlerin biriktirdiği deneyime erişim imkanı sağlayacağını vurguladı. Ivashentsev, \"Güney Kıbrıs'taki oyun şirketleri, erken aşama fikirlerin test edilmesinden oyunların dünya çapındaki oyunculara sunulmasına kadar paylaşacak çok fazla pratik deneyime sahip\" diyerek, bu birikimin stajlar ve ortak araştırmalar yoluyla üniversiteye aktarılacağını belirtti.",
+    "Ivashentsev ayrıca, bu düzenlemenin CYGMA üyelerine yeni yeteneklerle doğrudan temas kurma fırsatı tanıyacağını, öğrencilerin ise oyun geliştirme süreçlerini ve işveren beklentilerini daha net kavrayacaklarını sözlerine ekledi. Bu anlaşma, Güney Kıbrıs oyun sektörünün eğitimle bağlarını güçlendirme ve uluslararası alanda rekabet edebilmek için gerekli becerileri geliştirme çabalarının bir parçası olarak öne çıkıyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki oyun geliştirme sektöründe nitelikli iş gücü ihtiyacının karşılanması için akademik ve sektörel iş birliğinin temelleri atılıyor.",
+    "Öğrenciler için staj ve uygulamalı proje imkanları artırılarak, mezuniyet sonrası istihdam süreçlerinin kolaylaştırılması hedefleniyor.",
+    "Oyun tasarımı, yapay zeka ve genişletilmiş gerçeklik gibi güncel teknolojik alanlarda ortak akademik araştırmaların önü açılıyor."
+   ],
+   "t": "2026-12-10T04:10:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/cygma.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-yhj6z2"
+   ]
+  },
+  {
+   "id": "gn-dlitfb",
+   "kat": "Güney",
+   "b": "Kibris'ta universite klinikleri yasa tasarisi Meclis Olteselinde",
+   "s": "Yaklasik 15 yillik tartismalarin ardindan, Guney Kibris'ta universite kliniklerinin kurulmasi ve calismasini duzenleyen yasa tasarisi ilk kez Temsilciler Meclisi Olteselinde oylanmaya sunuluyor.",
+   "p": [
+    "Gerekli yasal cercevenin olusturulmasi icin 15 yila yakin suredir devam eden gorusmeler, istişareler, anlasmazliklar, odunler ve uzlasilarin ardindan tarihi bir gune ulasildi. Guney Kibris'ta ilk kez, universite kliniklerinin kurulusu ve faaliyetini duzenleyen bir yasa tasarisi Rum Temsilciler Meclisi Olteseline oylama icin goturuluyor. Bu gelisme, ilgili taraflar arasindaki kronik anlasmazliklar goz onunde bulunduruldugunda, birkaç ay oncesine kadar uzak bir ihtimal olarak gorunuyordu.",
+    "Bugun yasanan surec, ulkenin saglik sistemi ve tip egitimi icin bir donum noktasi olusturabilir. Tip alaninda universite egitiminin gelismesine ragmen Guney Kibris, universite kliniklerinin isletilmesi, akademik ve hastane doktorlarinin kurumsal olarak bir arada bulunmasi ve klinik calismalarin egitim ve arastirmayla baglantilandirilmasi icin gereken yasal cerceveden hala yoksun bulunuyor.",
+    "Yasanin kabulune giden yol ise hic de pruzsuz ilerlemedi; cunku tasarinin meclisteki gorusmelerinin son gunlerinde bile akademisyenler ile hastane doktorlari arasinda halka acik bir catismaya donusen anlasmazliklar yeniden alevlendi. Bugunku tartismanin merkezinde, Saglik Komitesi tarafindan coğunlukla benimsenen AKEL'in onerisi sonrasi ortaya cikan tartismali 61. maddenin yer almasi bekleniyor. Soz konusu madde, mevcut yataklarin universite amacli kullanilmasi icin bir hastane klinigi direktorunun uygun gorusunu bir on kosul haline getiriyor.",
+    "Bu hukum; klinik sahiplerinin universite kliniklerinin calismasini engelleme yetkisi saglayabilecegi endisesiyle Kibris Universitesi Tip Fakultesi, Kibris Hastalar Dernekleri Federasyonu (OSAK) ve Rum Saglik Bakanligi'nin sert tepkisine yol acti. Ayrica Pakyprio Ozel Hastaneler Birligi (PASIN) Baskani Dr. Marios Karaiskakis de veto hakkı verilmesine kamuoyu onunde karsi cikti.",
+    "Madalyonun diger yuzunde ise hukumet doktorlarinin sendikalari olan PASYKI ve PASYDÜ, kamu hastanelerini koruma ve hastalar icin yatak yeterlulugunu garanti etme ihtiyacini one surerek soz konusu hukumun korunmasini talep ediyor. DİKO, uygun gorusun istişare ile degistirilmesi icin bir degisiklik onerisi sunmaya hazirlaniyor; soz konusu oneri OSAK'in girisimi sonrasi DISY tarafindan da meclis grubu seviyesinde desteklenme karari aldi. Ayrica otomatik akademik unvan verilmesi ve hastane klinigi direktorlerine odeme yapilmasi hukumleri de surtusme noktalarini olusturuyor.",
+    "Kalan anlasmazliklara ragmen tasarinin meclisteki gorusulmesi sirasinda, her universite klinigi basina bir ana tip fakultesi belirlenmesi, her universite kliniginde en az uc akademisyenin bulunmasi ve hastalarin haklarinin guvence altina alinmasi gibi onemli konularda uzlasi saglandi. Universite kliniklerinin faaliyeti yoluyla, tip ogrencileri ile asistan doktorlarin egitiminin yukseltilmesi, klinik arastirmalarin guclendirilmesi ve akademik bilginin hastalarin yararina kullanilmasi amaclaniyor.",
+    "Tasarinin bugun olasi oylamasi ise universite kliniklerinin hemen faaliyete gececegi anlamina gelmiyor. Yasanin uygulanmasi sureci ve tip fakulteleri ile hastaneler arasinda sozlesmelerin imzalanmasi izlenecek olup, daha once birbiriyle catisan taraflar artik pratikte isbirligi yapmak zorunda kalacak."
+   ],
+   "n": [
+    "Tip egitimi ile saglik sistemi arasinda uzun yillardir eksik olan yasal cerceveyi tamamlamayi amacliyor.",
+    "Klinik yataklarinin kullanimi ve yonetimi konusunda akademisyenler ile hastane yoneticileri arasindaki yetki dengesini belirliyor.",
+    "Klinik arastirmalarin gelistirilmesi ve tip ogrencilerinin egitim kalitesinin artirilmasi icin yeni bir donem basatiyor."
+   ],
+   "t": "2026-12-10T04:07:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572738/noshleftes_panepisthmiakes_klinikes.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-dlitfb"
+   ]
+  },
   {
    "id": "gn-1150tea",
    "kat": "Güney",
@@ -5122,124 +5242,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-2je6cl"
-   ]
-  },
-  {
-   "id": "gn-z47f32",
-   "kat": "Güney",
-   "b": "Baf'taki kiralık katil davasında sürpriz gelişme: 35 yaşındaki Ukraynalı serbest bırakıldı",
-   "s": "Baf'ta ortaya çıkarılan kiralık katil davasında gözaltında tutulan 35 yaşındaki Ukraynalı şüpheli, hakkındaki suçlamaların düşürülmesiyle serbest bırakıldı.",
-   "p": [
-    "Baf'ta yürütülen kiralık katil soruşturması kapsamında gözaltında bulunan 35 yaşındaki Ukrayna uyruklu şahıs, hakkındaki kiralık katil davasıyla ilgili suçlamalardan aklanarak serbest bırakıldı. İki günlük tutukluluk süresinin dolmasının ardından, Hukuk Dairesi'nin talimatları doğrultusunda polis tarafından serbest bırakılmasına karar verildi.",
-    "Polis ekipleri, şahsın kiralık katil davasıyla doğrudan bağlantısını kanıtlayacak yeterli delil bulunamadığını belirtti. Ancak şahsın cep telefonunda yapılan incelemelerde, davayla ilgili tutuklu bulunan iki İsveç vatandaşına ait fotoğraflar tespit edildi. Bu bulgu üzerine, Hukuk Dairesi'nin talimatıyla şahıs hakkında kişisel verilerin ihlali suçlamasıyla yeni bir dava dosyası hazırlandı.",
-    "35 yaşındaki Ukraynalı şüpheli, 20 bin Euro kefalet ödemesi şartıyla serbest bırakıldı. Şahsın, kişisel verilerin ihlali suçlamasıyla önümüzdeki Haziran ayında mahkemeye çıkarılacağı bildirildi. Söz konusu fotoğrafların, şahsın doğrudan suç faaliyetleriyle ilişkisini kanıtlamaya yetmediği vurgulandı.",
-    "Yetkililerin olayla ilgili soruşturması geniş çaplı olarak devam ediyor. Soruşturma kapsamında, davanın beyni olduğu değerlendirilen ve yurt dışında bulunduğu tahmin edilen 26 yaşındaki Arap asıllı İsveç vatandaşının yakalanması için çalışmalar sürüyor. Diğer üç şüphelinin tutukluluk süreleri ise önümüzdeki günlerde sona erecek.",
-    "Tutuklu bulunan 24 yaşındaki İsveç vatandaşı, geçen Cuma akşamı gözaltına alınmasının ardından suçunu itiraf ederek olaydaki rolünü açıkladı. 22 yaşındaki kız arkadaşı ise sadece sürücü ehliyeti olmayan şüpheliye şoförlük yaptığını, cinayet planlarından haberdar olmadığını iddia etti. Davada tutuklu bulunan 23 yaşındaki Kıbrıslı şüpheli ise, kendisine ait aracın uzun süredir Koni bölgesinde terk edilmiş halde bulunduğunu ve aracın bu süreçte nasıl kullanıldığından haberi olmadığını savundu."
-   ],
-   "n": [
-    "Baf bölgesinde büyük yankı uyandıran kiralık katil çetesine yönelik soruşturmanın seyrini değiştiren bir gelişmedir.",
-    "Soruşturmanın kilit isimlerinden birinin serbest kalması, olayın hukuki sürecinin karmaşıklaştığını göstermektedir.",
-    "Uluslararası bağlantıları olan suç örgütlerinin Güney Kıbrıs'taki faaliyetlerine dair önemli bir örnektir."
-   ],
-   "t": "2026-12-09T10:19:36.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/images-5-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-z47f32"
-   ]
-  },
-  {
-   "id": "gn-1vgala3",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta emeklilik reformu tasarısının görüşülmesi ertelendi",
-   "s": "Güney Kıbrıs'ta emeklilik reformuna ilişkin yasa tasarısının Bakanlar Kurulu'ndaki görüşmesi, zaman darlığı nedeniyle 16 Aralık Çarşamba gününe ertelendi.",
-   "p": [
-    "Güney Kıbrıs'ta emeklilik reformunu içeren yasa tasarısının Bakanlar Kurulu'na sunulması ve görüşülmesi ileri bir tarihe bırakıldı. Tasarının bugün yapılması planlanan Bakanlar Kurulu toplantısında ele alınması bekleniyordu.",
-    "Ancak toplantının gündemindeki yoğunluk ve kısıtlı zaman dilimi, tasarının detaylı bir şekilde değerlendirilmesine imkan tanımadı. Bu nedenle görüşmenin 16 Aralık Çarşamba gününe ertelenmesine karar verildi.",
-    "Söz konusu erteleme kararının alınmasında, Rum Yönetimi Başkanı Nikos Hristodulidis'in New York'a gerçekleştireceği seyahatin de etkili olduğu belirtildi. Başkan'ın programı nedeniyle bugünkü toplantının süresi oldukça kısıtlı tutuldu.",
-    "Bakanlar Kurulu gündemindeki diğer konuların fazlalığı da göz önüne alınarak, emeklilik reformu gibi kritik bir konunun aceleye getirilmemesi hedeflendi. Yetkililer, tasarının sağlıklı bir şekilde tartışılabilmesi için daha fazla zamana ihtiyaç duyulduğunu vurguladı.",
-    "Emeklilik reformu tasarısının, önümüzdeki hafta yapılacak olan toplantıda kapsamlı bir şekilde ele alınması ve gerekli değerlendirmelerin tamamlanması planlanıyor."
-   ],
-   "n": [
-    "Emeklilik reformu, Güney Kıbrıs'taki sosyal güvenlik sisteminin geleceği açısından kritik bir öneme sahip.",
-    "Tasarının Bakanlar Kurulu'ndan geçmesi, yasal sürecin ilerlemesi ve reformun hayata geçirilmesi için atılması gereken ilk adımı temsil ediyor."
-   ],
-   "t": "2026-12-09T10:17:02.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/09/syntaxiodotiko.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1vgala3"
-   ]
-  },
-  {
-   "id": "gn-j60r21",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta dondurucu soğuklar yerini yağışlı havaya bırakıyor",
-   "s": "Güney Kıbrıs'ta etkili olan aşırı soğuk hava kütlesi yerini kademeli olarak mevsim normallerine bırakırken, hafta sonuna doğru yağışlı ve fırtınalı bir hava bekleniyor.",
-   "p": [
-    "Güney Kıbrıs'ı etkisi altına alan soğuk hava kütlesinin çekilmesiyle birlikte sıcaklıklar kademeli olarak yükselmeye başlıyor. Meteoroloji Dairesi yetkilisi Andreas Hrisanthu, sıcaklıkların hafta sonuna kadar mevsim normallerine döneceğini ancak yağışlı havanın etkisini sürdüreceğini belirtti. Cuma gününden itibaren önemli yağışların beklendiğini ifade eden Hrisanthu, pazar günü ise yeni bir hava hareketliliğinin bölgeyi etkileyebileceği uyarısında bulundu.",
-    "Salı gecesi Trodos Dağları'nın en yüksek zirvelerinde sıcaklık sıfırın altında 9 dereceye kadar düşerek Meteoroloji Dairesi istasyonlarının kaydettiği en düşük değer oldu. İç kesimlerde sıcaklık sıfırın altında 1 dereceye, doğu ve güneydoğu kıyılarında yaklaşık 2 dereceye, diğer kıyı bölgelerinde ise 4 ile 5 dereceye kadar geriledi. Trodos Meydanı'ndaki kar kalınlığı ise bültenin hazırlandığı sırada 10 santimetre olarak ölçüldü.",
-    "Bugünden itibaren özellikle batı ve kuzey kesimlerde yağışlar beklenirken, dağlık bölgelerde kar veya karla karışık yağmur ihtimali bulunuyor. Perşembe günü batı ve dağlık bölgelerde yağışların süreceği, yüksek kesimlerde kar yağışının devam edeceği tahmin ediliyor. Cuma ve Cumartesi günleri ise yerel yağışlar ve münferit fırtınalar bekleniyor.",
-    "Pazar günü batıdan yaklaşması beklenen yeni bir hava kütlesi, ada genelinde yağışlara ve fırtınalara yol açacak. Hrisanthu, bu sistemin etkilerinin önümüzdeki günlerde daha net değerlendirileceğini ve gerekirse hava durumu uyarılarının yayımlanabileceğini belirtti. Pazar günü yaşanacak fırtınalarda dolu yağışı ihtimali de bulunuyor.",
-    "Hafta sonuna doğru sıcaklıkların iç kesimlerde ve kıyılarda 17 ile 18 dereceye çıkması öngörülüyor. Gece sıcaklıklarının iç kesimlerde 6 ile 8, hafta sonu ise 8 ile 10 derece civarında seyretmesi, dağlık bölgelerde ise 5 ile 6 derece civarında kalması bekleniyor. Dağlık, yarı dağlık ve bazı düzlük alanlarda don olaylarının yaşanabileceği belirtiliyor."
-   ],
-   "n": [
-    "Hafta sonu beklenen şiddetli yağışlar ve fırtınalar nedeniyle ulaşımda aksamalar yaşanabilir.",
-    "Dağlık bölgelerde devam eden don ve kar yağışı, sürücülerin dikkatli olması gerektiğini gösteriyor.",
-    "Pazar günü için öngörülen olası hava durumu uyarıları, vatandaşların güncel meteorolojik raporları takip etmesini zorunlu kılıyor."
-   ],
-   "t": "2026-12-09T10:16:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572598/krio_kairos.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-j60r21"
-   ]
-  },
-  {
-   "id": "gn-12pl7kr",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta emeklilik reformu yasa tasarısı gelecek haftaya ertelendi",
-   "s": "Rum Bakanlar Kurulu, gündem yoğunluğu ve Rum Yönetimi Başkanı Nikos Hristodulidis'in New York ziyareti sebebiyle emeklilik reformu yasa tasarısının görüşülmesini gelecek haftaya erteledi.",
-   "p": [
-    "Güney Kıbrıs'ta Bakanlar Kurulu'nun gündeminde yer alan emeklilik reformu yasa tasarısına ilişkin toplantı ve değerlendirme süreci gelecek haftaya ertelendi. Tasarının ilk olarak çarşamba günü gerçekleştirilen bakanlar düzeyindeki oturumda ele alınması öngörülüyordu.",
-    "Söz konusu erteleme kararının temel nedenlerinden birini, Rum Yönetimi Başkanı Nikos Hristodulidis'in New York'ta gerçekleştirilecek üçlü görüşme için adadan ayrılacak olması oluşturdu. Bu seyahat nedeniyle çarşamba günkü Bakanlar Kurulu toplantısının süresi oldukça sınırlı tutuldu.",
-    "Toplantı süresinin kısıtlı olmasının yanı sıra Rum Bakanlar Kurulu'nun gündeminde görüşülmeyi bekleyen çok sayıda farklı konunun yer aldığı belirtildi. Bu yoğunluk çerçevesinde kabine üyeleri, kapsamlı bir içeriğe sahip olan emeklilik reformunun aceleye getirilmemesini kararlaştırdı.",
-    "Yetkililer, yasa tasarısının ayrıntılı bir biçimde incelenmesine ve maddeler üzerinde kapsamlı değerlendirmeler yapılmasına imkân tanıyacak yeterli zamanın sağlanması amacıyla görüşmeyi bir sonraki Bakanlar Kurulu toplantısına bırakmayı daha uygun buldu."
-   ],
-   "n": [
-    "Emeklilik sisteminde yapılması planlanan reformun hükümet düzeyindeki değerlendirme takvimi bir hafta sarktı.",
-    "Görüşmenin ertelenmesi, Rum Yönetimi Başkanı Hristodulidis'in New York'taki kritik üçlü görüşmesi ve kabinenin yoğun gündemi nedeniyle gerçekleşti."
-   ],
-   "t": "2026-12-09T10:13:24.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/07/Council-of-ministers-2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-12pl7kr"
-   ]
-  },
-  {
-   "id": "gn-vvql9o",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta altı okulun kaçak faaliyet gösterdiği ortaya çıktı",
-   "s": "Güney Kıbrıs'ta Limasol ve Baf bölgelerinde izinsiz faaliyet gösteren altı okul tespit edildi. Rum Eğitim Bakanlığı, söz konusu okulların verdiği diplomaları tanımadığını ve konuyu polise taşıdığını açıkladı.",
-   "p": [
-    "Güney Kıbrıs'ta yasal izinleri bulunmadan faaliyet gösteren altı okulun varlığı, Rum Temsilciler Meclisi Eğitim Komitesi'nde gündeme geldi. Özel okulların işleyişinin tartışıldığı toplantıda, Rum Eğitim Bakanlığı'nın bu okulların varlığından haberdar olduğu ve bazı vakalar için polise şikayette bulunduğu açıklandı. Bu durum, öğrencilerin güvenliği ve devletin denetim sorumluluğu konusunda ciddi soru işaretleri yarattı.",
-    "Rum Ortaöğretim Genel Eğitim Müdür Vekili Yorgos Kutsidis, söz konusu okulların Limasol ve Baf bölgelerinde bulunduğunu belirtti. Kutsidis, Bakanlığın bazen okullar faaliyete geçtikten sonra durumdan haberdar olduğunu, bazı kurumların ise ilkokul seviyesinde izin alıp daha sonra gerekli onayları almadan ortaöğretim seviyesine genişlediklerini ifade etti. Bakanlık, bu yasa dışı okulların verdiği diplomaların geçerliliği olmadığını vurguladı.",
-    "Öğrencilerin güvenliği konusunda büyük endişeler dile getiriliyor; zira bir okulun yasal olarak faaliyet gösterebilmesi için şehir planlama izni, yapı ruhsatı, yangın güvenliği sertifikası, sağlık ve elektromekanik kontrollerden geçmesi gerekiyor. Kutsidis, bu standartlara sahip olmayan okulların sunduğu belgelerin Bakanlık tarafından tanınmadığını net bir şekilde belirtti.",
-    "AKEL Milletvekili Hristos Hristofidis, devletin sorumluluklarını sorgulayarak, bu okullarda eğitim gören çocukların başına bir şey gelmesi durumunda sorumluluğu kimin alacağını sordu. Hristofidis, Rum Eğitim Bakanlığı'ndan yasal mevzuatın uygulanması için atılacak adımlara dair önümüzdeki günlerde yazılı bir bilgilendirme talep etti.",
-    "Mevcut yasalar, izinsiz okul işletenlere karşı oldukça ağır yaptırımlar öngörüyor. İlk mahkumiyette 50.000 Euro'ya kadar para cezası veya altı aya kadar hapis cezası, hatta her ikisi birden uygulanabiliyor. İkinci veya daha sonraki mahkumiyetlerde ise para cezası 100.000 Euro'ya, hapis cezası ise 12 aya kadar çıkabiliyor; ayrıca mahkeme okulun faaliyetlerinin durdurulmasına karar verebiliyor.",
-    "Özel Okullar Birliği de konuya ilişkin bir açıklama yaparak, okul adı altında yasa dışı faaliyet gösteren işletmelerin örnek teşkil edecek şekilde cezalandırılmasını ve faaliyetlerine son verilmesini talep etti. Birlik, kendilerinin bu tür işletmelerle hiçbir bağları olmadığını vurguladı."
-   ],
-   "n": [
-    "Eğitim kurumlarının yasal denetimden yoksun olması, öğrencilerin fiziksel ve akademik güvenliğini doğrudan tehdit ediyor.",
-    "Diplomaların tanınmaması, bu okullarda eğitim gören öğrencilerin gelecekteki eğitim ve kariyer süreçlerini riske atıyor.",
-    "Devletin denetim mekanizmalarındaki boşluklar, yasa dışı ticari faaliyetlerin eğitim adı altında sürmesine olanak tanıyor."
-   ],
-   "t": "2026-12-09T10:09:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572586/sxolio_mathhtes_taksh.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-vvql9o"
    ]
   }
  ]
