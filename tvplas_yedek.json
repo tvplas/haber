@@ -1,7 +1,83 @@
 {
- "guncel": "2026-12-10T07:35:44.538Z",
+ "guncel": "2026-12-10T08:10:45.169Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1dwvp2q",
+   "kat": "Güney",
+   "b": "Kayıtdışı Çalışma Borçlarının Silinmesi İçin Nihai Formül 2027'ye Ertelendi",
+   "s": "Güney Kıbrıs'ta kayıtdışı çalışma nedeniyle biriken 64,3 milyon avroluk borcun silinmesine ilişkin nihai formülün belirlenmesi Ocak 2027 tarihine ertelendi.",
+   "p": [
+    "Rum Temsilciler Meclisi Çalışma Komitesi'nde Salı günü gerçekleştirilen görüşmelerde, kayıtdışı çalışma kaynaklı borçların silinmesi konusunda siyasi partiler arasında uzlaşma sağlanamadı. İşverenlerin idari para cezalarını ödememesi ve ödenmeyen cezaların günlük 50 avro artması nedeniyle biriken 64,3 milyon avroluk borcun silinmesine yönelik nihai formülün belirlenmesi Ocak 2027'ye bırakıldı.",
+    "Rum Çalışma Bakanlığı'nın sunduğu nihai teklife göre, borçluların kendilerine uygulanan ilk idari para cezasının iki katını altı ay içinde ödemeleri durumunda geri kalan borçlar derhal silinecek. Toplamda 706 işverenin 73 milyon avro borcu bulunduğu ve hazırlanan yasata göre bu tutarın 64,3 milyon avroluk kısmının silinmesinin öngörüldüğü belirtildi.",
+    "AKEL partisi, borçların karşılıksız olarak silinmesine karşı çıkarak 12 farklı değişiklik önerisinde bulundu. Parti, birikmiş ek yüklerin silinmemesini ve borç ödemelerinin, vadesi geçmiş borçlar planında olduğu gibi aylık taksitlerle yapılmasını talep ediyor. Ayrıca, idari para cezası için getirilen üst sınırın geriye dönük olarak uygulanmaması gerektiğini savunuyor.",
+    "AKEL'in önerisine göre, kayıtdışı çalışma borcu olan işverenler, Sosyal Sigortalar Müdürü'ne başvurarak borçlarını 54 taksiti geçmeyecek eşit aylık ödemelerle kapatabilecek. Yeni yasal çerçeve onaylandıktan dört ay sonra yapılacak bu başvurularla, işveren plan şartlarına uyduğu sürece günlük idari para cezası artışları durdurulacak. Bu plana dahil olanların güncel sosyal sigorta primlerini zamanında ödemeleri ve mevcut vadesi geçmiş borçlarını kapatmaları şart koşuluyor.",
+    "Ödeme planında herhangi bir taksitin üç ayı aşacak şekilde geciktirilmesi veya sigorta primlerinin ödenmemesi durumunda düzenleme iptal edilecek ve tüm borçlar derhal tahsil edilecek. Ancak işveren düzenlemeye uyduğu sürece, borçların tahsili için yeni hukuki önlemler alınmayacak ve mevcut yargı süreçleri askıya alınacak.",
+    "AKEL ayrıca, borç ödeme planına dahil olmanın borçların silinmesi anlamına gelmediğini vurguluyor. Düzenlemeye uymayan işverenlerin üçüncü ülkelerden işçi çalıştırma izni alamaması ve kamu projelerinden men edilmesi öneriliyor. DISY partisi ise kendi değişiklik önerisinde, borçluların ilk cezanın üç katını ödemesi halinde kalan borçların silinmesini, kural ihlali yapanların ise kamu ihalelerine katılamamasını ve yabancı işçi çalıştırma izni alamamasını teklif ediyor.",
+    "İki parti, sunulan değişiklik önerilerinin çoğunda ortak noktalar tespit etti. Nihai bir çözüme ulaşmak amacıyla her iki partinin önerilerinin birleştirilmesi ihtimalinin bulunduğu ifade edildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta kayıtdışı çalışma nedeniyle oluşan milyonlarca avroluk kamu alacağının nasıl tahsil edileceği veya silineceği belirleniyor.",
+    "Yüzlerce işvereni etkileyen yeni yasal düzenleme, sosyal sigorta primleri ve idari para cezalarının ödeme yöntemlerini yeniden şekillendiriyor.",
+    "Siyasi partiler arasındaki görüş ayrılıkları, borç silme ve ödeme planları konusunda farklı yaklaşımların olduğunu gösteriyor."
+   ],
+   "t": "2026-12-10T07:40:19.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/06/adiloti-ergasia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1dwvp2q"
+   ]
+  },
+  {
+   "id": "gn-1crda0b",
+   "kat": "Güney",
+   "b": "Dijital Euro Geliyor: Ödeme Yöntemleri ve Nakit Paranın Geleceği Belirlendi",
+   "s": "Avrupa Birliği üye devletleri ve Avrupa Parlamentosu, 2029 yılında devreye alınması planlanan dijital euro için gerekli yasal çerçevede uzlaşmaya vardı.",
+   "p": [
+    "Avrupa Birliği üye devletleri ile Avrupa Parlamentosu, Avrupa Merkez Bankası'nın (ЕКТ) planlarını hayata geçirmesine olanak tanıyacak yasal çerçeve konusunda bir uzlaşmaya vardı. Söz konusu düzenlemenin resmi onay sürecinin ardından, dijital para biriminin 2029 yılında dolaşıma sokulması hedefleniyor.",
+    "Dijital euro, nakit paraya tamamlayıcı bir unsur olarak işlev görecek ve akıllı telefonlar gibi dijital cüzdanlarda saklanabilecek. Tüketiciler, bu dijital para birimini tüm Euro bölgesindeki mağazalarda ve kişiler arası ödemelerde, internet bağlantısı olsun ya da olmasın, ücretsiz ve yasal bir ödeme aracı olarak kullanabilecekler.",
+    "Yeni kurallar çerçevesinde, perakende mağazaları genel olarak dijital euroyu kabul etmekle yükümlü olacak. Ancak, bazı küçük işletmeler için bu zorunluluğa istisnalar tanınacak.",
+    "Avrupa Merkez Bankası, dijital paranın teknik altyapısı üzerinde çalışmalarını sürdürürken, önümüzdeki yıl bir pilot program başlatmayı planlıyor. Bununla birlikte, dijital paranın fiilen tedavüle çıkarılması için bankanın ayrıca bir karar alması gerekecek.",
+    "Projenin temel amacı, Avrupa merkezli bir ödeme sistemi kurarak mevcut dijital ödeme sektörüne hakim olan Visa, Mastercard ve PayPal gibi Amerikan sağlayıcılara olan bağımlılığı azaltmak olarak belirlendi.",
+    "Yürütülen müzakerelerde, bankaların ve ödeme hizmeti sağlayıcılarının dijital euro üzerinden nasıl gelir elde edeceği ile perakende mağazalara uygulanacak ücretlendirmeler tartışıldı. Ayrıca, banka hesabı olmayan vatandaşların sisteme erişimi ve her bireyin sahip olabileceği maksimum dijital para miktarı gibi konular da değerlendirildi.",
+    "Dijitalleşme sürecine rağmen nakit kullanımını güvence altına alacak önlemler de kararlaştırıldı. Yeni AB kuralları uyarınca, çok az istisna dışında mağazalar ve işletmeler euro banknot ve madeni paraları kabul etmek zorunda kalacak; ayrıca \"nakit kabul edilmez\" ibareli yazıların asılması yasaklanacak."
+   ],
+   "n": [
+    "Avrupa'nın ödeme sistemlerinde ABD merkezli şirketlere olan bağımlılığının azalması hedefleniyor.",
+    "Dijital euro ile internet bağlantısı olmadan da güvenli ve ücretsiz ödeme imkanı sağlanacak.",
+    "Dijitalleşme sürecinde nakit paranın kullanım hakları yasal güvence altına alınacak."
+   ],
+   "t": "2026-12-10T07:25:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572994/pshfiako_efro.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1crda0b"
+   ]
+  },
+  {
+   "id": "gn-or1xsm",
+   "kat": "Güney",
+   "b": "Lefkoşa-Limasol Otoyolunda Kaza Sonrası Kapanan Şerit Yeniden Trafiğe Açıldı",
+   "s": "Lefkoşa ile Limasol arasındaki otoyolda meydana gelen maddi hasarlı trafik kazası sonrası kapatılan sağ şerit, araçların kaldırılmasıyla yeniden kullanıma açıldı.",
+   "p": [
+    "Lefkoşa ile Limasol arasında ulaşımı sağlayan otoyolda, iki aracın karıştığı bir trafik kazası meydana geldi. Olay sonucunda yolun bir bölümünde trafik akışı geçici olarak etkilendi.",
+    "Söz konusu kaza, otoyolun Parekklisia çıkışına gelmeden hemen önceki noktada gerçekleşti. Kazanın ardından trafik güvenliğini sağlamak amacıyla yolun sağ şeridi araç trafiğine kapatıldı.",
+    "Yaşanan trafik kazasında herhangi bir can kaybı veya yaralanma yaşanmadığı, olayın yalnızca maddi hasarla sonuçlandığı belirtildi. Kazaya karışan araçlar bir süre yol üzerinde kaldı.",
+    "Ekiplerin çalışmasıyla birlikte, kaza yapan araçlar hızla yol üzerinden kaldırılarak uygun alanlara çekildi. Araçların yoldan temizlenmesinin ardından kapatılan sağ şerit yeniden trafiğe açıldı.",
+    "Şeridin tekrar kullanıma açılmasıyla birlikte, bölgede oluşan yoğunluğun dağılmaya başladığı bildirildi. Trafik akışının çok kısa bir süre içerisinde tamamen normale dönmesi öngörülüyor."
+   ],
+   "n": [
+    "Lefkoşa-Limasol hattındaki trafik akışının güncel durumu hakkında bilgi verilmesi.",
+    "Parekklisia çıkışı civarında seyreden sürücülerin yol durumu hakkında bilgilendirilmesi.",
+    "Kaza sonrası yolun yeniden açıldığının ve trafiğin normale döndüğünün teyit edilmesi."
+   ],
+   "t": "2026-12-10T07:23:58.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/aftokinitodromos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-or1xsm"
+   ]
+  },
   {
    "id": "gn-17cp8g3",
    "kat": "Güney",
@@ -269,6 +345,32 @@
    ]
   },
   {
+   "id": "gh-1vk0kro",
+   "kat": "Kıbrıs",
+   "b": "10 Aralık 2026 Gündemi: Kıbrıs'ta Yeni Meclis Tarihi ve Ekonomik Gelişmeler",
+   "s": "Kıbrıs'ta kesin seçim sonuçlarının Resmi Gazete'de yayımlanmasıyla yeni meclisin toplanma tarihi belli olurken, Türkiye'de deprem ve piyasa hareketliliği yaşandı.",
+   "p": [
+    "Kıbrıs'ta seçim sürecine dair kritik bir gelişme yaşandı. Kesin seçim sonuçları Resmi Gazete'de yayımlanarak resmileşti. Bu gelişmenin ardından yeni meclisin 19 Aralık tarihinde toplanacağı açıklandı.",
+    "Yerel yönetimlerdeki görev değişimleri ve mazbata süreçleri devam ediyor. Gönyeli-Alayköy Belediye Başkanı Hüseyin Amcaoğlu, görevine başlamak üzere mazbatasını teslim aldı.",
+    "Kıbrıs'taki güncel döviz kurları piyasalarda işlem görmeye devam ediyor. Sterlin 66,80 TL, euro 55,75 TL ve dolar ise 51,25 TL seviyelerinden işlem görüyor.",
+    "Türkiye'de ise doğa olayları ve finansal piyasalar ön plana çıktı. Akdeniz'de 4,3 büyüklüğünde bir deprem meydana geldi. Borsa İstanbul'da ise güne düşüşle bir başlangıç yapıldı.",
+    "Ekonomi dünyasında tüm gözler Türkiye Cumhuriyet Merkez Bankası'na çevrilmiş durumda. Piyasalar, TCMB'nin faiz konusunda vereceği kararı bekliyor.",
+    "Küresel enerji piyasalarında Brent petrol fiyatları hareketliliğini koruyor. Brent petrol 90,11 dolar seviyesinden işlem görürken, fiyatların genel olarak 90 dolar seviyesinde seyrettiği görülüyor.",
+    "Türkiye'deki siyasi gündemde ise dini günler dikkat çekti. Devlet Bahçeli, Regaip Kandili vesilesiyle bir kutlama mesajı yayımladı."
+   ],
+   "n": [
+    "Kıbrıs'ta yeni meclisin toplanma tarihinin netleşmesi siyasi süreçler açısından önem taşıyor.",
+    "TCMB'nin faiz kararı ve Borsa İstanbul'daki seyir, ekonomik yönelimleri belirleyecek temel unsurlar arasında yer alıyor.",
+    "Brent petrolün 90 dolar seviyesindeki seyri küresel enerji maliyetleri açısından takip ediliyor."
+   ],
+   "t": "2026-12-10T06:52:55.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/d7248334-99a4-4235-82d4-683538f838b4.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1vk0kro"
+   ]
+  },
+  {
    "id": "gn-12ypjh8",
    "kat": "Güney",
    "b": "Limasol'da planlı cinayet girişimi: Gözaltına alınanlar arasında polis ve avukat var",
@@ -388,6 +490,31 @@
    ]
   },
   {
+   "id": "gh-1nkjphc",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de Hava Durumu: Yer Yer Hafif Yağmur ve Sıcaklık Düşüşü Bekleniyor",
+   "s": "Meteoroloji Dairesi'nin 10-16 Aralık 2026 tarihli raporuna göre KKTC, alçak basınç ve cephe sisteminin etkisi altında kalacak. Bugün yer yer hafif yağmurlar görülürken, hafta sonuna doğru yağışların artması öngörülüyor.",
+   "p": [
+    "10 Aralık Perşembe günü gökyüzünün az bulutlu bir şekilde başlayacağı, zamanla ise parçalı bulutlu bir yapıya bürüneceği tahmin ediliyor. Ülke genelinde sabah saatlerinde yer yer don olaylarının yaşanması beklenirken, öğle saatlerinde bazı bölgelerde hafif yağmur geçişleri öngörülüyor.",
+    "Lefkoşa'da sabah saatlerinde hava sıcaklığının 7 derece civarında seyretmesi bekleniyor. Öğle saatlerinde ise sıcaklıkların yükselerek 16 dereceye ulaşacağı tahmin ediliyor.",
+    "Lefkoşa'da sıcaklıkların öğleden sonra kademeli olarak düşüşe geçeceği belirtiliyor. Akşam saatlerinde sıcaklıkların 7 ile 10 derece arasında seyretmesi, günün en düşük sıcaklığının ise 4 derece olması bekleniyor.",
+    "Haftalık tahmin raporuna göre, iç ve dağlık kesimlerde sıcaklıkların daha fazla düşeceği öngörülüyor. Bu bölgelerde sıcaklıkların 3 dereceye kadar gerilemesi bekleniyor.",
+    "Cuma ve cumartesi günleri boyunca yer yer yağışların devam edeceği tahmin ediliyor. Pazar günü ise öğle saatlerinden itibaren sağanak veya gök gürültülü sağanak yağışların etkili olması bekleniyor.",
+    "Rüzgarın bugün genellikle güney ve batı yönlerden orta kuvvette esmesi öngörülüyor. Meteoroloji Dairesi'nin 10-16 Aralık 2026 tarihlerini kapsayan raporu, bölgenin alçak basınç ve buna bağlı cephe sisteminin etkisi altında kalacağını ortaya koyuyor."
+   ],
+   "n": [
+    "Haftalık hava tahminleri sayesinde vatandaşlar yağışlı havaya karşı önlem alabilir.",
+    "İç ve dağlık bölgelerdeki düşük sıcaklıklar tarım ve ulaşım için kritik önem taşımaktadır.",
+    "Pazar günü beklenen gök gürültülü sağanak yağışlar için hazırlıklı olunması gerekmektedir."
+   ],
+   "t": "2026-12-10T06:34:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/06/gorsel-2026-06-06-120235874.png",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "1nkjphc"
+   ]
+  },
+  {
    "id": "gn-1skrzuf",
    "kat": "Güney",
    "b": "Larnaka'da 13 yaşındaki çocuk kayıp",
@@ -483,6 +610,32 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-c0ersb"
+   ]
+  },
+  {
+   "id": "gh-2imq02",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de Hava Sıcaklıkları 15 Dereceye Kadar Yükselecek",
+   "s": "Kuzey Kıbrıs genelinde 10 Aralık 2026 Perşembe günü az bulutlu ve açık bir hava hakim olacak. Gün içerisinde sıcaklıkların en yüksek 15 dereceye ulaşması bekleniyor.",
+   "p": [
+    "10 Aralık 2026 Perşembe günü Kuzey Kıbrıs genelinde gökyüzünün az bulutlu ve açık bir seyir izlemesi bekleniyor. Sabahın erken saatlerinde hava sıcaklıklarının 7 ile 11 derece arasında değiştiği görülürken, gün içerisinde en yüksek sıcaklık değerinin 15 dereceye kadar yükselmesi öngörülüyor.",
+    "Lefkoşa genelinde az bulutlu bir hava etkili olacak. Sabah saatlerinde 7 derece olarak ölçülen sıcaklığın gün içerisinde 14 dereceye çıkması, gece saatlerinde ise 9 dereceye düşmesi beklenirken, nem oranının yüzde 87 olduğu kaydedildi.",
+    "Gazimağusa bölgesinde parçalı ve az bulutlu bir hava hakimiyetini sürdürecek. Gündüz saatlerinde sıcaklığın 14 derece, gece saatlerinde ise 7 derece olması beklenirken, bölgedeki nem oranı yüzde 71 olarak belirtildi.",
+    "Girne'de açık havanın etkili olduğu bir gün yaşanacak. Sıcaklıkların gündüz 15 derece, gece ise 13 derece seviyelerinde seyretmesi beklenirken, nem oranının yüzde 47 olacağı öngörülüyor.",
+    "Güzelyurt'ta parçalı bulutlu bir hava durumunun hakim olması bekleniyor. Bölgede gündüz sıcaklığının 14 derece, gece sıcaklığının ise 11 derece dolaylarında seyredeceği tahmin edilirken, nem oranının yüzde 82 olacağı bildirildi.",
+    "İskele'de açık havanın etkili olduğu bir gün yaşanacak. Gündüz sıcaklığının 15 derece, gece sıcaklığının ise 9 derece olması beklenirken, bölgedeki nem oranının yüzde 80 seviyesinde gerçekleşeceği açıklandı.",
+    "Saat 07.00 verileri incelendiğinde, en düşük hissedilen sıcaklığın 5 derece ile Lefkoşa'da kaydedildiği görüldü. Rüzgar hızının ise farklı bölgelerde saatte 3 ile 11 kilometre arasında değişkenlik gösterdiği bildirildi."
+   ],
+   "n": [
+    "Günlük planlamalar için güncel sıcaklık ve nem verilerinin sunulması.",
+    "Bölgeler arasındaki sıcaklık ve hissedilen ısı farklarının takip edilmesi.",
+    "Hava durumuna uygun giyim ve önlemlerin alınmasına yardımcı olması."
+   ],
+   "t": "2026-12-10T06:12:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/hava-durumu-3.jpg",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "2imq02"
    ]
   },
   {
@@ -5093,150 +5246,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1fh2y15"
-   ]
-  },
-  {
-   "id": "gn-pfwyb9",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta elektrik kesintileri için Enerji Komitesi olağanüstü toplanıyor",
-   "s": "Güney Kıbrıs'ta yaşanan son elektrik kesintileri ve kesintisiz enerji arzının sağlanması için alınacak önlemler, Rum Temsilciler Meclisi Enerji Komitesi'nin gündemine taşınıyor.",
-   "p": [
-    "Rum Temsilciler Meclisi Enerji Komitesi, son dönemde meydana gelen elektrik kesintilerini ve enerji arzında sürekliliği sağlamaya yönelik tedbirleri görüşmek üzere 10 Aralık Perşembe günü olağanüstü bir toplantı gerçekleştirecek.",
-    "Komitenin gündeminde, elektrik şebekesinde yaşanan aksaklıkların nedenlerinin irdelenmesi ve gelecekte benzer durumların yaşanmaması için atılacak adımların değerlendirilmesi yer alıyor.",
-    "Toplantı kapsamında, Kıbrıs İletim Sistemi Operatörü'nden (DSMK) yaşanan kesintilere ilişkin detaylı bir bilgilendirme talep edilecek. İletim sistemi yetkilileri, mevcut durumun analizi ve sistemin güvenliğine dair sunum yapacak.",
-    "Enerji arzının kesintisiz ve sorunsuz bir şekilde devam etmesi için planlanan teknik ve idari önlemler de komite üyeleri tarafından masaya yatırılacak. Elektrik şebekesinin istikrarı için atılması gereken adımlar üzerinde durulacak.",
-    "Olağanüstü toplantıya, ilgili kurum ve kuruluşların temsilcileri de davet edildi. Söz konusu temsilcilerin, enerji altyapısındaki sorunlara ilişkin görüşlerini paylaşmaları ve çözüm önerilerini sunmaları bekleniyor."
-   ],
-   "n": [
-    "Elektrik kesintilerinin nedenleri ve çözüm yolları, enerji arz güvenliği açısından kritik önem taşıyor.",
-    "İlgili kurumların alacağı önlemler, Güney Kıbrıs'taki elektrik şebekesinin gelecekteki istikrarını doğrudan etkileyecek."
-   ],
-   "t": "2026-12-09T13:38:47.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/olomeleia-vouli-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-pfwyb9"
-   ]
-  },
-  {
-   "id": "gh-1b0rrn2",
-   "kat": "Kıbrıs",
-   "b": "Meteorolojiden uyarı: Hava sıcaklıkları düşüyor, don olayı bekleniyor",
-   "s": "Meteoroloji Dairesi tarafından yayımlanan haftalık hava tahmin raporuna göre, 10-16 Aralık tarihleri arasında yağışlı hava etkili olacak ve perşembe günü bazı bölgelerde don görülecek.",
-   "p": [
-    "Meteoroloji Dairesi, 10 ile 16 Aralık tarihlerini kapsayan yeni haftalık hava tahmin raporunu kamuoyuyla paylaştı. Rapora göre, pazartesi gününe kadar ülke genelinde yer yer yağmur ve sağanak yağışların etkili olması bekleniyor.",
-    "Hafta ortasına doğru hava koşullarında önemli değişiklikler yaşanacak. Özellikle perşembe günü sabah saatlerinde bazı bölgelerde don olayı yaşanabileceği uyarısında bulunulurken, günün ilerleyen saatlerinde öğle vakitlerinde hafif yağmur geçişleri öngörülüyor.",
-    "Sıcaklık değerleri konusunda yapılan tahminlere göre, iç kesimlerde en düşük hava sıcaklığının 3 ile 6 derece arasında, en yüksek sıcaklığın ise 15 ile 18 derece arasında seyretmesi bekleniyor. Sahil bölgelerinde ise en yüksek sıcaklıkların 16 ile 19 derece civarında olacağı tahmin ediliyor.",
-    "Haftalık süreçte havanın genel durumu değişkenlik gösterecek. Pazartesi gününe kadar devam edecek yağışlı havanın ardından, bazı günlerde havanın az ve parçalı bulutlu bir seyir izleyeceği belirtiliyor.",
-    "Rüzgarın yönü ve şiddeti konusunda da değerlendirmeler yapıldı. Rüzgarın genellikle güney ve batı yönlerden orta kuvvette, kuzey yönlerden ise zaman zaman kuvvetli bir şekilde esmesi bekleniyor."
-   ],
-   "n": [
-    "Perşembe sabahı yaşanması muhtemel don olayı, tarımsal faaliyetler ve sürücüler için risk oluşturabilir.",
-    "Sıcaklıkların 3 dereceye kadar düşecek olması nedeniyle vatandaşların soğuk hava koşullarına karşı tedbirli olması önem arz ediyor."
-   ],
-   "t": "2026-12-09T13:34:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/metoroloji-uyardi-1.jpg",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "1b0rrn2"
-   ]
-  },
-  {
-   "id": "gn-ain3pd",
-   "kat": "Güney",
-   "b": "Ναυτιλία: Πλήρης ψηφιοποίηση των υπηρεσιών τον Ιούνιο του 2027",
-   "s": "Rum Yönetimi'nde denizcilik hizmetlerinin dijital dönüşümünün Haziran 2027'de tamamlanması planlanıyor; CYSh1P platformu binlerce başvuruya hizmet verdi.",
-   "p": [
-    "Rum Yönetimi'nde denizcilik hizmetlerinin dijital dönüşümünün Haziran 2027'de tamamlanması hedefleniyor. Yeni dijital platform CYSh1P, halihazırda binlerce başvuru işlemiş durumda ve denizcilik topluluğuna sunulan hizmet kalitesini artırmış bulunuyor. Projenin ilerleyiş durumu, 9 Aralık Çarşamba günü Rum Denizcilik Bakanı Marina Hatcimanoli ile Rum Araştırma, İnovasyon ve Dijital Politikadan Sorumlu Bakanı Nikodimos Damianu tarafından ortak bir basın toplantısıyla tanıtıldı. Bu projenin temel hedefi; daha basit prosedürler, bürokrasinin azaltılması, taleplerin daha hızlı işleme konulması ve Güney Kıbrıs denizciliğinin rekabet gücünün artırılmasıyla bütünleşik bir dijital hizmet ortamı yaratmaktır.",
-    "Platform Ağustos 2025'te faaliyete geçerken; gemiler, denizciler, denizcilik eğitimi ve küçük teknelerle ilgili kalan hizmetlerin kullanıcılara Haziran 2027'de teslim edilmesi planlanıyor. Hatcimanoli'nin sunduğu verilere göre, platformun faaliyete geçmesinden bu yana Tonaj Vergisi Sistemi'nin tüm hizmetlerinin yanı sıra gemi sicil işlemleri, güvenlik ve teknik konularla ilgili belge ve sertifika düzenlenmesini kapsayan 45 hizmet CYSh1P üzerinden sunulmaktadır. Ayrıca eHelpdesk, eLibrary ve KnowledgeBase elektronik destek ve bilgilendirme araçları da kullanıma sunulmuş durumdadır. Rum Denizcilik Bakanı, Güney Kıbrıs'ın Avrupa'da ve uluslararası alanda en önemli denizcilik merkezleri arasında yer aldığını ve ülkenin ticaret filosunun küresel ölçekte en büyüklerden biri olduğunu vurguladı. Bu konumun, yoğun rekabetin ve sürekli teknolojik gelişmelerin yaşandığı uluslararası bir ortamda etkili, güvenilir ve doğrudan erişilebilir hizmetler sunulması yönünde artış gösteren talepler yarattığını belirtti.",
-    "Hatcimanoli açıklamasında, yeni CYSh1P dijital platformunun Rum Denizcilik Bakanlığı'nın mevcut hizmetlerinin dijitalleştirilmesiyle sınırlı kalmadığını ifade etti. Devletin vatandaşa ve denizcilik topluluğuna sunduğu hizmet anlayışına yeni bir boyut kazandırdığını, net prosedürler, anında yanıt ve sunulan hizmetlerin kalitesinde esaslı bir yükseliş sağladığını kaydetti. Denizcilik sektörünün tepkisinin olumlu olduğunu belirten Hatcimanoli, ortaya çıkan sorunların özel sektörle iş birliği içinde ele alındığını bildirdi. Özellikle yapay zeka araçlarının artan kullanımı nedeniyle denizciliğin siber saldırılar için cazip bir hedef oluşturduğunu belirterek siber güvenliğe özel bir atıfta bulundu. Aynı zamanda dijital dönüşümün, Bakanlığın denizcilik topluluğuyla olan kişisel iletişiminin yerini almayacağının güvencesini verdi.",
-    "Diğer taraftan Damianu, yakın zamana kadar Rum Denizcilik Bakanlığı'nın tüm hizmetleri kapsayan ortak bir dijital sisteme sahip olmadığını ve birçok prosedürün eski sistemlere, formlara ve manuel yönetime dayandığını belirtti. Yeni platformla birlikte kullanıcılar, başvuru aşamasından gerekli belgelerin düzenlenmesine kadar tek bir dijital süreçten aşamalı olarak yararlanma imkanı elde ediyor. Güvenli kimlik doğrulama ve elektronik ödemeler için platformda CY Login ile CY Pay kullanılırken, yurtdışındaki kullanıcılar için özel bir kayıt prosedürü sağlanıyor. Sertifikalar elektronik olarak düzenleniyor ve QR kodu aracılığıyla doğrulanabiliyor; ayrıca sisteme halihazırda kaydedilmiş belgeler yeniden kullanılabiliyor. Bakan, ortak dijital altyapıların kullanılmasının her devlet dairesi tarafından ayrı sistemler geliştirme ihtiyacını sınırladığını ve daha yüksek bir birlikte çalışabilirlik için zemin hazırladığını açıkladı, ancak gerekli tüm bağlantıların henüz tamamlanmadığını netleştirdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın denizcilik alanındaki küresel konumunu koruması ve rekabet gücünü artırması açısından dijitalleşme kritik bir rol oynuyor.",
-    "CYSh1P platformu sayesinde bürokrasinin azaltılması, başvuruların hızlanması ve hizmet kalitesinin yükselmesi hedefleniyor.",
-    "Yapay zeka araçlarının yaygınlaşmasıyla birlikte siber güvenlik önlemlerinin denizcilik sektörü için hayati önem taşıdığı vurgulanıyor."
-   ],
-   "t": "2026-12-09T13:34:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/POR-2-6b1931ca41bc3-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-ain3pd"
-   ]
-  },
-  {
-   "id": "gn-1wtxcz2",
-   "kat": "Güney",
-   "b": "Kıbrıs'taki cinayet planı soruşturmasında tutuklanan 35 kişi serbest",
-   "s": "Güney Kıbrıs'ta planlanan cinayetlerle ilgili soruşturma kapsamında gözaltına alınan 35 yaşındaki Ukraynalı, 20 bin euro kefaletle serbest bırakıldı.",
-   "p": [
-    "Güney Kıbrıs'ta planlanan cinayetler soruşturması kapsamında gözaltına alınan 35 yaşındaki Ukraynalı, Salı günü 20 bin euro nakdi kefaletle serbest bırakıldı. Baf'ta kalıcı olarak ikamet eden şahıs, polisin yürüttüğü soruşturmalar çerçevesinde tutuklanmıştı.",
-    "Cep telefonunda, aynı olayla ilgili tutuklu bulunan İsveç uyruklu iki genç kişinin fotoğraflarının bulunmasına rağmen, polisin bugüne kadarki incelemelerinde şahsın cinayet sözleşmelerine karıştığına dair bir bulguya rastlanmadı. İki günlük tutukluluk süresinin tamamlanmasının ardından aleyhindeki dosya Baf Kaza Mahkemesi'ne katledildi.",
-    "Şahıs kişisel verilerin ihlali ile ilgili suçlamalarla karşı karşıya kalırken, dava önümüzdeki Haziran ayında görülecek üzere belirlendi. 35 yaşındaki şahıs, 5 Aralık Cumartesi akşamı aracının trafik kontrolü için durdurulması sonrasında tutuklanmıştı. Polis karakolunda yapılan incelemelerde, telefonunda 24 yaşındaki İsveçli erkeğin ve 22 yaşındaki kadının fotoğrafları tespit edilmişti.",
-    "Söz konusu dava Güney Kıbrıs'ta beş kişinin planlanan cinayetlerini kapsıyor. Üzerinde tabanca bulunan 24 yaşındaki şahsın, planı gerçekleştirmek ve Kıbrıs'a gelmek için bir milyon euro ödeme karşılığında avans aldığını itiraf ettiği öne sürülüyor. Olayın finansörü ve organizatörü olarak ise yurt dışında bulunduğu tahmin edilen, İsveç pasaportlu 26 yaşındaki Arap kökenli bir kişi gösteriliyor. 22 yaşındaki kadın ise plandan haberi olmadığını ve rolünün konaklama ayarlamak ile araç kiralamaktan ibaret olduğunu savunuyor.",
-    "Polisin, tutuklu bulunan iki kişinin tutukluluk sürelerinin uzatılmasını talep etmesi bekleniyor. Soruşturma kapsamında ayrıca 23 yaşında bir Kıbrıslı Rum da tutuklanmış olup beş günlük tutukluluk süresi altında bulunuyor. Bu kişinin, ilk iki tutuklunun iddialarına göre tabancanın teslim alındığı Anavarğos bölgesindeki bir araçla bağlantılı olduğu öne sürülüyor.",
-    "Şahıs suçlamalarla ilgili her türlü ilgiyi reddediyor. Diğer yandan, 26 yaşındaki şahıs hakkında uluslararası tutuklama emri çıkarılmış durumda ve Baf Adli Soruşturma Departmanı (TAE) soruşturmayı sürdürmektedir."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki cinayet planlarıyla ilgili soruşturmanın geniş çapta sürdüğünü gösterir.",
-    "Tutuklanan şahısların iddiaları ve haklarındaki suçlamaların hukuki süreçlerini ortaya koyar.",
-    "Uluslararası bağlantıları olan cinayet planı soruşturmasındaki son hukuki gelişmeleri aktarır."
-   ],
-   "t": "2026-12-09T13:34:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572721/32f8716e_aa81_40d2_a201_6f59b708ab7c.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1wtxcz2"
-   ]
-  },
-  {
-   "id": "gn-3giufn",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ın Schengen Hedefi: 1 Temmuz 2027",
-   "s": "Avrupa Komisyonu, Güney Kıbrıs'ın Schengen müktesebatını tam olarak uygulamak için gerekli koşulları sağladığını belirterek hedef tarihi 1 Temmuz 2027 olarak açıkladı.",
-   "p": [
-    "Avrupa Parlamentosu Araştırma Servisi (EPRS) tarafından salı günü yayımlanan bilgilendirme notuna göre, ilgili yetkililer Güney Kıbrıs'ın Schengen bölgesine tam katılımı için hedef tarihi 1 Temmuz 2027 olarak belirledi. Avrupa Komisyonu, 1 Aralık 2026 tarihinde Güney Kıbrıs'ın Schengen müktesebatının tam olarak uygulanması için gerekli şartları karşıladığı sonucuna vardı. Nihai karar, Avrupa Parlamentosu ile istişarede bulunulmasının ardından Avrupa Birliği Konseyi'nde oy birliği sağlanmasını gerektiriyor.",
-    "Bu bağlamda Konsey, Güney Kıbrıs'ın değerlendirilmesine ilişkin altı eylem planının tamamlanması ve Yeşil Hat üzerindeki kontrollerin ilgili Schengen standartlarıyla eşdeğer olduğunu tanıyan bir kararın kabul edilmesi yönünde çağrıda bulundu. Güney Kıbrıs'ın tam katılımı ile birlikte Schengen bölgesine dâhil olan ülkelerin sayısı 30'a yükselecek. EPRS'ye göre, Schengen müktesebatının tam olarak uygulanması ve iç sınırlardaki kontrollerin kaldırılması Konsey'in ayrı bir oy birliği ile alacağı kararı zorunlu kılıyor.",
-    "Bilgilendirme notunda, Güney Kıbrıs'ın özel koşullarına ve ülkenin Schengen bölgesine tam katılımına yönelik hazırlıkları hakkında Komisyon duyurusunda ele alınan öncelikli iki konuya özellikle değinildi. Bu meseleler, Yeşil Hat üzerindeki geçiş noktalarında gerçekleştirilecek kontrollerin yasal çerçevesini ve Britanya Üsleri'nin doğu bölgesindeki geçiş noktalarındaki operasyonel düzenlemeleri kapsıyor. EPRS'ye göre Komisyon, Yeşil Hat geçiş noktalarında Schengen ile eşdeğer kontrol standartlarının oluşturulmasına ve Schengen bölgesine doğru ileride yapılacak geçiş kurallarına ilişkin bir Konsey karar tasarı önerisi sundu.",
-    "Söz konusu öneri, Yeşil Hat'ın AB'nin dış sınırı olmadığını hesaba katarken, Yeşil Hat Tüzüğü hükümlerinde herhangi bir değişikliğe gitmiyor. Aynı zamanda, Güney Kıbrıs ile Birleşik Krallık arasındaki güçlendirilmiş düzenlemeler, Britanya Üsleri'nin doğu bölgesi ile Rum Yönetimi'nin etkin kontrolü altında bulunmayan bölgeler arasındaki geçiş noktalarında her iki yönde de sistematik kontrollerin başlatılmasını öngörüyor. İngiliz makamları, Güney Kıbrıs'ın desteği ve iş birliğiyle seyahat belgelerinin doğrulanması dâhil olmak üzere denetimleri gerçekleştirmeye devam edecek.",
-    "Notta belirtildiğine göre, 2019 ile 2023 yılları arasında gerçekleştirilen Schengen değerlendirmelerinin ardından Güney Kıbrıs gerekli tüm önlemleri aldı ve ilk değerlendirmenin ardından Konsey tarafından yayımlanan 120 tavsiyenin tamamını eksiksiz bir şekilde uyguladı. Alınan bu tedbirler arasında Avrupa entegre sınır yönetimine yönelik ulusal bir stratejinin benimsenmesi, sınır gözetiminin güçlendirilmesi ve kanun uygulayıcı makamlar arasında etkili bilgi alışverişi yer alıyor. EPRS'ye göre, Schengen bölgesine tam katılım, Güney Kıbrıs'ın 2004 yılında AB'ye katılımından bu yana yerine getirmekle yükümlü olduğu bir taahhüttür.",
-    "2003 Katılım Antlaşması Esasları gereğince Güney Kıbrıs Schengen müktesebatına bağlıdır; ancak Katılım Antlaşması'nın 10 Nolu Protokolü uyarınca, Schengen müktesebatı da dâhil olmak üzere Avrupa müktesebatının uygulanması, Rum Yönetimi'nin etkin kontrol uygulayamadığı bölgelerde askıya alınmaktadır. Mayıs 2019'da Güney Kıbrıs, ülkenin kendine has koşulları göz önünde bulundurularak, ilgili müktesebatın tüm yönlerini olabildiğince uygulama kararlılığını ve Schengen değerlendirme sürecinden geçmeye hazır olduğunu beyan etti. Bu beyan, düzensiz göç, kamu düzeni ve iç güvenlik açısından Yeşil Hat'taki mevcut kontrollerin Schengen standartlarına eşdeğer bir güvenlik seviyesi sağladığının tespit edildiği ilk Schengen değerlendirmesinin başlatılmasına zemin hazırladı.",
-    "Ardından Avrupa Komisyonu; veri koruma, geri göndermeler, ortak vize politikası, polis iş birliği, dış sınırların yönetimi ve Schengen Bilgi Sistemi (SIS) olmak üzere altı temel alanda değerlendirmelerde bulundu. EPRS'ye göre Komisyon, 2021 yılındaki Schengen stratejisinde, değerlendirmenin başarıyla tamamlanmasının ardından Güney Kıbrıs'ın katılımı için Konsey'e gerekli adımları atması yönündeki çağrısını yinelemişti. 3 Mayıs 2022 tarihinde Avrupa Parlamentosu, Schengen Bilgi Sistemi ile ilgili Schengen müktesebatı hükümlerinin Güney Kıbrıs'ta uygulanmasına dair bir kararı kabul etti. İlgili hükümler Temmuz 2023'ten bu yana Güney Kıbrıs'ta uygulanmakta olup, sistem biyometrik verilerin artırılmış kullanımıyla yetkili sınır ve polis makamları tarafından sistematik olarak kullanılmaktadır."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Schengen'e tam katılımı için 1 Temmuz 2027 hedeflenmektedir.",
-    "Süreç, AB Konseyi'nde oy birliği kararı ve Yeşil Hat ile Britanya Üsleri'ne ilişkin düzenlemelerin tamamlanmasına bağlıdır.",
-    "Ülke, 2019-2023 dönemindeki değerlendirmelerde Konsey'in 120 tavsiyesinin tamamını hayata geçirmiştir."
-   ],
-   "t": "2026-12-09T13:31:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572719/senghken_kipros.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-3giufn"
-   ]
-  },
-  {
-   "id": "gn-vq6tc8",
-   "kat": "Güney",
-   "b": "Oracle'in Avrupa'daki yeniden yapılanması Güney Kıbrıs'taki ofisini riske atıyor",
-   "s": "ABD'li teknoloji devi Oracle, Avrupa genelinde yapmayı planladığı yeniden yapılanma kapsamında Güney Kıbrıs'taki ofisini kapatmayı ve yerel iş ortaklığı modeline dönmeyi değerlendiriyor.",
-   "p": [
-    "Güney Kıbrıs'ta yaklaşık kırk yıldır faaliyet gösteren, 22 yıldır fiziksel bir ofise sahip olan ve 2024 yılı itibarıyla müşteri tabanı 500'ü aşan ABD'li teknoloji devi Oracle, adaya ilk adım attığı 1988 yılındaki iş modeline geri dönebilir. Şirket, kendi çalışanları yerine yerel ortaklara güvenerek çalışmayı değerlendiriyor.",
-    "7 Aralık'ta internette dolaşıma giren sözde bir Avrupa İş Konseyi (EWC) bildirisine göre şirket, on ülke ve 201 çalışanını etkileyecek daha geniş bir Avrupa çapındaki yeniden yapılanmanın parçası olarak Güney Kıbrıs'taki ofisini ve yerel tüzel kişiliğini kapatmayı düşünüyor. Etkilenen diğer ülkeler ise Bulgaristan, Hırvatistan, Estonya, Letonya, Litvanya, Lüksemburg, Malta, Slovakya ve Slovenya olarak sıralandı.",
-    "Oracle önerilen kapanışları henüz kamuoyuna resmi olarak doğrulamazken, potansiyel olarak etkilenecek Güney Kıbrıs merkezli çalışan sayısı henüz bilinmiyor. Bu raporlar, yönetim bir yandan yapay zeka, bulut altyapısı ve dış iş ortaklarına milyarlarca dolar taahhüt ederken iş gücünün büyüklüğünü ve yapısını yeniden değerlendirdiği bir dönemde ortaya çıktı.",
-    "San Francisco'daki Wall Street Journal CEO Konseyi Zirvesi'nde salı günü konuşan Oracle Eş Yöneticisi Mike Sicilia, şirketin satın almalar yoluyla büyümesinin, yönetimin şu anda yeniden değerlendirdiği bazı işlevleri geride bıraktığını kabul etti. İş gücü kesintilerinin ardındaki gerekçeyi açıklayan Sicilia, \"Bir noktada kontrol kapsamına, şirketin işletme metriklerine gerçekten bakmanız gerekir\" dedi.",
-    "Yönetici, Oracle'ın mevcut bazı işlevleri yeniden değerlendirirken kritik iş operasyonlarında yapay zekayı uygulamak için doğrudan müşterilerle çalışabilecek mühendisler işe almayı amaçladığını belirtti. Aynı etkinlikte Sicilia, şirketin yapay zekaya yaptığı büyük yatırımı savunarak sektörün bilgi işlem kapasitesi ve yatırım yarışını \"bir tür silah yarışına\" benzetti.",
-    "Güney Kıbrıs için ortak odaklı bir modele dönüş, iki yılı aşkın yerel kurumsal gelişimin tersine çevrilmesi anlamına gelecektir. Oracle, adadaki faaliyetlerine 1988 yılında yerel iş ortaklarıyla yaptığı anlaşmalarla başlamış, 2004 yılında ise kendi ofisini kurmuştu."
-   ],
-   "n": [
-    "ABD'li teknoloji devi Oracle'ın Avrupa'daki olası ofis kapatma kararlarının Güney Kıbrıs'taki 500'den fazla müşteriyi ve yerel operasyonları nasıl etkileyeceği belirsizliğini koruyor.",
-    "Şirketin yapay zeka ve bulut altyapısı yatırımlarına odaklanırken izlediği küresel yeniden yapılanma stratejisi, küçük pazarlardaki doğrudan istihdam modellerini değiştiriyor."
-   ],
-   "t": "2026-12-09T13:29:36.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/12/oracle.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-vq6tc8"
    ]
   }
  ]
