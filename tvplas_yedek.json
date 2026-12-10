@@ -1,7 +1,58 @@
 {
- "guncel": "2026-12-10T11:16:28.017Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-10T11:37:09.967Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-xyjqzl",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 15 Yıllık Bekleyiş Sona Erdi: Üniversite Klinikleri Yasası Kabul Edildi",
+   "s": "Rum Temsilciler Meclisi, 15 yıllık tartışmaların ardından üniversite kliniklerinin kurulması ve işletilmesine yönelik yasal çerçeveyi onayladı.",
+   "p": [
+    "Rum Temsilciler Meclisi Genel Kurulu, üniversite kliniklerinin kurulması ve işletilmesine ilişkin yasa tasarısını 45 kabul, 0 ret ve 4 çekim oyuyla onayladı. ALMA partisine mensup milletvekilleri, yasama sürecinde çekim oyunu kullandı.",
+    "Oylama öncesinde, DIKO milletvekili Andreas Apostolou tarafından sunulan bir değişiklik önerisi 35 kabul ve 12 ret oyuyla kabul edildi. Bu düzenleme ile üniversite kliniğinin işletilmesi için hastane kliniği müdürünün onayının alınması şartı kaldırıldı. Söz konusu madde, tasarının meclise sunulmasından önceki son günlere kadar temel anlaşmazlık noktalarından birini oluşturuyordu.",
+    "Apostolou'nun önerisinin kabul edilmesinin ardından, kararın kolektif bir organ tarafından alınmasını öngören AKEL'in sunduğu değişiklik önerisi düştü. Öte yandan, AKEL'in ortak danışma ekibine ilişkin önerisi 33 kabul ve 15 ret oyuyla kabul edilirken, ALMA tarafından sunulan altı farklı değişiklik önerisinin tamamı reddedildi.",
+    "Yeni yasayla birlikte, akademik tıbbın geliştirilmesi, öğrencilerin eğitimi, tıbbi araştırmaların ilerletilmesi ve hastalara sunulan hizmetlerin iyileştirilmesi amacıyla hastaneler ile tıp fakülteleri arasındaki iş birliği çerçevesi belirlendi. Düzenleme; yönetim meseleleri, yetki dağılımı, hastane doktorlarının çalışmalarının tanınması ve tazminatları gibi konuları kapsıyor.",
+    "Yasada hasta haklarının güvence altına alınmasına özel önem verildi. Buna göre hastalar, bakımlarından kimin sorumlu olduğunu bilme hakkına sahip olacak. Ayrıca, tedavi süreçlerine öğrencilerin katılımına veya araştırma programlarına dahil olmaya onay verip vermeme konusunda karar verme yetkisine sahip olacaklar.",
+    "Rum Temsilciler Meclisi Sağlık Komisyonu Başkanı Savvia Orfanidou, yaşanan gelişmeyi \"tarihi bir an\" olarak nitelendirdi. Orfanidou, komisyonun görevinin yasayla bitmediğini, meclisin uygulama sürecini takip edeceğini ve gerekirse birkaç ay sonra ilgili kurumları yeniden çağıracaklarını belirtti.",
+    "Genel Kurul oturumunda hazır bulunan Rum Sağlık Bakanı'na hitap eden Orfanidou, mevzuatın uygulanmasını sağlama konusunda bakanlığın siyasi sorumluluğu olduğunu vurguladı. Oylama öncesinde ise Orfanidou ile ALMA milletvekilleri arasında, tasarının işleniş süreci ve değişiklik önerilerinin sunulması konusunda sert tartışmalar yaşandı.",
+    "ALMA partisi çekim oyunu kullanma gerekçesi olarak; hastane doktorlarının tazminatları, akademik unvanların verilmesi ve üniversite personelinin seçim süreçlerine katılım ile ilgili hükümlere karşı olduklarını ifade etti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta 15 yıldır tartışılan üniversite kliniklerinin yasal altyapısı tamamlanmış oldu.",
+    "Tıp eğitimi ve akademik araştırmalar için hastaneler ile üniversiteler arasında resmi bir iş birliği modeli kuruldu.",
+    "Hasta hakları kapsamında, tedaviye öğrenci katılımı konusunda hastalara karar verme yetkisi tanındı."
+   ],
+   "t": "2026-12-10T11:16:21.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/nosokomeio.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-xyjqzl"
+   ]
+  },
+  {
+   "id": "gn-18rcbnr",
+   "kat": "Güney",
+   "b": "Klerides'in Gözaltı Süreci İçin Hastane ve Mahkeme Arasında Hukuki Mücadele",
+   "s": "Dört şüphelinin gözaltı süreci, hastanede tedavi gören 49 yaşındaki bir polisin katılımı konusundaki anlaşmazlık nedeniyle durduruldu.",
+   "p": [
+    "Xiouppa davası ile bağlantılı olan ve kamuoyunun yoğun ilgisini çeken olayda, dört şüphelinin gözaltı süreciyle ilgili başvurular tartışmalı bir başlangıç yaptı. Süreçteki temel anlaşmazlık, işlemlerin mahkemede mi yoksa 49 yaşındaki bir polisin tedavi gördüğü hastanede mi yürütüleceği noktasında yaşandı.",
+    "Polis memurunun avukatı tarafından sunulan belgelerde, memurun sürecin kendi yokluğunda yürütülmesine yazılı olarak onay verdiği belirtildi. Ayrıca bir doktorun, polisin sağlık durumunun gerek mahkemede gerekse hastanede süreci takip etmesine izin vermediği yönündeki sözlü talimatına değinildi.",
+    "Şüphelilerin avukatları, duruşmaların kamuya açık olması gerektiğini ve medya mensuplarının süreçten dışlanmaması gerektiğini savundu. Avukatlar aynı zamanda mahkemenin gereksiz yere meşgul edilmemesi ve zorlanmaması gerektiği konusundaki görüşlerini dile getirdi.",
+    "Rum Yönetimi Hukuk Servisi adına konuşan Savcı ise anayasal düzenlemelere dikkat çekti. Savcı, anayasanın şüphelinin mahkemede bizzat hazır bulunmasını öngördüğünü ve üçüncü bir kişi aracılığıyla temsil edilmesinin mümkün olmadığını ifade etti.",
+    "Yaşanan bu görüş ayrılıkları sonucunda mahkeme, gözaltı sürecini geçici olarak durdurma kararı aldı. Mahkemenin, sürecin nihai olarak nerede gerçekleştirileceğine dair kararını açıklamak üzere yeniden toplanması bekleniyor."
+   ],
+   "n": [
+    "Anayasal haklar ve şüphelinin mahkemede hazır bulunma zorunluluğu tartışılıyor.",
+    "Yüksek profilli Xiouppa davasıyla bağlantılı şüphelilerin hukuki durumu belirlenecek.",
+    "Sağlık sorunları nedeniyle mahkemeye gelemeyen kişilerin yargılama usulleri sorgulanıyor."
+   ],
+   "t": "2026-12-10T11:09:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573152/aleksandros_klhridhs.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-18rcbnr"
+   ]
+  },
   {
    "id": "gn-419u5r",
    "kat": "Güney",
@@ -51,6 +102,32 @@
    ]
   },
   {
+   "id": "gn-1ryydvx",
+   "kat": "Güney",
+   "b": "Mavrogiannis: Türkiye çözüm için pencere açtı, Rum tarafı siyasi irade göstermeli",
+   "s": "Eski müzakereci Andreas Mavrogiannis, Tuğhan Erciyurtman'ın seçilmesi ve CTP'nin başarısının Kıbrıs sorununun çözümü için bir fırsat penceresi oluşturduğunu belirtti.",
+   "p": [
+    "Eski müzakereci Andreas Mavrogiannis, 8 Aralık tarihinde Türk haber ajansı ANKA ve gazeteci Yusuf Kanlı'ya bir mülakat verdi. Mavrogiannis, Tuğhan Erciyurtman'ın Türk toplumunun liderliğine seçilmesine ve Cumhuriyetçi Türk Partisi'nin (CTP) 6 Aralık'taki seçimlerde 50 sandalyeden 25'ini kazanarak elde ettiği başarıya büyük önem atfetti.",
+    "Türk toplumundaki siyasi gelişmelerin Türkiye'nin tutumuyla birleştiğinde Kıbrıs sorununun çözümü için bir fırsat penceresi açtığını belirten Mavrogiannis, bu durumu değerlendirdi. Belirleyici unsurun Erciyurtman ve CTP Başkanı Sıla Usar İncirli'nin ideolojik yönelimleri değil, her ikisinin de üzerinde anlaşılan bir çözümü destekleyen siyasi güçleri temsil etmeleri olduğunu vurguladı.",
+    "Türkiye'nin bu sürece alan açtığını ifade eden Mavrogiannis, \"Tuğhan'ın seçilmesi ve bugünkü zaferle Türkiye'nin buna imkan tanımasıyla, üzerinde anlaşılan bir çözümün müzakere edilmesi için alan olduğu yönünde en iyi mesajın verildiğine inanıyorum\" dedi. Ancak bu durumun Ankara'nın iki devletli çözüm pozisyonundan vazgeçtiği anlamına gelmediğini, Rum tarafının bu ortamı değerlendirip siyasi irade göstermesi gerektiğini ekledi.",
+    "Rum Yönetimi Başkanı Nikos Hristodulidis'in müzakereleri kaldığı yerden başlatma konusundaki beyanlarının, Guterres Çerçevesi'nin tamamının esasen kabul edilmesiyle örtüşüp örtüşmediğini sorgulayan Mavrogiannis, Rum liderliğine çağrıda bulundu. Rum tarafının siyasi irade sergileyerek Guterres Çerçevesi'ni gerçek anlamda kabul etmesi ve somut müzakereleri ilerletmesi gerektiğini belirtti.",
+    "Temmuz 2017'deki Cran Montaña görüşmelerinin çöküşüyle ilgili konuşan eski müzakereci, sorumluluğun sadece Türkiye'ye veya sadece dönemin Rum Yönetimi Başkanı Nikos Anastasiadis'e yüklendiği görüşleri reddetti. \"Ben de dahil olmak üzere her birimiz bu sorumluluğun bir kısmını taşıyoruz\" diyen Mavrogiannis, eleştirilerin odada bulunmayan kişilerin yorumlarına değil, gerçeklere dayanması gerektiğini savundu.",
+    "Dönemin Türk tarafı müzakerecisi Özdil Nami ile olayların gelişimi konusunda büyük oranda hemfikir olduğunu belirten Mavrogiannis, Nami ve mümkünse eski Türk lider Mustafa Akıncı ile ortak bir görüşme yapılmasını önerdi. Bu görüşmenin açık kalan konuları netleştireceğini ifade eden Mavrogiannis, Akıncı'nın iki taraf arasındaki yakınlaşmalara olan katkısını özellikle takdir etti.",
+    "Cran Montaña'daki son gecede anlaşmazlığın merkezinde garanti sistemi ve tek taraflı müdahale hakkının geleceğinin yer aldığını açıkladı. Dönemin Türkiye Dışişleri Bakanı Mevlüt Çavuşoğlu'nun, otomatik sona erme maddesini kabul etmeden, düzenlemelerin 15 yıl sonra yeniden gözden geçirilmesini tartışmaya açık bulduğunu belirtti. Mavrogiannis, Nami'nin bu teklifi yeterli bir açılım olarak gördüğünü ancak kendisinin bunu tatmin edici bulmadığını ifade etti."
+   ],
+   "n": [
+    "Türk toplumundaki çözüm yanlısı liderlik değişiminin müzakereler için yeni bir fırsat olarak görülmesi.",
+    "Cran Montaña sürecindeki başarısızlığın tek bir tarafa değil, tüm katılımcılara ait olduğunun itiraf edilmesi.",
+    "Garanti sisteminin 'yeniden gözden geçirilmesi' ile 'otomatik sona ermesi' arasındaki teknik farkın müzakerelerdeki kritik rolü."
+   ],
+   "t": "2026-12-10T11:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573108/maurogiannhs_giusuf_kanli.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ryydvx"
+   ]
+  },
+  {
    "id": "gn-1jw7fmn",
    "kat": "Güney",
    "b": "Larnaka'da öğrenciler okul güvenliği için dersleri boykot edecek",
@@ -96,6 +173,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1xx9fa"
+   ]
+  },
+  {
+   "id": "gn-z4lh91",
+   "kat": "Güney",
+   "b": "Merkezi hapishane belgeleri davası Ocak ayına ertelendi",
+   "s": "Güney Kıbrıs'taki merkezi hapishanelerden binlerce belgenin çalındığı iddiasıyla görülen dava, 12 Ocak tarihine ertelendi.",
+   "p": [
+    "Güney Kıbrıs'taki merkezi hapishanelerden binlerce belgenin çalındığına dair yürütülen dava süreci, Perşembe günü yeniden ertelendi. Mahkeme tarafından alınan karar doğrultusunda, bir sonraki duruşma 12 Ocak günü saat 09.30'da gerçekleştirilecek.",
+    "Perşembe günü yapılması planlanan duruşmada, bir hapishane gardiyanının tanık olarak ifade vermesi bekleniyordu. Ancak davanın ertelenmesiyle birlikte gardiyanın ifadesinin alınması da ileri bir tarihe bırakıldı.",
+    "Söz konusu belge koleksiyonu, Nisan 2025 tarihinde baş gardiyan Panayiotis Tsolias'ın konutunda bulundu. Belgelerin tespit edilmesi, cezaevi yönetimindeki üst düzey bir ismin dahil olduğu bir süreci ortaya çıkardı.",
+    "Polis ekiplerinin Panayiotis Tsolias'ın evinde yaptığı aramalar, aslında tamamen farklı bir dava kapsamında yürütülen soruşturmanın bir parçasıydı. Arama sırasında tesadüfen ulaşılan belgeler, yeni bir soruşturmanın fitilini ateşledi.",
+    "Ele geçirilen belgelerin büyük bir kısmının üzerinde 'gizli' ve 'çok gizli' şeklinde ibarelerin yer aldığı tespit edildi. Bu belgelerin, merkezi hapishanelerden yasa dışı yollarla çıkarıldığına inanılıyor.",
+    "Söz konusu belgelerin hapishaneden çıkarılma zamanının, 2022 yılının Kasım ve Aralık ayları arasında olduğu değerlendiriliyor. Olayla ilgili yargı süreci devam ediyor."
+   ],
+   "n": [
+    "Devletin gizli belgelerinin üst düzey bir cezaevi görevlisinin evinde bulunması ciddi bir güvenlik açığını ortaya koyuyor.",
+    "Gizli ve çok gizli belgelerin yasa dışı yollarla ele geçirilmesi, Güney Kıbrıs'taki hukuk ve güvenlik sistemini etkileyen bir olaydır.",
+    "Davanın tekrar ertelenmesi, sorumluların belirlenmesi ve yargılanma sürecinin uzamasına neden oluyor."
+   ],
+   "t": "2026-12-10T10:49:55.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/05/imagefull-10.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-z4lh91"
    ]
   },
   {
@@ -5139,104 +5241,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "1xld6gv"
-   ]
-  },
-  {
-   "id": "gn-1o5km00",
-   "kat": "Güney",
-   "b": "Limasol ve Baf'ta Lisanssız Çalışan Altı Özel Okul Tespit Edildi",
-   "s": "Rum Temsilciler Meclisi Eğitim Komitesi, Limasol ve Baf şehirlerinde altı özel okulun lisanssız olarak faaliyet gösterdiğini belirledi.",
-   "p": [
-    "Rum Temsilciler Meclisi Eğitim Komitesi'nde çarşamba günü yapılan görüşmelerde, Limasol ve Baf'ta altı özel okulun lisanssız çalıştığı ortaya çıktı. Komite Başkanı ve Diko milletvekili Hrisantos Savvides, eğitim bakanlığının bu durumu kabul ettiğini ancak mevcut yasadaki eksikliklerin bakanlığın etkili önlem almasını engellediğini belirtti.",
-    "Söz konusu okulların hem ilkokul hem de ortaokul düzeyinde eğitim verdiğini ve çoğunun İngilizce eğitim benimsediğini ifade eden Savvides, bakanlığın daha fazla detay paylaşmadığını aktardı. Savvides, bu okullarda eğitim gören öğrencilerin, okul ayrılış belgesine ihtiyaç duymadan uluslararası geçerliliği olan sınavlar ve yeterliliklerle üniversitelere girebildiklerini açıkladı.",
-    "Eğitim bakanlığının bu tür durumlarla mücadele edebilmesi için yasaların değiştirilmesi gerektiğini vurgulayan Savvides, okulların isimleri ve öğrenci sayıları hakkında bilgi verilmediğini söyledi. Bakanlıktan verileri talep ettiklerini belirten Savvides, \"2 bin, 1 bin 500 veya 2 bin 500 öğrenci olabilir, veriler elimizde olmadığı için bilmiyorum\" şeklinde konuştu.",
-    "Lisanssız okullar tarafından verilen belgelerin tanınıp tanınmadığı konusundaki soruları yanıtlayan Savvides, eğitim bakanlığına kayıtlı olmayan okulların nasıl belge düzenleyebildiğini sorguladı. Güney Kıbrıs'taki ortaöğretim öğrencilerinin yaklaşık yüzde 23'ünün özel okullara gittiğini belirten Savvides, \"Yıl be yıl bu okulları seçenlerin oranı artıyor. Neredeyse her dört öğrenciden biri özel eğitimi tercih ediyor\" dedi.",
-    "Disy milletvekili Prodromos Alambritis, denetimlerin nasıl yapıldığını belirlemek amacıyla konunun komiteye taşındığını ifade etti. Lisanslı özel okulların sıkı standartlara uyup denetlendiği bir ortamda, bazı eğitim kurumlarının tamamen lisanssız çalışmasının kabul edilemez olduğunu söyleyen Alambritis, \"Önceliğimiz çocukların güvenliğidir\" dedi.",
-    "Komite; okul binalarının uygunluğu, yangın güvenlik belgeleri, gerekli onaylar ve yetkili makamlar arasındaki iş birliği hakkında detaylı yanıtlar talep etti. Akel milletvekili Hristos Hristofides ise bulguları şok edici ve hayal kırıklığı yaratıcı olarak nitelendirerek, lisanssız faaliyetlerin güvenlik ve zorunlu eğitim yasalarına uyum konusunda ciddi sorular doğurduğunu belirtti.",
-    "Hristofides ayrıca, resmi olarak okul sayılmayan kurumlarda öğrencilerin nasıl bir eğitim aldığını ve bunun etkilerini sorguladı. Komiteye sunulan bilgilerde ayrıca özel eğitimde özellikle matematik, İngilizce, ilkokul ve okul öncesi eğitim alanlarında öğretmen eksikliği yaşandığı bildirildi. Savvides, talep olmasına rağmen öğretmen bulunamadığını ve bu durumun bazı branşlarda iyi istihdam fırsatları olduğunu gösterdiğini ekledi. Savvides, öğretmen eksikliği nedeniyle sınıflara 30, 35 hatta 40 öğrencinin konulmak zorunda kalınabileceğinin şaka yollu söylendiğini ancak bunun korkutucu olduğunu ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta eğitim standartlarının ve çocuk güvenliğinin denetim eksikliği nedeniyle risk altında olması.",
-    "Lisanssız okulların uluslararası sınavlar aracılığıyla üniversiteye geçiş imkanı sunarak denetim mekanizmalarını aşması.",
-    "Özel eğitim sektöründe ciddi öğretmen açığı yaşanması ve sınıf mevcutlarının aşırı artma riski."
-   ],
-   "t": "2026-12-09T14:21:32.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/02/children-4526384_1280.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1o5km00"
-   ]
-  },
-  {
-   "id": "gh-1gvwasl",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de siyasi değişim: Ankara ve Lefkoşa arasında yeni dönem",
-   "s": "KKTC'deki seçim sonuçları, Ankara ile Lefkoşa arasındaki diplomatik ilişkilerde yeni bir dönemin kapısını aralarken, Kıbrıs sorununun çözümüne dair farklı yaklaşımları gündeme taşıyor.",
-   "p": [
-    "KKTC'de yaşanan siyasi değişim, Türkiye'nin adadaki iki devletli çözüm politikasıyla yakından ilişkili bir süreci beraberinde getiriyor. UBP, Ankara'nın egemen eşitliğe dayalı çözüm anlayışının temsilcisi olarak öne çıkarken, 2025 cumhurbaşkanlığı seçimlerinde Ersin Tatar'a verilen destek ve genel seçimlerdeki iletişim çalışmaları bu yakınlığı pekiştirdi. Ancak uzmanlar, bu durumu doğrudan bir müdahale olarak değil, siyasi bir tercih uyumu olarak değerlendiriyor.",
-    "Seçmenlerin Türkiye ile güçlü ilişkileri arzulaması, yerel yönetimlerin ekonomi ve kamu politikalarına yönelik eleştirilerini dışlamıyor. CTP'nin seçim başarısını salt Türkiye karşıtlığı olarak okumak, Kıbrıs Türk toplumundaki karmaşık siyasi dinamikleri göz ardı etmek anlamına geliyor. Ankara'nın seçim sonrası yaptığı açıklamalar, yeni hükûmetle kurumsal iş birliğinin süreceğine dair net bir mesaj içeriyor.",
-    "CTP ve UBP arasındaki temel ayrışma, Kıbrıs sorununun çözüm yöntemi ve ilişkilerin doğasında yatıyor. UBP, bağımsız devlet kimliğini ve Türkiye ile stratejik bütünleşmeyi savunurken; CTP, iki bölgeli, iki toplumlu federal bir çözümü ve karşılıklı saygıya dayalı bir ilişki modelini benimsiyor. Bu durum, 2004 Annan Planı döneminde aynı çizgide olan Ankara ve CTP'nin, zamanla Türkiye'nin değişen Kıbrıs politikası nedeniyle farklı noktalara geldiğini gösteriyor.",
-    "KKTC seçimleri, Doğu Akdeniz'deki enerji kaynakları ve bölgesel güvenlik dengeleri nedeniyle Brüksel, Atina ve BM gibi aktörler tarafından da yakından takip ediliyor. CTP'nin iktidarı, federasyon temelli müzakerelerin yeniden canlanması için bir hareket alanı yaratabilir. Ancak Tufan Erhürman, müzakerelerin başlaması için siyasi eşitliğin kabulü ve belirli bir takvime bağlanması gibi somut şartlar öne sürüyor.",
-    "Türkiye'nin garantörlük hakları ve adadaki askerî varlığı, Ankara'nın stratejik öncelikleri arasında yer almaya devam ediyor. Bu nedenle, KKTC'de federasyonu savunan bir yönetimin iş başına gelmesi, Türkiye'nin güvenlik politikalarından vazgeçeceği anlamına gelmiyor. Önümüzdeki süreçte Ankara ve Lefkoşa'nın farklı çözüm modellerine rağmen ortak çıkarlar etrafında nasıl bir strateji izleyeceği merak konusu.",
-    "Seçimlerin hemen ardından 10 Aralık'ta New York'ta gerçekleşecek üçlü zirve, Kıbrıs meselesi için kritik bir sınav niteliği taşıyor. BM Genel Sekreteri António Guterres'in ev sahipliğinde Tufan Erhürman ve Nikos Hristodulidis ile yapılacak görüşmede, güven artırıcı önlemler ve müzakere yöntemleri ele alınacak. Bu toplantıdan kapsamlı bir çözümden ziyade, yeni bir müzakere zemininin oluşup oluşmayacağı takip edilecek."
-   ],
-   "n": [
-    "Kıbrıs meselesindeki çözüm modellerinin (federasyon vs. iki devletli çözüm) bölgesel güvenlik ve enerji politikalarına etkisini anlamak için kritiktir.",
-    "Türkiye ve KKTC arasındaki stratejik ilişkilerin, değişen hükûmet yapılarına rağmen nasıl bir kurumsal devamlılık göstereceğini ortaya koymaktadır.",
-    "10 Aralık'ta New York'ta yapılacak üçlü zirvenin, adadaki diplomatik tıkanıklığı aşma potansiyeli açısından önem taşımaktadır."
-   ],
-   "t": "2026-12-09T14:18:35.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.F5Oon6vaiiDZrYrPzubLRg&pid=News",
-   "gk": "Fotoğraf: Manşet Haber",
-   "u": [
-    "1gvwasl"
-   ]
-  },
-  {
-   "id": "gh-10xzaba",
-   "kat": "Kıbrıs",
-   "b": "Değirmenlik Akıncılar Belediyesi'nde mazbata töreni gerçekleşti",
-   "s": "Yerel Kuruluş Organları Genel Seçimi'nde yeniden başkan seçilen Ali Karavezirler ve yeni belediye meclisi üyeleri mazbatalarını teslim aldı.",
-   "p": [
-    "9 Aralık 2026 tarihinde gerçekleştirilen Yerel Kuruluş Organları Genel Seçimi'nin ardından Değirmenlik Akıncılar Belediyesi'nde yeni dönem resmen başladı. Seçim sonuçlarına göre yeniden başkanlık koltuğuna oturan Ali Karavezirler, düzenlenen törenle mazbatasını teslim aldı.",
-    "Tören kapsamında belediye meclisi üyeleri de mazbatalarını alarak görevlerine resmen başlamış oldu. Ali Karavezirler, kendisine bir dönem daha başkanlık görevini layık gören bölge halkına teşekkürlerini iletti.",
-    "Yeni çalışma ekibiyle birlikte vakit kaybetmeden hizmet üretmeye başlayacaklarını belirten Karavezirler, yeni dönemde beldeye kazandırılacak çok sayıda proje olduğunu vurguladı. Karavezirler, projelerin hayata geçirilmesi için çalışmaların hemen başlayacağını ifade etti.",
-    "Değirmenlik Akıncılar Belediyesi'nin yeni meclis üyeleri şu isimlerden oluştu: Tahir Irız (CTP), Mustafa Cambaz (CTP), Yeşim Bozat (CTP), Recep Güler (CTP), Hilmi Karaöz (CTP), Ulaş Erzen (CTP), Betül Şah (CTP), Mustafa Kurumanastırlı (CTP), Mehmet Tikici (UBP), Hüseyin Miralay (UBP), Fatma Arslan Babahan (UBP) ve Pembe Aşık (UBP)."
-   ],
-   "n": [
-    "Değirmenlik Akıncılar Belediyesi'nin yeni dönemdeki idari kadrosu ve meclis yapısı netleşti.",
-    "Belediye başkanı ve meclis üyelerinin mazbatalarını almasıyla birlikte yerel yönetimde yeni hizmet dönemi resmen başlamış oldu."
-   ],
-   "t": "2026-12-09T14:17:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/karavezirler-mazbatasini-aldijpg.jpeg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "10xzaba"
-   ]
-  },
-  {
-   "id": "gn-1pouq7i",
-   "kat": "Güney",
-   "b": "Altın pasaport davasında elektronik delillerin geçerliliği incelenecek",
-   "s": "Lefkoşa Ceza Mahkemesi, eski Rum Ulaştırma Bakanı Marios Hristodulidis'in de yargılandığı altın pasaport davasında, elektronik delillerin dava konusuyla ilgisinin öncelikle belirlenmesine hükmetti.",
-   "p": [
-    "Lefkoşa Ceza Mahkemesi, eski Rum Ulaştırma Bakanı Marios Hristodulidis'in de sanıkları arasında yer aldığı altın pasaport davasında önemli bir ara karara imza attı. Mahkeme, dosyaya giren elektronik delillerin yasallığının incelenmesinden önce, bu delillerin dava konusu suçlamalarla olan ilgisinin kanıtlanması gerektiğine karar verdi.",
-    "Mahkeme, bu aşamanın ardından söz konusu delillerin hukuka uygun yollarla elde edilip edilmediğinin belirlenmesi için ayrı bir duruşma yapılıp yapılmayacağına karar verecek. Savunma tarafının itirazlarını değerlendiren mahkeme heyeti, savcılıktan '231 numaralı delil' olarak tanımlanan harici sabit diski mahkemeye sunmasını istedi. Taraflar, bu diskte yer alan verilerin dava ile ilgisi konusunda görüşlerini sunmaya davet edildi.",
-    "Savunma avukatı Elias Stefanu, sürecin işleyişi sırasında anayasal hakların ve mesleki gizlilik ilkelerinin nasıl korunacağını hazırlamak için mahkemeden süre talep etti. Avukat Stefanu, delillerin alaka düzeyinin tespiti aşamasında uygun güvencelerin nasıl sağlanacağına dair önerilerini sunmak üzere zaman istedi.",
-    "Savcılık temsilcisi Haris Karaolidu, savunma tarafının bu talebine onay verdi. Mahkeme heyeti talebi kabul ederek bir sonraki duruşmanın 15 Aralık Salı günü saat 09.30'da yapılmasına karar verdi.",
-    "Dava, Güney Kıbrıs'ın yatırım programı kapsamında yabancı yatırımcıların vatandaşlık başvurularının onaylanması sürecindeki usulsüzlükleri konu alıyor. Toplamda sekiz kişi ve iki şirket olmak üzere on sanık, yolsuzluk, rüşvet, nüfuz ticareti, dolandırıcılık amaçlı komplo, KDV ile ilgili vergi suçları ve kara para aklama gibi ciddi suçlamalarla karşı karşıya bulunuyor.",
-    "Sanıklar arasında eski bakan Marios Hristodulidis'in yanı sıra babası Andreas Hristodulidis, Demetris Hristodulidis, Yorgos Hristodulidis, Eleni Simillidi, Jing Wang, Josef Friedrich Santin ve Vasiliki Georgiou Santin yer alıyor. Ayrıca Andreas Hristodulidis & Co LLC ve Delsk (Kıbrıs) Business Services Ltd adlı iki şirket de sanık listesinde bulunuyor. Tüm sanıklar, mahkeme tarafından suçlu bulunana kadar masumiyet karinesinden yararlanıyor.",
-    "Bu dava, altın pasaport programı ile ilgili açılan dört ayrı davadan biri olma özelliğini taşıyor. Söz konusu programla ilgili en dikkat çekici dava, eski Rum Meclis Başkanı Demetris Silluris ve eski AKEL milletvekili Hristakis Giovani'nin yargılandığı dava olmuş ve bu dava şubat ayında beraat kararlarıyla sonuçlanmıştı."
-   ],
-   "n": [
-    "Altın pasaport programındaki usulsüzlüklerin yargı sürecindeki delil toplama yöntemlerinin hukuki sınırlarını belirlemesi açısından önem taşıyor.",
-    "Eski bir bakanın da dahil olduğu davanın seyri, Güney Kıbrıs'taki yolsuzlukla mücadele süreçlerinin geleceği hakkında ipuçları veriyor."
-   ],
-   "t": "2026-12-09T14:15:20.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/03/nicosia_courts02.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1pouq7i"
    ]
   }
  ]
