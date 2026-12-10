@@ -1,7 +1,76 @@
 {
- "guncel": "2026-12-10T04:23:33.392Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-10T04:40:11.802Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1foabgr",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta emeklilik reformu tasarısı Bakanlar Kurulu'na taşınıyor",
+   "s": "Emeklilik sisteminde yapılan son dakika değişiklikleri sendikaların tepkisini çekerken, işverenler maliyet analizi talep ediyor.",
+   "p": [
+    "Güney Kıbrıs'ta 70 sayfalık kapsamlı emeklilik reformu tasarısı, önümüzdeki Bakanlar Kurulu toplantısında onay için gündeme gelecek. Rum Çalışma Bakanı Marinos Musiuttas, tasarının daha önce planlanan toplantıda görüşülemediğini ancak bir sonraki oturumda ele alınacağını belirtti.",
+    "Sendikal örgütler, tasarıya son dakikada eklenen önemli değişikliklere karşı çıkarak daha fazla diyalog talep ediyor. Sendikalar, yeni düzenlemelerin incelenmesi için kendilerine daha fazla zaman tanınması gerektiğini savunarak, sosyal diyalog sürecinin işleyişine yönelik eleştirilerde bulunuyor.",
+    "Tartışmaların odağında 63 yaşında emeklilik hakkı, düşük maaşlı emeklilerin durumu ve dul maaşı gibi kritik başlıklar yer alıyor. Ayrıca sosyal emeklilik hakları ve sigortalılık sürelerinin tanınması konularında yapılan değişiklikler de sendikaların tepkisini çeken diğer maddeler arasında bulunuyor.",
+    "İşveren tarafı ise reformun getireceği maliyetler ve ekonomik etkiler konusunda detaylı bilgilendirme bekliyor. İşverenler, tasarının ekonomik sonuçlarına dair kapsamlı bir çalışma yapılmasını talep ediyor."
+   ],
+   "n": [
+    "Emeklilik yaşının ve maaş hesaplamalarının değişmesi, çalışanların ve emeklilerin ekonomik geleceğini doğrudan etkiliyor.",
+    "Sendikalar ve işverenler arasındaki uzlaşmazlık, reform sürecinin yasal zeminde daha fazla tartışmaya açık olduğunu gösteriyor."
+   ],
+   "t": "2026-12-10T04:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572893/pensions_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1foabgr"
+   ]
+  },
+  {
+   "id": "gn-46o8fy",
+   "kat": "Güney",
+   "b": "Vasilikogate skandalı: Prometheas gemisi için günlük 12.500 euro ödeniyor",
+   "s": "Vasilikogate skandalının bir parçası olarak Malezya'da demirli bulunan 'Prometheas' gemisi için Güney Kıbrıs 2024 yılından bu yana günlük 12.500 euro ödüyor.",
+   "p": [
+    "Vasilikogate skandalı, Güney Kıbrıs'a ekonomik yük getirmeye devam ederken, 'ETYFA – PROMETHEAS' adlı plvöti ünite skandalın en masraflı yan etkilerinden biri olarak öne çıkıyor. Gemi, Aralık 2024'ten bu yana Malezya'da demirli bir şekilde bekliyor ve aylık yaklaşık 370.000 euro masraf oluşturuyor.",
+    "Bugüne kadar gemi için yaklaşık 10 milyon euro ödeme yapıldığı belirtilirken, Vasiliko'daki terminalin tamamlanmasına kadar Malakka Boğazı'ndaki kalış süresince 10 milyon euro daha gerekebileceği ifade ediliyor. Projenin her şey yolunda gitmesi durumunda 2023 yılının başlarında tamamlanması öngörülüyor.",
+    "Rum Enerji Bakanı Mihalis Damianu, parlamentoya gönderdiği yakın tarihli bir mektupla, geminin ara dönemde ticari amaçla kiraya verilmesinin neden son derece zor hatta imkansız olduğunu açıkladı. ETYFA'nın kiralama imkanlarını araştırdığı ancak Enerji Bakanı'nın teknik, altyapısal ve ticari gereklilikler nedeniyle bunu zor olarak nitelendirdiği, ayrıca gösterge niteliğindeki navlunların net bir ekonomik kazanç garanti etmediği kaydedildi.",
+    "Öte yandan, 180 milyon euro tahmini değere sahip yeni yapım sözleşmesinin 2027 yazından önce imzalanması bekleniyor. Gemi adının, Avrupa Savcılığı'nın geçen hafta Kıbrıs ve Yunanistan'da düzenlediği operasyonlara 'Operasyon Prometheas' adını vermesine ilham kaynağı olduğu aktarıldı.",
+    "Operasyon sırasında Vasiliko skandalı davasındaki ilk şüpheli olan Yunan iş insanı Yannis Kontonis tutuklanmıştı."
+   ],
+   "n": [
+    "Vasilikogate skandalının kamu bütçesine yarattığı devasa günlük maliyeti gözler önüne seriyor.",
+    "Prosejetin tamamlanma tarihinin 2030 yılına sarkmasının mali etkilerini ortaya koyuyor.",
+    "Geminin ticari olarak değerlendirilmesindeki teknik ve ekonomik engelleri açıklıyor."
+   ],
+   "t": "2026-12-10T04:28:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/572895/promhtheas.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-46o8fy"
+   ]
+  },
+  {
+   "id": "gn-lig0jf",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs genelinde polis operasyonu: 3 gözaltı ve 182 trafik cezası",
+   "s": "Güney Kıbrıs genelinde düzenlenen geniş kapsamlı polis denetimlerinde üç kişi gözaltına alınırken, trafik kurallarını ihlal eden 182 sürücüye ceza kesildi.",
+   "p": [
+    "Güney Kıbrıs genelinde polis ekipleri, gece boyunca kentsel bölgelerin kritik noktalarında organize devriyeler gerçekleştirerek yoğun bir çalışma yürüttü. Operasyonların temel amacının ciddi suç eylemlerini önlemek, kamu düzenini sağlamak ve halkın güvenlik duygusunu güçlendirmek olduğu belirtildi.",
+    "Gerçekleştirilen önleyici polis operasyonlarının bir sonucu olarak üç kişi gözaltına alındı. Söz konusu kişilerin, uyuşturucu madde tasarrufu ve Güney Kıbrıs topraklarında yasal olmayan yollarla bulunma suçlarından dolayı yakalandığı açıklandı.",
+    "Gece boyunca yürütülen operasyonlar kapsamında toplam 334 araç durdurularak kontrol edildi ve bu araçlarda bulunan 464 kişinin kimlik denetimi yapıldı. Ayrıca, suç unsurlarını engellemek amacıyla 22 farklı iş yeri denetlendi; bu denetimlerde herhangi bir olumsuzluğa rastlanmadı.",
+    "Trafik denetimleri sırasında ise çeşitli ihlaller nedeniyle toplam 182 ceza kesildi ve üç ayrı trafik suçu hakkında soruşturma başlatıldı. Kesilen cezaların 48'inin hız sınırının aşılması nedeniyle uygulandığı, polis incelemeleri neticesinde ise üç araca el konulduğu bildirildi.",
+    "Denetimler esnasında 83 alkol testi yapıldı ve kurallara uymadığı tespit edilen 4 sürücü hakkında işlem yapıldı. Ayrıca, üç ayrı uyuşturucu testi gerçekleştirildi ancak bu kontrollerde herhangi bir suç unsuruna rastlanmadı."
+   ],
+   "n": [
+    "Güney Kıbrıs genelinde güvenlik önlemlerinin artırıldığını ve denetimlerin sıkılaştığını göstermektedir.",
+    "Trafik güvenliği ve yasal statü konularında polisin aktif bir denetim sürecinde olduğunu ortaya koymaktadır."
+   ],
+   "t": "2026-12-10T04:27:53.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astinomia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-lig0jf"
+   ]
+  },
   {
    "id": "gn-11d65uz",
    "kat": "Güney",
@@ -71,6 +140,32 @@
    ]
   },
   {
+   "id": "gn-18mvyix",
+   "kat": "Güney",
+   "b": "Larnaka'nın Mackenzie Bölgesindeki İşletmeciler Bakımsızlık Nedeniyle Tepkili",
+   "s": "Larnaka'nın Mackenzie sahil şeridindeki işletme sahipleri, bölgenin özellikle kış aylarında ihmal edildiğini belirterek belediyeye tepki gösterdi.",
+   "p": [
+    "Güney Kıbrıs'ın Larnaka kentindeki Mackenzie sahil şeridinde faaliyet gösteren mülk sahipleri, bölgenin mevcut durumundan dolayı büyük öfke yaşıyor. İşletmeciler, özellikle ziyaretçi sayısının belirgin şekilde azaldığı kış aylarında bölgenin tamamen kaderine terk edildiğini savunuyor.",
+    "Bölgedeki yetersiz temizlik hizmetlerini ve ziyaretçi sayısını artıracak teşviklerin eksikliğini eleştiren işletmeciler, durumun sürdürülemez olduğunu ifade ediyor. Kafe sahibi Adonis Adoni, \"Bizi sadece yazın hatırlıyorlar çünkü altın yumurtlayan tavuğuz. Kışın ise bizi unutuyorlar\" diyerek Larnaka Belediyesi'nden kamu alanlarının temizlenmesini ve kış ayları için eskiden uygulanan ücretsiz otopark sisteminin geri getirilmesini talep etti.",
+    "Adoni ayrıca bölgedeki diğer sorunlara dikkat çekerek, gömülü çöp konteynerlerinden yayılan ağır kokuların ve zeminlerin kötü durumunun rahatsızlık verdiğini belirtti. Kırık karolar nedeniyle insanların takılıp düştüğünü ve yağmurlu havalarda yaya yolunun bir kısmının su altında kaldığını söyleyen Adoni, Mackenzie sahilinin belediyenin ne yaz ne de kış kültürel planında yer almadığını vurguladı.",
+    "Restoran sahibi Yasoumis Petrou ise Mackenzie bölgesinin sanki Larnaka'ya ait değilmiş gibi dışlandığını öne sürdü. Temizlik sorunlarının yanı sıra yaya yolunun kötü durumuna ve bazı noktalarda aydınlatmanın yetersiz olduğuna değinen Petrou, kaldırımlarda çukurlar olduğunu ve yağmur sularının biriktiğini ifade etti.",
+    "Kendi dükkanlarının önünü temizlediklerini ancak ortak kullanım alanlarını temizleyemediklerini belirten Petrou, Larnaka Belediyesi'ni önlem almaya çağırdı. Şehir merkezindeki bölgelerle eşit muamele görmek istediklerini söyleyen Petrou, Noel döneminde Mackenzie bölgesinin de diğer bölgeler gibi süslenmesi gerektiğini ekledi.",
+    "Eleştirilere yanıt veren Belediye Başkanı Andreas Vyras, belediyenin uygulamalarını savundu. Bölgedeki tüm aydınlatma sisteminin fotovoltaik lambalarla değiştirildiğini belirten Vyras, Noel süslemeleriyle ilgili şikayetlerin \"haksız\" olduğunu ifade etti.",
+    "Bölge için yasa dışı yapılaşmaların giderilmesini ve genel bir yenilemeyi hedefleyen bir ana plan hazırlandığı kaydedildi. Ancak söz konusu planın henüz Bakanlar Kurulu'na sunulmadığı ve ne zaman uygulamaya konulacağının bilinmediği belirtildi."
+   ],
+   "n": [
+    "Turistik bir bölge olan Mackenzie'deki altyapı sorunları ve bakımsızlık, yerel esnafın kış dönemindeki ekonomik faaliyetlerini olumsuz etkiliyor.",
+    "Belediye ile işletmeciler arasındaki görüş ayrılığı, bölgenin kentsel gelişimi ve turizm potansiyeli üzerindeki belirsizliği artırıyor.",
+    "Hazırlanan ana planın henüz yürürlüğe girmemiş olması, bölgedeki yasa dışı yapılaşma ve fiziksel sorunların çözümünü geciktiriyor."
+   ],
+   "t": "2026-12-10T04:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/makenxzy.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-18mvyix"
+   ]
+  },
+  {
    "id": "gn-yhj6z2",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta oyun sektörü ile üniversite iş birliği güçleniyor",
@@ -94,6 +189,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-yhj6z2"
+   ]
+  },
+  {
+   "id": "gn-1e9aj85",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Altı Ayda 100 Kilonun Üzerinde Afyon Türevi Uyuşturucu Ele Geçirildi",
+   "s": "Güney Kıbrıs'ta afyon haşhaşı türevi uyuşturucuları piyasaya sürmeye çalışan şebekelere yönelik operasyonlar kapsamında altı ay içinde 100 kilogramdan fazla madde ele geçirildi.",
+   "p": [
+    "Güney Kıbrıs pazarında \"Papaver somniferum\" türü afyon haşhaşı içeren uyuşturucu maddelerin yaygınlaştırılmaya çalışılması büyük bir endişeye yol açtı. Söz konusu afyon türevi uyuşturucular, adada ilk kez geçtiğimiz Haziran ayında görülmeye başlandı.",
+    "Haziran ayında gerçekleştirilen bir dizi operasyonla uyuşturucu şebekesi çökertilirken 21 kişi gözaltına alınmıştı. Bu operasyonlar sonucunda toplamda 60 kilogram kurutulmuş haşhaş kapsülü ele geçirilmişti.",
+    "Çarşamba günü yapılan açıklamada, Organize Suçla Mücadele ve Antinarkotik Departmanı (DAOE-YKAN) tarafından aynı türden yaklaşık 42 kilogram daha uyuşturucu maddeye el konulduğu bildirildi. Larnaka Havalimanı'na gelen uyuşturucu paketleriyle bağlantılı dört farklı olayla ilgili olarak Hindistan ve Pakistan uyruklu 6 yabancı uyruklu şahıs yakalandı.",
+    "Gözaltına alınan şahısların yaşlarının 19, 20, 23, 25, 27 ve 31 olduğu belirtildi. Organize Suçla Mücadele Müdürlüğü tarafından yürütülen operasyon süreci 3 Aralık tarihinde başlatıldı.",
+    "Gümrük Dairesi ile iş birliği içerisinde Larnaka Havalimanı'nda yapılan incelemelerde, toplam ağırlığı 17 kilogram 300 gram olan afyon türevi uyuşturucu madde içeren üç adet posta paketi tespit edildi. Yapılan incelemelerin ardından 19, 23 ve 25 yaşlarındaki üç kişi hakkında delil elde edilerek bu şahıslar tutuklandı ve gözaltına alındı.",
+    "Soruşturmaların devam ettiği 4 Aralık 2026 tarihinde, toplamda 24 kilogram 450 gram afyon türevi uyuşturucu madde içeren beş posta paketi daha bulundu. Bu gelişme üzerine 20, 27 ve 31 yaşlarındaki üç kişi daha yakalanarak gözaltına alındı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta yeni bir uyuşturucu türünün piyasaya sürülme girişimlerinin ortaya çıkması.",
+    "Uluslararası şebekelerin Larnaka Havalimanı üzerinden uyuşturucu sevkiyatı yapmaya çalışması.",
+    "Kısa süre içerisinde yüksek miktarda afyon türevi maddenin ele geçirilmesi."
+   ],
+   "t": "2026-12-10T04:08:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/DAOE_kolaz_1152x768.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1e9aj85"
    ]
   },
   {
@@ -5122,126 +5242,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1hsrkrs"
-   ]
-  },
-  {
-   "id": "gn-jf9ifi",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs emlak piyasasında 2026 rekoru: Satışların yüzde 40'ı yabancılardan",
-   "s": "Güney Kıbrıs'ta 2026'nın ilk 11 ayında 18 bin 669 satış sözleşmesi imzalanarak 2007'den bu yana en hareketli yıl kaydedildi; yabancı alıcıların toplam satışlardaki payı ise yüzde 41,6'ya ulaştı.",
-   "p": [
-    "Rum Yönetimi Tapu ve Kadastro Dairesi verilerine göre, 2026 yılının ilk 11 ayında toplam 18 bin 669 satış sözleşmesi imzalandı. Bu rakam, 2025 yılının tamamında kaydedilen 18 bin 114 sözleşmeyi geride bırakarak, piyasanın 2007'den bu yana en yüksek performansına ulaştığını gösterdi. Sadece Kasım ayında bölge tapu dairelerine 1.928 sözleşme yatırıldı; bu sayı geçen yılın aynı ayına göre yüzde 17,3'lük bir artışa işaret ediyor.",
-    "Kasım ayında tüm bölgelerde yıllık bazda büyüme gözlendi. Limasol 605 sözleşme ile yüzde 37,8'lik artış kaydederek en güçlü bölge olurken, Gazimağusa 91 sözleşme ile yüzde 19,7, Larnaka 443 sözleşme ile yüzde 14,5, Lefkoşa 443 sözleşme ile yüzde 9,8 ve Baf 365 sözleşme ile yüzde 2,5 oranında büyüme gösterdi. Yılın ilk 11 ayında ise Limasol, 6 bin 11 sözleşme ile toplam pazarın yüzde 32,2'sini oluşturarak liderliğini korudu.",
-    "Yabancı yatırımcıların Güney Kıbrıs emlak piyasasındaki etkisi Kasım ayında da sürdü. Kasım ayında kaydedilen 1.928 sözleşmenin yaklaşık yüzde 40,4'ü, yani 779'u yabancı alıcılar tarafından gerçekleştirildi; bunlardan 269'u Avrupa Birliği vatandaşı, 510'u ise AB dışından gelen alıcılardan oluştu. Ocak-Kasım döneminde ise yabancıların toplam satışlardaki payı yüzde 41,6 olarak gerçekleşti.",
-    "Tapu ve Kadastro Dairesi, Kasım ayında 362 milyon Euro değerinde 1.637 tamamlanmış satış işlemi kaydetti. Yılın ilk 11 ayında tamamlanan satış sayısı 18 bin 49'a ulaşırken, bu işlemlerin beyan edilen toplam değeri 4,22 milyar Euro oldu. Daire, kabul edilen değerin ise 4,54 milyar Euro olduğunu belirterek, beyan edilen değer ile kabul edilen değer arasındaki farkın bölgeden bölgeye yüzde 3,9 ile yüzde 20,4 arasında değiştiğini vurguladı."
-   ],
-   "n": [
-    "Güney Kıbrıs emlak piyasasının 2007'den bu yana en yüksek işlem hacmine ulaşması, bölgedeki ekonomik hareketliliğin ve yatırımcı ilgisinin arttığını gösteriyor.",
-    "Yabancı alıcıların toplam satışların yüzde 40'ından fazlasını oluşturması, piyasanın dış sermayeye olan bağımlılığının ve uluslararası talebin önemini ortaya koyuyor.",
-    "Tamamlanan satışların değerindeki artış, emlak sektörünün sadece işlem sayısı bakımından değil, parasal hacim bakımından da ciddi bir büyüme trendinde olduğunu kanıtlıyor."
-   ],
-   "t": "2026-12-09T10:33:34.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/02/Cyprus-Business-Now-property-real-estate-construction-2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-jf9ifi"
-   ]
-  },
-  {
-   "id": "gn-16bhypx",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ve Yunanistan arasında yeni yatırım ve iş birliği hedefleri",
-   "s": "Lefkoşa'da düzenlenen yuvarlak masa toplantısında, Güney Kıbrıs ve Yunanistan arasındaki ekonomik ilişkilerin güçlendirilmesi ve üçüncü ülkelere yönelik ortak girişimler ele alındı.",
-   "p": [
-    "Invest Cyprus ve Yunanistan'ın Güney Kıbrıs Büyükelçiliği tarafından 8 Aralık Salı günü Lefkoşa'da düzenlenen yuvarlak masa toplantısında, iki ülke arasındaki ekonomik ve yatırım ilişkilerinin derinleştirilmesi hedeflendi. Toplantıda, yeni iş birliklerinin geliştirilmesi ve üçüncü pazarlarda ortak faaliyet yürütülmesi konuları ön plana çıkarıldı.",
-    "Etkinliğe finansal hizmetler, gıda, perakende, enerji, sağlık, konaklama ve teknoloji gibi geniş bir yelpazede faaliyet gösteren ve Güney Kıbrıs pazarında yer alan Yunan şirketlerinin üst düzey yöneticileri katıldı. Toplantının temel amacı, iş dünyasının ihtiyaçlarını belirlemek, yeni yatırım fırsatlarını ortaya koymak ve iki ülke arasında sinerji yaratma olanaklarını keşfetmek olarak açıklandı.",
-    "Toplantıda Rum Enerji, Ticaret ve Sanayi Bakanı Mihalis Damianu, Yunanistan'ın Güney Kıbrıs Büyükelçisi Konstantinos Kollias, Invest Cyprus yönetimi ve bakanlığın İşletme Hizmet Merkezi temsilcileri hazır bulundu. Ayrıca Yunanistan Dışişleri Bakanlığı Uluslararası Ekonomik İlişkiler Genel Sekreteri ve Enterprise Greece Başkanı Dimitris Skalkos da toplantıya katılım sağladı.",
-    "Rum Bakan Mihalis Damianu, iki ülke arasındaki ilişkilerin yatırımlar, istihdam ve ticari işlemlerle her geçen gün daha somut bir ekonomik içerik kazandığını belirtti. Damianu, Yunan şirketlerinin Güney Kıbrıs ekonomisindeki varlığının yeni yatırım planları, teknoloji transferi ve üçüncü pazarlara açılma konusunda güçlü bir temel oluşturduğunu vurguladı.",
-    "Yunanistan'ın Güney Kıbrıs Büyükelçisi Konstantinos Kollias, iş dünyasıyla istikrarlı bir iletişim kanalı sürdürmenin önemine değinerek, bu tür toplantıların düzenli bir platform haline getirileceğini duyurdu. Kollias, iki ekonominin olumlu büyüme seyrini temel alarak ekonomik ilişkileri derinleştirmenin öncelikleri olduğunu ifade etti.",
-    "Enterprise Greece Başkanı Dimitris Skalkos, değişen uluslararası ekonomik ortamda iki ülkenin ortak hareket etmesinin önemine dikkat çekti. Invest Cyprus Başkanı Evgenios Evgeniu ise Yunanistan'ın Güney Kıbrıs'ın en istikrarlı ekonomik ortaklarından biri olduğunu belirterek, Güney Kıbrıs'ın Yunan şirketleri için Orta Doğu, Avrupa ve uluslararası pazarlara açılan bir köprü görevi görebileceğini kaydetti.",
-    "Invest Cyprus CEO'su Marios Tannusis, toplantıda dile getirilen ihtiyaç ve beklentileri somut eylemlere dönüştürmeyi hedeflediklerini belirtti. Toplantı, iki ülkenin uluslararası rekabet gücünü artırmak ve yeni yatırımları teşvik etmek amacıyla yürütülen daha geniş kapsamlı ekonomik iş birliği çalışmalarının bir parçası olarak gerçekleştirildi."
-   ],
-   "n": [
-    "Güney Kıbrıs ve Yunanistan arasındaki ticari bağların güçlenmesi, bölgedeki yatırım ortamını doğrudan etkilemektedir.",
-    "Üçüncü pazarlara yönelik ortak girişimler, her iki ülkenin şirketleri için yeni büyüme fırsatları sunmaktadır.",
-    "İş dünyası ile devlet kurumları arasındaki düzenli diyalog, yatırımcılar için daha öngörülebilir bir iş ortamı sağlamaktadır."
-   ],
-   "t": "2026-12-09T10:30:42.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/CyGr-1-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-16bhypx"
-   ]
-  },
-  {
-   "id": "gn-q3rk5n",
-   "kat": "Güney",
-   "b": "Kıbrıs Tabipler Birliği'nden sahte doktorlara karşı ağır ceza talebi",
-   "s": "Kıbrıs Tabipler Birliği, mesleki unvanların kötüye kullanılması ve yanıltıcı reklamların önlenmesi amacıyla hapis ve para cezalarının artırılmasını talep etti.",
-   "p": [
-    "Kıbrıs Tabipler Birliği, tıp mesleği içerisinde sahte diplomalar veya yanıltıcı reklamlar gibi yanlış beyanlarda bulunan kişilere yönelik daha ağır cezai yaptırımlar uygulanmasını önerdi. Birlik temsilcileri, bu önerilerini Salı günü gerçekleştirilen bir toplantıda Rum Sağlık Bakanlığı'na sundu.",
-    "Öneri kapsamında, hasta güvenliğini artırmak ve halk sağlığını korumak amacıyla hapis cezasının beş yıla çıkarılması ve 100 bin Euro'ya kadar para cezası uygulanması talep ediliyor. Mevcut yasal düzenlemelerde ise bu suçlar için en fazla üç ay hapis veya 25 bin Euro para cezası öngörülüyor.",
-    "Kıbrıs Tabipler Birliği tarafından yapılan açıklamaya göre, söz konusu değişikliklerin hayata geçirilmesi için Doktorların Kaydı Yasası'nda düzenleme yapılması gerekiyor. Birlik, sunduğu teklifte reklam faaliyetlerine ve sunulan hizmetlerin kamuoyuna nasıl yansıtıldığına dair açık hükümlerin yer almasını istiyor. Ayrıca, bir doktorun statüsünün veya sahip olduğu uzmanlık belgelerinin kasten abartılması ya da tahrif edilmesi de bu yasal düzenlemenin kapsamına alınacak.",
-    "Birlik, özellikle sahte unvan kullanımının yol açabileceği risklere dikkat çekerek, bu durumun \"yanlış teşhislere, uygun tedavide gecikmelere, tehlikeli müdahalelere ve vatandaşların sağlığında geri dönüşü olmayan etkilere\" neden olabileceğini vurguladı. Özellikle internet üzerinden yapılan yanıltıcı sağlık hizmeti tanıtımlarının, vatandaşları yetkisiz kişilerden hizmet almaya yönlendirebileceği konusunda ciddi endişeler dile getirildi.",
-    "Kıbrıs Tabipler Birliği'ne göre bu girişimin temel amacı, devletin herhangi bir zarar meydana gelmeden önce müdahale edebilmesi için gerekli yasal araçlara sahip olmasını sağlamaktır. Birlik, Rum Sağlık Bakanlığı ile yürütülen diyalog sürecinden duyduğu memnuniyeti ifade ederek, yasal değişikliklerin en kısa sürede Rum Temsilciler Meclisi'ne taşınmasını beklediklerini belirtti.",
-    "Açıklamada, \"Girişim, hasta korumasını güçlendirmeyi, sağlık sisteminin güvenilirliğini korumayı ve her vatandaşın uygun şekilde eğitilmiş ve yasal olarak yetkilendirilmiş profesyonellerden tıbbi bakım alma hakkını güvence altına almayı amaçlamaktadır\" ifadelerine yer verildi."
-   ],
-   "n": [
-    "Sahte doktorların ve yanıltıcı reklamların halk sağlığı üzerindeki hayati risklerini minimize etmeyi hedefler.",
-    "Mevcut yetersiz cezaların caydırıcı hale getirilerek, sağlık sistemine olan güvenin korunmasını sağlar.",
-    "Vatandaşların yetkisiz ve eğitimsiz kişilerden hizmet almasının önüne geçerek hasta haklarını güvence altına alır."
-   ],
-   "t": "2026-12-09T10:29:55.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/doctors.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-q3rk5n"
-   ]
-  },
-  {
-   "id": "gn-1kabjw2",
-   "kat": "Güney",
-   "b": "Lefkoşa'da elektrik kurumu merkezinde saldırı: Müşteri ortalığı birbirine kattı",
-   "s": "Lefkoşa'da bulunan Kıbrıs Elektrik Kurumu (AHK) Müşteri Hizmetleri Merkezi'ne gelen öfkeli bir müşteri, üç çalışana saldırarak iş yerinde büyük hasara yol açtı.",
-   "p": [
-    "Lefkoşa'nın merkezinde, Foti Pitta Caddesi üzerinde faaliyet gösteren Kıbrıs Elektrik Kurumu'na (AHK) ait Müşteri Hizmetleri Merkezi'nde şiddet dolu anlar yaşandı. Kuruma gelen öfkeli bir müşteri, henüz belirlenemeyen bir nedenle kontrolden çıkarak çevresine saldırdı.",
-    "Saldırgan şahıs, merkezde görevli iki müşteri hizmetleri personeli ile bir AHK yöneticisine fiziksel saldırıda bulundu. Olay sırasında öfkesini kontrol edemeyen şahıs, merkezin içindeki ekipmanlara da büyük zarar verdi.",
-    "Saldırı sonucunda merkezde bulunan bilgisayarlar, çeşitli elektronik cihazlar ve ofis mobilyaları kullanılamaz hale geldi. İş yerini adeta savaş alanına çeviren şahsın yarattığı tahribat, merkezin faaliyetlerini durdurmasına neden oldu.",
-    "Olayın ardından kurum çalışanları durumu derhal polise bildirdi. İhbar üzerine kısa sürede olay yerine intikal eden polis ekipleri, saldırının nedenlerini ve detaylarını belirlemek amacıyla geniş çaplı bir soruşturma başlattı.",
-    "Konuyla ilgili açıklama yapan AHK Basın Sözcüsü Hristina Papadopulu, kurum çalışanlarına yönelik saldırıyı doğruladı. Papadopulu, meydana gelen maddi hasarların giderilmesi ve ortamın güvenli hale getirilmesi amacıyla Müşteri Hizmetleri Merkezi'nin bugün kapalı kalacağını duyurdu."
-   ],
-   "n": [
-    "Kamu hizmeti veren kurumlarda çalışan personelin güvenliği konusundaki zafiyetleri gözler önüne seriyor.",
-    "Kurumsal hizmet noktalarında yaşanan şiddet olaylarının, kamu hizmetlerinin aksamasına ve vatandaşın mağduriyetine yol açtığını gösteriyor."
-   ],
-   "t": "2026-12-09T10:28:43.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/aik-lefkosia-geniko-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1kabjw2"
-   ]
-  },
-  {
-   "id": "gn-2je6cl",
-   "kat": "Güney",
-   "b": "CY ONE CARD sahiplerine müjde: Ödemeler ve kullanım detayları açıklandı",
-   "s": "Rum Yönetimi, düşük gelirli emeklilere yönelik CY ONE CARD uygulamasında biriken 200 euroluk bakiyenin, yeni ticari kategorilerin eklenmesiyle farklı alanlarda kullanılabileceğini duyurdu.",
-   "p": [
-    "Rum Sosyal Refah Müsteşarlığı Sosyal Yardım Ödenekleri Yönetim Servisi yetkilisi Hristos Diomidus, CY ONE CARD uygulamasıyla ilgili merak edilenleri açıkladı. Diomidus, halihazırda sadece akaryakıt, ısınma yakıtı ve tüp gaz alımlarında kullanılabilen 200 euroluk ön ödemeli kart bakiyesinin, ihtiyaç duymayanlar tarafından kaybedilmeyeceğini belirtti. Kartın kapsamının ilerleyen dönemlerde marketler gibi yeni ticari kategorilerle genişletileceğini ifade eden Diomidus, \"Paraları orada duracak, kaybetmeyecekler\" güvencesini verdi.",
-    "Noel dönemi öncesinde sosyal yardım ödemeleri ve ikramiyelerin takvimi de netleşti. 9 Aralık itibarıyla çok çocuklu ve tek ebeveynli ailelere ödemeler başlarken, 11 Aralık'ta Asgari Geçim Geliri ve Noel ikramiyesi, 14 Aralık'ta ise tek ebeveynli ve çok çocuklu ailelere yönelik Noel ikramiyeleri ile annelik ödeneği verilecek. 16 Aralık'ta emeklilere, 17 Aralık'ta düşük gelirli emeklilere Noel ikramiyeleri yatırılacak; 21-22 Aralık tarihlerinde ise çocuklu ailelere yönelik Noel destekleri tamamlanacak. Yaklaşık 90 bin ailenin faydalanacağı bu destek paketinin toplam tutarı 20 milyon euroyu buluyor.",
-    "CY ONE CARD'ın kalıcı bir uygulama olduğunu vurgulayan Diomidus, kartın düşük gelirli emeklilerle başladığını ancak Bakanlar Kurulu kararlarıyla gelecekte diğer nüfus gruplarına da yaygınlaştırılacağını kaydetti. Kartın doğrudan banka hesabına nakit yatırılması yerine tercih edilmesinin nedenini, yardımların amacına uygun harcanmasını sağlamak olarak açıklayan yetkili, mevcut diğer sosyal yardımların banka hesaplarına yatmaya devam edeceğini belirtti. Uygulamanın başladığı ilk iki gün içerisinde yaklaşık 4 bin hak sahibi kartını teslim aldı.",
-    "Başvuru süreciyle ilgili olarak, 30 bin hak sahibine bilgilendirme mektupları gönderildiğini belirten Diomidus, bir şirket aracılığıyla tüm hak sahiplerine telefonla ulaşıldığını aktardı. Hareket kısıtlılığı yaşayan yaşlıların, yakınlarının yardımıyla veya yetkilendirilmiş kişiler aracılığıyla başvuru yapabileceği ifade edildi. Vatandaşların 1450 numaralı hattan bilgi alabileceği, yoğunluk nedeniyle aramaların 15:00-17:00 saatleri arasında yapılmasının önerildiği ve ülke genelinde dokuz noktada randevu ile destek verildiği bildirildi."
-   ],
-   "n": [
-    "Düşük gelirli emekliler, kart bakiyelerini akaryakıt dışında harcama imkanına gelecekte kavuşacak.",
-    "Noel dönemi sosyal yardım ödemelerinin takvimi, hak sahiplerinin planlama yapmasına olanak tanıyor.",
-    "Başvuru süreçleri ve yardım hatları, hak sahiplerinin desteklere erişimini kolaylaştırıyor."
-   ],
-   "t": "2026-12-09T10:28:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572603/xristugenna_epidoma.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-2je6cl"
    ]
   }
  ]
