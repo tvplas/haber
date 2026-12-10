@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-10T20:25:27.822Z",
+ "guncel": "2026-12-10T20:47:55.016Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1pp47mi",
+   "kat": "Güney",
+   "b": "Mağusa'daki Polis Gözaltı Merkezi'nden İki Mahkum Firar Etti",
+   "s": "Güney Kıbrıs'taki Mağusa Polis Gözaltı Merkezi'nden iki mahkumun kaçmasıyla birlikte güvenlik güçleri alarm durumuna geçti.",
+   "p": [
+    "Güney Kıbrıs'ta polis gözaltı merkezlerinde yeni bir firar vakası yaşandı. Bu gelişme, bölgedeki güvenlik birimleri arasında genel bir alarm durumunun oluşmasına ve ekiplerin teyakkuza geçmesine neden oldu.",
+    "Polis tarafından paylaşılan ilk bilgilere göre, olay Perşembe akşamı saat 21:20 civarında meydana geldi. İki mahkum, Mağusa'da yer alan Polis Gözaltı Merkezi'nden kaçmayı başardı.",
+    "Firar olayının hemen ardından polis ekipleri tarafından geniş çaplı bir operasyon başlatıldı. Kaçan iki kişinin hızla tespit edilerek yakalanması amacıyla bölgede yoğun bir insan avı yürütülüyor.",
+    "Söz konusu olay, bölgedeki gözaltı merkezlerinin güvenlik protokolleri konusunda dikkatleri yeniden topladı. Güvenlik güçleri, firar eden kişilerin izini sürmek ve onları etkisiz hale getirmek için tüm imkanlarını seferber etti.",
+    "Benzer bir güvenlik zafiyeti yaklaşık iki ay önce de kayıtlara geçmişti. O olayda, yargı işlemlerinin devamı için Larnaka Bölge Mahkemesi'ne nakledilen 18 yaşındaki yabancı uyruklu bir sanık firar etmişti."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki polis gözaltı merkezlerinde güvenlik açıklarının devam etmesi.",
+    "Kısa zaman aralıklarıyla tekrarlanan firar olaylarının yarattığı güvenlik riski.",
+    "Firari mahkumların yakalanması için başlatılan geniş kapsamlı operasyonun devam etmesi."
+   ],
+   "t": "2026-12-10T20:31:15.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/06/astinomia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1pp47mi"
+   ]
+  },
   {
    "id": "gn-1u9rewn",
    "kat": "Güney",
@@ -27,6 +51,29 @@
    ]
   },
   {
+   "id": "gn-1jc0gxj",
+   "kat": "Güney",
+   "b": "Gazimağusa'daki Rum Gözaltı Merkezinden İki Yabancı Uyruklu Mahkum Firar Etti",
+   "s": "Güney Kıbrıs'taki Gazimağusa ADE gözaltı merkezinden Perşembe akşamı iki yabancı uyruklu mahkum firar etti. Firarilerin yakalanması için polis ve MMAD ekipleri tarafından geniş çaplı bir operasyon yürütülüyor.",
+   "p": [
+    "Güney Kıbrıs'ta bulunan Gazimağusa ADE gözaltı merkezinde Perşembe akşamı saatlerinde beklenmedik bir olay meydana geldi. Merkezde tutuklu bulunan iki yabancı uyruklu mahkumun firar ettiği tespit edildi.",
+    "Firarın gerçekleştiği anlarda merkezde büyük bir hareketlilik yaşandı. İki yabancı uyruklu şahsın gözaltı merkezinden nasıl kaçtığına dair koşullar henüz netlik kazanmadı ve bu detaylar bilinmiyor.",
+    "Olayın hemen ardından Rum polis teşkilatı tarafından acil durum ilan edilerek güvenlik alarmı verildi. Firari mahkumların yerlerinin tespit edilmesi ve kısa sürede yakalanması amacıyla geniş çaplı bir operasyon başlatıldı.",
+    "Polis ekiplerinin yürüttüğü bu arama ve yakalama çalışmalarına ek destek sağlandığı bildirildi. Operasyon sürecinde MMAD birimleri de polis ekipleriyle koordineli bir şekilde görev yaparak arama çalışmalarına katılıyor.",
+    "Yetkililer, firar eden iki yabancı uyruklu kişinin izini sürmek için tüm imkanları seferber etmiş durumda. Firarın nasıl gerçekleştiği ve güvenlik açıklarının neler olduğu konusundaki incelemeler titizlikle yürütülüyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki gözaltı merkezlerinde yaşanan güvenlik zafiyetinin ortaya çıkması.",
+    "Firari yabancı uyruklu şahısların yakalanması için geniş çaplı güvenlik önlemlerinin devreye alınması."
+   ],
+   "t": "2026-12-10T20:17:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573466/syllhpsh_xiropedes_arrest3.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1jc0gxj"
+   ]
+  },
+  {
    "id": "gn-1yhwv27",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta Joker Çekilişi Gerçekleşti: 3 Milyon 700 Bin Avroluk İkramiyenin Numaraları Belli Oldu",
@@ -47,6 +94,58 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1yhwv27"
+   ]
+  },
+  {
+   "id": "gn-1130nv8",
+   "kat": "Güney",
+   "b": "Rum Yönetimi, Anadolu Efes'in Kuzey Kıbrıs Üzerinden Giriş Talebini Reddetti",
+   "s": "23 Aralık'ta Maccabi Tel Aviv ile karşılaşacak olan Anadolu Efes'in adaya giriş talebi, Rum Yönetimi tarafından kesin bir dille geri çevrildi.",
+   "p": [
+    "Anadolu Efes basketbol takımının, 23 Aralık tarihinde EuroLeague kapsamında Maccabi Tel Aviv ile oynayacağı maç öncesinde adaya giriş talebi gündeme geldi. Türk ekibinin Kuzey Kıbrıs üzerinden giriş yapma isteğine Rum Yönetimi yetkilileri tarafından kesin bir ret cevabı verildi.",
+    "Konuyla ilgili açıklama yapan Polis Müdür Yardımcısı Panikos Stavru, Türk ekibinin talebine karşılık \"Bunu aklınızdan bile geçirmeyin\" şeklinde yanıt verdiklerini belirtti. Stavru, Türk delegasyonunun adaya gelişinin yalnızca Rum Yönetimi'nin yasal havalimanları üzerinden gerçekleşmesi gerektiğini net bir şekilde ifade etti.",
+    "Söz konusu mesele, güvenlik önlemlerinin ele alındığı Rum Temsilciler Meclisi Kurumlar Komitesi toplantısında tartışıldı. Alınan güvenlik tedbirleri kapsamında, maçtaki izleyici sayısı sıkı denetimlerle yaklaşık 4 bin kişiyle sınırlandırıldı.",
+    "Polis Müdür Yardımcısı Panikos Stavru, taraftarlar ve geliş yolları hakkında önceden bilgi sahibi olduklarını açıkladı. Stavru ayrıca, otellerde dahi ek güvenlik önlemleri aldıklarını ve her maç öncesinde Maccabi ekibiyle toplantılar gerçekleştirdiklerini ekledi.",
+    "Süreçle ilgili olarak İsrail makamlarının herhangi bir katılımının bulunmadığına açıklık getirildi. Öte yandan, Güney Kıbrıs'ta maç oynatmak isteyen dört İsrail ekibi daha olduğu belirtildi.",
+    "Bu ekipler arasında Lefkoşa'nın güneyindeki \"Tassos Papadopoulos - Eleftheria\" kapalı spor salonuyla ilgilenen Hapoel Tel Aviv'in yanı sıra İsrail basketbol milli takımı ile erkek ve kadın voleybol milli takımları yer alıyor.",
+    "KOA ile Maccabi arasındaki anlaşma uyarınca, her karşılaşma için 10 bin avro ödeme yapılması kararlaştırıldı. Nisan ayı sonuna kadar planlanan toplam 15 maçla salon kirasından 150 bin avro gelir elde edilmesi beklenirken, bu durumun oteller, restoranlar ve yerel ekonomi için ek faydalar sağlayacağı öngörülüyor."
+   ],
+   "n": [
+    "Rum Yönetimi'nin Türk spor kulüplerinin adaya girişine yönelik katı tutumu bir kez daha ortaya çıktı.",
+    "Güney Kıbrıs'ın İsrail takımları için spor merkezi olma yönündeki finansal ve lojistik girişimleri dikkat çekiyor.",
+    "Yüksek güvenlik önlemleri ve sınırlı seyirci kapasitesi, bölgedeki gerginliğin spor organizasyonlarına yansımasını gösteriyor."
+   ],
+   "t": "2026-12-10T19:54:55.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/06/Spyros-Kyprianou-arena-3.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1130nv8"
+   ]
+  },
+  {
+   "id": "gn-1j1j5nj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta nadir cins 700 koyun itlaf edilecek",
+   "s": "Rum Yönetimi Veteriner Hizmetleri, daha önce kurtarılacağı açıklanan şap hastalığına yakalanmış 700 nadir cins koyunun itlaf edilmesine karar verdi.",
+   "p": [
+    "Güney Kıbrıs'ta şap hastalığına yakalanan yaklaşık 700 kuyruk yağı olan koyun, Rum Yönetimi Veteriner Hizmetleri'nin kararıyla itlaf edilecek. Veteriner Hizmetleri, nadir bir cins olan bu hayvanların taşınarak kurtarılması yönündeki önceki kararından geri döndü.",
+    "Söz konusu hayvanların bulunduğu birim Nisan ayında şap hastalığına karşı pozitif sonuç vermişti. Bunun üzerine Veteriner Hizmetleri, 20 Mayıs tarihinde, cinsin nadirliği nedeniyle Avrupa Komisyonu'ndan hayvanların itlaf edilmemesi için istisnai bir onay aldıklarını duyurmuştu.",
+    "Hayvanların sahibi, onları karantinaya almak için yeni bir geçici birim bulmaya çalışırken Stavros Mala tarafından Psuda bölgesindeki belirli bir devlet arazisi önerilmişti. İşletme sahibi, birimini buraya taşımak için gerekli işlemleri başlatmıştı ancak son günlerde bölgedeki diğer hayvancılar bu taşıma işlemine karşı sert tepkiler gösterdi.",
+    "Veteriner Hizmetleri'nin Psuda'ya yapılacak taşıma konusunda hayvancılara endişelenecek bir durum olmadığına dair güvenceler vermesine rağmen, kurum kararını değiştirdi. Yetkililer, hayvanların yarın itlaf edileceğini işletme sahibine bildirdi.",
+    "İtlaf edilecek olan bu birimin, söz konusu nadir koyun cinsinin popülasyonunun büyük bir kısmını oluşturduğu belirtiliyor. \"Hayvancılar Sesi\" Başkanı Neofytos Neofytou ise Rum Yönetimi'ne hayvanların kurtarılması için yeni bir teklif sundu.",
+    "Neofytou'nun teklifi, hayvanların şap hastalığı nedeniyle boş kalan Kiti'deki bir birime taşınmasını içeriyor. Kiti'deki birimin sahibi, gelir kaybının karşılanması şartıyla, hayvanların oraya taşınması için tesisinin tahsis edilmesini ve şimdilik yeniden kuruluma gitmemeyi kabul etti.",
+    "Neofytos Neofytou, söz konusu tesisin kusursuz olduğunu, tüm izinlere sahip olduğunu ve diğer birimlerden 3 kilometreden fazla uzaklıkta olduğu için hayvanların hemen taşınabileceğini vurguladı. Hayvanlar Partisi ise karara tepki göstererek, \"Birkaç gün önce hayvanların kurtarılacağına dair kamuoyuna güvenceler verilmişti, bugün ise aynı kurum tamamen farklı bir karar alıyor\" açıklamasında bulundu. Parti, kararın derhal durdurulmasını, bilimsel verilerin açıklanmasını ve alternatif çözümlerin aranmasını talep etti."
+   ],
+   "n": [
+    "Nadir bir hayvan cinsinin popülasyonunun büyük bir kısmının yok olma riskiyle karşı karşıya kalması.",
+    "Rum Yönetimi'nin biyogüvenlik ve hayvan sağlığı konusundaki idari kararlarındaki tutarsızlıklar.",
+    "Güney Kıbrıs'taki hayvancılık sektöründe yerel üreticiler ile yönetim arasındaki çatışmalar."
+   ],
+   "t": "2026-12-10T19:44:27.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/pseydas-diamartyria-gia-metafora-zoon-tria.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1j1j5nj"
    ]
   },
   {
@@ -5329,107 +5428,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-yhj6z2"
-   ]
-  },
-  {
-   "id": "gn-1e9aj85",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Altı Ayda 100 Kilonun Üzerinde Afyon Türevi Uyuşturucu Ele Geçirildi",
-   "s": "Güney Kıbrıs'ta afyon haşhaşı türevi uyuşturucuları piyasaya sürmeye çalışan şebekelere yönelik operasyonlar kapsamında altı ay içinde 100 kilogramdan fazla madde ele geçirildi.",
-   "p": [
-    "Güney Kıbrıs pazarında \"Papaver somniferum\" türü afyon haşhaşı içeren uyuşturucu maddelerin yaygınlaştırılmaya çalışılması büyük bir endişeye yol açtı. Söz konusu afyon türevi uyuşturucular, adada ilk kez geçtiğimiz Haziran ayında görülmeye başlandı.",
-    "Haziran ayında gerçekleştirilen bir dizi operasyonla uyuşturucu şebekesi çökertilirken 21 kişi gözaltına alınmıştı. Bu operasyonlar sonucunda toplamda 60 kilogram kurutulmuş haşhaş kapsülü ele geçirilmişti.",
-    "Çarşamba günü yapılan açıklamada, Organize Suçla Mücadele ve Antinarkotik Departmanı (DAOE-YKAN) tarafından aynı türden yaklaşık 42 kilogram daha uyuşturucu maddeye el konulduğu bildirildi. Larnaka Havalimanı'na gelen uyuşturucu paketleriyle bağlantılı dört farklı olayla ilgili olarak Hindistan ve Pakistan uyruklu 6 yabancı uyruklu şahıs yakalandı.",
-    "Gözaltına alınan şahısların yaşlarının 19, 20, 23, 25, 27 ve 31 olduğu belirtildi. Organize Suçla Mücadele Müdürlüğü tarafından yürütülen operasyon süreci 3 Aralık tarihinde başlatıldı.",
-    "Gümrük Dairesi ile iş birliği içerisinde Larnaka Havalimanı'nda yapılan incelemelerde, toplam ağırlığı 17 kilogram 300 gram olan afyon türevi uyuşturucu madde içeren üç adet posta paketi tespit edildi. Yapılan incelemelerin ardından 19, 23 ve 25 yaşlarındaki üç kişi hakkında delil elde edilerek bu şahıslar tutuklandı ve gözaltına alındı.",
-    "Soruşturmaların devam ettiği 4 Aralık 2026 tarihinde, toplamda 24 kilogram 450 gram afyon türevi uyuşturucu madde içeren beş posta paketi daha bulundu. Bu gelişme üzerine 20, 27 ve 31 yaşlarındaki üç kişi daha yakalanarak gözaltına alındı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta yeni bir uyuşturucu türünün piyasaya sürülme girişimlerinin ortaya çıkması.",
-    "Uluslararası şebekelerin Larnaka Havalimanı üzerinden uyuşturucu sevkiyatı yapmaya çalışması.",
-    "Kısa süre içerisinde yüksek miktarda afyon türevi maddenin ele geçirilmesi."
-   ],
-   "t": "2026-12-10T04:08:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/DAOE_kolaz_1152x768.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1e9aj85"
-   ]
-  },
-  {
-   "id": "gn-n1jfmp",
-   "kat": "Güney",
-   "b": "Kıbrıs mutfağının vazgeçilmezi tarhananın besin değerleri",
-   "s": "Kış aylarının sevilen lezzeti tarhana, içeriğindeki tahıl ve fermente süt sayesinde zengin bir protein, kalsiyum ve lif kaynağı sunuyor.",
-   "p": [
-    "Bir tabak sıcak tarhana çorbası ve içine eklenen küçük hellim parçaları, birçok Kıbrıslı aile için kış aylarının vazgeçilmez bir beslenme alışkanlığıdır. Geleneksel Kıbrıs tarhanası, kabaca öğütülmüş buğday ve fermente edilmiş keçi veya koyun sütünün birleşimiyle hazırlanır. Bu karışım, uzun süre saklanabilmesi amacıyla kurutularak muhafaza edilir.",
-    "Rum Yönetimi Devlet Kimya Laboratuvarı'nın Kıbrıs Gıda Bileşim Tabloları'na göre, 100 gram kurutulmuş tarhana önemli miktarda kalsiyum, protein ve karbonhidrat içerir. Bu değerlerin hazır çorbaya değil, kurutulmuş ürüne ait olduğu belirtilmektedir. İçeriğindeki kalsiyum kemik ve diş sağlığını desteklerken, protein kas kütlesinin korunmasına, buğdaydan gelen lifler ise bağırsak fonksiyonlarının düzenlenmesine yardımcı olur.",
-    "Tarhananın yapımındaki süt fermantasyonu süreci, Kıbrıs Teknoloji Üniversitesi'nin bilimsel deposunda yer alan ve Journal of Food Quality'de yayımlanan araştırmalara konu olmuştur. Ancak uzmanlar, tarhana çorbası gibi ısıl işlem görmüş gıdalarda, fermantasyonun canlı probiyotik kaynağı olma özelliğini yitirebileceğine dikkat çekmektedir. Ayrıca tarhana, içeriğindeki gluten ve süt proteinleri nedeniyle çölyak hastaları veya süt alerjisi olan bireyler için uygun değildir.",
-    "Çorbaya eklenen hellim, yemeğin protein ve kalsiyum değerini artırsa da tuz ve doymuş yağ oranını yükseltmektedir. Bu nedenle özellikle tuz tüketimini kısıtlaması gereken kişilerin, kullanılan hellim miktarına ve çorba suyundaki tuz oranına dikkat etmeleri önerilmektedir.",
-    "Kıbrıs Gıda ve Beslenme Müzesi'ndeki tarihi verilere göre, adada tarhana üretimine dair ilk kayıtlar 1554 yılına, yani Venedik dönemine kadar uzanmaktadır. Geleneksel olarak yaz aylarında hazırlanan tarhana, kışın tüketilmek üzere stoklanırdı. Geçmişte ev hanımları tarhanayı tavuk veya güvercin suyuyla pişirip hellimle zenginleştirerek misafirlerine ikram ederlerdi."
-   ],
-   "n": [
-    "Tarhananın içeriğindeki besin değerlerinin sağlık üzerindeki olumlu etkilerini anlamak.",
-    "Geleneksel bir gıdanın doğru tüketim yöntemleri ve sağlık kısıtlamaları hakkında bilgi sahibi olmak.",
-    "Kıbrıs mutfak kültürünün tarihsel kökenleri ve beslenme alışkanlıkları arasındaki ilişkiyi kavramak."
-   ],
-   "t": "2026-12-10T04:07:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/traxanas.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-n1jfmp"
-   ]
-  },
-  {
-   "id": "gn-1wlhkvf",
-   "kat": "Güney",
-   "b": "Cyta Emeklilik Fonundaki Finansman Açığı 211,6 Milyon Avroya Yükseldi",
-   "s": "Güney Kıbrıs'taki Cyta'nın emeklilik fonundaki açık, otomatik endeksleme revizyonları ve düşük yatırım getirileri nedeniyle 2025 yılı sonunda 211,6 milyon avroya ulaştı.",
-   "p": [
-    "Cyta Emeklilik Fonu'ndaki finansman açığı, 1 Temmuz 2027'den itibaren ATA'nın (Otomatik Endeksleme) tam olarak uygulanması beklentisi ve beklenen yatırım getirilerinin altında kalınmasıyla büyüdü. Bu faktörlerin etkisiyle fonun finansman açığı, 2025 yılı sonunda 211,6 milyon avroya yükseldi.",
-    "Söz konusu açık, iki yıl içerisinde 126 milyon avroluk bir artış kaydederek iki katından fazla arttı. Fonun açığı 2023 yılında 85,6 milyon avro, 2024 yılında ise 140,1 milyon avro olarak belirlenmişti. Bu bulgular, Emeklilik Fonu'nun değerlendirilmesi amacıyla gerçekleştirilen aktüeryal çalışmada yer aldı.",
-    "Uluslararası Muhasebe Standardı IAS 19 uyarınca Cyta'nın net emeklilik yükümlülüğü 2025 yılı sonunda 139,4 milyon avroya ulaştı. Başkan Maria Tsiakka ve Üst Yönetici Georgios Metzakis tarafından Rum Temsilciler Meclisi'ne gönderilen mektupta, bu yükümlülüğün 2023'te 130,2 milyon avro, 2024'te ise 120,8 milyon avro olduğu ifade edildi.",
-    "Cyta yöneticileri, Emeklilik Fonu tarafından yürütülen ek aktüeryal çalışmanın varsayımlarının, uluslararası muhasebe standartlarından bağımsız olarak fonun kendisi tarafından belirlendiğini açıkladı. 2025 yılındaki artışın temel nedenleri arasında, maaş ve emekli aylıklarındaki ATA oranının %66,67'den %100'e çıkarılmasının 65,3 milyon avroluk, düşük yatırım getirilerinin ise 5,8 milyon avroluk etki yarattığı belirtildi.",
-    "Bu veriler, ALMA milletvekili Odysseas Michaelides'in Cyta'nın 2027 bütçesi tartışmaları sırasında Rum Temsilciler Meclisi Ekonomi Komitesi'nde yönelttiği sorular üzerine paylaşıldı. 2023 yılında uygulanan Gönüllü Emeklilik Planı kapsamında toplam 371 çalışan kurumdan ayrılırken, bu kişilere 47,8 milyon avro tutarında tazminat ödendi.",
-    "Bağımsız bir aktüeryal kurumun Ocak 2024'teki raporuna göre, plan sonrası ek emeklilik yükümlülüğü 27,7 milyon avro olarak hesaplanırken, planın uygulanmaması senaryosuna kıyasla 52,7 milyon avroluk net tasarruf sağlandı. Bu süreçte 276 kadro iptal edilip 24 yeni kadro oluşturulurken, kurumun 2025 yılı mali sonuçları 75,8 milyon avro fazla verdi.",
-    "Cyta'nın tamamlayıcı sağlık hizmetleri fonu, toplu sözleşmeler gereği GESY tarafından karşılanmayan hizmetleri kamu hukuku personeline sunarken, özel hukuk personeli temel maaşlarının %1'ini yıllık olarak ödemektedir. Halihazırda 1.236'sı kamu, 742'si özel hukuk personeli olmak üzere toplam 1.978 çalışanı bulunan kurum, 2027 yılında 5 yıllık sözleşmelerle 17 yeni personel alımı yapacaktır."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın ana telekomünikasyon kurumu Cyta'nın emeklilik fonundaki ciddi finansal açık ve bunun nedenleri.",
-    "Gönüllü emeklilik planının maliyetleri, sağladığı tasarruflar ve kurumun personel yapısındaki değişimler.",
-    "Otomatik endeksleme (ATA) sistemindeki değişikliklerin kamu kurumlarının uzun vadeli mali yükümlülükleri üzerindeki etkisi."
-   ],
-   "t": "2026-12-10T04:07:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/cyta-kentrika.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1wlhkvf"
-   ]
-  },
-  {
-   "id": "gn-dlitfb",
-   "kat": "Güney",
-   "b": "Kibris'ta universite klinikleri yasa tasarisi Meclis Olteselinde",
-   "s": "Yaklasik 15 yillik tartismalarin ardindan, Guney Kibris'ta universite kliniklerinin kurulmasi ve calismasini duzenleyen yasa tasarisi ilk kez Temsilciler Meclisi Olteselinde oylanmaya sunuluyor.",
-   "p": [
-    "Gerekli yasal cercevenin olusturulmasi icin 15 yila yakin suredir devam eden gorusmeler, istişareler, anlasmazliklar, odunler ve uzlasilarin ardindan tarihi bir gune ulasildi. Guney Kibris'ta ilk kez, universite kliniklerinin kurulusu ve faaliyetini duzenleyen bir yasa tasarisi Rum Temsilciler Meclisi Olteseline oylama icin goturuluyor. Bu gelisme, ilgili taraflar arasindaki kronik anlasmazliklar goz onunde bulunduruldugunda, birkaç ay oncesine kadar uzak bir ihtimal olarak gorunuyordu.",
-    "Bugun yasanan surec, ulkenin saglik sistemi ve tip egitimi icin bir donum noktasi olusturabilir. Tip alaninda universite egitiminin gelismesine ragmen Guney Kibris, universite kliniklerinin isletilmesi, akademik ve hastane doktorlarinin kurumsal olarak bir arada bulunmasi ve klinik calismalarin egitim ve arastirmayla baglantilandirilmasi icin gereken yasal cerceveden hala yoksun bulunuyor.",
-    "Yasanin kabulune giden yol ise hic de pruzsuz ilerlemedi; cunku tasarinin meclisteki gorusmelerinin son gunlerinde bile akademisyenler ile hastane doktorlari arasinda halka acik bir catismaya donusen anlasmazliklar yeniden alevlendi. Bugunku tartismanin merkezinde, Saglik Komitesi tarafindan coğunlukla benimsenen AKEL'in onerisi sonrasi ortaya cikan tartismali 61. maddenin yer almasi bekleniyor. Soz konusu madde, mevcut yataklarin universite amacli kullanilmasi icin bir hastane klinigi direktorunun uygun gorusunu bir on kosul haline getiriyor.",
-    "Bu hukum; klinik sahiplerinin universite kliniklerinin calismasini engelleme yetkisi saglayabilecegi endisesiyle Kibris Universitesi Tip Fakultesi, Kibris Hastalar Dernekleri Federasyonu (OSAK) ve Rum Saglik Bakanligi'nin sert tepkisine yol acti. Ayrica Pakyprio Ozel Hastaneler Birligi (PASIN) Baskani Dr. Marios Karaiskakis de veto hakkı verilmesine kamuoyu onunde karsi cikti.",
-    "Madalyonun diger yuzunde ise hukumet doktorlarinin sendikalari olan PASYKI ve PASYDÜ, kamu hastanelerini koruma ve hastalar icin yatak yeterlulugunu garanti etme ihtiyacini one surerek soz konusu hukumun korunmasini talep ediyor. DİKO, uygun gorusun istişare ile degistirilmesi icin bir degisiklik onerisi sunmaya hazirlaniyor; soz konusu oneri OSAK'in girisimi sonrasi DISY tarafindan da meclis grubu seviyesinde desteklenme karari aldi. Ayrica otomatik akademik unvan verilmesi ve hastane klinigi direktorlerine odeme yapilmasi hukumleri de surtusme noktalarini olusturuyor.",
-    "Kalan anlasmazliklara ragmen tasarinin meclisteki gorusulmesi sirasinda, her universite klinigi basina bir ana tip fakultesi belirlenmesi, her universite kliniginde en az uc akademisyenin bulunmasi ve hastalarin haklarinin guvence altina alinmasi gibi onemli konularda uzlasi saglandi. Universite kliniklerinin faaliyeti yoluyla, tip ogrencileri ile asistan doktorlarin egitiminin yukseltilmesi, klinik arastirmalarin guclendirilmesi ve akademik bilginin hastalarin yararina kullanilmasi amaclaniyor.",
-    "Tasarinin bugun olasi oylamasi ise universite kliniklerinin hemen faaliyete gececegi anlamina gelmiyor. Yasanin uygulanmasi sureci ve tip fakulteleri ile hastaneler arasinda sozlesmelerin imzalanmasi izlenecek olup, daha once birbiriyle catisan taraflar artik pratikte isbirligi yapmak zorunda kalacak."
-   ],
-   "n": [
-    "Tip egitimi ile saglik sistemi arasinda uzun yillardir eksik olan yasal cerceveyi tamamlamayi amacliyor.",
-    "Klinik yataklarinin kullanimi ve yonetimi konusunda akademisyenler ile hastane yoneticileri arasindaki yetki dengesini belirliyor.",
-    "Klinik arastirmalarin gelistirilmesi ve tip ogrencilerinin egitim kalitesinin artirilmasi icin yeni bir donem basatiyor."
-   ],
-   "t": "2026-12-10T04:07:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572738/noshleftes_panepisthmiakes_klinikes.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-dlitfb"
    ]
   }
  ]
