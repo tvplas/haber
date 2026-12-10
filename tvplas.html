@@ -741,7 +741,8 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
     <button data-k="Gazeteler" style="display:none">📰 GAZETELER</button>
     <button data-k="Müzik">🎵 MÜZİK</button><!-- 2026-11-25 kullanıcı: kendi şarkılarımız (muzik/ klasörü, SARKILAR listesi) -->
     <button data-k="Anket" class="menu-anket">🏆 TOP 10</button><!-- 2026-12-07 kullanıcı: haftalık "TOP 10 müzik klipleri" anketi (pencere, anketAc) -->
-    <button data-k="İletişim">📞 İLETİŞİM</button>
+    <button id="menuKibrisTv" class="menu-kibristv" type="button">📺 KIBRIS TV'LERİ</button><!-- 2026-12-10 kullanıcı: Kıbrıs'ta yayın yapan tüm TV kanalları sayfası (kibris-tv.html, yeni sekmede) -->
+<button data-k="İletişim">📞 İLETİŞİM</button>
   </nav>
 </div>
 <div id="reklamUst"></div>
@@ -794,6 +795,7 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
 #anket details{margin-top:18px;border-top:1px solid rgba(255,255,255,.1);padding-top:10px}
 #anket summary{cursor:pointer;color:#c9cde0;font-weight:700}
 .menu button.menu-anket{color:#ffc400}
+.menu button.menu-kibristv{color:#4cc9f0}
 </style>
 <dialog id="anket" aria-label="TOP 10 müzik klipleri anketi">
   <div class="an-ust">
@@ -2263,6 +2265,7 @@ function iletisimAc() {
 document.querySelectorAll(".menu button").forEach(b => b.onclick = () => {
   if (b.dataset.k === "İletişim") return iletisimAc();
   if (b.dataset.k === "Anket") return anketAc();
+  if (b.id === "menuKibrisTv") return void window.open("kibris-tv.html", "_blank", "noopener");   // 2026-12-10 Kıbrıs TV kanalları sayfası
   document.querySelectorAll(".menu button").forEach(x => x.classList.toggle("aktif", x === b));
   bolum = b.dataset.k;
   ara.value = "";
