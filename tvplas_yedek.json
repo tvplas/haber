@@ -1,7 +1,105 @@
 {
- "guncel": "2026-12-10T06:22:08.791Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-10T06:42:25.048Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1skrzuf",
+   "kat": "Güney",
+   "b": "Larnaka'da 13 yaşındaki çocuk kayıp",
+   "s": "Larnaka'da yaşayan 13 yaşındaki Mahmood S.M. Hassoun'dan 9 Aralık akşamından bu yana haber alınamıyor.",
+   "p": [
+    "Lübnan uyruklu 13 yaşındaki Mahmood S.M. Hassoun, 9 Aralık 2026 tarihinde Larnaka'daki evinden ayrıldı. Çocuğun o tarihten bu yana kayıp olduğu ve kendisinden haber alınamadığı bildirildi.",
+    "Polis tarafından yapılan açıklamada, çocuğun fiziksel özellikleri hakkında detaylı bilgiler paylaşıldı. 13 yaşındaki Hassoun'un ince yapılı olduğu ve boyunun yaklaşık 1,65 metre olduğu belirtildi.",
+    "Kayıp çocuğun en son görüldüğü sırada üzerinde siyah renkli, üzerinde \"STWD\" yazısı bulunan bir sweatshirt olduğu ifade edildi. Ayrıca çocuğun siyah pantolon ve beyaz ayakkabı giydiği bilgisi paylaşıldı.",
+    "Güvenlik güçleri, çocuğun bulunması için halktan yardım talep etti. Hassoun'un yerini tespit etmeye yardımcı olabilecek herhangi bir bilgiye sahip olanların Larnaka Polis Müdürlüğü'ne (TAE) 24804017 numaralı telefondan ulaşmaları istendi.",
+    "Ayrıca vatandaşların en yakın polis karakoluna başvurabileceği veya 1460 numaralı Vatandaş Hattı üzerinden yetkililere bilgi verebileceği hatırlatıldı."
+   ],
+   "n": [
+    "Kayıp bir çocuğun bulunması için acil toplumsal duyarlılık ve iş birliği gerekmektedir.",
+    "Emniyet birimlerinin yürüttüğü arama çalışmalarına vatandaşların vereceği destek, çocuğun güvenli bir şekilde bulunması için kritik öneme sahiptir."
+   ],
+   "t": "2026-12-10T06:31:36.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/astinomia_peripolika.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1skrzuf"
+   ]
+  },
+  {
+   "id": "gn-1uep6qy",
+   "kat": "Güney",
+   "b": "Dijital euro çalışmaları hızlanıyor: Güney Kıbrıs 2027 pilot uygulamasına hazırlanıyor",
+   "s": "Avrupa Merkez Bankası, dijital euro projesinde teknik hazırlıkları tamamlarken, Güney Kıbrıs'tan iki kuruluş pilot uygulamaya dahil oldu.",
+   "p": [
+    "Avrupa Merkez Bankası (ECB), dijital euroya geçiş sürecinde önemli bir aşamayı geride bırakarak teknik hazırlıkları tamamladı ve yasal çerçeveyi güçlendirdi. 2027 yılının ikinci yarısında başlaması planlanan pilot uygulama öncesinde, Güney Kıbrıs da yeni ödeme sisteminin test edilmesinde aktif bir rol üstlenmeye hazırlanıyor. ECB'nin 1 Kasım 2025 ile 31 Ekim 2026 tarihleri arasındaki dönemi kapsayan ilk ilerleme raporu, altyapı geliştirme ve ortak teknik standartların oluşturulması konusunda kaydedilen önemli mesafeyi gözler önüne seriyor.",
+    "Dijital euro, nakit paranın yerini almaktan ziyade, vatandaşlara ve işletmelere merkez bankası güvencesinde elektronik bir ödeme aracı sunmayı amaçlıyor. Ticari banka hesaplarındaki mevduatlardan farklı olarak, dijital euro doğrudan Eurosystem'in yükümlülüğünde olacak ve fiziksel banknotların dijital karşılığı işlevini görecek. Kıbrıs Merkez Bankası Ödemeler Genel Müdürlüğü Başkanı Stelios Georgakis, projenin kamu parası için dijital boşluğu doldurmak, euro bölgesinde güvenli ödemeler sağlamak, operasyonel dayanıklılığı artırmak ve inovasyonu teşvik etmek gibi dört temel hedefi olduğunu belirtti.",
+    "Projenin dikkat çeken özelliklerinden biri, internet bağlantısının olmadığı durumlarda dahi işlem yapılmasına olanak tanıyan çevrimdışı ödeme imkanı olacak. Bu özellik, teknik arızalar veya acil durumlarda finansal erişimin kesintisiz sürmesini sağlarken, Avrupa'nın finansal altyapı üzerindeki kontrolünü güçlendirerek Avrupalı olmayan şirketlere olan bağımlılığı azaltmayı hedefliyor. ECB, dijital euronun mevcut ödeme yöntemlerinin yerine geçmeyeceğini, nakit ve özel sektör ödeme sistemlerinin yanında kamusal destekli bir seçenek olarak sunulacağını vurguluyor.",
+    "Güney Kıbrıs, 14 Temmuz 2026 tarihinde seçilen 36 ödeme hizmeti sağlayıcısı arasında yer alan Bank of Cyprus ve JCC Payment Systems Ltd ile sürece doğrudan katılıyor. Stelios Georgakis, Güney Kıbrıs'ın dijital ödeme piyasasındaki aktif konumunun bu katılımla pekiştiğini ifade etti. 2027'nin ikinci yarısından itibaren 12 ay sürmesi planlanan pilot uygulamada, Eurosystem personeli son kullanıcı olarak görev yapacak ve sistemin gerçek koşullardaki performansı test edilecek.",
+    "Pilot uygulama kapsamında, yasal ihale statüsü taşımayan ancak teknik olarak nihai sürüme yakın olan 'beta' bir dijital euro kullanılacak. Katılımcılar, mağaza içi ve çevrimiçi alışverişlerin yanı sıra bireyler arası ödemeleri de test ederek altyapının ölçeklenebilirliğini ve kullanıcı dostu olup olmadığını değerlendirecek. Avrupa Komisyonu'nun Haziran 2023'te sunduğu yasal teklifler, Avrupa Parlamentosu ve Avrupa Birliği Konseyi'nin müzakereleriyle şekillenmeye devam ediyor.",
+    "ECB Dijital Euro Üst Düzey Görev Gücü Başkanı ve ECB Yönetim Kurulu Üyesi Piero Cipollone, projenin ödeme sağlayıcıları, tüccarlar ve kamu otoritelerinin katkılarıyla giderek daha somut hale geldiğini belirtti. Cipollone, 'Bu yıl, dijital euronun olası ihracına yönelik hazırlığımızı güçlendirmek için önemli adımlar attık' ifadesini kullandı. Ancak, Avrupa Parlamentosu ve AB hükümetleri arasındaki müzakerelerin henüz bir anlaşmaya varılamaması nedeniyle takvim belirsizliğini koruyor ve ECB'nin daha önce hedeflediği 2029 yılı ilk ihraç beklentisi güncel raporlarda yer almıyor."
+   ],
+   "n": [
+    "Dijital euro, Avrupa genelinde nakit paranın dijitalleşmesiyle birlikte finansal sistemin geleceğini ve ödeme alışkanlıklarını kökten değiştirebilir.",
+    "Güney Kıbrıs'ın pilot uygulamaya dahil olması, yerel finans sektörünün Avrupa'nın yeni ödeme altyapısının şekillenmesinde söz sahibi olmasını sağlıyor.",
+    "Çevrimdışı ödeme gibi özellikler, teknik altyapı sorunlarına karşı finansal dayanıklılığı artırarak tüketiciler için alternatif bir güvenlik katmanı sunuyor."
+   ],
+   "t": "2026-12-10T06:30:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/euro-cash-digital-euro-ecb-economy-banking.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1uep6qy"
+   ]
+  },
+  {
+   "id": "gn-oojsip",
+   "kat": "Güney",
+   "b": "Baf'ta iki farklı evde çıkan yangınlar maddi hasara yol açtı",
+   "s": "Güney Kıbrıs'ın Baf şehrinde Çarşamba günü iki ayrı konutta yangın meydana geldi. İtfaiye ekiplerinin müdahale ettiği olaylarda maddi hasar oluştu.",
+   "p": [
+    "Güney Kıbrıs'ın Baf şehrinde Çarşamba günü iki farklı konutta yangın çıktı. İtfaiye ekipleri, her iki ihbar üzerine hızla olay yerlerine sevk edildi.",
+    "İlk yangın, saat 15.56'da Yeroskipou bölgesinde bulunan ikinci kat bir dairenin mutfağında başladı. Ekiplerin müdahalesiyle saat 18.06'da kontrol altına alınan yangın, mutfak ekipmanları ile boyalara zarar verdi.",
+    "İtfaiye ekiplerinin yaptığı incelemeler sonucunda yangının çıkış nedeni belirlendi. Yangının, ocak üzerinde unutulan bir tava nedeniyle başladığı tespit edildi.",
+    "Olay sırasında dairede bulunan sakinler, yangını fark ederek hızlıca hareket etti. Ev sakinleri, herhangi bir yaralanma olmadan daireden çıkarak güvenli bölgeye ulaştı.",
+    "Günün ikinci yangın ihbarı ise saat 22.40'ta Baf'ta bir evin verandasında meydana geldi. Bu yangın, itfaiye ekipleri henüz olay yerine varmadan söndürüldü.",
+    "Verandadaki yangın sonucunda bahçe mobilyaları zarar gördü. Ayrıca çıkan yoğun duman, evin pencerelerini ve dış cephe boyasını etkiledi.",
+    "İkinci yangının çıkış sebebine ilişkin çalışmalar devam ediyor. Yetkililer, olayın nedenine dair incelemelerini sürdürüyor."
+   ],
+   "n": [
+    "Ev içi ihmallerin ciddi maddi hasarlara yol açabileceği konusunda uyarı niteliği taşıyor.",
+    "Baf bölgesindeki konut yangınları ve itfaiye müdahale süreçleri hakkında bilgi veriyor."
+   ],
+   "t": "2026-12-10T06:29:38.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2018/08/fire-truckk-2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-oojsip"
+   ]
+  },
+  {
+   "id": "gn-c0ersb",
+   "kat": "Güney",
+   "b": "Stefanos Stefanou'dan Kıbrıs Müzakereleri ve Cumhurbaşkanlığı Adayları Hakkında Açıklamalar",
+   "s": "AKEL Genel Sekreteri Stefanos Stefanou, Rum Yönetimi'ndeki siyasi gelişmeler, Kıbrıs meselesindeki iş birliği ihtimalleri ve olası cumhurbaşkanlığı adayları hakkında değerlendirmelerde bulundu.",
+   "p": [
+    "AKEL Genel Sekreteri Stefanos Stefanou, Ioannis Kasoulides'in Kıbrıs meselesindeki nihai müzakere aşamasında DISY ile AKEL arasında bir koordinasyon sağlanabileceği yönündeki ifadelerini değerlendirdi. Stefanou, Anastasiadis döneminde olduğu gibi, AKEL'in bu süreçte orada olacağını belirtti. Kasoulides'in bu ifadelerini, iki partinin seçimler öncesinde bir iş birliği yapması yönünde bir çağrı olarak yorumlamadığını ifade etti.",
+    "RIK kanalındaki \"Prokliseis\" programına konuk olan Stefanou, Kasoulides'in görüşlerine saygı duyduğunu ve kendisinin siyasi nezaket ile diyalog isteği çerçevesinde bu görüşleri dile getirdiğini söyledi. Stefanou, \"Makamda kim olursa olsun, Kıbrıs meselesi bizim için belirleyici olduğu için orada olacağız\" diyerek, hükümet kendileriyle mücadele etse bile Kıbrıs meselesini desteklemek için orada bulunacaklarını vurguladı.",
+    "Kasoulides'in ifadelerinin bir seçim iş birliği anlamına gelip gelmediği sorusuna yanıt veren Stefanou, yönetim düzeyinde partiler arasında derin uçurumlar olduğunu belirtti. Yönetim aşamasında iç siyaset ve diğer yönetim meselelerinin bulunduğunu söyleyen Stefanou, Kıbrıs meselesinin özerk bir konu olduğunu ve nihai aşamaya gelindiğinde bir uzlaşma yolu aranması gerektiğini ekledi.",
+    "Programda ayrıca, ALMA ve Volt partilerinin cumhurbaşkanlığı seçimleri için bir ittifak olasılığı kapsamında önerdiği Stavros Zenios ve Lito Kariolu isimleri gündeme geldi. Bu isimler hakkında konuşması istenen Stefanou, daha temkinli bir tutum sergileyerek söz konusu şahıslar hakkında herhangi bir pozisyon almamayı tercih etti.",
+    "Söz konusu isimlerin bir aday listesi çerçevesinde tartışıldığını belirten Stefanou, iki partinin bu isimleri görüştüğünü ve kendilerinin de ilerleyen süreçte değerlendirme yapacağını söyledi. Her partinin kendi isim listesini sunacağını ve diyalog yoluyla, muhtemelen yeni isimlerin de eklenmesiyle ortak bir isme ulaşmaya çalışacaklarını ifade etti.",
+    "AKEL tarafından sunulacak isim listesiyle ilgili olarak da bilgi veren Stefanou, liderlik düzeyinde görüşmelerin halen sürdüğünü açıkladı. Sürecin diyalektik bir diyalog yoluyla ilerleyeceğini ve nihayetinde bir kişide karar kılınmaya çalışılacağını belirtti."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki ana siyasi partilerin Kıbrıs meselesindeki olası tutumları ve iş birliği yaklaşımları.",
+    "Yaklaşan cumhurbaşkanlığı seçimleri öncesinde aday belirleme süreçleri ve partiler arası diyaloglar.",
+    "AKEL'in hükümet politikalarıyla çatışsa dahi Kıbrıs müzakerelerindeki stratejik konumu."
+   ],
+   "t": "2026-12-10T06:25:41.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/stefanos-kasoulidis.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-c0ersb"
+   ]
+  },
   {
    "id": "gn-1dmuvlv",
    "kat": "Güney",
@@ -5134,102 +5232,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-c2m9mk"
-   ]
-  },
-  {
-   "id": "gn-hf4yt3",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs denizcilik hizmetlerini dijitalleştirerek bürokrasiyi azaltmayı hedefliyor",
-   "s": "Güney Kıbrıs Denizcilik Müsteşarlığı, bürokratik süreçleri hızlandırmak ve rekabet gücünü artırmak amacıyla tüm hizmetlerini tek bir dijital platforma taşıyor.",
-   "p": [
-    "Güney Kıbrıs, Denizcilik Müsteşarlığı'nın sunduğu hizmetlerin dijitalleşme sürecini hızlandırarak idari prosedürleri sadeleştirmeyi, bürokrasiyi azaltmayı ve adanın uluslararası bir denizcilik merkezi olarak rekabet gücünü artırmayı hedefliyor. Bu kapsamda Denizcilik Müsteşarı Marina Hristodulidis ile Araştırma, İnovasyon ve Dijital Politika Müsteşarı Nikodimos Damianu, ülkenin denizcilik idaresindeki dijital dönüşüme odaklanan ortak bir basın toplantısı düzenledi.",
-    "Lefkoşa'daki Basın ve Enformasyon Ofisi'nde bulunan Theofilos Yeorgiadis amfitiyatrosunda gerçekleştirilen toplantıda, dijital hizmetlerin genişletilmesi süreci ele alındı. Girişimin merkezinde, Denizcilik Müsteşarlığı tarafından sağlanan tüm hizmetleri tek bir çatı altında toplayan 'CYSh1P' adlı entegre dijital platform yer alıyor. Proje, Avrupa Birliği'nin İyileştirme ve Dayanıklılık Tesisi kapsamında 'Yarınki Kıbrıs' adlı İyileştirme ve Dayanıklılık Planı aracılığıyla finanse ediliyor.",
-    "14 Ekim 2025 tarihinde resmen kullanıma sunulan platform, aşamalı olarak devreye alınıyor ve mevcut sistemlerdeki işlemler çevrim içi ortama aktarılıyor. Gemi sahipleri, gemi işletmecileri, avukatlar, denizciler ve klas kuruluşlarına hizmet vermek üzere tasarlanan sistem; gemi tescili, teknik ve çevresel konular, denizci eğitimi, sertifikalandırma ve Tonaj Vergisi Sistemi gibi geniş bir yelpazeyi kapsıyor. Başlangıçta denizci kayıt sertifikaları ve gemi adamı cüzdanları üzerine yoğunlaşan platform, 26 Kasım 2026 itibarıyla Gemi Sicili ile ilgili işlemleri de bünyesine kattı.",
-    "Denizcilik Müsteşarlığı tarafından 27 Ekim ve 17 Kasım tarihlerinde yayımlanan resmi genelgelere göre, gemi tescili, mülkiyet devri ve deniz ipotekleri gibi işlemler artık sadece dijital platform üzerinden yapılabiliyor. Elektronik olarak düzenlenen sertifikalar, doğruluğun teyidi için QR kodları içeriyor. Mevcut kağıt sertifikalar geçerlilik süreleri dolana kadar kullanılmaya devam ederken, bazı işlemler için orijinal belge sunma ve yerel kayıtlı avukatların katılımı gibi yasal zorunluluklar sürmeye devam ediyor.",
-    "Güney Kıbrıs'ta kayıtlı şirketler platforma 'CY Login' hesapları üzerinden erişim sağlarken, yabancı şirketler doğrudan 'CYSh1P' üzerinden kayıt olabiliyor. Farklı ülkelerde ve zaman dilimlerinde faaliyet gösteren gemi sahipleri ve finansörler için uzaktan işlem yapabilme imkanı büyük önem taşıyor. Bu dijital dönüşüm, sadece kağıt işlerini azaltmayı değil, aynı zamanda idari hizmetlerin verimliliğini, şeffaflığını ve erişilebilirliğini artırmayı amaçlıyor.",
-    "Denizcilik sektörünün ekonomik önemi, Güney Kıbrıs Merkez Bankası tarafından yayımlanan son gemi işletmeciliği anketiyle de ortaya kondu. Ankete göre, 2026 yılının ilk yarısında gemi işletmeciliği gelirleri 1,01 milyar Euro'ya ulaşarak bir önceki altı aya göre yüzde 1,2 oranında artış gösterdi. Bu gelir, söz konusu dönemde ülkenin gayrisafi yurt içi hasılasının yüzde 5,1'ini oluşturdu."
-   ],
-   "n": [
-    "Dijitalleşme sayesinde gemi tescili ve diğer idari işlemlerin hızlanması, Güney Kıbrıs'ın uluslararası denizcilik piyasasındaki rekabetçiliğini doğrudan etkiliyor.",
-    "Gemi işletmeciliği gelirlerinin ülke ekonomisindeki yüzde 5,1'lik payı, bu dijital dönüşümün ekonomik istikrar açısından kritik önemini ortaya koyuyor.",
-    "Platformun sunduğu uzaktan işlem kolaylığı, farklı coğrafyalarda faaliyet gösteren denizcilik şirketlerinin operasyonel maliyetlerini ve zaman kaybını minimize ediyor."
-   ],
-   "t": "2026-12-09T12:35:58.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/POR-1-6b1931c42e8ee.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-hf4yt3"
-   ]
-  },
-  {
-   "id": "gn-dh0ytp",
-   "kat": "Güney",
-   "b": "Lefkoşa EOA'dan Denetim Dairesi'nin raporuna yanıt: Gecikmelerin sorumlusu devlet",
-   "s": "Lefkoşa EOA, kanalizasyon projelerindeki gecikmelerin 20 yıllık bir devlet ihmalinden kaynaklandığını belirterek, sorumluların araştırılması için çağrıda bulundu.",
-   "p": [
-    "Lefkoşa Bölgesel Yönetim Organizasyonu (EOA), Denetim Dairesi'nin Lefkoşa'daki kanalizasyon projelerine ilişkin hazırladığı özel rapora yanıt verdi. Organizasyon, İdalyo, Lympia ve Pera Horyo-Nisu bölgelerindeki projelerin gecikmesini, bu bölgelerin eski Lefkoşa Kanalizasyon Kurulu (SAL) sınırlarına dahil edilmesindeki gecikmelere ve devlet kurumları arasındaki koordinasyon eksikliklerine bağladı. EOA, söz konusu üç bölge için proje ihalesinin 4 Aralık tarihinde yayımlandığını duyurdu.",
-    "EOA tarafından yapılan açıklamada, kurum başkanının 23 Ocak 2026 tarihinde Rum Tarım Bakanı'na yazılı bir başvuruda bulunduğu belirtildi. Bu başvuruda, yaşanan gecikmelerin sorumlularının belirlenmesi amacıyla bir soruşturma başlatılması talep edildi. Ancak organizasyon, 30 Nisan tarihine kadar bu taleplerine herhangi bir yanıt alamadıklarını ifade etti.",
-    "Organizasyon, eski SAL'ın Vathia Gonia'daki atık su arıtma tesisinin işletme ve bakım sözleşmesini neden yenilediğine dair açıklamalarda bulundu. Kokkinotrimithia ve Paleometoho'daki projeler için teminat mektuplarının yenilenmemesinin ise bir \"insan hatasından\" kaynaklandığı belirtildi. EOA, konuya ilişkin detaylı görüşlerinin Denetim Dairesi raporunun eklerinde yer aldığını vurguladı.",
-    "9 Aralık 2026 Çarşamba günü yayımlanan açıklamada, söz konusu durumun bir yolsuzluk belirtisi olmadığı savunuldu. EOA, yaşananların daha ziyade çeşitli organizasyonlar ile merkezi devletin bakanlıkları ve daireleri arasındaki iletişim kopukluklarından kaynaklanan yapısal sorunlar olduğunu öne sürdü. Kurum, \"Devlet 20 yıl gecikti\" ifadesiyle merkezi yönetimin sorumluluğuna dikkat çekti."
-   ],
-   "n": [
-    "Lefkoşa bölgesindeki altyapı projelerinin neden yıllardır tamamlanamadığına dair resmi bir açıklama sunmaktadır.",
-    "Devlet kurumları arasındaki koordinasyon eksikliğinin kamu hizmetlerine olan etkisini gözler önüne sermektedir.",
-    "Kanalizasyon gibi hayati bir altyapı hizmetindeki gecikmelerin, bölge halkının yaşam kalitesini doğrudan etkileyen bir sorun olduğunu göstermektedir."
-   ],
-   "t": "2026-12-09T12:34:27.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-5.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-dh0ytp"
-   ]
-  },
-  {
-   "id": "gn-1y90r37",
-   "kat": "Güney",
-   "b": "New York'taki kritik zirveden yeni geçiş kapıları kararı çıkması bekleniyor",
-   "s": "Rum Yönetimi Başkanı Hristodulidis, görev süresi dolacak olan BM Genel Sekreteri Guterres ve Kıbrıslı Türk lider Erhurman ile New York'ta bir araya geliyor. Görüşmeden kapsamlı bir konferans kararı yerine yeni geçiş kapılarının açılmasına dair bir uzlaşı çıkması öngörülüyor.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, görev süresi 31 Aralık'ta sona erecek olan BM Genel Sekreteri Antonio Guterres ve Kıbrıslı Türk lider Tufan Erhurman ile perşembe günü New York'ta kritik bir görüşme gerçekleştirecek. Rum tarafı, bu zirveyle birlikte genişletilmiş bir konferansın toplanması ve müzakerelerin yeniden başlaması için gerekli koşulları oluşturmayı hedeflediğini belirtiyor. Ancak kulislerde, Lefkoşa'daki son üçlü görüşmede nihayete erdirilemeyen Eşlence-Athienou ve Haspolat geçiş kapıları üzerinde bir anlaşmaya varılmasının, toplantının en muhtemel sonucu olduğu değerlendiriliyor.",
-    "Hükümet Sözcüsü Konstantinos Letymbiotis, çarşamba günü yaptığı açıklamada, Hristodulidis'in Genel Sekreter tarafından belirlenen \"esaslı konular, müzakere metodolojisi ve güven artırıcı önlemler\" başlıklarında somut önerilerle New York'a gittiğini ifade etti. Hükümetin geçiş kapıları konusunda bir anlaşmaya çok yakın olduğunu belirten Letymbiotis, asıl odak noktalarının müzakerelerin anlamlı bir şekilde yeniden başlaması olduğunu vurguladı. Başarılı bir sonuç için hedefin, garantör güçler ve Avrupa Birliği'nin dahil olacağı daha geniş bir konferansa giden yolu açacak ilerlemeyi sağlamak olduğu kaydedildi.",
-    "Guterres'in görev süresinin bitimine kısa bir süre kala bu toplantıyı organize etmesini, Genel Sekreterin de bir ilerleme ihtimali gördüğü şeklinde yorumlayan Letymbiotis, 52 yıllık çözümsüzlük sürecinde bu çabanın durdurulamayacağını belirtti. Toplantı için herhangi bir ortak açıklama hazırlanmadığı, Guterres veya liderlerin ayrı ayrı açıklama yapabileceği ve görüşmelerin ardından duyuru yapılıp yapılmayacağının belirsiz olduğu bildirildi. Guterres, liderlerle yerel saatle 16.30 ile 17.40 arasında ayrı ayrı görüştükten sonra, 18.10'da üçlü zirveyi başlatacak ve ardından bir akşam yemeği verecek.",
-    "Geçiş kapıları konusunda 9 Kasım'da liderler arasında varılan mutabakatla Lurucina-Lympia ve Karavostasi'nin güneyi ile Kambos köyünü bağlayacak iki yeni geçişin açılması kararlaştırılmıştı. Ancak Kambos muhtarı İoannis Papadopulos, yolun genişliğinin yetersiz olduğunu ve açılışın gelecek yılın sonundan önce gerçekleşmesini beklemediğini belirtti. Lurucina tarafı ise kendi geçişlerinin onay verilmesinden itibaren on gün içinde hazır olabileceğini ifade etti. Haspolat geçişi ise Mart 2025'ten bu yana gündemde olup, Lefkoşa'daki sanayi bölgesinden ticaretin akışını kolaylaştırması bekleniyor.",
-    "Rum tarafı, Athienou-Piroy-Eşlence rotasını gündeme getirirken, Kıbrıslı Türk tarafı ise buna karşılık Arsos'tan Pile'ye uzanan bir yolu talep ediyor. Kıbrıslı Türkler, bu yolun Pile'deki Türk sakinlerini İngiliz üssü Dikelya üzerinden dolaşmaktan kurtaracağını savunuyor. Rum tarafı ise Pile yolunun askeri amaçlı olduğunu ve bölgedeki Türk güçlerinin konumunu güçlendirerek Mağusa bölgesini izole edebileceğini öne sürüyor. Ekim 2023'te BM Temsilcisi Colin Stewart aracılığıyla varılan mutabakat, yolun yapımını ve bölgedeki askeri varlığın kaldırılmasını öngörüyordu ancak süreç o tarihten bu yana dondurulmuş durumda."
-   ],
-   "n": [
-    "New York zirvesi, BM Genel Sekreteri Guterres'in görev süresi bitmeden önceki son diplomatik girişim olması nedeniyle Kıbrıs sorununun geleceği açısından kritik bir dönemeç olarak görülüyor.",
-    "Görüşmeden çıkması beklenen yeni geçiş kapıları kararı, adadaki iki toplum arasındaki günlük ulaşım ve ticaret akışını doğrudan etkileyecek somut bir gelişme niteliği taşıyor.",
-    "Müzakerelerin yeniden başlama ihtimali ve genişletilmiş konferans beklentisi, adadaki statükonun değişip değişmeyeceğine dair önemli ipuçları sunuyor."
-   ],
-   "t": "2026-12-09T12:33:01.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/UN-Secretary-General-Antonio-Guterres-visits-Cyprus-2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1y90r37"
-   ]
-  },
-  {
-   "id": "gn-1q6h9j",
-   "kat": "Güney",
-   "b": "DEM Partisi'nden CTP'nin seçim başarısına tebrik",
-   "s": "Türkiye'deki DEM Parti, Kuzey Kıbrıs'taki seçim sonuçlarını değişim ve çözüm yönünde net bir mesaj olarak nitelendirerek Cumhuriyetçi Türk Partisi'ni tebrik etti.",
-   "p": [
-    "Türkiye'de faaliyet gösteren Halkların Eşitlik ve Demokrasi Partisi (DEM Parti), Kuzey Kıbrıs'ta gerçekleştirilen milletvekilliği ve yerel seçimlerdeki başarısından dolayı Cumhuriyetçi Türk Partisi'ni (CTP) kutladı. Sosyal medya üzerinden yapılan açıklamada, CTP Genel Başkanı Sıla Usar İncirli başta olmak üzere, partinin merkez ve yerel düzeydeki tüm yönetici ve gönüllüleri tebrik edildi.",
-    "DEM Parti, seçim sonuçlarının mevcut statükonun korunmasına ve çözümsüzlüğe karşı bir duruş sergilediğini belirterek, bu durumu değişim ve çözüm yönünde verilmiş \"son derece net ve kritik bir mesaj\" olarak tanımladı. Açıklamada, bu iradenin daha önce Kıbrıslı Türk liderin seçildiği süreçte de kendini gösterdiği vurgulandı. \"Kuzey Kıbrıs'ın izolasyon ve çözümsüzlük yerine barış ve istikrardan yana olan tercihini selamlıyoruz\" ifadelerine yer verildi.",
-    "Parti, Kıbrıs'ta kalıcı barış ve istikrarı hedefleyen her türlü adımı destekleyeceğini duyurdu. Bu bağlamda, \"bağımsız, federal, birleşik ve askerden arındırılmış bir Kıbrıs\" hedefine olan bağlılıklarını bir kez daha yinelediler. DEM Parti'nin bu tutumu, adada iki devletli çözümü savunan Türkiye hükümetinin resmi politikasıyla taban tabana zıt bir noktada yer alıyor.",
-    "DEM Parti, Türkiye'de sol siyasetin önemli bir gücü olarak faaliyet gösteriyor. HDP'nin siyasi mirasçısı olan parti, Ekim 2023'te bugünkü ismini aldı. 2023 seçimlerinde yüzde 8,82 oy oranıyla 61 milletvekili çıkaran parti, Türkiye Büyük Millet Meclisi'nde üçüncü büyük grup konumunda bulunuyor.",
-    "Partinin temel siyasi gündemini Kürt meselesinin barışçıl çözümü, Türkiye'nin demokratikleşmesi, insan hakları, azınlık hakları, cinsiyet eşitliği ve yerel yönetimlerin güçlendirilmesi oluşturuyor. Kıbrıs konusundaki açıklamada özellikle tüm adanın askerden arındırılmasına yapılan vurgu, siyasi açıdan dikkat çekici bir unsur olarak öne çıkıyor."
-   ],
-   "n": [
-    "DEM Parti'nin Kıbrıs meselesindeki federal çözüm vurgusu, Türkiye'nin resmi iki devletli çözüm politikasıyla ayrışan bir duruşu temsil ediyor.",
-    "Kuzey Kıbrıs'taki seçim sonuçlarının Türkiye'deki siyasi çevreler tarafından nasıl yorumlandığına dair bir perspektif sunuyor.",
-    "Kıbrıs'ın bütünüyle askerden arındırılması çağrısı, adadaki çözüm tartışmalarına farklı bir boyut kazandırıyor."
-   ],
-   "t": "2026-12-09T12:28:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572692/filokudiko_komma_dem.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1q6h9j"
    ]
   }
  ]
