@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-10T03:42:47.513Z",
+ "guncel": "2026-12-10T03:50:43.090Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1u55e4h",
+   "kat": "Güney",
+   "b": "10 Aralık Perşembe günü nöbetçi eczaneler listesi",
+   "s": "Güney Kıbrıs genelinde 10 Aralık 2026 Perşembe günü hizmet verecek olan nöbetçi eczanelerin listesi, adres ve iletişim bilgileriyle birlikte yayımlandı.",
+   "p": [
+    "Güney Kıbrıs'ta sağlık hizmetlerine erişimi kolaylaştırmak amacıyla hazırlanan nöbetçi eczane listesi, 10 Aralık 2026 Perşembe günü için güncellendi. Vatandaşların acil ilaç ihtiyaçlarını karşılayabilmeleri adına tüm bölgelerdeki nöbetçi eczaneler belirlendi.",
+    "Lefkoşa, Limasol, Larnaka, Baf ve diğer bölgelerde hizmet verecek olan eczanelerin adres bilgileri ve telefon numaraları, sağlık rehberi kapsamında erişime açıldı. Bu liste, gün boyu ve gece saatlerinde ihtiyaç duyulabilecek ilaçlara ulaşımı sağlamayı hedefliyor.",
+    "Vatandaşlar, kendi bölgelerinde nöbetçi olan eczanelerin konumlarını ve iletişim bilgilerini kontrol ederek sağlık hizmetlerinden faydalanabilirler. Nöbetçi eczaneler, normal çalışma saatleri dışında hizmet vererek kesintisiz sağlık desteği sunmaktadır.",
+    "Sağlık otoriteleri, özellikle acil durumlarda vatandaşların en yakın nöbetçi eczaneye başvurmalarını tavsiye ediyor. 10 Aralık 2026 tarihli nöbetçi eczane listesi, Güney Kıbrıs genelindeki tüm eczanelerin çalışma düzenine göre düzenlenmiştir."
+   ],
+   "n": [
+    "Acil ilaç ihtiyaçlarının mesai saatleri dışında karşılanmasını sağlar.",
+    "Bölgesel bazda nöbetçi eczane bilgilerine hızlı erişim imkanı sunar."
+   ],
+   "t": "2026-12-10T03:50:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmakeia-6.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1u55e4h"
+   ]
+  },
   {
    "id": "gn-bpuugk",
    "kat": "Güney",
@@ -5219,31 +5241,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-qhvv3k"
-   ]
-  },
-  {
-   "id": "gn-d8doy6",
-   "kat": "Güney",
-   "b": "Kuzey Kıbrıs'ta elektrik kesintileri başladı",
-   "s": "Güney Kıbrıs'ta yaşanan teknik sorunların ardından Kuzey Kıbrıs'ta da elektrik arzındaki yetersizlik nedeniyle dönüşümlü kesintilere gidiliyor.",
-   "p": [
-    "Güney Kıbrıs'ta Kıbrıs Elektrik Kurumu (EAC), soğuk hava dalgası sırasında yaşanan teknik problemler nedeniyle elektrik arzını sağlamakta zorluk çekiyor. Bu durumun etkisiyle Kuzey Kıbrıs'ta da elektrik dağıtımında aksamalar yaşanmaya başlandı ve dönüşümlü kesinti uygulamasına geçildi.",
-    "Kuzey Kıbrıs'taki yerel basına yansıyan bilgilere göre, gece saatlerinde hava sıcaklığı bazı bölgelerde sıfırın altına düştü. Sıcaklık değerlerinin bu seviyelerde iki saatten fazla kaldığı belirtildi.",
-    "Elektrik kurumunda örgütlü sendika El-Sen tarafından yapılan açıklamada, mevcut elektrik üretiminin ihtiyacı karşılamakta yetersiz kaldığı vurgulandı. Sendika, kamuoyundan müşteri çağrı merkezini gereksiz yere meşgul etmemelerini istedi.",
-    "Dağıtımı daha düzenli hale getirmek amacıyla elektrik sağlayıcısı, bölgelere göre 90 dakikalık dönüşümlü kesintiler uygulamaya karar verdi. Bu uygulamanın ne kadar süreyle yürürlükte kalacağına dair ise herhangi bir bilgi verilmedi.",
-    "Sendika, çağrı merkezine gelen yoğun aramalar nedeniyle bekleme sürelerinin \"muazzam\" boyutlara ulaştığını ifade etti. Vatandaşlardan, basit bilgi talepleri için hatları meşgul etmemeleri, çağrı merkezini yalnızca ciddi hasar ve acil durum bildirimleri için kullanmaları istendi.",
-    "Güney Kıbrıs'ta ise EAC, halka elektrik tüketimini azaltmaları yönünde çağrıda bulundu. Özellikle öğleden sonra sıcaklıkların düşmesiyle birlikte şebeke üzerindeki yükün artmaması için vatandaşlardan tasarruf etmeleri talep edildi."
-   ],
-   "n": [
-    "Bölgedeki aşırı soğukların enerji altyapısı üzerindeki baskısı artıyor.",
-    "Elektrik arzındaki yetersizlik nedeniyle uygulanan dönüşümlü kesintiler günlük yaşamı doğrudan etkiliyor.",
-    "Acil durum hatlarının verimli kullanımı, arıza müdahalelerinin hızı açısından kritik önem taşıyor."
-   ],
-   "t": "2026-12-09T09:39:31.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/12/electricity-rains.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-d8doy6"
    ]
   }
  ]
