@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kıbrıs TV Kanalları – Canlı Yayın | TVplas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<style>
+:root{--bg:#0d1117;--kart:#161b22;--cizgi:#2a313c;--yazi:#e6edf3;--soluk:#8b949e;--kirmizi:#e5383b;--mavi:#3b82f6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--yazi);font-family:"Inter Tight",system-ui,sans-serif}
+header{padding:28px 20px 10px;max-width:1200px;margin:auto}
+.geri{display:inline-block;color:var(--soluk);text-decoration:none;font-weight:600;font-size:14px;margin-bottom:10px}
+.geri:hover{color:var(--yazi)}
+h1{margin:0;font-size:30px;font-weight:800}
+h1 span{color:var(--kirmizi)}
+header p{color:var(--soluk);margin:6px 0 0;font-size:15px}
+main{max-width:1200px;margin:auto;padding:0 20px 40px}
+h2{font-size:20px;margin:30px 0 12px;padding-left:10px;border-left:4px solid var(--kirmizi)}
+h2.guney{border-color:var(--mavi)}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s,transform .15s}
+.kart:hover{border-color:#4b5563;transform:translateY(-2px)}
+.ust{display:flex;align-items:center;gap:12px}
+.logo{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:16px;color:#fff;flex:none}
+.ad{font-weight:700;font-size:17px;line-height:1.2}
+.tur{color:var(--soluk);font-size:13px}
+.dugmeler{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.dugme{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;padding:9px 10px;border-radius:9px;border:0;cursor:pointer;font-family:inherit}
+.izle{background:var(--kirmizi);color:#fff}
+.site{background:#262d38;color:var(--yazi)}
+.rozet{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:#1f6f43;color:#d6ffe6;margin-left:4px;vertical-align:middle}
+.not{color:var(--soluk);font-size:13px;margin-top:30px;line-height:1.5}
+#oynatici{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:9;padding:16px}
+#oynatici.acik{display:flex}
+#oynatici .kutu{width:min(1000px,100%)}
+#oynatici .baslik{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:700;font-size:18px}
+#oynatici video{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px}
+#kapat{background:#333;color:#fff;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;font-family:inherit}
+</style>
+</head>
+<body>
+<header>
+  <a class="geri" href="tvplas.html">← TVplas Portal</a>
+  <h1>Kıbrıs <span>TV Kanalları</span></h1>
+  <p>Kıbrıs'ta yayın yapan televizyonlar. "Canlı İzle" kanalın kendi canlı yayın sayfasını açar; <span class="rozet">SAYFADA</span> işaretli kanallar bu sayfada oynar.</p>
+</header>
+<main>
+  <h2>Kuzey Kıbrıs (KKTC)</h2>
+  <div class="izgara" id="kuzey"></div>
+  <h2 class="guney">Güney Kıbrıs</h2>
+  <div class="izgara" id="guney"></div>
+  <p class="not">Bazı kanalların web sitesi olmadığı ya da şu an çalışmadığı için onlarda YouTube araması açılır.
+  Güney Kıbrıs kanallarının (RİK vb.) canlı yayını yalnızca kendi sitelerinde, bazen bölge kısıtlamasıyla açılır.</p>
+</main>
+
+<div id="oynatici"><div class="kutu">
+  <div class="baslik"><span id="oAd"></span><button id="kapat">Kapat ✕</button></div>
+  <video id="video" controls playsinline></video>
+</div></div>
+
+<script>
+const yt = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q + " canlı yayın");
+const KUZEY = [
+  {ad:"TVplas", tur:"Mağusa · Müzik & Haber", renk:"#e5383b", canli:"https://tvplas.github.io/haber/tvplas.html", site:"https://tvplas.github.io/haber/tvplas.html"},
+  {ad:"BRT 1", tur:"Devlet kanalı (BRTK)", renk:"#c1121f", canli:"https://www.brtk.net/", site:"https://www.brtk.net/"},
+  {ad:"BRT 2", tur:"Devlet kanalı (BRTK)", renk:"#c1121f", canli:"https://www.brtk.net/", site:"https://www.brtk.net/"},
+  {ad:"BRT Spor", tur:"Devlet kanalı (BRTK)", renk:"#c1121f", canli:"https://www.brtk.net/", site:"https://www.brtk.net/"},
+  {ad:"Kıbrıs TV", tur:"Özel kanal", renk:"#0077b6", hls:"https://play.kibristv.com/stream/hls/stream.m3u8", site:"https://www.kibristv.com/"},
+  {ad:"Kıbrıs Genç TV", tur:"Özel kanal", renk:"#f77f00", canli:"https://www.kibrisgenctv.com/canli-yayin", site:"https://www.kibrisgenctv.com/"},
+  {ad:"Kanal T", tur:"Özel kanal", renk:"#6a4c93", canli:"https://www.kanalt.com.tr/", site:"https://www.kanalt.com.tr/"},
+  {ad:"Ada TV", tur:"Özel kanal", renk:"#2a9d8f", canli:"https://www.adatv.tv/", site:"https://www.adatv.tv/"},
+  {ad:"Kanal Sim", tur:"Özel kanal", renk:"#d62828", canli:"https://www.kanalsim.com/", site:"https://www.kanalsim.com/"},
+  {ad:"Diyalog TV", tur:"Özel kanal", renk:"#264653", canli:"https://www.diyaloggazetesi.com/", site:"https://www.diyaloggazetesi.com/"},
+  {ad:"TV 2020", tur:"Özel kanal", renk:"#8d99ae", canli:yt("TV 2020 Kıbrıs")},
+  {ad:"YDÜ TV", tur:"Yakın Doğu Üniversitesi", renk:"#003049", canli:yt("YDÜ TV")},
+  {ad:"GAÜ TV", tur:"Girne Amerikan Üniversitesi", renk:"#7b2cbf", canli:yt("GAÜ TV Girne")},
+  {ad:"LAÜ TV", tur:"Lefke Avrupa Üniversitesi", renk:"#588157", canli:yt("LAÜ TV Lefke")},
+  {ad:"Sokak TV", tur:"Özel kanal", renk:"#bc6c25", canli:yt("Sokak TV Kıbrıs")},
+];
+const GUNEY = [
+  {ad:"RİK 1", tur:"Devlet kanalı (CyBC)", renk:"#1d4ed8", canli:"https://tv.rik.cy/live-tv/rik-1/", site:"https://www.rik.cy/"},
+  {ad:"RİK 2", tur:"Devlet kanalı (CyBC)", renk:"#1d4ed8", canli:"https://tv.rik.cy/live-tv/rik-2/", site:"https://www.rik.cy/"},
+  {ad:"RİK HD", tur:"Devlet kanalı (CyBC)", renk:"#1d4ed8", canli:"https://tv.rik.cy/live-tv/rik-hd/", site:"https://www.rik.cy/"},
+  {ad:"RİK Sat", tur:"Devlet kanalı (CyBC)", renk:"#1d4ed8", canli:"https://tv.rik.cy/live-tv/rik-sat/", site:"https://www.rik.cy/"},
+  {ad:"Alpha Kıbrıs", tur:"Özel kanal", renk:"#0f4c81", canli:"https://www.alphacyprus.com.cy/live", site:"https://www.alphacyprus.com.cy/"},
+  {ad:"Omega", tur:"Özel kanal", renk:"#9d0208", canli:"https://www.omegatv.com.cy/", site:"https://www.omegatv.com.cy/"},
+  {ad:"Sigma", tur:"Özel kanal", renk:"#e85d04", canli:"https://www.sigmalive.com/", site:"https://www.sigmalive.com/"},
+  {ad:"ANT1 Kıbrıs", tur:"Özel kanal", renk:"#023e8a", canli:"https://www.ant1.com.cy/", site:"https://www.ant1.com.cy/"},
+  {ad:"Plus TV", tur:"Özel kanal", renk:"#3a86ff", canli:yt("Plus TV Cyprus")},
+  {ad:"Capital", tur:"Özel kanal · Limasol", renk:"#495057", canli:yt("Capital TV Cyprus")},
+  {ad:"New Extra", tur:"Özel kanal · Limasol", renk:"#6d597a", canli:yt("Extra TV Cyprus")},
+  {ad:"Smile TV", tur:"Özel kanal · Limasol", renk:"#ffb703", canli:yt("Smile TV Cyprus")},
+  {ad:"Vergina", tur:"Özel kanal · Lefkoşa", renk:"#355070", canli:yt("Vergina TV Cyprus")},
+];
+const kisalt = a => a.replace(/[^A-Za-zÇĞİÖŞÜçğıöşü0-9 ]/g,"").split(" ").map(s=>s[0]).join("").slice(0,3).toUpperCase();
+function ciz(liste, yer){
+  const el = document.getElementById(yer);
+  for (const k of liste){
+    const d = document.createElement("div"); d.className = "kart";
+    d.innerHTML = `<div class="ust"><div class="logo" style="background:${k.renk}">${kisalt(k.ad)}</div>
+      <div><div class="ad">${k.ad}${k.hls ? '<span class="rozet">SAYFADA</span>' : ""}</div><div class="tur">${k.tur}</div></div></div>
+      <div class="dugmeler"></div>`;
+    const dg = d.querySelector(".dugmeler");
+    if (k.hls){
+      const b = document.createElement("button"); b.className = "dugme izle"; b.textContent = "▶ Canlı İzle";
+      b.onclick = () => oynat(k); dg.append(b);
+    } else {
+      const a = document.createElement("a"); a.className = "dugme izle"; a.target = "_blank"; a.rel = "noopener";
+      a.href = k.canli; a.textContent = k.site ? "▶ Canlı İzle" : "▶ YouTube'da Ara"; dg.append(a);
+    }
+    if (k.site && k.site !== k.canli){
+      const s = document.createElement("a"); s.className = "dugme site"; s.target = "_blank"; s.rel = "noopener";
+      s.href = k.site; s.textContent = "Web Sitesi"; dg.append(s);
+    }
+    el.append(d);
+  }
+}
+ciz(KUZEY, "kuzey"); ciz(GUNEY, "guney");
+
+let hls;
+const video = document.getElementById("video"), kutu = document.getElementById("oynatici");
+function oynat(k){
+  document.getElementById("oAd").textContent = k.ad + " – Canlı";
+  kutu.classList.add("acik");
+  if (video.canPlayType("application/vnd.apple.mpegurl")) video.src = k.hls;
+  else if (window.Hls && Hls.isSupported()){ hls = new Hls(); hls.loadSource(k.hls); hls.attachMedia(video); }
+  video.play().catch(()=>{});
+}
+function kapat(){ kutu.classList.remove("acik"); video.pause(); if (hls){ hls.destroy(); hls = null; } video.removeAttribute("src"); video.load(); }
+document.getElementById("kapat").onclick = kapat;
+kutu.onclick = e => { if (e.target === kutu) kapat(); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") kapat(); });
+</script>
+</body>
+</html>
