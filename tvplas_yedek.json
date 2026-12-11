@@ -1,7 +1,58 @@
 {
- "guncel": "2026-12-11T03:20:16.938Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-11T03:40:57.250Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1cehpic",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Şap Hastalığı Sonrası Hayvancılığın Yeniden Yapılandırılması İçin Adımlar Atılıyor",
+   "s": "Rum Tarım Bakanlığı, şap hastalığı krizinin ardından hayvancılık sektörünü yeniden yapılandırmak amacıyla toplam 10 milyon avroluk üç farklı planı hayata geçiriyor.",
+   "p": [
+    "Rum Tarım Bakanlığı, şap hastalığının neden olduğu ağır etkilerin ardından hayvancılık sektörünü yeniden yapılandırmak için toplam 10 milyon avro değerinde üç ayrı planı yürürlüğe koyuyor. Bu girişimlerle sektörün yeniden ayağa kaldırılması ve ekonomik kayıpların telafi edilmesi hedefleniyor.",
+    "Belirlenen bütçenin 6 milyon avroluk kısmı, yüksek genetik değere sahip hayvanların temin edilerek hayvan varlığının yeniden oluşturulması için ayrıldı. Geriye kalan 4 milyon avro ise hayvancılıkla uğraşanların gönüllü olarak sektörden ayrılması veya işletmelerini başka yerlere taşıması için kullanılacak.",
+    "Öte yandan, \"Mala Çalışması\" olarak adlandırılan rapor, mevcut hükümet planlarının ötesinde daha kapsamlı bir müdahale talep ediyor. Söz konusu çalışma, sektörün iyileştirilmesi için acilen 30 milyon avroluk ek bir kaynağa ihtiyaç duyulduğunu vurguluyor.",
+    "\"Mala Çalışması\" kapsamında talep edilen bu ek kaynağın, özellikle besi birimlerinin kurulması, işletmelerin taşınması ve sektörden çıkış süreçleri için kullanılması öngörülüyor. Bu süreçte biyogüvenliğin artırılması ve verimliliğin yükseltilmesi temel öncelikler arasında yer alıyor.",
+    "Şap hastalığı krizinin hem hayvancılık sektörüne hem de genel ekonomiye vurduğu ağır darbenin ardından, planlamalar artık teoriden pratiğe dökülmeye başlandı. \"Mala Çalışması\"nın temel hükümlerinin kademeli olarak uygulanmasıyla sektörde yeni bir dönem başlatılması amaçlanıyor.",
+    "Güney Kıbrıs hayvancılığının esaslı bir şekilde yeniden yapılandırılmasını hedefleyen bu ilk müdahaleler, sektörün modernizasyonu için kritik bir adım olarak görülüyor. Bu adımlarla birlikte sürdürülebilirliğin sağlanması ve yerli üretimin güçlendirilmesi hedefleniyor."
+   ],
+   "n": [
+    "Şap hastalığı nedeniyle büyük kayıplar yaşayan hayvancılık sektörünün yeniden yapılandırılması amaçlanıyor.",
+    "Yüksek genetik değerli hayvanlarla üretim kapasitesinin artırılması ve biyogüvenlik standartlarının yükseltilmesi hedefleniyor.",
+    "Sektörden gönüllü çıkışlar ve işletme taşımalarıyla modern bir hayvancılık altyapısı oluşturulması planlanıyor."
+   ],
+   "t": "2026-12-11T03:34:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573267/prliverstock_16.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1cehpic"
+   ]
+  },
+  {
+   "id": "gn-6rpt7w",
+   "kat": "Güney",
+   "b": "Eurogroup'tan Mali Disiplin Çağrısı: Yeni Esneklik Taleplerine Fren",
+   "s": "Eurogroup liderleri, artan borçlar ve maliyetler karşısında mali disipline, kurallara uyuma ve hızlı karar alma sürecine vurgu yaptı. Toplantıda ayrıca dijital euro ve Ukrayna'nın finansmanı gibi kritik konular ele alındı.",
+   "p": [
+    "Eurogroup Başkanı Kiryakos Pierrakakis, Ekonomi Komiseri Valdis Dombrovskis ve Avrupa İstikrar Mekanizması (EİM) Genel Müdürü Pierre Gramegna, 2026 yılının son Eurogroup toplantısının ardından ortak açıklamalarda bulundu. Brüksel'de gerçekleştirilen Perşembe günkü bu oturum, Pierrakakis'in başkanlığındaki ilk yıllık döngünün tamamlanmasını sağladı.",
+    "Toplantıda, nakit paranın rolünü koruyan dijital euroya ilişkin varılan siyasi anlaşma memnuniyetle karşılandı. Pierrakakis bu adımı Avrupa'nın ekonomik güvenliği için stratejik bir yatırım olarak tanımlarken, Dombrovskis ise tek para birimi ve ekonomik egemenlik için bir dönüm noktası olduğunu, vatandaşlara daha fazla ödeme seçeneği sunarak ödeme sistemlerini daha dayanıklı hale getirdiğini belirtti. Öte yandan Pierre Gramegna, Bloomberg'e verdiği demeçte kendisini \"çok iyi formda\" hissettiğini ve mümkün olması halinde EİM liderliğinde ikinci bir dönem için \"oldukça kararlı\" olduğunu ifade etti ancak önceliğinin görev süresi sonuna kadar sorumluluklarını eksiksiz yerine getirmek olduğunu ekledi.",
+    "Avrupa ve dünya için oldukça zorlu bir yıl geçirdiklerini belirten Pierrakakis; Orta Doğu'daki savaş, enerji krizi, gümrük vergileri ve küresel ticaret aksaklıklarına dikkat çekti. Avrupa Birliği'nin 2026 yılına beklentileri aşan büyüme ve hedeflenen enflasyonla iyimser girdiğini ancak İran ile yaşanan çatışmanın tabloyu değiştirdiğini hatırlattı. Pozitif büyüme, tarihsel olarak düşük işsizlik ve finansal istikrarın korunduğunu, ancak enflasyonun bu kez ekonomik değil jeopolitik faktörlerle yeniden yükseldiğini belirtti. IMF ile yapılan görüşmelere dayandırılan verilere göre, Orta Doğu'daki savaşın Avrupa'ya bu yıl büyüme oranında yarım puanlık bir kayıp yaşattığı kaydedildi.",
+    "Üye ülkelerin 2027 yılı bütçe planlarının incelendiği toplantıda, mali kurallara uyum, net harcamalardaki artış sınırlarının korunması, yüksek açıkların ve borçların azaltılması konusundaki kararlılık teyit edildi. Pierrakakis, önümüzdeki yıllarda kalıcı olarak artan savunma harcamalarının finansmanının, yükselen borçlanma maliyetlerinin karşılanmasının ve aynı zamanda rekabetçilik için çok daha fazla yatırım yapılmasının gerekeceğini vurguladı.",
+    "Mali disiplinin gerekliliğini anlatan Pierrakakis, \"Mali kurallara uymamalı ve ihtiyatlı olmamalıyız sadece Avrupa Komisyonu'nu veya açıkça söylemek gerekirse Brüksel'i memnun etmek için. Bunu yapmalıyız çünkü bu, bugün ülkelerimizin ve yarın çocuklarımızın seçeneklerini genişlettiğimiz mekanizmadır\" dedi. Ayrıca, bugün ertelenen her zor kararın yarın daha maliyetli bir karara dönüşeceğini ekledi.",
+    "Ekonomi Komiseri Dombrovskis, 2027 yılında Euro bölgesi mali tutumunun hafif kısıtlayıcı hale geleceğini ve bunun enflasyon risklerini sınırlamak için uygun olduğunu belirtti. Toplam açıkların ve borçların arttığına dikkat çeken Dombrovskis, \"ucuz borçlanma döneminin sona erdiğini\" ve ihtiyatlı bir yol izlemenin zorunlu olduğunu ifade etti. Kurallara uymama riski taşıyan üye ülkelere gerekli önlemleri almaları çağrısında bulunan Komiser, bahar ayında yeni bir uyum değerlendirmesi sunacaklarını ve gerektiğinde daha fazla adım atacaklarını açıkladı.",
+    "EİM Genel Müdürü Gramegna, özellikle yüksek borçlu ülkeler için mali disiplin çağrısını desteklediklerini ve EİM araştırmasına göre yatırımcıların yaklaşık %70'inin gelecekteki şokların Euro bölgesi ülkelerini farklı etkileyeceğini öngördüğünü belirtti. Bazı ülkelerin yüksek enerji fiyatları nedeniyle talep ettiği ek mali esnekliklere değinen Dombrovskis, savunma ve enerji direnci için zaten esneklik sağlandığını hatırlattı. Yüksek borçlu ülkelerin mali yörüngelerini bir hedef değil, üst sınır olarak görmeleri gerektiğini vurgulayan Dombrovskis, Enerji Konseyi'nde Komisyon'u Enerji Komiseri Dan Jørgensen'in temsil ettiğini ve kurum içinde koordinasyon olduğunu belirtti."
+   ],
+   "n": [
+    "Avrupa Birliği'nin 2027 yılı mali stratejisinin ve borçlanma politikalarının belirlenmesi.",
+    "Dijital euroya geçiş sürecinde nakit paranın korunması ve ekonomik egemenlik hedefleri.",
+    "Jeopolitik krizlerin (İran ve Orta Doğu) Avrupa ekonomisi üzerindeki somut etkilerinin ortaya konması."
+   ],
+   "t": "2026-12-11T03:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573529/eurogroup_101226_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-6rpt7w"
+   ]
+  },
   {
    "id": "gn-1i9x8tb",
    "kat": "Güney",
@@ -5392,57 +5443,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1o51s94"
-   ]
-  },
-  {
-   "id": "gh-3o978m",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de Tapu İşlemlerinde Dijital Dönem: TAKBİS Geçişinde Aksaklıklar Yaşandı",
-   "s": "Tapu ve Kadastro Bilgi Sistemi'ne (TAKBİS) geçiş sürecinde yaşanan teknik sorunlar ve kayıt eksiklikleri tapu dairelerinde yoğunluğa neden oldu. İçişleri Bakanı Dursun Oğuz, sistemin oturmasıyla sorunların aşılacağını belirtti.",
-   "p": [
-    "Tapu ve Kadastro Bilgi Sistemi (TAKBİS) ile tapu işlemlerinde dijitalleşme dönemi başladı. İçişleri Bakanı Dursun Oğuz, geçiş sürecinde karşılaşılan aksaklıkların uygulamanın başlangıç aşamasının bir parçası olduğunu ifade etti. Oğuz, teknik ekiplerin olası sorunlara anında müdahale etmek ve mevcut problemleri gidermek için sahada çalışmalarını sürdürdüğünü belirtti.",
-    "Bakan Oğuz, işlem yapabilmek için KKTC vatandaşlarının, yabancı uyrukluların ve tüm tüzel kişilerin Web Tapu sistemine bir defaya mahsus kayıt yaptırmasının zorunlu olduğunu vurguladı. Öte yandan, Kıbrıs Türk İnşaat Müteahhitleri Birliği (KTİMB) Başkanı Cafer Gürcafer, yeni otomasyon sistemindeki aksaklıklar nedeniyle devir işlemlerinin durma noktasına geldiğini söyledi. Gürcafer, bu durumun devlet için gelir kaybına yol açtığını ve yabancı yatırımcılar karşısında zor durumda kalındığını belirterek sistemin hızla işler hale gelmesini istedi.",
-    "Yaklaşık 20 ay süren çalışmalar sonucunda hazırlanan TAKBİS, geçtiğimiz hafta perşembe günü devreye alındı ancak ilk etapta hizmet veremedi. Teknik ekiplerin seferber olmasıyla sistem pazartesi günü itibarıyla tam anlamıyla uygulamaya konuldu. Tapu dairelerindeki yoğunluğun temel nedenleri arasında teknik aksaklıkların yanı sıra, vatandaşların önceden yapılan uyarılara rağmen Web Tapu kayıtlarını tamamlamadan başvuruda bulunmaları yer aldı.",
-    "Yetkililer, ağustos ve ekim aylarında Başbakan Ünal Üstel ve Türkiye Cumhuriyeti Lefkoşa Büyükelçisi Ali Murat Başçeri'nin katılımıyla bankalar, emlakçılar ve şirketlere yönelik bilgilendirme toplantıları yapıldığını açıkladı. Bu toplantılarda tüm tarafların ve yabancı uyruklu alıcı-satıcıların Web Tapu sistemine kayıt olması gerektiği anlatıldı. Ancak yapılan uyarı ve tavsiyelerin gerektiği ölçüde dikkate alınmadığı ve vatandaşların e-Devlet şifresi alma konusunda yeterli duyarlılığı göstermediği kaydedildi.",
-    "Kasım ayında \"TAKBİS Geliyor\" başlıklı afişlerle hatırlatmalar yapılmasına rağmen, birçok kişinin hazırlık yapmadan sistemin açıldığı gün işlem yapmaya çalıştığı belirtildi. Ayrıca, 5 Ocak tarihine kadar sürecek olan tapu harcı indiriminin yarattığı yoğunluğun, sistem geçiş süreciyle aynı döneme denk gelmesinin yığılmayı artırdığına dikkat çekildi. Bilgi edinmek isteyenler için https://yourkeykktc.tapu.gov.ct.tr/tr adresli bilgilendirme sitesinin oluşturulduğu ifade edildi.",
-    "Türkiye Cumhuriyeti Tapu ve Kadastro Genel Müdürlüğü'nden gelen 16 kişilik uzman ekip, 1 Aralık'tan itibaren her tapu dairesinde ikişer kişi olacak şekilde yerel personelle birlikte görev yapıyor. Teknik ekiplerin 24 saat esasıyla çalıştığı ve yazılımların her gün güncellendiği bildirildi. Sistemin tam kapasiteyle çalışmasıyla birlikte vatandaşların işlemlerini evden başlatabileceği ve sadece imza için randevu saatinde daireye gidebileceği açıklandı.",
-    "Yeni sistemin veri güvenliğini en üst seviyeye çıkardığı ve mali verilerin anlık takibine imkan sağladığı vurgulandı. Tapu ve Kadastro Dairesi Müdürü Firdevs Arıcı ve Bakan Oğuz, aksaklıkların giderilmesi için çalışmaların sürdüğünü belirterek vatandaşları ön kayıt işlemlerini tamamlamaya çağırdı. Dijital sistemde işlem yapabilmek için tüm tarafların Web Tapu sistemine giriş yaparak bir defaya mahsus tanımlanması gerekiyor."
-   ],
-   "n": [
-    "Tapu işlemlerinin dijitalleşmesiyle birlikte işlemlerin evden başlatılması ve randevu sistemiyle hızlandırılması hedefleniyor.",
-    "KKTC vatandaşları ve yabancı yatırımcılar için Web Tapu sistemine kayıt yaptırmak artık zorunlu hale geldi.",
-    "Sistemin tam kapasite çalışmasıyla veri güvenliğinin artırılması ve mali verilerin anlık takibi sağlanacak."
-   ],
-   "t": "2026-12-10T05:30:16.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796860813-4003-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "3o978m"
-   ]
-  },
-  {
-   "id": "gn-1hhk324",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta ekonomi gündemi: CySEC soruşturmaları, yeni atamalar ve dijitalleşme",
-   "s": "Güney Kıbrıs'ta Freedom Holding'e yönelik ABD merkezli soruşturmalar, Ticaret ve Sanayi Odası'ndaki başkanlık değişimi ve denizcilik sektöründeki dijital dönüşüm öne çıkan başlıklar arasında yer alıyor.",
-   "p": [
-    "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), ABD Menkul Kıymetler ve Borsa Komisyonu'nun (SEC) Freedom Holding Corp ve CEO'su Timur Turlov'a karşı açtığı davayla ilgili yakın iş birliği içinde olduğunu doğruladı. CySEC, kendi denetim incelemelerini ve düzenleyici işlemlerini sürdürdüğünü belirterek, Nasdaq'ta işlem gören finansal hizmetler grubuna yönelik süreçlerle ilgili uluslararası denetim mekanizmaları aracılığıyla ABD'li mevkidaşlarıyla iletişim halinde olduğunu açıkladı. Freedom24 markasıyla faaliyet gösteren Freedom Finance Europe Ltd'nin ayrı bir tüzel kişilik olduğu ve ABD'deki davada sanık olarak yer almadığı vurgulandı.",
-    "Lefkoşa'da gerçekleştirilen Ticaret ve Sanayi Odası (KEVE) yıllık genel kurulunda, Mihalis Muşuttas oy birliğiyle başkanlığa seçildi. Stavros Stavrou'dan görevi devralan Muşuttas, aday çıkmaması üzerine yönetim kurulu başkanı olarak ilan edildi. İlk açıklamasında üyelerin güvenine teşekkür eden Muşuttas, görevi kararlılık ve sorumluluk bilinciyle üstlendiğini belirtti. Ayrıca, selefi Stavrou'nun kurumun uluslararası erişimini güçlendirme çabalarına vurgu yaparak kendisine teşekkürlerini sundu.",
-    "İşverenler ve Sanayiciler Federasyonu (OEV) Başkanı Yorgos Pantelidis, KEVE genel kurulunda yaptığı konuşmada yüksek elektrik maliyetleri, iş gücü açığı ve artan istihdam giderleri gibi yapısal sorunlara dikkat çekti. Güney Kıbrıs'ın ekonomik dayanıklılığına rağmen rehavete kapılmaması gerektiğini belirten Pantelidis, jeopolitik istikrarsızlık ve enerji krizinin yarattığı zorlukların altını çizdi. Buna karşın, 2026'nın üçüncü çeyreğinde kaydedilen yüzde 3,1'lik GSYİH büyümesi ve kredi notu artışları olumlu gelişmeler olarak değerlendirildi.",
-    "Denizcilik Müsteşarlığı, bürokrasiyi azaltmak ve rekabet gücünü artırmak amacıyla başlattığı dijital dönüşüm kapsamında 55 binden fazla denizcilik belgesini yeni platform üzerinden yeniledi. Denizcilik Müsteşarı Marina Hacimanolis ve Araştırma, İnovasyon ve Dijital Politika Müsteşarı Nikodemos Damianou, Lefkoşa'daki Theophilos Georgiades amfitiyatrosunda düzenledikleri basın toplantısında, Ağustos 2025'te faaliyete geçen CYSh1P portalının sunduğu hizmetleri tanıttı. Tüm hizmetlerin 2027 yazına kadar çevrim içi hale getirilmesi hedefleniyor.",
-    "Toplumsal Cinsiyet Eşitliği Komiseri Josie Hristodulu, Lefkoşa'da düzenlenen Kadın Liderlik Zirvesi 2026'da yaptığı konuşmada, iş yerinde eşitliğin ancak evde eşitliğin sağlanmasıyla mümkün olabileceğini ifade etti. Kadınların karar alma mekanizmalarındaki eksikliğinin sadece kadınları değil, toplumun genel rekabetçiliğini etkilediğini belirten Hristodulu, kökleşmiş stereotiplerin hala büyük bir engel teşkil ettiğini savundu. Öte yandan, Maliye Bakanlığı, CySEC'in yanıltıcı beyanlarda bulunan veya denetimleri engelleyen kurum ve kişilere ceza kesme yetkisini netleştirmek için 41. maddeyi içeren yasa tasarısını 8 Ocak 2027'ye kadar kamuoyu görüşüne açtı.",
-    "Teknoloji devi Oracle'ın, Avrupa genelindeki yeniden yapılanma planı kapsamında Güney Kıbrıs'taki ofisini kapatmayı değerlendirdiği iddia edildi. 1988'den bu yana adada faaliyet gösteren şirketin, 10 ülkeyi etkileyen süreçle birlikte yerel çalışanları yerine yeniden yerel ortaklarla çalışma modeline dönebileceği belirtiliyor. Avrupa İş Konseyi'nden sızan bilgilere göre, aralarında Bulgaristan, Hırvatistan ve Malta'nın da bulunduğu ülkelerle birlikte Güney Kıbrıs'taki ofisin durumu belirsizliğini korurken, Oracle henüz resmi bir açıklama yapmadı."
-   ],
-   "n": [
-    "Freedom Holding'e yönelik uluslararası soruşturmaların, Güney Kıbrıs'taki finansal piyasaların güvenilirliği üzerinde doğrudan etkisi bulunmaktadır.",
-    "KEVE ve OEV gibi çatı kuruluşların ekonomik reform talepleri, ülkedeki iş dünyasının önceliklerini ve karşılaştığı yapısal engelleri yansıtmaktadır.",
-    "Dijitalleşme ve yasal düzenlemeler, Güney Kıbrıs'ın uluslararası yatırımcılar nezdindeki şeffaflık ve rekabetçilik algısını belirlemektedir."
-   ],
-   "t": "2026-12-10T05:30:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/cyprus-business-now-Limassol-city-cars-vehicles-photo-by-kyriacos-nicolaou-3.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1hhk324"
    ]
   }
  ]
