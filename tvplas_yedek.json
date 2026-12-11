@@ -1,7 +1,99 @@
 {
- "guncel": "2026-12-11T11:43:28.742Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-11T11:59:55.757Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-ev3hsh",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta bankalar ve iş dünyası temsilcileri iş birliğini artırmak için bir araya geldi",
+   "s": "Kıbrıs Ticaret ve Sanayi Odası (KEVE), bankacılık sektörü ile işletmeler arasındaki iletişimi güçlendirmek ve bürokratik engelleri azaltmak amacıyla geniş kapsamlı bir toplantı düzenledi.",
+   "p": [
+    "Kıbrıs Ticaret ve Sanayi Odası (KEVE), iş dünyası temsilcilerini, bankaları ve düzenleyici kurumların yetkililerini Cuma günü düzenlenen bir toplantıda bir araya getirdi. Toplantının temel amacı, bankacılık sektörü ile işletmeler arasındaki iş birliğini geliştirmek, hizmet süreçlerindeki gecikmeleri azaltmak ve bankacılık hizmetlerini şirketlerin ihtiyaçlarına daha duyarlı hale getirmek olarak belirlendi.",
+    "KEVE merkezinde gerçekleştirilen yuvarlak masa toplantısı, Kıbrıs Uyum Derneği (CCA) ve Kıbrıs Bankalar Birliği (ACB) ile iş birliği içerisinde organize edildi. Bu girişim, şirketlerin daha net prosedürler, daha etkili bir iletişim ve bankacılık hizmetlerine daha kolay erişim talepleri doğrultusunda, daha iş dostu bir bankacılık ortamı yaratma çabalarının bir parçası olarak öne çıkıyor.",
+    "Görüşmelerde, işletmeler ile bankalar arasındaki günlük ilişkileri etkileyen pratik zorluklar masaya yatırıldı ve mevcut uygulamaların iyileştirilmesi için fikir alışverişinde bulunuldu. Özellikle bankacılık prosedürlerinde şeffaflık, daha iyi iletişim ve her iki tarafın da karşı karşıya olduğu sorumlulukların daha net anlaşılması konularına özel bir önem verildi.",
+    "KEVE, hedeflerinin bankacılık işlemlerini kolaylaştıracak, gereksiz gecikmeleri ortadan kaldıracak ve şirketlerin üretken faaliyetlerine ve büyümeye odaklanmalarını sağlayacak uygulamalar geliştirmek olduğunu belirtti. Oda, işletmelerin operasyonel ihtiyaçları ile bankaların yasal, denetleyici ve düzenleyici çerçeve kapsamındaki yükümlülükleri arasında bir denge kurulmasının önemini vurguladı.",
+    "Toplantıda, bankalar ve işletmeler arasında karşılıklı anlayışın geliştirilmesi gerektiği, özellikle her iki tarafın yerine getirmesi gereken yükümlülükler konusunda daha fazla netliğe ihtiyaç duyulduğu ifade edildi. Katılımcılar, daha verimli bir iletişimin mevcut bankacılık süreçlerini nasıl daha basit hale getirebileceğini detaylıca inceledi.",
+    "KEVE, ACB ve CCA, iş dünyası ile bankacılık sektörü arasında kalıcı bir iletişim kanalı oluşturmayı hedefliyor. Bu girişim, tek seferlik bir tartışmanın ötesine geçerek, toplantıdan elde edilen sonuçların ve önerilerin, iş operasyonlarını iyileştirmeye yönelik somut teklifler içeren bir mutabakat zaptının temelini oluşturmasını amaçlıyor.",
+    "KEVE, bu önerilerin sağlam bir iş faaliyetini desteklemek ve kolaylaştırmak için kullanılacağını, aynı zamanda yönetişim ve düzenleyici uyum için etkili bir çerçevenin korunacağını belirtti. Bankalar ve işletmeler arasındaki ilişkilerin iyileştirilmesinin, Güney Kıbrıs ekonomisinin rekabetçiliğini, sürdürülebilirliğini ve büyümesini desteklemek için gerekli olduğu vurgulandı."
+   ],
+   "n": [
+    "Bankacılık işlemlerindeki gecikmelerin azaltılması, şirketlerin operasyonel verimliliğini doğrudan artıracaktır.",
+    "Kurumlar arasında kurulacak kalıcı iletişim kanalı, iş dünyasının yaşadığı finansal sorunlara daha hızlı çözüm üretilmesini sağlayacaktır.",
+    "Düzenleyici uyum ile iş dostu uygulamaların dengelenmesi, Güney Kıbrıs genelindeki ekonomik büyüme için kritik bir öneme sahiptir."
+   ],
+   "t": "2026-12-11T11:44:29.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/main.jpeg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-ev3hsh"
+   ]
+  },
+  {
+   "id": "gn-14714aj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta CY-Alert sistemi için test mesajları gönderilecek",
+   "s": "Rum Sivil Savunma Teşkilatı, Lefkoşa'nın Potamya bölgesinde CY-Alert sistemi kapsamında test amaçlı bildirim gönderileceğini duyurdu.",
+   "p": [
+    "Rum Sivil Savunma Teşkilatı, halkı bilgilendirmek amacıyla Ulusal Erken Uyarı Sistemi olan CY-Alert üzerinde düzenli kontroller ve güncellemeler yapıldığını açıkladı. Bu çalışmalar çerçevesinde, sistemin işleyişini test etmek üzere yeni bir uygulama gerçekleştirilecek.",
+    "Yapılan açıklamaya göre, 15 Aralık 2026 Salı günü, saat 12.00 ile 13.00 arasında Lefkoşa kazasına bağlı Potamya bölgesinde test bildirimleri gönderilecek. Bölgedeki vatandaşların mobil cihazlarına ulaşacak olan bu mesajlar, sistemin genel performansını ölçmeyi hedefliyor.",
+    "Yetkililer, söz konusu bildirimlerin tamamen test amaçlı olduğunu ve herhangi bir gerçek tehlikeyi yansıtmadığını vurguladı. Vatandaşların bu mesajlar nedeniyle endişelenmesine gerek olmadığı belirtildi.",
+    "Test süreci kapsamında mesaj alan kişilerin herhangi bir işlem yapmasına veya bir önlem almasına gerek bulunmuyor. Rum Sivil Savunma Teşkilatı, halka gösterdikleri anlayış ve iş birliği için teşekkürlerini iletti."
+   ],
+   "n": [
+    "Bölge sakinlerinin test mesajları karşısında paniğe kapılmaması hedefleniyor.",
+    "Acil durum uyarı sisteminin güncel ve işlevsel tutulması, olası gerçek afetlerde can güvenliği açısından kritik önem taşıyor."
+   ],
+   "t": "2026-12-11T11:43:36.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kinito-cy-alert-2048x1152-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-14714aj"
+   ]
+  },
+  {
+   "id": "gn-1wsr2kc",
+   "kat": "Güney",
+   "b": "Potamya bölgesinde CY-Alert test bildirimleri gönderilecek",
+   "s": "Güney Kıbrıs Sivil Savunma Teşkilatı, Lefkoşa'nın Potamya bölgesinde Ulusal Erken Uyarı Sistemi CY-Alert için test çalışmaları gerçekleştirecek.",
+   "p": [
+    "Güney Kıbrıs Sivil Savunma Teşkilatı, Ulusal Erken Uyarı Sistemi olan CY-Alert üzerinde yeni test çalışmaları yapacağını duyurdu. Söz konusu testler, 15 Aralık 2026 Salı günü Lefkoşa kazasına bağlı Potamya bölgesinde gerçekleştirilecek.",
+    "Sivil Savunma Teşkilatı tarafından yapılan açıklamaya göre, sistemin sürekli kontrolü ve güncellenmesi kapsamında yürütülen bu çalışma, öğle saatlerinde yapılacak. Test bildirimleri, 15 Aralık 2026 Salı günü saat 12.00 ile 13.00 arasında gönderilecek.",
+    "Yetkililer, gönderilecek olan bildirimlerin tamamen test amaçlı olduğunu vurguladı. Bu nedenle bölge sakinlerinin herhangi bir endişe yaşamasına gerek olmadığı belirtildi.",
+    "Sivil Savunma Teşkilatı, bildirimleri alacak olan vatandaşların herhangi bir işlem yapmasına gerek olmadığını özellikle ifade etti. Kurum, halkın gösterdiği anlayış ve iş birliği için teşekkürlerini iletti."
+   ],
+   "n": [
+    "Bölge sakinlerinin test bildirimleri karşısında paniğe kapılmaması hedeflenmektedir.",
+    "Acil durum sistemlerinin güncelliğinin korunması, olası gerçek afetlerde halkın doğru bilgilendirilmesi açısından kritik öneme sahiptir."
+   ],
+   "t": "2026-12-11T11:43:10.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/06/cy-alert-push-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1wsr2kc"
+   ]
+  },
+  {
+   "id": "gn-y9dhnn",
+   "kat": "Güney",
+   "b": "SÖYEP'ten astsubaylığa geçenler için tören düzenlendi",
+   "s": "Sözleşmeli Erbaş ve Erlerin Sözleşmeli Astsubaylık kurumuna geçişi dolayısıyla yemin töreni gerçekleştirildi. Rum Savunma Bakanı Vasilis Palmas, bu gelişmenin mesleki ilerleme için önemli bir adım olduğunu vurguladı.",
+   "p": [
+    "Sözleşmeli Erbaş ve Erlerin Ulusal Muhafız Ordusu bünyesindeki Sözleşmeli Astsubaylık kurumuna dahil edilmesi, mesleki gelişimleri açısından önemli bir adım oluşturuyor. Bu kapsamda, yeni astsubayların görevlerine başlama ve yemin töreni gerçekleştirildi. Rum Savunma Bakanı Vasilis Palmas da törene katılarak yeni rütbe alan personelin heyecanına ortak oldu.",
+    "Bakan Palmas, yaptığı açıklamada bugünün Ulusal Muhafız Ordusu ve personeli için bir dönüm noktası niteliği taşıdığını belirtti. Söz konusu gelişmenin, Sözleşmeli Erbaş ve Erlerin hizmet içi ilerlemesine yönelik hükümet reformunun hayata geçirilmesinde önemli bir aşamaya işaret ettiğini kaydetti.",
+    "Bu adımın, Güney Kıbrıs'ın savunma kapasitesini ve dayanıklılığını güçlendirmeye yönelik geniş kapsamlı hükümet planlamasının bir parçası olan siyasi bir karar olduğunu ifade etti. Palmas, bu reformun devletin Ulusal Muhafız Ordusu insan kaynaklarına duyduğu saygı ve güveni açıkça ifade ettiğini vurguladı.",
+    "Törenin ardından Rum Savunma Bakanı Vasilis Palmas, yeni Sözleşmeli Astsubayları tebrik ederek mesleki hayatlarının bu yeni döneminde kendilerine her türlü başarıyı diledi."
+   ],
+   "n": [
+    "Sözleşmeli er ve erbaşların astsubay kadrolarına geçiş süreçlerinin resmen başladığını göstermektedir.",
+    "Rum yönetimi savunma politikasında personel reformlarının ve kadro iyileştirmelerinin sürdüğünü ortaya koymaktadır."
+   ],
+   "t": "2026-12-11T11:41:30.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/syop-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-y9dhnn"
+   ]
+  },
   {
    "id": "gn-m8deq0",
    "kat": "Güney",
@@ -5365,107 +5457,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1jqwd56"
-   ]
-  },
-  {
-   "id": "gn-4n6cgq",
-   "kat": "Güney",
-   "b": "AB Bütçe Zirvesi İspanya'daki Siyasi Gelişmeler Nedeniyle Ertelendi",
-   "s": "Avrupa Birliği'nin 2028-2034 yılları arasındaki uzun vadeli bütçesini belirleyecek olan Avrupa Konseyi zirvesi, İspanya'daki seçimler sonrası yaşanan belirsizlik nedeniyle Ocak ayına ertelendi.",
-   "p": [
-    "Gelecek hafta yapılması planlanan Avrupa Konseyi zirvesi, Perşembe günü ertelendi. Görev süresi dolan İspanya Başbakanı Pedro Sanchez, geçtiğimiz ay yapılan erken genel seçimleri kaybetmesinin ardından, Avrupa Birliği'nin bir sonraki uzun vadeli bütçesi üzerinde müzakere etme \"yetersizliği\" hakkında Avrupa Konseyi Başkanı Antonio Costa'yı bilgilendirdi.",
-    "Avrupa liderlerinin, Birliğin 2028 ve 2034 yılları arasındaki bütçesini kapsayan çok yıllı mali çerçeve üzerine görüşmek üzere önümüzdeki Perşembe ve Cuma günleri Brüksel'de en az iki gün boyunca bir araya gelmesi bekleniyordu. Avrupa Konseyi sözcüsü, söz konusu toplantının artık 2027 yılının Ocak ayının ikinci yarısında gerçekleştirileceğini açıkladı.",
-    "Sözcü, Costa'nın Sanchez'in yerine geçecek olan Alberto Nunez Feijoo ile görüştüğünü ve ardından \"nihai bir anlaşmaya varmak amacıyla çok yıllı mali çerçeve kararını ... 2027 yılının Ocak ayının ikinci yarısındaki yeni bir toplantıya erteleme\" kararı aldığını belirtti. Bu gelişmeyle birlikte, Costa'nın \"müzakere kutusu\" olarak bilinen yeni bir bütçe teklifini sunma planı da ertelenmiş oldu.",
-    "Rum Dışişleri Bakanı Constantinos Kombos, İspanya'nın talebinin \"anayasal nedenlerle\" yapıldığını ve Costa'nın toplantıyı erteleme kararını \"üye devletlerle koordinasyon içinde\" aldığını ifade etti. Kombos ayrıca, AB'nin 27 üye devletinin liderlerinin Çarşamba günü \"diğer konuları\" görüşmek üzere toplanacağını ve bu günün ağırlıklı olarak AB ile Hindistan arasında bir serbest ticaret anlaşmasının imzalanmasıyla geçmesinin beklendiğini ekledi.",
-    "Fransa Cumhurbaşkanı Emmanuel Macron, Nisan ayında yapılacak cumhurbaşkanlığı seçimleri nedeniyle, bu ayın sonundan sonra Fransa adına müzakerelere devam etmenin \"siyasi açıdan çok hassas\" olacağını ve müzakere etmeyi reddedeceğini söylemişti. Anketlerde Macron'un yerine geçme konusunda önde olan aşırı sağcı aday Marine Le Pen ise, \"Amaç bizi ... Avrupa bütçe müzakerelerinde Fransa'nın çıkarlarını savunmaktan caydırmak olurdu. ... Liderlerimiz, gizli siyasi manevralarla Fransız halkının demokratik iradesini ifade etmesini engellemeye çalışmak yerine, ülkeyi yeniden ayağa kaldırmak için çalışmalıdır\" ifadelerini kullandı.",
-    "Rum Yönetimi Başkanı Nikos Hristodulidis daha önce müzakerelerin bu ayı geçmeyeceği konusunda ısrarcı olmuş ve Ekim ayında \"müzakerelerin gelecek yıla sarkması söz konusu değildir\" ve \"bu kabul edilmeyecektir\" şeklinde açıklamalarda bulunmuştu.",
-    "Geçtiğimiz ayki zirve, Avusturya, Belçika, Danimarka, Finlandiya, Almanya, Hollanda ve İsveç'ten oluşan \"tutumlu\" devletlerin liderlerinin, Costa tarafından organize edilen küçük grup toplantılarını boykot etmesiyle gerginlikle sonuçlanmıştı. Bu ülkeler bütçede daha fazla kesinti talep ederken; Yunanistan ve Güney Kıbrıs'ın da dahil olduğu 17 devlet, Avrupa genelindeki bölgesel eşitsizlikleri azaltma çabaları olan \"uyum\" fonlarının korunmasını savunuyor ve bu grup Avrupa Parlamentosu tarafından da destekleniyor. Yunanistan Başbakanı Kyriakos Mitsotakis, birçok AB ülkesindeki siyasi gelişmelerin 2027'nin ilk altı ayı içinde siyasi bir anlaşma sağlanmasını \"pratik olarak imkansız\" hale getireceğini belirtmişti. Yunan hükümetine yakın üst düzey kaynaklar, müzakerelerin Temmuz ayında başlayacak olan Yunanistan'ın AB Konseyi dönemsel başkanlığına sarkması durumunda hazır olacaklarını vurguladı."
-   ],
-   "n": [
-    "AB'nin 2028-2034 yılları arasındaki mali çerçevesinin belirlenmesi süreci gecikiyor.",
-    "Üye ülkeler arasındaki bütçe kesintileri ve bölgesel kalkınma fonları konusundaki derin görüş ayrılıkları devam ediyor.",
-    "Fransa ve İspanya'daki siyasi değişimler, AB'nin mali geleceğini etkileyebilecek yeni dinamikler getiriyor."
-   ],
-   "t": "2026-12-10T13:25:40.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/European-Council-President-Antonio-Costa.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-4n6cgq"
-   ]
-  },
-  {
-   "id": "gn-1dzwo29",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta İngilizce ve Rusça Eğitim Veren 6 Yasa Dışı Okul Tespit Edildi",
-   "s": "Limasol ve Baf bölgelerinde faaliyet gösteren, İngilizce ve Rusça programlar uygulayan altı yasa dışı okul belirlendi. Rum Eğitim Bakanlığı, bu okulların diplomalarının tanınmadığını açıkladı.",
-   "p": [
-    "Rum Eğitim Bakanlığı'ndan elde edilen verilere göre, Limasol ve Baf bölgelerinde yasa dışı olarak faaliyet gösteren altı okul tespit edildi. Bu kurumların küçük ölçekli ilkokullar veya altı yıllık eğitim veren okullar olduğu, eğitim programlarının ise İngilizce veya Rusça olduğu belirlendi. Söz konusu okulların hiçbirinin Yunanca eğitim programı uygulamadığı kaydedildi.",
-    "Tespit edilen altı vaka arasında, başlangıçtan itibaren hiçbir lisans almadan faaliyetlerine başlayan okullar ile halihazırda lisanslı olan ancak gerekli onayı almadan şube açan kurumlar yer alıyor. Rum Eğitim Bakanlığı'nın izlediği prosedürler bu iki durum için farklılık gösteriyor. Lisanssız işletmeler doğrudan polise bildirilirken, izinsiz şube açanlar için uyarı ve bildirim süreçleri işletiliyor ve bu durum ana okulun lisansının iptaline kadar gidebiliyor.",
-    "Mevcut altı yasa dışı okul vakasından üçü için polise suç duyurusunda bulunulduğu bildirildi. Rum Eğitim Bakanı Athina Mihailidou, devlet radyosuna yaptığı açıklamada, son yıllarda özel okullarda sistematik denetimlerin gerçekleştirildiğini ve bakanlığın katı kriterler uyguladığını belirtti. Bakan Mihailidou, tespit edilen vakalarda önce denetim ve tavsiyelerin yapıldığını, uyumsuzluk durumunda ise polise başvurulduğunu ifade etti.",
-    "Rum Eğitim Bakanı Athina Mihailidou ayrıca, şu an inceleme altında olan altı okulun dışında kalan bir okulun faaliyetlerinin tamamen sonlandırıldığını dile getirdi. Bakan, ihbar gelmediği sürece yasa dışı okulları tespit etmenin zorluğunu kabul etti. Mihailidou, bakanlığın birinin bir yer kiralayıp on çocuk toplayarak orayı okul olarak adlandırdığını kendiliğinden bilemeyeceğini vurguladı.",
-    "Rum Eğitim Bakanlığı Ortaöğretim Müdürü Giorgos Kutsidis, Rum Temsilciler Meclisi'ne verdiği bilgilerde, yasa dışı faaliyet gösteren bu okulların verdiği diplomaların bakanlık tarafından tanınmadığını kesin bir dille belirtti. Öte yandan, bu okullarda eğitim gören toplam öğrenci sayısının ise henüz bilinmediği kaydedildi."
-   ],
-   "n": [
-    "Yasa dışı okullardan alınan diplomaların Rum Yönetimi tarafından tanınmaması, öğrencilerin eğitim hayatını riske atıyor.",
-    "Güney Kıbrıs'ta denetim dışı eğitim kurumlarının varlığı ve bu kurumların yabancı diller üzerinden faaliyet göstermesi dikkat çekiyor.",
-    "Rum Eğitim Bakanlığı'nın ihbar olmadan bu tür yapıları tespit etmekte zorlandığını itiraf etmesi, denetim boşluklarını ortaya koyuyor."
-   ],
-   "t": "2026-12-10T13:22:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573208/skholeio_daskalos_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1dzwo29"
-   ]
-  },
-  {
-   "id": "gn-1vycst2",
-   "kat": "Güney",
-   "b": "Rum Temsilciler Meclisi Aile Hukukunu Modernize Eden Dört Yasayı Kabul Etti",
-   "s": "Güney Kıbrıs'ta çocuk koruması, velayet, nafaka ve miras haklarını yeniden düzenleyen dört yeni yasa Rum Temsilciler Meclisi'nde onaylandı.",
-   "p": [
-    "Rum Temsilciler Meclisi, aile hukukunun modernizasyonunu hedefleyen dört farklı yasayı kabul etti. Temel yasa teklifi, 35 kabul ve 9 ret oyuyla onaylanırken; ELAM milletvekilleri ile Doğrudan Demokrasi milletvekilleri Dimitris Suglis ve Dimitris Baros teklife karşı çıktı. Diğer üç yasa oybirliğiyle kabul edilirken, eşlerin mal varlığı ilişkilerine dair yasa bir değişiklikle onaylandı.",
-    "Yeni düzenlemelerle, çocukların soyadı konusunda ebeveynlerin anlaşamaması veya beyanda bulunmaması durumunda, çocuğun her iki ebeveynin soyadını taşıması kararlaştırıldı. Sosyal Refah Hizmetleri'nin velayet davalarındaki rolü artırılarak, mahkemeye rapor sunmak üzere görevli atanması ve Bölge Çok Disiplinli Ekibi'nin toplanması imkanı getirildi. Ayrıca, belirli şartlar altında çocukların ebeveyn onayı olmaksızın psikolojik destek ve danışmanlık alabilmesinin önü açıldı.",
-    "Velayet süreçlerinde, ebeveynin talep etmesi ve mahkeme kararı olması durumunda çocukla kişisel iletişim kurması zorunlu hale getirildi ve denetimli iletişim için ara kararlar çıkarılabilecek. Nafaka ödemelerinde ise ebeveynlerin gerçek gelir ve mal varlıklarını yeminli beyanla açıklama zorunluluğu getirildi. Geç ödemeler için, yazılı olarak mali imkansızlık kanıtlanmadığı sürece mahkeme tarafından yüzde 20 ek ödeme yaptırılması öngörülüyor.",
-    "Kabul edilen diğer yasalarla, tıbbi destekli üreme yoluyla ortaya çıkan miras sorunları, babalık karinesi ve çocukların tanınması konuları yeniden düzenlendi. Eşlerin mal varlığı ilişkilerini düzenleyen yasa ise gelirlerin açıklanması zorunluluğunu güçlendirirken, eski eşe nafaka ödenmesine ilişkin hükümler içeriyor. AKEL tarafından sunulan ve kabul edilen değişikliklerle, velayet kararlarında çocuğun menfaatinin yanı sıra şiddet mağdurunun güvenliği de dikkate alınacak.",
-    "Çocuk Hakları Komiseri, yaş veya olgunluk eksikliği nedeniyle görüşlerini ifade edemeyen çocukları temsil edebilecek. Ebeveyn ve çocuk arasındaki ilişkilerin bozulması iddiaları araştırılırken, şiddet olaylarının uygulanma veya örtbas edilme ihtimali psikologlar ve çok disiplinli ekiplerce değerlendirilecek. Ayrıca, aile içi şiddet mağdurlarının sığınma evlerinde denetimli iletişimin gerçekleştirilmesi yasaklandı.",
-    "Şiddet vakalarıyla ilgili ceza davası açılmışsa, mahkemeler iletişim kararının uygulanmaması durumunda bu koşulları göz önünde bulunduracak ve kararları sadece askıya almakla kalmayıp değiştirebilecek. GREVIO'nun tavsiyeleri doğrultusunda, \"yabancılaştırıcı davranış\" terimi metinden çıkarılarak yerine \"çocuğun bir ebeveynle ilişkisinin bozulması\" ifadesi getirildi. ELAM'ın babanın soyadının öncelikli olması ve reşit sonrası nafaka gibi teklifleri ise reddedildi.",
-    "Hukuk Komitesi Başkanı Foteini Tsiridou, bu modernizasyonun yasaları güncel sosyal koşullara uyarlamak, süreçleri hızlandırmak ve çocuk haklarını korumak adına önemli bir eksiklik olduğunu belirtti. Komitenin 20'den fazla toplantı yaptığını vurgulayan Tsiridou, reformun başarısının uygulamaya ve hizmetlerin yeterliliğine bağlı olduğunu ifade etti. Doğrudan Demokrasi Milletvekili Diana Konstantinidou ise reformun krizdeki aileler için gerekli olduğunu, ebeveyn sorumluluğunun şeffaflık ve etkili tahsilat mekanizmalarıyla desteklenmesi gerektiğini söyledi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta aile hukuku, çocuk hakları ve şiddet mağdurlarının güvenliği öncelikli olacak şekilde modernize edildi.",
-    "Nafaka ödemelerinde şeffaflık artırılarak, ödemelerin gecikmesi durumunda yüzde 20 ek ödeme gibi ağır yaptırımlar getirildi.",
-    "Tıbbi destekli üreme yöntemleri sonrası ortaya çıkan miras ve soyadı gibi hukuki boşluklar giderildi."
-   ],
-   "t": "2026-12-10T13:20:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573204/epidomata_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1vycst2"
-   ]
-  },
-  {
-   "id": "gn-1lrw1pu",
-   "kat": "Güney",
-   "b": "Limasol'da yangından zarar gören köylere itfaiye araçları teslim edildi",
-   "s": "2025 yılındaki yangınlardan etkilenen Limasol'daki köylere, hükümetin destek önlemleri kapsamında 785 bin euro değerinde itfaiye araçları dağıtıldı.",
-   "p": [
-    "Güney Kıbrıs'ta 2025 yazında yaşanan orman yangınlarından etkilenen 17 köye, ek hükümet destek önlemleri çerçevesinde toplam 785 bin euro değerinde itfaiye araçları Perşembe günü teslim edildi. Pahna'da düzenlenen törende konuşan Rum İçişleri Bakanı Konstantinos İoannou, bu adımı hükümetin yangından zarar gören toplulukları destekleme ve güvenliklerini artırma taahhüdünün \"pratik bir göstergesi\" olarak nitelendirdi.",
-    "Söz konusu araçlar bir pompa ve otonom yangın söndürme sistemiyle donatılmış olup, Limasol bölge yönetimi (EOA) tarafından açılan açık ihale yoluyla temin edildi. İoannou, hükümetin topluluklara yönelik desteğinin yeniden inşa çalışmalarının ötesine geçtiğini belirterek, geleceğe yönelik önleme çalışmalarının ve operasyonel hazırlığın güçlendirilmesinin önemini vurguladı.",
-    "Yangından korunma önlemlerine değinen İoannou, köy konseylerinin itfaiye aracı satın alması için devlet sübvansiyon oranının yüzde 50'den yüzde 80'e çıkarıldığını ve bundan toplam 66 topluluğun yararlandığını kaydetti. Bunların 45'inde ise geri kalan yüzde 20'lik kısım özel girişimler aracılığıyla karşılandı.",
-    "İoannou, temizlik çalışmaları, yangın söndürme araçları için sübvansiyonlar ve kırsal kesimde stratejik 12 noktaya iş makineleri ile tankerlerin yerleştirilmesi dahil olmak üzere daha fazla önlem için 4,16 milyon euro tutarında bir meblağın onaylandığını bildirdi. Ardından sivil savunma tarafından yürütülen tahliye planlarının güncellenmesine, tatbikat düzenleme çabalarına ve köy liderleriyle iletişim kanallarının yükseltilmesine değindi.",
-    "İoannou ayrıca CY-alert erken uyarı sisteminin, halkın zamanında bilgilendirilmesi ve korunması için önemli bir araç olduğundan söz etti. \"Hiçbir önlem, böylesine yıkıcı bir deneyimin sonuçlarını tamamen ortadan kaldıramaz. Maddi hasarın arkasında günlük hayatlarına dönmeye çalışan insanlar, aileler ve topluluklar var (...) dağlık Limasol toplulukları ve sakinleri için devletin desteği sürekli ve pratiktir\" dedi.",
-    "Konuşmasını tamamlarken İoannou, iklim krizi karşısında toplulukların hazırlığını, güvenliğini ve direncini artırma konusunda hükümetin kararlılığını vurguladı. Limasol'un dağlık bölgelerindeki orman yangınları 2025 yılının Temmuz ayı sonlarında adayı vurmuş, birçok sakin evlerini alevlerin önüne bırakmak zorunda kalmış ve iki kişi hayatını kaybetmişti.",
-    "Yangınların tahmini maliyetinin 60 milyon euro seviyesinde olduğu belirtildi."
-   ],
-   "n": [
-    "Limasol'da yangından zarar gören bölgelerin güvenlik ve operasyonel hazırlığı artırılıyor.",
-    "Devlet desteğiyle köylere kazandırılan donanımlı araçlar ve erken uyarı sistemleri gelecekteki risklere karşı koruma sağlıyor."
-   ],
-   "t": "2026-12-10T13:11:17.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/fire-engiens.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1lrw1pu"
    ]
   }
  ]
