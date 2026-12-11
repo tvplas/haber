@@ -1,7 +1,82 @@
 {
- "guncel": "2026-12-11T10:36:54.921Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-11T11:11:52.479Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1o7gbuy",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Devlet Memuru Sayısı 55 Bin 909'a Yükseldi",
+   "s": "Güney Kıbrıs'ta Kasım 2026 itibarıyla devlet memuru sayısı yüzde 1 artış göstererek 55 bin 909 kişiye ulaştı. Eğitim ve güvenlik birimlerinde artış yaşanırken, kamu hizmetlerinde azalma kaydedildi.",
+   "p": [
+    "İstatistik Servisi tarafından Cuma günü açıklanan verilere göre, Güney Kıbrıs'taki devlet memuru sayısı Kasım 2026'da 55 bin 909 kişiye çıktı. Bu rakam, 2025 yılının aynı ayında 55 bin 367 kişi olarak kaydedilmişti.",
+    "Toplamda 542 kişilik bir artış meydana geldi. Bu yükselişin temel nedeni Eğitim Servisi ve Güvenlik Güçleri'ndeki istihdam artışıyken, Kamu Hizmeti biriminde personel sayısında düşüş yaşandı.",
+    "Eğitim Servisi'ndeki çalışan sayısı yüzde 2,3 oranında, yani 418 kişi artarak 18 bin 923'e yükseldi. Güvenlik Güçleri'nde ise personel sayısı yüzde 2,5'lik bir artışla 338 kişi eklenerek 14 bin 72'ye ulaştı.",
+    "Buna karşılık Kamu Hizmeti'ndeki memur sayısı yıllık bazda yüzde 0,9 oranında, yani 214 kişi azalarak 22 bin 914'e geriledi. Personel kategorileri incelendiğinde, en belirgin artış 34 bin 3'e ulaşan kalıcı devlet memurlarında görüldü.",
+    "Kalıcı memur sayısı, Kasım 2025'e kıyasla yüzde 3,2 oranında, yani 1 bin 66 kişi arttı. Diğer personel kategorilerinde ise genel bir azalma trendi gözlemlendi.",
+    "Eğitim Servisi'nde kalıcı çalışanlar yüzde 8,4 artışla 13 bin 515 kişiye çıkarken, belirsiz süreli sözleşmeliler yüzde 18,2 azalarak 973'e, belirli süreli sözleşmeliler ise yüzde 8,9 azalarak 4 bin 283'e düştü.",
+    "Güvenlik Güçleri'nde kalıcı memur sayısı 8 bin 564 ile neredeyse aynı kalırken, belirsiz süreli çalışanlar yüzde 2,1 azalarak 4 bin 250 kişiye indi. Ocak-Kasım 2026 döneminde ortalama memur sayısı yüzde 0,5 artarken; Eğitim Servisi yüzde 2,2, Güvenlik Güçleri yüzde 0,9 artış, Kamu Hizmeti ise yüzde 1 düşüş kaydetti."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki kamu istihdamının güncel dağılımını ve değişim oranlarını ortaya koyması.",
+    "Eğitim ve güvenlik sektörlerindeki personel artışının kamu politikaları açısından önem taşıması.",
+    "Kalıcı memur sayısındaki belirgin artışın kamu maliyesi üzerindeki etkileri."
+   ],
+   "t": "2026-12-11T10:55:06.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/proslipseis-dimosio.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1o7gbuy"
+   ]
+  },
+  {
+   "id": "gn-faeezn",
+   "kat": "Güney",
+   "b": "Ksilo-fago'da iki oğlunun ölümüne neden olan Bulgar baba suçlu bulundu",
+   "s": "Güney Kıbrıs'ın Ksilo-fago bölgesinde bir araç içerisinde ölü bulunan iki çocuğunun babası, Dekelya'daki İngiliz üsleri mahkemesi tarafından her iki suçlamadan da suçlu bulundu.",
+   "p": [
+    "Güney Kıbrıs'ın Ksilo-fago bölgesinde meydana gelen olayda, iki oğlu bir otomobil içerisinde ölü bulunan Bulgaristan uyruklu baba hakkında yargılama süreci tamamlandı. Dekelya'da bulunan İngiliz üsleri mahkemesinde görülen davada, sanık babaya yöneltilen her iki suçlama da mahkeme tarafından kabul edildi.",
+    "Yargılamanın son aşamasında, savcılık ve savunma makamları cezalandırma kararı verilmeden önce kendi argümanlarını mahkemeye sundular. Yapılan değerlendirmeler sonucunda sanık Yoko Marinov, ceza kanununun 210. maddesi kapsamında iki ayrı suçtan mahkum edildi.",
+    "Yoko Marinov'a yöneltilen ve suçlu bulunduğu bu maddeler, dikkatsiz veya ihmalkar bir eylem sonucunda ölüme sebebiyet verme suçlamalarıyla ilgiliydi. Mahkeme, sunulan tüm delilleri inceleyerek sanığın sorumluluğuna hükmetti.",
+    "Kararını açıklayan hakim, mahkeme salonunda yaptığı konuşmada, “Kanıtları değerlendirme ve hükmüme varma fırsatına sahip oldum. Sanığı her iki suçlamadan da suçlu buluyorum” ifadelerini kullandı.",
+    "Davanın taraflarına hükümle ilgili bildirimler Perşembe günü gerçekleştirildi. Hakimin kararının detaylarını içeren gerekçeli hükmün ise Cuma günü İngiliz Üsleri Bölgesi'nin (SBA) resmi internet sitesinde yayınlanması kararlaştırıldı."
+   ],
+   "n": [
+    "İhmal ve dikkatsizlik sonucu meydana gelen çocuk ölümleriyle ilgili hukuki sürecin sonuçlanması.",
+    "Güney Kıbrıs'taki İngiliz üsleri mahkemesinin yetki alanındaki bir davanın neticelenmesi."
+   ],
+   "t": "2026-12-11T10:29:28.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/Xylofagou-scene-Christos-photo.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-faeezn"
+   ]
+  },
+  {
+   "id": "gn-17lw360",
+   "kat": "Güney",
+   "b": "Rum Yönetimi'nde Firar: Terör Şüphelisi Rasooli'nin Kaçış Planının Detayları Ortaya Çıktı",
+   "s": "Mağusa Polis Müdürlüğü'nden firar eden 25 yaşındaki Ahmad Zafar Rasooli'nin, beraberindeki diğer tutukluyu kandırarak gerçekleştirdiği detaylı kaçış planı ve polise saldırı anları gün yüzüne çıktı.",
+   "p": [
+    "Ahmad Zafar Rasooli, Mağusa Polis Müdürlüğü'ndeki tutukevinden firar ettikten sonra aranmaya devam ediyor. Firar sırasında beraberinde olan ve kısa süre sonra yakalanan 24 yaşındaki tutuklunun ifadelerine göre, Rasooli bu planı aylardır hazırlıyordu. Rasooli, beraberindeki kişiyi Birleşik Krallık'taki ailesine dönmesine yardım edeceğine dair sözler vererek kaçışa ikna etti.",
+    "Kaçış planının detayları, 24 yaşındaki tutuklunun tutukluluk talebi dilekçesinde yer alıyor. Söz konusu kişi, 4 Aralık'ta Aradippou tutukevinden Paralimni'ye nakledildiğinde Rasooli ile tanıştığını belirtti. Rasooli'nin kendisine aylardır kaçış planladığını söylediği ve iki gün önce ise rota olarak \"Ölü Bölge\"yi seçtiklerini, buradan Rum Yönetimi'nin kontrol etmediği bölgelere geçip ardından Britanya'ya gideceklerini açıkladığı ifade edildi.",
+    "Firar olayı 10 Aralık 2026 Perşembe günü saat 21.00 sularında gerçekleşti. Bir polis memuru, daha önce nakledilen bir tutukluya yatak takımı teslim etmek için hücre kapısını açtığında, iki firari ellerinde bir çöp torbasıyla kapıya yaklaştı. Torbayı polisin alıp uzaklaştırmasını isteyerek bir tuzak kuran Rasooli, torbayı teslim ederken memuru iterek dengesini kaybetmesini sağladı.",
+    "Dengesi bozulan polis memuruna karşı saldırısını sürdüren Rasooli, memuru karnından yumruklayarak geri çekilmeye zorladı. Bu karmaşadan yararlanan iki tutuklu, hücreden çıkarak tutukevinin arka güvenlik çıkışından Mağusa Polis Müdürlüğü'nün otoparkına ulaştı. Burada park halindeki bir aracı kullanarak demir çitleri aşan ikili, bölgeden uzaklaştı.",
+    "Kaçış sonrası yaşananlar hakkında bilgi veren 24 yaşındaki tutuklu, yoğun bitki örtüsünün bulunduğu Kappari bölgesine doğru ilerlediklerini anlattı. Yolda kayıp düştükleri sırada, ayağa kalkmaya çalışan tutukluya Rasooli tarafından kaburgasından vurulduğu ve Rasooli'nin onu orada bırakarak tek başına kaçtığı iddia edildi. Görüş alanı kapanan ve yalnız kalan kişi, Mağusa Polis Müdürlüğü'ne geri dönme kararı aldı ve burada polis tarafından yakalandı.",
+    "Mağusa Bölge Mahkemesi'ne çıkarılan 24 yaşındaki şahıs hakkında 8 günlük tutukluluk kararı verildi. Bu kişi hakkında ağır suç işlemek için komplo kurmak, firar etmek, tutuklu bir kişinin kaçmasına yardım etmek, polis memuruna saldırmak ve ortak saldırı düzenlemek suçlarından soruşturma yürütülüyor. Polis ekipleri, Mağusa Polis Müdürlüğü'ndeki kapalı devre kamera kayıtlarını inceleyerek firarilerin izini sürmeye devam ediyor.",
+    "Soruşturma kapsamında Rasooli'nin Rum Yönetimi tarafından kontrol edilmeyen bölgelere geçip geçmediği, Adli Suçlar Komitesi aracılığıyla araştırılıyor. Ayrıca diğer tutukluların veya dışarıdan yardım eden kişilerin olup olmadığı incelenirken, bölgedeki yol kontrol noktalarında denetimler artırıldı. 14 Ağustos 2026'dan beri Göçmenlik Dairesi Başkanı'nın kararıyla tutuklu olan ve sınır dışı edilecek olan Ahmad Zafar Rasooli, terör bağlantıları nedeniyle \"tehlikeli\" olarak tanımlanmıştı."
+   ],
+   "n": [
+    "Terör şüphelisi olarak tanımlanan tehlikeli bir şahsın güvenlik zafiyetiyle firar etmesi.",
+    "Kaçış rotasının Rum Yönetimi'nin kontrol etmediği bölgelere yönelmiş olması.",
+    "Güvenlik güçlerinin tutukevindeki denetim eksikliklerinin ve saldırı detaylarının ortaya çıkması."
+   ],
+   "t": "2026-12-11T10:21:41.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/drapetis-ti-egine-sta-kratitiria.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-17lw360"
+   ]
+  },
   {
    "id": "gn-6pq6rk",
    "kat": "Güney",
@@ -5395,80 +5470,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-stixtb"
-   ]
-  },
-  {
-   "id": "gn-1poe4sn",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta hava durumu değişiyor: Yeni sistem yolda",
-   "s": "Meteoroloji Dairesi Müdürü Filippos Timbios, önümüzdeki günlerde etkili olacak hava olaylarına ilişkin açıklamalarda bulunarak yeni bir sistemin yolda olduğunu duyurdu.",
-   "p": [
-    "Meteoroloji Dairesi Müdürü Filippos Timbios, Alpha Enimerosi programına katılarak önümüzdeki günlerde etkili olacak hava olaylarının seyrine ilişkin değerlendirmelerde bulundu. İnsan vücudunun çevreye göre daha yüksek bir sıcaklığa sahip bir organizma olarak sürekli enerji kaybettiğini belirten Timbios, bu enerjinin ne kadar hızlı kaybolursa vücut ısısının o kadar çabuk düştüğünü ve bu durumun da daha fazla üşüme hissine yol açtığını ifade etti.",
-    "Ad不像yı etkileyen soğuk hava kütlesinin kökenine değinen Timbios, bu kütlenin kıtasal Doğu Avrupa'dan yola çıktığını, Kafkasya'dan geçerek Doğu Akdeniz'e ulaştığını kaydetti. Söz konusu hava kütlesinin, güzergahı boyunca deniz alanlarından geçmediği için nem ile zenginleşmediğini ve bu nedenle özellikle yüksek miktarda yağış getirmediğini belirtti.",
-    "Hava durumunun önümüzdeki dönemdeki gelişimine ilişkin olarak da bilgi veren Timbios, hafta sonuna doğru batı kesimlerden yeni bir hava sisteminin geleceğini duyurdu. Bu yeni sistemin haftanın başlarında görülen sıcaklık düşüşüyle aynı şiddette bir soğuma yaratmasının beklenmediğini ve özellikle yüksek miktarda yağış öngörülmediğini bildirdi.",
-    "Sıcaklıkların mevsim normalleri seviyesinde seyretmesinin beklenen değerler arasında olduğunu aktaran Timbios, sıcaklıkların 17 ile 18 dereceye, yer yer ise 19 dereceye ulaşacağını kaydetti. Bugün önceki gününkine benzer yerel olayların yaşanmasının beklendiğini belirten yetkili, Cuma, Cumartesi ve Pazar günleri için ise yağmur tahmininde bulundu.",
-    "Hava sisteminin etkisinin Pazar günü zirve yapmasının beklediğini açıklayan Timbios, Meteoroloji Dairesi tarafından Pazar ve Pazartesi günleri için hava uyarıları yayımlanmasının ihtimal dahilinde olduğunu vurguladı. Gelecek haftadan itibaren havanın istikrar kazanmasının beklendiğini ifade eden Daire Müdürü, sıcaklıkların 16 ile 18 derece civarında seyredeceğini ve bu dönemin ardından önemli bir yağış ihtimalinin görünmediğini sözlerine ekledi."
-   ],
-   "n": [
-    "Hafta sonu ve yeni haftada etkili olacak yeni hava sistemi hakkında güncel bilgiler sunar.",
-    "Sıcaklıkların seyrine ve olası meteorolojik uyarı tarihlerine ışık tutar."
-   ],
-   "t": "2026-12-10T12:41:52.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2024/11/vroxes-3.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1poe4sn"
-   ]
-  },
-  {
-   "id": "gn-1tlpib7",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta üç şirketin borsa işlemleri askıda kalmaya devam edecek",
-   "s": "Mali raporlarını yayımlamayan üç şirketin pay piyasasındaki alım satım işlemleri 15 Aralık 2026'dan itibaren askıda kalmaya devam edecek.",
-   "p": [
-    "Kıbrıs Menkul Kıymetler Borsası, en son mali raporlarını yayımlayamayan üç şirketin paylarının alım satım işlemlerini 15 Aralık 2026 tarihinden itibaren askıda tutmaya devam edeceğini duyurdu. Bu durum, yatırımcıların bu şirketlerin güncel mali durumları hakkında bilgi sahibi olmasını engelliyor.",
-    "Söz konusu karar, düzenlenmiş piyasada işlem gören Cyprus Trading Corporation Plc, Ermes Department Stores Plc ve Woolworth (Cyprus) Properties Plc şirketlerini etkiliyor. Borsa, bu üç şirketin paylarındaki askıya alma kararını sürdürecek.",
-    "Güney Kıbrıs Menkul Kıymetler Komisyonu, 2017 tarihli Yatırım Hizmetleri ve Faaliyetleri ile Düzenlenmiş Piyasalar Kanunu'nun değiştirilen 70(2)(ig) maddesi uyarınca borsaya bu askıya alma işlemlerinin sürdürülmesi talimatını verdi. Şirketler bu kararla birlikte bilgi verme yükümlülüklerini yerine getirene kadar işlemler durdurulmuş olacak.",
-    "Komisyon tarafından yapılan açıklamada, şirketlerin 31 Aralık 2025 tarihinde sona eren yıla ait yıllık mali raporları ile 30 Haziran 2026 tarihinde sona eren altı aylık döneme ait ara dönem mali raporlarını yayımlamadığı belirtildi. Mali bilgilerin açıklanmamasının yatırımcıların şirketlerin mali durumu hakkında gerekli güncellemeleri alamamasına yol açtığı vurgulandı.",
-    "Alınan karar doğrultusunda ilgili üç şirkete mali raporlama yükümlülüklerini yerine getirmeleri için ek bir süre tanındı. Şirketlerin belirtilen süre içinde eksikliklerini gidermemesi durumunda borsa işlemlerinin askıda kalmaya devam edeceği ifade edildi.",
-    "Kıbrıs Menkul Kıymetler Borsası, işlemlerin askıda kalmasının Komisyon'un kararı doğrultusunda alındığını ve eksik mali bilgiler açıklanana kadar yürürlükte kalmasının amaçlandığını bildirdi. Şirketlerin yükümlülüklerini yerine getirmesi için belirlenen en son uyum tarihi ise 26 Şubat 2027 olarak açıklandı."
-   ],
-   "n": [
-    "Yatırımcıların şirketlerin güncel mali durumlarından haberdar olamaması riskini azaltır.",
-    "Şeffaflık ve mevzuata uyum yükümlülüklerinin borsada işlem gören şirketler için önemini ortaya koyar.",
-    "Sermaye piyasası düzenleyicilerinin yatırımcı koruma refleksiyle aldığı kararları gösterir."
-   ],
-   "t": "2026-12-10T12:32:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/trading-trader-financial-results-dividend.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1tlpib7"
-   ]
-  },
-  {
-   "id": "gn-kpl2wg",
-   "kat": "Güney",
-   "b": "Andros Kyprianou: DISY ve AKEL Arasında Hükümet Ortaklığı Senaryoları Gerçekçi Değil",
-   "s": "Eski AKEL Genel Sekreteri Andros Kyprianou, Ioannis Kasoulides'in hükümet ortaklığı değil, Kıbrıs meselesinde eşgüdüm önerdiğini belirtti.",
-   "p": [
-    "AKEL'in eski Genel Sekreteri Andros Kyprianou, eski Rum Dışişleri Bakanı Ioannis Kasoulides'in açıklamalarıyla ilgili değerlendirmelerde bulundu. Kyprianou, Kasoulides'in DISY ile AKEL arasında bir hükümet ortaklığı önermediğini, bunun yerine Kıbrıs meselesinde bir eşgüdüm sağlandığını vurguladı.",
-    "Omega Channel'da yayınlanan \"ENHMEROSI TORA\" programına katılan Kyprianou, iki parti arasında birçok farklılık olduğu için hükümet ortaklığının mümkün olamayacağını belirtti. Ancak Kıbrıs meselesinde AKEL'in vatansever bir parti olarak süreci desteklemesi gerektiğini ifade etti.",
-    "Kyprianou, Ioannis Kasoulides'in AKEL tarafından düzenlenen onur etkinliğine, önemli konulardaki geçmiş iş birlikleri nedeniyle davet edildiğini açıkladı. Ayrıca Kasoulides'in, Nikos Anastasiades'in Krans Montana'daki tutumu nedeniyle Dışişleri Bakanlığı görevinden istifa etmeye hazır olduğunu açıklamasının önemine değindi.",
-    "Eski Genel Sekreter, DISY'nin seçim zaferi kazanmak amacıyla seçimler öncesinde tutumlarını değiştirdiğini savundu. Rum Yönetimi Başkanı Nikos Hristodulidis'i ise müzakereleri yeniden başlatmak ve Türk tarafını iki devletli çözüm pozisyonundan uzaklaştırmak için yeterli çaba göstermemekle eleştirdi.",
-    "AKEL'in 2020 yılında Nikos Anastasiades'e sunduğu ve daha sonra güncellenerek Nikos Hristodulidis'e iletilen öneriyi hatırlatan Kyprianou, müzakerelerin Krans Montana'da kaldığı yerden devam etmesi gerektiğini belirtti. Guterres çerçevesindeki altı madde üzerinde anlaşma sağlanması durumunda, Türk Kıbrıslıların hidrokarbonlara katılımı ve Türkiye ile olası iş birliğinin görüşülebileceğini ekledi.",
-    "Türk tarafının mevcut iki devletli çözüm pozisyonunun oluşmasında eski Rum Yönetimi Başkanı Nikos Anastasiades'in önemli bir sorumluluğu olduğunu savunan Kyprianou, hükümetin dış politikasına dair endişelerini dile getirdi. Nikos Hristodulidis'in bazı konularda sonuçlar aldığını kabul etse de, ABD ve İsrail'e olan \"kör bağlılığın\" ülkeye zarar verdiğini iddia etti.",
-    "Kuzey Kıbrıs Türk Cumhuriyeti lideri Tufan Erhürman'ın seçim öncesindeki söylemleri ile şimdiki tutumunun farklı olduğunu belirten Kyprianou, gündemin sadece yol ayırıcıların açılmasıyla sınırlı kalmasından hayal kırıklığı duyduğunu söyledi. BM Genel Sekreteri Antonio Guterres'in çözüm için çabaladığını ancak iki toplum ve Türkiye'den gerekli karşılığı alamadığını ifade etti."
-   ],
-   "n": [
-    "Rum Yönetimi'ndeki iç siyasi tartışmalar ve partiler arası ilişkilere ışık tutması.",
-    "Kıbrıs müzakerelerinin Krans Montana'dan devam etmesi yönündeki öneriler.",
-    "Rum Yönetimi'nin ABD ve İsrail ile ilişkilerine yönelik eleştiriler."
-   ],
-   "t": "2026-12-10T12:24:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573196/antros_kyprianu_akel.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-kpl2wg"
    ]
   }
  ]
