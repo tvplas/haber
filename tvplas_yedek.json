@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-11T03:40:57.250Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-11T03:51:35.905Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-viissf",
+   "kat": "Güney",
+   "b": "New York'ta kritik zirve: İki yeni geçiş noktası açılıyor",
+   "s": "Birleşmiş Milletler Genel Sekreteri Antonio Guterres, New York'taki üçlü görüşmenin ardından Kıbrıs'ta iki yeni geçiş noktasının açılması konusunda anlaşmaya varıldığını duyurdu.",
+   "p": [
+    "Birleşmiş Milletler Genel Sekreteri Antonio Guterres, New York'ta gerçekleştirilen üçlü zirvenin ardından önemli bir açıklama yaptı. Rum Yönetimi Başkanı Nikos Hristodulidis ve Tufan Erhürman ile bir araya gelen Guterres, görüşmelerin tamamlanmasının ardından iki liderin iki yeni geçiş noktasının faaliyete geçirilmesi konusunda mutabakata vardığını duyurdu.",
+    "Guterres, bu gelişmeyi gelecekteki yol haritasının belirlenmesi adına atılmış bir adım olarak nitelendirdi. Birleşmiş Milletler'in ilgili Güvenlik Konseyi kararları temelinde hareket etmeye devam ettiğini belirten Genel Sekreter, Kıbrıslıların barışçıl bir gelecek arzusunun temel rehberleri olduğunu vurguladı.",
+    "Kıbrıslıların bu isteğinin geçtiğimiz temmuz ayında adaya yaptığı ziyarette açıkça görüldüğünü ifade eden Guterres, New York'taki görüşmelerin de bu eksende şekillendiğini belirtti. Guterres, \"Liderlerin güven artırıcı önlemler konusunda kaydettiği ilerlemeden ve özellikle bugün açılması konusunda anlaşılan yeni geçiş noktalarından cesaret alıyorum\" ifadelerini kullandı.",
+    "Nikos Hristodulidis ve Tufan Erhürman'ın süreçle ilgili prosedür adımlarını belirleme ve güven artırıcı önlemler üzerinde görüşmelere devam etme konusunda taahhütte bulunduklarını aktaran Guterres, garantör ülkeler olan Yunanistan, Türkiye ve Birleşik Krallık'ın desteğinin sürmesini beklediğini dile getirdi.",
+    "Kıbrıs adasının yarım asırdan fazla süredir bölünmüş durumda olduğunu hatırlatan Guterres, halkın gerçek ve kalıcı bir barışı hak ettiğini vurguladı. Sürecin başarısının karşılıklı saygı, iyi niyet, adalet, samimiyet ve ortak sorumluluk duygusuna dayandığını belirten Genel Sekreter, bu adımların güveni yeniden tesis etmeyi ve barışçıl bir arada yaşamın temellerini atmayı amaçladığını ifade etti."
+   ],
+   "n": [
+    "Ada genelinde ulaşımı kolaylaştıracak iki yeni geçiş noktasının açılması, toplumlar arası etkileşimi artırma potansiyeli taşıyor.",
+    "Güven artırıcı önlemler kapsamında atılan bu adım, uzun süredir devam eden Kıbrıs sorununun çözüm sürecine dair diplomatik bir hareketlilik sağlıyor.",
+    "Garantör ülkelerin sürece olan desteğinin vurgulanması, uluslararası toplumun Kıbrıs'taki barış arayışına verdiği önemi gösteriyor."
+   ],
+   "t": "2026-12-11T03:41:38.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/gkouteres-gia-odofragmata.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-viissf"
+   ]
+  },
+  {
+   "id": "gn-1q0gfq8",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hafta sonu yağışlı hava etkili olacak",
+   "s": "Güney Kıbrıs'ta hafta sonu boyunca aralıklarla yağmur ve fırtına beklenirken, Trodos Dağları'nın yüksek kesimlerinde kar yağışı ihtimali bulunuyor.",
+   "p": [
+    "Güney Kıbrıs'ta etkisini göstermeye başlayan zayıf alçak basınç sistemi, bugün bölgede parçalı bulutlu ve yer yer çok bulutlu bir hava ile birlikte münferit yağışlara ve fırtınalara neden oluyor. Özellikle akşam saatlerine doğru batı ve kuzeybatı kesimlerde yağışların artması beklenirken, Trodos Dağları'nın en yüksek zirvelerinde karla karışık yağmur veya kar yağışı görülebilir. Rüzgarların güneybatıdan batıya doğru esmesi, kıyı kesimlerinde ise 6 Beaufort şiddetine kadar ulaşması öngörülüyor.",
+    "Hava sıcaklıkları bugün iç kesimlerde 18, güneydoğu ve doğu kıyılarında 20, diğer kıyılarda 19 ve yüksek dağlık kesimlerde 8 derece civarında seyredecek. Gece saatlerinde ise sıcaklıkların iç kesimlerde 7, kıyılarda 11 ve yüksek kesimlerde 4 dereceye kadar düşmesi bekleniyor; yüksek kesimlerde yerel don olayları yaşanabilir. Deniz durumu ise hafif çalkantılıdan çalkantılıya doğru bir seyir izleyecek.",
+    "Hafta sonu boyunca hava durumu değişkenliğini koruyacak. Cumartesi günü parçalı bulutlu bir hava hakim olurken, gece saatlerinde batı ve kuzey kesimlerde yağışlar ve münferit fırtınalar bekleniyor. Trodos'un zirvelerinde karla karışık yağmur veya kar yağışı ihtimali Cumartesi günü de devam edecek.",
+    "Pazar günü münferit yağışlar ve fırtınalar etkisini sürdürecek, öğleden sonra batıdan başlayarak tüm bölgelere yayılması beklenen yağışlı bir hava dalgası etkili olacak. Pazartesi günü ise hava genel olarak açık olacak, ancak yer yer artan bulutlanmalarla birlikte sabah saatlerinde münferit yağışlar görülebilir. Pazartesi günü sıcaklıklarda küçük bir düşüş yaşanması bekleniyor.",
+    "Hava sıcaklıkları Pazar gününe kadar mevsim normallerinde seyretmeye devam edecek. Trodos Meydanı'ndaki kar kalınlığı ise hava raporunun hazırlandığı sırada 2 santimetre olarak ölçüldü."
+   ],
+   "n": [
+    "Hafta sonu plan yapacak vatandaşların yağışlı ve fırtınalı hava koşullarına karşı tedbirli olmaları önem taşıyor.",
+    "Trodos bölgesine seyahat edecek sürücülerin, yüksek kesimlerdeki kar yağışı ve don riski nedeniyle dikkatli olmaları gerekiyor."
+   ],
+   "t": "2026-12-11T03:39:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573530/broxes_kataigides.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1q0gfq8"
+   ]
+  },
   {
    "id": "gn-1cehpic",
    "kat": "Güney",
@@ -5392,57 +5439,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-td4dxd"
-   ]
-  },
-  {
-   "id": "gn-14uxqr1",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Perşembe günü yağmur ve kar, Cuma'dan itibaren gök gürültülü sağanak bekleniyor",
-   "s": "Hava durumu tahminlerine göre Perşembe günü parçalı bulutlu bir hava hakim olurken, dağlarda kar ve sağanak geçişleri görülecek; Cuma gününden itibaren ise gök gürültülü sağanaklar etkisini artıracak.",
-   "p": [
-    "Perşembe günü hava bulutlu geçecek, münferit sağanak yağışlar ile dağlık kesimlerde sulu kar ve kar yağışı görülecek. Sabah saat 06.00 itibarıyla Trodos Meydanı'ndaki kar kalınlığı 5 santimetre olarak ölçüldü.",
-    "Rüzgar güneybatıdan kuzeybatıya doğru hafif ila orta kuvvette, 3 ila 4 Beaufort şiddetinde esecek ve denizler hafif dalgalı olacak.",
-    "Gündüz en yüksek sıcaklık iç kesimlerde 16, sahillerde 18 ve en yüksek dağlık bölgelerde 6 dereceye ulaşacak.",
-    "Perşembe gecesi hava bulutlu seyredecek, güney ve doğu kesimlerde münferit sağanaklar görülecek. Gece saatlerinde rüzgar kuzeybatıdan kuzeydoğuya yönelerek hafif kuvvette, 3 Beaufort şiddetinde esecek ve denizler hafif dalgalı kalacak.",
-    "Gece sıcaklıkları iç kesimlerde 3 dereceye, sahillerde 7 dereceye ve en yüksek dağlık bölgelerde 1 dereceye kadar düşecek. Gece boyunca dağlarda ve alçak ovalarda don olayı bekleniyor.",
-    "Cuma, Cumartesi ve Pazar günleri hava bulutlu olacak; özellikle dağlarda ve batı kesimlerde yerel sağanaklar ile münferit gök gürültülü fırtınalar görülecek. Sıcaklıkların Cuma günü yükselmesi ve mevsim normalleri civarında kalması bekleniyor."
-   ],
-   "n": [
-    "Dağlık kesimlerde ve alçak ovalarda gece saatlerinde görülebilecek don olayına karşı sürücülerin ve vatandaşların dikkatli olması gerekmektedir.",
-    "Cuma gününden itibaren etkisini artırması beklenen gök gürültülü sağanak yağışlar günlük planlamaları ve ulaşımı etkileyebilir.",
-    "Trodos bölgesindeki kar kalınlığı ve güncel hava sıcaklıkları kış turizmi ile seyahat edecekler için önem taşımaktadır."
-   ],
-   "t": "2026-12-10T05:35:24.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/snow2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-14uxqr1"
-   ]
-  },
-  {
-   "id": "gn-1o51s94",
-   "kat": "Güney",
-   "b": "Ömer Çelik'ten Lefkoşa'ya İsrail tepkisi",
-   "s": "AKP Sözcüsü Ömer Çelik, Güney Kıbrıs'ın İsrail ile yakınlaşmasını 'χωρίς αρχές' (ilkesiz) olarak nitelendirirken, Kuzey Kıbrıs'taki seçimlerde birinci olan CTP'yi ve lideri Sıla Usar İncirli'yi tebrik etti.",
-   "p": [
-    "AKP Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, partinin genel merkezinde düzenlediği basın toplantısında Güney Kıbrıs ile İsrail arasındaki yakınlaşma girişimlerini eleştirdi. Güney Kıbrıs'ın adımlarını değerlendiren Çelik, bu çabaları 'χωρίς αρχές' (ilkesiz) olarak nitelendirdi.",
-    "Güney Kıbrıs'ın İsrail ile olan yaklaşım süreçlerinin ve diğer gelişmelerin göz önünde bulundurulması gerektiğini belirten Çelik, önümüzdeki dönemin daha da önemli olacağını ifade etti. Konuşmasında Güney Kıbrıs için 'νότια Κύπρος' (güney Kıbrıs) ifadesini kullandı.",
-    "Kuzey Kıbrıs'ta gerçekleştirilen seçim sonuçlarına da değinen Çelik, seçimlerde birinci çıkan Cumhuriyetçi Türk Partisi'ni (CTP) ve partinin genel başkanı Sıla Usar İncirli'yi tebrik etti. Yeni kurulacak 'hükümet' ile Ankara'nın sıkı bir iş birliği içinde çalışacağını kaydetti.",
-    "Seçilen 'milletvekillerini', 'belediye başkanlarını' ve 'muhtarları' da kutlayan Çelik, KKTC'nin Akdeniz'deki varlığını ve ilişkilerini güçlendireceğini, hak ve menfaatlerini daha etkin bir şekilde savunabileceğine dair inancını dile getirdi.",
-    "Sıla Usar İncirli'nin Türkiye ile olan ilişkileri 'hayati önemde' şeklinde nitelendiren ilk açıklamasına özellikle vurgu yapan Çelik, bu ifadeye katıldığını belirtti. Ankara ile Kuzey Kıbrıs arasındaki bağların stratejik, taktiksel veya dönemsel siyasi hesaplamaların ötesinde olduğunu ifade etti.",
-    "Basın mensuplarının CTP'nin birinciliğinin Ankara ile iş birliğini nasıl etkileyeceğine dair sorusunu yanıtlayan Çelik, her seçim sonrasında ilişkilerin geleceğine dair spekülasyonlar üretildiğini söyledi. Bazı çevrelerin ilişkileri zedelemeye çalıştığını savunan Çelik, 'Bunlar hayati ilişkilerdir, varoluşsal ilişkilerdir. Deyim yerindeyse ontolojik bir ilişkidir' diyerek bu bağların tüm siyasi spekülasyonların ve bölünme çabalarının üzerinde yer aldığını vurguladı.",
-    "Türkiye'nin Kıbrıs meselesini milli bir dava olarak gördüğünü yineleyen Çelik, Cumhurbaşkanı Recep Tayyip Erdoğan'ın KKTC'nin tanınması yönündeki çağrımlarını sürdürdüğünü aktardı. Türkiye'nin, garantör ülke sıfatıyla yeni 'hükümetle' birlikte KKTC'nin menfaatlerini korumak adına daha güçlü adımlar atacağını ve uluslararası alanda Kıbrıslı Türklerin görüşlerini savunmaya devam edeceğini sözlerine ekledi."
-   ],
-   "n": [
-    "Türkiye'nin iktidar partisinden Güney Kıbrıs-İsrail yakınlaşmasına gelen sert eleştirileri yansıtması bakımından önemlidir.",
-    "Kuzey Kıbrıs'ta yapılan seçimlerin ardından Ankara'nın CTP ile ilişkiler ve iş birliği konusundaki yaklaşımını net bir şekilde ortaya koymaktadır.",
-    "Ankara'nın Kuzey Kıbrıs ile olan bağları 'ontolojik ve hayati' olarak nitelendirmesinin uluslararası siyasetteki yansımalarını göstermektedir."
-   ],
-   "t": "2026-12-10T05:35:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/572920/omer_tselik.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1o51s94"
    ]
   }
  ]
