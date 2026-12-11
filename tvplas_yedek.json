@@ -1,7 +1,56 @@
 {
- "guncel": "2026-12-11T17:53:47.382Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-11T18:32:21.449Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1te5krl",
+   "kat": "Güney",
+   "b": "Paralimni ve Derineya'da Noel Etkinlikleri Hava Muhalefeti Nedeniyle Ertelendi",
+   "s": "Güney Kıbrıs'taki Paralimni-Derineya Belediyesi, olumsuz hava koşulları nedeniyle 13 Aralık Pazar günü yapılması planlanan Noel etkinliklerini ertelediğini duyurdu.",
+   "p": [
+    "Güney Kıbrıs'ın Gazimağusa bölgesinde faaliyet gösteren Paralimni-Derineya Belediyesi, önceden planlanmış olan Noel kutlamalarıyla ilgili önemli bir karar aldığını duyurdu. Belediye yönetimi, adada etkili olması beklenen olumsuz hava şartları nedeniyle Pazar günü gerçekleşmesi öngörülen etkinliklerin ileri bir tarihe ertelendiğini bildirdi.",
+    "Belediye tarafından yapılan resmi bilgilendirmede, hava durumundaki beklenmedik değişimlerin ve olumsuz koşulların etkinliklerin güvenli bir şekilde gerçekleştirilmesini zorlaştıracağı vurgulandı. Bu doğrultuda, katılımcıların ve halkın herhangi bir mağduriyet yaşamaması adına programda zorunlu bir değişikliğe gidildiği belirtildi.",
+    "Ertelenen programlar arasında, 13 Aralık Pazar günü Paralimni mevkiinde düzenlenmesi planlanan \"Pinokyo\" Tematik Noel Parkı faaliyetleri ön plana çıkıyor. Söz konusu tematik park kapsamında gerçekleştirilecek olan tüm kutlama ve etkinlikler, hava muhalefeti sebebiyle geçici olarak askıya alındı.",
+    "Paralimni-Derineya Belediyesi, konuyla ilgili olarak yayınladığı resmi mesajda, \"olumsuz hava koşulları nedeniyle, 13 Aralık Pazar günü Paralimni'de planlanan Pinokyo Tematik Noel Parkı etkinlikleri ertelenmiştir\" şeklinde bir açıklama yaptı.",
+    "Belediye yetkilileri, ertelenen bu etkinliklerin yeniden düzenleneceği yeni tarihler konusunda planlama çalışmalarının sürdüğünü açıkladı. Yeni programın kesinleşmesinin ardından, güncel tarihlerin vakit kaybetmeden kamuoyuna duyurulacağı kaydedildi.",
+    "Bölge sakinleri ve etkinliklere katılmayı planlayan ziyaretçiler, kutlamaların yeni tarihleri için belediyenin yapacağı resmi duyuruları takip etmeye davet edildi. Hava durumundaki seyir, etkinliklerin yeniden takvime bağlanmasında temel belirleyici unsur olacak."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta beklenen olumsuz hava koşullarının sosyal ve kültürel etkinlikler üzerindeki etkisinin görülmesi.",
+    "Paralimni bölgesindeki yerel yönetimin, kamu güvenliğini sağlamak amacıyla etkinlik takviminde değişikliğe gitmesi.",
+    "Pinokyo Tematik Noel Parkı'nı ziyaret etmeyi planlayan vatandaşlar için tarih değişikliğinin önem arz etmesi."
+   ],
+   "t": "2026-12-11T18:26:08.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2022/12/xristougenna-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1te5krl"
+   ]
+  },
+  {
+   "id": "gn-bxzjo9",
+   "kat": "Güney",
+   "b": "Paralimni Polis Karakolu'ndan firar eden şahıs kuzeyde yakalandı",
+   "s": "Paralimni Polis Karakolu'ndaki nezarethaneden perşembe akşamı kaçan 25 yaşındaki şahıs, kuzeyde güvenlik güçleri tarafından gözaltına alındı.",
+   "p": [
+    "Perşembe akşamı Paralimni Polis Karakolu'nun nezarethanesinden firar eden 25 yaşındaki şahsın, adanın kuzeyinde yakalandığı doğrulandı. Yetkililer, şahsın Güney Kıbrıs makamlarına iadesini sağlamak amacıyla gerekli girişimlerin başlatıldığını belirtti.",
+    "Basında çıkan haberlerin ardından gelen bilgilere göre, söz konusu şahsın yakalandığı bilgisi Birleşmiş Milletler aracılığıyla, suçla ilgili iki toplumlu teknik komite üzerinden polise iletildi. İade sürecinin bu komite vasıtasıyla yürütüldüğü ve konuyla ilgili yeni gelişmelerin beklendiği ifade edildi.",
+    "Afganistan uyruklu 25 yaşındaki firari, perşembe akşamı kendisiyle birlikte kaçan 24 yaşındaki İngiliz uyruklu bir diğer şahısla birlikte firar etmişti. İngiliz vatandaşı olan diğer firari, aynı akşam kısa süre içerisinde yeniden yakalanarak gözaltına alınmıştı.",
+    "Yeniden yakalanan 24 yaşındaki şahıs, cuma günü Gazimağusa Bölge Mahkemesi'ne çıkarıldı. Mahkeme, şahsın sekiz gün süreyle tutuklu kalmasına karar verdi.",
+    "Polis kayıtlarına göre, 25 yaşındaki Afganistan uyruklu şahıs, 14 Ağustos 2026 tarihinden bu yana gözaltında tutuluyordu. Şahsın, Göç Dairesi Müdürü tarafından Mülteciler Yasası uyarınca çıkarılan sınır dışı etme emri gereğince tutuklu bulunduğu açıklandı.",
+    "Diğer firari olan 24 yaşındaki şahıs ise 16 Kasım tarihinde Larnaka Havalimanı'nda yakalanmıştı. Şahsın bavulunda yapılan aramada 18,5 kilogram ağırlığında kenevir ele geçirilmişti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta gerçekleşen bir firar olayının uluslararası iş birliği ile çözüme kavuşturulması açısından önem taşıyor.",
+    "İki toplumlu teknik komitelerin suçla mücadele ve iade süreçlerindeki rolünü göstermesi bakımından dikkat çekiyor."
+   ],
+   "t": "2026-12-11T18:21:06.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/police1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-bxzjo9"
+   ]
+  },
   {
    "id": "gn-1lkc3xw",
    "kat": "Güney",
@@ -5312,53 +5361,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "15m0l8h"
-   ]
-  },
-  {
-   "id": "gh-1tbgc1x",
-   "kat": "Kıbrıs",
-   "b": "Rum Yönetimi'nden Anadolu Efes'e KKTC engeli",
-   "s": "Rum Yönetimi, Anadolu Efes kulübünün Kuzey Kıbrıs Türk Cumhuriyeti'ne yönelik faaliyetlerine engel oldu.",
-   "p": [
-    "Rum Yönetimi, Anadolu Efes kulübüne karşı bir karar aldı. Bu karar doğrultusunda kulübe yönelik kısıtlamalar getirildi.",
-    "Söz konusu engelleme işlemi, Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) ile ilgili süreçleri kapsıyor.",
-    "Rum Yönetimi tarafından hayata geçirilen bu uygulama, Anadolu Efes'in KKTC ile olan ilişkilerini etkiledi.",
-    "Gelişme, Rum Yönetimi'nin Anadolu Efes'e karşı KKTC üzerinden bir engel oluşturması şeklinde gerçekleşti."
-   ],
-   "n": [
-    "Rum Yönetimi'nin Anadolu Efes'e yönelik kısıtlaması.",
-    "KKTC ile ilgili süreçlerin engellenmesi."
-   ],
-   "t": "2026-12-10T21:19:27.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.LVMdBjJMjneYDI7bXvSufA&pid=News",
-   "gk": "Fotoğraf: Haber Kıbrıs",
-   "u": [
-    "1tbgc1x"
-   ]
-  },
-  {
-   "id": "gh-1f2j45p",
-   "kat": "Kıbrıs",
-   "b": "KKTC Atletizm Federasyonu okul yarışlarını askıya aldı",
-   "s": "Atatürk Stadı'ndaki fotofiniş sisteminin kullanım ömrünü tamamlaması nedeniyle KKTC Atletizm Federasyonu, geleneksel okul yarışlarını gerçekleştirmeme kararı aldı.",
-   "p": [
-    "KKTC Atletizm Federasyonu, 2005 yılından bu yana Atatürk Stadı'nda bulunan ve bir süredir çalışmayan fotofiniş sisteminin ömrünü tamamlaması sebebiyle her yıl düzenlenen okul yarışlarını yapmama kararı aldı. Federasyon, seçmeler ve finallerden oluşan, yüzlerce sporcuyu kapsayan bu yarışların sistem yenilenmeden yapılamayacağını açıkladı.",
-    "Sahanın yenilendiği 2005 yılında alınan fotofiniş sisteminin son yıllarda tamir edilerek kullanıldığını ancak gelinen noktada artık kullanılamaz hale geldiğini belirten KKTC Atletizm Federasyonu Başkanı Ferhat Sakallı, bir süre önce düzenlenen Salon Seçme Yarışmaları'nda derecelerin el kronometresi ile tutulduğunu söyledi.",
-    "Türkiye'den gelen atletizm hocalarıyla sistemin bakımı konusunda görüşmeye çalıştıklarını ifade eden Sakallı, bu sistemin artık dünya atletizminde yeri olmadığı yanıtını aldıklarını belirtti.",
-    "Elle tutulan derecelerin fotofiniş ile alınanlar kadar kesin olmadığını vurgulayan Sakallı, bir hakemin el kronometresi ile vereceği reaksiyonun belli olduğunu altını çizdi. Özellikle ilerleyen aylarda yapılması planlanan ve daha kalabalık olan okul yarışlarında bu durumun büyük sıkıntı yaşatacağını ifade etti.",
-    "Konuyla ilgili Milli Eğitim Bakanlığı ile görüşerek durumu aktardıklarını söyleyen Sakallı, yeni bir fotofiniş sisteminin alınmasının artık elzem olduğunu belirtti. Yeni sistem temin edilene kadar okul yarışlarının yapılmaması kararının bakanlığa iletildiğini aktardı.",
-    "Geçtiğimiz hafta sonu gerçekleşen genel seçimlerin ardından göreve gelecek yeni hükümetin spora önemli katkılar yapacağına inandığını dile getiren Sakallı, atletizm için olmazsa olmaz olan fotofiniş sisteminin yenilenmesi konusunda somut adımlar beklediklerini sözlerine ekledi."
-   ],
-   "n": [
-    "Yüzlerce sporcunun katıldığı okul yarışlarının iptal edilmesi, genç atletlerin gelişimini ve rekabet ortamını olumsuz etkileyebilir.",
-    "Dünya atletizm standartlarının gerisinde kalan teknolojik altyapı, derecelerin kesinliği ve resmiyeti konusunda sorunlar yaratmaktadır.",
-    "Spora yönelik yeni hükümet yatırımlarının, temel teknolojik ihtiyaçların karşılanması noktasındaki önemi ortaya çıkmıştır."
-   ],
-   "t": "2026-12-10T21:17:27.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1796937439-5854-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1f2j45p"
    ]
   }
  ]
