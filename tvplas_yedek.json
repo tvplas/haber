@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-11T17:38:07.995Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-11T17:53:47.382Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-1lkc3xw",
+   "kat": "Güney",
+   "b": "Larnaka Limanı ve marinasının geliştirilmesine ilişkin duyurular haftaya yapılacak",
+   "s": "Rum Temsilciler Meclisi Ulaştırma Komitesi Larnaka Havalimanı kontrol kulesi ile limanı ziyaret etti. Projeye dair resmi açıklamaların önümüzdeki hafta Rum Ulaştırma Bakanı tarafından yapılacağı bildirildi.",
+   "p": [
+    "Rum Temsilciler Meclisi Ulaştırma Komitesi, cuma günü Larnaka Havalimanı kontrol kulesi ile şehir limanını ziyaret ederek iki tesisin işleyişi hakkında bilgi aldı. Temaslar kapsamında gerçekleştirilen görüşmelerde liman ve marinanın geliştirilmesi projesine odaklanıldı.",
+    "Güney Kıbrıs Limanlar İdaresi Başkanı Zenonas Apostolu, Rum Ulaştırma Bakanı'nın söz konusu meseleye ilişkin resmi duyuruları önümüzdeki hafta yapacağını ifade etti. Ziyarette komite üyeleri ile Larnaka bölgesinden Rum milletvekilleri yer aldı.",
+    "Komite Başkanı ve Elam Milletvekili Sotiris Yoannu, toplantı sırasında limandaki endişelerin ve çözüm bekleyen konuların ele alındığını söyledi. Yoannu, hem liman ve marinanın geleceği hem de ilgili çalışanların istihdam durumları konusunda mutabakata varıldığını kaydetti.",
+    "Yoannu ayrıca, liman ve marinanın statüsünü güvence altına almak, tesisleri Limanlar İdaresi'ne devretmek ve çalışmaların başlamasını sağlamak amacıyla ocak ayında meclise değiştirilmiş yasa tasarılarının sunulmasının beklendiğini belirtti. Belirlenen yol haritasının gerisinde kalmadıklarını vurgulayan Yoannu, bu hedefe ulaşmak için şehrin tüm ilgili makamları, Limanlar İdaresi ve ulaştırma bakanlığı ile aynı yaklaşımı sergilediklerini dile getirdi.",
+    "Rum Ulaştırma Bakanı'nın ortaya çıkan çeşitli hukuki meselelerin çözümüne ilişkin nihai bilgilendirmeyi ay sonuna kadar yapması bekleniyor. Larnaka Belediye Başkanı Andreas Viras ise ortaya çıkan tüm sorunları ele alan kesin bir çözüm bulunacağı yönünde bilgiye sahip olduklarını açıkladı.",
+    "Belediye Başkanı Viras, duyurunun ardından şehir paydaşlarının üzerinde anlaşılan ve yol haritasında belirlenen hususları uygulamak üzere Limanlar İdaresi ve kurulan çalışma grubuyla mesaisini sürdüreceğini ifade etti. Yeni bir gecikme yaşanmayacağı konusunda iyimser olup olmadığı sorulan Viras, Larnaka halkına iyimserlik ve teorilerden söz edemeyeceklerini belirterek, halkın ancak ilk çalışmaları gördüğünde ikna olacağını, artık büyük sözler yerine mutabık kalınan adımların uygulanması gerektiğini vurguladı."
+   ],
+   "n": [
+    "Larnaka Limanı ve marinasının devri ve geleceğine ilişkin yasal düzenlemeler ocak ayında meclis gündemine gelecek.",
+    "Tesislerdeki çalışanların istihdam durumları ve ortaya çıkan hukuki sorunlar için kesin çözüm hedefleniyor.",
+    "Rum Ulaştırma Bakanlığı'nın yapacağı duyurularla birlikte projenin yol haritası netleşecek."
+   ],
+   "t": "2026-12-11T17:40:05.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/Larnaca-Port.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1lkc3xw"
+   ]
+  },
   {
    "id": "gn-1imfz35",
    "kat": "Güney",
@@ -5334,31 +5359,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "1f2j45p"
-   ]
-  },
-  {
-   "id": "gn-15jxv33",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Gözaltı Merkezinden Kaçan 25 Yaşındaki Afgan Uyruklu Şahıs Aranıyor",
-   "s": "Paralimni'deki gözaltı merkezinden firar eden iki kişiden biri yakalanırken, 25 yaşındaki Afgan uyruklu şahsın yakalanması için polis ekipleri çağrıda bulundu.",
-   "p": [
-    "Güney Kıbrıs polisi, Perşembe gecesi Paralimni'deki gözaltı merkezinden kaçan 25 yaşındaki şahsın kimlik bilgilerini ve fotoğrafını kamuoyuyla paylaştı. Emniyet güçleri, firari şahsın tespit edilerek yakalanması amacıyla geniş çaplı bir arama çalışması yürütüyor.",
-    "Firari kişinin 25 yaşında ve Afgan uyruklu olduğu belirtildi. Polis, şahıs hakkında bilgi sahibi olan veya yerini bilen herkesin durumu yetkililere bildirmesi için çağrıda bulundu.",
-    "Vatandaşların, şahsın yakalanmasına yardımcı olabilecek herhangi bir bilgiyi Mağusa Polis Merkezi'ne 23-803040 numaralı telefondan iletebileceği açıklandı. Ayrıca en yakın polis karakoluyla veya 1460 numaralı Vatandaş Hattı üzerinden de iletişim kurulabileceği bildirildi.",
-    "Olay, Mağusa'daki gözaltı merkezinde saat 21:20 sularında meydana geldi. Henüz belirlenemeyen nedenlerle ve bilinmeyen koşullar altında iki tutuklunun merkezden kaçtığı kaydedildi.",
-    "Kaçan kişilerden birinin, sınır dışı etme ve gözaltı kararnamesi kapsamında tutulan 25 yaşındaki şahıs olduğu belirtildi. Diğer firarinin ise uyuşturucu maddelerin yasa dışı ithalatı suçlamasıyla tutuklu bulunan 24 yaşındaki bir kişi olduğu aktarıldı.",
-    "Polis ekipleri tarafından yürütülen operasyonlar sonucunda, uyuşturucuyla ilgili suçlamayla tutuklu olan 24 yaşındaki şahıs kısa süre önce yakalanarak gözaltına alındı. Emniyet güçlerinin, hala kayıp olan 25 yaşındaki Afgan uyruklu şahsı bulmak için yürüttüğü araştırmalar devam ediyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki gözaltı merkezlerinde güvenlik zafiyeti yaşandığının ortaya çıkması.",
-    "Firari bir şahsın yakalanması için halkın desteğine ve ihbarlarına ihtiyaç duyulması.",
-    "Sınır dışı süreci ve uyuşturucu kaçakçılığı gibi farklı suçlarla ilişkili kişilerin aynı anda firar etmesi."
-   ],
-   "t": "2026-12-10T21:16:32.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/05/astinomia-peripoliko-arxeio.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-15jxv33"
    ]
   }
  ]
