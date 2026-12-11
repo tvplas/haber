@@ -1,7 +1,57 @@
 {
- "guncel": "2026-12-11T18:51:42.386Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-11T19:08:09.329Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1yqe4dv",
+   "kat": "Güney",
+   "b": "Rum Haber Ajansı 50. kuruluş yıl dönümünü Lefkoşa'da kutladı",
+   "s": "Kıbrıs Haber Ajansı'nın (CNA) 50. kuruluş yıl dönümü, Güney Kıbrıs'taki siyasi yetkililer ve çeşitli kuruluş temsilcilerinin katıldığı anma etkinliğiyle kutlandı. Etkinlikte ajansın dezenformasyonla mücadeledeki ve Kıbrıs sorununu dünyaya aktarmadaki rolü vurgulandı.",
+   "p": [
+    "Rum Haber Ajansı (CNA), kuruluşunun 50. yılını Lefkoşa'nın güneyindeki Kıbrıs Tiyatro Örgütü (THOC) tiyatro binasında düzenlenen bir anma etkinliğiyle kutladı. Siyasi yetkililerin ve sivil toplum temsilcilerinin yer aldığı törende, ajansın elli yıllık arşivinden tarihi anları içeren bir fotoğraf sergisi de ziyarete açıldı. Etkinlikte Rum Yönetimi Başkanı Nikos Hristodulidis adına Rum İçişleri Bakanı Konstantinos Yoannu konuşma yaparken, Rum Temsilciler Meclisi Başkanı Annita Dimitriu ve ajansın Yönetim Kurulu Başkanı Andreas Frangos da davetlilere hitap etti.",
+    "Rum Temsilciler Meclisi Başkanı Dimitriu, ajansın dezenformasyon çağında hayati önem taşıyan doğru ve tarafsız haberciliği sürdürdüğünü belirterek, \"Kıbrıs Haber Ajansı'nın 50 yılı, 50 yıllık hizmet ve habercilik demektir. Ajans sadece bilgi aktarmakla kalmıyor, her şeyden önce vatandaşların doğru bilgilendirilmesini sağlamak için ön saflarda yer alıyor\" dedi. Rum Hükümet Sözcü Yardımcısı Yannis Antoniu ise ajansın Kıbrıs sorununun tarihiyle doğrudan bağlantılı olduğunu, kuruluş fikrinin dönemin RIK Genel Müdürü Andreas Hristofidis tarafından ortaya atıldığını ve kurumun özellikle Türk harekâtı sonrasında uluslararası kamuoyunu bilgilendirme ihtiyacından doğduğunu ifade etti.",
+    "Törende söz alan bakanlar kurumun haber akışındaki önemine değindi. Rum İçişleri Bakanı Yoannu, ajansın iş dünyasına ve ülkenin haber ortamına sağladığı 50 yıllık katkıyı kutlarken, Rum Savunma Bakanı Vasilis Palmas ajansa \"yaratıcı ve demokratik habercilikle dolu bir 50 yıl daha\" diledi. Rum Sağlık Bakanı Neofitos Haralambidis tarafsız haberciliğin sürmesini temenni ederek ajans çalışanlarına teşekkür etti. Rum Çalışma ve Sosyal Sigortalar Bakanı Marinos Musiuttas ise kurumun hem kamu hizmetleri hem de vatandaşlar için güvenilir bilginin adresi olmayı sürdürdüğünü kaydetti.",
+    "Rum Göç ve Uluslararası Koruma Müsteşarı Nikolas Yoannidis, ajansın elli yıllık katkısına teşekkür ederek ciddi ve nesnel haberciliğin önemini vurguladı; Rum Sosyal Refah Müsteşarı Tina Pavlu da ajansın toplumsal tartışmalara katkısının sürmesini diledi. Genel Denetçi Andreas Papakonstantinu, CNA'nın şeffaflık ve ciddiyet çizgisini koruyarak 100. yılına ulaşması temennisinde bulundu. Lefkoşa Rum Belediye Başkanı Haralambos Pruncos ise yarım asırlık doğruluğa ve kurumsal iş birliğine işaret ederek, ajansın bıraktığı güvenilirlik mirasının altını çizdi.",
+    "Yunanistan'ın Güney Kıbrıs Büyükelçisi Konstantinos Kollias, kurum için tarihi bir kilometre taşı olan bu dönüm noktasında ajansın aynı hız ve güvenilirlikle yüzyılına ulaşmasını diledi. İşverenler ve Sanayiciler Federasyonu (OEV) Genel Direktörü Mihalis Antoniu, \"Bilgi CNA'dan geldiğinde, CNA tarafından doğrulandığında ve teyit edildiğinde kendimizi güvende hissediyoruz\" ifadelerini kullandı. Avrupa Parlamentosu Güney Kıbrıs Ofisi Başkanı Tea Pieridu kurumun AP Genel Kurulu oturumlarını düzenli takibini öğerken, Avrupa Komisyonu Güney Kıbrıs Temsilciliği Başkanı Panikos Purguridis ajansın hem adada hem de yurt dışında doğru haberciliğin temel taşı olduğunu belirtti."
+   ],
+   "n": [
+    "Rum Haber Ajansı'nın yarım asırlık geçmişi ve Güney Kıbrıs'ın kurumsal haber ağındaki merkezi konumu anıldı.",
+    "Dezenformasyonun arttığı dönemde resmi ve doğrulanmış bilgi kaynaklarının önemi vurgulandı.",
+    "Ajansın Kıbrıs sorununu uluslararası kamuoyuna duyurmadaki tarihsel rolü yetkililer tarafından yeniden teyit edildi."
+   ],
+   "t": "2026-12-11T19:01:32.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/cna50.jpeg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1yqe4dv"
+   ]
+  },
+  {
+   "id": "gn-ocfjbb",
+   "kat": "Güney",
+   "b": "Lefkoşa'da Hanuka töreni: Antisemitizmle mücadele vurgusu",
+   "s": "Güney Kıbrıs'taki Yahudi toplumu, Hanuka bayramını Lefkoşa'da düzenlenen bir törenle kutladı; etkinlikte antisemitizmle mücadelenin önemi öne çıktı.",
+   "p": [
+    "Güney Kıbrıs'taki Yahudi toplumu, 10 Aralık Perşembe günü Lefkoşa'daki eski belediye binasında Hanuka bayramını kutlamak amacıyla bir tören düzenledi. Etkinliğe çok sayıda milletvekili, büyükelçi, diplomat ve resmi davetli katılım gösterdi.",
+    "Güney Kıbrıs Başhahamı Arie Zeev Raskin'in ofisinden yapılan açıklamaya göre, Raskin törende Güney Kıbrıs, İsrail ve tüm insanlar için barış ve bereket mesajları verdi. Başhaham, dünyaya ışık, nezaket ve umut getirmenin öneminin altını çizdi.",
+    "İsrail'in Güney Kıbrıs'a yeni atanan Büyükelçisi Şuli Davidoviç, son dönemde basında yer alan ve adadaki şehirler ile havalimanlarına Hanuka şamdanlarının yerleştirilmesini eleştiren haberlere değindi. Davidoviç, \"antisemitizme yer olmadığını\" belirterek, Hermes Havalimanları'na teşekkürlerini iletti.",
+    "Büyükelçi Davidoviç, söz konusu şamdanların on yılı aşkın süredir her yıl sergilendiğini hatırlattı. Bu sembollerin her yolcunun kendini hoş karşılanmış hissetmesine yardımcı olduğunu ve Güney Kıbrıs'ı oluşturan toplumların çeşitliliğini temsil ettiğini ifade etti.",
+    "ABD'nin Güney Kıbrıs Büyükelçisi John A. Breslow ise konuşmasında \"antisemitizmdeki endişe verici artışa\" dikkat çekti. Breslow, antisemitizme karşı kararlı bir duruş sergilemenin önemini vurgularken, Güney Kıbrıs'ın Uluslararası Holokost Anma İttifakı'nın (IHRA) çalışma tanımı doğrultusunda antisemitizmle mücadele konusundaki kararlılığını takdirle karşıladığını belirtti.",
+    "Büyükelçi Breslow ayrıca, Güney Kıbrıs polisinin sağladığı korumadan duyduğu memnuniyeti dile getirdi. Yapılan açıklamaya göre, polis memurları sinagogları ve Yahudi yerleşim yerlerini günün her saati koruma altında tutuyor.",
+    "Törene katılan isimler arasında siyasetçiler Averof Neofitu, Nikolas Papadopulos ve Andreas Mavroyiannis yer aldı. Ayrıca İsrail, ABD, Avusturya, Fransa, Hindistan, Romanya, Hollanda, İrlanda ve Yunanistan diplomatik misyonlarından temsilciler de hazır bulundu.",
+    "Toplantıda konuşan bir diğer isim ise Yahudi Dostları Derneği (JFA) Başkanı ve Avrupa Yahudi Birliği'nin (EJA) Güney Kıbrıs temsilcisi Yaron Zeloof oldu. Zeloof, EJA'nın Avrupa Birliği genelinde Yahudi toplumlarını desteklemek, Yahudi kimliğini güçlendirmek ve Avrupa'daki Yahudi yaşamının karşılaştığı zorlukları ele almak için yürüttüğü faaliyetler hakkında bilgi verdi."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki Yahudi toplumunun güvenlik ve toplumsal kabul beklentilerini yansıtması açısından önem taşıyor.",
+    "Uluslararası diplomatik temsilcilerin antisemitizmle mücadele konusundaki ortak duruşunu ve Güney Kıbrıs'ın bu alandaki politikalarını gözler önüne seriyor."
+   ],
+   "t": "2026-12-11T18:53:45.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/US-Ambass.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-ocfjbb"
+   ]
+  },
   {
    "id": "gn-197fb26",
    "kat": "Güney",
@@ -5310,32 +5360,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-rzgrqm"
-   ]
-  },
-  {
-   "id": "gn-1myny5c",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Başkanı Hristodulidis'in Maraş Teklifi Reddedildi, Geçiş Kapıları Konusunda Anlaşma Sağlandı",
-   "s": "New York'ta gerçekleşen üçlü görüşmede Rum Yönetimi Başkanı Nikos Hristodulidis'in Maraş'ın BM kontrolüne verilmesi yönündeki teklifi reddedilirken, bazı geçiş noktalarının açılması konusunda mutabakata varıldı.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Perşembe gecesi gerçekleştirdiği açıklamalarda, kapalı bölge Maraş'ın BM kontrolüne alınmasını teklif ettiğini belirtti. Hristodulidis, bu teklif kapsamında barış gücüne ek 5 milyon avro ödeme yapılmasını önerdi ancak bu teklifin New York'taki üçlü görüşmede Kıbrıs Türk tarafınca reddedildiğini ifade etti.",
-    "BM Genel Sekreteri Antonio Guterres ve Kıbrıs Türk lideri Tufan Erhurman ile yapılan görüşme sonrası konuşan Hristodulidis, iki ayrı öneri sunduğunu açıkladı. İlk önerisinde, Crans-Montana'daki son geceye kadar olan görüşmeleri kapsayan \"yakınsama belgesinin\", Guterres'in görev süresi dolmadan tüm taraflara gönderilmesini istedi. Guterres bu talebi kabul ederken, Kıbrıs Türk tarafı belgenin ancak görüşmeler yeniden başladığında paylaşılması gerektiğini savunarak teklifi reddetti.",
-    "İkinci öneri ise, daha önce Mağusa limanının açılması karşılığında Maraş'ın iadesine yönelik gelen olumsuz yanıtın ardından sunuldu. Bu teklif, Maraş'ın BM yönetimine devredilmesinin yanı sıra Türkiye'nin AB ile gümrük birliğinin geliştirilmesine yönelik görüşmelerin başlatılmasını içeriyordu. Ayrıca Rum Yönetimi, Yeşil Hat düzenlemesi kapsamında geçişine izin verilen malların miktarını artırmayı ve Kıbrıs Türklerine yönelik sağlık programlarını genişletmeyi taahhüt etti.",
-    "Hristodulidis, Kıbrıs Türk tarafının Maraş'ın BM'ye iadesini kabul etmemesi nedeniyle bu teklifin başarısız olduğunu belirtti. Rum Yönetimi'nin, barış gücünün ek maliyetlerini karşılamak amacıyla 5 milyon avro teklif ederek hazırlıklı olduğunu vurguladı. Öte yandan, Genel Sekreter Guterres'in Temmuz ayındaki Kıbrıs ziyareti sırasında yaptığı \"kararlı müdahale\" sonucunda Mia Milia ve Athienou'dan Aglandjia'ya uzanan güzergahtaki geçişler konusunda anlaşmaya varılmasını memnuniyetle karşıladığını söyledi.",
-    "Guterres, liderlerin \"ilerleme için prosedürel adımları\" belirleme, güven artırıcı önlemleri ve esas konuları tartışmaya devam etme konusunda taahhütte bulunduklarını açıkladı. Yakınsama belgesinin, \"tarafların rızasıyla uygun zamanda\" paylaşılacağını belirten Guterres, garantör güçlerin bu süreci tam desteklemesi gerektiğini ve onların kararlılığına güvendiklerini ekledi. Genel Sekreter, \"Benim konumumdaki birinin kaybedebileceği son şey umuttur\" ifadelerini kullandı.",
-    "Önümüzdeki üç ay boyunca Lefkoşa'da çalışmaların süreceği ve yeni Genel Sekreterin, Guterres'ten gelen bilgiler ve yakınsama belgesini kullanarak görüşmelerin yeniden başlatılması amacıyla bir toplantı çağrısında bulunacağı belirtildi. BM Genel Sekreterliği binasının 38. katında gerçekleşen bu toplantı, Guterres'in görev süresi dolmadan önce Kıbrıs sorunuyla ilgili düzenlediği son görüşme oldu.",
-    "Mart 2025'ten beri gündemde olan Mia Milia geçişinin, Ayios Dhometios geçişindeki baskıyı azaltması ve kuzeydeki sanayi bölgesinden gelen Yeşil Hat ticaretini taşıması bekleniyor. Athienou güzergahının ise Larnaka'dan Lefkoşa'ya olan yolculuk süresini yaklaşık 45 dakikadan 10 dakikaya indireceği ifade edildi. Ayrıca iki lider, 9 Kasım'da Louroujina ve Karavostasi'nin güneyinde, Troodos'taki Kambos köyüne bağlanan geçişlerin açılması konusunda daha önce anlaşmıştı."
-   ],
-   "n": [
-    "Maraş'ın statüsü ve BM kontrolüne verilmesi konusundaki diplomatik girişimler.",
-    "Larnaka ve Lefkoşa arasındaki ulaşımı kolaylaştıracak yeni geçiş noktalarının açılması.",
-    "BM Genel Sekreterliği'ndeki değişim öncesi mevcut müzakere belgelerinin durumu."
-   ],
-   "t": "2026-12-11T02:16:17.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-041443.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1myny5c"
    ]
   }
  ]
