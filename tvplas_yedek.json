@@ -1,7 +1,130 @@
 {
- "guncel": "2026-12-11T09:48:24.924Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-11T10:08:09.630Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-sdbluo",
+   "kat": "Güney",
+   "b": "Kıbrıs Menkul Kıymetler Borsası'nda CDB tahvillerinin işlemleri durduruluyor",
+   "s": "Kıbrıs Kalkınma Bankası'nın tahvillerini vadesinden önce geri çağırma kararı alması üzerine, Kıbrıs Menkul Kıymetler Borsası işlemleri 17 Aralık'tan itibaren askıya alıyor.",
+   "p": [
+    "Kıbrıs Menkul Kıymetler Borsası (CSE), Kıbrıs Kalkınma Bankası'na (CDB) ait tahvillerin işlemlerini 17 Aralık 2026 tarihinden itibaren durduracağını açıkladı. Söz konusu karar, bankanın 23 Aralık 2026 tarihinde gerçekleştirmeyi planladığı tahvil geri ödeme süreci öncesinde alındı.",
+    "Gelişen Şirketler Pazarı'nda listelenen bu menkul kıymetler için alınan askıya alma kararı, bankanın tüm tahvilleri sözleşme vadesinden önce geri çağırma niyetini bildirmesi üzerine hayata geçirildi. CSE, bu kararın Menkul Kıymetler ve Kıbrıs Menkul Kıymetler Borsası Yasası'nın 183. maddesi uyarınca, geri ödeme prosedürlerinin tamamlanmasına olanak sağlamak amacıyla alındığını belirtti.",
+    "Banka, CSE'ye geri ödeme sürecinin tamamlandığını bildirdiğinde tahviller borsadan tamamen çıkarılacak. Borsa yönetimi, bu aşamada yatırımcıları bilgilendirmek için yeni bir duyuru daha yayımlayacağını ifade etti. Geri ödeme süreci, CY0240010211 ISIN kodlu ve CDBB1 işlem kodlu tüm Tier 2 tahvillerini kapsıyor.",
+    "Banka yönetimi, tahvil sahiplerine her bir tahvil için 1.000 Euro nominal değerin yanı sıra hak edilen faiz ödemesinin de yapılacağını duyurdu. Yüzde 7,125 oranında sabit yıllık faiz getiren bu menkul kıymetlerin son faiz ödemesi, 23 Haziran ile 22 Aralık 2026 tarihleri arasındaki dönemi kapsayacak ve 365 gün üzerinden hesaplanacak.",
+    "Faiz ve ana para geri ödemesi hakkı tanıyan son işlem günü 16 Aralık olarak belirlendi. 17 Aralık tarihinden itibaren tahviller, herhangi bir ödeme hakkı olmaksızın işlem görecek ve aynı tarihten itibaren alım satım işlemleri tamamen durdurulacak.",
+    "Banka, faiz ödemesinden yararlanacak kayıtlı tahvil sahiplerini belirlemek için 18 Aralık tarihini kayıt tarihi olarak belirledi. Tezgah üstü piyasadan tahvil devralan yatırımcılar, devir işleminin kayıt tarihine kadar tamamlanması koşuluyla faiz ödemesinden yararlanabilecekler.",
+    "Erken geri ödeme kararı, tahvillerin orijinal ihraç şartlarında yer alan hükümlere dayanıyor. 23 Aralık 2021 tarihinde ihraç edilen tahviller için bankaya beş yıllık sürenin dolmasının ardından geri çağırma hakkı tanınmıştı. Banka, bu beş yıllık sürenin dolmasıyla birlikte söz konusu opsiyonu kullanma kararı aldı."
+   ],
+   "n": [
+    "CDB tahvili sahibi yatırımcıların 23 Aralık 2026 tarihinde yapılacak ana para ve faiz ödemeleri için belirlenen takvime dikkat etmeleri gerekiyor.",
+    "17 Aralık'tan itibaren borsada işlem göremeyecek olan bu menkul kıymetlerin geri ödeme süreci, bankanın erken geri çağırma opsiyonunu kullanmasıyla sonuçlanıyor."
+   ],
+   "t": "2026-12-11T09:54:36.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/11/cdb-bank.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-sdbluo"
+   ]
+  },
+  {
+   "id": "gn-4fvxys",
+   "kat": "Güney",
+   "b": "Paralimni Polis Karakolu'ndan firar eden tehlikeli şahıs aranıyor",
+   "s": "Paralimni Polis Karakolu'ndaki nezarethaneden kaçan 25 yaşındaki şahıs için geniş çaplı arama başlatıldı. Firari şahsın, kendisine yardım eden 24 yaşındaki suç ortağını darp ederek kaçtığı ortaya çıktı.",
+   "p": [
+    "Güney Kıbrıs'ta Paralimni Polis Karakolu'na bağlı nezarethaneden gerçekleşen firar olayı, Rum polisinde ciddi güvenlik zafiyeti tartışmalarını beraberinde getirdi. 25 yaşındaki Afganistan uyruklu Ahmad Zafar Rasooli'nin, aylardır planladığı firar girişimi sonucunda nezarethaneden kaçmayı başardığı bildirildi.",
+    "Olay, Cuma günü saat 21:00 sularında bir polis memurunun nezarethaneye yatak takımı götürmek için kapıyı açmasıyla yaşandı. Bu sırada Rasooli ve 24 yaşındaki bir diğer tutuklu, çöp poşeti verme bahanesiyle memura yaklaştı. Rasooli'nin polis memurunu iterek kapıdan çıkmasıyla başlayan olayda, firari şahsın memurun karnına yumruk attığı belirtildi.",
+    "İki şahıs, nezarethanenin arka kısmındaki güvenlik kapısından çıkarak merdivenleri indi ve Mağusa Polis Müdürlüğü yerleşkesine ulaştı. Park halindeki bir aracın kaputuna basarak demir çitlerden atlayan ikili, bölgeden hızla uzaklaştı. Olayın ardından Mağusa Polis Müdürlüğü'nde kriz masası oluşturuldu.",
+    "Kaçtıktan kısa süre sonra 24 yaşındaki şahıs, Mağusa Polis Müdürlüğü yakınlarında dolaşırken yakalandı. Mahkemeye çıkarılan ve 8 gün tutukluluk kararı verilen 24 yaşındaki şahıs, ifadesinde Rasooli'nin kendisini İngiltere'deki ailesine kavuşturma vaadiyle kandırdığını öne sürdü. İddiaya göre Rasooli, planını iki gün önce açıklayarak kuzeye, yani KKTC'ye geçmeyi hedeflediklerini söyledi.",
+    "Kaçış sırasında Kappari bölgesindeki sık bitki örtüsünde ilerlerken Rasooli'nin kendisini kaburgasına vurduğunu belirten 24 yaşındaki şahıs, bu darbenin ardından firariden ayrılarak geri dönmeye karar verdiğini savundu. Rasooli'nin 14 Ağustos 2026 tarihinden bu yana sınır dışı edilmek üzere tutuklu bulunduğu, 24 yaşındaki şahsın ise 16 Kasım'da Larnaka Havalimanı'nda valizinde 18,5 kilo kenevirle yakalandığı açıklandı.",
+    "Polis ekipleri, Mağusa Polis Müdürlüğü'ndeki güvenlik kamerası kayıtlarını incelemeye alırken, firarilerin izlediği güzergâhtaki diğer kamera görüntüleri de mercek altına alındı. Ayrıca, suçla ilgili İki Toplumlu Teknik Komite'nin bilgilendirilmesi beklenirken, bölgedeki geçiş noktalarında kontrollerin artırıldığı duyuruldu."
+   ],
+   "n": [
+    "Güvenlik zafiyeti: Bir polis karakolundan tehlikeli bir şahsın kolaylıkla kaçabilmesi, emniyet tedbirlerinin sorgulanmasına neden oldu.",
+    "Sınır güvenliği: Firari şahsın KKTC üzerinden yurt dışına kaçma planı, bölgedeki sınır kontrollerinin önemini bir kez daha gündeme getirdi.",
+    "Uyuşturucu ve suç bağlantısı: Yakalanan şahsın büyük miktarda uyuşturucuyla bağlantılı olması, olayın ciddiyetini artırıyor."
+   ],
+   "t": "2026-12-11T09:49:40.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/drapetis.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-4fvxys"
+   ]
+  },
+  {
+   "id": "gn-1ffxtka",
+   "kat": "Güney",
+   "b": "Limasol'de 72 Kilogram Esrarla Yakalanan Kişiye 10 Yıl Hapis Cezası",
+   "s": "Güney Kıbrıs'ta, Limasol Limanı üzerinden getirilen 72 kilogram esrarla ilgili davada sanığa 10 yıl hapis cezası verildi.",
+   "p": [
+    "Limasol Daimi Ağır Ceza Mahkemesi, Cuma günü görülen davada, yüklü miktarda uyuşturucu madde sevkiyatıyla ilgili suçlanan sanığa 10 yıl süreli hapis cezası verdi. Mahkeme, sanığın eylemlerini değerlendirerek hapis cezasının derhal uygulanmasına karar verdi.",
+    "Sanık hakkında komplo kurmak, yasa dışı uyuşturucu madde bulundurmak ve bu maddeleri üçüncü şahıslara temin etmek amacıyla bulundurmak suçlamalarıyla dava açılmıştı. Davanın sonucunda, toplam net ağırlığı 72 kilogram olan esrarla ilgili suçlamalar sabit görüldü.",
+    "Söz konusu uyuşturucu sevkiyatı, Pire'den yola çıkan bir konteynerin Limasol'deki yeni liman üzerinden Güney Kıbrıs'a sokulmasıyla gerçekleştirilmeye çalışıldı. Konteyner içerisinde yer alan bir palet üzerindeki üç adet karton kutunun içeriği, resmi beyannamede \"biber\" olarak belirtilmişti.",
+    "Kargo üzerinde gerçekleştirilen detaylı incelemeler ve aramalar sonucunda, karton kutuların içerisine gizlenmiş toplam 72 paket esrar tespit edildi. Yapılan analizler ve tartımlar sonucunda, ele geçirilen uyuşturucunun toplam net ağırlığının 72 kilogram olduğu belirlendi.",
+    "Polis teşkilatı tarafından yürütülen koordineli ve planlı bir operasyon kapsamında, uyuşturucu yüklü karton kutuları teslim alan sanık anında yakalanarak gözaltına alındı. Operasyon, uyuşturucu maddelerin dağıtım ağını engellemek amacıyla titizlikle gerçekleştirildi.",
+    "Rum Hukuk Servisi tarafından yapılan resmi açıklamada, davanın Rum Genel Savcı adına Rum Devlet Avukatı Lukas Karnos tarafından takip edildiği ve yürütüldüğü bildirildi. Hukuki süreç, sanığın ağır ceza mahkemesindeki yargılanmasıyla sonuçlandı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki uyuşturucu kaçakçılığına karşı verilen ağır cezaların caydırıcılığını göstermesi.",
+    "Limanlar üzerinden yapılan uyuşturucu sevkiyatlarına yönelik güvenlik ve denetim önlemlerinin etkinliği.",
+    "Uyuşturucu ticaretine yönelik yürütülen koordineli polis operasyonlarının sonuçları."
+   ],
+   "t": "2026-12-11T09:46:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573660/dikastirio.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ffxtka"
+   ]
+  },
+  {
+   "id": "gn-whaoug",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 25 yaşındaki Afgan firari aranıyor: Terör bağlantısı iddiaları gündemde",
+   "s": "Güney Kıbrıs'ta polis merkezinden kaçan iki yabancı tutukludan biri yakalanırken, terör bağlantısı iddiaları olan 25 yaşındaki Afgan uyruklu şahıs için geniş çaplı arama başlatıldı.",
+   "p": [
+    "Rum Polis Müdürü Themistos Arnautis, Mağusa Polis Müdürlüğü hücrelerinden dün gece kaçan 25 ve 24 yaşlarındaki iki yabancı tutukluyla ilgili detaylı bir olay raporu istedi. Arnautis, polis teşkilatını sarsan bu yeni vakadaki nedenlerin ve koşulların şeffaf bir şekilde ortaya çıkarılmasını hedefliyor.",
+    "Kaçanlardan 25 yaşındaki Afganistan uyruklu şahsın henüz izine rastlanmadı. Rum makamları, firariyi bulmak amacıyla bir Kriz Yönetim Merkezi kurarak geniş çaplı bir insan avı başlattı. Söz konusu şahsın Güney Kıbrıs topraklarından sınır dışı edilmesine yönelik bir karar bulunduğu belirtildi.",
+    "Uyuşturucu ticareti suçlamasıyla tutuklu bulunan 24 yaşındaki diğer firari ise dün gece tespit edilerek yakalandı. Yakalanan şahıs, tutukluluk kararının çıkarılması amacıyla Mağusa Bölge Mahkemesi'ne sevk edildi.",
+    "Rum makamları, aranan firari Ahmad Zafar Rasooli'nin güncel bir fotoğrafını kamuoyuyla paylaştı. Vatandaşlardan, şahsın yerini bilenlerin Mağusa TAE'sine 23-803040 numaralı telefondan, en yakın polis karakoluna veya 1460 numaralı Vatandaş Hattı'na bilgi vermeleri istendi.",
+    "Afganistan uyruklu 25 yaşındaki Ahmad Zafar Rasooli'nin, 10 Aralık 2026 Perşembe günü Paralimni tutukevinden kaçtığı bildirildi. Rum Polis Sözcüsü Byron Vyronas, Paralimni tutukevinin son teknoloji kontrol ve güvenlik sistemlerine sahip modern bir bina olduğunu vurguladı.",
+    "Sözcü Vyronas, firarinin \"tehlikeli bir aranan kişi\" olduğu yönündeki bilgilere yorum yapmayı reddetti. Ayrıca operasyonel nedenleri gerekçe göstererek, olay anında görev yapan polis memurlarının sayısını açıklamadı.",
+    "Vyronas, 25 yaşındaki şahsın Ağustos ayında Mağusa bölgesindeki bir daireye yapılan baskınla yasa dışı ikamet nedeniyle yakalandığı ve terör ağıyla bağlantılı olduğuna dair ciddi bilgiler olduğu yönündeki haberleri doğrulamadı. Sözcü, delil yetersizliği nedeniyle şahıs hakkında herhangi bir dava açılmadığını belirtti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta güvenlik zafiyeti ve firari bir şahsın aranması.",
+    "Firarinin terör örgütleriyle bağlantılı olabileceği iddialarının yarattığı endişe.",
+    "Modern güvenlik sistemlerine sahip bir merkezden kaçışın ardından başlatılan soruşturma."
+   ],
+   "t": "2026-12-11T09:44:23.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/katazitoymenos-afganistan-tromokratis.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-whaoug"
+   ]
+  },
+  {
+   "id": "gn-1wgjgcv",
+   "kat": "Güney",
+   "b": "Silvia Mavropoulou'dan göz alıcı yılbaşı yemeği ve şık tarzı",
+   "s": "Silvia Mavropoulou, sevdiği kişileri ağırladığı atmosferik yılbaşı yemeği ve zarif tarzıyla dikkat çekti.",
+   "p": [
+    "Silvia Mavropoulou, tamamen bayram atmosferine büründüğü bu günlerde, sevdiği kişileri oldukça atmosferik ve her ayrıntısı özenle düşünülmüş bir yılbaşı yemeğinde ağırladı.",
+    "Düzenlediği davet, sofistike art de la table düzenlemeleri ve dikkat çeken dekoratif detaylarıyla göz doldurdu.",
+    "Mavropoulou, bu özel gece için tercih ettiği tüylü saten elbisesiyle katılımcılardan tam not alırken, bayram kombinleri arayanlar için de ilham kaynağı oldu.",
+    "11 Aralık 2026 tarihinde yayımlanan detaylara göre, bu zarif buluşma magazin gündeminde geniş yankı uyandırdı."
+   ],
+   "n": [
+    "Yılbaşı döneminde parti ve davet organizasyonları için ilham arayanlar açısından örnek bir etkinlik sunuyor.",
+    "Moda dünyasını takip edenler için bayram kombinlerine yönelik şık ve trend bir alternatif oluşturuyor."
+   ],
+   "t": "2026-12-11T09:44:06.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/HELLO-PHOTO.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1wgjgcv"
+   ]
+  },
   {
    "id": "gn-eztan5",
    "kat": "Güney",
@@ -5356,133 +5479,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1csc89g"
-   ]
-  },
-  {
-   "id": "gn-169nt46",
-   "kat": "Güney",
-   "b": "Βουλγαρικό έγγραφο και απειλές στη Λεμεσό για υπόθεση δολοφονίας",
-   "s": "Güney Kıbrıs'ta bir cinayet planıyla ilgili tanığı para vererek ifade değiştirmeye zorladığı iddia edilen, aralarında bir avukat ve bir polis memurunun da bulunduğu dört kişi tutuklandı.",
-   "p": [
-    "36 yaşındaki Bulgar uyruklu şahıs, ifadesini değiştirmesi için kendisine 30 bin euro teklif edildiğini ve tehdit edildiğini polise şikâyet etti. İfadesine göre bir avukat kendisine, ilk ifadesini geri almasını sağlayacak Bulgarca bir belge sundu; ancak avukat suçlamaları reddetti. Olayla ilgili olarak aralarında bir avukat ve bir polis memurunun da bulunduğu dört kişi gözaltına alınırken, Polis sekiz günlük tutukluluk talep etti ve zanlıların avukatlarının itiraz etmesi bekleniyor.",
-    "Givorgu Ksiuruppas'ın öldürülmesi planıyla bağlantılı yeni davanın odağında, 36 yaşındaki Bulgar tutuklunun \"Angel\" ve \"Bader\" adlı kişileri tanımadığını, polise verdiği ilk ifadesinden pişmanlık duyduğunu ve yeni beyanı baskı altında kalmadan kendi iradesiyle yaptığını beyan etmesinin istendiği iki sayfalık daktiloyla yazılmış Bulgarca bir belge yer alıyor. Aynı zamanda mahkemede aktarıldığı üzere, 36 yaşındaki şahıs maddi menfaat teklifinin yanı sıra \"Lefkoşa'dan Limasol'a\" nerede olursa olsun sorun yaşayacağına dair tehditler aldığını da bildirdi.",
-    "Olayla ilgili olarak 41 ve 37 yaşlarındaki iki tutuklu, 39 yaşındaki avukat Alexandros Kleridis ve 49 yaşındaki bir polis memuru olmak üzere dört kişi tutuklandı. Polis; yargı sürecine müdahale, tanıkları etkileme, yalancı şahitliğe teşvik ve polis hücrelerine cep telefonu sokulması suçlarını araştırıyor. Limasol Kaza Mahkemesi'nde sunulan bilgilere göre her şey 4 Aralık'ta, 36 yaşın andaki tutuklunun hücre arkadaşlarından birinin Limasol Polis Müdürlüğü hücrelerinin avlusunda kendisine yaklaşarak kendisi için \"bir mesaj geldiğini\" ve ifadesini değiştirmesi halinde 30 bin euro alacağını söylemesiyle başladı.",
-    "36 yaşındaki şahıs güvence olarak avans talep etti ve hücre arkadaşı kendisine 5 bin euro güvence sağlanacağını belirtti. Önümüzdeki günlerde Bulgar tutuklu, soruşturma ekibini bilgilendirmek için zaman kazanmaya çalışarak çeşitli bahaneler öne sürdü. 6 Aralık'ta 36 yaşındaki şahsa bir avukatın ziyaretçisi olduğu bildirildi. Bu kişi, hücrelerde cep telefonu bulunmasıyla ilgili son olayda Ksiuruppas'ın avukatı olarak tanıdığı Alexandros Kleridis'ti.",
-    "36 yaşındaki şahsın ifadesine göre avukat kendisine söz konusu Bulgarca belgeyi sundu ve imzalamasını istedi. Ksiuruppas'ın ziyaretten haberi olup olmadığını sorduğunda, avukatın bunun aralarında kalacağını söylediği iddia edildi. Mahkemeye sunulan belgede belirtildiği üzere avukat, tutukluyu üç kez daha ziyaret etti; ikisi 7 Aralık'ta, biri 8 Aralık'ta gerçekleşti. Son ziyarette avukatın, Ksiuruppas'ın \"kendi kanı gibi\" olduğunu ve kendisine zarar vermeyeceğini söylediği öne sürüldü.",
-    "Bu arada 36 yaşındaki şahsın hücre arkadaşı, parayı gönderecek olan kişinin imzalamadığı için sinirlenmeye başladığını iddia etti. İddiaya göre bunu, avans olarak 10 bin euro ödenmesi yönünde karşı teklif ve \"gecenin patronuna\" atıfta bulunulan yeni bir tehdit takip etti. Polis tarafından, avukata hücrelerde iki kez eşlik eden tasdik memurundan temin edilen yazılı ifade ise ayrı bir ilgi uyandırıyor.",
-    "Polisin elindeki ifadeye göre tasdik memuru, 7 Aralık'ta avukatın kendisine biri Bulgarca, diğeri ise Yunanca çevirisi olduğu söylenen iki basılı sayfa gösterdiğini ifade etti. Avukat Alexandros Kleridis yazılı olarak sorgulandığında iddiaları reddetti. Polis memuruyla ilgili olarak ise, memurun üzerinden üç cep telefonu alındığı, tutuklandığında \"Öyle bir şey yok\" yanıtını verdiği ve sorgusunda susma hakkını kullandığı kaydedildi."
-   ],
-   "n": [
-    "Yargı sürecine müdahale ve tanık baskısı iddialarının yargı sistemi açısından ciddiyetini ortaya koymaktadır.",
-    "Bir avukat ve bir polis memurunun da aralarında bulunduğu dört kişinin tutuklanması davanın boyutlarını gözler önüne sermektedir.",
-    "Hücrelere yasadışı cep telefonu sokulması ve tehdit iddiaları cezaevi güvenliği konusundaki soru işaretlerini artırmaktadır."
-   ],
-   "t": "2026-12-10T12:05:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573192/kliridis_dikastirio_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-169nt46"
-   ]
-  },
-  {
-   "id": "gn-wn3rx",
-   "kat": "Güney",
-   "b": "Xiourouppa Davası: Dört Şüphelinin Tutukluluk Süreci Mahkemede Görülecek",
-   "s": "Güney Kıbrıs'ta Xiourouppa davasıyla bağlantılı olarak tutuklanan dört şüphelinin tutukluluk talebiyle ilgili süreç mahkemede yürütülecek. Mahkeme, şüphelilerden biri olan polisin bulunduğu hastanede duruşma yapılması talebini reddetti.",
-   "p": [
-    "Xiourouppa davasıyla bağlantılı olan ve bir tutukluya nüfuz etme girişimiyle ilgili yürütülen soruşturma kapsamında, dört şüphelinin tutukluluk taleplerinin değerlendirileceği süreç mahkemede gerçekleştirilecek. Mahkeme, şüphelilerden biri olan ve şu an hastanede tedavi gören 49 yaşındaki polis memurunun bulunduğu yerde duruşma yapılması yönündeki talebi reddetti.",
-    "Duruşmanın gerçekleştirileceği mekan konusunda, iddia makamı ile savunma avukatları arasında ciddi bir görüş ayrılığı yaşandı. Bu anlaşmazlığın ardından mahkeme, sürecin hastane ortamında değil, doğrudan mahkeme salonunda yürütülmesine karar verdi.",
-    "49 yaşındaki polis memurunun avukatı, müvekkilinin fiziksel olarak duruşmada hazır bulunmadan sürecin yürütülmesini kabul ettiğine dair yazılı bir onay belgesini mahkeme heyetine sundu. Bununla birlikte, bir doktorun verdiği sözlü talimata atıfta bulunularak, şüphelinin mevcut sağlık durumunun, duruşmanın yapılacağı yer neresi olursa olsun katılım göstermesine imkan vermediği ifade edildi.",
-    "Savunma avukatları, yargılama sürecinin kamuya açıklık ilkesinin korunması ve medya temsilcilerinin duruşmaya sorunsuz bir şekilde katılım göstermesi konusundaki endişelerini mahkemeye iletti. Avukatlar ayrıca, mahkeme heyetinin gereksiz yere zahmete sokulmaması ve sürecin daha verimli ilerlemesi gerektiğini savundu.",
-    "Hukuk Servisi'ni temsil eden savcı, Anayasa'da yer alan ve şüphelinin mahkeme huzurunda bizzat bulunması gerektiğini belirten hükme dikkat çekti. Savcı, şüphelinin üçüncü bir kişi tarafından temsil edilmesinin anayasal gereklilikleri karşılamadığını ve şüphelinin bizzat orada olması gerektiğini vurguladı.",
-    "Mahkeme, her iki tarafın sunduğu karşıt görüşleri ve hukuki argümanları detaylı bir şekilde değerlendirmek amacıyla duruşma sürecine geçici bir ara verdi. Aranın ardından yeniden toplanan mahkeme, duruşmanın hastanede yapılmasına yönelik talebi kesin olarak reddederek sürecin mahkemede devam edeceğine hükmetti."
-   ],
-   "n": [
-    "Xiourouppa davasıyla bağlantılı kritik bir soruşturmanın seyri belirleniyor.",
-    "Güney Kıbrıs'ta bir polis memurunun da dahil olduğu şüphelilerin hukuki durumu netleşiyor.",
-    "Anayasal haklar ve duruşma usulleri arasındaki çatışma yargıya taşındı."
-   ],
-   "t": "2026-12-10T11:53:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573175/dikastirio_lemesoy.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-wn3rx"
-   ]
-  },
-  {
-   "id": "gn-16vccld",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs Menkul Kıymetler Borsası Dört Şirketin Hisselerindeki Askıya Almayı Uzattı",
-   "s": "Güney Kıbrıs Menkul Kıymetler Borsası, finansal raporlarını yayımlamadıkları gerekçesiyle dört şirketin hisselerindeki işlem askıya alma kararını uzattı.",
-   "p": [
-    "Güney Kıbrıs Menkul Kıymetler Borsası, aralarında A. Tsokkos Hotels Public Ltd ve Dome Investments Public Company Ltd şirketlerinin de bulunduğu dört şirketin hisselerindeki işlem askıya alma kararının süresini uzattı. Bu adım, şirketlerin piyasa düzenlemeleri gereğince sunulması gereken güncel finansal raporlarını yayımlamaması sonrasında atıldı. Perşembe günü duyurulan karar, Kıbrıs Menkul Kıymetler ve Borsa Komisyonunun talimatı doğrultusunda alındı. Komisyon, borsaya hisse askıya alma işlemlerinin devam etmesi talimatını verdi.",
-    "Söz konusu askıya alma kararı 14 Aralık 2026 tarihinde başlayacak ve şirketlerin raporlama yükümlülüklerini yerine getirmelerine kadar sürecek. Bu durum en geç 26 Şubat 2027 tarihine kadar devam edecek. Karardan etkilenen diğer şirketler ise Toxotis Investments Public Ltd ve Karyes Investment Public Company Ltd olarak açıklandı. Bu şirketlerin tamamının hisseleri Güney Kıbrıs Menkul Kıymetler Borsasının Düzenlenmiş Piyasası'nda işlem görüyor.",
-    "Piyasa denetleme kurumu bu kararı, 2017 tarihli Yatırım Hizmetleri ve Faaliyetleri ile Düzenlenmiş Piyasalar Kanunu'nun ilgili maddesi uyarınca aldı. Düzenleyici kurum, şirketlerin eksik finansal bilgileri yayımlama yükümlülüklerini yerine getiremediğini belirtti. Bu eksiklik sebebiyle yatırımcıların şirketlerin finansal durumu hakkında gerekli bilgilere ulaşamadığı ifade edildi.",
-    "En geniş raporlama gecikmesi ise Toxotis Investments şirketinde yaşanıyor. Bu şirket, üç mali yıla yayılan toplam beş finansal raporunu yayımlamadı. Yayımlanmayan raporlar arasında 30 Haziran 2024 tarihinde sona eren altı aylık döneme ait yarı yıl finansal raporu ile 31 Aralık 2024 tarihinde sona eren yıla ait yıllık finansal rapor bulunuyor. Ayrıca şirketin 30 Haziran 2025 ile 30 Haziran 2026 tarihlerinde sona eren altı aylık dönemlere ait yarı yıl raporları ve 31 Aralık 2025 tarihli yıllık raporu da eksik listesinde yer alıyor.",
-    "Bunun yanı sıra A. Tsokkos Hotels, Dome Investments ve Karyes Investment şirketlerinin her biri ikişer adet finansal bilgiyi yayımlamadı. Bu şirketler 31 Aralık 2025 tarihinde sona eren yıla ait yıllık finansal raporları ile 30 Haziran 2026 tarihinde sona eren altı aylık döneme ait yarı yıl finansal raporlarını sunmadı. Uygulanan askıya alma tedbirleri, şirketler eksik bildirim gerekliliklerini yerine getirinceye kadar yürürlükte kalacak. Bu süreç en geç 26 Şubat 2027 tarihine kadar olan son tarihle sınırlı olacak.",
-    "Denetleme kurumu, gerekli bilgilerin yayımlanmamasının yatırımcıları mahrum bıraktığını vurguladı. Yatırımcıların şirketlerin mali durumunu değerlendirmek için gerekli güncellemelerden yoksun kaldığı belirtildi. Alınan bu karar, düzenlenmiş piyasalarda işlem gören şirketler açısından zamanında finansal açıklama yapmanın ve şeffaflığın önemini ortaya koyuyor. Yatırımcıların finansal performansı, riskleri ve yatırım kararlarını değerlendirebilmek için yayımlanan hesaplara bağımlı olduğu bir kez daha hatırlatıldı."
-   ],
-   "n": [
-    "Yatırımcıların şirketlerin mali durumunu ve risklerini doğru değerlendirebilmesi için finansal şeffaflığın kritik önem taşıdığını gösterir.",
-    "Hisse senetleri piyasasında düzenlemelere uymayan şirketlere yönelik denetimlerin ve yaptırımların süreci hakkında bilgi verir."
-   ],
-   "t": "2026-12-10T11:39:34.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/02/Cyprus-Stock-Exchange-CSE-upscaled.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-16vccld"
-   ]
-  },
-  {
-   "id": "gh-1aui9s",
-   "kat": "Kıbrıs",
-   "b": "6 Aralık 2026 Erken Genel Seçim Sonuçları ve Siyasi Analiz",
-   "s": "KKTC'de 6 Aralık 2026 tarihinde gerçekleştirilen erken genel seçimler, partilerin oy oranlarındaki değişimlerin yanı sıra seçmen davranışlarındaki yeni yönelimleri ortaya çıkardı.",
-   "p": [
-    "6 Aralık 2026 tarihinde yapılan erken genel seçimler, KKTC siyasetinde önemli bir değişim sürecini başlattı. Seçim sonuçları, sadece partilerin aldığı oylardaki farklılaşmayı değil, aynı zamanda toplumsal beklentilerde ve seçmen tercihlerinde oluşan yeni dinamikleri de gözler önüne serdi. Analizler, partilerin oy kayıplarının ve yükselişlerinin nedenleri ile elde edilen desteğin kalıcılığına odaklanıyor.",
-    "Ulusal Birlik Partisi'nin seçimlerdeki başarısızlığı üç temel nedene dayandırılıyor. Kamu kaynaklarının belirli çevreye aktarıldığı iddiaları, sahte reçete ve diploma dosyaları ile ihale süreçlerindeki tartışmalar kamu yönetimine olan güveni sarstı. Bu meselelerin şeffaf ve sonuç odaklı soruşturmalarla aydınlatılamaması, seçmen nezdinde ciddi bir hesap verebilirlik sorunu yarattı.",
-    "UBP'nin kendisini Türkiye ile ilişkilerde tek yetkin adres olarak konumlandırıp yürüttüğü korku siyaseti de seçmende karşılık bulmadı. Diğer partilerin iktidara gelmesi durumunda mali kaynakların kesileceği ve Türkiye ile ilişkilerin bozulacağı yönündeki propagandalar ters tepti. Ayrıca, seçilen 18 milletvekilinin neredeyse tamamının eski isimlerden oluşması, partinin değişime direndiği algısını güçlendirdi.",
-    "Aynı isimlerin tekrar seçilmesi, siyasi niteliklerden ziyade seçmenle milletvekilleri arasında kurulan yerleşik ilişki ağları ve menfaat odaklı siyaset anlayışıyla açıklanıyor. Bu yapısal sorun sadece UBP'de değil, farklı düzeylerde diğer partilerde de görülüyor. Bu durumun aşılması için milletvekilliğine anayasal bir düzenleme ile dönem sınırlaması getirilmesi gerektiği vurgulanıyor.",
-    "Yeniden Doğuş Partisi, köken siyaseti ve yerelleşememe sorunu nedeniyle beklentilerin altında kaldı. Göçmenlik ve Türkiyelilik vurgusu belirli bir kesime hitap etse de, yerli-göçmen ayrımını aşan yerel bir siyasal dil ve yeni bir manifesto geliştirilemedi. Parti yöneticilerinin geçmişteki köken siyaseti açıklamaları, toplumdaki algıyı değiştirecek somut adımlarla desteklenmedi.",
-    "YDP'de genel başkan, genel sekreter ve genel başkan yardımcıları arasındaki liderlik rekabetinin genel seçim sürecine taşınması seçmende güven kaybına yol açtı. Parti içi hesaplaşmaların toplumsal beklentilerin önüne geçmesi, seçmenlerin partiyi sandıkta cezalandırmasına neden oldu. Ancak bu iç rekabetin bir sonucu olarak Eda Yenen'in 14. sıradan Meclis'e girmesi, kadın temsilinin artması açısından önemli bir gelişme oldu.",
-    "Cumhuriyetçi Türk Partisi, oy oranını yüzde 40,18'e yükselterek önemli bir başarı elde etti. Bu artış sadece geleneksel tabandan değil, mevcut iktidara tepki duyan ve Türkiye kökenli Kıbrıslı Türklerin yoğun yaşadığı bölgelerdeki seçmenlerden geldi. Muhafazakâr ve mütedeyyin kesimlerin desteği, CTP'nin farklı toplumsal gruplarla kalıcı bağlar kurabileceğini gösterdi."
-   ],
-   "n": [
-    "KKTC'deki siyasi dengelerin nasıl değiştiğini ve seçmen eğilimlerini ortaya koyuyor.",
-    "Siyasi partilerin yönetim hatalarının ve toplumsal beklentilerin sandığa nasıl yansıdığını açıklıyor.",
-    "Meclis'te kadın temsilinin artması ve milletvekilliği dönem sınırlaması gibi yapısal önerileri gündeme taşıyor."
-   ],
-   "t": "2026-12-10T11:37:27.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/a2164c54-fe85-466f-b3fe-c3d42a7ef51c.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "1aui9s"
-   ]
-  },
-  {
-   "id": "gn-foewj2",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Sahte Kaza Operasyonu: 6 Kişi Gözaltına Alındı",
-   "s": "Güney Kıbrıs'ta sigorta tazminatı almak amacıyla kurgulanan sahte bir trafik kazasıyla ilgili düzenlenen operasyonda altı kişi yakalanırken, bir kişinin daha arandığı bildirildi.",
-   "p": [
-    "Organize Suçlarla Mücadele Daire Başkanlığı (DAOE), 2 Kasım tarihinde Kavo Greko Bulvarı'nda meydana gelen sahte trafik kazasıyla ilgili geniş kapsamlı bir operasyon gerçekleştirdi. Perşembe günü sabah saatlerinde Gazimağusa bölgesinde başlatılan operasyon sonucunda altı Rum asıllı Kıbrıslı gözaltına alındı. Soruşturma kapsamında en az bir kişinin daha şüpheli olduğu belirlendi.",
-    "Söz konusu kaza, sigorta şirketinden tazminat almak amacıyla kurgulandı. Kazaya, 41 yaşındaki bir kadına ait olan ve 43 yaşındaki eşi tarafından kullanılan bir araç ile 35 yaşındaki bir kişinin kullandığı kiralık bir araç karıştı. Yapılan incelemelerde, kiralık aracın 57 yaşındaki bir şahsa ait olan bir şirketten kiralandığı tespit edildi.",
-    "Soruşturmalar derinleştirildiğinde kazanın kurgu olduğu yönünde ciddi şüpheler oluştu ve 51 ile 47 yaşlarındaki iki kişinin daha olaya karıştığına dair tanıklıklar elde edildi. Tüm şüpheliler hakkında yakalama kararı çıkarılarak gözaltına alınan kişiler, Ayia Napa, Derinya, Ormideia ve Sotira bölgelerinde yakalandı. Gözaltına alınan şahısların 11 Aralık Cuma günü Gazimağusa Bölge Mahkemesi'ne çıkarılması bekleniyor.",
-    "Şüpheliler hakkında ağır suçlamalar yöneltiliyor. Bu suçlamalar arasında ağır bir suç işlemek için komplo kurmak, dolandırıcılık, sahte beyanlarla mal edinme girişimi, evrakta sahtecilik ve sahte belgeyi dolaşıma sokma yer alıyor. Ayrıca şahısların suç örgütüne üye olmak, kasıtlı zarar vermek, ihmalkar davranışlar sergilemek, dikkatsiz araç kullanmak ve kara para aklama yasasını ihlal etmekle suçlandıkları belirtildi.",
-    "Operasyon kapsamında Gazimağusa ve Larnaka bölgelerindeki çeşitli adreslerde mahkeme kararıyla aramalar yapıldı. Aramalar sırasında incelenmek üzere çok sayıda delil toplandı ve sahte kazada kullanıldığı düşünülen araçlar mercek altına alındı. Soruşturmanın devamında yeni isimlerin ortaya çıkabileceği ve ek delillerin aranacağı ifade edildi.",
-    "Polis ekiplerinin, belirli kişilerin sigorta şirketlerini kandırarak para almak amacıyla uzun süredir trafik kazaları kurguladığına dair istihbarata sahip olduğu öğrenildi. Bu nedenle soruşturma süreci yüksek gizlilik altında yürütüldü. Emniyet birimleri, olayın arkasında organize bir şebekenin olduğunu değerlendiriyor.",
-    "Soruşturma ekibi, benzer yöntemlerle gerçekleştirilmiş olabilecek diğer trafik kazalarını da incelemeye aldı. Diğer yol kazalarının da sahte olup olmadığının tespit edilmesi için detaylı araştırmalar yapılıyor. Bu kapsamda, şebekenin geçmişteki faaliyetlerinin ve diğer olası bağlantılarının ortaya çıkarılması hedefleniyor."
-   ],
-   "n": [
-    "Sigorta dolandırıcılığına karşı yürütülen organize suçla mücadele operasyonunun boyutlarını göstermesi.",
-    "Kurgu kazalar yoluyla sigorta şirketlerini dolandırmaya çalışan bir şebekenin ortaya çıkarılması.",
-    "Olayın sadece tek bir kaza ile sınırlı kalmayıp diğer kazaların da inceleme altına alınması."
-   ],
-   "t": "2026-12-10T11:36:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573165/astynomia_768x463.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-foewj2"
    ]
   }
  ]
