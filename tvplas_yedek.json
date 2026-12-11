@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-11T05:57:32.909Z",
+ "guncel": "2026-12-11T06:11:26.338Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1qhjn1s",
+   "kat": "Güney",
+   "b": "Lefkoşa'da Yeni Sınır Kapıları İçin Anlaşma: Belediye Başkanları Kararı Karşıladı",
+   "s": "New York'ta gerçekleşen üçlü görüşme sonucunda Lefkoşa'da iki yeni sınır kapısının açılması kararlaştırıldı. Karar, her iki tarafın belediye başkanları tarafından memnuniyetle karşılandı.",
+   "p": [
+    "Lefkoşa Belediye Başkanları Haralambos Prontzos ve Mehmet Harmanzi, Mia Milia ile Aglantzia, Pyroi ve Athienou güzergahlarında iki yeni sınır kapısının açılmasına yönelik anlaşmayı olumlu bir gelişme olarak değerlendirdi. New York'ta düzenlenen üçlü görüşmede varılan bu mutabakatın, özellikle Agios Dométios sınır kapısındaki yoğunluğu azaltması ve günlük ulaşımı kolaylaştırması bekleniyor.",
+    "Rum Belediye Başkanı Haralambos Prontzos, alınan kararın Rum ve Türk Kıbrıslılar arasındaki temasları genişleterek güven ortamını pekiştireceğini belirtti. Yeni geçiş noktalarının her ikisinin de belediye sınırları içerisinde yer aldığını vurgulayan Prontzos, uygulama sürecine destek vermek için teknik detaylar ve uygulama yöntemleri konusunda bilgilendirme beklediklerini ifade etti.",
+    "Prontzos ayrıca, yeni kapıların işletmeye alınmasının Agios Dométios noktasındaki trafik yükünü hafifleteceğini dile getirdi. Belediye olarak bu yönde önemli çabalar sarf ettiklerini ve Athienou bölgesine yönelik dayanışma gösterdiklerini hatırlatan Prontzos, bu gelişmenin müzakerelerin yeniden başlamasına katkı sağlamasını umduğunu ve Kıbrıs sorununun genel çözümünün asıl hedef olduğunu vurguladı.",
+    "Türk Kıbrıslı Lefkoşa Belediye Başkanı Mehmet Harmanzi ise New York'taki üçlü görüşmede Mia Milia ile Kiratsikoi ve Eilenze geçiş noktaları için varılan anlaşmayı selamladı. Geçişlerin yaklaşık yüzde 70'inin Lefkoşa bölgesinde gerçekleştiğine dikkat çeken Harmanzi, Mia Milia kapısının açılmasının başkent için önemli bir nefes aldırıcı olacağını belirtti.",
+    "Harmanzi, Mia Milia'nın açılmasının, Türk tarafında Metehan olarak bilinen Agios Dométios sınır kapısındaki yoğunluğun azaltılmasına somut bir katkı sunacağını ifade etti. İki liderin çabalarıyla atılan bu adımların Kıbrıs'ı genel bir çözüme daha da yaklaştıracağını belirten Harmanzi, kararın en kısa sürede hayata geçirilmesi için yeni hükümete her türlü desteği vereceğini beyan etti.",
+    "Birleşmiş Milletler Genel Sekreteri Antonio Guterres, New York'taki toplantı sonrası yaptığı açıklamalarda, ölü bölgeden geçecek olan sınır kapısının yönetimine dair detaylar paylaştı. Guterres, ölü bölge içerisindeki bu kısmın üç kilometreden biraz daha uzun olduğunu ve bu alanın UNFICYP tarafından devriye gezilerek denetleneceğini açıkladı.",
+    "Olası olayların yönetimiyle ilgili olarak Guterres, Rum vatandaşlarla ilgili bir durumda barış gücünün Rum polisini, Türk Kıbrıslılarla ilgili bir durumda ise Türk Kıbrıs komitesini bilgilendireceğini belirtti. Her iki toplumdan üyelerin karıştığı olaylarda ise koordinasyonu ve durum yönetimini sağlamak amacıyla Ortak İletişim Merkezi'nin devreye sokulacağı ifade edildi."
+   ],
+   "n": [
+    "Lefkoşa'daki sınır kapılarının yoğunluğunun azaltılması ve günlük ulaşımın kolaylaşması.",
+    "Rum ve Türk Kıbrıslılar arasındaki sosyal temasların artırılarak güven ortamının oluşturulması.",
+    "Yeni geçiş noktalarının yönetimi için UNFICYP ve Ortak İletişim Merkezi üzerinden koordinasyon mekanizmasının kurulması."
+   ],
+   "t": "2026-12-11T06:01:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573565/proyntzos_kharmantzi_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1qhjn1s"
+   ]
+  },
   {
    "id": "gn-1px1csv",
    "kat": "Güney",
@@ -5450,32 +5476,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-kadq12"
-   ]
-  },
-  {
-   "id": "gn-1dwvp2q",
-   "kat": "Güney",
-   "b": "Kayıtdışı Çalışma Borçlarının Silinmesi İçin Nihai Formül 2027'ye Ertelendi",
-   "s": "Güney Kıbrıs'ta kayıtdışı çalışma nedeniyle biriken 64,3 milyon avroluk borcun silinmesine ilişkin nihai formülün belirlenmesi Ocak 2027 tarihine ertelendi.",
-   "p": [
-    "Rum Temsilciler Meclisi Çalışma Komitesi'nde Salı günü gerçekleştirilen görüşmelerde, kayıtdışı çalışma kaynaklı borçların silinmesi konusunda siyasi partiler arasında uzlaşma sağlanamadı. İşverenlerin idari para cezalarını ödememesi ve ödenmeyen cezaların günlük 50 avro artması nedeniyle biriken 64,3 milyon avroluk borcun silinmesine yönelik nihai formülün belirlenmesi Ocak 2027'ye bırakıldı.",
-    "Rum Çalışma Bakanlığı'nın sunduğu nihai teklife göre, borçluların kendilerine uygulanan ilk idari para cezasının iki katını altı ay içinde ödemeleri durumunda geri kalan borçlar derhal silinecek. Toplamda 706 işverenin 73 milyon avro borcu bulunduğu ve hazırlanan yasata göre bu tutarın 64,3 milyon avroluk kısmının silinmesinin öngörüldüğü belirtildi.",
-    "AKEL partisi, borçların karşılıksız olarak silinmesine karşı çıkarak 12 farklı değişiklik önerisinde bulundu. Parti, birikmiş ek yüklerin silinmemesini ve borç ödemelerinin, vadesi geçmiş borçlar planında olduğu gibi aylık taksitlerle yapılmasını talep ediyor. Ayrıca, idari para cezası için getirilen üst sınırın geriye dönük olarak uygulanmaması gerektiğini savunuyor.",
-    "AKEL'in önerisine göre, kayıtdışı çalışma borcu olan işverenler, Sosyal Sigortalar Müdürü'ne başvurarak borçlarını 54 taksiti geçmeyecek eşit aylık ödemelerle kapatabilecek. Yeni yasal çerçeve onaylandıktan dört ay sonra yapılacak bu başvurularla, işveren plan şartlarına uyduğu sürece günlük idari para cezası artışları durdurulacak. Bu plana dahil olanların güncel sosyal sigorta primlerini zamanında ödemeleri ve mevcut vadesi geçmiş borçlarını kapatmaları şart koşuluyor.",
-    "Ödeme planında herhangi bir taksitin üç ayı aşacak şekilde geciktirilmesi veya sigorta primlerinin ödenmemesi durumunda düzenleme iptal edilecek ve tüm borçlar derhal tahsil edilecek. Ancak işveren düzenlemeye uyduğu sürece, borçların tahsili için yeni hukuki önlemler alınmayacak ve mevcut yargı süreçleri askıya alınacak.",
-    "AKEL ayrıca, borç ödeme planına dahil olmanın borçların silinmesi anlamına gelmediğini vurguluyor. Düzenlemeye uymayan işverenlerin üçüncü ülkelerden işçi çalıştırma izni alamaması ve kamu projelerinden men edilmesi öneriliyor. DISY partisi ise kendi değişiklik önerisinde, borçluların ilk cezanın üç katını ödemesi halinde kalan borçların silinmesini, kural ihlali yapanların ise kamu ihalelerine katılamamasını ve yabancı işçi çalıştırma izni alamamasını teklif ediyor.",
-    "İki parti, sunulan değişiklik önerilerinin çoğunda ortak noktalar tespit etti. Nihai bir çözüme ulaşmak amacıyla her iki partinin önerilerinin birleştirilmesi ihtimalinin bulunduğu ifade edildi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta kayıtdışı çalışma nedeniyle oluşan milyonlarca avroluk kamu alacağının nasıl tahsil edileceği veya silineceği belirleniyor.",
-    "Yüzlerce işvereni etkileyen yeni yasal düzenleme, sosyal sigorta primleri ve idari para cezalarının ödeme yöntemlerini yeniden şekillendiriyor.",
-    "Siyasi partiler arasındaki görüş ayrılıkları, borç silme ve ödeme planları konusunda farklı yaklaşımların olduğunu gösteriyor."
-   ],
-   "t": "2026-12-10T07:40:19.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/06/adiloti-ergasia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1dwvp2q"
    ]
   }
  ]
