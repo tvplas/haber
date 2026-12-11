@@ -1,7 +1,105 @@
 {
- "guncel": "2026-12-11T11:11:52.479Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-11T11:43:28.742Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-m8deq0",
+   "kat": "Güney",
+   "b": "1974 kayıplarının çocukları için kurumsal tanınma süreci başlıyor",
+   "s": "Rum İçişleri Bakanlığı, 1974 yılındaki harekatta kaybolan kişilerin çocuklarının özel bir statüyle tanınmasını öngören yasa tasarısını kamuoyu görüşüne açtı.",
+   "p": [
+    "Rum İçişleri Bakanlığı, '2027 Kayıp Çocukları Sicili Oluşturulması Yasası' başlıklı yasa tasarısının kamuoyu istişaresine sunulduğunu duyurdu. Bu tasarı, 1974 yılındaki Türk harekatı sırasında kaybolan kişilerin çocuklarının, mağduriyet yaşayan ayrı bir grup olarak kurumsal düzeyde tanınmasını hedefliyor.",
+    "Tasarı kapsamında, Rum İçişleri Bakanlığı'nın yetkisi altında resmi bir 'Kayıp Çocukları Sicili' oluşturulması ve bu sicilin güncel tutulması planlanıyor. Bu düzenleme ile söz konusu kişilere yönelik hedeflenmiş kamu destek politikalarının oluşturulması ve uygulanması amaçlanıyor. Ayrıca sicildeki verilerin, yetkili makamlar tarafından diğer yasal amaçlar doğrultusunda kullanılması öngörülüyor.",
+    "Yasa tasarısının hükümleri, sicilin kurulması, tutulması ve işletilmesine dair yasal bir zemin oluşturuyor. Tasarıda, sicile kayıt için başvuru yapılması ve bu başvuruların incelenmesine dair net bir idari prosedür belirleniyor. Başvurunun reddedilmesi durumunda ise kişilere itiraz hakkı tanınıyor.",
+    "Sicilde yer alan verilerin düzenli ve kendiliğinden güncellenmesi de tasarının maddeleri arasında yer alıyor. Bu süreç, kişisel verilerin işlenmesine karşı bireylerin korunmasına yönelik yürürlükteki yasal çerçeveye tam uyum içerisinde gerçekleştirilecek.",
+    "Rum İçişleri Bakanlığı, söz konusu yasa tasarısı hakkındaki görüş ve önerilerin 4 Ocak 2027 Cuma gününe kadar iletilmesi çağrısında bulundu. Bu süreç, yasal düzenlemenin nihai halini alması öncesinde kamuoyunun katılımına olanak tanıyor."
+   ],
+   "n": [
+    "1974 yılındaki kayıpların çocukları için ilk kez özel bir kurumsal sicil ve statü oluşturuluyor.",
+    "Tasarı, bu kişilere yönelik devlet destekli özel politikaların geliştirilmesine olanak sağlayacak.",
+    "İdari süreçlerin şeffaflaştırılması ve itiraz hakkı gibi yasal güvencelerle mağduriyetlerin giderilmesi hedefleniyor."
+   ],
+   "t": "2026-12-11T11:33:39.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/08/agnooumenoi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-m8deq0"
+   ]
+  },
+  {
+   "id": "gn-10ymffv",
+   "kat": "Güney",
+   "b": "Dromolaxia'daki 620 yağlı kuyruklu koyunun itlafı durduruldu",
+   "s": "Güney Kıbrıs'ta nadir bir tür olan 620 yağlı kuyruklu koyunun itlaf süreci, Veteriner Dairesi Müdürü'nün yurt dışında olması nedeniyle askıya alındı.",
+   "p": [
+    "Dromolaxia bölgesinde bulunan 620 adet yağlı kuyruklu koyunun itlaf edilmesi planlanan süreç, Cuma günü itibarıyla durduruldu. Söz konusu işlemin Cuma sabah saatlerinde gerçekleştirilmesi öngörülüyordu ancak Veteriner Dairesi Müdürü Hristodulos Pipis'in yurt dışında bulunması nedeniyle süreç ikinci bir duyuruya kadar beklemeye alındı.",
+    "Konuyla ilgili nasıl bir yol izleneceğine dair nihai kararın, Hristodulos Pipis'in Cuma gecesi adaya dönmesinin ardından verilmesi bekleniyor. Veteriner Dairesi, Perşembe günü yaptığı değerlendirme sonucunda sürü için daha önce verilmiş olan koruma statüsünü iptal ederek itlaf kararı almıştı.",
+    "Söz konusu koyun ırkı, yerel bir tür olması ve genetik önemi nedeniyle başlangıçta koruma altına alınmıştı. Ancak itlaf kararına giden süreç, hayvanların Psevdas'taki devlete ait bir araziye nakledilme planının iptal edilmesiyle tetiklendi.",
+    "Nakil planının iptal edilmesinde, bölgedeki yerel yetkililerin, tarım örgütlerinin ve hayvancılıkla uğraşan üreticilerin gösterdiği güçlü tepkiler etkili oldu. Bölge sakinleri ve üreticiler, hayvanların taşınması durumunda bölgedeki diğer çiftlik hayvanlarına şap hastalığı bulaşma riski bulunduğunu belirterek endişelerini dile getirdi.",
+    "Yağlı kuyruklu koyunlar, Güney Kıbrıs genelinde yalnızca yaklaşık 1.700 adetlik bir popülasyona sahip olan nadir bir yerel ırk olarak biliniyor. Bu nedenle alınan itlaf kararı ve sürecin geleceği, bölgedeki hayvancılık sektörü ve koruma çalışmaları açısından yakından takip ediliyor."
+   ],
+   "n": [
+    "Nadir bir yerel ırkın geleceği ve genetik çeşitliliğin korunması açısından kritik bir gelişmedir.",
+    "Bölgedeki hayvancılık faaliyetlerini tehdit edebilecek olası bir salgın riskine karşı alınan önlemlerin halk sağlığı ve ekonomi üzerindeki etkilerini göstermektedir."
+   ],
+   "t": "2026-12-11T11:25:14.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/fat-tailed-sheep.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-10ymffv"
+   ]
+  },
+  {
+   "id": "gn-dpih4",
+   "kat": "Güney",
+   "b": "Kıbrıs İletim Sistemi Operatöründen 2027 yazında depolama sistemleri hamlesi",
+   "s": "Kıbrıs İletim Sistemi Operatörü, gece talebini karşılamak amacıyla 2027 yazında Baf, Larnaka ve Lefkoşa'da toplam 120 MW gücünde üç depolama sistemi kuracak.",
+   "p": [
+    "Kıbrıs İletim Sistemi Operatörünün (ΔΣΜΚ) kendi depolama sistemlerine 2027 yazından itibaren kavuşması ve bunların gece talebinin karşılanmasına katkı sağlaması bekleniyor. Açıklama, Kıbrıs İletim Sistemi Operatörü Sistem İşletimi Müdür Yardımcısı Haris Zavallis tarafından yapıldı.",
+    "Zavallis, yöneltilen bir soru üzerine Operatörün, 2021 tarihli Elektrik Piyasasının Düzenlenmesi Hakkındaki 130(I) Nolu Yasa'da belirlenen yetkiler çerçevesinde hareket ettiğini kaydetti. Yasa; Enerji Düzenleme Kurumunun (ΡΑΕΚ), Kıbrıs İletim Sistemi Operatörünün, Kıbrıs Dağıtım Sistemi Operatörünün ve iletim ile dağıtım sistemleri sahiplerinin yetkilerini belirliyor.",
+    "Yasanın İletim Sistemi Operatörüne yüklediği yükümlülükler hakkında konuşan Zavallis, her yıl eylül veya ekim aylarında elektrik üretim birimlerinin bakımı için Elektrik Kurumu (ΑΗΚ) ile istişarelerin başlatıldığını belirtti. Elektrik Kurumunun bakım programlarını gönderdiğini ve Operatörün, son üç ila dört yılın ortalama üretimine dayanarak ertesi yıl üretilecek yükü tahmin ettiğini aktardı. Programların 1 Aralık'a kadar onaylandığını ve tüm ilgili tarafların bilgilendirildiğini ifade etti.",
+    "\"Operatör, elektrik arz güvenliği için jeneratör satın alıp getiremez. Bu onun rolü değildir\" vurgusunu yapan Zavallis, bu sorumluluğun elektrik piyasasında faaliyet gösteren taraflara ait olduğunu açıkladı. Buna paralel olarak Operatör, Enerji Düzenleme Kurumu ve Enerji Bakanlığı bir komite kurarak 2030 yılı için bir uyum planı hazırladı. Söz konusu plan Bakanlar Kurulu tarafından onaylandı ve bir kapasite mekanizmasının oluşturulması için gereken eylemlerin belirlenmesi amacıyla Avrupa Birliğine iletildi.",
+    "Depolama sistemlerinin 2027 yazında kurulmasının beklendiğini dile getiren Zavallis, bu sistemlerin gece talebinin yanı sıra 20-50 MW mertebesinde eksikliklerin kaydedildiği durumları da karşılayabileceğini kaydetti. Operatörün, Enerji Bakanlığı aracılığıyla Avrupa Birliğinden kendi depolama sistemlerini kurmak üzere bir sapma talep ettiğini ve bunu güvence altına aldığını anlattı. Temsilciler Meclisinin ilgili yasayı oyladığını, Operatörün Enerji Düzenleme Kurumundan lisans aldığını ve ihaleyi sonuçlandırdığını belirtti.",
+    "Operatör, her biri 40 MW gücünde olmak üzere Baf, Larnaka ve Lefkoşa'da birer tane olmak üzere toplam 120 MW gücünde üç depolama sistemi kuracak. \"Piller, evvelküngü gibi olayları karşılayacak ancak büyük eksiklikler için çok büyük piller gerekir, konvansiyonel birimlerin mevcut olması şarttır\" uyarısında bulundu. Elektrik Kurumunun Meclisi konvansiyonel üretim için Dekelya'da 80 MW gücünde bir depolama sisteminin kurulmasına ilerlediği konusunda bilgilendirdiğini sözlerine ekledi."
+   ],
+   "n": [
+    "Kıbrıs İletim Sistemi Operatörü, 2027 yazından itibaren Baf, Larnaka ve Lefkoşa'da kuracağı toplam 120 MW gücündeki üç yeni depolama sistemi ile gece elektrik talebini karşılamayı ve olası enerji açıklarını dengelemeyi hedefliyor.",
+    "Yapılan yasal düzenlemeler, Avrupa Birliği'nden alınan sapma izinleri ve Enerji Düzenleme Kurumu'nun onaylarıyla hayata geçirilen bu proje, adanın enerji altyapısının güçlendirilmesi ve arz güvenliğinin sağlanması açısından kritik bir adım teşkil ediyor."
+   ],
+   "t": "2026-12-11T11:25:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573733/energy_storage_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-dpih4"
+   ]
+  },
+  {
+   "id": "gn-1fueltx",
+   "kat": "Güney",
+   "b": "Drolesia'da Kuyruklu Koyunlar İtilmeyecek ve Oldukları Yerde Kalacak",
+   "s": "Rum Kızılayı ve Veterinerlik Dairesi, Drolasya'daki kuyruklu koyunların itilmemesi ve oldukları yerde kalması kararını aldı.",
+   "p": [
+    "Drolasya'da bulunan kuyruklu koyunların itilmemesi kararlaştırıldı. Veterinerlik Dairesi, bölgedeki etkilenen hayvancılık işletmelerinin faaliyetlerine yeniden başlamasını, söz konusu sürü taşınmadan gerçekleştirmeye karar verdi.",
+    "Veterinerlik Dairesi tarafından yapılan açıklamada, epidemiyolojik verilerin, sürünün durumunun ve bilimsel komite uzmanlarının önerilerinin değerlendirilmesinin ardından hayvanların mevcut tesiste kalmasının en ideal yönetim seçeneği olarak değerlendirildiği belirtildi.",
+    "Açıklamada, bu kararın Psevda bölgesindeki yetiştiriciler tarafından daha fazla gerginlik ve çatışma çıkmasının önlenmesi amacıyla alındığı açıklandı. Ayrıca, kuyruklu koyunların önerilen taşınması nedeniyle hayvancılık birimlerinin yeniden faaliyete geçme sürecinin engellenmemesinin hedeflendiği ifade edildi.",
+    "Veterinerlik Dairesi, söz konusu sürünün şap hastalığına karşı iki dozluk aşı şemasını tamamladığını hatırlattı. Sürü, son dokuz aydır sistematik laboratuvar gözetimi altında tutulmakta olup, virüs tespiti açısından negatif sonuçlar vermiştir.",
+    "Aynı zamanda, mevcut tesiste biyogüvenlik önlemlerinin uygulandığı, ülkenin genelindeki epidemiyolojik tablonun ise iyileşme gösterdiği kaydedildi. Açıklamaya göre, Mayıs sonu ile Haziran başındaki son kaydedilen vakadan bu yana aktif virüs varlığına ve dolaşımına dair herhangi bir bulgu kaydedilmedi.",
+    "Bunun yanı sıra, şap hastalığına duyarlı hayvancılık popülasyonunun iki dozla aşılanması tamamlanmış olup, hatırlatma aşılaması da başlamıştır.",
+    "Veterinerlik Dairesi, birimlerin yeniden faaliyete geçirilmesi sürecinde ve sonrasında bölgeyi epidemiyolojik olarak denetlemeye devam edeceğini belirtti. Denetimlerde sentinel hayvanların izlenmesine, öngörülen laboratuvar testlerinin yapılmasına ve hem yeniden faaliyete geçecek birimlerde hem de kuyruklu koyunların tutulduğu hayvancılık tesisinde biyogüvenlik önlemlerinin sıkı bir şekilde uygulanmasına özel önem verilecektir.",
+    "Açıklamanın sonunda, ülkedeki hayvancılık varlığının sağlığının korunması ve şap hastalığından etkilenen hayvancılık işletmelerinin güvenli bir şekilde yeniden faaliyete geçirilmesinin temel öncelik olmaya devam ettiği vurgulandı."
+   ],
+   "n": [
+    "Kuyruklu koyunların itilmeyerek Drolasya'da kalması kararlaştırıldı.",
+    "Şap hastalığına karşı aşılama ve denetim tedbirleri titizlikle sürdürülüyor.",
+    "Yerli ırkların korunması ve hayvancılık işletmelerinin güvenli faaliyeti amaçlanıyor."
+   ],
+   "t": "2026-12-11T11:21:04.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/02/dromolaxia-ktinotrofos-metra.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1fueltx"
+   ]
+  },
   {
    "id": "gn-1o7gbuy",
    "kat": "Güney",
@@ -26,6 +124,31 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1o7gbuy"
+   ]
+  },
+  {
+   "id": "gn-sw0vfj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yatırım araştırması ödemeleri için yeni düzenleme önerisi",
+   "s": "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), yatırım firmalarının dış kaynaklı araştırma ödemeleri ve müşteri ücretlendirmeleri konusunda Avrupa Birliği standartlarına uyum sağlamak amacıyla yeni kurallar önerdi.",
+   "p": [
+    "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), yatırım firmalarının dış kaynaklı araştırmalar için nasıl ödeme yapacaklarını, maliyetleri nasıl hesaplayacaklarını ve müşterilerden nasıl ücret alacaklarını düzenleyen yeni kurallar teklif etti. Bu öneriler, Güney Kıbrıs'taki düzenleyici çerçevenin güncellenmiş Avrupa Birliği gereklilikleriyle uyumlu hale getirilmesi hedefini taşıyor. Söz konusu değişiklikler, yatırım firmalarına hizmet alımlarında daha fazla esneklik sağlayan Avrupa Birliği'nin Finansal Araç Piyasaları Direktifi (MiFID II) kapsamındaki düzenlemelerden kaynaklanıyor.",
+    "Yeni düzenleme, Güney Kıbrıs Yatırım Firmalarına (CIFs) üçüncü taraflardan sağlanan araştırma ve işlem yürütme hizmetleri için ödeme yapma konusunda daha fazla esneklik tanırken, müşterilerin adil muamele görmesini sağlamak için ek güvenceler getiriyor. Firmalar, araştırma ve yürütme hizmetleri için ayrı ayrı ödeme yapma veya bu ödemeleri tek bir düzenlemede birleştirme seçeneğine sahip olacak. CySEC, bu değişiklikleri uygulamak için 'Müşteri Varlıklarının Korunması, Ürün Yönetişimi ve Teşvikler' hakkındaki DI 87-01 sayılı direktifinde değişiklik yapmayı planlıyor.",
+    "Ayrı araştırma ödeme hesaplarını tercih eden firmalar için araştırma bütçeleri oluşturma ve bunları düzenli olarak gözden geçirme zorunluluğu getiriliyor. Bu hesaplar, işlem yürütme ödemeleriyle birleştirilmek yerine, müşterilerden alınan özel bir ücretle finanse edilecek. Firmalar, araştırma maliyetlerini hizmet sunmadan önce müşterilere bildirmekle ve yıllık bazda toplam harcama bilgilerini paylaşmakla yükümlü olacak. Ayrıca, müşterilerin veya CySEC'in talebi üzerine, ödeme yapılan sağlayıcıların listesi ve alınan hizmetlerin faydaları şeffaf bir şekilde açıklanacak.",
+    "Önerilen kurallar, araştırma ücretlerinin işlem hacmi veya değeriyle ilişkilendirilmesini yasaklıyor; ücretlerin sadece gerekli araştırma bütçesine dayanması şart koşuluyor. Firmalar, araştırma bütçelerini aşan miktarlarda ücret toplayamayacak ve bütçede artış yapılması durumunda müşterileri önceden bilgilendirecek. Dönem sonunda hesaplarda kalan fazla tutarlar ise ya müşterilere iade edilecek ya da bir sonraki dönemin bütçesinden mahsup edilecek. Bütçelerin yönetimi ve denetimi tamamen yatırım firmalarının sorumluluğunda olacak.",
+    "Düzenleme, araştırma ödemeleri ile işlem yürütme maliyetleri arasındaki ilişkiyi de netleştiriyor. Yürütme hizmeti sunan firmalar, bu hizmetler için ayrı bir ücretlendirme yapacak ve ek hizmetler için alınan ücretler, işlem yürütme ödemelerinden bağımsız olacak. Ayrıca, firmaların dış kaynaklı araştırmaların kalitesini, kullanışlılığını ve değerini yıllık olarak değerlendirmeleri zorunlu kılınıyor. Eğer araştırmaların yatırım kararlarına katkı sağlamadığı tespit edilirse, firmaların düzeltici önlemler alması gerekecek.",
+    "CySEC, portföy yönetimi veya diğer yatırım hizmetlerini sunan ve üçüncü taraflardan araştırma alan tüm Güney Kıbrıs Yatırım Firmalarını kapsayan bu istişare süreci için görüşleri bekliyor. İlgili tarafların önerilen değişikliklere ilişkin yanıtlarını 28 Aralık 2026 tarihine kadar iletmeleri gerekiyor. Söz konusu değişiklikler, Avrupa Birliği'nin 2026/374 sayılı Komisyon Yetki Direktifi'nin 1. Maddesi'ni Güney Kıbrıs hukukuna aktarmayı amaçlıyor ve resmi gazetede yayımlandıktan sonra yürürlüğe girecek."
+   ],
+   "n": [
+    "Yatırım firmalarının araştırma maliyetlerini şeffaf bir şekilde yönetmesini sağlayarak yatırımcıların korunmasını güçlendirir.",
+    "Avrupa Birliği standartlarına uyum sağlayarak Güney Kıbrıs finansal piyasalarının güvenilirliğini artırır.",
+    "Araştırma ücretlerinin işlem hacminden bağımsız hale getirilmesi, çıkar çatışmalarını azaltmayı hedefler."
+   ],
+   "t": "2026-12-11T10:35:06.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/12/cysec.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-sw0vfj"
    ]
   },
   {
@@ -5343,133 +5466,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1lrw1pu"
-   ]
-  },
-  {
-   "id": "gn-1sfcpu1",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta aile hukukunu yenileyen yasalar parlamentoda kabul edildi",
-   "s": "Güney Kıbrıs'ta Rum Temsilciler Meclisi'nin onayladığı yeni yasalarla aile hukuku köklü bir şekilde değişirken, çocukların korunması, ebeveyn sorumlulukları, nafaka ve soyadı düzenlemeleri yeniden şekillendirildi.",
-   "p": [
-    "Rum Temsilciler Meclisi Genel Kurulu'nda onaylanan dört yasa, çocukların korunmasının güçlendirilmesi, ebeveyn sorumluluğu, nafaka ödemeleri, eşlerin mal varlığı ilişkileri ve miras intikali konularında önemli değişiklikler getirdi. Ebeveyn ve Çocuk İlişkilerini Değiştiren Yasa Tasarısı 35 kabul ve dokuz ret oyuyla onaylanırken, tasarıya Elam milletvekilleri ile Doğrudan Demokrasi milletvekilleri Dimitris Suglis ve Dimitris Baros karşı çıktı. Diğer üç yasa tasarısı oy birliğiyle kabul edilirken, eşlerin mal varlığı ilişkilerine dair tasarı bir değişiklik önergesiyle birlikte yasalaştı.",
-    "Hukuk Komitesi Başkanı Fotini Siridu Genel Kurul'da yaptığı konuşmada, \"Amacın süreçlerin basitleştirilmesi, boşanma süreci çerçevesinde çocuğun hak ve menfaatlerinin korunması ve ilgili tarafların ilişkilerinin düzeltilmesi olduğunu\" belirtti. Hükümet tarafından sunulan yasa tasarıları paketinden dördünün Meclis tarafından onaylandığını ifade eden Siridu, iletişim kararlarına uyulması, nafakanın adil bir şekilde bölünmesi, mal varlığı ve bir çocuğun şiddetten zamanında korunmasının daha özel hükümler gerektirdiğini kaydetti. Siridu'nun aktardığına göre, ebeveyn ile çocuk arasındaki iletişim konusunda, bir ebeveynin mahkemeden çocuğuyla kişisel iletişimini düzenlemesini talep etmesi ve bir karar alması durumunda bu karara uymakla yükümlü hale geleceği açıklandı.",
-    "Çocukların desteğe erişimindeki bir engelin de kaldırıldığı belirtilirken, ev içi şiddete veya cinsel istismara uğramış bir çocuğun, suçlanan ebeveynin rızası olmaksızın psikolojik ve danışmanlık desteği alabileceği ifade edildi. Ayrıca mahkemeye, taraflardan herhangi birinin, Yere Komiserliğin müdürünün veya Çocuk Hakları Komiserinin çocukla ebeveynleri arasındaki ilişkilerin bozulduğunu iddia etmesi durumunda, ebeveynlerin rızası olmadan çocuğa danışmanlık veya psikolojik destek verilmesine dair karar çıkarma yetkisi resen tanındı. Çocukların görüşlerinin yaşı ve olgunluğuna göre dikkate alınacağı vurgulanırken, ebeveyn sorumluluğu kararı çıkarılmadan önce bireyselleştirilmiş bir müdahale planı hazırlanması amacıyla ilçe multidisipliner ekibinin sürece dahil edilmesi kurumlaştırıldı.",
-    "Nafaka bölümünde, tarafların ekonomik bilgilere aynı erişime sahip olmadığı durumlarda bile mahkemeden maliyetleri adil bir şekilde dağıtması istendi ve bu düzenlemeyle ebeveynlerin gerçek gelir ve mal varlığı durumlarını yemin altında açıklamaları zorunlu kılındı. Nafakanın ödenmemesi durumunda, borçlunun mali imkansızlığını yazılı olarak kanıtlaması hariç tutulmak kaydıyla ek yüzde 20'lik bir tutar öngörüldü. Çocuğun temel okul eğitimini tamamlamadan reşit olması durumunda, nafaka kararının yeni bir karara gerek olmaksızın reşit olduktan sonra 24 aya kadar yürürlükte kalabileceği ifade edildi. Çocuğun soyadı konusunda seçimin ebeveynlere ait olduğu, ancak soyadı beyan etmemeleri veya anlaşmazlığa düşmeleri durumunda alfabetik sırayla her iki ebeveynin soyadını içeren çift soyadı öngörüldüğü aktarıldı.",
-    "Değişiklik önergelerinin incelenmesi sırasında, AKEL'in çocukların ve ev içi şiddet mağdurlarının korunmasını güçlendirmeyi amaçlayan bir dizi önerisi onaylandı. Ebeveyn sorumluluğuna ilişkin kararlar alınırken sadece çocuğun yararının değil, aynı zamanda şiddet mağdurunun güvenliğinin de dikkate alınması kararlaştırıldı. Yaşı veya olgunluk eksikliği nedeniyle görüşünü ifade edemediği durumlarda çocuğun Çocuk Hakları Komiseri tarafından temsil edilmesi olanağı onaylandı. Ayrıca Hukuk Komitesi üyelerinin sunduğu ve \"yabancılaştırıcı davranış\" terimine yapılan atfın silinmesini öngören değişiklik önergesi onaylanarak yasa tasarısında \"çocuğun bir ebeveynle ilişkilerinin bozulması\" ifadesinin korunması sağlandı."
-   ],
-   "n": [
-    "Aile hukukunda yapılan bu kapsamlı değişiklikler, çocukların korunmasını ve haklarının gözetilmesini yasal güvence altına almaktadır.",
-    "Nafaka ve ebeveyn sorumluluğu gibi konularda getirilen yeni düzenlemeler, adil bir paylaşımı ve çocukların psikolojik desteğe kesintisiz erişimini hedeflemektedir."
-   ],
-   "t": "2026-12-10T13:10:37.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/oikogeneiakodikaio.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1sfcpu1"
-   ]
-  },
-  {
-   "id": "gn-t1cpum",
-   "kat": "Güney",
-   "b": "Kıbrıs Mütevelli Heyeti Derneği 2027 önceliklerini açıkladı",
-   "s": "Kıbrıs Mütevelli Heyeti Derneği, Limasol'de gerçekleştirdiği 14. yıllık genel kurulunda sektörün zorluklarını değerlendirerek 2027 yılı stratejik önceliklerini belirledi.",
-   "p": [
-    "Kıbrıs Mütevelli Heyeti Derneği (CYFA), ay başında Limasol'de 14. yıllık genel kurul toplantısını ve yıllık yemeğini düzenledi. Etkinlik, finansal ve profesyonel hizmetler sektöründen üyeleri, iş ortaklarını ve profesyonelleri bir araya getirerek sektörün yaşadığı zorlukları incelemeyi ve 2027 yılı önceliklerini belirlemeyi amaçladı.",
-    "Amathus Beach Hotel'de 3 Aralık tarihinde gerçekleştirilen toplantı, Güney Kıbrıs'ın uluslararası bir iş merkezi olarak konumunun güçlendirilmesine odaklandı. Ayrıca düzenleyici otoriteler ve hükûmet organları ile iş birliğinin artırılması ile mütevelli ve kurumsal hizmetler sektörünün uzun vadeli gelişiminin desteklenmesi ele alındı.",
-    "Genel kurul sırasında dernek, geçmiş yıldaki faaliyetlerini ve başarılarını gözden geçirdi. Sektörü etkileyen gelişmeleri tartışan yetkililer, 2027 yılına yönelik stratejik önceliklerini katılımcılara sundu.",
-    "CYFA, kurumsal rolünü güçlendirmeye devam ettiğini belirtti. Dernek; düzenleyici otoriteler, hükûmet organları ve diğer mesleki birliklerle iş birliğini genişlettiğini ve sektörü etkileyen yasama ile düzenleme değişiklikleri etrafındaki tartışmalara katkı sağladığını bildirdi.",
-    "Toplantıda, Güney Kıbrıs'ın uluslararası bir iş destinasyonu olarak rekabet gücünün korunmasına özel bir vurgu yapıldı. Değişen düzenleyici gereksinimlerin ele alınması, mesleki gelişimin teşvik edilmesi ve sektörün sürdürülebilir büyümesinin desteklenmesi de öncelikler arasında yer aldı.",
-    "CYFA Genel Müdürü Kristoforos İoannou, derneğin üyelerinin değişen ihtiyaçlarına yanıt verirken sektörün temsil gücünü artırmak istediğini belirtti. İoannou, 'Amacımız, üyelerinin evrilen ihtiyaçlarına yanıt veren, dinamik ve dışa dönük bir Dernek inşa etmektir' dedi ve CYFA'nın sektörün kurumsal temsilini güçlendirmeyi ve Güney Kıbrıs'ta rekabetçi bir iş ortamının şekillendirilmesine aktif olarak katkıda bulunmayı amaçladığını ekledi.",
-    "CYFA Başkanı Kostas Kristoforou ise özellikle değişen uluslararası ekonomik ve düzenleyici koşullar ortasında, mütevelli ve profesyonel hizmetlerin daha geniş ekonomi için taşıdığı önemi vurguladı. Kristoforou, 'Sürekli değişen uluslararası ekonomik ve düzenleyici ortamda, mütevelli ve profesyonel hizmetler sektörü ekonomisinin önemli bir direği olmaya devam etmektedir' ifadesini kullandı.",
-    "Derneğin başkan yardımcılığını veya başkanlığını yürüten Kristoforou, öncelikler arasında sektörün rekabet gücünün güçlendirilmesinin ve hükûmet ile diğer ilgili paydaşlarla anlamlı bir iş birliğinin teşvik edilmesinin yer aldığını belirtti. Ayrıca Güney Kıbrıs'ın güvenilir bir uluslararası iş ve yatırım merkezi olarak itibarının daha da artırılmasının öneminin altını çizdi.",
-    "Genel kurulun ardından düzenlenen yıllık yemek, katılımcılara görüş alışverişinde bulunma, profesyonel ilişkileri güçlendirme ve finansal ile profesyonel hizmetler sektörü genelinde iş birliğinin önemini tartışma fırsatı sundu. CYFA, üyelerinin çıkarlarını temsil etmeye, yüksek mesleki standartları teşvik etmeye ve Güney Kıbrıs'ı güvenilir, rekabetçi ve çekici bir uluslararası iş destinasyonu olarak daha fazla yerleştirmeye kararlı olduğunu bildirdi.",
-    "Dernek ayrıca üyelerine, sponsorlarına ve ortaklarına sürekli destekleri ile duydukları güven için teşekkürlerini iletti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın uluslararası iş ve yatırım merkezi kimliğinin geleceği açısından önem taşıyor.",
-    "Finansal ve profesyonel hizmetler sektörünün 2027 yılındaki yönelimlerini ve yasal düzenleme beklentilerini gösteriyor.",
-    "Sektör paydaşlarının hükûmet ve düzenleyici otoritelerle yürüteceği ortak çalışmaları şekillendiriyor."
-   ],
-   "t": "2026-12-10T13:09:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/CYFA-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-t1cpum"
-   ]
-  },
-  {
-   "id": "gn-1jstu0d",
-   "kat": "Güney",
-   "b": "V.Group CEO'su René Kofod-Olsen altı yılın ardından görevinden ayrılıyor",
-   "s": "Küresel gemi yönetimi ve denizcilik hizmetleri sağlayıcısı V.Group, CEO René Kofod-Olsen'in görevini bıraktığını ve yerine geçici olarak Petter Traaholt'un atandığını duyurdu.",
-   "p": [
-    "Limasol'da 1991 yılından beri faaliyet gösteren küresel gemi yönetimi ve denizcilik hizmetleri sağlayıcısı V.Group, grup CEO'su René Kofod-Olsen'in altı yıllık liderliğinin ardından görevinden ayrılma kararı aldığını Perşembe günü açıkladı. Yönetim kurulu kalıcı bir halef arayışına girerken, Petter Traaholt derhal yürürlüğe girecek şekilde geçici grup CEO'su olarak sorumluluğu üstlenecek.",
-    "Ekim 2020'de göreve gelen Kofod-Olsen, jeopolitik belirsizliklerin ve ekonomik dalgalanmaların yaşandığı bir dönemde şirketin önemli bir dönüşüm sürecini yönetti. Yapılan açıklamada, Kofod-Olsen'in liderliğinde V.Group'un müşteri ilişkilerini güçlendirdiği, hizmet kalitesini ve tutarlılığını artırdığı, operasyonlarını genişlettiği ve güçlü bir finansal performans sergilediği belirtildi. Bu dönüşümün ardından yönetim kurulu ve Kofod-Olsen, şirketin bir sonraki gelişim aşamasında yeni bir liderliğin zamanının geldiği konusunda mutabık kaldı.",
-    "Güney Kıbrıs ile köklü bağları bulunan V.Group, 1991 yılında V.Ships Ltd aracılığıyla Limasol operasyonlarını başlatmıştı. Şehrin aynı zamanda denizcilik konaklama ve catering işletmesi olan Oceanic Catering'e de ev sahipliği yaptığı bildirildi. Grup, Güney Kıbrıs ekonomisine sağladığı katkılar nedeniyle 2019 yılında Invest Cyprus Uluslararası Yatırım Ödülleri'nde ödüle layık görülmüştü.",
-    "Liderlik değişimi hakkında konuşan V.Group Yönetim Kurulu Başkanı Ludwig Criel, Kofod-Olsen'e son altı yıldaki katkıları için teşekkür etti. Criel, \"René, V.'nin dikkat çekici bir dönüşümüne liderlik ederek işletmeyi önemli ölçüde daha güçlü bir konuma getirdi\" diyerek, bu durumun hem Kofod-Olsen'in liderliğini hem de kurduğu ekibin gücünü yansıttığını ekledi. Criel ayrıca, V. için yaptıkları her şey için minnettar olduklarını ve geçiş sürecinde onun deneyim ve bilgisinden yararlanmaya devam edecekleri için mutlu olduklarını belirtti.",
-    "Görev süresi boyunca özellikle müşteri hizmetleri, dijitalleşme, organik büyüme ve satın almalar yoluyla genişleme konularına değinen Kofod-Olsen, \"Geçtiğimiz birkaç yıl boyunca, V.Group'un faaliyet gösterdiği modeli tamamen sıfırlamak, müşterileri ön plana çıkarmak, yeni dijital bir dünya için işletme modelleri oluşturmak ve her zaman insanımızı ve kültürümüzü merkeze alarak hem organik hem de satın alma yoluyla büyümeyi teşvik etmek için Grup genelindeki olağanüstü ekiplerimizle yakın çalıştım\" dedi. Kofod-Olsen, \"Birlikte, denizcilik ve hizmetleri de etkileyen öngörülemeyen piyasaları ve jeopolitik fırtınaları göğüslemeyi öğrendik\" şeklinde konuştu.",
-    "Şirketin geleceğine olan güvenini dile getiren Kofod-Olsen, V.Group'un küresel denizcilik talebinden ve dünya ekonomisine sunduğu temel hizmetlerden yararlanmak için iyi bir konumda olduğunu söyledi. \"Başardıklarımız karşısında derin bir tevazu duyuyorum ve dönüşümün ardından bayrağı devretmenin doğru zaman olduğunu hissediyorum\" diyen Kofod-Olsen, bu ayrılığın denizcilik sektöründeki 33 yıllık kariyerinin ardından kişisel bir dönüm noktası olduğunu belirtti. \"Denizcilikte 33 yıllık kesintisiz ve durmaksızın süren bir kariyerin ardından, hızla gelişen bir dünyada bundan sonra ne geleceğini düşünmek için bilinçli bir ara vermeyi dört gözle bekliyorum; bu sırada geçiş sürecinde Yönetim Kurulu'na ve ekibe destek olmayı ve V.'nin gelişmeye devam ettiğini görmeyi arzuluyorum\" dedi.",
-    "2020 yılında V.Group'a katılan Petter Traaholt ise finans, denizcilik hizmetleri ve kurumsal yönetim alanlarında geniş uluslararası deneyime sahip. Şirkete katılmadan önce Stockholm merkezli Eltel Group'ta grup mali işler direktörü olarak görev yapan Traaholt, Norveçli denizcilik grubu Wilhelmsen'de çeşitli üst düzey operasyonel ve finansal pozisyonlarda bulundu. V.Group'un liderlik profiline göre Traaholt'un geçmiş deneyimleri arasında ASSA ABLOY, Boliden ve Trelleborg Group'ta üst düzey uluslararası finans rolleri de yer alıyor. Liderlik değişimine rağmen V.Group, kurumsal stratejisinin değişmediğini, müşterilere mevcut V.Ships ve V.Services ekipleri tarafından hizmet verilmeye devam edileceğini vurguladı. Kofod-Olsen, halefi bulunana kadar iş sürekliliğini ve düzenli bir devir teslimi sağlamak amacıyla yönetim kuruluna danışman olarak destek vermeye devam edecek."
-   ],
-   "n": [
-    "Limasol merkezli operasyonları olan küresel bir denizcilik devinde üst düzey yönetim değişikliği yaşanıyor.",
-    "Şirketin dijitalleşme ve büyüme stratejilerinin ardından yeni bir liderlik dönemine giriliyor.",
-    "Güney Kıbrıs ekonomisine katkılarıyla ödüllendirilmiş bir firmanın kurumsal yapısındaki değişim takip ediliyor."
-   ],
-   "t": "2026-12-10T13:05:01.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/V.Group-Announces-CEO-Transition-1024x575-1.webp",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1jstu0d"
-   ]
-  },
-  {
-   "id": "gn-ml0j31",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Genel Muhasebe Ofisi'nden \"Hope For Children\"a El Yapımı Oyuncaklar",
-   "s": "Rum Yönetimi Genel Muhasebe Ofisi Kamu İhale Müdürlüğü, ihtiyaç sahibi çocuklar için hazırladığı el yapımı oyuncakları \"Hope For Children\" insani yardım kuruluşuna teslim etti.",
-   "p": [
-    "Rum Yönetimi Genel Muhasebe Ofisi Kamu İhale Müdürlüğü, bölgedeki sosyal işletmelere ve ihtiyaç sahibi çocuklara yönelik somut bir destek sağladı. Bu çerçevede, müdürlük tarafından hazırlanan el yapımı oyuncaklar \"Hope For Children\" insani yardım kuruluşuna bağışlandı.",
-    "Hediyelerin teslimat töreni, 9 Aralık tarihinde Lefkoşa'nın güneyinde yer alan True Heart Café'de gerçekleştirildi. Etkinliğin bu özel sosyal işletmede düzenlenmesiyle, kurumun mesleki kapsayıcılık ve sosyal entegrasyon alanındaki çalışmalarının tanıtılması ve güçlendirilmesi hedeflendi.",
-    "Bağışlanan oyuncakların tamamı, Kamu İhale Müdürlüğü bünyesinde görev yapan personel tarafından üretildi. Üretim süreci, 27 Kasım Cuma günü \"Oyuncak Fabrikası\" (Toy Factory) temasıyla düzenlenen deneyimsel bir ekip güçlendirme (team-building) faaliyeti kapsamında tamamlandı.",
-    "Kurum personeli, alışılagelmiş kurumsal etkinlikler yerine güçlerini daha anlamlı bir amaç için birleştirmeyi seçti. Bu girişimle, yaklaşan tatil dönemi öncesinde çocuklara mutluluk vermek ve yüzlerini güldürmek amacıyla özel hediyeler hazırlandı.",
-    "Rum Yönetimi Genel Muhasebe Ofisi, gerçekleştirdiği bu çift yönlü dayanışma girişimiyle toplumsal sorumluluk görevini yerine getirdiğini vurguladı. Kurum, bu faaliyetle birlikte yardımlaşma, iş birliği ve toplumun kırılgan gruplarına destek olma değerlerini teşvik etti."
-   ],
-   "n": [
-    "Rum Yönetimi'ne bağlı bir kamu kurumunun sosyal sorumluluk projelerine destek vermesi.",
-    "Dezavantajlı bireylerin istihdamına yönelik sosyal işletmelerin görünürlüğünün artırılması.",
-    "Kurumsal etkinliklerin geleneksel yöntemler yerine toplumsal fayda odaklı hale getirilmesi."
-   ],
-   "t": "2026-12-10T12:50:56.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/03/paixnidia_ID_457873.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-ml0j31"
-   ]
-  },
-  {
-   "id": "gn-stixtb",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Yasa Dışı Avlanma: Kasım Ayından Bu Yana 90'dan Fazla Şikâyet",
-   "s": "Güney Kıbrıs'taki Av ve Yaban Hayatı Servisi, 1 Kasım'dan bu yana yasa dışı avcılık faaliyetleri nedeniyle 90'dan fazla şikâyette bulundu.",
-   "p": [
-    "Rum Yönetimi'ne bağlı Av ve Yaban Hayatı Servisi, 1 Kasım tarihinden bugüne kadar yasa dışı avcılık faaliyetleri nedeniyle 90'dan fazla şikâyet sürecini başlattı. Kurum tarafından yapılan açıklamada, av mevsiminin başlangıcından itibaren denetimlerin sıkılaştırıldığı belirtildi.",
-    "Son olarak gerçekleşen bir olayda, Baf bölgesindeki Panagia ve Statos-Agios Photios toplulukları arasındaki yasaklı avlanma alanında bir kişi tespit edildi. Av köpekleri eşliğinde avlandığı belirlenen şahsın, denetim ekiplerinden kaçmaya çalıştığı bildirildi.",
-    "Av ve Yaban Hayatı Servisi, poaçıncılıkla mücadele ve mevcut mevzuatın uygulanması amacıyla yürütülen kontrollerin tüm bölgelerde kararlılıkla devam ettiğini vurguladı. Bu denetimlerin temel amacının doğayı korumak ve yasal düzenlemeleri hayata geçirmek olduğu ifade edildi.",
-    "1 Kasım 2026 tarihinde başlayan salgın av hayvanları av sezonundan itibaren, mevzuatın çeşitli maddelerini ihlal eden kişilere karşı yasal işlemler başlatıldı. Bu kapsamda birçok kişiye şikâyet dosyaları hazırlandı ve mahkeme dışı ihtarnameler gönderildi.",
-    "1 Kasım'dan bugüne kadar toplamda 94 farklı kişi, Yabani Kuşların ve Av Hayvanlarının Korunması ve Yönetimi Yasası'na aykırı hareket ettikleri gerekçesiyle şikâyet edildi. Söz konusu şahısların farklı suçlamalarla karşı karşıya kaldığı kaydedildi.",
-    "Kurum tarafından yapılan kapanış açıklamasında, yasalara uymanın isteğe bağlı olmadığına dikkat çekildi. Avcılığın; av hayvanlarına, yaban hayatına, çevreye, diğer avcılara ve arazi kullanıcılarına karşı sorumluluk ve saygı çerçevesinde yürütülmesi gerektiği hatırlatıldı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta yaban hayatının korunması için denetimlerin artırıldığını gösteriyor.",
-    "Yasa dışı avcılığa karşı uygulanan yaptırımların ve takip süreçlerinin detaylarını ortaya koyuyor.",
-    "Avcıların ve arazi kullanıcılarının uyması gereken yasal sorumlulukları hatırlatıyor."
-   ],
-   "t": "2026-12-10T12:45:23.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/12/kinigi-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-stixtb"
    ]
   }
  ]
