@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-11T13:24:10.412Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-11T13:37:11.411Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-l0ymgh",
+   "kat": "Güney",
+   "b": "Hristos Kliridis'in hukuk bürosundan Rum polisine 'yetki aşımı' suçlaması",
+   "s": "Hristos Kliridis ve Ortakları hukuk bürosu, 10 Aralık'ta ofislerine düzenlenen baskında müvekkil gizliliğinin ihlal edildiğini belirterek Güney Kıbrıs yönetiminden 50 bin Euro tazminat talep etti.",
+   "p": [
+    "Hristos Kliridis ve Ortakları hukuk bürosu, 10 Aralık 2026 tarihinde ofislerine düzenlenen polis baskınında yetki aşımı yapıldığını, avukatlık gizliliğinin ihlal edildiğini ve büro faaliyetlerinin engellendiğini duyurdu. Söz konusu baskın, Ksiuruppa davası ve avukat Aleksandros Kliridis'in tutuklanmasıyla bağlantılı olarak gerçekleştirilmişti.",
+    "Hukuk bürosu, Güney Kıbrıs yönetiminden ve baskında görev alan polis memurlarından şahsen toplam 50 bin Euro tazminat talep ediyor. Büronun açıklamasında, operasyon sırasında davayla ilgisi olmayan gizli dosyaların incelendiği ve avukatların yaklaşık sekiz buçuk saat boyunca çalışma alanlarına girişlerinin engellendiği belirtildi.",
+    "Büro yönetimi, polisin müvekkil dosyalarını incelemeyi, avukatların işlerini yapabilmeleri için bir şart olarak öne sürdüğünü iddia etti. Polis memurlarının, ceza davalarına ait iki dosyayı ve bir aile mahkemesi dosyasını sayfa sayfa okuduğu, aile mahkemesi dosyasının ise soruşturulan avukatla hiçbir ilgisi olmadığı vurgulandı. Ayrıca, arama sırasında mahkeme emrinin aksine Kıbrıs Barolar Birliği'nden bir temsilcinin hazır bulunmadığı ifade edildi.",
+    "Baskın sırasında ofisin iki katının tamamen kapatıldığı ve silahlı polislerin kapıda beklediği kaydedildi. Soruşturmanın belirli bir avukata ve belirli bir dosyaya yönelik olmasına rağmen, tüm büronun faaliyetlerinin durdurulması nedeniyle müvekkillerin haklarının tehlikeye girdiği belirtildi. Avukatlar, arama emrinin günün ilerleyen saatlerine kadar kendilerine gösterilmediğini ve sadece bir cep telefonu ekranından izletildiğini savundu.",
+    "Hukuk bürosu, Güney Kıbrıs yönetiminden baskın emrini veren, onaylayan ve uygulayan kişilerin isimlerinin açıklanmasını talep etti. Ayrıca, incelenen veya kopyalanan tüm materyallerin listesinin verilmesi istendi. Tazminat talebine yanıt verilmesi için 14 günlük bir süre tanındığı, aksi takdirde yasal yollara başvurulacağı bildirildi.",
+    "Açıklamada, polisin bir hukuk bürosunun işleyişine genel bir müdahalede bulunduğu ve bu durumun hukuk devleti ilkelerine aykırı olduğu vurgulandı. Avukatlar, arama emrinin kapsamının aşırı geniş olduğunu ve ofislerindeki gizli bilgilerin korunması gerektiğini belirterek, bu tür eylemlerin tüm hukuk camiasını ilgilendiren bir hak ihlali olduğunu ifade etti."
+   ],
+   "n": [
+    "Avukatlık gizliliği ve müvekkil mahremiyetinin devlet eliyle ihlal edilip edilmediği tartışmasını gündeme taşıyor.",
+    "Hukuk bürolarına yönelik polis operasyonlarında izlenmesi gereken yasal prosedürlerin ve sınırların önemini vurguluyor.",
+    "Güney Kıbrıs'ta yargı bağımsızlığı ve kolluk kuvvetlerinin yetki sınırları arasındaki gerilimi gözler önüne seriyor."
+   ],
+   "t": "2026-12-11T13:23:23.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kliridis-ksiouroupas-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-l0ymgh"
+   ]
+  },
   {
    "id": "gn-yuvuu4",
    "kat": "Güney",
@@ -5357,31 +5382,6 @@
    "gk": "Fotoğraf: Kıbrıs Gerçek",
    "u": [
     "pp284a"
-   ]
-  },
-  {
-   "id": "gn-1baez5e",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Elektrik Kesintileri: Milletvekilleri \"Üçüncü Dünya Ülkesiyiz\" Dedi",
-   "s": "Güney Kıbrıs'ta iki elektrik santralindeki türbin arızaları nedeniyle yaşanan elektrik kesintileri, Rum Temsilciler Meclisi'nde sert tartışmalara yol açtı.",
-   "p": [
-    "Rum Temsilciler Meclisi'nde perşembe günü toplanan enerji komitesi, bu hafta meydana gelen ve iki elektrik santralindeki türbin arızalarından kaynaklanan dönemsel elektrik kesintilerini incelemek için olağanüstü bir oturum gerçekleştirdi. Toplantıda milletvekilleri, Elektrik Kurumu (EAC) yetkililerini \"işe yaramaz\" olarak nitelendirirken, benzer sorunların tekrarlanmaması için garanti istedi. Akel milletvekili Andreas Pashiourtidis, yaşananların sürpriz olmadığını belirterek, \"Bugün yaşadıklarımız şaşırtıcı değil, halledilmesi gereken bir şeydi. Bu durum sadece üçüncü dünya ülkelerinde olur. Bunun hiçbir mazereti olamaz. EAC yönetim kurulunda görev kabul eden beyefendiler sorumludur\" dedi. Alma milletvekili Irene Charalambides ise EAC yönetim kurulu üyelerinin \"işe yaramaz\" olduğunu savundu.",
-    "Toplantıda, iletim sistemi altyapısının EAC'ye ait olduğu ancak yönetiminin İletim Sistemi Operatörü (TSO) tarafından yürütüldüğü, şebeke işletim talimatlarının TSO'dan geldiği açıklandı. TSO'dan bir yetkili, görevlerinin şebeke istikrarını sağlamak olduğunu belirtti. Yetkili, kapasite yetersizliği gibi acil durumlarda hastaneler, limanlar ve havalimanları gibi hayati altyapıların çalışmaya devam etmesi için bazı bölgelerde dönüşümlü olarak elektrik kesmekten başka seçenekleri olmadığını ifade etti.",
-    "TSO Operasyon Direktörü Costas Mesimeris, sistemin her zaman belirli bir yedek kapasite tuttuğunu ancak bu olayda meydana gelen arızalar nedeniyle ek üretimin devreye alınamadığını söyledi. EAC Üretim ve Tedarik Departmanı Başkanı Constantinos Rouvas ise salı günü elektrik talebinin, normalde 1.054 MW olan seviyeden 1.115 MW'a yükseldiğini açıkladı. Vasiliko elektrik santralindeki arıza öncesinde toplam kapasite 1.174 MW iken, ekipman arızasının ardından bu rakam 1.054 MW'a düştü.",
-    "Rouvas, arızalı makinenin salı günü tamir edilmesinin mümkün olmadığını ancak perşembe günü itibarıyla tekrar faaliyete geçmesini beklediklerini ekledi. Milletvekilleri ise şebekenin bu kadar dar marjlarda çalışmasının, herhangi bir teknik sorun yaşandığında elektrik kesintilerinin normal hale gelmesine yol açabileceği konusunda uyardı. Diko milletvekili Nicholas Papadopoulos, 1 Ocak 2030 itibarıyla Güney Kıbrıs'ın elektrik üretimi için mazot ve dizel kullanımı konusundaki muafiyetini kaybedecek olması nedeniyle endişeli olduğunu dile getirdi.",
-    "Papadopoulos, \"Başka bir şey olmazsa 740 megavatlık bir açıkla karşılaşacağız; bu, enerji yeterliliği açısından felaket bir gelişme olur. İhtiyacımız olan elektriğin sadece yarısına sahip olacağız. Sonrasında yaşanacak karartmalarda sadece mahalleleri değil, tüm şehirleri kapatmak zorunda kalacağız\" dedi. Papadopoulos ayrıca, AB çevre standartlarına uygun olmayan bazı geleneksel güç türbinlerinin 2030 yılına kadar zorunlu olarak hizmet dışı bırakılacağını hatırlatarak, Güney Kıbrıs'ın ağır yakıtlı ve dizel türbinlerin kullanımı için AB'den ek süre talep etmesi gerektiğini belirtti.",
-    "Eylül ayında yetkililer, elektrik arzının talebi karşılaması için acil önlemler alınmasına izin veren ve \"kapasite mekanizması\" olarak adlandırılan piyasa tabanlı bir sistemi etkinleştirdiklerini açıklamıştı. Bu mekanizma, enerji kaynaklarına mevcut kapasiteleri için genellikle uzun vadeli sözleşmeler aracılığıyla ödeme yapıyor ve devlet yardımı olarak sınıflandırıldığı için Avrupa Komisyonu Rekabet Genel Müdürlüğü'nün onayını gerektiriyor. Perşembe günü mecliste konuşan bir enerji bakanlığı yetkilisi, özel maddenin çarşamba günü kabine tarafından onaylandığını ve planın yıl sonuna kadar Avrupa Komisyonu'na sunulacağını, Brüksel'in incelemesinin ise yaklaşık dört ay süreceğini bildirdi. Akel'den Pashiourtidis ve EAC'ye bağlı sendikalar, bu mekanizmanın çok maliyetli olduğunu ve kilowatt-saat başına fiyatların artmasıyla maliyetin tüketicilere yansıyacağını doğruladı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta enerji altyapısındaki yetersizlikler, günlük yaşamı etkileyen elektrik kesintilerine yol açıyor.",
-    "2030 yılına kadar AB çevre standartlarına uyum sağlanamazsa, adada çok daha büyük enerji krizleri yaşanma riski bulunuyor.",
-    "Enerji krizini çözmek için devreye alınacak acil önlemlerin, elektrik faturalarında artışa neden olması bekleniyor."
-   ],
-   "t": "2026-12-10T15:53:08.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/lightbulb-energy-cyprus-1-electricity.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1baez5e"
    ]
   }
  ]
