@@ -1,7 +1,124 @@
 {
- "guncel": "2026-12-11T14:41:57.874Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-11T14:51:56.686Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1l03g2t",
+   "kat": "Güney",
+   "b": "Kişisel veriler için şikayette bulunurken yapay zekayı kullanma uyarısı",
+   "s": "Kişisel Verileri Koruma Komiseri Maria Hristofidu, vatandaşların şikayet dilekçelerini hazırlarken yapay zeka araçlarını kullanmaları konusunda dikkatli olmaları gerektiğini vurguladı.",
+   "p": [
+    "Kişisel Verileri Koruma Komiseri Maria Hristofidu, yapay zeka araçlarının kullanımı konusunda kamuoyuna önemli bir uyarıda bulundu. Hristofidu, hem kişisel verilerin korunması hem de sunulan şikayetlerin içeriğindeki doğruluk, netlik ve güvenilirlik açısından vatandaşların çok dikkatli olması gerektiğini belirtti.",
+    "Kişisel Verileri Koruma Kurumu'na inceleme için sunulan şikayetlerin giderek artan bir kısmının yapay zeka araçları kullanılarak hazırlandığı gözlemlendi. Kurum, bu teknolojik araçların kullanımında kişisel verilerin güvenliği ve şikayet metinlerinin niteliği konusunda hassasiyet gösterilmesi gerektiğini ifade etti.",
+    "Kurum tarafından yapılan açıklamada, vatandaşların yapay zeka araçlarını kullanırken kişisel verilerini nasıl koruyacakları ve şikayetlerinin kurum tarafından daha etkin bir şekilde incelenmesini nasıl sağlayacakları konusunda dikkatli olmaları gerektiği vurgulandı. Bu süreçte verilerin gizliliği, şikayetlerin işlenme kalitesi için kritik bir öneme sahip.",
+    "Ayrıca, Kişisel Verileri Koruma Kurumu'na yapılacak başvurularla ilgili resmi prosedürler de hatırlatıldı. Şikayetlerin yalnızca kurumun internet sitesinde yer alan ilgili şikayet formu kullanılarak yapılması gerektiği belirtildi.",
+    "Kurum, öngörülen resmi form kullanılmadan iletilen şikayetlerin kabul edilmeyeceğini ve bu nedenle incelemeye alınmayacağını açıkladı. Vatandaşların şikayet süreçlerinde mağduriyet yaşamamaları için bu resmi prosedüre uymaları zorunluluk arz ediyor."
+   ],
+   "n": [
+    "Vatandaşların kişisel verilerini korumak için yaptıkları başvurularda, yapay zeka araçlarını kullanırken farkında olmadan verilerini üçüncü taraflarla paylaşma riski taşıdıklarını gösterir.",
+    "Resmi şikayet süreçlerinde usul hatalarının başvuruların reddedilmesine yol açtığı konusunda bilgilendirici bir uyarı niteliği taşır."
+   ],
+   "t": "2026-12-11T14:45:22.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/08/ergaleia-ai-efarmoges-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1l03g2t"
+   ]
+  },
+  {
+   "id": "gn-kua297",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta bütçe maratonu başlıyor: 100'den fazla değişiklik önergesi sunuldu",
+   "s": "Güney Kıbrıs'ta devlet bütçesi üzerindeki 45 hükümet değişikliği ve 100'ü aşkın parti önergesi, Rum Temsilciler Meclisi Genel Kurulu'nda üç gün sürecek görüşmelerin ardından oylanacak.",
+   "p": [
+    "Rum Temsilciler Meclisi Maliye Komitesi, devlet bütçesine ilişkin 45 hükümet değişikliği ve 100'den fazla siyasi parti önergesinin incelenmesini tamamladı. Nihai taslak metnin Pazartesi günü hazır olması beklenirken, bütçe üzerindeki görüşmeler aynı gün öğleden sonra Genel Kurul'da başlayacak.",
+    "Komite ayrıca, Genel Muhasebe Dairesi'nin talebi üzerine, devletin kredi kartı hizmetleri komisyonlarını karşılamak amacıyla JCC'ye ödenmek üzere 3 milyon Euro'luk bir ödeneğin serbest bırakılmasını onayladı. Tüm siyasi partiler bütçeye yönelik değişiklik önergeleri sunarken, yaklaşık 10 önergenin tüm partilerin desteğini alması bekleniyor.",
+    "Ortak destek görmesi beklenen önergeler arasında; 'Park and Ride' sistemi ve Ulusal Enerji ve İklim Planı hakkında Maliye Komitesi'ne altı ayda bir bilgi verilmesi ile her yıl uygulanan yüzde 5'lik yatay harcama kesintisi yer alıyor. Su, ilaç, yakıt ve operasyonel giderlerin muaf tutulacağı bu kesintilerin yanı sıra; hayvan barınakları, mülteciler, kayıp şahıslar ve mülteci yerleşim yerlerine ilişkin harcamalar hakkında yazılı bilgilendirme yapılması da öngörülüyor.",
+    "Partilerin mutabık kaldığı diğer konular arasında, Eglence'den (Aglantzia) Engomi'deki Uluslararası Fuar alanına kadar yapılacak ana yol projesi ve Akademi Bulvarı'nın güney genişletme çalışmaları için Maliye Komitesi'nin önceden yazılı onayının alınması yer alıyor. Ayrıca, emeklilik hakları kayıplarının telafisi için 8 milyon 50 bin Euro, ilk konut destek planları için 5 milyon 20 bin Euro ve Merkezi Eşitlik Paylaşım Kurumu'nun yönettiği krediler için 3 milyon Euro'luk sosyal yardım ödenekleri de desteklenecek.",
+    "Çevre dostu araçların teşviki için 5 milyon Euro'luk hibe programı ve sürdürülebilir kentsel hareketlilik projelerine dair altı aylık bilgilendirme zorunluluğu da önergeler arasında bulunuyor. Maliye Komitesi Başkan Vekili ve DİKO Milletvekili Hrisi Pantelidis, Pazartesi günü başlayacak görüşmelerin üç gün süreceğini ve oylamanın Çarşamba günü saat 14.00 civarında yapılmasının planlandığını belirtti.",
+    "Genel Kurul'daki görüşmeler Salı günü sabah 09.00'dan akşam 21.00'e kadar sürecek, Çarşamba günü ise milletvekilleri ve grup temsilcilerinin konuşmalarıyla tamamlanacak. 14-16 Aralık tarihleri arasında gerçekleşecek bu oturumlarla 2026 yılı Meclis çalışmaları sona erecek; çalışmaların Epifani yortusundan sonraki hafta yeniden başlaması öngörülüyor."
+   ],
+   "n": [
+    "Devletin 2027 yılına dair mali yol haritasını belirleyen bütçe, kamu harcamalarının denetimi ve sosyal yardım planlarının finansmanı açısından kritik önem taşıyor.",
+    "Meclis'teki oylama süreci, hükümetin ekonomi politikalarına yönelik siyasi partilerin tutumunu ve uzlaşı noktalarını netleştirmesi bakımından belirleyici olacak."
+   ],
+   "t": "2026-12-11T14:44:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573808/calculator_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-kua297"
+   ]
+  },
+  {
+   "id": "gn-1hm5ta3",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Merkez Bankası'ndan yapay zeka ve reform odaklı yeni strateji",
+   "s": "Güney Kıbrıs Merkez Bankası, 2027-2029 yıllarını kapsayan yeni stratejik planını onayladı. Teknoloji, personel gelişimi ve kurumsal dönüşüm üzerine odaklanan plan, 19 stratejik hedefi içeriyor.",
+   "p": [
+    "Güney Kıbrıs Merkez Bankası (CBC) Yönetim Kurulu, 10 Aralık'ta gerçekleştirdiği toplantıda 2027-2029 yıllarını kapsayan yeni üç yıllık stratejisini onayladı. Teknoloji, insan kaynağı, kurumsal dönüşüm, güven ve katkı olmak üzere beş temel sütun üzerine inşa edilen bu strateji, kurumun önümüzdeki üç yıl boyunca izleyeceği 19 stratejik hedefi belirliyor. Banka yönetimi, bu planın hızla değişen teknolojik gelişmeler ve artan ekonomik belirsizlikler karşısında kurumun etkinliğini ve dayanıklılığını artırmayı hedeflediğini belirtti.",
+    "CBC Başkanı Hristodulos Patsalidis, yeni stratejiyi kurumun gelişiminde bir sonraki aşama olarak tanımladı. 2025-2026 stratejisinin temelleri üzerine inşa edilen bu yeni dönemde, operasyonel süreçlerin modernleştirilmesi ve kurumun değişen dünya koşullarına uyum sağlaması amaçlanıyor. Patsalidis, stratejik öngörü ve sürekli adaptasyonun, kurumun güvenilirliğini korumak ve Eurosystem hedeflerine katkı sağlamak için kritik öneme sahip olduğunu vurguladı.",
+    "Yeni stratejinin merkezinde, yapay zeka ve veri analitiği gibi gelişen teknolojilerin sorumlu ve güvenli bir şekilde kullanılması yer alıyor. Banka, teknolojik altyapısını modernize etmeyi, dijital dayanıklılığını güçlendirmeyi ve teknoloji yönetişimi için çağdaş bir çerçeve oluşturmayı hedefliyor. Bu kapsamda yapay zeka, kuantum bilişim ve ödeme sistemlerindeki gelişmelerin yarattığı fırsatların değerlendirilmesi planlanıyor.",
+    "İnsan kaynağı yönetimi stratejinin ikinci önemli ayağını oluşturuyor. CBC, yetenekli personeli çekmek, geliştirmek ve elde tutmak için kapsamlı bir yetenek yönetimi çerçevesi kurmayı amaçlıyor. Çalışanların yeni teknolojilere ve değişen çalışma pratiklerine uyum sağlaması için sürekli eğitim ve mesleki gelişim faaliyetlerine öncelik verilecek.",
+    "Kurumsal dönüşüm sütunu ise iç prosedürlerin basitleştirilmesi, dijitalleştirilmesi ve departmanlar arası iş birliğinin artırılmasını hedefliyor. Bu süreçte, bankayı yöneten yasal çerçevenin modernleştirilmesi ve yönetişim yapısının Eurosystem'deki en iyi uygulamalarla uyumlu hale getirilmesi planlanıyor. Ayrıca, kurumun krizlere ve ortaya çıkan risklere karşı hazırlıklı olması için operasyonel dayanıklılığın güçlendirilmesi hedefleniyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın finansal istikrarını doğrudan etkileyen merkez bankasının dijitalleşme ve reform adımlarını ortaya koyuyor.",
+    "Kurumsal verimlilik ve teknolojik adaptasyonun, ekonomik belirsizlik dönemlerinde nasıl bir stratejik öncelik haline geldiğini gösteriyor."
+   ],
+   "t": "2026-12-11T14:43:38.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/06/comment-les-Central-Bank-of-Cyprus-governor-Christodoulos-Patsalides.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1hm5ta3"
+   ]
+  },
+  {
+   "id": "gn-r3u46l",
+   "kat": "Güney",
+   "b": "CTP'nin önceliği hükümet kurulduktan sonra yeni geçiş kapıları olacak",
+   "s": "Cumhuriyetçi Türk Partisi (CTP), hükümet kurma çalışmalarının ardından yeni geçiş kapılarının açılmasına ve güven artırıcı önlemlerin hızla uygulanmasına odaklanacağını duyurdu.",
+   "p": [
+    "Cumhuriyetçi Türk Partisi (CTP) tarafından yapılan açıklamada, yeni geçiş noktalarının açılmasının ve üzerinde mutabık kalınan güven artırıcı önlemlerin ivedilikle hayata geçirilmesinin, kurulacak hükümetin ilk öncelikleri arasında yer alacağı belirtildi. Parti, bu adımların iki toplumun günlük yaşamını kolaylaştıracağını vurguladı.",
+    "CTP, yeni geçiş noktaları konusundaki anlaşmayı ve çözümün temel unsuru olarak 'siyasi eşitliğin' yeniden vurgulanmasını cesaret verici gelişmeler olarak nitelendirdi. Parti, Birleşmiş Milletler Genel Sekreteri'nin himayesinde New York'ta gerçekleştirilen üçlü görüşmede kaydedilen ilerlemeyi memnuniyetle karşıladığını ifade etti.",
+    "Açıklamada, CTP'nin iki toplumun günlük hayatını kolaylaştıran önlemleri desteklemeye devam edeceği kaydedildi. Parti, Kıbrıslı Türk lider ile yakın iş birliği içerisinde, Birleşmiş Milletler parametreleri temelinde kapsamlı bir çözüme ulaşmak için tüm diplomatik kanalların kullanılacağını belirtti.",
+    "Öte yandan CTP Genel Başkanı Sıla Usar İncirli, Lefkoşa'da kendisinin ve partinin bölgeden seçilen milletvekillerinin 'seçim mazbatalarını' teslim aldı. İncirli, seçimlere katılım oranının yüzde 71'e ulaştığını belirterek, bu oranı bir rekor olarak nitelendirdi.",
+    "Hükümet kurma çalışmalarının kısa süre içerisinde tamamlanacağını ifade eden Sıla Usar İncirli, 'Herkes için bir hükümet kuracağız' açıklamasında bulundu."
+   ],
+   "n": [
+    "Yeni geçiş kapılarının açılması, iki toplum arasındaki sosyal ve ekonomik etkileşimi doğrudan etkileyecek bir gelişmedir.",
+    "CTP'nin siyasi eşitlik vurgusu ve BM parametrelerine bağlılık açıklaması, Kıbrıs müzakere sürecinin geleceği açısından önem taşımaktadır.",
+    "Hükümet kurma sürecinin tamamlanması, adadaki siyasi istikrar ve çözüm arayışlarının seyri üzerinde belirleyici olacaktır."
+   ],
+   "t": "2026-12-11T14:39:30.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/CTP2.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-r3u46l"
+   ]
+  },
+  {
+   "id": "gn-xxrlne",
+   "kat": "Güney",
+   "b": "Kasoulides'ten DİSİ yönetimine sert tepki: Akıllarını kaçırmışlar",
+   "s": "Eski Rum Dışişleri Bakanı Yoannis Kasoulides, Kıbrıs sorunuyla ilgili yaptığı açıklamalar nedeniyle DİSİ içinden gelen tepkileri eleştirdi.",
+   "p": [
+    "Eski Rum Dışişleri Bakanı Yoannis Kasoulides, uzun yıllardır üyesi olduğu DİSİ partisinin, Kıbrıs sorununun parti ile sol görüşlü AKEL arasındaki ideolojik uçurum nedeniyle zarar gördüğüne dair yaptığı açıklamalara verdiği tepkiyi sert bir dille eleştirdi. Kasoulides, Cuma günü yaptığı değerlendirmede, parti içinden gelen yanıtların mantık sınırlarını aştığını belirterek, bu durumu 'kafada kopan bir fırtına' olarak nitelendirdi.",
+    "Tartışmalar, Kasoulides'in Salı günü AKEL eski Genel Sekreteri Andros Kiprianu onuruna düzenlenen bir etkinlikte yaptığı konuşmayla başladı. Kasoulides, DİSİ ve AKEL'in aynı hükümette yer alma konusundaki isteksizliğinin Kıbrıs sorununa defalarca zarar verdiğini savunmuş ve müzakerelerin son aşamasına gelinmesi durumunda iki partinin kamuoyu önünde veya özel olarak bir uzlaşıya varması gerektiğini ifade etmişti.",
+    "DİSİ Lideri Annita Dimitriyu, Çarşamba günü yaptığı açıklamada, bireylerin kişisel görüşlerini ifade etme hakkı olduğunu ancak partinin resmi duruşunun yönetim tarafından belirlendiğini vurguladı. Buna karşılık Kasoulides, herhangi bir parti görevlisi olmadığını ve kolektif karar alma süreçlerine katılmadığını belirterek, görüşlerinin tamamen kişisel olduğunu ve bu denli aşırı tepkileri hak etmediğini savundu. Kasoulides, 'azarlanmayı' kabul etmediğini de sözlerine ekledi.",
+    "Kasoulides, AKEL tarafından davet edildiğini ve Kıbrıs sorunu konusunda benzer düşündüğü Andros Kiprianu'ya değer verdiğini belirtti. 2017'deki Crans-Montana görüşmelerine değinen Kasoulides, o dönemde orada bulunmadığını ancak zor bir durumda kaldığını, istifa edebilecekken zaten birkaç ay içinde hükümetten ayrılacağının bilindiğini ifade etti. Ayrıca 2023 başkanlık seçimlerinin ikinci turunda, binlerce sol seçmenle birlikte oy kullanmaktan çekinmediğini ve Andreas Mavroyiannis'i diplomatik açıdan daha iyi bir seçenek olarak gördüğü için desteklediğini açıkladı.",
+    "Gelecek başkanlık seçimleri için önceliğin Averof Neofitu'nun adaylığını desteklemek olduğunu belirten Kasoulides, parti içi süreçte Yorgos Pamboridis'i desteklemiş olsa da, Neofitu'nun zaferinden sonra onu partinin resmi adayı olarak destekleyeceğini netleştirdi. AKEL Genel Sekreteri Stefanos Stefanu ise tartışmalara dahil olarak, Kasoulides'in açıklamalarını iki parti arasında bir iş birliği çağrısı olarak görmediğini ve aralarında bir 'uçurum' olduğunu belirtti. Stefanu, 'Mr. Kasoulides başka bir partide. Bunun siyasi bir kültür ifadesi ve diyalog isteği olduğunu düşünüyorum' dedi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın en büyük iki siyasi partisinin Kıbrıs sorununa yaklaşımlarındaki ideolojik ayrışmanın derinliğini gözler önüne seriyor.",
+    "DİSİ içerisindeki görüş ayrılıklarının, yaklaşan seçim süreçleri ve Kıbrıs müzakereleri üzerindeki olası etkilerini ortaya koyuyor."
+   ],
+   "t": "2026-12-11T14:37:32.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2019/09/kassoulides.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-xxrlne"
+   ]
+  },
   {
    "id": "gn-s4t07d",
    "kat": "Güney",
@@ -5243,133 +5360,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1sj30d7"
-   ]
-  },
-  {
-   "id": "gn-1mhioqj",
-   "kat": "Güney",
-   "b": "Limasol'da okul çıkışında 16 yaşındaki öğrenciye pusu kuruldu",
-   "s": "Güney Kıbrıs'ın Limasol kentinde bir ortaokul önünde pusuya düşürülen 16 yaşındaki öğrenci, bir grup genç tarafından darp edilerek hastaneye kaldırıldı.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol kentinde yer alan bir ortaokulun önünde ciddi bir şiddet vakası yaşandı. Söz konusu olayda bir öğrencinin darp edildiği bildirildi.",
-    "Olayın Çarşamba günü, 16 yaşındaki öğrencinin eğitim gördüğü ortaokulun dış kısmında meydana geldiği belirtildi. Okul öğrencisi olmayan kişilerin, genç öğrenciye pusu kurarak saldırıyı gerçekleştirdiği ifade edildi.",
-    "Pusuya düşürülen 16 yaşındaki öğrenci, saldırganlar tarafından şiddetli bir şekilde darp edildi. Saldırganların, darp ettikleri gencin üzerinde bulunan takım sweatshirtünü de alarak olay yerinden ayrıldığı kaydedildi.",
-    "Yaşanan saldırının ardından yaralanan 16 yaşındaki öğrenci, tedavi edilmek üzere hastaneye kaldırıldı. Genç öğrencinin halen hastanede tedavi altında olduğu bildirildi.",
-    "Gerçekleşen bu vahşi saldırının arkasındaki temel motivasyonun taraftarlık rekabeti olduğu aktarıldı. Olayın, iki farklı genç grup arasındaki husumetle ilişkili olduğu görüldü.",
-    "Gruplar arasındaki gerginliğin, duvarlara yazılan grafitiler nedeniyle çıktığı belirtildi. İki grubun, birbirlerinin duvarlara yazdığı grafitileri silmesi sonucunda bu şiddet olayının yaşandığı ifade edildi.",
-    "Meydana gelen bu ciddi şiddet olayıyla ilgili olarak yetkili makamlara resmi şikayette bulunuldu. Konuyla ilgili yasal süreç başlatıldı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta gençler arasındaki şiddet olaylarının boyutunu ortaya koyması",
-    "Taraftar grupları arasındaki rekabetin fiziksel saldırılara dönüşmesi",
-    "Okul çevrelerinde öğrencilerin güvenliğinin risk altında olması"
-   ],
-   "t": "2026-12-10T17:12:37.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/xilodarmos-anilikos-lemesos-opadika.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1mhioqj"
-   ]
-  },
-  {
-   "id": "gn-17x4lhg",
-   "kat": "Güney",
-   "b": "Nikolas Papadopoulos'tan Vasiliko Tartışmaları Hakkında Yeni Açıklamalar",
-   "s": "DİKO Başkanı Nikolas Papadopoulos, Vasiliko doğal gaz terminaliyle ilgili siyasi ve cezai sorumluluklar konusundaki görüşlerini açıklayarak AKEL ve DİSİ partilerini hedef aldı.",
-   "p": [
-    "DİKO Başkanı Nikolas Papadopoulos, Vasiliko'daki doğal gaz terminali üzerinden gelişen siyasi tartışmalar kapsamında X platformu üzerinden bir açıklama yaptı. Papadopoulos, AKEL Genel Sekreteri Stefanos Stefanou'ya yanıt vererek siyasi ve cezai sorumlulukların dağılımına ilişkin görüşlerini netleştirdi.",
-    "Stefanou'nun iddialarına cevap veren Papadopoulos, \"yatay sorumluluklar\" şeklinde bir ifadeyi hiçbir zaman kullanmadığını belirtti. 2007 yılında kararlaştırılan kara terminalinin inşası ve bu kararın daha sonraki uygulama süreçlerine ilişkin siyasi sorumluluğun AKEL ve DİSİ partilerine ait olduğunu savundu.",
-    "Vasiliko'daki proje için 2019 yılında imzalanan anlaşmaya değinen DİKO Başkanı, bu konudaki sorumluluğun o dönem görevde olan DİSİ hükümetine ait olduğunu ifade etti. Papadopoulos, söz konusu süreçlerdeki siyasi hataların altını çizdi.",
-    "Yolsuzluk ve rüşvet iddialarına da değinen Nikolas Papadopoulos, rüşvet alan kişilerin cezai olarak sorumlu tutulması gerektiğini vurguladı. Bu kişilerin hesap vermesi gerektiğini belirterek, hukuki sürecin işletilmesi çağrısında bulundu.",
-    "Açıklamasında belirli isimleri muaf tutan Papadopoulos, Tassos Papadopoulos ve Nikos Hristodulidis hükümetlerinin bu olaylarda herhangi bir sorumluluğunun bulunmadığını yineledi.",
-    "Tüm bu değerlendirmelerini \"Sadece basit şeyler\" ifadesiyle sonlandıran Papadopoulos, sorumlulukların net bir şekilde ayrılması gerektiğini savundu."
-   ],
-   "n": [
-    "Vasiliko doğal gaz terminali projesinin Güney Kıbrıs siyasetinde yarattığı kutuplaşma ve partiler arası gerilim.",
-    "Siyasi partilerin geçmişteki stratejik kararlar ve uygulama hataları nedeniyle birbirini suçlaması.",
-    "Kamu projelerindeki rüşvet iddialarının ve cezai sorumlulukların belirlenmesi talebi."
-   ],
-   "t": "2026-12-10T17:11:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573320/nikolas1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-17x4lhg"
-   ]
-  },
-  {
-   "id": "gn-15wmesd",
-   "kat": "Güney",
-   "b": "Thanasis Nikolaou'nun Ailesinin Açtığı Davada Hukuk Servisi Belgeleri ve Fotoğrafları Sundu",
-   "s": "Thanasis Nikolaou'nun ailesi tarafından beş sanığa karşı açılan özel ceza davasında, Hukuk Servisi tarafından mahkemeye kanıtlar sunuldu.",
-   "p": [
-    "Thanasis Nikolaou'nun ailesinin beş sanığa karşı başlattığı özel ceza kovuşturması süreci bugün devam etti. Duruşma kapsamında, savunmanın talebi üzerine Hukuk Servisi tarafından mahkemeye çeşitli kanıtlar teslim edildi. Bir sonraki oturumun 18 Aralık tarihinde saat 10:30'da yapılması kararlaştırıldı.",
-    "Hukuk Servisi temsilcisi, mahkemeye belgeler ve fotoğrafların bulunduğu kutular ile Başsavcı'nın yazılı bir beyanını sundu. Söz konusu yazılı beyanda, hangi kanıtların dosyaya eklendiği ve hangi belgelerin kapsam dışı bırakıldığı detaylı bir şekilde kayıt altına alındı.",
-    "Savunma tarafı, sunulan kanıtların tüm iç yazışmaları kapsamadığını, özellikle ceza müfettişi Savvas Matsas ile Hukuk Servisi arasındaki yazışmaların eksik olduğunu belirtti. Sanıklardan birinin avukatı, bu yazışmaların açıklanmasının dava açısından kritik önem taşıdığını ifade etti.",
-    "Savunma makamı, Bay Matsas'ın Thanasis Nikolaou'nun ailesinin yönlendirmeleriyle göreve getirildiğini iddia etti. Ayrıca, müfettiş Ahilleas Emilianidis'in görevinden istifa etme nedeninin, davanın soruşturulma yöntemi konusunda Matsas ile yaşadığı fikir ayrılığı olduğu öne sürüldü.",
-    "Buna ek olarak savunma, Bakanlar Kurulu Sekreterliği'nden bazı kanıtların talep edileceğini bildirdi. Özellikle, artık yayın hayatı sona ermiş olan bir Yunan televizyon kanalında yayınlanan ve Thanasis Nikolaou'nun ölüm koşullarına değinen bir programın kayıtlı olduğu kasetin dosyaya eklenmesi isteniyor.",
-    "Negatif fotoğrafların sunulmasıyla ilgili talep ise savunma tarafından geri çekildi. Savunma, tüm fotoğraf materyallerinin dijital kameralarla çekildiği ve ölüm soruşturmalarının elektronik kayıtlarında yüksek çözünürlüklü fotoğrafların bulunduğuna dair bilgi aldığı için bu talepten vazgeçti.",
-    "Mahkeme, savunmanın Hukuk Servisi tarafından bugün teslim edilen kanıtları incelemesini istedi. 18 Aralık'taki bir sonraki oturumda Hukuk Servisi, savunmanın talep ettiği yazışmaların sunulmasına itiraz edip etmeyeceğini netleştirecek. Mahkeme ayrıca, ön yargılama sürecini tamamlayarak davanın esas duruşmalarına Ocak 2027'de başlamayı hedeflediğini yineledi."
-   ],
-   "n": [
-    "Thanasis Nikolaou'nun ölümüne ilişkin yürütülen hukuki sürecin detayları ortaya çıkıyor.",
-    "Soruşturmayı yürüten müfettişlerin atanma ve istifa süreçlerine dair ciddi iddialar gündeme geldi.",
-    "Davanın seyrini değiştirebilecek gizli yazışmalar ve eski televizyon kayıtları aranıyor."
-   ],
-   "t": "2026-12-10T17:07:35.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/thanasis-nikolaou-ekselikseis.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-15wmesd"
-   ]
-  },
-  {
-   "id": "gn-dgfnxy",
-   "kat": "Güney",
-   "b": "Rum Temsilciler Meclisi çocuk yardımı gelir kriterlerini genişletti",
-   "s": "Rum Temsilciler Meclisi, çocuk yardımı için gelir kriterlerini genişleten ve bazı ödeme kategorilerinde artış öngören yeni yasayı kabul etti.",
-   "p": [
-    "Rum Temsilciler Meclisi Genel Kurulu Perşembe günü yaptığı oylamada, çocuk yardımı verilmesine ilişkin gelir kriterlerini genişleten düzenleyici yasayı kabul etti. Söz konusu yasa, ALMA Hareketi'nin üç \"hayır\" oyuna karşılık 43 \"evet\" oyuyla onaylanırken, Çalışma Komisyonu ve ELAM'ın sunduğu değişiklik önerileri de kabul edildi.",
-    "Yeni düzenlemelerle birlikte 2012 yılından beri değişmeyen gelir ölçekleri yeniden gözden geçirildi. Yıllık aile geliri 22.000 avroya kadar olan birinci gelir kategorisindeki çocuk yardımı tutarı yüzde 10, geliri 22.000,01 ile 44.000 avro arasında olan ikinci kategori için ise yüzde 5 oranında artırıldı.",
-    "Yardım için belirlenen üst gelir sınırları, bakmakla yükümlü olunan çocuk sayısına göre yeniden düzenlendi. Tek çocuklu aileler için üst sınır 69.000 avroya, iki çocuklu aileler için 74.000 avroya, üç çocuklu aileler için 90.000 avroya ve dört çocuklu aileler için 100.000 avroya yükseltildi. ELAM'ın kabul edilen önerisiyle, beş veya daha fazla çocuğu olan aileler için, çocukların tamamının bakmakla yükümlü olunan statüsünde olup olmadığına bakılmaksızın herhangi bir üst gelir sınırı uygulanmayacak.",
-    "Çalışma Komisyonu'nun önerisiyle çok çocuklu aileler için gelir ve mal varlığı kriterleri yeniden ayarlandı. Tartışmalar sırasında, dört bakmakla yükümlü çocuğu olan aileler için gelir sınırının 150.000 avro, mal varlığı sınırının ise 2,4 milyon avro olarak belirlendiği belirtildi. Ayrıca, yetim yardımı, doğum yardımı ve cenaze yardımının, çocuk yardımı ve tek ebeveynli aile yardımı hesaplamalarındaki aile geliri toplamından çıkarılmasına karar verildi; bu düzenleme 1 Ocak 2026'dan itibaren geriye dönük olarak uygulanacak.",
-    "Çok çocuklu ailelerde, öğrencilerin 23 yaş, Ulusal Muhafızlar'da görev yapmış erkek öğrencilerin ise 24 yaş olan yaş sınırı, tam zamanlı eğitim programının süresi dört yılı aştığı takdirde, her ek eğitim yılı için genişletildi. ELAM'ın önerisiyle, beş veya daha fazla çocuğu olan ailelerin üst gelir sınırından muafiyeti artık tüm çocukların bakmakla yükümlü olunan statüsünde olmasına bağlanmadı, ancak yardım sadece bu tanıma uyan çocuklar için ödenmeye devam edecek.",
-    "Yasa hakkında görüş bildiren AKEL milletvekili Giorgos Koukoumas, düzenlemeyi yetersiz bulduğunu belirterek, tek ebeveynli ailelerin artışların dışında kaldığını ve diğer artışların çocuk başına aylık 5 avro ile 2,25 avro ile sınırlı olduğunu savundu. Koukoumas, Güney Kıbrıs'ın aile ve çocuk için GSYİH'nın yüzde 0,9'unu harcadığını, yaklaşık 26.000 çocuğun yoksulluk ve sosyal dışlanma riski altında olduğunu ve doğurganlık oranının 1,4'e gerilediğini ifade ederek; ebeveyn izinlerinin tam ödenmesini, kamu kreşlerinin kurulmasını ve tek seferlik doğum yardımı getirilmesini önerdi.",
-    "DISY milletvekili Andreas Konstantinou, kriterlerin genişlemesini memnuniyetle karşılasa da artışların sınırlı olduğunu ve tek ebeveynli ailelerin dışlandığını belirtti. Konstantinou, DISY'nin dört veya daha fazla çocuğu olan aileler için gelir kriterlerinin tamamen kaldırılmasını istediğini hatırlatarak, Rum Yönetimi Başkanı'nın üç veya daha fazla çocuğu olan aileler için bu kriterleri kaldırma yönündeki seçim öncesi taahhüdünün yerine getirilmemesini eleştirdi. ALMA Hareketi Başkanı Odysseas Michailides ise artışların ihtiyaç sahibi aileler için yetersiz, hak sahipliği genişlemesinin ise aşırı olduğunu savunarak yasaya karşı oy verdi. Doğrudan Demokrasi milletvekili Dimitris Souglis düzenlemeyi doğru yönde bir adım olarak nitelerken, ELAM milletvekili Marios Pelekanos demografik sorunu \"varoluşsal\" olarak tanımlayarak çok çocuklu ailelere öğrencilik döneminde yüzde 50 yerine yüzde 100 yardım verilmesi ve araç satın alma yardımı gibi ek önlemler talep etti. DIKO milletvekili Andreas Apostolou ise bu değişikliği yıllar sonraki ilk büyük reform olarak tanımlayarak, yaklaşık 17.000 ek ailenin hak sahibi olacağını ve kreş yardımlarına erişebileceğini belirtti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta binlerce yeni ailenin çocuk yardımı kapsamına alınması sağlanıyor.",
-    "Rum Yönetimi'nin düşen doğurganlık oranları ve çocuk yoksulluğuyla mücadele stratejisi güncelleniyor.",
-    "Çok çocuklu aileler için gelir sınırlarının kaldırılmasıyla sosyal destek mekanizmaları genişletiliyor."
-   ],
-   "t": "2026-12-10T17:06:24.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/06/epidomata.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-dgfnxy"
-   ]
-  },
-  {
-   "id": "gh-16izkt8",
-   "kat": "Kıbrıs",
-   "b": "CTP Genel Başkanı Sıla Usar İncirli ve Büyükelçi Ali Murat Başçeri Bir Araya Geldi",
-   "s": "Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli, Türkiye Cumhuriyeti Lefkoşa Büyükelçisi Ali Murat Başçeri'yi CTP Genel Merkezi'nde ağırladı. Görüşmede iki ülke arasındaki ilişkilerin geliştirilmesi ele alındı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli, Türkiye Cumhuriyeti Lefkoşa Büyükelçisi Ali Murat Başçeri ile bir görüşme gerçekleştirdi. Söz konusu buluşma, CTP Genel Merkezi'nde yapıldı.",
-    "Ziyaret sırasında CTP Genel Başkanı Sıla Usar İncirli'ye, CTP Genel Sekreteri Mehmet Kale Kişi eşlik etti. Görüşme, partinin genel merkezindeki atmosferde gerçekleşti.",
-    "Toplantının ana gündem maddesini Türkiye Cumhuriyeti ile olan ilişkiler oluşturdu. Taraflar, \"Türkiye Cumhuriyeti ile karşılıklı güvene dayanan, güçlü, kurumsallaşmış, saygın ve sürdürülebilir ilişkiler ve işbirlikleri\" konusunu ele aldı.",
-    "Görüşme boyunca, bahsi geçen bu ilişkilerin ve işbirliklerinin taşıdığı kritik öneme özellikle vurgu yapıldı. Kurumsal yapının ve karşılıklı güvenin sürdürülebilirliği üzerinde duruldu.",
-    "Ziyaret kapsamında Türkiye Cumhuriyeti Lefkoşa Büyükelçisi Ali Murat Başçeri, CTP Genel Başkanı Sıla Usar İncirli'yi tebrik etti. Görüşme, karşılıklı iyi niyet mesajlarıyla tamamlandı."
-   ],
-   "n": [
-    "Türkiye ile Kıbrıs arasındaki diplomatik ilişkilerin güçlendirilmesi hedefleniyor.",
-    "CTP yönetimi ile Türkiye'nin Lefkoşa temsilciliği arasında kurumsal iletişim sağlanıyor.",
-    "Karşılıklı güven ve sürdürülebilir işbirlikleri vurgulanarak siyasi diyaloğun önemi hatırlatılıyor."
-   ],
-   "t": "2026-12-10T17:03:05.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.mjM7Q90PBqiCp1olLYNQig&pid=News",
-   "gk": "Fotoğraf: Giynik Gazetesi",
-   "u": [
-    "16izkt8"
    ]
   }
  ]
