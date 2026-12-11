@@ -1,7 +1,103 @@
 {
- "guncel": "2026-12-11T03:51:35.905Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-11T04:12:32.930Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1wh0t6b",
+   "kat": "Güney",
+   "b": "Yedi anılgan insanlık dışı muamele suçlamasıyla yargılanıyor",
+   "s": "Güney Kıbrıs'ta bir genci insanlık dışı ve aşağılayıcı muameleye maruz bırakan, yüzüne tüküren ve bir kızdan özür dilemeye zorlayan 17 yaşındaki bir gencin de aralarında bulunduğu yedi anılgan mahkeme huzuruna çıktı.",
+   "p": [
+    "17 yaşındaki bir sanık, diğer altı kişiyle birlikte Lefkoşa Çocuk Mahkemesi huzuruna çıkarılarak beş ayrı suçlamayla karşı karşıya kaldı. Sanıklar, bir kız meselesi yüzünden genç bir mağdura insanlık dışı ve aşağılayıcı muamele uygulamakla suçlanıyor.",
+    "Mağdura yönelik suçlamalar arasında iki adet ağır bedensel zarar verme, bir adet fiji ve gerçek bedensel zararla sonuçlanan saldırı ve bir adet katı, insanlık dışı veya aşağılayıcı muameleye tabi tutma yer alıyor. Bu kapsamda, yerde yatan mağdurun yüzüne tükürüldüğü ve yaklaşık 20 kişinin önünde belirli bir kızdan diz çökerek özür dilemeye zorlandığı belirtildi.",
+    "17 yaşındaki sanık, bu suçların yanı sıra tek başına adli sürece müdahale etme suçlamasıyla da karşı karşıya bulunuyor. Sanığın, aralarında altı dava daha bulunduğu ve bu davaların mülkiyete ve şahsa karşı suçları kapsadığı kaydedildi.",
+    "Bu ek suçların ilk derece mahkemesince özetlendiği üzere; ateşe verme, ağır bedensel zarar, polise saldırı, yasal tutuklamaya direnme, bina açma, hırsızlık ve suç işlemek için komplo kurma suçlarını içerdiği ifade edildi. Bu eylemlerin zaman dilimi olarak Haziran 2023 ile Temmuz 2025 tarihleri arasında yayıldığı ve toplam 29 suçlamayı kapsadığı bildirildi."
+   ],
+   "n": [
+    "Gençler arasındaki şiddet ve aşağılayıcı muamele olaylarının yargı sürecindeki seyri açısından önem taşımaktadır.",
+    "Anılgan sanıkların tutukluluk halleri ve çocuk mahkemelerinin bu tür vakalara yaklaşımı konusunda emsal teşkil etmektedir."
+   ],
+   "t": "2026-12-11T04:05:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/via_anilikon-768x432-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1wh0t6b"
+   ]
+  },
+  {
+   "id": "gn-1empjt9",
+   "kat": "Güney",
+   "b": "Rum Yönetimi'nde Kasoulidis'in Açıklamaları Siyasi Tartışmaları Alevlendirdi",
+   "s": "Eski Rum Dışişleri Bakanı İoannis Kasoulidis'in çözüm süreciyle ilgili çağrıları, Güney Kıbrıs'taki ana siyasi partiler DISY ve AKEL arasında tartışmalara yol açtı.",
+   "p": [
+    "Eski Rum Dışişleri Bakanı İoannis Kasoulidis'in, Andros Kyprianou onuruna düzenlenen bir etkinlikte yaptığı açıklamalar siyasi gündemi hareketlendirdi. Kasoulidis'in ifadeleri sadece DISY partisi içinde değil, yaklaşan başkanlık seçimleri öncesinde genel siyasi atmosferde de geniş çaplı tartışmaları tetikledi.",
+    "AKEL Genel Sekreteri Stefanos Stefanou, konuya ilişkin yaptığı değerlendirmelerde, bu açıklamaları iki parti arasında bir iş birliği çağrısı olarak algılamadığını belirtti. Stefanou, AKEL'in Anastasiadis döneminde olduğu gibi, Kıbrıs meselesine ilişkin nihai müzakere aşamasında her zaman yer alacağını vurguladı.",
+    "RIK kanalının \"Prokliseis\" programına katılan Stefanou, Kasoulidis'e saygı duyduğunu ancak farklı partilerde olduklarını hatırlattı. Stefanou, hükümet düzeyinde bir ortaklığın, aradaki derin uçurum nedeniyle imkansız olduğunu ancak Kıbrıs meselesinin özerk bir konu olduğunu ve nihai aşamada bir uzlaşı yolunun aranabileceğini ifade etti.",
+    "Etkinliğin onur konuğu olan Andros Kyprianou da OMEGA kanalındaki \"Enimerosi Tora\" programında benzer görüşleri paylaştı. Kyprianou, iki parti arasında hükümet ortaklığının mümkün olmadığını ancak AKEL'in vatansever bir parti olarak Kıbrıs meselesindeki süreci desteklemesi gerektiğini belirtti.",
+    "İoannis Kasoulidis, etkinlikteki konuşmasında Nikos Anastasiades'in Kran Montana sürecindeki yönetimini sert bir şekilde eleştirdi. Kasoulidis, bu yönetim tarzı nedeniyle Dışişleri Bakanlığı görevinden istifa etmeyi düşündüğünü ancak Anastasiades'in görev süresinin dolmasıyla zaten ayrılacağı için görevde kaldığını açıkladı.",
+    "Kasoulidis ayrıca, Glaukos Klyridis'in DIKO ile olan iş birliği nedeniyle Gali'nin fikirlerine karşı takındığı tutuma yönelik eleştirilerde bulundu. Bu açıklamalara yanıt veren DISY Başkanı Annita Dimetriou, herkesin kendi görüşüne sahip olma hakkı olduğunu ancak parti çizgisinin liderlik tarafından belirlendiğini söyledi.",
+    "Başkanlık seçimleri için ALMA ve Volt partilerinin önerdiği Stavros Geniou ve Lito Kariolu isimleri hakkında da konuşan Stefanou, bu isimlerin bir liste çerçevesinde tartışıldığını belirtti. AKEL liderliğinin kendi isim listesi üzerinde çalıştığını söyleyen Stefanou, diyalog yoluyla uygun kişiye karar vereceklerini ekledi."
+   ],
+   "n": [
+    "Rum Yönetimi'ndeki ana siyasi partilerin Kıbrıs meselesindeki stratejik yaklaşımları ve olası uzlaşı alanları.",
+    "Kran Montana müzakereleri sırasında Rum Yönetimi içerisinde yaşanan iç çatışmalar ve istifa girişimleri.",
+    "Güney Kıbrıs'taki yaklaşan başkanlık seçimleri öncesinde partilerin aday belirleme ve ittifak süreçleri."
+   ],
+   "t": "2026-12-11T04:02:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Kasoulides.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1empjt9"
+   ]
+  },
+  {
+   "id": "gn-lyjf9e",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sosyal sigorta prim tavanı yükseliyor",
+   "s": "Güney Kıbrıs Ticaret ve Sanayi Odası, Ocak 2026 itibarıyla sosyal sigorta primlerine esas teşkil eden tavan ücretin aylık 6 bin 84 Euro'ya çıkarılacağını duyurdu.",
+   "p": [
+    "Güney Kıbrıs Ticaret ve Sanayi Odası (Keve), üyelerine yönelik yaptığı hatırlatmada, sosyal sigorta primlerinin hesaplanmasında kullanılan sigortalanabilir kazançların üst sınırının Ocak 2026 tarihinden itibaren artırılacağını bildirdi.",
+    "Yapılan düzenleme ile birlikte haftalık prim tavanı bin 404 Euro seviyesine yükseltildi. Bu rakam, aylık bazda 6 bin 84 Euro'luk bir tavan ücret anlamına geliyor.",
+    "Söz konusu yeni tavan uygulaması, çalışanların ve işverenlerin Sosyal Sigorta Fonu'na ödeyecekleri primlerin hesaplanmasında temel alınacak maksimum maaş tutarını belirleyecek.",
+    "Bu güncelleme, mevcut tavanın üzerinde kazanç elde eden çalışanları doğrudan etkileyecek. Primler, çalışanın aldığı tam maaş üzerinden değil, belirlenen bu yeni revize edilmiş limit üzerinden hesaplanmaya devam edecek."
+   ],
+   "n": [
+    "Çalışanların ve işverenlerin Sosyal Sigorta Fonu'na yapacakları aylık prim ödemelerinde maliyet artışına neden olacak.",
+    "Maaşı belirlenen tavanın üzerinde olan çalışanlar için prim kesintisi yapılacak matrah genişlemiş olacak."
+   ],
+   "t": "2026-12-11T04:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/12/euro-cash-money-coins-banking-savings-investment.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-lyjf9e"
+   ]
+  },
+  {
+   "id": "gn-1cc16bv",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Nöbetçi Eczaneler ve Gündemdeki Siyasi Gelişmeler",
+   "s": "11 Aralık 2026 Cuma günü için Güney Kıbrıs genelindeki nöbetçi eczaneler belirlenirken, BM Genel Sekreteri'nin yol engelleriyle ilgili açıklamaları ve hukuki süreçler dikkat çekiyor.",
+   "p": [
+    "11 Aralık 2026 Cuma günü için Güney Kıbrıs'ın tüm bölgelerinde gün boyu ve gece boyunca hizmet verecek nöbetçi eczanelerin listesi paylaşıldı. Hazırlanan sağlık rehberinde, vatandaşların ihtiyaç duyabileceği eczanelerin açık adresleri ve iletişim telefonları detaylı olarak yer alıyor.",
+    "Birleşmiş Milletler Genel Sekreteri Guterres, iki yeni yol engelinin açılması konusunda bir anlaşmaya varıldığını kamuoyuna duyurdu. Guterres'in bu açıklamasının ardından, açılacak noktalar ve Türk tarafına iletilen mesajlar gündemin merkezine yerleşti.",
+    "Rum Yönetimi Başkanı Nikos Hristodulidis, Genel Sekreter Guterres ile bir araya gelerek iki farklı öneri sundu. Bu tekliflerin, Guterres'in görev süresi sonunda yerine gelecek olan halefine sunacağı öneriler arasında yer alması bekleniyor.",
+    "Hukuki süreçlerle ilgili olarak Xiouppa davasında, tanıklık beyanının değiştirilmesine yönelik olduğu iddia edilen bir belge ve 30 bin avroluk bir talimatın izi sürülüyor. Davadaki iddialara karşı açıklama yapan avukat Alexandros Kliridis, kendisine yöneltilen tüm suçlamaları reddetti.",
+    "Güney Kıbrıs emlak piyasasında öne çıkan ilanlar arasında Peyia'da asma katı ve bodrumu bulunan bir restoran 580 bin avro bedelle satışa çıktı. Lympia'da tek yatak odalı bir daire 65 bin avro, Dali'de ise dört yatak odalı bir konut 220 bin avro olarak fiyatlandırıldı.",
+    "Gayrimenkul listesinde ayrıca Ergates'te dört yatak odalı iki katlı bir konut 290 bin avro, Kato Polemidia'da dört yatak odalı iki katlı bir daire 530 bin avro ve Pissouri'de iki yatak odalı giriş kat daire 80 bin avro olarak belirtildi. Tersefanou bölgesinde ise ortak havuz kullanımına sahip altı dairenin fiyatlarının 80 bin avrodan başladığı kaydedildi.",
+    "Sağlık konusundaki bilgilendirmelerde, kulak tıkanıklığı yaşayanların kulak çubuklarını kullanmaması gerektiği konusunda uyarılar yapıldı. Ayrıca el ve ayaklarda meydana gelen uyuşmalar ile göz kapağı seyirmelerinin hangi durumlarda tıbbi bir araştırma gerektirdiği detaylandırıldı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki sağlık hizmetlerine erişim için güncel nöbetçi eczane bilgilerinin sağlanması.",
+    "BM Genel Sekreteri'nin yol engellerinin açılmasına dair duyurusunun bölgedeki siyasi etkileri.",
+    "Rum Yönetimi Başkanı'nın BM'ye sunduğu önerilerin diplomatik süreçteki önemi."
+   ],
+   "t": "2026-12-11T03:51:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmakeia-7.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1cc16bv"
+   ]
+  },
   {
    "id": "gn-viissf",
    "kat": "Güney",
@@ -5348,97 +5444,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1u9j0cq"
-   ]
-  },
-  {
-   "id": "gn-1mbk6x5",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta gece operasyonu: 3 gözaltı, 48 sürücüye hız cezası",
-   "s": "Güney Kıbrıs genelinde gerçekleştirilen gece denetimlerinde 3 kişi gözaltına alınırken, trafik kontrollerinde 48 sürücüye hız ihlali nedeniyle ceza kesildi.",
-   "p": [
-    "Güney Kıbrıs'ta polis ekipleri tarafından gece saatlerinde düzenlenen operasyonlar kapsamında 3 kişi gözaltına alındı. Yapılan açıklamada, gözaltı gerekçelerinin uyuşturucu madde tasarrufu ve yasal olmayan yollardan ikamet etme suçlarını kapsadığı belirtildi.",
-    "Operasyonlar sırasında polis ekipleri toplamda 334 aracı durdurarak kontrol etti. Denetimler kapsamında 464 sürücü ve yolcunun kimlik ve durum sorgulaması gerçekleştirildi.",
-    "Trafik denetimlerinde toplam 182 ayrı rapor tutuldu. Bu raporlar arasında en dikkat çekenler, hız sınırını aşan 48 sürücü ve alkollü araç kullandığı tespit edilen 4 kişi oldu.",
-    "Polis ekiplerinin gerçekleştirdiği bu kapsamlı denetimler, bölgedeki güvenlik ve trafik düzenini sağlamak amacıyla yürütülen rutin çalışmaların bir parçası olarak kayıtlara geçti."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki güvenlik ve trafik denetimlerinin yoğunluğu hakkında güncel bilgi sunmaktadır.",
-    "Sürücülerin trafik kurallarına uyum düzeyini ve emniyet birimlerinin operasyonel faaliyetlerini yansıtmaktadır."
-   ],
-   "t": "2026-12-10T05:45:10.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/06/police.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1mbk6x5"
-   ]
-  },
-  {
-   "id": "gn-skf0v6",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta altı özel okulun kaçak faaliyet gösterdiği ortaya çıktı",
-   "s": "Rum Temsilciler Meclisi Eğitim Komitesi'nde gündeme gelen bilgilere göre, gerekli izinleri almadan öğrenci kabul eden altı özel okul hakkında yasal işlem başlatıldı.",
-   "p": [
-    "Güney Kıbrıs'ta yasal prosedürleri tamamlamadan ve gerekli izin belgelerini almadan faaliyet gösteren altı özel okul tespit edildi. Söz konusu eğitim kurumlarının, hiçbir resmi onay olmaksızın kapılarını açtığı ve öğrenci kaydı yaparak eğitim hizmeti vermeye başladığı bildirildi.",
-    "Konuyla ilgili açıklamayı, Rum Eğitim Bakanlığı Ortaöğretim Müdür Vekili Yorgos Kutsidis, Rum Temsilciler Meclisi Eğitim Komitesi'nde yaptı. Kutsidis, bu okulların hem yasallık hem de güvenlik açısından ciddi riskler taşıdığını, ayrıca öğrencilerin alacağı diplomaların pedagojik geçerliliğinin de belirsiz olduğunu vurguladı. Bakanlık, bu okullara denetim ekipleri göndererek durumu polise ihbar etti.",
-    "Kaçak faaliyet gösteren okulların Limasol ve Baf bölgelerinde bulunduğu belirtildi. Rum milletvekilleri, mevcut yasaların oldukça katı olduğunu hatırlatarak, konunun cezai boyutuna dikkat çekti. Eğitim Bakanlığı'nı derhal gerekli yasal süreçleri başlatmaya çağıran milletvekilleri, yasal metinlerde tespit edilen teknik hataların da düzeltilmesi gerektiğini ifade etti.",
-    "Özel Okullar Birliği temsilcileri Yorgos Kritikos ve Aleksis Andreu, söz konusu kaçak kurumların kendi üyeleri olmadığını belirterek bu işletmelerden ayrıştıklarını vurguladı. Bu yerlerin okuldan ziyade ticari işletme gibi çalıştığını savunan temsilciler, devletin bu ciddi soruna karşı kararlı bir tutum sergilemesi gerektiğini savundu.",
-    "Komite toplantısında, yasal izinleri ve sertifikaları tam olan 40 özel okulun bu durumdan olumsuz etkilenmemesi gerektiği de vurgulandı. Güney Kıbrıs'taki toplam öğrenci nüfusunun yaklaşık yüzde 23'ü, yasal statüde faaliyet gösteren bu 40 özel okulda eğitim görüyor.",
-    "Öte yandan, Eğitim Bakanlığı'na Limasol'da açılmak üzere başvuruda bulunan iki yeni özel okulun daha olduğu ve bu başvuruların inceleme sürecinin devam ettiği kaydedildi."
-   ],
-   "n": [
-    "Eğitim kurumlarının güvenlik ve pedagojik standartlara uygunluğu, öğrencilerin geleceği açısından kritik bir öneme sahiptir.",
-    "Kaçak faaliyet gösteren kurumların, yasal yükümlülüklerini yerine getiren diğer özel okulların itibarını zedelememesi hedeflenmektedir.",
-    "Eğitimde denetim eksikliği, diplomaların geçerliliği ve çocukların güvenliği konusunda ciddi hukuki ve sosyal riskler doğurmaktadır."
-   ],
-   "t": "2026-12-10T05:41:19.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/sxoleaia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-skf0v6"
-   ]
-  },
-  {
-   "id": "gn-mmohfi",
-   "kat": "Güney",
-   "b": "Lefkoşa'da otomobil kundaklama olayında üç kişi tutuklandı",
-   "s": "Güney Kıbrıs'ın Lefkoşa kentinde, Lakatamia bölgesinde bir otomobilin ateşe verilmesi olayına ilişkin yürütülen soruşturma kapsamında Çarşamba gecesi üç erkek şahıs gözaltına alındı.",
-   "p": [
-    "Polis güçleri, Lakatamia'da 27 Kasım tarihinde meydana gelen araç kundaklama vakasıyla ilgili soruşturmayı derinleştirmek amacıyla harekete geçti.",
-    "Çarşamba gecesi gerçekleştirilen operasyonda, biri 22 ve ikisi 18 yaşında olmak üzere toplam üç erkek şüpheli tutuklandı.",
-    "Gözaltına alınan üç şüphelinin, haklarında tutukluluk emirlerinin alınması amacıyla Perşembe günü Lefkoşa kaza mahkemesine çıkarılması bekleniyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta son dönemde artış gösteren mal aleyhine suçlar ve kundaklama olaylarıyla ilgili emniyet güçlerinin yürüttüğü soruşturmaların seyrini göstermesi açısından önem taşımaktadır.",
-    "Tutuklanan şüphelilerin mahkemeye çıkarılacak olması, adli sürecin işleyişi hakkında kamuoyunu bilgilendirmektedir."
-   ],
-   "t": "2026-12-10T05:41:16.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/04/car-fire.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-mmohfi"
-   ]
-  },
-  {
-   "id": "gn-td4dxd",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta finans kuruluşlarına yeni kara para aklama düzenlemeleri uyarısı",
-   "s": "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), Avrupa Birliği'nin yeni kara para aklama düzenlemeleri kapsamında finansal kuruluşları hazırlık yapmaya çağırdı.",
-   "p": [
-    "Güney Kıbrıs'ta faaliyet gösteren yatırım firmaları ve finansal hizmet sağlayıcıları, Avrupa Birliği'nin yeni kara para aklama yönergelerine uyum sağlamak için hazırlıklara başladı. Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), Avrupa Birliği Kara Para Aklama Otoritesi'nin (AMLA), işletmelerin risk değerlendirme yöntemleri ve müşteri izleme süreçlerine ilişkin iki yeni gereklilik seti yayımladığını duyurdu. Bu düzenlemeler, finansal kuruluşların kara para aklama risklerini tanımlama ve yönetme biçimlerini güçlendirmeyi hedefliyor.",
-    "CySEC tarafından yayımlanan C818 sayılı genelgeye göre, AMLA yönergeleri AB Kara Para Aklama Yönetmeliği'nin (AMLR) 10(4) maddesi uyarınca işletme genelindeki risk değerlendirmelerini ve 26(5) maddesi uyarınca iş ilişkilerinin sürekli izlenmesini kapsıyor. Söz konusu yönergeler, işletmelerin bu gereklilikleri anlamalarına ve uygulamalarına yardımcı olacak destekleyici materyaller, nihai raporlar ve açıklayıcı belgelerle birlikte sunuldu. Düzenlemelerin 1 Ocak 2028 tarihinden itibaren geçerli olacağı belirtilirken, CySEC kuruluşların bu tarihten çok önce hazırlıklara başlaması gerektiğini vurguladı.",
-    "AB Kara Para Aklama Yönetmeliği (AMLR) 10 Temmuz 2027 tarihinde yürürlüğe girecek ve işletmelerin bu tarihten itibaren iç politika ve prosedürlerinde gerekli düzenlemeleri yapmaları beklenecek. İşletmelerin, yeni gerekliliklere uygun olarak iş genelindeki risk değerlendirmelerini 31 Aralık 2028 tarihine kadar tamamlamaları zorunlu tutuluyor. İlk yönerge seti, finansal işletmelerin yalnızca bireysel müşterilere veya işlemlere odaklanmak yerine, faaliyetlerinin tamamındaki kara para aklama ve terörün finansmanı risklerini nasıl değerlendireceklerini ele alıyor.",
-    "İkinci yönerge seti ise iş ilişkilerinin sürekli izlenmesine odaklanıyor; bu da firmaların müşteri faaliyetlerinin ve işlemlerinin, sahip oldukları bilgilerle ve başlangıçta belirlenen risklerle tutarlı olup olmadığını sürekli olarak değerlendirmeleri gerektiği anlamına geliyor. Bu durum, özellikle müşterinin koşullarının, işlem modellerinin veya diğer risk faktörlerinin zamanla değiştiği durumlarda ilişkinin yeniden değerlendirilmesini zorunlu kılıyor. CySEC, bu yeni yönergelerin yürürlüğe girmesiyle birlikte Avrupa Bankacılık Otoritesi'nin (EBA) mevcut yönergelerinin yerini alacağını belirtti.",
-    "Düzenleme; Güney Kıbrıs yatırım firmaları (CIF), idari hizmet sağlayıcıları (ASP), UCITS yönetim şirketleri, alternatif yatırım fonu yöneticileri (AIFM), alternatif yatırım fonları (AIF), kripto varlık hizmet sağlayıcıları ve kitle fonlaması hizmet sağlayıcıları gibi geniş bir yelpazedeki denetlenen kuruluşları kapsıyor. CySEC, daha önce yayımlanan C774 ve C782 sayılı genelgeler ile 27 Nisan 2026 tarihli duyuruya atıfta bulunarak, tüm kuruluşların rehberleri ve açıklayıcı materyalleri incelemesini istedi. Hazırlık sürecinin, iç politika, kontrol, sistem ve prosedürlerdeki gerekli değişiklikleri içermesi gerektiği ifade edildi."
-   ],
-   "n": [
-    "Finansal kuruluşların kara para aklama ve terörün finansmanı risklerini yönetme süreçlerinde daha yapılandırılmış ve kapsamlı yöntemlere geçişini zorunlu kılıyor.",
-    "AB genelinde uyumun artırılması hedeflenirken, Güney Kıbrıs'taki şirketlerin 2028 yılına kadar yasal yaptırımlarla karşılaşmamak için iç sistemlerini güncellemeleri gerekiyor."
-   ],
-   "t": "2026-12-10T05:40:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/07/stocks-trading-stockmarket-fund-2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-td4dxd"
    ]
   }
  ]
