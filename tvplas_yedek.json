@@ -1,7 +1,27 @@
 {
- "guncel": "2026-12-11T20:35:34.642Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-11T20:55:41.749Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-qdldym",
+   "kat": "Güney",
+   "b": "Paralimni'den kaçan 25 firari polisin elinde",
+   "s": "Mağusa'daki polis hücresinden kaçan ve Kuzey'de yakalanan 25 yaşındaki şahıs, Birleşmiş Milletler aracılığıyla Rum makamlarına teslim edildi.",
+   "p": [
+    "Mağusa bölgesindeki polis hücrelerinden Perşembe akşamı kaçan 25 yaşındaki şahıs, Rum makamlarının eline geçti. Kuzey'de tespit edilerek tutuklanan 25 yaşındaki Afganistan uyruklu şahıs, Birleşmiş Milletler aracılığıyla Güney Kıbrıs yetkililerine teslim edildi. Bu gelişme, 25 yaşındaki şahsın 12 Kasım Perşembe akşamı gerçekleştirdiği firar olayının ardından Kuzey'de bulunup tutuklanmasını takip etti.",
+    "Firari şahsın yakalanması ve teslim edilmesiyle birlikte adli süreç yeniden hareketlendi. Edinilen bilgilere göre, 25 yaşındaki şahsın, kaçış olayına ilişkin hakkında tutukluluk emri temin edilmesi amacıyla 14 Kasım Cumartesi günü mahkeme huzuruna çıkarılması öngörülüyordu."
+   ],
+   "n": [
+    "Firari şahsın BM aracılığıyla güvenli bir şekilde teslim alınması sürecini gösterir.",
+    "Yasal işlemlerin devamı için mahkemeye sevk edilecek olması açısından önemlidir."
+   ],
+   "t": "2026-12-11T20:38:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573919/xiropedes_2.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-qdldym"
+   ]
+  },
   {
    "id": "gn-l8iv8k",
    "kat": "Güney",
@@ -28,6 +48,31 @@
    ]
   },
   {
+   "id": "gh-cxbdra",
+   "kat": "Kıbrıs",
+   "b": "BM: Yeni Geçiş Noktaları İki Toplum Arasındaki Teması Artıran Somut Adımlardır",
+   "s": "Birleşmiş Milletler, Kıbrıs'ta açılması planlanan yeni geçiş noktalarının izolasyonu azaltarak iki toplum arasındaki etkileşimi ve ekonomik faaliyetleri güçlendireceğini açıkladı.",
+   "p": [
+    "Birleşmiş Milletler, yeni geçiş noktalarının açılmasının Kıbrıs genelinde insanların günlük yaşam standartlarını yükselten ve iki toplum arasındaki teması artıran somut adımlar olduğunu ifade etti. BM Kıbrıs Barış Gücü Sözcüsü Alim Sıddık tarafından yapılan yazılı açıklamada, önerilen bu noktaların taraflar arasındaki ulaşım imkânlarını artıracağı belirtildi.",
+    "Sözcü Sıddık, yeni geçiş kapılarının izolasyonu azaltarak ekonomik faaliyetleri ve insanlar arasındaki temasları kolaylaştırarak önemli faydalar sağlayabileceğini dile getirdi. Ayrıca bu kapıların, güven inşasına ve iş birliğine elverişli bir ortamın oluşmasına katkı sunabileceği vurgulandı.",
+    "Açıklamada, BM Genel Sekreteri Antonio Guterres’in Kıbrıs Rum lideri Nikos Hristodulidis ve Kıbrıs Türk lideri Tufan Erhürman ile gerçekleştirdiği bir dizi görüşmeye değinildi. Guterres, Kıbrıs adasının yarım asrı aşkın bir süredir bölünmüş durumda olduğunu ve ada halkının gerçek ve kalıcı bir barışı hak ettiğini kaydetti.",
+    "Genel Sekreter, dünkü görüşmelerin ileriye dönük yolun belirlenmesi açısından bir adım daha atıldığını belirtti. Özellikle yeni geçiş noktalarının açılması konusunda varılan mutabakatın ve güven artırıcı önlemlerdeki ilerlemenin kendisini cesaretlendirdiğini ifade etti.",
+    "Kıbrıs Rum ve Kıbrıs Türk liderlerinin, ileriye dönük süreçte izlenecek usule ilişkin adımları belirleme konusunda taahhütte bulundukları bildirildi. Liderlerin ayrıca güven artırıcı önlemleri ve meselenin özüne ilişkin konuları görüşmeye devam edecekleri ve üç ay sonra ilerleme hakkında bilgi verecekleri aktarıldı.",
+    "Genel Sekreter, iki taraf arasında sağlanan yakınlaşmaların, tarafların onayıyla uygun zamanda müzakerelerde dikkate alınmak üzere paylaşılacağını belirtti. Guterres, üç garantör ülke olan Yunanistan, Türkiye ve Birleşik Krallık’ın desteğinin devam etmesine güvendiğini de sözlerine ekledi."
+   ],
+   "n": [
+    "Yeni geçiş noktalarının açılmasıyla izolasyonun azalması ve ekonomik hareketliliğin artması bekleniyor.",
+    "İki toplum arasındaki temasların artması, güven inşası ve kalıcı barış süreci için kritik bir adım olarak görülüyor.",
+    "Garantör ülkelerin desteğiyle liderler arasındaki diyaloğun yeniden canlanması hedefleniyor."
+   ],
+   "t": "2026-12-11T20:19:02.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1797016280597BM5.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "cxbdra"
+   ]
+  },
+  {
    "id": "gn-1mp9w1w",
    "kat": "Güney",
    "b": "Yeni odofragma anlaşması: Aytienu - Aglantzia yolu kısalıyor, Mia Milia trafiği rahatlatacak",
@@ -47,6 +92,31 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1mp9w1w"
+   ]
+  },
+  {
+   "id": "gh-1fumffd",
+   "kat": "Kıbrıs",
+   "b": "Ege Erülkü İsviçre'de Gümüş Madalya Kazandı",
+   "s": "Kıbrıslı Türk bisikletçi Ege Erülkü, İsviçre'nin Grenchen kentinde düzenlenen UCI Uluslararası Pist Yarışları'nda gümüş madalya elde etti.",
+   "p": [
+    "İsviçre'nin Grenchen şehrinde gerçekleştirilen UCI Uluslararası Pist Yarışları'nda Kıbrıslı Türk sporcu Ege Erülkü mücadele etti. Erülkü, organizasyon kapsamında düzenlenen puanlı yarış (Point Race) disiplininde ikinci sıraya yerleşerek gümüş madalyanın sahibi oldu.",
+    "Sporcunun elde ettiği bu önemli başarı, eski Kıbrıs Türk Bisiklet Federasyonu Başkanı ve antrenör Salih Yalızat tarafından kamuoyuna duyuruldu. Yalızat, Ege Erülkü'nün İsviçre'deki yarışlarda gösterdiği performansı paylaştı.",
+    "Salih Yalızat'ın sosyal medya hesabı üzerinden yaptığı bilgilendirmeye göre, yarışlar 11-12 Aralık tarihlerinde gerçekleştirildi. Ege Erülkü, Point Race disiplininde sergilediği başarılı performans sonucunda İsviçre ikincisi olmayı başardı.",
+    "Uluslararası arenada ülkesini temsil eden Erülkü, yarış sonunda kürsüye çıkarak gümüş madalyasını aldı. Sporcu, bu başarısıyla uluslararası alanda dikkatleri üzerine çekti.",
+    "Puanlı yarış disiplinindeki başarısının ardından Ege Erülkü, hazırlıklarını bir sonraki etap için sürdürdü. Sporcu, 12 Aralık tarihinde düzenlenecek olan Omnium yarışına odaklandı.",
+    "Antrenör Salih Yalızat, Ege Erülkü'yü kazandığı başarıdan dolayı tebrik etti. Yalızat ayrıca, sporcunun Omnium yarışında da kürsüye çıkarak yeni bir başarı elde etmesi temennisinde bulundu."
+   ],
+   "n": [
+    "Kıbrıslı Türk sporcuların uluslararası bisiklet yarışlarında elde ettiği başarıların artması.",
+    "UCI standartlarındaki yarışlarda gümüş madalya kazanarak uluslararası temsil gücünün kanıtlanması.",
+    "Sporcunun Omnium yarışıyla başarısını sürdürme potansiyeli."
+   ],
+   "t": "2026-12-11T20:03:51.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797019405-1982-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1fumffd"
    ]
   },
   {
@@ -5290,79 +5360,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-suahfw"
-   ]
-  },
-  {
-   "id": "gn-lyjf9e",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta sosyal sigorta prim tavanı yükseliyor",
-   "s": "Güney Kıbrıs Ticaret ve Sanayi Odası, Ocak 2026 itibarıyla sosyal sigorta primlerine esas teşkil eden tavan ücretin aylık 6 bin 84 Euro'ya çıkarılacağını duyurdu.",
-   "p": [
-    "Güney Kıbrıs Ticaret ve Sanayi Odası (Keve), üyelerine yönelik yaptığı hatırlatmada, sosyal sigorta primlerinin hesaplanmasında kullanılan sigortalanabilir kazançların üst sınırının Ocak 2026 tarihinden itibaren artırılacağını bildirdi.",
-    "Yapılan düzenleme ile birlikte haftalık prim tavanı bin 404 Euro seviyesine yükseltildi. Bu rakam, aylık bazda 6 bin 84 Euro'luk bir tavan ücret anlamına geliyor.",
-    "Söz konusu yeni tavan uygulaması, çalışanların ve işverenlerin Sosyal Sigorta Fonu'na ödeyecekleri primlerin hesaplanmasında temel alınacak maksimum maaş tutarını belirleyecek.",
-    "Bu güncelleme, mevcut tavanın üzerinde kazanç elde eden çalışanları doğrudan etkileyecek. Primler, çalışanın aldığı tam maaş üzerinden değil, belirlenen bu yeni revize edilmiş limit üzerinden hesaplanmaya devam edecek."
-   ],
-   "n": [
-    "Çalışanların ve işverenlerin Sosyal Sigorta Fonu'na yapacakları aylık prim ödemelerinde maliyet artışına neden olacak.",
-    "Maaşı belirlenen tavanın üzerinde olan çalışanlar için prim kesintisi yapılacak matrah genişlemiş olacak."
-   ],
-   "t": "2026-12-11T04:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/12/euro-cash-money-coins-banking-savings-investment.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-lyjf9e"
-   ]
-  },
-  {
-   "id": "gn-1vuxscs",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Başkanı Hristodulidis İki Geçiş Noktasının Açılmasına Memnun Olduğunu Açıkladı",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, Mia Milia ile Athienou-Pyroi-Aglantzia geçiş noktalarının açılması konusunda varılan anlaşmadan memnuniyet duyduğunu belirtti. Ancak Türkiye'nin, Mağusa'nın iadesi ve yakınsama belgesinin paylaşılmasına yönelik teklifleri reddettiği bildirildi.",
-   "p": [
-    "New York'ta gerçekleştirilen üçlü görüşmenin ardından açıklamalarda bulunan Rum Yönetimi Başkanı Nikos Hristodulidis, Mia Milia ile Athienou-Pyroi-Aglantzia bölgelerindeki yol engellerinin kaldırılması konusunda iki tarafın anlaşmaya varmasından memnuniyet duyduğunu ifade etti. Hristodulidis, Türk tarafının bu konuda Birleşmiş Milletler'in sunduğu uzlaşmacı teklifi kabul ettiğini belirtti.",
-    "Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in tutumlarını net olarak nitelendiren Rum Yönetimi Başkanı, sürecin ilgili BM kararları tarafından yönlendirildiği yönündeki görüşün en temel nokta olduğunu vurguladı. Hristodulidis, Guterres'in halefine ilettiği mesajın, şimdiye kadar yapılan önemli çalışmalara ve mevcut yakınsamalara dayanarak bu çabaların sürdürülmesi gerekliliği olduğunu altını çizdi.",
-    "Görüşmeler kapsamında iki farklı teklif sunduğunu açıklayan Hristodulidis, ilk teklifinin yakınsama belgesinin tüm ilgili taraflara gönderilmesi yönünde olduğunu belirtti. İkinci teklifinin ise kapalı şehir Mağusa'nın iadesi ile eş zamanlı olarak Türkiye ile Avrupa Birliği arasındaki gümrük birliğinin yükseltilmesine yönelik müzakerelerin başlatılması ve Güney Kıbrıs tarafından iki tek taraflı adım atılması olduğunu ifade etti.",
-    "Rum Yönetimi Başkanı, sunduğu bu iki teklifin de Türk tarafı tarafından reddedildiğini açıkladı. Birleşmiş Milletler genel merkezindeki temasların, Genel Sekreter'in iki toplumun liderleriyle gerçekleştirdiği ikili görüşmelerle başladığı kaydedildi.",
-    "Antonio Guterres'in, Rum Yönetimi Başkanı'na sürecin içinde yer alma niyetini ilettiği ve halefinin girişimlerini destekleyerek görüşmelerin yeniden başlatılması çabalarını güçlendirmek istediği belirtildi. Bu destekle birlikte çözüm sürecinin daha sağlam bir zemine oturtulmasının hedeflendiği aktarıldı.",
-    "Önümüzdeki üç ay boyunca Lefkoşa'da yürütülecek çalışmaların ardından, yeni BM Genel Sekreteri'nin yeni bir toplantı çağrısında bulunacağı ifade edildi. Söz konusu toplantının temel amacının, müzakerelerin yeniden başlatılmasının resmen duyurulması olacağı kaydedildi."
-   ],
-   "n": [
-    "İki geçiş noktasının açılmasıyla toplumlar arası temasların artması bekleniyor.",
-    "Mağusa'nın iadesi ve gümrük birliği gibi kritik konularda taraflar arasındaki görüş ayrılıkları sürüyor.",
-    "BM'nin yeni Genel Sekreteri döneminde müzakerelerin yeniden başlatılması hedefleniyor."
-   ],
-   "t": "2026-12-11T03:59:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573535/khristodoylidis3.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1vuxscs"
-   ]
-  },
-  {
-   "id": "gn-1cc16bv",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Nöbetçi Eczaneler ve Gündemdeki Siyasi Gelişmeler",
-   "s": "11 Aralık 2026 Cuma günü için Güney Kıbrıs genelindeki nöbetçi eczaneler belirlenirken, BM Genel Sekreteri'nin yol engelleriyle ilgili açıklamaları ve hukuki süreçler dikkat çekiyor.",
-   "p": [
-    "11 Aralık 2026 Cuma günü için Güney Kıbrıs'ın tüm bölgelerinde gün boyu ve gece boyunca hizmet verecek nöbetçi eczanelerin listesi paylaşıldı. Hazırlanan sağlık rehberinde, vatandaşların ihtiyaç duyabileceği eczanelerin açık adresleri ve iletişim telefonları detaylı olarak yer alıyor.",
-    "Birleşmiş Milletler Genel Sekreteri Guterres, iki yeni yol engelinin açılması konusunda bir anlaşmaya varıldığını kamuoyuna duyurdu. Guterres'in bu açıklamasının ardından, açılacak noktalar ve Türk tarafına iletilen mesajlar gündemin merkezine yerleşti.",
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Genel Sekreter Guterres ile bir araya gelerek iki farklı öneri sundu. Bu tekliflerin, Guterres'in görev süresi sonunda yerine gelecek olan halefine sunacağı öneriler arasında yer alması bekleniyor.",
-    "Hukuki süreçlerle ilgili olarak Xiouppa davasında, tanıklık beyanının değiştirilmesine yönelik olduğu iddia edilen bir belge ve 30 bin avroluk bir talimatın izi sürülüyor. Davadaki iddialara karşı açıklama yapan avukat Alexandros Kliridis, kendisine yöneltilen tüm suçlamaları reddetti.",
-    "Güney Kıbrıs emlak piyasasında öne çıkan ilanlar arasında Peyia'da asma katı ve bodrumu bulunan bir restoran 580 bin avro bedelle satışa çıktı. Lympia'da tek yatak odalı bir daire 65 bin avro, Dali'de ise dört yatak odalı bir konut 220 bin avro olarak fiyatlandırıldı.",
-    "Gayrimenkul listesinde ayrıca Ergates'te dört yatak odalı iki katlı bir konut 290 bin avro, Kato Polemidia'da dört yatak odalı iki katlı bir daire 530 bin avro ve Pissouri'de iki yatak odalı giriş kat daire 80 bin avro olarak belirtildi. Tersefanou bölgesinde ise ortak havuz kullanımına sahip altı dairenin fiyatlarının 80 bin avrodan başladığı kaydedildi.",
-    "Sağlık konusundaki bilgilendirmelerde, kulak tıkanıklığı yaşayanların kulak çubuklarını kullanmaması gerektiği konusunda uyarılar yapıldı. Ayrıca el ve ayaklarda meydana gelen uyuşmalar ile göz kapağı seyirmelerinin hangi durumlarda tıbbi bir araştırma gerektirdiği detaylandırıldı."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki sağlık hizmetlerine erişim için güncel nöbetçi eczane bilgilerinin sağlanması.",
-    "BM Genel Sekreteri'nin yol engellerinin açılmasına dair duyurusunun bölgedeki siyasi etkileri.",
-    "Rum Yönetimi Başkanı'nın BM'ye sunduğu önerilerin diplomatik süreçteki önemi."
-   ],
-   "t": "2026-12-11T03:51:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmakeia-7.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1cc16bv"
    ]
   }
  ]
