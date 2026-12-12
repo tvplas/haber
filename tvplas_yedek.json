@@ -1,7 +1,56 @@
 {
- "guncel": "2026-12-12T16:36:11.368Z",
+ "guncel": "2026-12-12T17:06:20.234Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-fnkccr",
+   "kat": "Güney",
+   "b": "Der Spiegel'den Yunanistan ekonomisi için 'Yunan mucizesi' yorumu",
+   "s": "Alman Der Spiegel dergisi, Yunanistan'ın ekonomik toparlanmasını ve dijitalleşme reformlarını Almanya için bir örnek olarak gösterdi.",
+   "p": [
+    "Alman Der Spiegel dergisi, Yunanistan'ın ekonomik toparlanmasını ve gerçekleştirdiği reformları dört sayfalık kapsamlı bir dosyayla ele aldı. 'Yunan mucizesi' başlığıyla yayımlanan haberde, ülkenin krizden çıkış süreci ve bu deneyimin Almanya için taşıdığı dersler incelendi. Kamu borcunun hızla azaltılması, kurtarma kredilerinin vadesinden önce geri ödenmesi ve vergi kaçakçılığıyla mücadeledeki başarılar, toparlanmanın temel taşları olarak öne çıkarıldı.",
+    "Haberde, Yunanistan'ın artık Fransa ve İtalya'dan daha uygun şartlarda borçlanabildiğine dikkat çekildi. Dergi, on yıl önce borç batağındaki Yunanistan'ı sert bir dille eleştiren dönemin Alman Maliye Bakanı Wolfgang Schäuble'yi hatırlatarak, rollerin değiştiğini ve artık Almanya'nın Yunanistan'ı örnek alabileceğini belirtti. Avrupa İstikrar Mekanizması (ESM) Başkanı Pierre Gramegna, Yunanistan'ın kaydettiği ilerlemeyi överken, ekonomist Miranda Xafa da reformların başarısındaki katkılara vurgu yaptı.",
+    "Yunanistan Ulusal Ekonomi ve Maliye Bakanı ve Eurogroup Başkanı Kiriakos Pierrakakis, toparlanmanın mimarlarından biri olarak gösterildi. Pierrakakis, 2012 ve 2015 yıllarındaki ekonomik tablo ile bugünkü durumun kıyaslanamayacağını belirterek, 'On yılın sonunda kamu borcumuzu yaklaşık yüzde 110 seviyesine çekeceğiz. Dünyada kamu borcunu en hızlı azaltan ülkeyiz' ifadelerini kullandı. Bakan, 2019 seçimleri öncesinde Kiriakos Miçotakis ile birlikte hazırladıkları kalkınma planının, Yunan siyasi geleneği için alışılmadık derecede hazırlıklı bir süreç olduğunu belirtti.",
+    "Dijitalleşme hamlelerinin devletin yeni yüzü olduğunu ifade eden Pierrakakis, gov.gr platformu üzerinden 2 bin 500'den fazla idari işlemin dijitalleştirildiğini açıkladı. Vatandaşların devletle olan yaklaşık 5 bin 500 etkileşimini basitleştirdiklerini belirten Bakan, bu reformun vergi mükelleflerine duyulan saygının bir göstergesi olduğunu vurguladı. Ayrıca, dijitalleşmenin vergi kaçakçılığını önlemede kritik bir araç olduğunu ve elektronik ödeme terminallerinin vergi daireleriyle entegre edildiğini kaydetti.",
+    "Reformların popülizme karşı en iyi panzehir olduğunu savunan Pierrakakis, Almanya'ya tavsiye vermek yerine ilham kaynağı olabileceklerini ifade etti. İşsizlik oranlarının kriz başlangıcından bu yana en düşük seviyeye indiğini belirten Bakan, buna rağmen üretkenliği artırma ve sanayiyi güçlendirme gibi önlerinde hala uzun bir yol olduğunu kabul etti. Pierrakakis ayrıca, Yunan, Alman ve Fransız girişimlerin ABD'ye göç etmemesi için Avrupa'da birleşik bir sermaye piyasası oluşturulması gerektiğini savundu.",
+    "Krizin derslerini politikalarına entegre ettiklerini belirten Pierrakakis, mevcut yüklerin gelecek nesillere devredilmemesi gerektiğini vurguladı. 'Bu yükleri üstlenmek bizim sorumluluğumuz' diyen Bakan, Yunan halkının zorluklara rağmen bu bilince ulaştığını ifade etti."
+   ],
+   "n": [
+    "Yunanistan'ın ekonomik toparlanma sürecinin, benzer mali zorluklarla karşılaşan diğer Avrupa ülkeleri için bir model teşkil edebileceğini göstermesi.",
+    "Dijitalleşme ve vergi reformlarının, devlet yönetiminde verimliliği artırarak popülizmle mücadelede nasıl bir araç olarak kullanılabileceğine dair somut veriler sunması."
+   ],
+   "t": "2026-12-12T17:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574228/shutterstock_4234390283.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-fnkccr"
+   ]
+  },
+  {
+   "id": "gn-1tvkkzc",
+   "kat": "Güney",
+   "b": "Alpha Pazar gazetesinde öne çıkan başlıklar",
+   "s": "13 Aralık Pazar günü yayımlanacak olan Alpha Pazar gazetesi, Vasiliko skandalından Kıbrıs sorununa, siyasi çekişmelerden ekonomi dünyasına kadar geniş bir gündem sunuyor.",
+   "p": [
+    "Alpha Pazar gazetesinin 13 Aralık sayısında, 'VasilikoGate' başlığı altında milyonlarca euroluk şaibeli para trafiği, Avrupa Savcılığı'nın (EPPO) sürece müdahalesi ve Güney Kıbrıs'taki bürokratik hareketsizlik mercek altına alınıyor. Gazete, bu karmaşık mali süreçlerin detaylarını okuyucularıyla paylaşacak.",
+    "Siyasi arenada ise Averof ile Pindaru arasındaki güç mücadelesi ve iki farklı ekibin stratejileri detaylandırılıyor. Ayrıca, Kıbrıs sorunu bağlamında geçiş noktalarının durumu ve Mart ayına kadar sürecek olan diplomatik 'oksijen' arayışı ele alınıyor.",
+    "Muhalefet kanadında ise AKEL'in hamleleri ve potansiyel siyasi oyuncuların isimleri gündeme taşınıyor. Kostis Efstathiu, '25 Dakika' programında EDEK'in başkanlık seçimlerine giden süreci, Rum Yönetimi Başkanı Hristodulidis ile olan ilişkileri ve partinin bağımsız adaylık kararını değerlendiriyor.",
+    "Gazetede ayrıca kuzeydeki seçimlerin sonuçlarına dair ikinci bir okuma yapılarak, bu durumun verdiği mesajlar ve olası yansımaları inceleniyor. Ekonomi bölümünde ise Freedom 24'e karşı açılan dava ve bu davanın piyasalar üzerindeki etkileri detaylı bir şekilde işleniyor.",
+    "Kültür ve yaşam sayfalarında Maria A. Ioannu'nun 'mutlaka görülmesi gerekenler' listesi ve Suzan Vargas ile yapılan röportaj yer alıyor. Türkiye'deki istikrar ve kaos dengesi üzerine bir analiz sunulurken, kültürel ajanda ile okuyuculara haftalık etkinlik önerileri veriliyor.",
+    "Spor dünyasında ise Formula 1'de Max Verstappen'in zaferi duygusal bir dille anlatılıyor. Ayrıca, sporcuların hem fail hem de kurban konumuna düştüğü olaylar üzerinden spor etiği tartışmaya açılıyor."
+   ],
+   "n": [
+    "Vasiliko skandalı gibi kamu kaynaklarını ilgilendiren yolsuzluk iddialarının şeffaflık açısından takibi önem arz ediyor.",
+    "Kıbrıs sorunundaki diplomatik takvimin Mart ayına kadar olan seyri, adanın geleceği açısından kritik bir dönemeç oluşturuyor.",
+    "Başkanlık seçimleri öncesi siyasi partilerin stratejileri ve ittifak arayışları, Güney Kıbrıs'ın siyasi geleceğini doğrudan etkiliyor."
+   ],
+   "t": "2026-12-12T16:57:51.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/08/proanaggelia-alpha-tis-kyriakis.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1tvkkzc"
+   ]
+  },
   {
    "id": "gn-w8d1n3",
    "kat": "Güney",
@@ -5270,53 +5319,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-m8deq0"
-   ]
-  },
-  {
-   "id": "gn-9uid5d",
-   "kat": "Güney",
-   "b": "Dromolaksia'daki yağlı kuyruklu koyunlar için karar değişti: İtlaf ve nakil durduruldu",
-   "s": "Rum Veteriner Dairesi, Dromolaksia'daki yerel yağlı kuyruklu koyunların itlaf edilmesi ve başka bölgeye nakledilmesi kararından vazgeçti.",
-   "p": [
-    "Rum Veteriner Dairesi, Dromolaksia bölgesindeki yerel yağlı kuyruklu koyunların mevcut hayvancılık tesislerinde kalmasına karar vererek hayvanları kurtardı. Bu karar, daha önce alınan ve hayvanların itlaf edilmesini öngören planın tamamen iptal edildiği anlamına geliyor. Ayrıca, hayvanların Psödas bölgesine taşınması planı da gelen yoğun tepkiler üzerine rafa kaldırıldı.",
-    "Veteriner Dairesi'nden yapılan resmi açıklamaya göre, bu çözüm mevcut epidemiyolojik veriler, sürünün durumuna ilişkin bilimsel değerlendirmeler ve bilimsel komite uzmanlarının önerileri doğrultusunda alındı. Dromolaksia bölgesindeki etkilenen hayvancılık işletmelerinin yeniden faaliyete geçirilmesi süreci, göstergelerin sisteme dahil edilmesi ve koyunların mevcut tesislerinde bırakılması yöntemiyle başlatılacak.",
-    "Veteriner Dairesi, Psödas bölgesindeki üreticilerin tutumuna ilişkin dikkat çekici ifadeler kullandı. Daire, kararın 'Psödas bölgesindeki üreticiler tarafından yaratılan gereksiz gerilimin ve tartışmaların önlenmesi' amacıyla alındığını belirtti. Ayrıca, bilimsel ve teknik açıdan yetkili makam olan Veteriner Dairesi'nin güvencelerine rağmen, üreticilerin nakil sürecini gereksiz yere engellediği vurgulandı.",
-    "Bölgedeki diğer üreticilerin endişelerini gidermek isteyen Veteriner Dairesi, sürecin güvenli olduğunu bilimsel verilerle yeniden teyit etti. Dromolaksia'daki işletmelerin yeniden faaliyete geçirilmesi sürecinde ve sonrasında bölgede sürekli epidemiyolojik gözetim uygulanacağı taahhüt edildi. İzleme çalışmaları, 'gözcü hayvanlar' üzerinde yapılacak laboratuvar testlerine ve hem yeniden açılan birimlerde hem de koyunların bulunduğu tesiste biyogüvenlik önlemlerinin sıkı bir şekilde uygulanmasına odaklanacak.",
-    "Veteriner Dairesi, temel önceliklerinin hayvan sağlığının korunması ve etkilenen birimlerin güvenli bir şekilde yeniden üretime başlaması olduğunu belirtti. Bu süreçte ülkenin değerli genetik kaynaklarının, özellikle de yerel Kıbrıs yağlı kuyruklu koyun ırkının korunmasının büyük önem taşıdığı ifade edildi."
-   ],
-   "n": [
-    "Yerel bir hayvan ırkının genetik mirasının korunması açısından kritik bir gelişmedir.",
-    "Hayvancılık sektöründeki epidemiyolojik risk yönetimi ve bölge üreticileri arasındaki gerilimin çözümü adına emsal teşkil etmektedir."
-   ],
-   "t": "2026-12-11T11:33:09.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/06/128d75054248d5c2ae004221bca324ac_L.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-9uid5d"
-   ]
-  },
-  {
-   "id": "gn-1gsm9kj",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta elektrik depolama hamlesi: 120 MW kapasiteli üç yeni ünite geliyor",
-   "s": "Güney Kıbrıs İletim Sistemi Operatörü (DSMK), elektrik arzındaki kesintileri yönetmek ve gece saatlerindeki talebi karşılamak amacıyla 2027 yazında devreye girecek 120 MW'lık depolama sistemleri kuruyor.",
-   "p": [
-    "Güney Kıbrıs İletim Sistemi Operatörü (DSMK), elektrik şebekesindeki arz güvenliğini artırmak amacıyla toplam 120 MW gücünde enerji depolama sistemleri kurmaya hazırlanıyor. 2027 yazında faaliyete geçmesi planlanan bu sistemler, özellikle gece saatlerinde yaşanan elektrik talebini karşılamayı ve arzın kısıtlı olduğu durumlarda yaşanabilecek kesintileri minimize etmeyi hedefliyor.",
-    "DSMK Sistem İşletme Müdür Yardımcısı Haris Zavallis, Cuma günü yaptığı açıklamada, bu depolama ünitelerinin özellikle 20-50 MW seviyesindeki elektrik açıklarını kapatmada kritik bir rol oynayacağını belirtti. Söz konusu projeyi hayata geçirmek için Rum Enerji Bakanlığı aracılığıyla Avrupa Birliği'nden özel bir muafiyet alındığını ifade eden Zavallis, Rum Temsilciler Meclisi'nin gerekli yasayı onayladığını ve Rum Enerji Düzenleme Kurumu'ndan (RAEK) izinlerin alındığını, ayrıca ihale sürecinin de tamamlandığını kaydetti.",
-    "Proje kapsamında her biri 40 MW gücünde olan toplam üç ayrı depolama sistemi kurulacak. Zavallis, bu sistemlerin tek başına büyük ölçekli elektrik kesintilerini gidermeye yetmeyeceğini, bu nedenle geleneksel üretim santrallerinin varlığının hala zorunlu olduğunu vurguladı. \"Piller, yakın zamanda yaşananlar gibi olayları karşılayabilir ancak büyük eksiklikler için çok daha büyük bataryalara ve geleneksel üretim birimlerine ihtiyaç vardır\" diyen Zavallis, Kıbrıs Elektrik İdaresi'nin (AHK) de Dekelya'da 80 MW gücünde bir depolama sistemi kurma çalışmalarına başladığını hatırlattı.",
-    "DSMK'nın görev ve yetkilerinin 2021 tarihli Elektrik Piyasası Düzenleme Yasası ile belirlendiğini hatırlatan Zavallis, kurumun jeneratör satın alıp getirme gibi bir görevi olmadığını, bu sorumluluğun piyasadaki diğer aktörlere ait olduğunu belirtti. Her yıl Eylül-Ekim döneminde AHK ile bakım planlamaları üzerine istişareler yürüttüklerini ifade eden Zavallis, üretim birimlerinin bakım programlarının 1 Aralık tarihine kadar onaylandığını ve ilgili tüm kurumların bilgilendirildiğini açıkladı.",
-    "Öte yandan DSMK, RAEK ve Rum Enerji Bakanlığı tarafından oluşturulan bir çalışma grubu, 2030 hedeflerine yönelik bir uyum planı hazırladı. Rum Bakanlar Kurulu tarafından onaylanan ve Avrupa Birliği'ne iletilen bu plan, elektrik piyasasında bir kapasite mekanizması oluşturulması için atılması gereken adımları içeriyor."
-   ],
-   "n": [
-    "Elektrik arzındaki kısıtlı dönemlerde yaşanabilecek kesintilerin önlenmesi hedefleniyor.",
-    "Gece saatlerindeki elektrik talebinin karşılanması için yeni bir teknolojik altyapı kuruluyor.",
-    "2030 enerji hedefleri doğrultusunda piyasa mekanizmalarının güçlendirilmesi amaçlanıyor."
-   ],
-   "t": "2026-12-11T11:26:28.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/04/apothikevsi-energeia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1gsm9kj"
    ]
   }
  ]
