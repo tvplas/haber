@@ -1,7 +1,76 @@
 {
- "guncel": "2026-12-12T08:08:49.951Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-12T08:25:10.229Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-yn0jw1",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs ilk kez Basel AML Endeksi'nde 'en düşük risk' kategorisine girdi",
+   "s": "Güney Kıbrıs, 2026 yılı uluslararası Basel AML Endeksi'nde ilk kez 'En Düşük Risk' kategorisinde yer aldı. Rum Yönetimi Başkanı Nikos Hristodulidis gelişmeyi memnuniyetle karşıladı.",
+   "p": [
+    "Güney Kıbrıs'ın 2026 yılı için hazırlanan uluslararası Basel AML Endeksi'nde ilk kez 'En Düşük Risk' (Lower Risk) kategorisinde yer alması Rum Yönetimi Başkanı Nikos Hristodulidis tarafından memnuniyetle karşılandı. Hristodulidis, konuya ilişkin yazılı bir açıklama yaparak değerlendirmelerde bulundu.",
+    "Hristodulidis yazılı açıklamasında, yönetime geldikleri ilk günden itibaren uluslararası güvenilirliğin artırılmasının en üst düzeydeki öncelikleri olduğunu ifade etti. Güvenilirliğin planlı, tutarlı, güçlü kurumlarla ve şeffaflık, hesap verebilirlik ile yasa dışı eylemlere sıfır tolerans konusundaki tavizsiz siyasi iradeyle metodik olarak inşa edildiğini vurguladı.",
+    "Elde edilen bu sıralamanın, tüm yetkili kurumların hükümetle yakın iş birliği içinde son yıllarda yürüttüğü önemli çalışmaları tescil ettiğini belirten Hristodulidis, bu adımın ülkeye duyulan güveni pekiştirdiğini kaydetti. Hristodulidis ayrıca bu sonucun uluslararası imajı güçlendirdiğini ve kaliteli yatırımlar için Güney Kıbrıs'ın güvenilir ve cazip bir merkez olarak konumunu sağlamlaştırdığını dile getirdi.",
+    "Açıklamasının sonunda başarıya katkı sağlayan herkese teşekkür eden Rum lider, 'Bu başarıya katkıda bulunan herkese teşekkür ediyorum. Başardıklarımızı koruma ve vatanımızın güvenilirliğini, ekonomisine duyulan güveni aynı kararlılıkla güçlendirmeye devam etme sorumluluğumuz var. Her şeyden önce Kıbrıs' ifadelerini kullandı."
+   ],
+   "n": [
+    "Güney Kıbrıs, kara para aklama risklerini ölçen uluslararası Basel AML Endeksi'nde ilk kez 'en düşük risk' seviyesine yükseldi.",
+    "Elde edilen bu derece, adanın uluslararası finans çevrelerindeki güvenilirliğini ve yabancı yatırımlar için cazibesini artırmayı hedefliyor.",
+    "Rum Yönetimi, şeffaflık ve mali suçlarla mücadelede kurumlar arası iş birliğinin ve sıfır tolerans politikasının süreceğini taahhüt ediyor."
+   ],
+   "t": "2026-12-12T08:03:31.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/proedros-metra.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-yn0jw1"
+   ]
+  },
+  {
+   "id": "gn-wvzb4x",
+   "kat": "Güney",
+   "b": "Lefkoşa'nın güneyinde klasik otomobilli Noel geçidi pazar günü düzenleniyor",
+   "s": "Lefkoşa'nın güneyinde müzik, dans gösterileri, bayram karakterleri ve süslü klasik otomobillerin yer alacağı geleneksel Noel geçidi 13 Aralık Pazar günü gerçekleştirilecek. Makarios Hastanesi'nden başlayacak olan ücretsiz etkinlik, Eleftheria Meydanı'ndaki büyük finalle tamamlanacak.",
+   "p": [
+    "Tatil sezonunun gelmesiyle birlikte aileler, gençler ve her yaştan katılımcı için düzenlenen renkli ve ücretsiz Lefkoşa Noel Geçidi bir kez daha kentin sokaklarını canlandırmaya hazırlanıyor. 13 Aralık Pazar günü yapılacak olan etkinlik; müzikler, kostümler, gösteri sanatçıları ve bayram coşkusunu yaymak amacıyla özel olarak süslenmiş klasik araçlarla kenti bayram havasına sokacak.",
+    "Etkinliğin güzergahı saat 10.00'da Makarios Hastanesi önünden başlayacak ve şehir genelindeki çeşitli noktalarda duraklayarak Eleftheria Meydanı'na doğru ilerleyecek. Halka açık olan geçide dileyen herkes güzergah üzerindeki herhangi bir duraktan katılabilecek ya da saat 15.00'te başlayacak büyük final için göstericileri meydanda karşılayabilecek.",
+    "Kortejin resmi başlangıcı, Lefkoşa Belediye Başkanı Haralambos Pruncos ile Makarios Hastanesi Tıbbi Direktörü Dr. Hristos Mina tarafından verilecek. Kortejin saat 12.00'de Alphamega Engomi'ye varmasıyla birlikte burada özel bir performans gerçekleştirilecek ve halk geçit töreni katılımcılarıyla doğrudan buluşma şansı yakalayacak.",
+    "Geçit kafilesi saat 13.30'da Stasikratous Caddesi'ne ulaşarak cadde sakinleri ve yoldan geçenleri dansa davet edecek, ardından Eleftheria Meydanı'na doğru hareketine devam edecek. Öte yandan saat 13.00 ile 15.00 arasında Click FM etkinlikten canlı yayın yaparak bu coşkulu atmosferi radyo üzerinden ada genelindeki tüm dinleyicilere ulaştıracak.",
+    "Eleftheria Meydanı'ndaki büyük finalde, yine Pruncos öncülüğünde canlı bir müzik grubu, Yunan dansçıları, Miki, Mini ve diğer bayram karakterlerinin performansları sergilenecek. Ziyaretçiler ve çocuklar, gösterilerin yanı sıra geçidin en önemli cazibe unsuru olan ve bayrama özel tarzda süslenmiş antika ve klasik araç koleksiyonunu yakından inceleme fırsatı bulacak."
+   ],
+   "n": [
+    "Lefkoşa'nın güneyinde her yaştan katılımcıya açık, ücretsiz ve geniş kapsamlı bir Noel etkinliği sunuluyor.",
+    "Gelenekselleşen geçit töreni, başkentin farklı noktalarını dolaşarak klasik araçları ve kültürel gösterileri kent sakinleriyle buluşturuyor.",
+    "Canlı radyo yayını ve müzik performanslarıyla adanın her yanına bayram havası yayılması hedefleniyor."
+   ],
+   "t": "2026-12-12T08:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Nicosia-Christmas-Parade-copy.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-wvzb4x"
+   ]
+  },
+  {
+   "id": "gn-mf3o7e",
+   "kat": "Güney",
+   "b": "Frenaros'ta park halindeki araçta yangın çıktı",
+   "s": "Güney Kıbrıs'ta Frenaros köyünde bir evin park yerinde duran araçta yangın meydana geldi. Araç sahibinin erken müdahalesiyle söndürülen yangının teknik bir arızadan kaynaklandığı tahmin ediliyor.",
+   "p": [
+    "Güney Kıbrıs'ta Mağusa bölgesine bağlı Frenaros köyünde cuma akşamı saat 20.31 sıralarında özel bir araçta yangın çıktı. Aracın, sahibine ait evin park alanında bulunduğu sırada alev aldığı bildirildi.",
+    "Alevleri fark eden araç sahibi, Rum İtfaiye Servisi ekipleri olay yerine ulaşmadan önce yangına müdahale ederek kontrol altına almayı ve söndürmeyi başardı.",
+    "Olay yerine intikal eden ekiplerin yaptığı ilk incelemeler ve ön değerlendirmeler doğrultusunda, yangının aracın mekanik ya da elektriksel bir probleminden kaynaklanmış olabileceği ihtimali üzerinde duruluyor.",
+    "Çıkan yangın neticesinde söz konusu aracın ön göğüs ve gösterge paneli (torpido) bölümünde maddi hasar meydana geldiği tespit edildi."
+   ],
+   "n": [
+    "Araç yangınlarına erken müdahalenin olası can ve büyük mal kayıplarını önlemedeki rolünü göstermektedir.",
+    "Araçlarda meydana gelebilecek mekanik ve elektrik arızalarının oluşturabileceği yangın risklerine dikkat çekmektedir."
+   ],
+   "t": "2026-12-12T07:53:29.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/fotia-se-oxima.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-mf3o7e"
+   ]
+  },
   {
    "id": "gn-k209ef",
    "kat": "Güney",
@@ -51,31 +120,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1sv6mj5"
-   ]
-  },
-  {
-   "id": "gh-oro5qu",
-   "kat": "Kıbrıs",
-   "b": "İncirli: Tapu İşlemlerindeki Aksaklıklar İçin Gerekli Düzenlemeler Yapılacak",
-   "s": "Tapu sisteminde yaşanan sorunların ekonomi ve vatandaşlar üzerindeki olumsuz etkilerine değinen İncirli, hak kaybını önlemek adına düzenlemelerin yapılacağını açıkladı.",
-   "p": [
-    "İncirli, tapu işlemlerinde meydana gelen aksaklıkların geniş bir kesimi etkilediğini belirtti. Bu durumun vatandaşların yanı sıra tapu çalışanları, avukatlar, emlakçılar ve müteahhitler gibi birçok sektör temsilcisini olumsuz etkilediğini ifade etti.",
-    "Yaşanan sorunların sadece bireysel işlemleri değil, kamu gelirlerinin tahsilatını da ciddi şekilde geciktirdiğini vurgulayan İncirli, durumun ekonomik boyutuna dikkat çekti. Tapu hizmetlerindeki bu aksamanın yatırımları, bankacılık işlemlerini ve kredi süreçlerini etkileyerek ekonominin genel işleyişine zarar verdiğini söyledi.",
-    "Kamu hizmetlerinin dijitalleşmesi adına TAKBİS sistemine geçişin büyük önem taşıdığını belirten İncirli, geçiş sürecinin yönetiminden bahsetti. Yeni sisteme geçişin kamu hizmetlerinde herhangi bir kesintiye yol açmayacak şekilde planlanması gerektiğini dile getirdi.",
-    "Personelin ve sistem kullanıcılarının sürece hazırlanmasının yanı sıra alternatif sistemlerin oluşturulmasının devletin sorumluluğunda olduğunu savunan İncirli, mevcut aksaklıkların derhal giderilmesi gerektiğini vurguladı.",
-    "Devletin işleyişinden kaynaklanan sorunların bedelinin vatandaşa ödetilmeyeceğini belirten İncirli, şu ifadeleri kullandı: “Bizim yönetim anlayışımızda devlet, kendi işleyişinden kaynaklanan sorunların bedelini vatandaşına ödetmez.”",
-    "Özellikle devir harcı indiriminden faydalanmak isteyen ancak sistem hataları nedeniyle işlemlerini bitiremeyenlerin durumuna değinen İncirli, sözlerini şöyle tamamladı: “Özellikle devir harcı indiriminden yararlanmak üzere işlemlerini planlayan ancak sistemdeki aksaklıklar nedeniyle işlemlerini tamamlayamayan vatandaşlarımızın ve şirketlerimizin hak kaybına uğramaması için hükümetimiz gerekli düzenlemeleri yapacaktır.”"
-   ],
-   "n": [
-    "Tapu işlemlerindeki aksaklıkların ekonomi, bankacılık ve yatırım süreçlerini olumsuz etkilemesi.",
-    "Sistem hataları nedeniyle devir harcı indiriminden yararlanamayanların hak kaybı riskiyle karşı karşıya kalması.",
-    "Kamu hizmetlerinin dijitalleşme sürecinde (TAKBİS) yaşanan operasyonel sorunların giderilme gerekliliği."
-   ],
-   "t": "2026-12-12T07:33:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/01/incirli-4.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "oro5qu"
    ]
   },
   {
@@ -253,6 +297,29 @@
    ]
   },
   {
+   "id": "gn-1l7e9wf",
+   "kat": "Güney",
+   "b": "Wizz Air'de siber güvenlik alarmı: Müşteri hesaplarına yetkisiz erişim sağlandı",
+   "s": "Havayolu şirketi Wizz Air, bazı müşteri hesaplarının siber saldırıya uğradığını ve kullanıcıların kişisel verilerine yetkisiz erişim sağlandığını açıkladı.",
+   "p": [
+    "Wizz Air, internet sitesi üzerinden bazı müşteri hesaplarını etkileyen bir siber güvenlik olayı yaşandığını teyit etti. Havayolu şirketi tarafından yapılan duyuruda, yetkisiz üçüncü bir tarafın kullanıcıların kişisel verilerine erişim sağladığı bildirildi.",
+    "Şirketin aktardığı bilgilere göre, 10 Aralık 2026 tarihinde wizzair.com üzerindeki bazı hesaplara bağlı e-posta adreslerine yetkisiz erişim sağlandığı belirlendi. Bununla birlikte şifrelerin kendisine değil, tek yönlü bir matematiksel işlem sonucunda oluşan ve 'password hash' olarak adlandırılan karakter dizilerine ulaşıldığı açıklandı. Olayda ödeme kartı bilgilerinin kesinlikle etkilenmediği vurgulandı.",
+    "Wizz Air, etkilenen sistemi derhal emniyete aldığını ve gerçekleşen yetkisiz erişimi engellediğini bildirdi. Gerekli tüm sistem güncellemelerinin tamamlandığı, altyapının anlık ve yakından takip edildiği ifade edildi. Şirket, Macaristan Ulusal Veri Koruma ve Bilgi Özgürlüğü Kurumu (NAIH) dahil ilgili resmi mercilere bildirimde bulunduğunu ve durumdan etkilenen yolcularla doğrudan temasa geçtiğini duyurdu.",
+    "Müşteri verilerinin güvenliğini en üst düzeyde ciddiyetle ele aldığını belirten şirket, güvenlik önlemlerini güçlendirmeyi sürdürdüğünü kaydetti. Önlem maksadıyla kullanıcılardan WIZZ Account hesap şifrelerini güncellemeleri istendi. Ayrıca Wizz Air adıyla gelebilecek beklenmedik e-posta, arama veya kısa mesajlara karşı yolcuların dikkatli olmaları gerektiği hatırlatıldı.",
+    "Havayolu yönetimi, müşterilerinden şifrelerini, ödeme bilgilerini veya banka hesap ayrıntılarını talep etmek için hiçbir zaman kendileriyle doğrudan iletişime geçmeyeceklerinin altını çizdi. Yaşanan olayın yaratabileceği tedirginlik nedeniyle özür dileyen Wizz Air, soruları bulunan kullanıcıların data.protection@wizzair.com adresi üzerinden şirketin Veri Koruma Görevlisi ile irtibata geçebileceğini belirtti."
+   ],
+   "n": [
+    "Wizz Air kullanıcı hesaplarının e-posta ve şifre özetleri (hash) etkilendiği için üyelerin şifrelerini yenilemeleri gerekiyor.",
+    "Ödeme ve kredi kartı verileri sızıntıdan etkilenmedi ancak şirket adına yapılabilecek sahte arama ve oltalama iletilerine karşı dikkatli olunması uyarısı yapıldı."
+   ],
+   "t": "2026-12-12T07:02:48.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/12/wizz.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1l7e9wf"
+   ]
+  },
+  {
    "id": "gn-12t4fdh",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta Devlet Memuru Sayısı 55 Bin 909'a Yükseldi",
@@ -348,6 +415,30 @@
    "gk": "Fotoğraf: Gündem Kıbrıs",
    "u": [
     "butwt1"
+   ]
+  },
+  {
+   "id": "gn-99kbjn",
+   "kat": "Güney",
+   "b": "Wizz Air'de veri ihlali: Müşteri bilgileri sızdırıldı, yolculara şifre uyarısı yapıldı",
+   "s": "Hava yolu şirketi Wizz Air, bazı müşteri hesaplarına yetkisiz üçüncü taraflarca erişildiğini doğrulayarak yolcuları şifrelerini değiştirmeye çağırdı. Şirket, ödeme kartı bilgilerinin sızıntıdan etkilenmediğini bildirdi.",
+   "p": [
+    "Hava yolu şirketi Wizz Air, wizzair.com adresindeki bazı müşteri hesaplarını kapsayan bir siber güvenlik olayı yaşandığını ve yetkisiz bir üçüncü tarafın yolcuların kişisel verilerine erişim sağladığını doğruladı. Şirket tarafından yapılan açıklamada, güvenlik ihlalinin e-posta adresleri ile tek yönlü matematiksel işlemle türetilen şifre özetlerini (password hash) kapsadığı, şifrelerin kendisinin ise ele geçirilmediği bildirildi.",
+    "Söz konusu durumun 10 Aralık 2026 tarihinde tespit edildiğini belirten hava yolu yetkilileri, ödeme kartı bilgilerinin sızıntıdan etkilenmediğini vurguladı. Açıklamada, Wizz Air'in etkilenen sistemi derhal güvence altına almak ve yetkisiz erişimi tamamen sonlandırmak amacıyla ivedilikle harekete geçtiği, gerekli tüm sistem güncellemelerinin tamamlandığı ve sistemlerin yakından takip edildiği ifade edildi.",
+    "Şirket, Macaristan Ulusal Veri Koruma ve Bilgi Özgürlüğü Otoritesi (NAIH) başta olmak üzere konuya ilişkin tüm yetkili makamlara resmi bilgilendirmede bulunduğunu ve durumdan etkilenen müşterilerle doğrudan temasa geçtiğini duyurdu. Müşteri verilerinin korunmasına en üst düzeyde önem verildiği ve güvenlik tedbirlerinin sürekli güçlendirildiği de aktarıldı.",
+    "Tedbir amaçlı olarak, etkilenen müşterilerden 'WIZZ Account' hesap şifrelerini vakit kaybetmeden değiştirmeleri istendi. Yolcuların Wizz Air'den geliyormuş gibi görünen şüpheli veya beklenmeyen e-postalara, telefon aramalarına ve kısa mesajlara (SMS) karşı uyanık olmaları tavsiye edilirken, şirketin hiçbir zaman müşterilerinden şifre, ödeme veya banka bilgilerini talep etmeyeceği özellikle hatırlatıldı.",
+    "Yaşanan siber güvenlik olayının yol açabileceği endişeler sebebiyle müşterilerinden özür dileyen hava yolu yönetimi, soruları veya endişeleri olan yolcuların Veri Koruma Görevlisi ile data.protection@wizzair.com e-posta adresi üzerinden iletişim kurabileceğini kaydetti."
+   ],
+   "n": [
+    "Wizz Air kullanıcılarının e-posta adresleri ve şifre özetleri yetkisiz erişime maruz kaldı; yolcuların şifrelerini değiştirmesi gerekiyor.",
+    "Kredi ve banka kartı gibi hassas ödeme verilerinin güvende olduğu ve sızıntıdan etkilenmediği açıklandı.",
+    "Hava yolu adına yapılabilecek sahte arama, SMS ve kimlik avı e-postalarına karşı dikkatli olunması konusunda uyarıda bulunuldu."
+   ],
+   "t": "2026-12-12T06:52:57.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/05/wizz-air-wizzair_ID_1600474.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-99kbjn"
    ]
   },
   {
@@ -5261,106 +5352,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-18cyfly"
-   ]
-  },
-  {
-   "id": "gn-1rqz8ij",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta işletmelerin yarısından fazlası siber saldırı mağduru",
-   "s": "Kıbrıs Bilgi Teknolojileri İşletmeleri Derneği Direktörü Matina Zisiadou, dijitalleşen ekonomide siber güvenliğin artık sadece teknik bir konu değil, işletmelerin varlığını sürdürebilmesi için hayati bir mesele olduğunu vurguladı.",
-   "p": [
-    "Kıbrıs Bilgi Teknolojileri İşletmeleri Derneği (CITEA) Direktörü Matina Zisiadou, Güney Kıbrıs'ta faaliyet gösteren işletmelerin yarısından fazlasının siber saldırı veya güvenlik ihlali yaşadığını belirtti. Zisiadou, dijital dönüşümün hızının siber güvenliği işletmelerin hayatta kalması için kritik bir öncelik haline getirdiğini ifade etti. 2026 yılındaki teknolojik gelişmelere değinen Zisiadou, yapay zeka ve otomasyonun verimlilik ile rekabet açısından büyük fırsatlar sunduğunu, ancak ekonomik faaliyetlerin dijital sistemlere bağımlı hale gelmesinin ciddi bir çelişki yarattığını söyledi.",
-    "Zisiadou, siber saldırıların sadece bilgi işlem departmanlarının çözmesi gereken teknik bir sorun olmadığını, üretimi, satışları, müşteri hizmetlerini ve tedarik zincirlerini etkileyerek işletmenin varlığını tehdit edebileceğini belirtti. Otomotiv, perakende, tıbbi teknoloji ve uluslararası batarya üretimi gibi sektörlerde yaşanan küresel örnekler, dijital sistemlerdeki bir aksaklığın tüm iş ortaklarını kapsayan bir zincirleme reaksiyona yol açabildiğini gösteriyor. Bu tür olayların maliyetinin sadece sistemleri onarmakla sınırlı kalmadığını; gelir kaybı, operasyonel gecikmeler ve müşteri güveninin sarsılması gibi ağır sonuçları olduğunu vurguladı.",
-    "Güney Kıbrıs'taki duruma ilişkin veriler, Dijital Güvenlik Otoritesi'nin Şubat 2026 tarihli raporuyla destekleniyor. Rapora göre, işletmelerin yüzde 53'ü son 12 ay içinde siber saldırıya uğradığını belirtirken, bu oran 2024 yılında yüzde 47 seviyesindeydi. Saldırıya uğrayan işletmelerin yüzde 51'i ortalama 12 bin Euro tutarında finansal kayıp bildirdi. Ayrıca, işletmelerin yaklaşık dörtte birinin siber güvenlik politikalarını bir yıldan uzun süredir güncellemediği ve yüzde 43'ünün mevcut eğitim seminerlerinden haberdar olmadığı ortaya çıktı.",
-    "Zisiadou, saldırıya uğramayan işletmelerin neredeyse yarısının 'hedef olmadıklarını' düşünmelerinin büyük bir yanılgı olduğunu ifade etti. Küçük şirketlerin daha kolay hedef olabileceğini veya daha büyük ağlara sızmak için bir giriş noktası olarak kullanılabileceğini belirten Zisiadou, 'Daha önce bir olay yaşanmamış olması, güvenli olunduğunun kanıtı değildir' uyarısında bulundu. Siber güvenliğin sadece teknolojik yatırımla değil; farkındalık, eğitim ve bir önleme kültürüyle güçlendirilmesi gerektiğini savundu.",
-    "Yapay zekanın hem tehditleri tespit etmede hem de saldırıları otomatize etmede kullanılabildiğini belirten Zisiadou, tehdit ortamının sürekli değiştiğini vurguladı. Avrupa Birliği Siber Güvenlik Ajansı'nın (ENISA) analizlerine atıfta bulunarak, jeopolitik istikrarsızlıkların siber tehditlerle bağının güçlendiğini hatırlattı. Zisiadou, işletmelerin siber riski tamamen ortadan kaldıramayacağını, ancak dayanıklılıklarını artırarak saldırı olasılığını düşürebileceklerini ve kriz anında etkili müdahale prosedürleri geliştirebileceklerini ifade etti.",
-    "Son olarak Zisiadou, siber güvenliğin sadece teknik bir sorumluluk olarak görülmemesi gerektiğini, yönetimin hesap verebilirliği çerçevesinde genel risk yönetimi stratejisinin bir parçası olması gerektiğini belirtti. İşletmelerin sadece yedekleme yapmasının yeterli olmadığını; bu yedeklerin geri yüklenebilirliğinin test edilmesi, kriz anında karar vericilerin belirlenmesi ve iş ortaklarından kaynaklanan risklerin değerlendirilmesinin şart olduğunu sözlerine ekledi."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki işletmelerin yarısından fazlasının siber saldırıya uğraması, dijital güvenlik açığının ne kadar yaygın olduğunu gözler önüne seriyor.",
-    "Siber saldırıların sadece teknik bir sorun değil, işletmenin tüm finansal ve operasyonel geleceğini tehdit eden bir kriz yönetimi konusu olduğu vurgulanıyor.",
-    "İşletmelerin 'hedef değiliz' yanılgısından kurtulması ve siber güvenliği üst yönetim düzeyinde bir strateji haline getirmesi gerektiği belirtiliyor."
-   ],
-   "t": "2026-12-11T08:48:57.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/2026-10-23T060021Z_320930879_RC2P8OASFZPV_RTRMADP_3_CYBERSECURITY-PHP-BUGS.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1rqz8ij"
-   ]
-  },
-  {
-   "id": "gn-ew2j6w",
-   "kat": "Güney",
-   "b": "Limasol'da tutukluya cep telefonu sağladığı iddia edilen polis memuru açığa alındı",
-   "s": "Limasol Polis Müdürlüğü nezarethanesinde görevli 49 yaşındaki polis memuru, bir tutukluya cep telefonu temin ettiği ve yargı sürecine müdahale ettiği gerekçesiyle açığa alındı.",
-   "p": [
-    "Limasol Polis Müdürlüğü nezarethanesinde görevli 49 yaşındaki polis memuru, yargı sürecine müdahale edildiği iddiasıyla yürütülen soruşturma kapsamında açığa alındı. Rum Polisi Genel Müdürü Temistoklis Arnaoutis'in talimatıyla görevden uzaklaştırılan polis memuru, soruşturma kapsamında gözaltında tutulan dört şüpheliden biri konumunda bulunuyor. Şüpheli polisin, iki gün önce rahatsızlanması üzerine Limasol Genel Hastanesi Kardiyoloji Bölümü'nde gözetim altında tutulduğu bildirildi.",
-    "Polis memuru hakkında; nezarethaneye cep telefonu veya iletişim cihazı sokmak, kamu görevlisinin nüfuzunu kötüye kullanması, görevi ihmal ve rüşvet almak gibi ciddi suçlamalarla soruşturma yürütülüyor. Aynı soruşturma kapsamında 41 yaşındaki Yunanistan uyruklu bir şahıs, 38 yaşındaki bir tutuklu ve avukat Aleksandros Kliridis de gözaltında bulunuyor. Limasol Bölge Mahkemesi'nin, şüphelilerin sekiz gün süreyle tutuklu kalıp kalmayacağına bugün karar vermesi bekleniyor.",
-    "Soruşturmanın merkezinde, 36 yaşındaki bir şahsın nezarethaneye cep telefonu sokulduğuna dair yaptığı şikayet yer alıyor. Şikayette, 8 Aralık tarihinde nezarethane avlusunda gerçekleştiği iddia edilen olayda, 38 yaşındaki tutuklunun görevli polis memurunu çağırdığı ve polisin ofislere açılan kapıyı açtığı öne sürüldü. İddiaya göre, kısa bir süre sonra geri dönen tutuklu, polise siyah bir cep telefonu teslim etti ve polis memuru da cihazı pantolonunun cebine koydu.",
-    "Yapılan ihbarın ardından polis memurunun üzerinde ve eşyalarında yapılan aramada üç adet cep telefonu ele geçirildi. Şikayetçi tarafından tarif edilen cihazın, ele geçirilen telefonlardan biriyle benzerlik gösterdiği belirtildi. Polis memuru, ifadesinde ele geçirilen telefonlardan birinin kendisine ait olduğunu kabul ederken, diğer tüm suçlamaları reddetti.",
-    "Soruşturma ekipleri, 8 Aralık tarihinde nezarethanelerde geniş çaplı bir arama gerçekleştirdi. Aramalar sonucunda 38 yaşındaki tutuklunun yatağının içine gizlenmiş bir taşınabilir şarj cihazı (power bank), 41 yaşındaki şahsın hücresindeki yastık kılıfında bir cep telefonu ve ortak kullanım alanındaki bir masada başka bir cep telefonu daha bulundu. Ayrıca 41 yaşındaki şahsın hücresinde, bir telefonun kilit açma şifresi olduğu değerlendirilen bir not kağıdı ele geçirildi.",
-    "Sorgulama sürecinde 38 yaşındaki tutuklu, taşınabilir şarj cihazının kendisine ait olduğunu ve başka bir şahıs tarafından verildiğini iddia etti. 41 yaşındaki tutuklu ise yastık kılıfında bulunan telefonun kendisine ait olduğunu kabul ederek, hücresinde bulunan notun cihazın kilit açma kodu olduğunu beyan etti."
-   ],
-   "n": [
-    "Güvenlik güçlerinin nezarethanelerdeki denetim mekanizmalarının zafiyetini ortaya koyması açısından önem taşıyor.",
-    "Bir avukatın da dahil olduğu yargı sürecine müdahale iddiaları, hukuk sistemine olan güveni doğrudan etkiliyor.",
-    "Kamu görevlilerinin karıştığı rüşvet ve görevi kötüye kullanma suçlarının, cezaevi güvenliği üzerindeki risklerini gözler önüne seriyor."
-   ],
-   "t": "2026-12-11T08:47:56.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/xiourouppa-peripoliko.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-ew2j6w"
-   ]
-  },
-  {
-   "id": "gn-kvaoha",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs dijital euro pilot programına hazırlanıyor",
-   "s": "Güney Kıbrıs Merkez Bankası, dijital euro için Avrupa Birliği genelinde varılan yasal çerçeve anlaşmasını desteklerken, nakit paranın kullanımının korunacağını vurguladı.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası (CBC), Avrupa Konseyi ve Avrupa Parlamentosu arasında dijital euro için oluşturulan yasal çerçeveyi memnuniyetle karşıladı. Güney Kıbrıs, 2027 yılında başlaması beklenen dijital euro pilot programında aktif bir şekilde yer alacak. CBC, bu anlaşmanın dijital inovasyon ile tüketicilerin ödeme yöntemlerini seçme özgürlüğünü birleştiren modern bir Avrupa ödeme sistemi oluşturma yolunda atılmış önemli bir adım olduğunu belirtti.",
-    "CBC Başkanı Hristodulos Patsalidis, dijital euronun nakit paranın yerini almayacağını, aksine onu tamamlayacağını ifade etti. Patsalidis, \"Dijital euro, nakit paranın yanında yer alacak ve vatandaşlar ile işletmelerin günlük işlemleri için güvenli, kolay ve ücretsiz bir seçenek sunacak\" dedi. Ayrıca bu girişimin Güney Kıbrıs'ta daha fazla Avrupa entegrasyonu ve vatandaşlar için daha fazla seçenek anlamına geldiğini vurguladı.",
-    "Pilot programda Güney Kıbrıs Merkez Bankası'nın yanı sıra Kıbrıs Bankası ve JCC Payment Systems de yer alacak. Bu kurumlar, sistemin pratikte nasıl işleyeceğini değerlendirerek Güney Kıbrıs'ın Avrupa'daki ödeme sistemlerinin geleceğini şekillendirmeye katkıda bulunmasını sağlayacak. Pilot çalışma, dijital euronun ilk halka arzına ilişkin nihai karardan önce altyapının test edilmesine yardımcı olacak.",
-    "Avrupa Merkez Bankası (ECB) tarafından doğrudan desteklenen dijital euro, ticari banka hesaplarına veya özel ödeme ağlarına bağımlı kalmadan, Avrupa'nın kamu altyapısı ve yönetişimi üzerinde çalışacak. Bu sistem, internet bağlantısı olmadığında bile çevrimdışı ödemelere olanak tanıyacak. Tüketiciler için dijital euro cüzdanı üzerinden temel hizmetler ücretsiz olacak, ancak cüzdanlarda tutulabilecek miktar için ECB tarafından belirlenen limitler uygulanacak.",
-    "Yeni yasal düzenleme, dijitalleşmenin yanı sıra nakit paranın rolünü de güçlendiriyor. Euro bölgesi genelinde nakit paranın yasal ödeme aracı olduğu vurgulanarak, işletmelerin nakit kabul etmeyi reddetmesi yasaklanıyor ve \"nakit geçmez\" tabelalarının kullanımı engelleniyor. Üye devletler, acil durumlarda veya elektronik sistemlerdeki kesintilerde nakit erişimini korumak için direnç planları oluşturmakla yükümlü olacak.",
-    "İrlanda Başbakan Yardımcısı ve Maliye Bakanı Simon Harris, bu anlaşmayı tarihi bir adım olarak nitelendirerek, günlük ödemelerde nakit kullanımının korunmasının ve euronun dijital çağa modernize edilmesinin temel bir gereklilik olduğunu belirtti. Anlaşmanın nihai metinleri Avrupa Konseyi ve Avrupa Parlamentosu tarafından resmen onaylandıktan sonra, ECB dijital euronun piyasaya sürülme takvimini belirleyecek."
-   ],
-   "n": [
-    "Dijital euro, Avrupa genelinde ödeme sistemlerinde dışa bağımlılığı azaltarak stratejik özerkliği güçlendirmeyi hedefliyor.",
-    "Düzenleme, dijitalleşme sürecinde nakit paranın yasal bir ödeme aracı olarak korunmasını ve erişilebilir kalmasını güvence altına alıyor.",
-    "Güney Kıbrıs'ın pilot programdaki aktif rolü, ülkenin Avrupa ödeme altyapısının geliştirilmesinde söz sahibi olmasını sağlıyor."
-   ],
-   "t": "2026-12-11T08:46:13.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2022/04/comment-omiros-The-Central-Bank-of-Cyprus-has-revised-its-economic-growth-expectations-for-2022-from-4-to-2-per-cent-scaled.webp",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-kvaoha"
-   ]
-  },
-  {
-   "id": "gn-envuq1",
-   "kat": "Güney",
-   "b": "CAPSBOLD Impact Challenge yarışmasında üç öğrenciye ödül verildi",
-   "s": "Yaratıcı pazarlama ajansı CAPSBOLD, Lefkoşa Üniversitesi ve SPORTSOFT iş birliğiyle düzenlenen Impact Challenge yarışmasının kazananlarını belirledi.",
-   "p": [
-    "Yaratıcı pazarlama ajansı CAPSBOLD, Lefkoşa Üniversitesi ve teknoloji şirketi SPORTSOFT ile iş birliği yaparak CAPSBOLD Impact Challenge yarışmasının finalini üniversitenin Jean Monnet Amfisi’nde gerçekleştirdi. Yarışma, farklı akademik disiplinlerden gelen öğrencileri bir araya getirerek, teknolojinin Güney Kıbrıs’taki sosyal sorunları çözmede nasıl kullanılabileceğine dair yaratıcı ve stratejik fikirler geliştirmelerini hedefledi. Pazarlama, halkla ilişkiler, işletme ve teknoloji gibi çeşitli bölümlerden 50 öğrencinin katılımıyla yoğun bir ilgi gören etkinlik, öğrencilerin gerçek bir iş problemine odaklanmasını sağladı.",
-    "Katılımcılardan, SPORTSOFT şirketinin teknolojik yeteneklerinin Güney Kıbrıs’taki topluluklara nasıl fayda sağlayabileceğini gösteren özgün ve uzun vadeli bir sosyal etki girişimi geliştirmeleri istendi. Öğrencilere bu projeleri hazırlamaları için sadece 72 saat süre tanındı. Bireysel olarak çalışan katılımcıların, yaratıcı kavramların ötesine geçerek hedef kitlelerini, uygulama planlarını, ölçülebilir sonuçlarını ve 20.000 Euro’luk tahmini dış bütçelerini belirlemeleri beklendi.",
-    "CAPSBOLD Pazarlama Müdürü Alina Miroşniçenko, yarışmanın eğitim ile endüstri arasındaki boşluğu doldurmayı amaçladığını belirterek, \"Öğrencilerin cesur fikirleri stratejik düşünce ve anlamlı sosyal etkiyle birleştirme yetenekleri bizi etkiledi\" dedi. İlk değerlendirmenin ardından finale kalan 10 öğrenci, projelerini sekiz kişilik profesyonel bir jüriye sundu. Jüri üyeleri arasında CAPSBOLD’dan Alina Miroşniçenko, Denis Lukyanov ve Elizaveta Balakireva; SPORTSOFT’tan Liudmila Marochkina ve Memnia Papadopulu; Lefkoşa Üniversitesi’nden Ioanna Papasolomou ve Marcos Komodromos ile Stavriana Nathanail yer aldı.",
-    "Her finalistin fikirlerini sunmak için üç dakikası vardı ve ardından jüri tarafından sorular yöneltildi. Projeler; stratejik anlayış, yaratıcılık, hedef kitle ve markayla uyum, uygulanabilirlik, beklenen etki ve sunum kalitesi kriterlerine göre değerlendirildi. Yarışma sonucunda halkla ilişkiler, reklamcılık ve pazarlama bölümü üçüncü sınıf öğrencisi Raya Al-Attal birinci olarak Apple MacBook Neo kazandı. İşletme bölümü birinci sınıf öğrencisi Buravlova Daria ikinci olurken, bilgisayar bilimleri bölümü dördüncü sınıf öğrencisi Klimentii Kiridonov üçüncü sırada yer aldı.",
-    "SPORTSOFT CEO’su Liudmila Marochkina, öğrencilerin gerçek bir iş problemine büyük bir özgüvenle yaklaştıklarını ifade ederek, sunulan fikirlerin iş dünyası bağlamını ve hedef kitleyi güçlü bir şekilde anladığını vurguladı. Lefkoşa Üniversitesi İşletme Fakültesi’nden Profesör Marcos Komodromos ise yarışmanın öğrencilere bilgilerini gerçek bir iş ortamında uygulama ve profesyonellere sunma fırsatı tanıdığını belirtti. İşletme Fakültesi Dekan Yardımcısı Ioanna Papasolomou, 72 saat gibi kısıtlı bir sürede sosyal etki odaklı bir proje geliştirmenin büyük bir yaratıcılık ve kararlılık gerektirdiğini ifade etti.",
-    "Yarışmaya katılan tüm öğrencilere katılım sertifikası verilirken, etkinlik CAPSBOLD’un genç yetenekleri destekleme ve eğitim ile endüstriyi birbirine bağlama taahhüdünü bir kez daha gözler önüne serdi. Bu tür girişimlerin, öğrencilerin sınıf ortamının ötesinde ihtiyaç duyacakları becerileri geliştirmelerine yardımcı olduğu belirtildi. Yarışma, Güney Kıbrıs’taki toplumsal sorunlara yaratıcı çözümler üretilmesi adına önemli bir platform sağladı."
-   ],
-   "n": [
-    "Öğrencilere gerçek bir iş dünyası problemi üzerinde çalışma ve profesyonel jüriye sunum yapma deneyimi kazandırdı.",
-    "Eğitim kurumları ile özel sektör arasındaki iş birliğini güçlendirerek, gençlerin kariyer gelişimine katkı sağladı.",
-    "Teknolojinin sosyal sorunların çözümünde nasıl bir araç olarak kullanılabileceğine dair yenilikçi fikirlerin ortaya çıkmasını teşvik etti."
-   ],
-   "t": "2026-12-11T08:40:39.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/CB-9.12-075.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-envuq1"
    ]
   }
  ]
