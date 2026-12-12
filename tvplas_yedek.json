@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-12T10:07:31.565Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-12T10:23:07.837Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1dzce5l",
+   "kat": "Güney",
+   "b": "Baf'taki suikast planı soruşturmasında iki zanlının tutukluluğu uzatıldı",
+   "s": "Güney Kıbrıs'ta beş kişiye yönelik suikast planladığı iddia edilen iki şüphelinin tutukluluk süresi mahkeme kararıyla sekiz gün daha uzatıldı. Soruşturmada 1 milyon euroluk ölüm sözleşmesi vaadi ve yurt dışındaki azmettirici bağlantısı inceleniyor.",
+   "p": [
+    "Güney Kıbrıs'ta beş kişiye yönelik planlanan suikast girişimine ilişkin davada tutuklu bulunan iki zanlı hakkında Baf Kaza Mahkemesi tarafından sekiz günlük ek tutukluluk kararı verildi. Duruşmada tahkikat memuru Çavuş Vekili Marinos Hristu, polisin ek tutukluluk talebini mahkemeye emare olarak sundu. Kararını gerekçelendiren yargıç, polisin geçen süreyi etkin şekilde değerlendirdiğini, suçların işlendiğine dair bulguların bulunduğunu ve tamamlanması gereken tahkikat işlemleri olduğunu belirterek tutukluluğun devamının zorunlu olduğunu açıkladı. Duruşmada iddia makamını Hriso Pergandi temsil ederken, zanlıların avukatı Valentina Haralambus talebe herhangi bir itirazda bulunmadı.",
+    "Soruşturma kapsamında ifade veren 22 yaşındaki kadın zanlı, olayla hiçbir ilgisi olmadığını öne sürerek rolünün yalnızca araç kiralamaktan ibaret olduğunu savundu. Adaya tatil amacıyla geldiğini belirten zanlı, kaldıkları yerin rezervasyonunun internet platformu üzerinden yapıldığını iddia etti. Polis incelemelerinde, iletişim ve banka hareketleri verilerinin incelenmesiyle 24 yaşındaki diğer erkek zanlının planın elebaşı tarafından internet yoluyla yönlendirildiğine yönelik beyanları doğrulandı. Zanlının banka hesabında, suikastları gerçekleştirmek üzere avans olarak verildiği belirlenen ve zanlının da ifadesinde doğruladığı 4 bin euro tespit edildi.",
+    "Yetkililer, uzun yıllar Güney Kıbrıs'ta ikamet ettiği bilinen ve cinayet sözleşmelerinin azmettiricisi olduğu belirlenen 26 yaşındaki şahıs hakkında Avrupa ve uluslararası yakalama kararı çıkardı. Soruşturma kapsamında zanlıların tasarrufunda bulunan nakit paraların kaynağı ve adadaki konaklama masraflarının nereden karşılandığı araştırılıyor. Bunun yanı sıra, 24 yaşındaki şüphelinin üzerinde bulunan tabancanın balistik ve DNA incelemeleri sürdürülürken, zanlıların cep telefonlarının ön incelemesi tamamlandı. İlk belirlemelere göre tabancanın daha önce herhangi bir olayda kullanılmadığı anlaşıldı.",
+    "Tasarrufunda dolu bir tabancayla yakalanan 24 yaşındaki zanlı, silahı Anavargu bölgesindeki terk edilmiş bir araçtan temin ettiğini ileri sürdü. Beş kişinin öldürülmesini içeren planı uygulamak amacıyla adaya geldiğini itiraf eden zanlı, hedef alınan şahıslarla mali anlaşmazlıkları bulunan 26 yaşındaki azmettirici tarafından kendisine 1 milyon euro vaat edildiğini açıkladı. Polis ekipleri ele geçirilen güvenlik kamerası kayıtlarını incelerken, hedefler listesindeki kişilerin yakınlarından da çok sayıda yeni ifadenin alınacağı kaydedildi.",
+    "Soruşturma kapsamında daha önce tutuklanan Baf'ta yerleşik 35 yaşındaki Ukrayna vatandaşı, iki günlük tutukluluk süresinin ardından 20 bin euro kefaletle serbest bırakıldı. Bu kişinin telefonunda İsveçli iki genç zanlının fotoğraflarının bulunmasına rağmen, doğrudan suikast planıyla bir bağlantısının saptanamadığı bildirildi. Olayın dördüncü şüphelisi olan ve Anavargu'daki terk edilmiş araçla bağlantılı görülen 23 yaşındaki bir diğer şahıs hakkında ise beş günlük tutukluluk emri verildi. Söz konusu zanlı, aracın uzun süredir arızalı ve terk edilmiş olduğunu savunarak suçlamaları reddederken, Baf Adli Soruşturma Şubesi tahkikatı sürdürüyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta organize suç örgütlerinin karıştığı beş kişilik suikast planı engellenerek adadaki güvenlik zafiyetleri yeniden gündeme geldi.",
+    "Soruşturma, uluslararası alanda aranan azmettiriciye ve Avrupa ile internet bağlantılı kiralık katil ağlarına kadar uzanıyor."
+   ],
+   "t": "2026-12-12T10:19:46.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/05/eparxiako-dikastirio-pafou.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1dzce5l"
+   ]
+  },
+  {
+   "id": "gn-snipy4",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın ilk Oscar adaylığı ve ödül töreninde öne çıkanlar",
+   "s": "Güney Kıbrıs, Oscar ödüllerinde 'En İyi Uluslararası Film' kategorisinde ilk kez yarışıyor. 14 Mart 2027'de düzenlenecek 99. Oscar Ödül Töreni öncesinde adaylık heyecanı yaşanıyor.",
+   "p": [
+    "Güney Kıbrıs, Oscar Ödülleri'nde 'En İyi Uluslararası Film' kategorisinde ilk kez yer almanın heyecanını yaşıyor. Yönetmenliğini Mirsini Aristidu'nun üstlendiği 'Krata me' (Tut Beni) adlı film, 104 yapımın başvurduğu bu kategoride ilk 15 film arasına girerek kısa listeye kalmayı hedefliyor.",
+    "Amerikan Sinema Sanatları ve Bilimleri Akademisi'nin, kısa listeye kalan filmleri 15 Aralık tarihinde açıklaması bekleniyor. Bu aşamayı geçen yapımlar, Oscar ödüllerine giden yolda altın beşli arasına girmek için hak kazanmış olacaklar. Resmi adaylıkların açıklanacağı tarih ise 21 Ocak olarak belirlendi.",
+    "Mirsini Aristidu'nun yönettiği film, daha önce birçok uluslararası festivalde ödül ve övgü toplamıştı. Sundance Film Festivali'nin uluslararası yarışma bölümüne seçilen ilk Güney Kıbrıs uzun metrajlı filmi olma unvanını taşıyan yapım, aynı zamanda festivalden İzleyici Ödülü ile dönmüştü. Bu film, Güney Kıbrıs sinema tarihinde Oscar'a önerilen ilk yapım olarak kayıtlara geçti.",
+    "Yunanistan'ın Oscar serüveni ise 1955 yılında Mihalis Kakoyannis'in 'Stella' filmiyle başladı. Yunan sineması, ödül töreninin uzun tarihinde beş farklı filmle adaylık listesine girmeyi başardı. Bu yıl ise Yunanistan, Yiannis Ekonomidis'in 'Spasmeni Fleva' (Kırık Damar) adlı filmiyle yarışta yer alıyor.",
+    "Oscar ödüllerinde bu yıl Christopher Nolan'ın 'Odysseia' filmi, Altın Küre'de topladığı dokuz adaylığın ardından 15 dalda Oscar adayı olması beklenen en büyük favori olarak öne çıkıyor. 'En İyi Uluslararası Film' kategorisinde ise Javier Calvo ve Javier Ambrossi'nin 'Mavri Bala' (Siyah Top) adlı yapımı, Altın Küre'deki yedi adaylığıyla en güçlü favorilerden biri olarak görülüyor.",
+    "Kategoride beşli listeye girmesi muhtemel diğer güçlü yapımlar arasında Ryusuke Hamaguchi'nin 'Etsi Xafnika' (Aniden), Lee Chang-dong'un 'Pithani Agapi' (Olası Aşk), Cristian Mungiu'nun 'Fjord' ve Andrey Zvyagintsev'in 'Minotavros' (Minotaur) filmleri yer alıyor. 99. Oscar Ödül Töreni, 14 Mart 2027 tarihinde Los Angeles'ta gerçekleştirilecek."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın sinema tarihinde ilk kez Oscar ödüllerinde temsil edilmesi, ülkenin kültürel tanıtımı açısından önemli bir dönüm noktası oluşturuyor.",
+    "Oscar ödül sürecindeki adaylık mekanizması ve favori yapımlar, dünya sinemasındaki güncel eğilimleri anlamak açısından izleyicilere rehberlik ediyor."
+   ],
+   "t": "2026-12-12T10:08:49.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/Screenshot-2026-12-12-120827.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-snipy4"
+   ]
+  },
   {
    "id": "gn-g6t1af",
    "kat": "Güney",
@@ -5279,54 +5326,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1gdtlx2"
-   ]
-  },
-  {
-   "id": "gn-1x1uoxn",
-   "kat": "Güney",
-   "b": "Tufan Erhürman'dan New York'ta 'oyun değiştirici' liman önerisi",
-   "s": "New York'taki üçlü görüşmenin ardından açıklamalarda bulunan Tufan Erhürman, yeni geçiş kapıları konusunda uzlaşı sağlandığını belirterek, doğrudan ticaret karşılığında Türk limanının açılmasını içeren önerisini yineledi.",
-   "p": [
-    "New York'ta gerçekleştirilen üçlü görüşmenin ardından değerlendirmelerde bulunan Tufan Erhürman, geçiş kapıları konusundaki olumlu adımları ve Birleşmiş Milletler'in yeni Genel Sekreteri ile üç ay içerisinde yeni bir üçlü görüşme yapılması için takvim belirlenmesini memnuniyetle karşıladığını ifade etti. Erhürman, 'oyun değiştirici' olarak nitelendirdiği, bir Türk limanının doğrudan ticaret karşılığında açılmasını öngören önerisini yeniden gündeme getirdiğini belirtti.",
-    "Erhürman, özellikle Lefkoşa'daki trafik yoğunluğunu azaltması beklenen Mia Milia (Haspolat) geçiş noktasının açılmasının her iki toplum için de büyük önem taşıdığını vurguladı. BM Genel Sekreteri'nin, geçiş noktalarındaki güvenliğin BM Polisi tarafından sağlanacağına dair güvence verdiğini belirten Erhürman, olası trafik kazalarında tarafların kendi polis birimlerinin bilgilendirileceğini, karma vakalarda ise ortak bir birimin devreye gireceğini açıkladı. Yeni hükümetin kurulmasının ardından dört geçiş noktasındaki yol çalışmalarına başlanacağını belirten Erhürman, Rum Yönetimi Başkanı Nikos Hristodulidis'in de benzer adımları atacağını BM Genel Sekreteri'ne ilettiğini kaydetti.",
-    "Doğrudan ticaret tüzüğünün uygulanması karşılığında Türkiye'deki bir limanın Güney Kıbrıs gemilerine açılmasını içeren önerisinin masada olduğunu belirten Erhürman, bu teklifin Türkiye ile yapılan istişareler sonucunda şekillendiğini ve dengeli bir yaklaşım sunduğunu savundu. Önerinin yeni Genel Sekreter'e sunulacak dosyada yer alacak olmasını önemli bulduğunu ifade eden Erhürman, Türkiye'yi ilgilendiren konuların ancak 5+1 formatındaki bir toplantıda ele alınabileceğini belirtti.",
-    "Kıbrıs sorununun özüne ilişkin bir ilerleme kaydedilmediğini belirten Erhürman, müzakerelerin başlaması için dört maddeli metodolojinin kabul edilmesi gerektiğini yineledi. Siyasi eşitliğin temel mesele olduğunu vurgulayan Erhürman, Rum tarafının yetki ve zenginliği paylaşmaya hazır olduğunu göstermesi gerektiğini savundu. Hristodulidis'in Mağusa ve Maraş konusundaki açıklamalarını ise 'yeni bir şey içermeyen' ve 'kabul edilemez' olarak nitelendirdi.",
-    "Diplomatik sürecin kesintiye uğramadığını ifade eden Erhürman, önümüzdeki üç aylık süreçte Lefkoşa'da Güven Güçlendirici Önlemler, metodoloji ve esaslı konular üzerine görüşmelerin devam edeceğini belirtti. Erhürman, yeni Genel Sekreter ile yapılacak görüşmeye kadar tarafların diyalog kanallarını açık tutmasının süreci canlı tutacağını sözlerine ekledi."
-   ],
-   "n": [
-    "Yeni geçiş kapılarının açılmasıyla Lefkoşa trafiğinde beklenen rahatlama ve toplumlar arası geçişlerin kolaylaşması.",
-    "Doğrudan ticaret ve liman kullanımı eksenli önerinin, Kıbrıs sorununun çözüm sürecindeki diplomatik pazarlıklara etkisi.",
-    "BM nezdinde üç aylık bir takvimin belirlenmiş olması, müzakere sürecinin devamlılığı açısından kritik bir gösterge niteliği taşıyor."
-   ],
-   "t": "2026-12-11T09:09:29.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/ERHURMAN.gif",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1x1uoxn"
-   ]
-  },
-  {
-   "id": "gn-wfglx2",
-   "kat": "Güney",
-   "b": "Limasol açıklarında demirleyen tankere yüzen bataryayla elektrik sağlandı",
-   "s": "Avrupa Birliği destekli BlueBARGE projesi kapsamında Limasol açıklarında demirleyen bir kimyasal tankere yüzen batarya sistemiyle elektrik verilerek teknolojinin açık denizdeki ilk ticari denemesi yapıldı. Bu sistem sayesinde gemilerin açıkta beklerken yardımcı motorlarını durdurarak yakıt tüketimini ve zararlı emisyonları azaltması hedefleniyor.",
-   "p": [
-    "Columbia Group tarafından duyurulan deneme, MT Petrolina Ocean tankerinin sahibi Lefkaritis Group ile iş birliği içinde gerçekleştirildi. Ticari bir gemiye normal çalışma şartları altında başarıyla elektrik aktaran bu sistem, karadaki elektrik altyapısına doğrudan erişimin bulunmadığı bölgelerde geleneksel kıyı elektriğine alternatif oluşturuyor. Gemiler açıkta demirlediklerinde ana sevk motorlarını kullanmasalar da aydınlatma, havalandırma ve diğer araç üstü donanımlar için genellikle yakıt yakan yardımcı motorlar aracılığıyla elektrik üretmeyi sürdürüyor. Dışarıdan temin edilen yüzen batarya gücü ise bu ihtiyacı karşılayarak liman çevrelerindeki yakıt sarfiyatını, sera gazı salımlarını, yerel hava kirliliğini ve gürültüyü hafifletmeyi amaçlıyor.",
-    "Ocak 2024'te başlatılan BlueBARGE projesi, Yunanistan'daki Amerikan Denizcilik Bürosu (ABS) koordinatörlüğünde 10 Avrupa ülkesinden 14 ortağı bir araya getiriyor. Avrupa Komisyonu'nun resmî verilerine göre toplam bütçesi 11,33 milyon avro olan girişimin yaklaşık yüzde 75'ine denk gelen 8,5 milyon avroluk kısmı Ufuk Avrupa (Horizon Europe) fonundan karşılanıyor. Üç yıllık projenin 31 Aralık 2026 tarihinde sona ermesi ve geliştirilen teknolojinin 2030 yılına kadar ticarileşmeye hazır duruma getirilmesi öngörülüyor. Konteyner tipi batarya modülleri üzerine tasarlanan çalışmada araştırmacılar, alternatif enerji kaynağı olarak hidrojen yakıt hücreleri ile hidrojen jeneratörlerini de inceliyor. Girişim ayrıca yüzen elektrik sistemlerinin gemilere, limanlara ve yerel şebekelere güvenli şekilde bağlanmasını ve geniş ölçekli ticari kullanım için gereken teknik ve yasal şartları ele alıyor.",
-    "Güney Kıbrıs, Columbia Shipmanagement ve Multimarine Services şirketlerinin konsorsiyumda yer almasıyla projenin başından beri süreçte aktif rol oynuyor. Çalışma ilk olarak 13 Şubat 2024'te Limasol'da, Güney Kıbrıs'ın açık deniz elektrifikasyon teknolojilerindeki rolüne işaret eden Rum Denizcilik Müsteşarı Marina Hacimanolis'in katılımıyla tanıtılmıştı. O süreçte Multimarine Services tersanesinde hazırlıklar devam ederken projenin ilk batarya prototipi Temmuz 2025'te İstanbul'da sergilenmişti. Multimarine Services, Eylül 2025'te ise ATLAS dubasını BlueBARGE prototipine uyarlamak için ağır kaldırma operasyonunu tamamlamıştı. Projenin başlangıcından yaklaşık üç yıl sonra gerçekleşen bu açık deniz denemesi, araştırmanın geliştirme safhasından ticari işletme şartlarındaki test aşamasına geçişini simgeliyor.",
-    "Columbia Group Enerji ve Yenilenebilir Kaynaklar Direktörü Filippos Yulianu, araştırmacılar ile denizcilik sektörü arasındaki iş birliğinin önemine dikkat çekerek BlueBARGE denemesinin inovasyon ve ortaklıkla denizcilikte karbonsuzlaşmayı ve enerji dönüşümünü nasıl hızlandırabileceğini gösterdiğini kaydetti. Columbia Group İcra Kurulu Başkanı (CEO) Andreas Hacipetru da ticari gemi yönetimi tecrübesinin Avrupa araştırmalarına dâhil edilmesinin değerine işaret ederek, Lefkaritis Group ile yapılan çalışmanın Güney Kıbrıs'ın bu sürece sunabileceği katkıyı kanıtladığını ve fikirleri araştırmadan ticari uygulamaya taşımak için gereken denizcilik uzmanlığına, sektör ortaklarına ve tesislere sahip olduklarını ifade etti.",
-    "Lefkaritis Group Denizcilik Bölümü Başkanı Mikaella Lefkariti ise bu denemenin kendi ticari tankerleri vasıtasıyla doğrudan Avrupa araştırmalarına katkı sağlama fırsatı yarattığını belirtti. Enerji dönüşümünün güçlü ortaklıklar ve yeni çözümleri deneme isteği gerektirdiğini belirten Lefkariti, 1940'lardaki kuruluşlarından beri kara ve deniz taşımacılığı ile yenilenebilir enerji alanlarında sürdürülebilirliğe bağlı kaldıklarını söyledi. Lefkariti ayrıca MT Petrolina Ocean tankerinin projede yer almasının, Güney Kıbrıs'ın uluslararası etkiye sahip girişimleri destekleme kapasitesini ortaya koyduğunu vurguladı."
-   ],
-   "n": [
-    "Açıkta demirleyen gemilerin motor kapatıp bataryadan beslenmesi, liman çevrelerindeki yakıt sarfiyatını, hava kirliliğini ve gürültüyü kayda değer oranda azaltabilir.",
-    "11,3 milyon avroluk bütçeye sahip AB projesinin 2030 yılına kadar ticarileşmesi ve deniz taşımacılığında karbon salımını düşürmesi hedefleniyor.",
-    "Güney Kıbrıs merkezli denizcilik kuruluşları ve altyapısı, Avrupa çapındaki bu yeni elektrifikasyon teknolojisinin ticari koşullarda test edilmesinde doğrudan rol üstlendi."
-   ],
-   "t": "2026-12-11T09:02:05.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/1796907647451.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-wfglx2"
    ]
   }
  ]
