@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-12T14:08:06.965Z",
+ "guncel": "2026-12-12T14:21:47.896Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-8an798",
+   "kat": "Güney",
+   "b": "Nümüler egzama için ilk Avrupa tanı ve tedavi rehberi yayımlandı",
+   "s": "Avrupalı uzmanlar, nümüler egzamayı kronik bir deri hastalığı olarak ele alan ilk kapsamlı tanı ve tedavi önerilerini yayımladı.",
+   "p": [
+    "Avrupalı uzmanlar tarafından bilimsel bir fikir birliğiyle oluşturulan ilk Avrupa rehberi, nümüler egzamaya karşı daha sistematik bir yaklaşım geliştirilmesi gerektiğini vurguluyor. Söz konusu tavsiyeler, Journal of the European Academy of Dermatology and Venereology adlı bilimsel derginin Aralık 2026 sayısında kamuoyuyla paylaşıldı.",
+    "Bu deri hastalığı hastalar üzerinde önemli bir yük oluşturmasına rağmen, bugüne kadar teşhis ve yönetimine dair yerleşik ve özel klinik kılavuzlar bulunmuyordu. Yeni yayımlanan rehber, bu alandaki önemli bir boşluğu doldurmayı hedefliyor.",
+    "Nümüler egzama, vücutta yuvarlak veya oval şekilli egzama lezyonları ve genellikle şiddetli kaşıntı ile karakterize bir durumdur. Hastalığın kronik yapısı ve semptomların yoğunluğu, hastaların uyku düzenini, günlük işlevselliğini ve yaşam kalitesini ciddi şekilde etkileyerek psikolojik sıkıntılara da yol açabilmektedir.",
+    "Avrupalı uzmanlardan oluşan çalışma grubu, bilimsel fikir birliğine varmak amacıyla değiştirilmiş Delphi yönteminden yararlandı. Bu süreçte uzmanlar, hastalığın yönetimi için dört temel alana odaklanarak klinik verileri ve uzman deneyimlerini bir araya getirdi.",
+    "Aynı dergi sayısında yayımlanan tamamlayıcı bir makalede, nümüler egzamaya bağımsız ve kronik bir deri hastalığı olarak yaklaşılmasının önemi vurgulandı. Bu rehber, mevcut bilimsel veriler ışığında sağlık profesyonelleri için ilk ortak referans noktası olma özelliğini taşıyor."
+   ],
+   "n": [
+    "Nümüler egzama hastaları için ilk kez standart ve bilimsel temelli bir tedavi yolu belirlenmiş oldu.",
+    "Hastalığın psikolojik ve fiziksel etkilerinin daha iyi yönetilmesi için sağlık profesyonellerine rehberlik sağlanıyor.",
+    "Kronik bir deri hastalığı olarak nümüler egzamanın tanınması, tedavi süreçlerinde daha sistematik bir yaklaşımı mümkün kılıyor."
+   ],
+   "t": "2026-12-12T14:15:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/eczema.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-8an798"
+   ]
+  },
   {
    "id": "gn-b7ayu3",
    "kat": "Güney",
@@ -24,6 +48,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-b7ayu3"
+   ]
+  },
+  {
+   "id": "gn-104wppj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs için şiddetli hava durumu uyarısı: Sarı alarm verildi",
+   "s": "Meteoroloji Dairesi, yarın akşam saatlerinden itibaren etkili olması beklenen şiddetli yağış, fırtına ve dolu yağışı nedeniyle sarı alarm yayımladı.",
+   "p": [
+    "Güney Kıbrıs genelinde yarın etkisini göstermesi beklenen şiddetli hava koşulları nedeniyle Meteoroloji Dairesi tarafından sarı alarm uyarısı yapıldı. Bölgeyi etkisi altına alacak olan kötü hava durumu; yoğun yağışlar, fırtınalar ve sert rüzgarlar şeklinde kendini gösterecek.",
+    "Yayımlanan sarı alarm uyarısının geçerlilik süresi, 13 Aralık Pazar günü saat 17.00'den başlayarak gece yarısına kadar devam edecek. Yetkililer, bu süre zarfında vatandaşların dikkatli olmaları gerektiğini vurguladı.",
+    "Hava durumu tahminlerine göre, şiddetli fırtınaların ilk olarak batı kesimlerden başlayarak kısa süre içerisinde tüm bölgelere yayılması bekleniyor. Yağış miktarının saatte 35 ile 55 milimetre arasında değişeceği öngörülüyor.",
+    "Meteorolojik verilerde ayrıca rüzgarların değişkenlik göstereceği ve sert rüzgar hamlelerinin yaşanacağı belirtildi. Hava koşullarının olumsuz seyri nedeniyle yerel düzeyde dolu yağışı görülme ihtimali de bulunuyor."
+   ],
+   "n": [
+    "Şiddetli yağış ve fırtına nedeniyle oluşabilecek sel ve su baskınlarına karşı hazırlıklı olunması hayati önem taşıyor.",
+    "Dolu yağışı ve sert rüzgarların araçlara ve dış mekanlardaki eşyalara zarar verme riski bulunuyor.",
+    "Pazar akşamı trafiğe çıkacak sürücülerin, görüş mesafesinin düşmesi ve yol koşullarının ağırlaşması nedeniyle dikkatli olmaları gerekiyor."
+   ],
+   "t": "2026-12-12T13:59:54.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/kakokairia-vroxi-obrela-ape_0.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-104wppj"
    ]
   },
   {
@@ -5271,58 +5318,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-dpih4"
-   ]
-  },
-  {
-   "id": "gn-1fueltx",
-   "kat": "Güney",
-   "b": "Drolesia'da Kuyruklu Koyunlar İtilmeyecek ve Oldukları Yerde Kalacak",
-   "s": "Rum Kızılayı ve Veterinerlik Dairesi, Drolasya'daki kuyruklu koyunların itilmemesi ve oldukları yerde kalması kararını aldı.",
-   "p": [
-    "Drolasya'da bulunan kuyruklu koyunların itilmemesi kararlaştırıldı. Veterinerlik Dairesi, bölgedeki etkilenen hayvancılık işletmelerinin faaliyetlerine yeniden başlamasını, söz konusu sürü taşınmadan gerçekleştirmeye karar verdi.",
-    "Veterinerlik Dairesi tarafından yapılan açıklamada, epidemiyolojik verilerin, sürünün durumunun ve bilimsel komite uzmanlarının önerilerinin değerlendirilmesinin ardından hayvanların mevcut tesiste kalmasının en ideal yönetim seçeneği olarak değerlendirildiği belirtildi.",
-    "Açıklamada, bu kararın Psevda bölgesindeki yetiştiriciler tarafından daha fazla gerginlik ve çatışma çıkmasının önlenmesi amacıyla alındığı açıklandı. Ayrıca, kuyruklu koyunların önerilen taşınması nedeniyle hayvancılık birimlerinin yeniden faaliyete geçme sürecinin engellenmemesinin hedeflendiği ifade edildi.",
-    "Veterinerlik Dairesi, söz konusu sürünün şap hastalığına karşı iki dozluk aşı şemasını tamamladığını hatırlattı. Sürü, son dokuz aydır sistematik laboratuvar gözetimi altında tutulmakta olup, virüs tespiti açısından negatif sonuçlar vermiştir.",
-    "Aynı zamanda, mevcut tesiste biyogüvenlik önlemlerinin uygulandığı, ülkenin genelindeki epidemiyolojik tablonun ise iyileşme gösterdiği kaydedildi. Açıklamaya göre, Mayıs sonu ile Haziran başındaki son kaydedilen vakadan bu yana aktif virüs varlığına ve dolaşımına dair herhangi bir bulgu kaydedilmedi.",
-    "Bunun yanı sıra, şap hastalığına duyarlı hayvancılık popülasyonunun iki dozla aşılanması tamamlanmış olup, hatırlatma aşılaması da başlamıştır.",
-    "Veterinerlik Dairesi, birimlerin yeniden faaliyete geçirilmesi sürecinde ve sonrasında bölgeyi epidemiyolojik olarak denetlemeye devam edeceğini belirtti. Denetimlerde sentinel hayvanların izlenmesine, öngörülen laboratuvar testlerinin yapılmasına ve hem yeniden faaliyete geçecek birimlerde hem de kuyruklu koyunların tutulduğu hayvancılık tesisinde biyogüvenlik önlemlerinin sıkı bir şekilde uygulanmasına özel önem verilecektir.",
-    "Açıklamanın sonunda, ülkedeki hayvancılık varlığının sağlığının korunması ve şap hastalığından etkilenen hayvancılık işletmelerinin güvenli bir şekilde yeniden faaliyete geçirilmesinin temel öncelik olmaya devam ettiği vurgulandı."
-   ],
-   "n": [
-    "Kuyruklu koyunların itilmeyerek Drolasya'da kalması kararlaştırıldı.",
-    "Şap hastalığına karşı aşılama ve denetim tedbirleri titizlikle sürdürülüyor.",
-    "Yerli ırkların korunması ve hayvancılık işletmelerinin güvenli faaliyeti amaçlanıyor."
-   ],
-   "t": "2026-12-11T11:21:04.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/02/dromolaxia-ktinotrofos-metra.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1fueltx"
-   ]
-  },
-  {
-   "id": "gn-9nvabe",
-   "kat": "Güney",
-   "b": "Kasulidis: DISI'nin tepkisi akıl tutulması, kimseden azar işitmem",
-   "s": "Eski Rum Dışişleri Bakanı Yoannis Kasulidis, AKEL'in düzenlediği bir etkinlikte yaptığı konuşmaya yönelik DISI'den gelen eleştirilere sert tepki gösterdi.",
-   "p": [
-    "Yoannis Kasulidis, AKEL tarafından düzenlenen Andros Kiprianu'nun ödül töreninde yaptığı konuşmaya DISI'nin verdiği tepkiyi 'akıl tutulması' olarak nitelendirdi. ALPHA televizyonuna konuşan Kasulidis, uzun siyasi kariyerinin ardından artık sadece kendi adına konuştuğunu belirterek, 'DISI yetkilisi değilim ve partinin kolektif organlarında yer almıyorum' dedi.",
-    "Kasulidis, kimseden azar işitmeyi kabul etmeyeceğini vurgulayarak, AKEL'in etkinliğine davet üzerine gittiğini ve Kıbrıs sorunu konusunda aynı görüşleri paylaştığı Andros Kiprianu'ya değer verdiğini ifade etti. Konuşmasında, iki partinin farklı ideolojik alanlarda bulunması nedeniyle hükümette birlikte yer alamayacaklarını, ancak bu uyumsuzluğun bedelini Kıbrıs sorununun ödediğini dile getirdiğini belirtti. Ayrıca, Gali Fikirleri'nin gömüldüğüne dair bir ifade kullanmadığını da sözlerine ekledi.",
-    "Crans-Montana süreciyle ilgili değerlendirmelerde bulunan Kasulidis, eski Rum Yönetimi Başkanı Nikos Anastasiadis'in eylemlerinin çelişkili olduğunu savundu. Anastasiadis'in bazı konularda olumlu adımlar attığını ancak o dönem orada bulunan Nikos Hristodulidis'in Anastasiadis ile fikir ayrılığı yaşadığını ve siyasi sermayesini harcamayacağını söylediğini aktardı. Kasulidis, Anastasiadis ile Kıbrıs sorunu konusunda görüş ayrılıkları yaşadığını, bu durumu Crans-Montana öncesinde de kendisine açıkça ifade ettiğini belirtti.",
-    "Dışişleri Bakanlığı görevine geri dönme sürecine değinen Kasulidis, Anastasiadis'in kendisini aradığını ve bir yıllık görev süresi için daha hazır olduğunu düşündüğü için teklifte bulunduğunu anlattı. Kasulidis, 'Ona Kıbrıs sorunu konularında anlaşamadığımızı söyledim. O ise bana bunları boş ver, hallederiz dedi' ifadelerini kullandı. İkili arasındaki temel anlaşmazlığın iki devletli çözüm fikri üzerine olduğunu vurguladı.",
-    "İkinci turda neden Nikos Hristodulidis yerine Andreas Mavroyannis'i desteklediği sorusuna yanıt veren Kasulidis, Mavroyannis'in Kıbrıs sorununun çözümüne dair net bir politikası olduğunu ve kendisini daha üstün bulduğunu belirtti. 2008 yılındaki adaylığına da değinen Kasulidis, o dönemde bağımsız aday olarak Anastasiadis'in desteğiyle yola çıktığını hatırlattı.",
-    "DISI'nin mevcut durumunu değerlendiren Kasulidis, Averof Neofitu'nun ilk turda parti tarafından yeterince desteklenmediğini savundu. Partinin etkili olması için herkesin Neofitu'nun adaylığı etrafında birleşmesi gerektiğini belirten Kasulidis, kendisinin de artık Neofitu'nun yanında yer aldığını açıkladı. Son olarak, Hristodulidis hükümetinin dış politikasını genel olarak doğru bulduğunu ancak Gazze gibi konularda daha dikkatli ve eleştirel olunması gerektiğini ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs siyasetinin önde gelen isimlerinden Kasulidis'in, eski partisi DISI ile yaşadığı ideolojik kopuşu ve parti içi dengeleri gözler önüne seriyor.",
-    "Anastasiadis ve Hristodulidis dönemlerine dair perde arkası bilgileri ve Kıbrıs sorunu konusundaki görüş ayrılıklarını detaylandırıyor.",
-    "DISI'nin seçim stratejileri ve parti içi destek mekanizmalarının işleyişine dair önemli ipuçları veriyor."
-   ],
-   "t": "2026-12-11T11:17:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/b_kasoylides.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-9nvabe"
    ]
   }
  ]
