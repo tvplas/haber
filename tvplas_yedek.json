@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-12T17:36:24.609Z",
+ "guncel": "2026-12-12T18:05:27.385Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-mop3c2",
+   "kat": "Güney",
+   "b": "Troodos'ta 4x4 araçlar kayak pistine girerek kar örtüsüne zarar verdi",
+   "s": "Troodos'taki North Face kayak pistine gece saatlerinde giren 4x4 araçlar, pistteki kar tabakasını tahrip etti.",
+   "p": [
+    "Güney Kıbrıs'ın Troodos bölgesinde bulunan North Face kayak pisti, kimliği belirsiz kişilerin saldırısına uğradı. 12 Aralık 2026 tarihinde gece yarısından hemen önce bölgeye giren 4x4 arazi araçları, pistin zeminine ciddi şekilde zarar verdi.",
+    "Olay, özel meteoroloji şirketi Kitasweather tarafından sosyal medya üzerinden duyuruldu. Yapılan açıklamada, araçların pistin üzerine serilmiş olan kar tabakasını bozduğu ve bu durumun bölgedeki kayak faaliyetlerini olumsuz etkilediği belirtildi.",
+    "Kitasweather yetkilileri, tahrip edilen karın aslında önümüzdeki günlerde yaşanması beklenen yeni kar yağışları için sağlam bir zemin oluşturabileceğini vurguladı. Şirket, bu tür sorumsuz davranışların kabul edilemez olduğunu belirterek sert bir dille kınadı.",
+    "Yaşanan olay sonrası yetkililer harekete geçti. Görgü tanıklarının veya olayla ilgili herhangi bir bilgiye sahip olan vatandaşların, durumu ivedilikle Troodos Kayak Merkezi yönetimine ve polise bildirmeleri istendi.",
+    "Söz konusu tahribatın, kış turizmi için büyük önem taşıyan pistin operasyonel hazırlık sürecini aksattığı ifade ediliyor. Olayla ilgili soruşturma süreci devam ederken, bölgedeki güvenlik önlemlerinin artırılması bekleniyor."
+   ],
+   "n": [
+    "Kış turizmi için kritik öneme sahip olan kayak pistlerinin korunması ve sürdürülebilirliği açısından önem taşımaktadır.",
+    "Kamu malına ve spor tesislerine verilen zararların tespiti ve faillerin bulunması, benzer olayların tekrarlanmaması adına gereklidir."
+   ],
+   "t": "2026-12-12T17:54:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574252/khionodromiko_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-mop3c2"
+   ]
+  },
   {
    "id": "gn-18c6tw3",
    "kat": "Güney",
@@ -5296,28 +5319,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-y9dhnn"
-   ]
-  },
-  {
-   "id": "gn-1ljwhny",
-   "kat": "Güney",
-   "b": "Ksylotymbu'da araçta hayatını kaybeden iki çocuğun babasına 3 yıl hapis cezası",
-   "s": "Güney Kıbrıs'ta Ksylotymbu bölgesinde kilitli bir araçta can veren iki çocuğun 30 yaşındaki babası mahkeme tarafından 3 yıl hapis cezasına çarptırıldı.",
-   "p": [
-    "İngiliz Üsleri Mahkemesi, araç içerisinde yaşamını yitiren iki çocuğun 30 yaşındaki babasını suçlu bularak üç yıl hapis cezasına mahkum etti. Otuz yaşındaki sanık, Ceza Kanunu'nun 210'uncu maddesini ihlal ederek dikkatsiz ve pervasız eylem nedeniyle ölüme sebebiyet verme suçlamasıyla karşı karşıya kaldı ve iki ayrı suçlamadan suçlu bulundu.",
-    "Kıdemli Yargıç, 28 Haziran tarihinde Ksylotymbu'da bir araç içerisinde ölü bulunan iki erkek çocuğun babası aleyhine açılan her iki dikkatsiz eylemle ölüme sebebiyet verme suçlamasından bugün mahkumiyet kararını açıkladı. Mahkeme, her bir suçlama için babaya üçer yıl hapis cezası verdi ve bu cezaların aynı anda çekilmesine hükmetti.",
-    "Büyük acı, 28 Haziran Pazar günü öğleden sonra yaşandı; 8 ve 10 yaşlarındaki iki erkek kardeş, baba ile partnerinin yaşadığı apartmanın yakınındaki bir tarlada park halinde bulunan kilitli bir aracın içinde bilincini yitirmiş halde bulundu. Bulgaristan uyruklu olan iki çocuğun, yaz tatillerini babalarıyla geçirmek üzere Güney Kıbrıs'a geldikleri belirtildi.",
-    "Çocukların araca girdiği ve içeride mahsur kaldığı ifade edilirken, araçtan çıkarılabilmeleri için camlarının kırılması gerekiyordu. Olay yerine polis ekipleri ve ambulans sevk edildi ancak sağlık görevlileri çocukları hayata döndürmeyi başaramadı. Olaydan birkaç saat sonra makamlar, iki çocuğun yaşamını yitirdiği koşulları araştırmak amacıyla baba ile partnerini tutukladı."
-   ],
-   "n": [
-    "Çocukların güvenlik önlemleri alınmamış araçlarda kilitli kalmasının yaratabileceği ölümcül tehlikeleri gözler önüne seriyor.",
-    "Ebeveyn ihmalinin hukuki sonuçlarını ve mahkemelerin bu tür trajik olaylarda uyguladığı hapis cezalarını göstermesi bakımından önem taşıyor."
-   ],
-   "t": "2026-12-11T11:38:58.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/xylofagou-paidia.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1ljwhny"
    ]
   }
  ]
