@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-12T02:18:00.444Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-12T02:36:36.166Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-17turlv",
+   "kat": "Güney",
+   "b": "IMF raporu Great Sea Interconnector projesinin ekonomik gerekçelerini güçlendiriyor",
+   "s": "Uluslararası Para Fonu (IMF) tarafından yayımlanan yeni bir çalışma, Güney Kıbrıs'ın elektrik izolasyonunu sona erdirmesinin ekonomik faydalarını ortaya koyarken, Vasilikos LNG terminalinin geleceğini de tartışmaya açıyor.",
+   "p": [
+    "Uluslararası Para Fonu (IMF) ekonomistlerinin Avrupa elektrik piyasalarının entegrasyonuna ilişkin yayımladığı kapsamlı çalışma, Great Sea Interconnector (GSI) projesi için bir dönüm noktası olabilir. Rapor, Güney Kıbrıs Sayıştay Başkanı'nın projeye dair çekincelerini dile getirdiği, deniz tabanı araştırmalarının kesintisiz sürdüğü ve Avrupa Yatırım Bankası'nın (EIB) değerlendirmesinin beklendiği bir dönemde yayımlandı.",
+    "Çalışma, Güney Kıbrıs'ın elektrik izolasyonunu sona erdirmesinin sağlayacağı ekonomik faydalara dair güçlü kanıtlar sunuyor. Araştırmaya göre, 2040 yılına kadar elektrik fiyatlarının baz senaryoya kıyasla yüzde 56 oranında düşebileceği öngörülüyor. Bu senaryoda, iç tüketimin yaklaşık yüzde 45'inin elektrik ithalatı ile karşılanması bekleniyor.",
+    "IMF'nin öngördüğü yüzde 56'lık fiyat düşüşü, nihai perakende tarifelerini değil, elektrik arz maliyetini kapsıyor. Tüketiciler ağ ücretleri, altyapı maliyetleri ve vergileri ödemeye devam edecek olsa da, toptan satış fiyatlarındaki düşüşün tüketicilere önemli bir tasarruf olarak yansıması bekleniyor. Ayrıca, düşük karbonlu elektrik üretiminin hızlandırıldığı senaryolarda dahi, enterkonnekte sistemin fiyatları yaklaşık yüzde 30 oranında düşürebileceği belirtiliyor.",
+    "Raporun en kritik sonuçlarından biri, Güney Kıbrıs'ın gelecekteki doğal gaz ihtiyacına yönelik. GSI projesinin hedeflenen miktarlarda elektrik sağlaması ve yenilenebilir enerji kapasitesinin artması durumunda, doğal gaz ihtiyacı dramatik şekilde azalabilir. Bu durum, Vasilikos LNG terminalinin ölçeği, maliyeti ve uzun vadeli ekonomik uygulanabilirliği konusunda temel soru işaretleri yaratıyor.",
+    "Doğal gaz tüketimi azaldıkça birim başına altyapı maliyetleri artacak ve bu da hem gaz hem de elektrik fiyatlarını yükseltebilecektir. Bu nedenle, Vasilikos terminalinin ikinci aşamasına yönelik sözleşme imzalanmadan önce, daha esnek ve düşük maliyetli LNG ithalat düzenlemelerinin değerlendirilmesi gerektiği vurgulanıyor. Güney Kıbrıs'ın arz güvenliği için gaza ihtiyacı olsa da, bu durum büyük miktarlarda gaz tüketilmesi gerektiği anlamına gelmiyor.",
+    "IMF'nin bulguları ile Sayıştay Başkanı'nın çekinceleri birbiriyle çelişmiyor; IMF ekonomik faydalara odaklanırken, Sayıştay projenin maliyetleri ve uygulama risklerini sorguluyor. EIB'nin yapacağı teknik ve ekonomik değerlendirme, projenin finansal uygulanabilirliğini netleştirecek. Sonuç olarak, elektrik üretimi, depolama ve iletim hatlarının birbirinden bağımsız değil, koordineli bir şekilde planlanması gerektiği ifade ediliyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın elektrik fiyatlarında 2040 yılına kadar %56'ya varan bir düşüş potansiyeli taşıyor.",
+    "Vasilikos LNG terminali gibi devasa altyapı yatırımlarının, değişen enerji stratejileri ışığında yeniden gözden geçirilmesi gerektiğini ortaya koyuyor.",
+    "Elektrik arzı, depolama ve iletimin bütüncül bir planlama ile yönetilmesinin önemini vurguluyor."
+   ],
+   "t": "2026-12-12T02:25:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/comment-GSI-Seabed-surveys-for-the-Great-sea-Interconnector-have-reportedly-been-progressing-without-interference-file-photo.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-17turlv"
+   ]
+  },
   {
    "id": "gh-1avkqe7",
    "kat": "Kıbrıs",
@@ -5324,28 +5349,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-9ttx1t"
-   ]
-  },
-  {
-   "id": "gn-1rzlmkw",
-   "kat": "Güney",
-   "b": "Baf Ağır Ceza Mahkemesi'nden İspanyol mahkumlara ret",
-   "s": "Baf Ağır Ceza Mahkemesi, 14 kilo hintkeneviri ticareti suçundan 12 yıl hapse mahkûm edilen iki İspanyol vatandaşının cezalarını ülkelerinde çekme talebini ikinci kez reddetti.",
-   "p": [
-    "Baf Ağır Ceza Mahkemesi, 14 kilogram hintkeneviri ticareti suçundan 12 yıl hapis cezasına çarptırılan iki İspanyol vatandaşının ceza sürelerinin geri kalanını kendi ülkelerinde çekme yönündeki talebine bir kez daha olumsuz yanıt verdi. Bir kadın ve bir erkekten oluşan iki mahkûm, 2024 yılında mahkûm edildikten sonra cezalarını ülkelerinde çekmek üzere nakledilmeleri için başvuruda bulundu. Baf'taki mahkeme bu talepleri reddetmiş, ancak mahkûmların başvurusu üzerine Yüksek Mahkeme, ilk derece mahkemesinin karar vermeden önce sanıkları duruşmaya çağırmamış ve dinlememiş olması gerekçesiyle bu kararı iptal etmişti.",
-    "Bu gelişmenin ardından iki İspanyol sanık, Adalet Bakanlığı aracılığıyla yeni bir talepte bulundu; bakanlık da İspanyol makamlarıyla iletişime geçti. İspanyol makamları, benzer suçlar için İspanyol hukukunda öngörülen azami cezanın 4 yıl 6 ay hapis olduğunu, dolayısıyla nakil gerçekleşmesi durumunda hapis cezasında uyarlama yapılmasının beklendiğini bildirdi. Baf Ağır Ceza Mahkemesi, sürecin her iki tarafını da dinledikten sonra önceki gün açıkladığı kararında, bu aşamada odaklanılması gereken hususun, davanın tüm olguları (sadece başvuru sahiplerinin topluma yeniden kazandırılması perspektifi değil) göz önünde bulundurulduğunda, cezalarını çekmeleri için menşe ülkelerine nakledilmelerinin uygun olup olmadığını vurguladı.",
-    "Kararda belirtildiğine göre, mahkûmlara verilen 12 yıllık hapis cezası tutuklandıkları tarih olan 9 Temmuz 2023 itibarıyla başlıyor. İspanya'ya nakledilmeleri durumunda 4 yıl 6 aylık azami süreden bugüne kadar cezaevinde geçirdikleri yaklaşık 39 aylık süre düşülecek. Sonuç olarak, bu kişiler yaklaşık 15 ay daha hapis yattıktan, yani verilen cezanın yaklaşık üçte birini çektikten sonra serbest bırakılacaklar. Mahkûmun reddedilen başvurusuna ilişkin kararda vurgulandığı üzere, verilen cezaların esaslı bir şekilde çekilmesine yönelik kamu yararı, bu aşamada mahkûmların menşe ülkelerinde topluma yeniden kazandırılmasının kolaylaştırılmasından üstün gelmektedir."
-   ],
-   "n": [
-    "Uluslararası uyuşturucu ticareti suçlarında mahkûm nakli taleplerinde kamu yararının önceliğini göstermesi açısından emsal teşkil ediyor.",
-    "Yargı süreçlerinde usul eksikliklerinin Yüksek Mahkeme tarafından nasıl giderildiğini ve sonrasındaki hukuki prosedürü gözler önüne seriyor.",
-    "Güney Kıbrıs'taki mahkemelerin yabancı uyruklu hükümlülerin cezalarının uyarlanması durumunda tahliye tarihlerini nasıl hesapladığını ortaya koyuyor."
-   ],
-   "t": "2026-12-11T04:16:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/dikastirio_pafou.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1rzlmkw"
    ]
   }
  ]
