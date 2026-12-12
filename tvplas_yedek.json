@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-12T08:41:45.051Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-12T08:52:21.817Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-188aspv",
+   "kat": "Güney",
+   "b": "Troodos bölgesinde yağış ve yoğun sis uyarısı",
+   "s": "Güney Kıbrıs'ın yüksek kesimlerinde etkili olan yağış ve yoğun sis, ulaşımı olumsuz etkiliyor. Polis, sürücüleri dikkatli olmaları konusunda uyardı.",
+   "p": [
+    "Güney Kıbrıs'ta 12 Aralık 2026 tarihinde sabah saatlerinde etkisini artıran olumsuz hava koşulları, özellikle Troodos dağlık bölgesindeki ulaşımı zorlaştırıyor. Polis tarafından yapılan güncel bilgilendirmeye göre, Platres, Kakopetria ve Karvounas bölgelerinden başlayarak Troodos Meydanı ve Prodromos'a kadar uzanan güzergahlarda yağış ve yoğun sis görülüyor.",
+    "Bölgedeki yoğun sis nedeniyle görüş mesafesinin oldukça kısıtlı olduğu bildirildi. Ayrıca, bazı noktalarda su birikintilerinin oluşması sebebiyle yol yüzeyinin kayganlaştığı ve sürücüler için risk oluşturduğu ifade edildi.",
+    "Zorlu hava koşullarına rağmen, Troodos'a ulaşımı sağlayan tüm yolların şu an için tüm araç trafiğine açık olduğu belirtildi. Yetkililer, yolların kapalı olmadığını ancak sürücülerin ekstra dikkatli olmaları gerektiğini vurguladı.",
+    "Polis ekipleri, dağlık bölgelerde seyahat edecek sürücülere hızlarını yol koşullarına göre ayarlamaları ve güvenli takip mesafesini korumaları çağrısında bulundu. Özellikle görüş mesafesinin düştüğü ve zeminin kayganlaştığı bölgelerde daha temkinli olunması gerektiği hatırlatıldı."
+   ],
+   "n": [
+    "Dağlık bölgelerde seyahat edecek sürücülerin kaza riskine karşı bilgilendirilmesi.",
+    "Olumsuz hava koşullarında trafik güvenliğinin sağlanması için alınması gereken önlemlerin hatırlatılması."
+   ],
+   "t": "2026-12-12T08:42:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573974/troodos_xeimonas_xionia.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-188aspv"
+   ]
+  },
   {
    "id": "gn-1mwxwsm",
    "kat": "Güney",
