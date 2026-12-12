@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-12T09:55:39.936Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-12T10:07:31.565Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-g6t1af",
+   "kat": "Güney",
+   "b": "Latsia'da iki toplumlu dayanışma: 60 gönüllü 94 yaşındaki Panayiotis'in zeytinlerini topladı",
+   "s": "Kıbrıslı Türk ve Kıbrıslı Rumların da aralarında bulunduğu 60 gönüllü, Latsia'da yaşayan 94 yaşındaki Panayiotis Mattheu'nun zeytin hasadına imece usulüyle yardım etti. Pit-To-Table girişimi ve City Friends Club iş birliğiyle düzenlenen etkinlikte toplanan yaklaşık 500 kilo zeytin yaşlı çiftçiye bırakıldı.",
+   "p": [
+    "Lefkoşa'nın güneyindeki Latsia bölgesinde bir araya gelen farklı milletlerden 60 gönüllü, 94 yaşındaki Panayiotis Mattheu'nun zeytinlerini toplamak için güçlerini birleştirdi. Atık zeytin çekirdeklerini dekoratif ve mimari yüzey kaplamalarına dönüştüren Kıbrıslı Türk şirketi Pit-To-Table'ın City Friends Club adlı gönüllü grubuyla iş birliği yaparak başlattığı girişim, toplumsal dayanışmayı ve adanın ortak kültürel mirasını ön plana çıkardı.",
+    "Pit-To-Table kurucularından Mustafa Afşaroğlu, ilk kez düzenlenen bu girişimin katılımcılardan son derece olumlu tepkiler aldığını ve büyük bir başarıya ulaştığını belirtti. Afşaroğlu, yaşadığı heyecanı dile getirerek en güzel duygunun günün sonunda Bay Panayiotis'in ne kadar mutlu ve minnettar olduğunu görmek olduğunu ifade etti. Bazı gönüllülerin çocuklarını da getirdiğine dikkat çeken Afşaroğlu, bunun hem doğayla hem de ortak mirasla bağ kurmak açısından önemli bir fırsat sunduğunu kaydetti.",
+    "Etkinlik çağrısına Kıbrıslı Türkler ve Kıbrıslı Rumların yanı sıra Fransa, Letonya, İrlanda ve Rusya gibi Kıbrıs'ta ikamet eden farklı ülkelerden gönüllüler de yanıt verdi. Girişimin organizatörleri, Pit-To-Table şirketini zeytinle ve onun Kıbrıs için simgelediği değerlerle kurdukları bağ sayesinde hayata geçirdiklerini vurgulayarak, 60'tan fazla insanın Mattheu'nun kendi diktiği ağaçlardan hasat yapmasına yardım etmesinin çok özel olduğunu ifade etti. Organizatörler, en anlamlı şeylerin bazen sadece oraya gelip bir yardım eli uzatmakla başladığını hatırlattı.",
+    "Mustafa Afşaroğlu, zeytin hasadının sürdüğü eylül ve ocak ayları arasındaki dönem boyunca bu tür etkinlikleri daha geniş ölçekte adanın her iki tarafına da yaymayı hedeflediklerini bildirdi. 1932 doğumlu olan ve tarımla uğraşan bir ailede büyüyen Panayiotis Mattheu, Kıbrıs'ta ve yurt dışında şantiye şefi mühendis olarak çalıştıktan sonra Latsia'da bir tarla satın alarak tek bir fidanla zeytin yetiştirmeye başlamıştı.",
+    "Bugün 94 yaşına basan Mattheu'nun diktiği ağaçlar verim vermeyi sürdürse de yaşlı adam hasadı tek başına yapacak fiziksel güce sahip bulunmuyor. Karşılaştığı dayanışmadan duyduğu mutluluğu dile getiren Mattheu, gönüllülere hitaben, \"Sizi burada bu kutsal zeytinlerin hasadını keyifle yaparken görmek benim için harika ve hoş bir sürpriz oldu\" ifadelerini kullandı. Etkinlik boyunca 25 ağaçtan toplanan 27 kasa dolusu yaklaşık 500 kilogram zeytinin tamamı Mattheu'ya teslim edildi."
+   ],
+   "n": [
+    "Kıbrıs'ın ortak kültürel mirası olan zeytin hasadı, farklı toplulukları ve yabancı gönüllüleri dayanışma temelinde birleştirdi.",
+    "Kıbrıslı Türk girişimi Pit-To-Table, hasat yardımını adanın her iki tarafına yayarak zeytin sezonu boyunca sürdürmeyi planlıyor.",
+    "İleri yaştaki üreticilerin kendi başlarına toplayamadığı ürünler, gönüllü iş birliği sayesinde ziyan olmaktan kurtarılarak sahibine teslim ediliyor."
+   ],
+   "t": "2026-12-12T09:58:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573997/pit_to_table_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-g6t1af"
+   ]
+  },
   {
    "id": "gn-xjznng",
    "kat": "Güney",
@@ -5303,30 +5327,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-wfglx2"
-   ]
-  },
-  {
-   "id": "gn-49dngx",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta 700 nadir ırk koyun için ölüm kararı",
-   "s": "Rum Veteriner Dairesi'nin daha önce onay verdiği taşıma işlemini iptal etmesiyle, 1870'ten beri korunan 700 koyunluk sürü itlaf tehlikesiyle karşı karşıya kaldı.",
-   "p": [
-    "Güney Kıbrıs'ta nadir bir ırk olan yaklaşık 700 'yağlı kuyruklu' koyunun sahibi Kostas Muskos, Rum Veteriner Dairesi'nin hayvanların Psödas'taki bir çiftliğe nakledilmesi yönündeki kararını iptal etmesi üzerine büyük bir çaresizlik yaşıyor. Muskos, aylardır hayvanlarını korumak için uygun bir yer aradığını ve bu sürecin hem ailesi hem de kültürel miras açısından büyük bir öneme sahip olduğunu belirtti.",
-    "Muskos, alternatif yer arayışına ekim ayında başladığını, daha önce de Kosi'de Türk malı bir arazinin tahsis edilmesi için başvuru yaptığını ifade etti. Yaklaşık dokuz farklı noktanın incelendiğini ancak sonuç alınamadığını belirten Muskos, Psödas'taki yer için gerekli izinleri aldığını ve 7 Aralık'a kadar nakil işlemini tamamlamayı planladığını söyledi. 2 Aralık'ta yetkili birimlerin alanı denetlediğini ancak kısa süre sonra kararın aniden değiştirildiğini aktardı.",
-    "Veteriner Dairesi'nin itlaf kararını içeren resmi yazının kendisine ulaştırıldığını belirten Muskos, tüm hazırlık masraflarını devletten yardım almadan kendi imkanlarıyla karşıladığını vurguladı. Ailesinin 1870 yılından beri bu sürüyü koruduğunu anlatan Muskos, 1974'teki Türk harekatı sırasında dahi Lisi'den (Lefkonuk) kaçırılan hayvanları babasının büyük riskler alarak kurtardığını hatırlattı. Muskos, bu sürünün sadece bir geçim kaynağı değil, Kıbrıs hayvancılık geleneğinin bir parçası olduğunu ifade etti.",
-    "Konuyla ilgili açıklamalarda bulunan Özel Bilimsel Komite Başkanı Stavros Malas, yaşananların devletin güvenilirliğini sorgulattığını belirtti. Malas, 8 Aralık'ta alınan kararın bilimsel olarak dengeli olduğunu ve bölge sakinlerinin endişelerini giderdiğini savunarak, bu tarihten sonra neyin değiştiğinin açıklanması gerektiğini söyledi.",
-    "Malas, Psödas'taki araziye yönelik bazı şahısların tepki gösterdiğini ve çiftliğe karşı vandalizm eylemleri gerçekleştirildiğini kaydetti. Devletin, kendi aldığı kararın arkasında durması gerektiğini belirten Malas, 'Eğer tek bir birimin nakliyesini bile yönetemiyorsak, hayvancılık sektörünün yeniden düzenlenmesi konusunda nasıl bir mesaj veriyoruz?' diyerek tepkisini dile getirdi."
-   ],
-   "n": [
-    "Nadir bir ırkın yok olma tehlikesiyle karşı karşıya kalması, kültürel mirasın korunması açısından tartışma yarattı.",
-    "Rum yönetiminin hayvancılık birimlerinin yer değiştirmesi konusundaki planlama ve uygulama kapasitesi eleştiriliyor.",
-    "Devletin aldığı kararların toplumsal tepkiler karşısında hızla değişmesi, idari istikrar ve güvenilirlik sorunlarını gündeme getiriyor."
-   ],
-   "t": "2026-12-11T09:01:07.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/Paxioura-malas-mouskos-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-49dngx"
    ]
   }
  ]
