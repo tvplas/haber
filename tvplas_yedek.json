@@ -1,7 +1,55 @@
 {
- "guncel": "2026-12-12T05:56:32.114Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-12T06:20:04.377Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1ee9kse",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 12-13 Aralık 2026 tarihlerinde nöbetçi doktor ve diş hekimi listesi",
+   "s": "Güney Kıbrıs genelinde Genel Sağlık Sistemi (GeSY) kapsamında hafta sonu hizmet verecek nöbetçi doktor ve diş hekimlerinin iletişim bilgileri açıklandı.",
+   "p": [
+    "Güney Kıbrıs'ta Genel Sağlık Sistemi (GeSY) bünyesinde görev yapan yetişkin ve çocuk doktorları, 12 Aralık Cumartesi ve 13 Aralık Pazar günlerini kapsayan hafta sonunda nöbetçi olarak hizmet vermeye devam edecek. Vatandaşların acil sağlık ihtiyaçlarını karşılamak amacıyla belirlenen merkezlerin adres ve telefon bilgileri kamuoyuyla paylaşıldı.",
+    "Lefkoşa bölgesinde yetişkin ve çocuk hastalar için hizmet verecek olan İppokrateio Hastanesi, Psaron 6-12, Egkomi adresinde bulunuyor. Kuruma 22502019 numaralı telefondan ulaşılabilecek.",
+    "Limasol bölgesindeki hastalar için Mediterranean Hastanesi nöbetçi merkez olarak belirlendi. Stygos 9, Agia Fyla adresinde bulunan hastanenin iletişim numarası ise 25200194 olarak açıklandı.",
+    "Larnaka'da hizmet verecek olan Agia Marina Tıp Merkezi, Pavlou Valdaseridi 10 adresinde yer alıyor. Merkeze 24636343 numaralı telefondan erişim sağlanabiliyor.",
+    "Baf bölgesindeki hastalar için Evangelismos Özel Hastanesi nöbetçi olarak hizmet verecek. Vasileos Konstantinou 87, 8021 Baf adresinde bulunan hastanenin telefon numarası 26848113'tür.",
+    "Paralimni bölgesinde ise yetişkin ve çocuk hastalar için Lito Polikliniği nöbetçi olacak. Sotiras Caddesi 8 numarada bulunan polikliniğe 23849400 numaralı telefondan ulaşılabilir.",
+    "Diş hekimleri için belirlenen nöbet listesine göre, 5 Aralık 2026 Cumartesi günü Anthi Rousounidou 99 6553600 numaralı telefondan, 6 Aralık 2026 Pazar günü ise Hrysovalanto Savva 99 039387 numaralı telefondan hizmet verecek."
+   ],
+   "n": [
+    "Hafta sonu acil sağlık hizmetlerine erişimi kolaylaştırır.",
+    "GeSY kapsamındaki nöbetçi merkezlerin güncel iletişim bilgilerini sunar.",
+    "Bölgesel bazda sağlık hizmeti planlamasına yardımcı olur."
+   ],
+   "t": "2026-12-12T06:00:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/iatreiagesy-odontiatroi-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ee9kse"
+   ]
+  },
+  {
+   "id": "gn-j455e6",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yağışlı hava dalgası: Trodos'ta kar bekleniyor",
+   "s": "Güney Kıbrıs'ı etkisi altına alan alçak basınç sistemi nedeniyle hafta sonu yağışlar ve fırtınalar etkili olacak, Trodos'un yüksek kesimlerinde ise kar yağışı öngörülüyor.",
+   "p": [
+    "Güney Kıbrıs genelinde etkili olmaya başlayan alçak basınç sistemi, hava koşullarında belirgin bir değişime neden oluyor. Bugün özellikle batı, kuzey ve dağlık bölgelerde yerel yağışlar ve münferit fırtınalar beklenirken, Trodos'un en yüksek zirvelerinde karla karışık yağmur ihtimali bulunuyor. Rüzgarların güneybatıdan kuzeybatıya doğru 3 ila 4, yerel olarak ise 4 ila 5 Beaufort şiddetinde esmesi beklenirken, denizlerin hafif dalgalı ile dalgalı arasında olacağı tahmin ediliyor.",
+    "Hava sıcaklıkları bugün iç kesimlerde ve kıyılarda 19 derece, yüksek dağlık kesimlerde ise 6 derece civarında seyredecek. Gece saatlerinde ise hava parçalı bulutlu olacak; kıyı şeritlerinde münferit yağışlar veya fırtınalar görülebilir. Trodos'un zirvelerinde kar veya karla karışık yağmur olasılığı devam ederken, gece sıcaklıkları iç kesimlerde 6, güney ve doğu kıyılarında 11, batı ve kuzey kıyılarında 13, yüksek dağlık bölgelerde ise 4 dereceye kadar düşecek; yüksek kesimlerde yerel don olayı bekleniyor.",
+    "Pazar günü hava başlangıçta parçalı bulutlu olacak ve münferit yağışlar görülebilecek. Öğleden sonra ise hava genel olarak bulutluya dönecek ve yerel yağışlar ile münferit fırtınalar etkisini artıracak. Bu süreçte Trodos'un en yüksek zirvelerinde kar yağışı gerçekleşmesi bekleniyor.",
+    "Haftanın ilk günleri olan Pazartesi ve Salı günü hava parçalı bulutlu olacak ve zaman zaman münferit yağışlar görülebilecek. Sıcaklıklarda yaşanacak küçük bir düşüşle birlikte değerlerin mevsim normallerine yaklaşacağı tahmin ediliyor."
+   ],
+   "n": [
+    "Hafta sonu plan yapan vatandaşların, özellikle Trodos bölgesindeki kar yağışı ve olası don olaylarına karşı tedbirli olmaları önem taşıyor.",
+    "Beklenen fırtınalar ve yağışlar nedeniyle ulaşımda aksamalar yaşanabileceği konusunda sürücülerin dikkatli olması gerekiyor."
+   ],
+   "t": "2026-12-12T06:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573939/kheimonas_krio_kairos_1.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-j455e6"
+   ]
+  },
   {
    "id": "gh-7cg2gt",
    "kat": "Kıbrıs",
@@ -5300,53 +5348,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-u45ckm"
-   ]
-  },
-  {
-   "id": "gn-15f3zy3",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Yağmur ve Fırtına Beklentisi: Kar Yağışı ve Sıcaklık Düşüşü Kapıda",
-   "s": "Meteoroloji Servisi'nin tahminlerine göre Güney Kıbrıs'ta hafta sonu yağışlı hava hakim olacak ve pazartesi gününden itibaren sıcaklıklar düşecek.",
-   "p": [
-    "Meteoroloji Servisi tarafından paylaşılan güncel hava durumu tahminlerine göre, hafta sonunun genel olarak yağışlı geçmesi bekleniyor. Ayrıca sıcaklıkların pazartesi gününden itibaren belirgin bir düşüş kaydedeceği öngörülüyor.",
-    "Meteoroloji Görevlisi Panagiotis Linggis, cuma günü özellikle batı ve güney bölgelerde yerel yağışların meydana geleceğini belirtti. Önümüzdeki günlerde de hava durumunun benzer bir seyir izleyeceği ifade edildi.",
-    "Gece saatlerinde ise kıyı bölgelerde daha yoğun hava olaylarının yaşanması bekleniyor. Bu kapsamda, özellikle batı ve kuzey kesimlerde yerel yağmurlar ile münferit fırtınaların etkili olacağı tahmin ediliyor.",
-    "Pazar gününe kadar benzer hava koşullarının hakim olacağı belirtilirken, pazar günü yağışların daha da artacağı öngörülüyor. Batı bölgelerinden başlayacak olan yağmur ve yerel fırtınaların, gece geç saatlere kadar tüm adayı etkisi altına alması bekleniyor.",
-    "Kar yağışları konusundaki değerlendirmelerini paylaşan Bay Mouskos, şu an için yükseklerde birkaç santimetre kar bulunduğunu kaydetti. Önümüzdeki günlerde ise kar veya sulu kar yağışlarının yalnızca Troodos'un en yüksek zirvelerinde görüleceği bildirildi.",
-    "Hava sıcaklıklarının şu an için mevsim normallerinde seyrettiği açıklandı. Ancak pazartesi günü itibarıyla sıcaklıklarda 2 ila 3 derecelik yeni bir düşüş yaşanması bekleniyor."
-   ],
-   "n": [
-    "Hafta sonu boyunca adanın genelinde etkili olacak yağışlar ve fırtınalar günlük yaşamı etkileyebilir.",
-    "Troodos dağlarının yüksek kesimlerinde beklenen kar yağışı kış koşullarının etkisini artıracaktır.",
-    "Pazartesi günü yaşanacak sıcaklık düşüşü mevsimsel soğumayı derinleştirecektir."
-   ],
-   "t": "2026-12-11T07:07:57.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/vroxes-kataigides-nicosia-1536x1025-1.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-15f3zy3"
-   ]
-  },
-  {
-   "id": "gh-x79b0l",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs'ta yeni geçiş noktalarının açılması konusunda anlaşma sağlandı",
-   "s": "Kıbrıs'ta yeni geçiş noktalarının açılmasına yönelik taraflar arasında mutabakata varıldı.",
-   "p": [
-    "Kıbrıs'ta yeni geçiş noktalarının açılmasına ilişkin yürütülen süreçte önemli bir gelişme yaşandı. Taraflar, yeni geçiş noktalarının açılması konusunda anlaşma sağladı.",
-    "Söz konusu anlaşma, adadaki geçiş noktalarının sayısının artırılmasını hedefliyor. Bu kapsamda yeni noktaların belirlenmesi ve açılması için ortak bir karara varıldı.",
-    "Yapılan mutabakat çerçevesinde, yeni geçiş noktalarının açılmasıyla ilgili detaylar netleştirildi. Bu adım, adadaki ulaşım imkanlarının genişletilmesi yönünde bir gelişme olarak kaydedildi.",
-    "Anlaşmanın sağlanmasıyla birlikte yeni geçiş noktalarının açılmasına yönelik süreçlerin işletilmesi bekleniyor. Tarafların bu konuda uzlaşmış olması sürecin önünü açtı."
-   ],
-   "n": [
-    "Adadaki ulaşım ağının genişlemesi.",
-    "Yeni geçiş noktalarıyla erişimin kolaylaşması."
-   ],
-   "t": "2026-12-11T07:07:51.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.suyy2HLhFJoLz4qrkMXIeQ&pid=News",
-   "gk": "Fotoğraf: ANF | Articles",
-   "u": [
-    "x79b0l"
    ]
   }
  ]
