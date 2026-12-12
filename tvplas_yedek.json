@@ -1,7 +1,83 @@
 {
- "guncel": "2026-12-12T07:36:19.280Z",
+ "guncel": "2026-12-12T08:08:49.951Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-k209ef",
+   "kat": "Güney",
+   "b": "Frenaros'ta Araç Yangını: İtfaiye Ekipleri Seferber Oldu",
+   "s": "Güney Kıbrıs'ın Gazimağusa bölgesindeki Frenaros'ta park halindeki bir araçta yangın çıktı. Yangın, itfaiye ekipleri ulaşmadan önce araç sahibi tarafından söndürüldü.",
+   "p": [
+    "Güney Kıbrıs'ın Gazimağusa bölgesinde yer alan Frenaros'ta, Cuma akşamı bir özel araçta yangın meydana geldi. İtfaiye ekipleri, gelen ihbar üzerine bölgeye doğru hareket ederek alarm durumuna geçti.",
+    "İtfaiye Servisi Sözcüsü tarafından sosyal medya platformu X üzerinden paylaşılan bilgilere göre, olay saat 20:31 sularında gerçekleşti. Yangının, sahibinin evinin park alanında park halindeki özel bir araçta çıktığı belirtildi.",
+    "Yangın, itfaiye ekipleri henüz olay yerine varmadan önce araç sahibi tarafından kontrol altına alınarak söndürüldü. Bölgeye ulaşan itfaiye personeli, araç üzerinde detaylı bir inceleme gerçekleştirdi ve güvenlik amacıyla batarya kutup başlarını söktü.",
+    "Yangın sonucunda söz konusu aracın ön panelinde maddi hasar meydana geldi. Yangının kesin çıkış nedeni araştırılmaya devam ederken, olayın büyük olasılıkla araçtaki mekanik veya elektrikle ilgili bir arızadan kaynaklandığı değerlendiriliyor.",
+    "Olay yerine Gazimağusa İtfaiye İstasyonu'ndan iki adet tam donanımlı itfaiye aracı sevk edildi. Ekipler, araçta meydana gelen hasarı tespit ederek gerekli önlemleri aldı.",
+    "İtfaiye Servisi, son 24 saatlik faaliyet raporunu da paylaştı. Bu süre zarfında toplam 23 vakaya müdahale eden ekipler; 12 yangın, 7 özel hizmet ve 4 asılsız ihbarla ilgilendi."
+   ],
+   "n": [
+    "Araçlardaki mekanik ve elektrik arızalarının oluşturabileceği yangın riskine dikkat çekilmesi.",
+    "İtfaiye ekiplerinin bölgedeki operasyonel yoğunluğu ve müdahale kapasitesinin görülmesi.",
+    "Yangın anında hızlı müdahalenin hasarı sınırlamadaki önemi."
+   ],
+   "t": "2026-12-12T07:44:14.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/05/fotia-oxima.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-k209ef"
+   ]
+  },
+  {
+   "id": "gn-1sv6mj5",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Apartman Ortak Giderleri ve Ödenmeyen Aidatlar Hakkında Bilgilendirme",
+   "s": "Güney Kıbrıs'taki apartmanlarda ortak giderlerin hesaplanma yöntemleri, ödeme sorumlulukları ve biriken borçların tahsilat süreçlerine ilişkin detaylar paylaşıldı.",
+   "p": [
+    "Güney Kıbrıs'taki apartmanlarda ödenmeyen ortak giderler, en yaygın sorunlar arasında yer alıyor. Bazı mülk sahipleri ödemelerini düzenli yaparken, bazılarının aylarca geride kalması; temizlik, asansör bakımı, aydınlatma ve onarım işlemleri için gereken bütçede eksikliklere yol açıyor. Bu durum, ödemelerini düzenli yapan mülk sahiplerinin üzerine daha fazla mali yük binmesine neden oluyor.",
+    "Ortak giderler eşit olarak değil, her dairenin taban alanıyla orantılı olarak hesaplanıyor. Bir dairenin payı, toplam alanın daire alanına bölünmesiyle belirlenen oran üzerinden onaylanan bütçeye uygulanıyor. Örneğin, 80, 100 ve 120 metrekarelik üç dairenin bulunduğu bir binada aylık gider 450 euro ise, mülk sahipleri sırasıyla 120, 150 ve 180 euro ödeme yapıyor.",
+    "Ortak giderleri ödeme yükümlülüğü daire sahibine aittir ve kişinin orada yaşayıp yaşamadığı veya mülkü kiraya verip vermediği bu durumu değiştirmez. Kira sözleşmeleriyle ödeme sorumluluğu kiracıya devredilebilir ancak kiracı ödeme yapmadığında yönetim komitesi borcu mülk sahibinden tahsil edebilir. Öte yandan, mülk sahibi ödemeyi reddederse, kiracı bu ücretleri ödeyip tutarı kiradan düşebilir.",
+    "Daire satın alan kişilerin, borç bulunmadığına dair komiteden belge istemesi öneriliyor; zira satış öncesi oluşan borçlardan eski ve yeni malik müteselsilen sorumludur. Borçlu mülk sahipleri için ilk adım detaylı bir hesap dökümü sunmaktır, çünkü birçok kişi tutarın nasıl hesaplandığını anlamadığı için ödeme yapmamaktadır. Ardından, borç miktarını, dayandığı genel kurul kararını ve son ödeme tarihini belirten yazılı bir bildirim gönderilir.",
+    "Ödemelerini yapmayan mülk sahipleri, borçları kapanana kadar genel kurul toplantılarında oy kullanma hakkını kaybeder. Tüm yöntemler yetersiz kaldığında komite mahkemeye başvurabilir, ancak öncesinde hukuki danışmanlık alınması tavsiye edilir. Ayrıca, düzenli ödeme yapan mülk sahiplerinin de yedek fon bakiyesi, ödenen giderler veya ücret artışlarının nedenleri konusunda bilgi eksikliği yaşadığı görülmektedir.",
+    "Profesyonel yönetim şirketleri tarafından yönetilen binalar da bu durumdan etkilenmektedir. Yönetim komitesinin her çeyrekte gider dökümü göndermesi ve yıllık genel kurulda destekleyici belgelerle birlikte gelir-gider tablosu sunması zorunludur. Mülk sahipleri; yıllık bütçeyi, gider kalemlerini, faturaları, makbuzları, yedek fon bakiyesini ve daire bazlı borç listesini talep etme hakkına sahiptir.",
+    "Bu süreçler, Taşınmaz Mal (Zilyetlik, Tescil ve Değerleme) Yasası'nın (Cap. 224) IIA Bölümü ve bina yönetmelikleri ile düzenlenmektedir; yönetmeliği olmayan binalarda yasadaki Model Yönetmelikler geçerlidir. Rum Temsilciler Meclisi'nde ise ortak mülkiyetli binaların yönetimine dair yeni bir yasa tasarısı görüşülmektedir. Tasarı kapsamında her konut kompleksinde yönetim komitesinin zorunlu olması, lisanslı bir bankada ayrı hesap açılması ve ortak gider borçları ödenip komite tarafından onaylanmadan daire satışının yasaklanması öngörülmektedir."
+   ],
+   "n": [
+    "Mülk sahiplerinin ortak gider hesaplama yöntemleri ve yasal sorumlulukları hakkında bilgi sahibi olması sağlanıyor.",
+    "Borç tahsilat süreçleri ve şeffaf yönetim mekanizmalarının önemi vurgulanıyor.",
+    "Rum Temsilciler Meclisi'nde görüşülen yeni yasal düzenlemelerin mülk satışlarına getirebileceği kısıtlamalar dikkat çekiyor."
+   ],
+   "t": "2026-12-12T07:34:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/larnaca-building.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1sv6mj5"
+   ]
+  },
+  {
+   "id": "gh-oro5qu",
+   "kat": "Kıbrıs",
+   "b": "İncirli: Tapu İşlemlerindeki Aksaklıklar İçin Gerekli Düzenlemeler Yapılacak",
+   "s": "Tapu sisteminde yaşanan sorunların ekonomi ve vatandaşlar üzerindeki olumsuz etkilerine değinen İncirli, hak kaybını önlemek adına düzenlemelerin yapılacağını açıkladı.",
+   "p": [
+    "İncirli, tapu işlemlerinde meydana gelen aksaklıkların geniş bir kesimi etkilediğini belirtti. Bu durumun vatandaşların yanı sıra tapu çalışanları, avukatlar, emlakçılar ve müteahhitler gibi birçok sektör temsilcisini olumsuz etkilediğini ifade etti.",
+    "Yaşanan sorunların sadece bireysel işlemleri değil, kamu gelirlerinin tahsilatını da ciddi şekilde geciktirdiğini vurgulayan İncirli, durumun ekonomik boyutuna dikkat çekti. Tapu hizmetlerindeki bu aksamanın yatırımları, bankacılık işlemlerini ve kredi süreçlerini etkileyerek ekonominin genel işleyişine zarar verdiğini söyledi.",
+    "Kamu hizmetlerinin dijitalleşmesi adına TAKBİS sistemine geçişin büyük önem taşıdığını belirten İncirli, geçiş sürecinin yönetiminden bahsetti. Yeni sisteme geçişin kamu hizmetlerinde herhangi bir kesintiye yol açmayacak şekilde planlanması gerektiğini dile getirdi.",
+    "Personelin ve sistem kullanıcılarının sürece hazırlanmasının yanı sıra alternatif sistemlerin oluşturulmasının devletin sorumluluğunda olduğunu savunan İncirli, mevcut aksaklıkların derhal giderilmesi gerektiğini vurguladı.",
+    "Devletin işleyişinden kaynaklanan sorunların bedelinin vatandaşa ödetilmeyeceğini belirten İncirli, şu ifadeleri kullandı: “Bizim yönetim anlayışımızda devlet, kendi işleyişinden kaynaklanan sorunların bedelini vatandaşına ödetmez.”",
+    "Özellikle devir harcı indiriminden faydalanmak isteyen ancak sistem hataları nedeniyle işlemlerini bitiremeyenlerin durumuna değinen İncirli, sözlerini şöyle tamamladı: “Özellikle devir harcı indiriminden yararlanmak üzere işlemlerini planlayan ancak sistemdeki aksaklıklar nedeniyle işlemlerini tamamlayamayan vatandaşlarımızın ve şirketlerimizin hak kaybına uğramaması için hükümetimiz gerekli düzenlemeleri yapacaktır.”"
+   ],
+   "n": [
+    "Tapu işlemlerindeki aksaklıkların ekonomi, bankacılık ve yatırım süreçlerini olumsuz etkilemesi.",
+    "Sistem hataları nedeniyle devir harcı indiriminden yararlanamayanların hak kaybı riskiyle karşı karşıya kalması.",
+    "Kamu hizmetlerinin dijitalleşme sürecinde (TAKBİS) yaşanan operasyonel sorunların giderilme gerekliliği."
+   ],
+   "t": "2026-12-12T07:33:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/01/incirli-4.jpg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "oro5qu"
+   ]
+  },
   {
    "id": "gn-1lgnyl9",
    "kat": "Güney",
@@ -76,6 +152,55 @@
    ]
   },
   {
+   "id": "gn-1llodl9",
+   "kat": "Güney",
+   "b": "Troodos Dağları'nda Yoğun Sis Trafiği Olumsuz Etkiliyor",
+   "s": "Güney Kıbrıs'ın Troodos bölgesindeki yüksek kesimlerde etkili olan yoğun sis, görüş mesafesini düşürerek ulaşımı zorlaştırıyor.",
+   "p": [
+    "Güney Kıbrıs'ın Troodos bölgesindeki yüksek dağlık alanlarda, özellikle Troodos Meydanı merkezli olarak oldukça yoğun bir sis tabakası hakim durumda. Sabah saat 09.00 sularında etkisini artıran bu hava durumu, bölgedeki karayolu ağında görüş mesafesini ciddi şekilde kısıtlayarak trafik akışını olumsuz yönde etkiliyor.",
+    "Bu zorlu hava koşulları nedeniyle, söz konusu bölgelerdeki yolları kullanan araç sürücülerinin ve ulaşım ağında hareket halinde olan tüm vatandaşların çok daha dikkatli olmaları tavsiye ediliyor. Sisin neden olduğu düşük görünürlük, dağlık bölgelerdeki sürüş güvenliğini ciddi şekilde riskli hale getiriyor.",
+    "Güney Kıbrıs genelindeki diğer karayolu ağlarında ise şu an için herhangi bir ciddi sorun yaşanmadığı bildirildi. Ancak gece saatlerinde meydana gelen yağışlar sebebiyle, özellikle su birikintilerinin oluştuğu noktalarda yol yüzeyinin kayganlaşmış olabileceği ve bunun da sürüş güvenliğini tehlikeye atabileceği uyarısı yapıldı.",
+    "Ada genelinde farklı bölgelerde şu an yürütülen yol yapım ve onarım çalışmaları da trafik akışını yer yer etkilemeye devam ediyor. Sürücülerin, bu çalışma alanlarından geçerken trafik işaretlerine azami dikkat göstermeleri ve tedbirli davranmaları isteniyor.",
+    "Polis, olası trafik kazalarının ve çarpışmaların önüne geçmek amacıyla tüm sürücülerin ve yayaların trafik kanunlarına ve kurallarına titizlikle uyması gerektiğini hatırlattı. Ayrıca, yol boyunca yer alan tüm trafik işaret ve levhalarına tam uyum sağlanması konusunda güçlü bir çağrıda bulunuldu."
+   ],
+   "n": [
+    "Troodos bölgesindeki yoğun sis ve düşük görüş mesafesi kaza riskini artırıyor.",
+    "Gece yağan yağmurlar nedeniyle yolların kayganlaşması sürüş güvenliğini tehlikeye atıyor.",
+    "Devam eden yol çalışmaları ve olumsuz hava koşulları ulaşım sürelerini etkileyebilir."
+   ],
+   "t": "2026-12-12T07:12:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573961/omikhli.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1llodl9"
+   ]
+  },
+  {
+   "id": "gh-y0sjq8",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de Yağışlı Hava ve Fırtına Beklentisi",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde önümüzdeki günlerde yağışlı hava etkili olurken, Pazar ve Pazartesi günleri fırtına bekleniyor.",
+   "p": [
+    "Bugün gökyüzü parçalı ve çok bulutlu bir görünüme sahip olacak. Gün içerisinde yer yer yağmurlu bir havanın etkili olması öngörülüyor.",
+    "Yarın ise hava durumunda belirgin bir değişiklik bekleniyor. Öğle saatlerinden itibaren gök gürültülü sağanak yağışların etkili olacağı tahmin ediliyor.",
+    "Hafta boyunca en yüksek hava sıcaklıkları hem iç kesimlerde hem de sahillerde 16-19 derece dolaylarında seyredecek. Gece saatlerinde ise sıcaklıklar sahillerde 10-13 dereceye, iç kesimlerde ise 6-9 dereceye kadar düşecek.",
+    "Rüzgarın haftanın ilk günlerinde güney ve batı yönlerinden, diğer günlerde ise kuzey ve doğu yönlerinden orta kuvvette esmesi bekleniyor. Rüzgarın zaman zaman kuvvetleneceği belirtilirken, Pazar ve Pazartesi günleri yer yer fırtınaya dönüşeceği öngörülüyor.",
+    "Günlük tahminlere göre 12 Aralık Cumartesi günü çok bulutlu ve bölgesel yağışlı bir hava hakim olacak. 13 Aralık Pazar günü öğleden itibaren sağanak ve gök gürültülü yağışlar görülürken, 14 Aralık Pazartesi günü öğleye kadar yer yer sağanak ve gök gürültülü yağışlar devam edecek.",
+    "Haftanın ilerleyen günlerinde 16 Aralık Çarşamba günü gök gürültülü sağanak yağışlar bekleniyor. 17 Aralık Perşembe günü ise aralıklı ve yerel sağanak yağışların etkili olacağı tahmin ediliyor. Yağışlı havanın Cuma günü itibarıyla ülkeyi terk etmesi bekleniyor."
+   ],
+   "n": [
+    "Pazar ve Pazartesi günleri beklenen fırtınanın günlük yaşamı etkileme riski bulunuyor.",
+    "Sıcaklıkların özellikle gece saatlerinde iç kesimlerde 6 dereceye kadar düşecek olması dikkat çekiyor.",
+    "Hafta boyunca sürecek olan gök gürültülü sağanak yağışlar ulaşım ve dış mekan faaliyetlerini etkileyebilir."
+   ],
+   "t": "2026-12-12T07:12:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2023/05/yagmur-2.jpg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "y0sjq8"
+   ]
+  },
+  {
    "id": "gn-81hpbq",
    "kat": "Güney",
    "b": "Kiralık Katil Davasında İsveçli Şüpheliler Yeniden Mahkemeye Çıkarılıyor",
@@ -99,6 +224,58 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-81hpbq"
+   ]
+  },
+  {
+   "id": "gn-14b1fkg",
+   "kat": "Güney",
+   "b": "Rum Göçmenlik Dairesi'nde sahte iltica kararları şebekesi ve rüşvet skandalı",
+   "s": "Güney Kıbrıs'ta Göçmenlik Dairesi içerisindeki bağlantılarıyla sığınmacılara sahte koruma kararları ve ikamet izinleri sağlayan bir şebekenin faaliyetleri ortaya çıktı.",
+   "p": [
+    "Güney Kıbrıs'ta Göçmenlik Dairesi içerisinde bağlantıları bulunan Suriyeli bir şebekenin, sığınmacılara yüksek ücretler karşılığında sahte tamamlayıcı koruma kararları sağladığı belirlendi. Bu sahte belgeler sayesinde sığınmacıların Rum Yönetimi'nden ikamet izinleri alabildiği tespit edildi. Şebekenin bu işlemler için 2.500 ile 3.500 avro arasında ücret talep ettiği ortaya çıktı.",
+    "Söz konusu şebekenin faaliyetleri, 2023 yılında \"X\" olarak adlandırılan bir Suriyelinin Göçmenlik Dairesi'ne başvurarak bazı koruma kararlarının sahte olabileceğini bildirmesiyle açığa çıktı. 2017 yılından beri sığınma ve ikamet izni başvurularıyla ilgilenen \"X\", aracı olarak çalıştığını ve küçük komisyonlar karşılığında sahte ikamet adresleri verdiğini itiraf etti. Ancak \"X\", Göçmenlik Dairesi tarafından onaylanan koruma kararlarının sahte olduğunu başlangıçta bilmediğini kesin bir dille ifade etti.",
+    "Yürüttüğü faaliyetler nedeniyle 2023 yılında 3,5 yıl hapis cezasına çarptırılan ve cezasını tamamlayarak serbest kalan \"X\", davanın ayrıntılarını paylaştı. Toplam 15 kişinin sanık olduğu davada, bir Göçmenlik Dairesi görevlisi, bir tasdik memuru ve bir Rum vatandaşının da yer aldığı belirtildi. Mahkeme sonucunda tasdik memuru 15 ay hapis cezası alırken cezası ertelendi, ikinci bir Suriyeli ise 5 yıl hapis cezasına çarptırıldı; yasa dışı ikamet izni alan 10 yabancı sanık ise beraat etti.",
+    "Göçmenlik Dairesi görevlisi, şebekenin beyni olduğu iddia edilen üçüncü bir Suriyeli ve belgeleri sahtelediği öne sürülen bir Rum vatandaşının yargılaması ise geçtiğimiz Cuma günü başladı. Bu üç sanığın karşı karşıya olduğu iddianamenin oldukça kapsamlı olduğu; kamu görevlisinin rüşvet alması, sahtecilik, yalan beyanla belge temini, yasa dışı faaliyetlerden elde edilen gelirlerin aklanması ve yabancıların Güney Kıbrıs'a yasa dışı girişine yardımcı olma gibi suçlamaları içerdiği bildirildi.",
+    "Hapis cezasını çektikten sonra 5 Mart 2026'da tahliye edilen \"X\", Göçmenlik Dairesi tarafından çıkarılan sınır dışı emirleri nedeniyle polis gözetiminde tutulmaya devam etti. Avukatının itirazları üzerine bu emirler iptal edildi ve son iptal kararı 5 Kasım 2026 tarihinde verildi. Buna rağmen \"X\", 24 Kasım akşamı polis emriyle serbest bırakılana kadar Evrychou polis merkezinde 19 gün boyunca yasa dışı olarak tutuldu.",
+    "30 Mayıs 2023 tarihinde Lefkoşa'nın güneyindeki Göçmenlik Dairesi'ne üç Suriyeli ile giden \"X\", önceden yetkilileri sahtecilik konusunda uyardı. Operasyon sırasında diğer Suriyelilerin durumu anlamaması için polisten kendisini de kelepçelemelerini isteyen \"X\", bu sayede iş birliğinin gizli kalmasını sağladı. Operasyon sonrası \"X\", Göçmenlik Dairesi'ndeki bir görevli ve daire müdürü tarafından iş birliği nedeniyle teşekkür aldı.",
+    "Sürece dair detaylar veren \"X\", Şubat 2023'ten itibaren kendisine yönlendirilen kişilerin, avukat aracılığıyla koruma kararı aldıklarını iddia ettiklerini belirtti. Farklı başvuru sahiplerinin Limasol'da aynı veya benzer adresleri kullandığını fark eden \"X\", ayrıca daire çalışanlarının başvuruları onaylamadan önce belirli bir görevliye danıştıklarını gözlemledi. \"X\", devam eden davada tanık olarak ifade vermeye hazır olduğunu açıkladı."
+   ],
+   "n": [
+    "Rum Yönetimi'nin göçmenlik sistemindeki ciddi güvenlik açıkları ve yolsuzlukların ortaya çıkması.",
+    "Kamu görevlilerinin rüşvet karşılığında sahte belgelerle ikamet izni sağladığı iddiaları.",
+    "Yasa dışı şebekelerin devlet kurumları içerisindeki nüfuzu ve sığınmacıların bu durumdan faydalandırılması."
+   ],
+   "t": "2026-12-12T07:06:55.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/KENTRIKH-PHOTO.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-14b1fkg"
+   ]
+  },
+  {
+   "id": "gn-12t4fdh",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Devlet Memuru Sayısı 55 Bin 909'a Yükseldi",
+   "s": "Güney Kıbrıs'ta 2026 yılı Kasım ayı itibarıyla devlet memuru sayısı, bir önceki yılın aynı dönemine göre yüzde 1 artış gösterdi.",
+   "p": [
+    "Güney Kıbrıs'ta 2026 yılının Kasım ayında devlet memurlarının sayısı yüzde 1 oranında bir artış kaydetti. İstatistik Servisi tarafından açıklanan verilere göre, memur sayısı 2025 yılının aynı ayındaki 55 bin 367 seviyesinden 55 bin 909 kişiye yükseldi.",
+    "Toplamda 542 çalışanın arttığı bu süreçte, artışın temel nedeni Eğitim Servisi ve Güvenlik Güçleri'ndeki istihdamın güçlendirilmesi oldu. Eğitim Servisi'ndeki çalışan sayısı yüzde 2,3 veya 418 kişi artarak 18 bin 923'e ulaşırken, Güvenlik Güçleri'nde yüzde 2,5'lik bir artışla 338 kişi eklenerek toplam sayı 14.072 oldu.",
+    "Diğer yandan Kamu Servisi'nde personel sayısında bir azalma kaydedildi. Yıllık bazda yüzde 0,9'luk bir düşüş yaşayan Kamu Servisi'ndeki memur sayısı, 214 kişi azalarak 22 bin 914'e geriledi.",
+    "Personel kategorilerine bakıldığında, en belirgin artış kalıcı devlet memurları arasında görüldü. Kasım 2025 ile kıyaslandığında, kalıcı memur sayısı yüzde 3,2'lik bir artışla 1 bin 66 kişi yükselerek 34 bin 3'e çıktı.",
+    "Kalıcı personel dışındaki diğer kategorilerde ise düşüşler yaşandı. Belirsiz süreli çalışanların sayısı yüzde 3,4 azalarak 9 bin 262'ye, belirli süreli çalışanların sayısı yüzde 2,7 azalarak 6 bin 12'ye ve saat ücretli personelin sayısı yüzde 0,4 azalarak 6 bin 632'ye düştü.",
+    "Eğitim Servisi özelinde incelendiğinde, kalıcı memurların sayısı yüzde 8,4 artarak 13 bin 515'e yükseldi. Buna karşın, belirsiz süreli çalışanlar yüzde 18,2 azalarak 973 kişiye, belirli süreli çalışanlar ise yüzde 8,9 azalarak 4 bin 283 kişiye geriledi.",
+    "Güvenlik Güçleri'nde kalıcı memur sayısı 8 bin 564 ile neredeyse aynı kalırken, belirsiz süreli çalışanlar yüzde 2,1 azalarak 4 bin 250 kişiye düştü. 2026 yılının Ocak-Kasım dönemi genelinde ortalama memur sayısı 2025'e göre yüzde 0,5 artarken; aynı dönemde Eğitim Servisi yüzde 2,2, Güvenlik Güçleri yüzde 0,9 artış, Kamu Servisi ise yüzde 1 azalış kaydetti."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki kamu istihdam yapısındaki güncel değişimleri ortaya koyması.",
+    "Eğitim ve güvenlik alanlarındaki personel artışının kamu önceliklerini yansıtması.",
+    "Sözleşmeli personel sayısındaki düşüşe karşın kalıcı kadroların genişlemesi."
+   ],
+   "t": "2026-12-12T07:00:19.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/09/dimosio-ektaktoi.webp",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-12t4fdh"
    ]
   },
   {
@@ -1120,6 +1297,32 @@
    "gk": "Fotoğraf: Anadolu Ajansı",
    "u": [
     "114wlpv"
+   ]
+  },
+  {
+   "id": "gh-1y87rfl",
+   "kat": "Kıbrıs",
+   "b": "Lefkoşa'da 15 Günlük Hava Durumu Tahminleri Açıklandı",
+   "s": "Lefkoşa'da önümüzdeki iki hafta boyunca değişken hava koşulları beklenirken, sıcaklıklar 5 ile 19 derece arasında seyredecek. Meteoroloji uzmanlarının verilerine göre şehirde yağışlı ve açık günlerin hakim olduğu bir dönem yaşanacak.",
+   "p": [
+    "Lefkoşa'da güncel hava durumu parçalı bulutlu olup, en yüksek sıcaklık 17°, en düşük sıcaklık ise 8° olarak kaydediliyor. Rüzgarın KKB yönünde 6 km/sa hızla estiği şehirde nem oranı %100, bulut oranı ise %75 seviyesinde bulunuyor. 13 Aralık Pazar günü orta şiddetli yağmur beklenirken, sıcaklıklar en yüksek 19° ve en düşük 10° olacak; rüzgar GGB yönünde 13 km/sa hızla esecek, nem %74 ve bulut oranı %21 olacak. 14 Aralık Pazartesi günü ise hafif yağmurla birlikte sıcaklıklar 15° ile 9° arasında değişecek, rüzgar KKD yönünde 17 km/sa hızla eserken nem %71 ve bulut oranı %76 şeklinde seyredecek.",
+    "15 Aralık Salı günü hafif yağmurlu havanın devam etmesi, sıcaklıkların en yüksek 14° ve en düşük 8° olması öngörülüyor. Bu tarihte rüzgar K yönünde 10 km/sa hızla eserken, nem oranı %82 ve bulut oranı %88 olarak tahmin ediliyor. 16 Aralık Çarşamba günü yine hafif yağmur bekleniyor ve sıcaklıklar 14° ile 8° arasında kalacak; rüzgar KD yönünde 17 km/sa hızla eserken nem %91, bulut oranı ise %92 olacak. 17 Aralık Perşembe günü hava az bulutluya dönecek, sıcaklıklar 13° ile 7° arasında seyredecek, rüzgar KKD yönünde 18 km/sa hızla eserken nem %45 ve bulut oranı %22 olacak.",
+    "18 Aralık Cuma günü gökyüzü açık olacak, en yüksek sıcaklık 15°, en düşük sıcaklık ise 9° olarak belirlendi. Rüzgarın BKB yönünde 12 km/sa hızla estiği bu günde nem %57, bulut oranı ise %0 olacak. 19 Aralık Cumartesi günü parçalı bulutlu bir hava beklenirken, sıcaklıklar 16° ile 10° arasında değişecek; rüzgar B yönünde 10 km/sa hızla eserken nem %60 ve bulut oranı %83 seviyesinde olacak. 20 Aralık Pazar günü hafif yağmur etkili olacak, sıcaklıklar 15° ile 11° arasında seyredecek, rüzgar KB yönünde 15 km/sa hızla eserken nem %64 ve bulut oranı %46 olacak.",
+    "21 Aralık Pazartesi günü havanın kapalı olması bekleniyor, sıcaklıklar en yüksek 11° ve en düşük 7° olarak tahmin ediliyor. Rüzgarın KD yönünde 30 km/sa hızla eseceği bu günde nem %45 ve bulut oranı %93 olacak. 22 Aralık Salı günü hava tekrar açacak, sıcaklıklar 11° ile 5° arasında değişecek; rüzgar KB yönünde 10 km/sa hızla eserken nem %47 ve bulut oranı %0 olacak. 23 Aralık Çarşamba günü de açık hava hakim olacak, sıcaklıklar 10° ile 5° arasında seyredecek, rüzgar K yönünde 11 km/sa hızla eserken nem %47 ve bulut oranı %2 olacak.",
+    "24 Aralık Perşembe günü açık hava devam edecek, sıcaklıklar 13° ile 5° arasında olacak, rüzgar KKB yönünde 10 km/sa hızla eserken nem %52 ve bulut oranı %7 olacak. 25 Aralık Cuma günü açık gökyüzü ile sıcaklıklar 15° ile 7° arasında seyredecek, rüzgar BKB yönünde 12 km/sa hızla eserken nem %41 ve bulut oranı %2 olacak. 26 Aralık Cumartesi günü açık hava sürecek, sıcaklıklar 16° ile 9° arasında değişecek, rüzgar BGB yönünde 11 km/sa hızla eserken nem %58 ve bulut oranı %6 olacak. 27 Aralık Pazar günü ise parçalı az bulutlu bir hava bekleniyor, sıcaklıklar 16° ile 9° arasında olacak, rüzgar BKB yönünde 36 km/sa hızla eserken nem %69 ve bulut oranı %32 olacak.",
+    "Lefkoşa'nın 15 günlük hava durumu raporları, meteoroloji uzmanları tarafından çeşitli ölçüm cihazları kullanılarak ve şehrin coğrafi konumu göz önünde bulundurularak tespit ediliyor. Bu çalışmalar kapsamında uzun süreli gözlemler yapılarak günlük, haftalık, 5 günlük, 10 günlük ve 2 haftalık hava durumu verileri oluşturuluyor.",
+    "Şehir sakinlerinin özellikle yarınki hava durumuna dair merakı; iş, okul, trafik ve sosyal planlamalar açısından büyük önem taşıyor. Uzmanlar tarafından yürütülen bu çalışmalar sayesinde kişiler, gelecek günlerde kendilerini nasıl bir hava durumunun beklediğini bilerek hazırlık yapma imkanı buluyor."
+   ],
+   "n": [
+    "Lefkoşa'da önümüzdeki iki hafta boyunca yaşanacak sıcaklık değişimleri ve yağışlar önceden bilinebilir.",
+    "İş, okul ve sosyal aktiviteler hava durumu tahminlerine göre planlanabilir.",
+    "Trafik durumu ve günlük hazırlıklar için meteorolojik veriler yol gösterici olur."
+   ],
+   "t": "2026-12-11T23:38:00.000Z",
+   "g": "https://img3.mynet.com.tr/myhm/mynet-fc.gif",
+   "gk": "Fotoğraf: Mynet",
+   "u": [
+    "1y87rfl"
    ]
   },
   {
@@ -5158,200 +5361,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-envuq1"
-   ]
-  },
-  {
-   "id": "gn-1n9qzmj",
-   "kat": "Güney",
-   "b": "Kıbrıs sorununda 2028 beklentisi: Yeni dönem ve geçiş kapıları",
-   "s": "Medya grubu yöneticisi Dionisios Dionisiu, New York'taki üçlü görüşmeyi ve yeni geçiş kapılarının açılmasını değerlendirerek, 2028 başkanlık seçimlerine kadar Kıbrıs sorununda somut bir ilerleme beklemediğini belirtti.",
-   "p": [
-    "Medya grubu yöneticisi Dionisios Dionisiu, New York'ta gerçekleşen üçlü görüşmenin ardından yaptığı değerlendirmede, Mia Milia (Haspolat) ve Athienou (Kiracıköy) bölgelerinde iki yeni geçiş kapısının açılmasına yönelik varılan mutabakatı yorumladı. Dionisiu, bu kararı vatandaşların hareketliliği açısından olumlu bulsa da, bunun Kıbrıs sorununda esaslı müzakerelerin yeniden başlayacağına dair bir işaret olmadığını ifade etti.",
-    "Dionisiu'ya göre, Birleşmiş Milletler Genel Sekreteri'nin açıklamalarından, önümüzdeki üç aylık dönemde müzakerelerin yeniden başlaması için uygun koşulların oluşturulmaya çalışılacağı anlaşılıyor. Ancak bu sürecin yeni bir BM Genel Sekreteri ile yürütülecek olması, belirsizlikleri de beraberinde getiriyor. Dionisiu, yeni bir Genel Sekreterin bilgi sahibi olması ve inisiyatif alabilmesi için en az altı aylık bir süreye ihtiyaç duyduğunu ve Kıbrıs sorununun BM'nin mevcut küresel öncelikleri arasında ilk beşte yer almadığını vurguladı.",
-    "Geçiş kapılarının açılmasına ilişkin takvime değinen Dionisiu, gerekli prosedürlerin önümüzdeki altı ay içinde tamamlanabileceğini öngördü. Türk tarafının Mia Milia'daki altyapı çalışmalarını tamamladığını, Rum tarafında ise işlemlerin sürdüğünü belirten Dionisiu, Athienou'daki durumun daha karmaşık olduğunu, çünkü ara bölgede yaklaşık üç-dört kilometrelik bir yolun inşa edilmesi gerektiğini ifade etti.",
-    "Rum Yönetimi Başkanı Nikos Hristodulidis'in geçiş kapıları konusunu son ana bıraktığını belirten Dionisiu, Rum tarafının mevcut süreci ve kararları koruyarak, Kıbrıs sorununun özüne inmeden çatışmalardan kaçınmayı hedeflediğini savundu. Öte yandan, Tufan Erhürman ve Kıbrıs Türk toplumunun bu anlaşmayla mevcut durumu normalleştirme yönünde bir kazanım elde ettiğini, ancak Türkiye'yi esaslı müzakerelere ikna etmenin mümkün olmadığını dile getirdi.",
-    "Dionisiu, Kıbrıs'taki siyasi atmosferin 2028 başkanlık seçimlerine doğru evrildiğini ve 2027 yılı içerisinde Kıbrıs sorununda somut bir gelişme beklemediğini belirtti. Teknik Komitelerin çalışmalarının ve müzakereciler arasındaki temasların devam edeceğini ancak anlamlı bir diyalog perspektifi görülmediğini ifade eden Dionisiu, \"2028 başkanlık seçimleri tamamlanmadan diyalog ve müzakerelerde herhangi bir somut açılım olacağına inanmıyorum\" dedi.",
-    "Son olarak, her iki tarafın da resmi olarak suçlanmaktan kaçınmaya büyük önem verdiğini belirten Dionisiu, geçiş kapıları anlaşmasının süreci devam ettirmek için gereken asgari adım olduğunu vurguladı. Dionisiu, \"Statüko devam ediyor, şu an için herkesin işine geliyor ve devam ediyoruz\" diyerek sözlerini noktaladı."
-   ],
-   "n": [
-    "Kıbrıs sorununda müzakere sürecinin yakın gelecekteki seyri hakkında uzman görüşü sunmaktadır.",
-    "Yeni geçiş kapılarının açılmasına dair teknik ve siyasi beklentileri özetlemektedir.",
-    "2028 başkanlık seçimlerine kadar olan süreçte diplomatik beklentilerin sınırlı olduğunu ortaya koymaktadır."
-   ],
-   "t": "2026-12-11T08:37:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573629/dionyshs_dionysis.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1n9qzmj"
-   ]
-  },
-  {
-   "id": "gn-10uuu7b",
-   "kat": "Güney",
-   "b": "Hloraka Yetişkin Merkezi Baf'taki Noel Baba Koşusu'na Katılıyor",
-   "s": "Hloraka Yetişkin Merkezi, Baf Belediyesi tarafından düzenlenecek geleneksel hayır etkinliği Santa Run kapsamında stant açarak el emeği ürünlerini sergileyecek.",
-   "p": [
-    "Hloraka Yetişkin Merkezi, sevgi, gönüllülük ve dayanışma mesajıyla Baf Belediyesi tarafından düzenlenen büyük Noel ve yardım etkinliği \"Santa Run\"a bu yıl da katılıyor. Etkinlik, 13 Aralık 2026 Pazar günü Baf Belediye Meydanı'nda gerçekleştirilecek.",
-    "\"Aldığında ellerin dolar, verdiğinde kalbin dolar\" sloganıyla bir araya gelen merkezin gönüllüleri, etkinlik çerçevesinde kurulacak hayır kermesinde satışa sunulmak üzere özel Noel hediye paketleri hazırladı. Hazırlık sürecinin son derece sıcak ve bayram havasında geçtiği belirtildi.",
-    "Gönüllü ekibi önlüklerini giyerek alanı Noel kokularıyla dolduran lezzetli kurabiyeler pişirdi. Bununla eş zamanlı olarak eğitmen Maria Pilla rehberliğindeki el sanatları grubu da hediye paketlerini süsleyen ve onlara özel bir dokunuş kazandıran yaratıcı Noel el işleri üretti.",
-    "Her biri ortak çabanın, yaratıcılığın ve paylaşma isteğinin bir ürünü olan paketlerin hazırlığı özenle tamamlandı. Hloraka Yetişkin Merkezi, halkı hayır kermesini ziyaret etmeye, gönüllülerin emeğine destek olmaya ve Noel sevincini paylaşmaya davet etti.",
-    "Pazar günü saat 10.30'da Baf Belediye Meydanı'nda başlayacak olan \"Santa Run\" etkinliğinde Noel Baba yürüyüşü yapılacak, ücretsiz kukuletalar dağıtılacak, yüz boyama, el işi atölyeleri, şişme oyun alanları, maskotlar, tahta bacak gösterileri, çeşitli oyunlar ve zengin bir sanat programı yer alacak.",
-    "Hloraka Sosyal Refah Konseyi (SKE) tarafından yapılan açıklamada, merkezin katılımının dayanışma ve karşılıksız desteğin günlük küçük eylemleri büyük insanlık anlarına dönüştürebileceğinin bir kanıtı olduğu vurgulanarak, Noel'in gerçek ruhunun paylaşılan sevgide ve başkalarına sunulan neşede saklı olduğu ifade edildi."
-   ],
-   "n": [
-    "Baf'ta gelenekselleşen yardım etkinliğiyle toplumun farklı kesimleri dayanışma amacıyla bir araya geliyor.",
-    "Hloraka'daki yaşlı ve yetişkin bireylerin toplumsal yaşama aktif katılımı ve üretim süreçleri destekleniyor."
-   ],
-   "t": "2026-12-11T08:25:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573627/fb_img_1796977050111.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-10uuu7b"
-   ]
-  },
-  {
-   "id": "gn-1rojobv",
-   "kat": "Güney",
-   "b": "Limasol Limanı'ndaki 72 kilo hint keneviri davasında yeniden yargılanan sanığa 10 yıl hapis",
-   "s": "Limasol Limanı'na 2020 yılında getirilen 72 kilogram hint keneviri davasında yeniden yargılanan 37 yaşındaki sanık, 10 yıl hapis cezasına çarptırıldı.",
-   "p": [
-    "Limasol Ağır Ceza Mahkemesi, Mayıs 2020'de Limasol Limanı'nda ele geçirilen 72 kilogram hint keneviriyle ilgili davada 37 yaşındaki sanığa 10 yıl hapis cezası verdi. İstinaf Mahkemesi'nin davayı yeniden görme kararı vermesiyle dosya Ekim 2026'da tekrar mahkeme heyetinin önüne gelmişti. Dava, Pire Limanı aktarmalı şekilde Güney Kıbrıs'a gelen ve sanığın teslim aldığı yüklü miktardaki uyuşturucuyu kapsıyordu.",
-    "Dava tutanaklarına göre sanık, teslimattan bir gün önce üçüncü bir şahıstan aldığı talimatlar doğrultusunda hareket etti. Sanık Limasol Limanı'nda, sarılı halde üç büyük karton koli taşıyan ahşap bir paleti teslim aldı. Yapılan aramalarda bu kolilerin içinde 12 küçük koli ve bu kolilerin içine gizlenmiş, toplam ağırlığı 72 kilogramı bulan 72 paket hint keneviri ele geçirildi.",
-    "Söz konusu paletin kontrollü teslimatı sırasında yakalanan sanık, uyuşturucu maddeyi başkalarına tedarik etmek amacıyla tasarrufunda bulundurma suçunu itiraf etti. Sanık ayrıca yasa dışı uyuşturucu tasarrufu ile ağır suç işlemek için komplo kurmaya ilişkin iki ayrı suçlamayı da kabul etti. Mahkeme komplo suçlamaları için sanığa ayrıca bir ceza uygulamadı.",
-    "Kararda, benzer suçların artış göstermesi nedeniyle caydırıcı bir ceza verilmesi gerektiği ve işlenen fiilin vahameti vurgulandı. Sanığın Güney Kıbrıs, Fransa ve Yunanistan hattında faaliyet gösteren organize bir uyuşturucu şebekesinde uyuşturucuyu piyasaya sürmek üzere aracı ve taşıyıcı rolü üstlendiği kaydedildi. Mahkeme heyeti, sanığın organizasyonun beyni olmadığını ve herhangi bir çıkar elde etmeyeceğini kabul etse de üstlendiği rolün kritik olduğunu ve talimat verenin elinde iradesiz bir araç sayılamayacağını belirtti.",
-    "Sanığın lehine hafifletici unsur olarak kişisel ve ailevi koşulları, suçunu itiraf etmesi ve kendisine talimatı veren şahsın ismini polise vererek iş birliği yapması dikkate alındı. Ayrıca cezaevindeyken bir rehabilitasyon programını tamamlamış olması ve sergilediği iyi hal göz önünde bulunduruldu. Ancak geçmişte benzer suçlardan sabıkası bulunması sebebiyle sanığın mahkemeden müsamaha isteme hakkını kaybettiği ifade edildi.",
-    "Cezayı belirleyen mahkeme, suçun işlenişinin üzerinden yaklaşık altı buçuk yıl geçmiş olmasını ve sanığın önceki yargılama kapsamında yaklaşık dört yılı cezaevinde tamamladığını göz önüne aldı. Aynı davada daha önce mahkûm edilen diğer iki kişinin cezaları ile eşit muamele ilkesi de gözetildi. 37 yaşındaki sanık, farklı bir heyet önünde görülen ilk davada B sınıfı uyuşturucu ithalatı komplosu da dahil olmak üzere suçlu bulunarak 18 yıl hapse çarptırılmıştı."
-   ],
-   "n": [
-    "Limasol Limanı üzerinden yürütülen uyuşturucu kaçakçılığı davası istinaf kararı sonrası kesinleşti.",
-    "Mahkeme, suç örgütünde kurye olarak yer alan kişilerin doğrudan menfaat sağlamasa bile ağır sorumluluk taşıdığını teyit etti.",
-    "İlk yargılamada verilen 18 yıllık hapis cezası, yeniden yargılama sonucunda 10 yıla indirildi."
-   ],
-   "t": "2026-12-11T08:20:11.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/judge-rules-768x512-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1rojobv"
-   ]
-  },
-  {
-   "id": "gn-dp5yuy",
-   "kat": "Güney",
-   "b": "Baf'ta otel penceresinden düşen 2 yaşındaki çocuğun ölümü İngiltere'de 'kaza' sayıldı",
-   "s": "Güney Kıbrıs'ın Baf bölgesindeki bir otelde dördüncü kattan düşerek hayatını kaybeden 2 yaşındaki İngiliz çocuğun ölümüne ilişkin İngiltere'deki adli tahkikat tamamlandı. Adli tabip, babanın pencereyi kapalı sanarak çocuğu pervaza koymasını 'gerçek bir hata' olarak niteledi ve olayın kaza olduğuna hükmetti.",
-   "p": [
-    "İngiltere'nin Essex bölgesindeki kıdemli adli tabip Lincoln Brookes, Temmuz ayında Güney Kıbrıs'taki Hloraka köyünde bulunan bir otelin penceresinden düşerek yaşamını yitiren iki yaşındaki erkek çocuğun ölümünü kaza olarak kayıtlara geçirdi. İngiltere'de yürütülen adli tahkikat, Güney Kıbrıs'ta sonuçlanan ceza davasından bağımsız olarak çocuğun kesin ölüm nedenini ve koşullarını incelemek amacıyla açılmış ve başlangıçta Ocak ayına ertelenmişti.",
-    "Kıdemli adli tabip Lincoln Brookes perşembe günü açıkladığı kararında, çocuğun babası Joshua Foster'ın asansör bekledikleri sırada kapalı olduğunu düşündüğü pencere pervazına oğlunu koyarak \"gerçek bir hata\" yaptığını belirtti. Brookes, asansör bekleme alanının hemen yanındaki pencerelerle ilgili olarak, babanın manzarayı izlemesi amacıyla çocuğu oyun amaçlı pervaza kaldırdığını ve pencerenin kapalı olduğuna inandığını ifade etti. Ancak pencerenin açık olması nedeniyle iki yaşındaki çocuk, otelin dördüncü katından yaklaşık 12 metre aşağıya düştü.",
-    "Olayı \"tamamen kasıtsız\" gelişen \"trajik bir kaza\" olarak tanımlayan adli tabip, olayın kaza olarak karara bağlanmasının en uygun sonuç olduğunu vurguladı. Brookes ayrıca babanın durumuna değinerek, \"Bunun baba açısından tamamen iyi niyetli ve gerçek bir hata olduğunu kabul ediyorum; kendisinin, annenin ve ailenin geri kalanının o günden bu yana yaşadığı travmayı ancak tahmin edebilirim\" şeklinde konuştu.",
-    "Acı olay 12 Temmuz tarihinde, ailenin Hloraka'daki King Evelthon Hotel'deki tatillerinin ilk gününde meydana geldi. Pencerenin kapalı olduğunu sanan Foster, panellerden birinin açık olduğunun farkına varmayarak oğlunu pencereye doğru kaldırmıştı. Düşmenin hemen ardından Baf Genel Hastanesi'ne kaldırılan talihsiz çocuk, doktorların tüm müdahalelerine rağmen kurtarılamamıştı.",
-    "Olayın ardından Baf Kaza Mahkemesi, Joshua Foster'ı pervasız, aceleci veya tehlikeli bir eylemle ölüme sebebiyet vermekten suçlu bularak Ekim ayında 3 bin Euro para cezasına çarptırmıştı. Mahkemenin bölge yargıcı Froso Hristodulu kararında, olayı ölümcül ve anlık bir hata olarak nitelendirmiş, babanın çocuğunun güvenliğine karşı bilinçli bir kayıtsızlıkla hareket etmediğine hükmetmişti. Yargıç cezayı belirlerken Foster'ın suçunu kabul etmesini, polisle iş birliği yapmasını, adli sicilinin temiz olmasını ve kendi çocuğunu kaybetmenin getirdiği yıkıcı sonuçları hafifletici neden olarak dikkate almış ve para cezasıyla Güney Kıbrıs'taki ceza davası kapanmıştı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta tatildeyken hayatını kaybeden 2 yaşındaki çocuğun ölümü İngiliz adli makamları tarafından resmen 'kaza' olarak tescillendi.",
-    "Olayla ilgili Güney Kıbrıs'taki mahkeme süreci daha önce tamamlanmış ve babaya dikkatsizlik sonucu ölüme sebebiyet vermekten para cezası verilmişti."
-   ],
-   "t": "2026-12-11T08:18:36.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/brit-dad2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-dp5yuy"
-   ]
-  },
-  {
-   "id": "gn-1tkd813",
-   "kat": "Güney",
-   "b": "BM zirvesinde geçiş noktası gerilimi: Guterres'in müdahalesiyle uzlaşı sağlandı",
-   "s": "New York'taki üçlü görüşmede BM Genel Sekreteri Antonio Guterres'in kararlı tutumu iki yeni geçiş noktası üzerinde anlaşma sağlarken, Güney Kıbrıs sürece dair dört temel kazanımı öne çıkarıyor.",
-   "p": [
-    "New York'taki Birleşmiş Milletler Genel Merkezi'nin 38'inci katında yaklaşık beş saat süren üçlü zirvede, geçiş noktalarının açılması başlığında çetin tartışmalar yaşandı. Tufan Erhürman'ın yeni geçiş noktaları konusunda çekimser ve hatta olumsuz bir tutum sergilediği oturumda, BM Genel Sekreteri Antonio Guterres'in net müdahalesi sonucunda iki yeni geçiş noktasının açılması karara bağlandı. Kapsamlı müzakerelerin yeniden başlatılması hedefi zamana yayılsa da Güney Kıbrıs yönetimi, Guterres'in hem müzakere odasındaki tavrını hem de kamuoyuna yönelik açıklamalarını dikkatle not etti.",
-    "Erhürman'ın daha önce üçlü zirvede ele alınacağını belirttiği geçiş noktaları konusunda New York'a uzlaşmaya hazır olmadan geldiği kaydedildi. Haspolat geçiş noktasının açılması kesinleştirildikten sonra Athienou-Gaziler-Eğlence hattına geçildiğinde Erhürman, çeşitli gerekçeler öne sürerek konunun Rum Yönetimi Başkanı Nikos Hristodulidis ile adada yapılacak müteakip temaslara bırakılmasını teklif etti. Erhürman'ın Ankara'dan onay almadan görüşmeye geldiği ve süreci adaya taşıyarak Türkiye'nin beklentilerini karşılamayı amaçladığı belirtilirken, Guterres toplantının hemen ardından varılan uzlaşıyı bizzat duyuracağını ifade ederek tartışmayı noktaladı.",
-    "Toplantıda ayrıca Erhürman tarafından Pile köyünün statüsünün gündeme getirilmek istendiği ve olası gerginliklerin bahane gösterildiği aktarıldı. Rum Yönetimi Başkanı Nikos Hristodulidis ise bu başlığın kesinlikle açılmayacağını belirterek, sahada karşılaşılabilecek durumlar için halihazırda uygulanmakta olan pratiklerin mevcut olduğunu vurguladı.",
-    "Türkiye'nin federasyon karşıtı tutumu masadaki temel engellerden birini oluştururken, toplantı sonucunda geçmiş yakınlaşmalara yapılan atıflar iki toplumlu ve iki kesimli federasyonun çözüm çerçevesi olarak dolaylı kabulü şeklinde değerlendirildi. Erhürman'ın birikmiş uzlaşılar üzerinden federasyon zeminini benimsediği, ancak bunu kamuoyuna açık şekilde ilan etmekten kaçındığı bildirildi.",
-    "Rum tarafı, BM Genel Sekreteri'nin açıklamalarından dört ana başlığı kayda geçirdi. Bu başlıklar BM Güvenlik Konseyi kararlarının yeniden teyit edilmesi, müzakerelerde bugüne kadar varılan uzlaşıların bir sonraki genel sekretere aktarılmak üzere korunması, belirli bir takvime dayalı usul adımlarının saptanması ve Kıbrıs sorununa çözüm arayışının gelecekteki genel sekreter döneminde de kesintisiz sürmesinin garanti altına alınması olarak sıralandı.",
-    "Genel Sekreter Guterres'in bir Türk gazetecinin siyasi eşitliğe ilişkin sorusuna verdiği yanıt da Rum Yönetimi açısından dikkat çekici bulundu. Guterres'in siyasi eşitliği kendi çerçevesinin bir parçası olarak teyit ederken bunun tek unsur olmadığını belirtmesi, Crans-Montana'daki bütünlüklü yaklaşımı yeniden gündeme getirdi. Bu tutumun, siyasi eşitliğin güvenlik ve garantilerle eş zamanlı ele alınması gerektiğini hatırlatarak Erhürman'ın konuyu müzakereler öncesinde bir ön koşul haline getirme hamlesini geçersiz kıldığı değerlendirildi."
-   ],
-   "n": [
-    "Birleşmiş Milletler Genel Sekreteri'nin doğrudan müdahalesiyle yeni geçiş noktaları konusunda uzlaşı sağlanarak sahada pratik bir ilerleme kaydedildi.",
-    "Görüşmelerde geçmiş uzlaşılara ve Güvenlik Konseyi kararlarına atıf yapılması, resmi çözüm parametrelerinin federasyon zemininde korunmasını sağladı.",
-    "Siyasi eşitlik konusunun güvenlik ve garantiler başlıklarıyla birlikte ele alınması, olası yeni müzakere sürecinin dengelerini doğrudan şekillendirecek."
-   ],
-   "t": "2026-12-11T08:17:38.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/christodoulides-guteres-erhurman.gif",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1tkd813"
-   ]
-  },
-  {
-   "id": "gn-1asbi4c",
-   "kat": "Güney",
-   "b": "Rum İçişleri Bakanlığı Vali Sahili'ndeki Kamp Alanı İhmallerini Kabul Etti",
-   "s": "Pentakomo'daki Vali Sahili kamp alanının yönetimiyle ilgili Sayıştay raporunu doğrulayan Rum İçişleri Bakanlığı, yıllardır süregelen ihmalleri kabul ederek alanın yasal çerçeveye kavuşturulması için çalışma başlatıldığını açıkladı.",
-   "p": [
-    "Rum İçişleri Bakanlığı bünyesindeki Kıbrıs Türk Malları İdaresi Birimi, Limasol'a bağlı Pentakomo bölgesinde yer alan Vali Sahili'ndeki kamp alanının idaresine ilişkin Sayıştay raporundaki temel bulguları doğruladı. Yapılan resmi açıklamada, Sayıştay'ın yasal düzenin yeniden sağlanmasına yönelik saptama ve önerilerinin, idarenin kendi tespitleriyle bütünüyle örtüştüğü belirtildi.",
-    "Açıklamada, alandaki yasa dışılığın ortadan kaldırılması ve hukuka uygunluğun tesis edilmesi amacıyla 2024 yılından bu yana gerekli adımların atılmaya başlandığı ve bu girişimlerin bir bölümünün Sayıştay'ın hazırladığı özel raporda da yer aldığı ifade edildi. Bölgede hüküm süren mevcut durumun, uzun yıllar boyunca sergilenen hatalı veya eksik uygulamaların birikimi sonucu ortaya çıktığı ve bir dizi ihmalden kaynaklandığı resmen kabul edildi.",
-    "İdare, uzun bir zaman dilimi boyunca yetkili devlet kurumlarının alana gereken ve etkili müdahaleyi gerçekleştirmediğini kaydetti. Bu kapsamda, eski Kıbrıs Turizm Örgütü, Limasol Kaymakamlığı ve bizzat Kıbrıs Türk Malları İdaresi'nin denetim mekanizmalarını devreye sokmamasının, sorunlu ve yasa dışı bir düzenin yerleşip kalıcılaşmasına zemin hazırladığı, bu durumun da aksaklıkların hızlı ve kapsamlı biçimde çözülmesini ciddi şekilde zorlaştırdığı bildirildi.",
-    "Sürecin Ağustos 2024 tarihinde Kıbrıs Türk Malları İdaresi'nin derlediği verileri Rum İçişleri Bakanı'na sunmasıyla hız kazandığı hatırlatıldı. Söz konusu verilerin Pentakomo Köy İhtiyar Heyeti Başkanı tarafından da doğrulanmasının ardından, Kıbrıs Türk mallarının vasisi sıfatıyla Rum İçişleri Bakanı tarafından sorunun bütünüyle ele alınması ve yasallığın yeniden tesisi için somut talimatlar verildiği aktarıldı.",
-    "Mevcut tablonun artık sürdürülemez olduğunu vurgulayan idare, Rum İçişleri Bakanlığı'nın temel hedefinin on yıllardır çözülemeyen bu kronik sorunu kalıcı olarak sonuca bağlamak olduğunu kaydetti. Yetkililer, kamu menfaati ile kamu güvenliğinin korunması, yasal çerçevenin eksiksiz uygulanması ve Kıbrıs Türk mülklerinin yürürlükteki mevzuat hükümleri doğrultusunda şeffaf bir anlayışla yönetilmesinin amaçlandığını bildirdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki Kıbrıs Türk mallarının uzun yıllar boyunca denetimsiz ve yasa dışı şekilde işletildiğine dair resmi makamlarca yapılan kapsamlı bir itiraf niteliği taşıyor.",
-    "Limasol'a bağlı sahil şeridindeki kamuya açık kamp alanının devlet kurumlarının ihmali sonucu yasa dışı ellere terk edildiği Sayıştay raporuyla tescillendi.",
-    "Rum yönetiminin on yıllardır biriken Türk malı istismarlarını gidermek ve mülkleri yasal statüye döndürmek adına başlattığı denetim adımlarını yansıtıyor."
-   ],
-   "t": "2026-12-11T08:02:43.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/governor-s-beach.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1asbi4c"
-   ]
-  },
-  {
-   "id": "gn-1tza4z5",
-   "kat": "Güney",
-   "b": "Lefkoşa'nın güneyindeki Pantheon Tiyatrosu'nda televizyon klasiği beş film izleyiciyle buluşuyor",
-   "s": "STYX Film Encounters tarafından düzenlenen \"TV Goes to the Movies\" film serisi kapsamında, televizyon dünyasının efsaneleşmiş yapımları Lefkoşa'nın güneyindeki Pantheon Tiyatrosu'nda beyaz perdeye taşınıyor.",
-   "p": [
-    "Televizyon tarihinin en ikonik, sıra dışı ve sevilen karakterleri, STYX Film Encounters'ın hayata geçirdiği yeni bir etkinlik dizisiyle beyaz perdeye geliyor. \"TV Goes to the Movies\" başlıklı film programı, aralık ve ocak ayları boyunca Lefkoşa'nın güneyinde bulunan Pantheon Tiyatrosu'nda farklı nesilleri bir araya getirmeyi amaçlayan beş filmi sinemaseverlerle buluşturacak.",
-    "STYX Film Encounters organizasyonu programa ilişkin yaptığı değerlendirmede, \"Kral Arthur'un Kutsal Kase'yi arayışındaki eğlenceli ve umutsuz mücadelesinden Muppet'ların Dickens yorumuna, South Park'ın küfürbaz haylazlarından Blues Brothers'ın müzikal karmaşasına ve Twin Peaks'in karanlık gizemlerine kadar televizyon hiç bu şekilde görünmemişti\" ifadelerini kullandı. Etkinlik takvimi çerçevesinde, 13 Aralık ile 10 Ocak arasındaki her pazar günü saat 17.30'da Pantheon Tiyatrosu'nda seyircileri farklı serüvenlere sürükleyecek bir film gösterilecek.",
-    "Film serisi 13 Aralık Pazar günü, İngiliz komedi topluluğu Monty Python'ın ilk orijinal uzun metrajlı çalışması olan \"Monty Python and the Holy Grail\" ile başlayacak. STYX Film Encounters filmin prodüksiyonuna dair, \"Pink Floyd ve Led Zeppelin gibi rock gruplarının kısmen finanse ettiği oldukça mütevazı bir bütçeyle çekilen yapım, en unutulmaz esprilerinden bazılarına dönüşen yaratıcı çözümlere dayandı. Şövalyelerin tokuşturulan Hindistan cevizi kabukları sesinin eşlik ettiği hayali atları, aslen gerçek atların getireceği maliyetten kaçınmak amacıyla düşünülmüştü\" açıklamasında bulundu.",
-    "Program kapsamında 20 Aralık'ta, Noel'e sayılı günler kala \"The Muppets Christmas Carol\" perdede olacak. Charles Dickens'ın varlıklı Ebenezer Scrooge ve Noel Arifesinde onu ziyaret eden üç ruhu konu alan ünlü Noel hikayesi, Muppet tarzı bir yorumla aktarılıyor. Kurbağa Kermit'in Bob Cratchit, Miss Piggy'nin Bayan Cratchit, Gonzo ile Fare Rizzo'nun anlatıcı olduğu yapımda başrolde Michael Caine yer alırken, film aynı zamanda Muppets'ın yaratıcısı Jim Henson'ın oğlu Brian Henson'ın ilk yönetmenlik deneyimi olma özelliğini taşıyor.",
-    "Seri 27 Aralık'ta, televizyon dizisini uç noktalara taşıyan \"South Park: Bigger, Longer & Uncut\" animasyonuyla devam edecek. Stan, Kyle, Cartman ve Kenny'nin yaş sınırı bulunan Kanada yapımı bir filme gizlice girmeleri ve küfür alışkanlığı edinmelerini anlatan film, dizinin televizyonda başlamasından yalnızca iki yıl sonra gösterime girerek 1990'ların en beğenilen müzikallerinden biri oldu. Yapım, \"Blame Canada\" parçasıyla En İyi Özgün Şarkı dalında Akademi Ödülü adaylığı elde etti ve içerdiği küfür miktarıyla Guinness Rekorlar Kitabı'na girdi.",
-    "Etkinlikler ocak ayında iki filmle son bulacak. 3 Ocak'ta \"Twin Peaks: Fire Walk with Me\", 10 Ocak'ta ise \"The Blues Brothers\" filmlerinin gösterimi yapılacak. Pantheon Tiyatrosu'nda saat 17.30'da başlayacak gösterimlerin ayrıntılarına organizasyonun resmi internet sitesinden ulaşılabiliyor."
-   ],
-   "n": [
-    "Televizyon ekranlarında kült haline gelmiş dünyaca ünlü yapımlar, Lefkoşa'nın güneyinde sinema formatında izleyicilere sunuluyor.",
-    "Müzik, komedi ve sinema tarihine geçmiş unutulmaz yapımların perde arkası hikayeleri ve rekor kıran yönleri etkinlik kapsamında yeniden hatırlatılıyor."
-   ],
-   "t": "2026-12-11T08:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Monty-Python.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1tza4z5"
-   ]
-  },
-  {
-   "id": "gn-7svrxv",
-   "kat": "Güney",
-   "b": "Limasol Hayvanat Bahçesi çevre merkezine dönüştürülüyor",
-   "s": "Limasol Belediye Meclisi, hayvanat bahçesinin kafessiz, modern bir çevre ve araştırma merkezine dönüştürülmesini onayladı.",
-   "p": [
-    "Limasol Hayvanat Bahçesi, Belediye Meclisi'nin aldığı tarihi kararla yeni bir döneme adım atıyor. Mecliste gerçekleştirilen oylamada, tesisin çağdaş bir Çevre Merkezine dönüştürülmesi projesi 6 oya karşı 21 oyla kabul edildi.",
-    "Limasol Belediye Başkanı Yannis Armeftis, sosyal medya hesabı üzerinden yaptığı açıklamada, projenin temel amacının biyoçeşitlilik, çevre eğitimi, araştırma ve doğal çevrenin korunmasına odaklanan modern bir merkez oluşturmak olduğunu bildirdi. Armeftis, alanın hayvanat bahçesinin tarihi geçmişiyle olan bağını koruyacağını ve Kıbrıs faunasına ait türlere ev sahipliği yapmayı sürdüreceğini, ancak kafeslerin ve esaret altındaki hayvanların artık yer almayacağını kaydetti.",
-    "Belediyenin vizyonunu paylaşan Armeftis, söz konusu tesisin eğitimsel, bilimsel ve toplumsal bir boyuta sahip canlı bir laboratuvar haline geleceğini ifade etti. Merkezin; çocuklar, aileler, okullar, araştırmacılar ve her yaştan vatandaş için çevre bilincini geliştiren ve doğanın korunmasına aktif katılımı teşvik eden bir buluşma noktası olacağı vurgulandı.",
-    "Alınan kararın Kıbrıs Çevre Araştırma ve Eğitim Merkezi'nin benimsediği felsefeye dayandığını belirten Belediye Başkanı, projenin şekillenmesinde kamuoyu istişarelerinin ve anket çalışmalarının belirleyici rol oynadığını kaydetti.",
-    "Süreç kapsamındaki sonraki adımlara değinen Armeftis, mimari yarışma şartnamesinin ve gerekli teknik çalışmaların hızla hazırlanacağını, bu etütlerle projenin ayrıntılarının ve uygulama maliyetinin netlik kazanacağını bildirdi. Bu dönüşüm adımı, çevre bilgisini günlük yaşamla buluşturan ve kent ile doğa arasındaki bağı güçlendiren çağdaş bir kamusal alan yaratma planının bir parçası olarak değerlendiriliyor."
-   ],
-   "n": [
-    "Hayvanat bahçesindeki kafesler ve esaret altındaki hayvan uygulaması tamamen sona eriyor.",
-    "Limasol'a çevre eğitimi, biyoçeşitlilik araştırmaları ve doğa koruma odaklı yeni bir kamusal merkez kazandırılıyor.",
-    "Proje detayları ve maliyeti, açılacak mimari yarışma ve hazırlanacak etütlerle kesinleşecek."
-   ],
-   "t": "2026-12-11T07:55:40.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Screenshot-2026-09-02-212306-768x509-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-7svrxv"
    ]
   }
  ]
