@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-12T09:24:21.175Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-12T09:38:13.351Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-66dawj",
+   "kat": "Güney",
+   "b": "AKEL Lideri Stefanu'dan kara van ve dinleme skandalı tepkisi",
+   "s": "Yunanistan'da Tal Dilian'ın şirketinden dinleme ekipmanı alındığının ortaya çıkması üzerine AKEL Genel Sekreteri Stefanos Stefanu, Rum makamlarının kimleri ne kadar süre dinlediğinin açıklanmasını istedi.",
+   "p": [
+    "Yunanistan Ulusal İstihbarat Teşkilatı'nın (EYP), Tal Dilian'ın şirketinden dinleme teçhizatı satın aldığının mahkeme huzurunda kabul edilmesi ve bu yöndeki ifşaatlar, Güney Kıbrıs'taki kara van skandalını yeniden gündeme taşıdı. AKEL Genel Sekreteri Stefanos Stefanu, komşu ülkede patlak veren bu gelişmelerin ardından yazılı bir açıklama yaparak Rum Yönetimi'ne sert eleştiriler yöneltti.",
+    "Stefanu, Rum makamlarının da benzer ekipmanları kullanıp kullanmadığını ve kullandıysa bunun hangi boyutlarda gerçekleştiğini sorguladı. AKEL lideri, yetkililere seslenerek Güney Kıbrıs makamlarının kimleri, kaç kişiyi ve ne kadar süre boyunca izleyip dinlediğinin derhal kamuoyuna açıklanmasını talep etti.",
+    "Geçmiş dönemde AKEL'in yaptığı girişimler sonucunda dönemin yöneticilerinin Rum Temsilciler Meclisi önünde Rum İstihbarat Teşkilatı'nın (KYP) da ekipman satın aldığını kabul etmek zorunda kaldığını hatırlatan Stefanu, konuya ilişkin faturaların da o dönem kamuoyuna yansıdığını belirtti. Buna karşın, yürütülen dinleme ve takip faaliyetlerinin kapsamına dair kritik soruların hiçbir zaman yanıtlanmadığının altını çizdi.",
+    "Rum Başsavcılığı'nı da doğrudan hedef alan Stefanu, savcılık makamının içeriğini hiçbir zaman açıklamadığı genel geçer \"kamu yararı\" gerekçelerine sığındığını ifade etti. AKEL Genel Sekreteri, bu gerekçe sayesinde şirket sahipleri Tal Dilian ve Avi Avni'nin serbest bırakılarak Güney Kıbrıs'tan ayrılmalarına izin verildiğini dile getirdi.",
+    "Meselenin yalnızca bir teknolojik ekipman tedariki tartışmasından ibaret olmadığını vurgulayan Stefanu, konunun temel insan hakları, demokratik özgürlükler, haberleşmenin gizliliği ve hukuk devletinin işleyişiyle doğrudan ilgili olduğuna dikkat çekti. Rum Yönetimi'ni iddialar karşısında sessiz kalmamaya ve net cevaplar vermeye çağırdı.",
+    "Açıklamasını Başsavcılığa ve iktidara yönelik sert bir soruyla noktalayan Stefanu, öne sürülen gerekçelerin siyasi çıkarlara hizmet edip etmediğini sordu. AKEL lideri, \"Yoksa Başsavcılığın öne sürdüğü kamu yararı, en nihayetinde iktidardakilerin ve DİSİ'nin kirli çamaşırlarının ortaya dökülmesini engelleme çıkarı mıydı?\" ifadelerini kullandı."
+   ],
+   "n": [
+    "Yunanistan'daki casus yazılım itirafları, Güney Kıbrıs'ta geçmişte kapatılan kara van ve yasa dışı dinleme dosyasını yeniden açtı.",
+    "AKEL, Rum İstihbarat Teşkilatı'nın yaptığı dinlemelerin kapsamının, hedef alınan kişi sayısının ve gerekçelerinin şeffaf biçimde paylaşılmasını talep ediyor.",
+    "Başsavcılığın şirket sahiplerini serbest bırakırken öne sürdüğü kamu yararı gerekçesinin siyasi bir örtbas girişimi olduğu iddia ediliyor."
+   ],
+   "t": "2026-12-12T09:24:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573986/mauro_van_tal_ntilian.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-66dawj"
+   ]
+  },
   {
    "id": "gn-r6b1a2",
    "kat": "Güney",
@@ -143,6 +168,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1xeorz0"
+   ]
+  },
+  {
+   "id": "gn-1j8idop",
+   "kat": "Güney",
+   "b": "Trodos dağ yollarında yoğun sis ve yağmur uyarısı: Sürücülere dikkat çağrısı yapıldı",
+   "s": "Trodos bölgesinde etkili olan sağanak yağış ve yoğun sis nedeniyle görüş mesafesinin düştüğü ve yolların kayganlaştığı bildirildi. Rum polisi, dağlık güzergâhları kullanan sürücülere dikkatli olmaları yönünde çağrıda bulundu.",
+   "p": [
+    "Trodos bölgesinde saat 10.30 sıralarında etkisini artıran sağanak yağış ve yoğun sis, dağlık kesimlerdeki ulaşımı olumsuz etkilemeye başladı. Olumsuz hava koşullarının Platres, Kakopetria ve Karvunas seviyelerinden başlayarak Trodos Meydanı ile Prodromos gibi en yüksek noktalara kadar ulaştığı bildirildi.",
+    "Bölgede aralıklarla süren yağmur ve etkili olan sis sebebiyle yol ağındaki görüş mesafesinin oldukça kısıtlandığı açıklandı. Bunun yanı sıra güzergâhlarda su akışının ve su birikintilerinin oluştuğu noktalarda asfalt zeminin aşırı derecede kayganlaştığı kaydedildi.",
+    "Bölgedeki mevcut duruma ilişkin yapılan açıklamada, Trodos'a çıkan tüm ana yolların şu an itibarıyla her türlü aracın geçişine açık olduğu belirtildi. Yol ağının ulaşıma tamamen açık olmasına karşın, güzergâhı kullanacak olan sürücülerin ve bölgede seyahat eden vatandaşların azami derecede dikkatli olmaları istendi.",
+    "Paylaşılan yol durumu bilgilerinin açıklamanın yapıldığı anı yansıttığına işaret edilerek, dağlık kesimdeki değişken hava şartlarına bağlı olarak koşulların hızla farklılaşabileceği uyarısında bulunuldu."
+   ],
+   "n": [
+    "Trodos ve çevresindeki yüksek dağ köylerine seyahat edecek sürücülerin sis ve kaygan zemin nedeniyle kaza riskine karşı tedbirli olmasını sağlar.",
+    "Görüş mesafesinin azaldığı dağ yollarının ulaşıma açık olduğunu ancak hızla değişebilecek hava şartlarının takip edilmesi gerektiğini hatırlatır."
+   ],
+   "t": "2026-12-12T08:52:54.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/12/troodos-1-e1777898820817.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1j8idop"
    ]
   },
   {
@@ -5281,53 +5328,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-tmda6d"
-   ]
-  },
-  {
-   "id": "gn-1sq6jog",
-   "kat": "Güney",
-   "b": "Averof Neofitu'dan Kıbrıs sorunu açıklaması: Müzakere yolu hala uzun",
-   "s": "Eski DİSİ Başkanı ve Rum Yönetimi Başkan adayı Averof Neofitu, üçlü görüşmenin sonuçlarını değerlendirerek çözüm sürecine dair karamsar bir tablo çizdi.",
-   "p": [
-    "Eski DİSİ Başkanı ve Rum Yönetimi Başkan adayı Averof Neofitu, Kıbrıs sorununa ilişkin yürütülen üçlü görüşme sürecinin sonuçlarını değerlendirdi. Neofitu, yarım asrı aşkın süredir devam eden bölünmüşlüğün vatanları üzerindeki etkisine dikkat çekti.",
-    "Kıbrıs sorunuyla ilgili gerçekleştirilen üçlü görüşmenin ardından açıklamalarda bulunan Neofitu, müzakerelerin yeniden başlaması için önlerinde hala uzun bir yol olduğunu belirtti. Neofitu, \"Maalesef müzakerelere giden yol hala uzun\" ifadelerini kullandı.",
-    "Açıklamalarında Birleşmiş Milletler Genel Sekreteri Antonio Guterres'e de değinen Neofitu, Guterres'in Kıbrıs sorununa oldukça hakim bir isim olduğunu vurguladı. Neofitu, Guterres'in görevden ayrılıyor olmasının süreç üzerindeki etkisine işaret etti.",
-    "Neofitu, çözüm arayışlarına ilişkin kararlılıklarını yineleyerek, \"Vatanımızın kurtuluşuna yol açacak ve vatandaşlarımıza güvenlik sağlayacak bir çözümü desteklemeye hazır olmaya devam ediyoruz\" şeklinde konuştu."
-   ],
-   "n": [
-    "Rum Yönetimi'ndeki ana muhalefet kanadının Kıbrıs sorunundaki güncel tutumunu yansıtmaktadır.",
-    "Üçlü görüşme sonrası siyasi aktörlerin sürece dair beklentilerini ve endişelerini ortaya koymaktadır."
-   ],
-   "t": "2026-12-11T08:56:25.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/AVEROF-NEO-.jpeg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1sq6jog"
-   ]
-  },
-  {
-   "id": "gn-18cyfly",
-   "kat": "Güney",
-   "b": "Kıbrıs Belediyeler Birliği'nden yeni geçiş kapıları kararına destek",
-   "s": "Kıbrıs Belediyeler Birliği, iki liderin üzerinde anlaştığı Mia Milia ve Athienou-Pyroi-Aglandjia geçiş kapılarının açılmasını memnuniyetle karşıladı.",
-   "p": [
-    "Kıbrıs Belediyeler Birliği, Rum Yönetimi Başkanı Nikos Hristodulidis ile Kıbrıslı Türk lider Tufan Erhurman'ın iki yeni geçiş kapısının açılması konusunda vardığı anlaşmayı Cuma günü yaptığı açıklamayla destekledi. Birlik, bu girişimin Kıbrıslı Rumlar ve Kıbrıslı Türkler arasındaki günlük temasları artıracağını vurguladı.",
-    "Açıklamada, özellikle Mia Milia geçiş noktasının hizmete girmesinin, iki taraf arasındaki araç trafiğinin ana geçiş noktası olan Metehan'daki yoğunluğu hafifleteceği belirtildi. Yeni kapıların, her iki toplumdan çalışanların, profesyonellerin ve ziyaretçilerin ulaşımını kolaylaştıracağı ifade edildi.",
-    "Birlik, Athienou sakinlerinin on yıllardır süren izolasyonun ardından başkente doğrudan bir bağlantı kazanacak olmasının önemine de dikkat çekti. Yapılan açıklamada, \"Günlük temas ne kadar kolaylaşırsa, bir arada yaşamak vatandaşlar için sadece bir slogan değil, bir deneyim haline gelir\" ifadeleri kullanıldı.",
-    "Kıbrıs Belediyeler Birliği, sürecin hızlı ve sorunsuz bir şekilde hayata geçirilmesi için her türlü yardıma hazır olduğunu belirtti. Birlik üyelerine, bu hedefe ulaşılması adına iki toplumlu düzeyde iş birliği yapmaları çağrısında bulundu.",
-    "Söz konusu anlaşma, Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in ev sahipliğinde New York'ta gerçekleştirilen toplantıda sağlandı. Liderler, Mia Milia ve Athienou-Pyroi-Aglandjia güzergahında açılacak kapıların ilerleyişi hakkında üç ay içinde rapor sunma konusunda mutabık kaldı.",
-    "Yeni geçiş noktalarından biri olan Athienou-Pyroi-Aglandjia güzergahı, Birleşmiş Milletler kontrolü altındaki ara bölgeden geçen yaklaşık üç kilometrelik bir alanı kapsıyor. Bu gelişme, adadaki ulaşım ağının genişletilmesi adına atılan önemli bir adım olarak değerlendiriliyor."
-   ],
-   "n": [
-    "Yeni geçiş kapıları, iki toplum arasındaki günlük etkileşimi artırarak sosyal ve ekonomik hareketliliği desteklemeyi hedefliyor.",
-    "Metehan geçiş noktasındaki yoğun trafiğin azaltılması, bölgedeki ulaşım sorunlarına pratik bir çözüm sunuyor.",
-    "Athienou gibi uzun süredir izole durumda olan bölgelerin başkentle yeniden bağlantı kurması, yerel halkın yaşam kalitesini doğrudan etkiliyor."
-   ],
-   "t": "2026-12-11T08:49:30.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/2f3cfb44-5363-4109-89fd-58ab09b9bc0c.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-18cyfly"
    ]
   }
  ]
