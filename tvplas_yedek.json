@@ -1,7 +1,126 @@
 {
- "guncel": "2026-12-12T03:22:56.028Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-12T04:06:02.683Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-1r3xt8e",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta kamu görevlileri hakkında yolsuzluk soruşturması",
+   "s": "Güney Kıbrıs'ta Sosyal Refah Bakanlığı bünyesindeki iki kamu görevlisi ve bir şahıs, haksız yere ödenen binlerce euroluk yardım nedeniyle soruşturuluyor.",
+   "p": [
+    "Güney Kıbrıs'ta Yolsuzlukla Mücadele Kurumu, Sosyal Refah Bakanlığı'nda görevli iki kamu çalışanı ve bir sivil şahıs hakkında cezai soruşturma başlatılması için Başsavcılığa resmi başvuruda bulundu. Söz konusu kişilerin, hak etmeyen bir şahsa binlerce euro tutarında kamu yardımı ödenmesini sağladıkları iddia ediliyor.",
+    "Olayın ortaya çıkışı, Denetleme Dairesi'nin rutin kontrolleri sırasında gerçekleşti. Denetleme Dairesi, yapılan ödemede usulsüzlük tespit ederek dosyayı Yolsuzlukla Mücadele Kurumu'na sevk etti. Kurum tarafından yürütülen incelemeler sonucunda, ödemenin hiçbir yasal dayanağı olmadığı belirlendi.",
+    "Yolsuzlukla Mücadele Kurumu'nun hazırladığı raporda, şüpheliler hakkında 'görevi kötüye kullanma', 'yanıltıcı beyan' ve 'dolandırıcılık amacıyla komplo kurma' suçlamalarının işlenmiş olabileceği kaydedildi. Kurum, bu bulgular ışığında Başsavcılığın cezai bir süreç başlatmasını önerdi.",
+    "Hakkında soruşturma yürütülen iki kamu görevlisinin görev yerleri değiştirildi. Yetkililer, şüphelilerin açığa alınması seçeneğini de değerlendiriyor. Ancak disiplin soruşturmasının başlatılabilmesi için öncelikle cezai soruşturmanın tamamlanması gerektiği belirtildi.",
+    "Başsavcılığa iletilen raporda, söz konusu yardımın 'lütuf' adı altında, yardım almaya hak kazanmayan bir kişiye aktarıldığı vurgulandı. Binlerce euroluk kamu kaynağının usulsüz şekilde dağıtılmasıyla ilgili yasal süreç, Başsavcılığın atacağı adımlarla devam edecek."
+   ],
+   "n": [
+    "Kamu kaynaklarının kötüye kullanımı ve usulsüz yardım ödemeleri konusunda devlet kurumlarının denetim mekanizmalarının işleyişini göstermesi açısından önem taşıyor.",
+    "Yolsuzlukla Mücadele Kurumu'nun tavsiyeleri doğrultusunda, kamu görevlilerine yönelik cezai ve disiplin süreçlerinin nasıl ilerlediğine dair emsal teşkil ediyor."
+   ],
+   "t": "2026-12-12T04:05:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573912/yfypurgio_kinonikhs_pronias.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1r3xt8e"
+   ]
+  },
+  {
+   "id": "gn-18ui9w",
+   "kat": "Güney",
+   "b": "Sekiz hastanın kör olması davasında karar günü belli oldu",
+   "s": "Ekim 2020'de geçirdikleri operasyon sonrası görme yetilerini kaybeden sekiz hastanın davasında, suçlarını kabul eden iki göz doktorunun cezası 15 Ocak'ta açıklanacak.",
+   "p": [
+    "Güney Kıbrıs'ta sekiz hastanın kör olmasına yol açan tıbbi ihmal davasında sona gelindi. 63 yaşındaki erkek ve 61 yaşındaki kadın göz doktoru, haklarındaki suçlamaları kabul etti. Lefkoşa Bölge Mahkemesi Yargıcı Pavlos Agapitos, tarafların beyanlarını ve sunulan olgular raporunu dinledikten sonra, sanıkların alacağı cezayı 15 Ocak 2027 tarihinde açıklamaya karar verdi.",
+    "Olay, Ekim 2020'de gerçekleştirilen operasyonların ardından hastaların 'pseudomonas aeruginosa' adlı çok dirençli bir bakteriye yakalanmasıyla başladı. Enfeksiyon sonucu sekiz hasta birer gözlerindeki görme yetisini tamamen kaybetti. Sanık doktorlar, 30 Eylül tarihinde savcılığın iddianamede yaptığı değişikliklerin ardından suçlarını kabul etmişlerdi.",
+    "İddianamedeki temel değişiklik, doktorların doğrudan körlüğe neden oldukları suçlamasından ziyade, tek kullanımlık tıbbi malzemeleri yeniden kullanarak 'insan hayatını tehlikeye atmak veya bedensel zarara yol açma ihtimali yaratmak' suçuna odaklandı. İlk suçlama, hastalara antibiyotikli göz damlası verilme yöntemiyle ilgiliydi. Mahkemeye sunulan olgulara göre, damlanın doğrudan şişeden temassız damlatılması gerekirken, doktorlar şırınga iğnesini steril paketin içine sokarak ilacı almış ve bu durum patojen mikroorganizmaların göze girmesine zemin hazırlamıştı.",
+    "Diğer yedi suçlama ise tek kullanımlık tıbbi malzemelerin yeniden kullanımıyla ilgiliydi. Özellikle katarakt ameliyatlarında kullanılan ve sadece bir hasta için tasarlanmış 'Fluidic Management System' kasetlerinin birden fazla kez kullanıldığı tespit edildi. Kayıtlara göre, 13 Ekim 2020 tarihinde toplam on katarakt ameliyatı için sadece üç kaset kullanıldı.",
+    "Savcılık temsilcisi Elena Konstantinu, doktor ve hasta arasındaki 'kutsal güven ilişkisine' vurgu yaparak, sanıkların temel tıp kurallarına uymayarak hastaların hayatlarını tehlikeye attıklarını belirtti. Savcı, sekiz hastanın doktorlara en değerli varlıkları olan sağlıklarını emanet ettiklerini ancak bu güvenin ağır bir ihmalle sarsıldığını ifade etti.",
+    "Sanık avukatları İlias Stefanu ve Marios Spiru ise ceza indirimi talep etti. Avukat Stefanu, doktorların ihmali ile körlük sonucu arasında doğrudan bir bağ kurulmadığını, cezanın bedensel zarara yol açma 'riski' üzerinden verilmesi gerektiğini savundu. Ayrıca sanıkların sabıkasız oluşu, disiplin soruşturmalarıyla karşı karşıya kalmaları ve hastaların tedavi masrafları için kişi başı 14.000 Euro ödeme yapmış olmaları hafifletici nedenler olarak mahkemeye sunuldu."
+   ],
+   "n": [
+    "Tıbbi ihmal vakalarında doktorların sorumluluk sınırlarının ve tek kullanımlık malzeme kullanımının hayati önemini ortaya koyuyor.",
+    "Sağlık sektöründeki etik kuralların ve hasta güvenliğinin hukuki yaptırımlarla nasıl korunduğunu gösteren emsal bir dava niteliği taşıyor."
+   ],
+   "t": "2026-12-12T04:00:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/tyflwsi1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-18ui9w"
+   ]
+  },
+  {
+   "id": "gn-q3scj8",
+   "kat": "Güney",
+   "b": "Mazot ihalesinde usulsüzlük iddiası ve mahkeme kararı",
+   "s": "Mazot tedarik ihalesinden elenen bir şirket, Rum Elektrik Kurumu'nun değerlendirmesinde usulsüzlük yapıldığı iddiasıyla hukuki süreç başlattı ve mahkemeden yürütmeyi durdurma emri aldı.",
+   "p": [
+    "Mazot tedarik ihalesiyle ilgili olarak bir şirket, Rum Elektrik Kurumu'nun teklifleri hatalı değerlendirdiği ve kamu yararını ihlal ettiği iddiasını gündeme getirdi. Bu kapsamda yasal adımlar atan şirket, tek taraflı bir mahkeme emri elde ederek ilgili ihale sürecinin uygulanmasını askıya almayı başardı.",
+    "Söz konusu şirket, Rum Elektrik Kurumu'na belirli bir yakıt maddesi tedarik etme teklifinden usulsüz bir şekilde dışlandığını savunan AEGEAN NET FUELS LTD FZE oldu. Bu hukuki tüzel kişilik, avukatları aracılığıyla hukuki ve diğer girişimlerde bulunarak, teklifin başka belirli bir şirkete onaylanmasının Rum Yönetimi'ne külfet ve zarar getireceğini belirtti.",
+    "Şirketin Rum Elektrik Kurumu yönetim kurulu ve müdürlüğüne gönderdiği mektupta öne sürdüğü görüşlere göre, ihalenin başka bir teklif sahibine verilmesi yalnızca usulsüz olmakla kalmayıp, altı ay içinde Rum Elektrik Kurumu ve dolayısıyla tüketiciler için 800 bin ile 1 milyon dolar arasında ek bir maliyet oluşturacak. Söz konusu ihale, 1 Aralık 2026 ile 30 Haziran 2027 tarihleri arasındaki dönem için, yüzde 1 kükürt içeriğine sahip mazotun 24 bin, 40 bin veya 42 bin metrik tonluk yükler halinde temini ve teslimini kapsıyordu.",
+    "AEGEAN şirketinin tepkisi, Kasım ayının son on gününde Rum Elektrik Kurumu tarafından teklifinin reddedildiği resmi olarak bildirildiğinde ortaya çıktı. Şirketin, Rum Elektrik Kurumu tarafından belirli bir koşulu karşılamadığı gerekçesiyle bilgilendirildiği öne sürüldü; bu koşul, bir şirketin kısa vadeli finansal yükümlülüklerini yerine getirme ekonomik yeteneğiyle ilgili olan Ortalama Cari Oran ile ilgilidir.",
+    "Bunun ardından şikayetçi şirket tarafından yazılı itirazlar sunuldu ve ifade edilen görüşlere dayanarak Rum Elektrik Kurumu'nun ilgili yetkililerine sadece bu koşulu karşılamakla kalmadığı, aynı zamanda ihale belgelerine dayanarak bu koşulun esaslı olmadığı işaret edildi. AEGEAN tarafından ayrıca, ihale belgelerinin kendisine dayanarak anılan koşulun karşılanmaması durumunda bile şirketin dışlanmaması gerektiği yönünde bir görüş öne sürüldü.",
+    "AEGEAN, Kıbrıs'taki avukatları aracılığıyla İdare Mahkemesi'ne başvurarak ihale sürecinin uygulanmasının askıya alınması için geçici bir emir temin etti. Geçtiğimiz Çarşamba günü Rum Elektrik Kurumu, avukatları aracılığıyla ilgili yargı organına itirazda bulunacağını bildirdi ve bir sonraki duruşma ayın 22'si için planlandı."
+   ],
+   "n": [
+    "Mazot tedarik ihalesindeki elenme kararının yargıya taşınması ve yürütmeyi durdurma emri alınması, enerji sektöründeki ihale süreçlerinin şeffaflığı açısından önem taşıyor.",
+    "İhalenin yanlış şirkete verilmesinin tüketicilere ve Rum Yönetimi'ne milyonlarca dolar ek maliyet getireceği iddiaları kamu bütçesini yakından ilgilendiriyor."
+   ],
+   "t": "2026-12-12T04:00:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mazout.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-q3scj8"
+   ]
+  },
+  {
+   "id": "gn-1hl13cn",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Basel AML 2026 Endeksi'nde düşük risk kategorisine geriledi",
+   "s": "Güney Kıbrıs, 2026 Basel AML Endeksi'nde düşük risk kategorisine yükselerek önceki yılların orta risk dilimini geride bıraktı.",
+   "p": [
+    "Güney Kıbrıs, Basel Yönetişim Enstitüsü'nün hazırladığı 15. yıllık Basel AML Index 2026 raporunda para aklama ve finansal suçlar açısından \"düşük risk seviyesi\" kategorisine dahil edildi. Ülke, bu sonuçla birlikte geçtiğimiz yıllarda yer aldığı \"orta risk\" kuşağını geride bırakmayı başardı.",
+    "Güney Kıbrıs, 2025 yılında 4,77 toplam puanla orta risk kategorisinde bulunuyordu (0'ın en düşük riski, 10'un ise en yüksek riski temsil ettiği 0-10 ölçeğinde, 2024 yılında bu oran 4,81 idi).",
+    "Düşük risk kademesine bu geçiş, değerlendirmeye alınan toplam 178 yargı alanı içerisinde bu kategoride yer alan ülke sayısının küresel ölçekte 55'ten 51'e düştüğü bir yılda gerçekleşti. Küresel ortalamanın 5,17 puana marjinal bir iyileşme göstermesine rağmen (2025'te 5,28 idi), sıralama sınırlarının yıllık bazda yeniden ayarlanması, düşük riskli ülkeler grubuna giriş koşullarını daha katı hale getirdi.",
+    "Raporu kaleme alanlar, ülkelerin risk kategorileri arasındaki bu hareketliliklerin sahadaki gelişmeleri yansıttığını ve aracın 18 alt göstergesine bu yıl dahil edilen dört önemli metodolojik değişikliğin etkili olduğunu belirtti. Özellikle %15 ağırlığa sahip yeni şeffaflık göstergesinin işleyişi Güney Kıbrıs açısından ayrı bir önem taşıyor.",
+    "Ekip içerisindeki ekonomik suçlar uzmanı Dr. Kristofer Nel, yeni metodolojinin her ülkenin ekonomisinin büyüklüğüne kıyasla sınır ötesi finansal hizmetlerin \"yoğunluğunu\" ağırlıklandırarak değerlendirdiğini açıkladı. Büyük bir hizmet sektörüne sahip küçük ekonomilerde, güçlü ve doğrulanabilir vergi şeffaflığı ile gerçek faydalanıcı kayıt mekanizmalarının bulunması durumunda artan yapısal maruziyet dengelenebiliyor ve bu durum artık puanda açıkça ödüllendiriliyor.",
+    "Bölgesel bazda Avrupa Birliği ve Batı Avrupa, 3,88 puanla küresel çapta en düşük ortalama riske sahip bölge konumunu sürdürürken (2025'e göre 0,23 puanlık bir iyileşme kaydedildi), en iyi performansı Letonya (2,71) gösterdi ve en yüksek risk ise Macaristan'da (4,92) ölçüldü. Buna rağmen sütun bazında yapılan analizler, Avrupalı üye devletler için en büyük baskıların hâlâ hangi alanlarda yoğunlaştığını net bir şekilde ortaya koyuyor.",
+    "Raporda vurgulandığı üzere, güçlü bir kurumsal ortama ve düşük toplam risk endeksine sahip Avrupalı yargı alanları dahi finansal şeffaflık, yolsuzluk ve dolandırıcılık riskleri alanlarında zorluklarla karşılaşmaya devam etmektedir. Bu yılki raporun ana başlığı olan \"Skorun ötesinde\", ulusal makamlara daha düşük bir risk kategorisine gerilemeyi bir bahaneye dönüştürmemeleri yönünde bir uyarı niteliği taşımaktadır."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın finansal suçlar ve para aklamale mücadeledeki uluslararası konumunun değiştiğini gösterir.",
+    "Küresel finans endekslerindeki yeni metodolojik kriterlerin küçük ve hizmet odaklı ekonomileri nasıl etkilediğini ortaya koyar.",
+    "Avrupa Birliği genelindeki finansal şeffaflık ve yolsuzluk risklerine dair güncel verileri sunar."
+   ],
+   "t": "2026-12-12T04:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/573900/aml.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1hl13cn"
+   ]
+  },
+  {
+   "id": "gn-1czo3cf",
+   "kat": "Güney",
+   "b": "Bugünkü nöbetçi eczaneler listesi açıklandı",
+   "s": "Güney Kıbrıs genelinde bugün hizmet verecek nöbetçi eczanelerin adres ve telefon bilgileri paylaşıldı.",
+   "p": [
+    "Güney Kıbrıs genelinde tüm bölgelerde bugün hizmet sürdürecek nöbetçi eczanelerin listesi yayımlandı. Sağlık rehberi niteliğindeki bu duyuru ile vatandaşların gün içerisinde ve gece boyunca açık olacak eczanelere ulaşması amaçlanıyor.",
+    "Yayımlanan listede, gün boyunca açık kalacak ve gece nöbet tutacak eczanelerin tam adresleri ile iletişim numaraları yer alıyor.",
+    "Hizmet verecek eczanelere ilişkin detaylı bilgiler, vatandaşların acil ilaç ve sağlık ihtiyaçlarını kolayca karşılayabilmesi için hazırlandı.",
+    "Güney Kıbrıs genelindeki tüm ilçe ve bölgelerde nöbetçi eczane düzenlemesi eksiksiz olarak duyuruldu."
+   ],
+   "n": [
+    "Nöbetçi eczanelerin adres ve telefon bilgilerine kolayca ulaşılmasını sağlar.",
+    "Acil ilaç ve sağlık ihtiyaçlarının aksamadan karşılanmasına yardımcı olur."
+   ],
+   "t": "2026-12-12T03:55:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmakeia-8.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1czo3cf"
+   ]
+  },
   {
    "id": "gn-17turlv",
    "kat": "Güney",
@@ -5226,130 +5345,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-15dp5l6"
-   ]
-  },
-  {
-   "id": "gn-suhj1b",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Hava Durumu Bozuluyor: Hafta Sonu Kar ve Fırtına Bekleniyor",
-   "s": "Güney Kıbrıs genelinde hava sıcaklıklarının düşmesiyle birlikte hafta sonu boyunca yağmur, fırtına ve yüksek kesimlerde kar yağışı bekleniyor.",
-   "p": [
-    "Bugün hava parçalı bulutlu, yer yer çok bulutlu olacak ve yerel yağmurlar ile tek tük gök gürültülü sağanaklar görülecek. Öğleden sonra geç saatlerde özellikle batı ve kuzeybatı bölgelerde yerel yağışlar ve gök gürültülü sağanaklar bekleniyor. Troodos'un en yüksek zirvelerinde ise sulu kar veya kar yağışı ihtimali bulunuyor.",
-    "Rüzgarlar ağırlıklı olarak güneybatıdan batıya doğru, 3 ila 4 Bofor şiddetinde hafif ve orta kuvvette esecek. Rüzgarın kısa süre sonra kıyı bölgelerinde 4 ila 5 Bofor'a, yer yer ise 6 Bofor ile çok kuvvetli seviyelere çıkması öngörülüyor. Deniz durumu kademeli olarak hafif çalkantılıdan çalkantılıya dönecek. Sıcaklıklar iç kesimlerde 18, güneydoğu ve doğu kıyılarında 20, diğer kıyı bölgelerinde 19 ve yüksek dağlarda 8 derece civarında seyredecek.",
-    "Gece saatlerinde tek tük yağmurlar ve gök gürültülü sağanaklar beklenirken, batı ve kuzey kıyılarında yerel yağışlar ve gök gürültülü sağanaklar görülecek. Rüzgarlar güneybatı ve batı yönlü, 3 ila 4 Bofor şiddetinde esecek ve kıyı şeridinde yer yer 4 ila 5 Bofor'a ulaşacak. Deniz durumu ise çalkantılı olacak. Sıcaklıklar iç bölgelerde 7, kıyılarda 11 ve yer yer don olayının beklendiği yüksek dağlarda 4 dereceye kadar düşecek.",
-    "Cumartesi günü hava zaman zaman çok bulutlu olacak, yer yer yağmurlar ve gök gürültülü sağanaklar görülecek. Gece saatlerinde ise özellikle batı ve kuzey bölgelerde yerel yağışlar ve gök gürültülü sağanakların etkili olması bekleniyor. Troodos'un en yüksek noktalarında sulu kar veya kar yağışı ihtimali devam edecek.",
-    "Pazar günü tek tük yağmurlar ve gök gürültülü sağanaklar görülecek. Öğleden sonra itibarıyla batıdan başlayarak diğer bölgelere yayılacak olan yağmurlar ve gök gürültülü sağanaklar etkisini artıracak. Troodos'un yüksek zirvelerinde sulu kar veya kar yağışı görülme olasılığı bulunuyor.",
-    "Pazartesi günü hava genel olarak açık olacak ancak yer yer artan bulutlanmalar görülecek ve başlangıçta tek tük yağışlar düşebilecek. Sıcaklıkların Pazar gününe kadar belirgin bir değişim göstermeden mevsim normalleri civarında seyretmesi, Pazartesi günü ise hafif bir düşüş yaşanması bekleniyor. Bültenin yayınlandığı saat itibarıyla Troodos meydanındaki kar yüksekliği 2 santimetre olarak kaydedildi."
-   ],
-   "n": [
-    "Hafta sonu boyunca beklenen yağışlar ve fırtına nedeniyle ulaşımda aksamalar yaşanabilir.",
-    "Yüksek bölgelerde kar ve don riski nedeniyle önlem alınması gerekiyor.",
-    "Denizdeki çalkantılı durum deniz ulaşımını ve aktivitelerini etkileyebilir."
-   ],
-   "t": "2026-12-11T04:40:18.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/11/kataigides-kairos.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-suhj1b"
-   ]
-  },
-  {
-   "id": "gn-3gzh2x",
-   "kat": "Güney",
-   "b": "Limasol'da Suikast Planı Davası: Tanığa 30 Bin Euro Teklifi ve Tehditler",
-   "s": "Giorgos Xiourouppas'a yönelik suikast planı soruşturmasında, bir tanığın ifadesini geri çekmesi için 30 bin euro teklif edildiği ve tehdit edildiği iddia edildi.",
-   "p": [
-    "Limasol Bölge Mahkemesi, Giorgos Xiourouppas'a yönelik suikast planıyla bağlantılı dört şüphelinin tutukluluk durumuna ilişkin karar verecek. Soruşturma kapsamında gözaltına alınanlar arasında 41 ve 37 yaşlarında iki mahpus, 39 yaşındaki avukat Aleksandros Kliridis ve 49 yaşındaki bir polis memuru bulunuyor. Şüpheliler; yargı sürecine müdahale, tanıkları etkileme, yalan tanıklığa teşvik ve polis nezarethanelerine cep telefonu sokma suçlamalarıyla karşı karşıya.",
-    "Davanın merkezinde, 36 yaşındaki Bulgaristan uyruklu bir tutuklunun ifadesini geri çekmesi için hazırlanan iki sayfalık daktilo edilmiş belge yer alıyor. Söz konusu belgede tanığın, \"Angelos\" ve \"Bader\" isimli kişileri tanımadığını, polise verdiği ilk ifadeden pişman olduğunu ve yeni beyanını baskı altında kalmadan kendi isteğiyle verdiğini beyan etmesi istenmiş. Bulgar tanık, ifadesini değiştirmesi karşılığında kendisine 30 bin euro teklif edildiğini öne sürdü.",
-    "Tanık, maddi teklifin yanı sıra \"Lefkoşa'nın güneyinden Limasol'a kadar\" her yerde sorun yaşayacağı yönünde tehditler aldığını iddia etti. Ayrıca, kendisine 10 bin euro avans teklif edildiği ve \"gecenin efendisi\" şeklinde ifadelerle korkutulduğu belirtildi. Olaylar 4 Aralık'ta Limasol Polis Müdürlüğü nezarethanesinin avlusunda, bir mahpusun Bulgar tanığa ulaşıp ifade değişikliği karşılığında para teklif etmesiyle başladı.",
-    "Bulgar tanığın, güven sağlamak amacıyla 5 bin euro ön ödeme talep ederek zaman kazanmaya çalıştığı ve ardından durumu soruşturma ekibine bildirdiği kaydedildi. 6 Aralık'ta avukat Aleksandros Kliridis'in tanığı ziyaret ederek Bulgarca hazırlanan belgeyi imzalamasını istediği, tanığın ise Xiourouppas'ın bu ziyaretten haberi olup olmadığını sorduğu belirtildi. Kliridis'in bu soruya, ziyaretin kendi aralarında kalacağı şeklinde yanıt verdiği iddia edildi.",
-    "Avukat Kliridis'in 7 ve 8 Aralık tarihlerinde de ziyaretler gerçekleştirdiği, son görüşmede ise Xiourouppas'ın \"kendi kanı gibi\" olduğunu söyleyerek tanığı rahatlatmaya çalıştığı ifade edildi. Avukata eşlik eden tasdik memuru, 7 Aralık'ta belgenin Bulgarca ve Yunanca versiyonlarını gördüğünü ancak tutuklunun imzalamadığını belirtti. 8 Aralık'taki ziyarette ise avukatın içeriye yalnız girdiği ve ardından tutuklunun imzalamayacağını söylediği, ancak tasdik işlemi yapılmamasına rağmen memura ödeme yaptığı aktarıldı.",
-    "Suçlamaları reddeden Aleksandros Kliridis, tanığı her iki davasında da temsil etmeyi teklif ettiğini ve elektronik ortamda vekaletname imzaladıklarını savundu. Bulgarca belgeyi imzalattığı iddiasını reddeden Kliridis, tasdik memuruyla olan görüşmesinin vekaletname imzası için olduğunu ancak polis merkezinde yazıcı bulunmadığı için işlemin gerçekleşmediğini öne sürdü. Kliridis gözaltına alındığında \"Extreme\" yanıtını vermiş olup, kendisinden ve aracından elektronik cihazlar ile el yazılı notlar ele geçirildi.",
-    "8 Aralık'ta nezarethanede yapılan aramada iki cep telefonu ve bir şarj cihazı bulundu. Bulgar tanık, bir mahpusun, üzerinde üç cep telefonu bulunan polis memuruna telefon teslim ettiğini gördüğünü iddia etti. Gözaltına alındığında \"Öyle bir şey yok\" diyen polis memuru, sorgulama sırasında sessiz kalma hakkını kullandı."
-   ],
-   "n": [
-    "Yargı sürecine müdahale ve tanıkların etkilenmeye çalışılması gibi ciddi suçlamaların ortaya çıkması.",
-    "Soruşturmaya bir avukat ve bir polis memurunun dahil olmasıyla kurum içi yolsuzluk şüphelerinin artması.",
-    "Suikast planı gibi ağır bir suçla bağlantılı olan davanın seyrini değiştirebilecek kanıtların tartışılması."
-   ],
-   "t": "2026-12-11T04:34:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573540/kliridis_dikastirio_resized_large_thumbnail.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-3gzh2x"
-   ]
-  },
-  {
-   "id": "gn-1vmxkml",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs Ticaret ve Sanayi Odası Ermenistan ile yeni iş bağlantıları kurmayı hedefliyor",
-   "s": "Güney Kıbrıs Ticaret ve Sanayi Odası (Keve), Ermenistan ile ticari ve yatırım bağlarını güçlendirmek amacıyla bir Güney Kıbrıs-Ermenistan İş Birliği Derneği kurulması için yerel işletmelerin ilgisini ölçüyor.",
-   "p": [
-    "Güney Kıbrıs Ticaret ve Sanayi Odası (Keve), iki ülke arasındaki ticari ve yatırım ilişkilerini geliştirmek adına bir Güney Kıbrıs-Ermenistan İş Birliği Derneği kurulması için yerel işletmelerden talep topluyor. Kurulması planlanan bu dernek, Ermenistan'da mevcut veya potansiyel iş çıkarları olan Güney Kıbrıslı şirketleri ve profesyonelleri bir araya getirmeyi hedefliyor.",
-    "Derneğin temel amacı, katılımcılara ağ kurma, ticari iş birliği ve yatırım fırsatları sunan bir platform oluşturmak olarak belirlendi. Bu girişim, Ermenistan'ın Avrupa Birliği ile daha yakın ilişkiler kurma çabalarıyla eş zamanlı olarak gündeme geldi.",
-    "Ermenistan, geçtiğimiz yıl kabul edilen yasalarla Avrupa Birliği'ne katılım sürecini resmen başlatmış durumda. Ülke henüz aday statüsü kazanmamış olsa da, Avrupa Birliği üyeliği hedefleri, Güney Kıbrıs dahil olmak üzere birlik üyesi devletlerle ticari ilişkilerin derinleştirilmesi için yeni kapılar açabilir.",
-    "Bu süreç, iki ülke arasındaki işletmelerin bağlarını güçlendirme potansiyeli taşıyor. Güney Kıbrıslı şirketler için Ermenistan ile daha yakın bir etkileşim kurmak, uluslararası ekonomik ilişkilerini genişletmek isteyen bir pazarda ortaklıklar geliştirme imkanı sağlayabilir.",
-    "Önerilen derneğin faaliyet programında iş forumları, ağ kurma etkinlikleri ve ticari heyet ziyaretleri yer alacak. Ayrıca üyelerin Ermeni iş dünyasıyla temas kurmalarına ve yeni fırsatları keşfetmelerine yardımcı olacak çeşitli girişimlerin hayata geçirilmesi planlanıyor.",
-    "Keve, üyelerinin bu yeni organizasyona katılma ve aktif olarak yer alma konusundaki ilgi düzeyini belirlemek istediğini açıkladı. Katılım sağlamak isteyen şirketlerin, çevrimiçi bir form aracılığıyla ilgi beyanında bulunmaları istendi."
-   ],
-   "n": [
-    "Güney Kıbrıs ve Ermenistan arasındaki ticari ve yatırım ilişkilerinin kurumsal bir yapıya kavuşturulması hedefleniyor.",
-    "Ermenistan'ın Avrupa Birliği'ne katılım süreci, bölgedeki ekonomik iş birliği fırsatlarını artırıyor.",
-    "Güney Kıbrıslı işletmeler için yeni ve genişleyen bir pazarla ortaklık kurma imkanı doğuyor."
-   ],
-   "t": "2026-12-11T04:30:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/10/keve.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1vmxkml"
-   ]
-  },
-  {
-   "id": "gn-1v77yah",
-   "kat": "Güney",
-   "b": "Soğuk Havada Burun Akıntısının Nedeni ve Alınabilecek Önlemler",
-   "s": "Hastalık belirtisi olmamasına rağmen soğuk havaya çıkıldığında meydana gelen burun akıntısının nedenleri ve bu durumla başa çıkma yöntemleri açıklandı.",
-   "p": [
-    "Sıcak bir ev ortamından dışarı çıkıp sokakta kısa bir süre yürüdükten sonra aniden burun akıntısı yaşanması oldukça yaygın bir durumdur. Kişi kendisini herhangi bir hastalık belirtisiyle karşı karşıya hissetmese bile, bu durum nedeniyle hızla mendil arama ihtiyacı duyabilir.",
-    "Soğuk havaya maruz kalmak ve sıcaklık değerlerinde meydana gelen ani değişimler, vücutta bazı tepkilerin tetiklenmesine neden olan faktörlerdir. Bu durum, tıp literatüründe vazo-motor rinit olarak da adlandırılan alerjik olmayan rinit semptomlarının ortaya çıkmasına yol açar.",
-    "Burnun vücut için üstlendiği temel işlevlerden biri, solunan havanın akciğerlere ulaşmadan önce uygun sıcaklığa getirilmesi ve nemlendirilmesidir. Özellikle soğuk ve kuru havaya maruz kalındığında, burun içerisindeki salgı üretimi doğal bir tepki olarak artış gösterir.",
-    "Bahsedilen bu fiziksel tepki, bazı insanlarda diğerlerine oranla çok daha şiddetli bir şekilde ortaya çıkabilmektedir. Bu hassasiyete sahip kişilerde yoğun burun akıntısının yanı sıra hapşırma veya burun tıkanıklığı gibi rahatsız edici belirtiler de görülebilir.",
-    "Yaşanan bu durum her zaman bir soğuk algınlığı veya grip vakası olduğu anlamına gelmez. Alerjik rinitin aksine, alerjik olmayan rinit herhangi bir alerjen maddeye maruz kalma sonucu oluşmaz ve temel olarak sıcaklık değişimleri tarafından tetiklenir.",
-    "Soğuk havaya çıkıldığında ağız ve burun bölgesinin bir atkı ile kapatılması, solunan havanın daha iyi ısınmasına yardımcı olarak etkili bir yöntem olabilir. Bunun yanı sıra, eczanelerde bulunan serum fizyolojik içerikli burun spreylerinin kullanımı da bu süreçte oldukça faydalı olmaktadır.",
-    "Eğer belirtiler uzun süre devam ederse, uyku kalitesini olumsuz etkilerse veya sıcaklık değişimlerinden tamamen bağımsız olarak ortaya çıkarsa bir doktora danışılması tavsiye edilir. Bu sayede şikayetlerin altında yatan gerçek nedenler detaylıca araştırılabilir. Konuyla ilgili daha kapsamlı bilgiler İngiltere Ulusal Sağlık Sistemi (NHS) ve Cleveland Clinic'in internet sayfalarında yer almaktadır."
-   ],
-   "n": [
-    "Soğuk havada görülen burun akıntısının her zaman bir hastalık belirtisi olmadığını anlamak.",
-    "Vazo-motor rinitin nedenlerini ve burnun havayı ısıtma işlevini öğrenmek.",
-    "Semptomları hafifletmek için uygulanabilecek basit yöntemler hakkında bilgi sahibi olmak."
-   ],
-   "t": "2026-12-11T04:30:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/katarroi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1v77yah"
-   ]
-  },
-  {
-   "id": "gn-q1zjh0",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Faiz Artışları Düşük Gelirlileri Zorluyor, Varlıklılara Yaradı",
-   "s": "Güney Kıbrıs'ta yükselen faiz oranlarının, düşük gelirli ve yüksek borçlu haneleri olumsuz etkilediği, varlıklı kesimin ise bu durumdan fayda sağladığı açıklandı.",
-   "p": [
-    "Güney Kıbrıs'ta yükselen faiz oranları, toplumun farklı ekonomik katmanları üzerinde farklı etkiler yaratmaya devam ediyor. Özellikle düşük gelirli ve düşük varlığa sahip olan ancak borçluluk oranı yüksek olan haneler, bu artışlardan orantısız bir şekilde etkileniyor.",
-    "Güney Kıbrıs'taki hanelerin genel faiz pozisyonunda genel bir iyileşme kaydedilmiş olmasına rağmen, düşük gelirli gruplar üzerindeki baskı sürdürüyor. Faiz oranlarındaki artışlar, bu kesimlerin finansal dengelerini zorlamaya devam ediyor.",
-    "Konuyla ilgili detaylar, \"Kıbrıs Ekonomi Politikası İncelemesi\" adlı derginin son sayısında yayımlanan bir araştırmada ele alındı. Söz konusu çalışma, Ekonomi Merkezi tarafından hazırlanan yayın içerisinde yer alıyor.",
-    "Araştırma sonuçları, yüksek faiz oranlarının varlıklı kesimler için avantajlar sağladığını ortaya koyuyor. Buna karşın, yüksek borç yükü altındaki düşük gelirli hanelerin ekonomik olarak daha fazla zarar gördüğü belirtiliyor."
-   ],
-   "n": [
-    "Faiz artışlarının sosyal eşitsizliği nasıl derinleştirdiğini göstermesi.",
-    "Güney Kıbrıs'taki hanelerin borçluluk ve gelir dengesindeki riskleri ortaya koyması."
-   ],
-   "t": "2026-12-11T04:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573533/loans_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-q1zjh0"
    ]
   }
  ]
