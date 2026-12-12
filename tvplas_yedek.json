@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-12T20:52:06.469Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-12T21:21:23.136Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-1qhd7yi",
+   "kat": "Kıbrıs",
+   "b": "Cumhurbaşkanı Erhürman New York temaslarını tamamlayarak adaya döndü",
+   "s": "New York'ta gerçekleştirilen üçlü zirvenin ardından adaya dönen Cumhurbaşkanı Tufan Erhürman, görüşmelerin detaylarını ve yeni dönem beklentilerini paylaştı.",
+   "p": [
+    "Cumhurbaşkanı Tufan Erhürman, New York’ta düzenlenen üçlü zirveye katılımının ardından bu akşam saatlerinde adaya geri döndü. Zirve kapsamında Kıbrıslı Rum lider Nikos Hristodulidis ve Birleşmiş Milletler Genel Sekreteri Antonio Guterres ile bir araya gelen Erhürman, görüşmelerin sonuçlarını değerlendirdi.",
+    "Yapılan üçlü görüşme sonrasında tarafların Haspolat ile Kiracıköy–Gaziler–Eylence geçiş noktalarının açılması hususunda mutabakata vardığı duyuruldu. Cumhurbaşkanı Erhürman, söz konusu kapıların açılmasının her iki halkın günlük yaşamını kolaylaştırmak adına büyük bir önem taşıdığını ifade etti.",
+    "BM Genel Sekreteri Antonio Guterres, liderlerin görüşmelerde kaydettiği ilerlemeyi üç ay sonra raporlayacağını belirtti. Guterres, bu raporun görevi kendisinden devralacak yeni BM Genel Sekreteri için bir yol haritası niteliği taşımasını temenni ettiğini dile getirdi.",
+    "Erhürman, Lefkoşa’da güven yaratıcı önlemler, metodoloji ve esasa dair konular üzerindeki çalışmaların kesintisiz süreceğini vurguladı. Cumhurbaşkanı, “Yeni genel sekretere aslında üç aylık bir süre verilmiş oluyor ki kendisine uygun olan bir zamanda buna benzer bir üçlü görüşmeyi çağırsın” şeklinde konuştu.",
+    "Görüşmelerde “Game Changer” olarak tanımladığı önerisini de gündeme getiren Erhürman, bu önerinin Doğrudan Ticaret Tüzüğü’nün yürürlüğe girmesi karşılığında Türkiye Cumhuriyeti’nin bir limanını Rum tarafına açmasını kapsadığını açıkladı. Önerinin masada kalmaya devam edeceğini belirten Erhürman, “Tüm tarafların bilgisinde olan bir şey. Aklın yolu olduğunu düşünüyoruz. Çok yönlü etki yapabilecek bir öneridir” ifadelerini kullandı."
+   ],
+   "n": [
+    "Kıbrıs meselesinde yeni geçiş noktalarının açılmasıyla iki toplum arasındaki ulaşım ve etkileşimin artması bekleniyor.",
+    "Cumhurbaşkanı Erhürman'ın sunduğu 'Game Changer' önerisi, Doğrudan Ticaret Tüzüğü ve liman kullanımı ekseninde çözüm sürecinin geleceği açısından kritik bir başlık oluşturuyor.",
+    "BM Genel Sekreteri'nin üç aylık raporlama süreci, diplomatik temasların önümüzdeki dönemde nasıl bir seyir izleyeceğine dair ipuçları veriyor."
+   ],
+   "t": "2026-12-12T20:55:22.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797108914-4783-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1qhd7yi"
+   ]
+  },
   {
    "id": "gh-rbtxur",
    "kat": "Kıbrıs",
@@ -5299,29 +5323,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1kzq1ov"
-   ]
-  },
-  {
-   "id": "gn-l5y905",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta devlet kadrosundaki çalışan sayısı 56 bine yaklaştı",
-   "s": "Güney Kıbrıs İstatistik Servisi verilerine göre, devlet bünyesindeki çalışan sayısı Kasım 2026 itibarıyla yıllık bazda yüzde 1 artış göstererek 55 bin 909'a ulaştı.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi (Cystat) tarafından açıklanan verilere göre, Kasım 2025'te 55 bin 367 olan devlet çalışanı sayısı, Kasım 2026'da 542 kişilik artışla 55 bin 909 seviyesine yükseldi. Bu artışın temelinde eğitim hizmetleri ve güvenlik güçlerindeki personel alımları yer alırken, kamu hizmetlerinde çalışan sayısında yüzde 0,9 oranında bir düşüş kaydedildi.",
-    "Eğitim hizmetleri, 418 kişilik artışla en büyük yükselişi gösteren sektör oldu ve toplam çalışan sayısı 18 bin 923'e ulaştı. Güvenlik güçlerinde ise 338 kişilik bir artış yaşanarak personel sayısı 14 bin 72'ye çıktı. Kamu hizmetleri, 214 kişilik azalmayla 22 bin 914 çalışana gerilemesine rağmen, üç ana hizmet kolu arasında en fazla personeli barındıran sektör olmaya devam etti.",
-    "İstihdam türleri incelendiğinde, daimi çalışanlar yüzde 3,2 artışla 34 bin 3'e yükselerek artış gösteren tek kategori oldu. Buna karşın belirsiz süreli sözleşmeli çalışanlar yüzde 3,4, belirli süreli sözleşmeli çalışanlar yüzde 2,7 ve saatlik ücretli çalışanlar yüzde 0,4 oranında azaldı. Kamu hizmetleri özelinde ise daimi personel sayısı yüzde 0,2 artarken, belirli süreli sözleşmeli ve saatlik ücretli çalışan sayılarında düşüşler gözlendi.",
-    "Eğitim hizmetlerinde daimi çalışan sayısı yüzde 8,4 artışla 13 bin 515'e çıkarken, belirsiz süreli sözleşmeli çalışanlar yüzde 18,2 oranında azaldı. Güvenlik güçlerinde belirli süreli sözleşmeli personel sayısında yüzde 430,3'lük bir artış görülse de, Cystat bu durumun Hazine bilgi sistemindeki sınıflandırma değişikliğinden kaynaklandığını ve yeni bir istihdam artışını temsil etmediğini belirtti.",
-    "2026 yılının ilk on bir ayına ait ortalama veriler, devlet istihdamının geçen yılın aynı dönemine göre yüzde 0,5 arttığını ortaya koydu. Bu dönemde kamu hizmetlerinde ortalama istihdam yüzde 1 azalırken, eğitim hizmetlerinde yüzde 2,2 ve güvenlik güçlerinde yüzde 0,9 oranında artış kaydedildi."
-   ],
-   "n": [
-    "Devlet bütçesindeki personel giderlerinin ve kamu maliyesinin sürdürülebilirliği açısından istihdam verileri kritik bir gösterge oluşturuyor.",
-    "Eğitim ve güvenlik sektörlerindeki personel yapısındaki değişimler, Rum Yönetimi'nin öncelikli hizmet alanlarına dair ipuçları veriyor."
-   ],
-   "t": "2026-12-11T11:59:28.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/06/cyprus-business-now-ministry-labour-government.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-l5y905"
    ]
   }
  ]
