@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-12T10:51:59.547Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-12T11:07:06.063Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-14t06gt",
+   "kat": "Güney",
+   "b": "Baf'ta beş kişiye yönelik suikast planı davasında iki zanlının tutukluluğu uzatıldı",
+   "s": "Güney Kıbrıs'ta beş kişiyi öldürmeyi planladıkları iddia edilen 24 ve 22 yaşlarındaki iki zanlının Baf Kaza Mahkemesi tarafından sekiz gün daha poliste tutuklu kalmasına karar verildi. Olayın azmettiricisi olduğu öne sürülen 26 yaşındaki şahıs hakkında ise uluslararası ve Avrupa tutuklama emirleri çıkarıldı.",
+   "p": [
+    "Güney Kıbrıs'ta beş kişiye yönelik planlanan suikast girişimiyle ilgili soruşturma kapsamında tutuklanan iki zanlı, cumartesi günü Baf Kaza Mahkemesi'ne çıkarıldı. Tahkikat memuru Çavuş Vekili Marinos Hristu'nun sunduğu tutukluluk süresinin uzatılması talebini değerlendiren yargıç, polisin önceki tutukluluk süresini verimli kullandığını, suçların işlendiğine dair emarelerin bulunduğunu ve soruşturmanın henüz tamamlanmadığını belirtti. Mahkeme, Savcı Hriso Pergandi'nin hazır bulunduğu ve savunma avukatı Valentina Haralambus'un herhangi bir itirazda bulunmadığı duruşmada, polisin talebini haklı bularak zanlıların sekiz gün daha tutuklu kalmasını onayladı.",
+    "Soruşturma kapsamında 22 yaşındaki kadın zanlı olayla hiçbir ilgisi olmadığını savunarak rolünün yalnızca araç kiralamakla sınırlı olduğunu öne sürdü. Güney Kıbrıs'a tatil amacıyla geldiğini iddia eden zanlı, konaklama yerlerinin de internet üzerinden bir platform aracılığıyla ayarlandığını ileri sürdü. Buna karşın polis, zanlıların telekomünikasyon ve banka verileri üzerinde yapılan incelemelerin, 24 yaşındaki erkek zanlının planın arkasındaki azmettirici tarafından internet üzerinden nasıl temasa geçildiğine dair verdiği ifadeyi doğruladığını aktardı.",
+    "Cinayetleri gerçekleştirmek üzere aldığı ön ödeme olduğunu polise itiraf eden 24 yaşındaki zanlının banka hesabında 4 bin avro tespit edildi. Zanlının iddialarına göre, hedeflenen beş kişiyle mali anlaşmazlıkları bulunan ve olayı yurt dışından organize ettiği düşünülen 26 yaşındaki şüpheli, suikastlar karşılığında kendisine 1 milyon avro vadetti. Geçmişte uzun yıllar Güney Kıbrıs'ta ikamet ettiği belirlenen 26 yaşındaki şüpheli hakkında hem Avrupa çapında hem de uluslararası düzeyde tutuklama emri çıkarıldı.",
+    "Polis ekipleri, 24 yaşındaki zanlının tasarrufunda bulunan tabanca üzerinde balistik ve DNA incelemelerini sürdürürken, ilk belirlemelere göre silahın henüz kullanılmadığı tespit edildi. Zanlıların cep telefonları incelenirken, Baf Adli Soruşturma Şubesi ekipleri şüphelilerin hareketlerini aydınlatmak için güvenlik kamerası kayıtlarını mercek altına aldı. Müfettişlerin zanlıların tasarrufundaki paraların ve adadaki konaklama masraflarının kaynağını araştırdığı, hedef listesinde yer alan kişilerin akrabalarından da ek ifadeler alınacağı bildirildi.",
+    "Soruşturmayla bağlantılı olarak daha önce gözaltına alınan ve Baf'ta daimi ikamet eden 35 yaşındaki Ukrayna vatandaşı bir kişi, mahkemede iki gün tutuklu kaldıktan sonra 20 bin avro kefaletle serbest bırakıldı. Cep telefonunda İsveç'ten gelen iki genç zanlının fotoğrafları bulunan bu kişinin cinayet planıyla doğrudan bir bağlantısı tespit edilemedi. Öte yandan, Anavargos bölgesinde terk edilmiş halde bulunan ve 24 yaşındaki zanlının tabancasıyla ilişkilendirilen bir araçla bağlantılı olduğu iddia edilen 23 yaşındaki bir diğer şüpheli ise Baf Kaza Mahkemesi tarafından beş gün süreyle tutuklandı; araç sahibi aracının bozulduğu için terk edildiğini belirterek suçlamaları reddetti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta mali anlaşmazlıklar nedeniyle planlandığı öne sürülen organize bir cinayet şebekesi soruşturması genişliyor.",
+    "Yurt dışından yönetildiği belirlenen suikast planının hedefindeki kişilerin ve tetikçi olduğu iddia edilen kişilerin uluslararası bağlantıları araştırılıyor.",
+    "Planlanan beş suikastın gerçekleşmeden önce polisin adli ve teknik takibiyle engellenmesi olayın ciddiyetini ortaya koyuyor."
+   ],
+   "t": "2026-12-12T10:53:38.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/10/paphos-court2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-14t06gt"
+   ]
+  },
   {
    "id": "gn-3ryol9",
    "kat": "Güney",
@@ -5304,32 +5328,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1sxrjks"
-   ]
-  },
-  {
-   "id": "gn-vjbhst",
-   "kat": "Güney",
-   "b": "Rum İşçiler Konfederasyonu'ndan Maaş Artışı Çağrısı: Yüzde 19 Artış Gerekiyor",
-   "s": "PEO'ya bağlı Kıbrıs İş Enstitüsü'nün (INEK) raporuna göre, Güney Kıbrıs'taki maaşların ülkenin ekonomik büyüme düzeyine uyum sağlaması için yüzde 19 oranında artırılması gerekiyor.",
-   "p": [
-    "PEO'ya bağlı Kıbrıs İş Enstitüsü (INEK), ekonomi ve istihdam üzerine hazırladığı 24. raporunu kamuoyuyla paylaştı. Hazırlanan bu kapsamlı çalışmada, Güney Kıbrıs'taki maaşların mevcut ekonomik büyüme seviyeleriyle uyumlu hale getirilmesi gerektiği vurgulandı.",
-    "Raporda, çalışanların ücretlerinde yapılması gereken artış oranının yüzde 19 olması gerektiği belirtildi. Bu orandaki bir artışın, ülkenin genel kalkınma ve büyüme düzeyine yanıt vereceği ifade edildi.",
-    "Bir basın toplantısı aracılığıyla sunulan raporda, Avrupa Birliği'nin 27 üye ülkesi arasında karşılaştırmalı veriler paylaşıldı. Güney Kıbrıs'ın, satın alma gücü cinsinden kişi başına düşen GSYH bakımından AB ülkeleri arasında 11. sırada yer aldığı kaydedildi.",
-    "Buna karşın, çalışan başına düşen ücretlerin satın alma gücü söz konusu olduğunda Güney Kıbrıs'ın 17. sırada bulunduğu tespit edildi. Bu veri, ülkenin genel ekonomik büyümesi ile çalışanların elde ettiği kazançlar arasındaki farkı ortaya koydu.",
-    "Raporda sadece genel maaşlar değil, asgari ücret konusuna da özel olarak dikkat çekildi. Mevcut asgari ücret seviyesinin, ekonomik koşullar ve ihtiyaçlar göz önüne alındığında yüzde 27 oranında artırılması gerektiği vurgulandı.",
-    "Raporun sunumu sırasında bir konuşma gerçekleştiren PEO Genel Sekreteri Sotirula Haralambus, reel ücretlerde yapılacak artışların anlamlı ve somut olması gerektiğini belirtti. Haralambus, bu artışların GSYH büyüme düzeyiyle uyumlu bir seyir izlemesi gerektiğini ifade etti.",
-    "Sotirula Haralambus ayrıca, söz konusu ücret artışlarının sadece belirli alanlarda kalmaması gerektiğini dile getirdi. Haralambus, artışların ekonomik faaliyetlerin yürütüldüğü tüm sektörlere yatay bir şekilde yayılmasının önemine değindi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın ekonomik büyüme hızı ile çalışanların reel gelirleri arasındaki dengesizlik rakamlarla ortaya çıktı.",
-    "Asgari ücret ve genel maaşlar için somut artış oranları talep edilerek ekonomik beklentiler belirlendi.",
-    "Ülkenin AB içindeki refah sıralaması ile çalışanların alım gücü arasındaki fark belgelenmiş oldu."
-   ],
-   "t": "2026-12-11T09:26:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573651/misthi_neo20.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-vjbhst"
    ]
   }
  ]
