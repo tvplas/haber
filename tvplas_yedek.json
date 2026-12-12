@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-12T13:36:31.097Z",
+ "guncel": "2026-12-12T13:51:22.932Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1wg9j6y",
+   "kat": "Güney",
+   "b": "Gazimağusa'da kurgu trafik kazası şüphelilerine beş gün tutukluluk",
+   "s": "Gazimağusa Bölge Mahkemesi, sigorta şirketinden haksız kazanç sağlamak amacıyla kurgulandığı iddia edilen trafik kazasıyla ilgili altı kişiyi beş gün süreyle tutukladı.",
+   "p": [
+    "Gazimağusa Bölge Mahkemesi, büyük miktarda sigorta tazminatı elde etmek amacıyla kurgulandığı tespit edilen bir trafik kazasıyla ilgili yürütülen soruşturma kapsamında altı şüphelinin beş gün süreyle tutuklu kalmasına karar verdi. Söz konusu olayla bağlantılı olarak bir kişinin daha arandığı bildirildi.",
+    "Organize Suçlarla Mücadele Müdürlüğü ekipleri tarafından iki gün önce gerçekleştirilen operasyonla gözaltına alınan şüphelilerin beş erkek ve bir kadından oluştuğu açıklandı. Şüphelilerin yaşlarının 34, 43, 47, 51 ve 57 olan erkekler ile 41 yaşındaki bir kadın olduğu belirtildi.",
+    "Yürütülen soruşturma dosyası oldukça kapsamlı suçlamaları içeriyor. Şüpheliler hakkında ağır suç işlemek amacıyla komplo kurmak, dolandırıcılık, sahtecilik ve suç örgütüne üye olmak gibi ciddi iddialar bulunuyor.",
+    "Ayrıca, şüphelilerin yasa dışı faaliyetlerden elde edilen gelirlerin aklanmasıyla ilgili yasaları ihlal edip etmedikleri de mercek altına alındı. Emniyet birimleri, olayla ilgili bağlantısı olduğu düşünülen bir kişinin daha yakalanması için çalışmalarını sürdürüyor."
+   ],
+   "n": [
+    "Sigorta dolandırıcılığı gibi organize suçların kamu kaynaklarına ve sigorta sistemine verdiği zararın boyutlarını gözler önüne seriyor.",
+    "Organize Suçlarla Mücadele Müdürlüğü'nün kurgu kazalara yönelik yürüttüğü operasyonların, benzer suç girişimlerine karşı caydırıcı bir örnek teşkil etmesi bekleniyor."
+   ],
+   "t": "2026-12-12T13:44:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574082/astinomia_resized.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1wg9j6y"
+   ]
+  },
   {
    "id": "gn-8d4jx2",
    "kat": "Güney",
@@ -5303,31 +5325,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1o7gbuy"
-   ]
-  },
-  {
-   "id": "gn-sw0vfj",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yatırım araştırması ödemeleri için yeni düzenleme önerisi",
-   "s": "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), yatırım firmalarının dış kaynaklı araştırma ödemeleri ve müşteri ücretlendirmeleri konusunda Avrupa Birliği standartlarına uyum sağlamak amacıyla yeni kurallar önerdi.",
-   "p": [
-    "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), yatırım firmalarının dış kaynaklı araştırmalar için nasıl ödeme yapacaklarını, maliyetleri nasıl hesaplayacaklarını ve müşterilerden nasıl ücret alacaklarını düzenleyen yeni kurallar teklif etti. Bu öneriler, Güney Kıbrıs'taki düzenleyici çerçevenin güncellenmiş Avrupa Birliği gereklilikleriyle uyumlu hale getirilmesi hedefini taşıyor. Söz konusu değişiklikler, yatırım firmalarına hizmet alımlarında daha fazla esneklik sağlayan Avrupa Birliği'nin Finansal Araç Piyasaları Direktifi (MiFID II) kapsamındaki düzenlemelerden kaynaklanıyor.",
-    "Yeni düzenleme, Güney Kıbrıs Yatırım Firmalarına (CIFs) üçüncü taraflardan sağlanan araştırma ve işlem yürütme hizmetleri için ödeme yapma konusunda daha fazla esneklik tanırken, müşterilerin adil muamele görmesini sağlamak için ek güvenceler getiriyor. Firmalar, araştırma ve yürütme hizmetleri için ayrı ayrı ödeme yapma veya bu ödemeleri tek bir düzenlemede birleştirme seçeneğine sahip olacak. CySEC, bu değişiklikleri uygulamak için 'Müşteri Varlıklarının Korunması, Ürün Yönetişimi ve Teşvikler' hakkındaki DI 87-01 sayılı direktifinde değişiklik yapmayı planlıyor.",
-    "Ayrı araştırma ödeme hesaplarını tercih eden firmalar için araştırma bütçeleri oluşturma ve bunları düzenli olarak gözden geçirme zorunluluğu getiriliyor. Bu hesaplar, işlem yürütme ödemeleriyle birleştirilmek yerine, müşterilerden alınan özel bir ücretle finanse edilecek. Firmalar, araştırma maliyetlerini hizmet sunmadan önce müşterilere bildirmekle ve yıllık bazda toplam harcama bilgilerini paylaşmakla yükümlü olacak. Ayrıca, müşterilerin veya CySEC'in talebi üzerine, ödeme yapılan sağlayıcıların listesi ve alınan hizmetlerin faydaları şeffaf bir şekilde açıklanacak.",
-    "Önerilen kurallar, araştırma ücretlerinin işlem hacmi veya değeriyle ilişkilendirilmesini yasaklıyor; ücretlerin sadece gerekli araştırma bütçesine dayanması şart koşuluyor. Firmalar, araştırma bütçelerini aşan miktarlarda ücret toplayamayacak ve bütçede artış yapılması durumunda müşterileri önceden bilgilendirecek. Dönem sonunda hesaplarda kalan fazla tutarlar ise ya müşterilere iade edilecek ya da bir sonraki dönemin bütçesinden mahsup edilecek. Bütçelerin yönetimi ve denetimi tamamen yatırım firmalarının sorumluluğunda olacak.",
-    "Düzenleme, araştırma ödemeleri ile işlem yürütme maliyetleri arasındaki ilişkiyi de netleştiriyor. Yürütme hizmeti sunan firmalar, bu hizmetler için ayrı bir ücretlendirme yapacak ve ek hizmetler için alınan ücretler, işlem yürütme ödemelerinden bağımsız olacak. Ayrıca, firmaların dış kaynaklı araştırmaların kalitesini, kullanışlılığını ve değerini yıllık olarak değerlendirmeleri zorunlu kılınıyor. Eğer araştırmaların yatırım kararlarına katkı sağlamadığı tespit edilirse, firmaların düzeltici önlemler alması gerekecek.",
-    "CySEC, portföy yönetimi veya diğer yatırım hizmetlerini sunan ve üçüncü taraflardan araştırma alan tüm Güney Kıbrıs Yatırım Firmalarını kapsayan bu istişare süreci için görüşleri bekliyor. İlgili tarafların önerilen değişikliklere ilişkin yanıtlarını 28 Aralık 2026 tarihine kadar iletmeleri gerekiyor. Söz konusu değişiklikler, Avrupa Birliği'nin 2026/374 sayılı Komisyon Yetki Direktifi'nin 1. Maddesi'ni Güney Kıbrıs hukukuna aktarmayı amaçlıyor ve resmi gazetede yayımlandıktan sonra yürürlüğe girecek."
-   ],
-   "n": [
-    "Yatırım firmalarının araştırma maliyetlerini şeffaf bir şekilde yönetmesini sağlayarak yatırımcıların korunmasını güçlendirir.",
-    "Avrupa Birliği standartlarına uyum sağlayarak Güney Kıbrıs finansal piyasalarının güvenilirliğini artırır.",
-    "Araştırma ücretlerinin işlem hacminden bağımsız hale getirilmesi, çıkar çatışmalarını azaltmayı hedefler."
-   ],
-   "t": "2026-12-11T10:35:06.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/12/cysec.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-sw0vfj"
    ]
   }
  ]
