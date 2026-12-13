@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-13T17:51:51.239Z",
+ "guncel": "2026-12-13T18:06:51.983Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-9jmnvd",
+   "kat": "Güney",
+   "b": "Larnaka'da trafik kazası: Motosiklet sürücüsü hastaneye kaldırıldı",
+   "s": "Larnaka'da Artemidos Bulvarı üzerinde bir otomobil ile motosikletin çarpışması sonucu motosiklet sürücüsü yaralandı.",
+   "p": [
+    "Güney Kıbrıs'ın Larnaka şehrinde 13 Aralık 2026 Pazar günü akşam saatlerinde bir trafik kazası meydana geldi. Saat 19:00 sularında Artemidos Bulvarı üzerinde seyreden bir otomobil ile motosiklet çarpıştı.",
+    "Çarpışmanın etkisiyle motosiklet sürücüsü yaralandı. Olayın bildirilmesi üzerine bölgeye polis ekipleri, itfaiye görevlileri ve ambulans sevk edildi.",
+    "Sağlık ekipleri tarafından ilk müdahalesi yapılan yaralı motosiklet sürücüsü, ambulansla hastaneye nakledildi. Sürücünün sağlık durumunun ciddiyetine ilişkin henüz resmi bir açıklama yapılmadı.",
+    "Larnaka Trafik Şube ekipleri, kazanın meydana geldiği bölgede incelemelerde bulundu. Kazanın oluşumuna yol açan nedenler ve olayın detayları hakkında başlatılan soruşturma devam ediyor."
+   ],
+   "n": [
+    "Larnaka'nın işlek noktalarından biri olan Artemidos Bulvarı'ndaki trafik güvenliği durumu.",
+    "Bölgedeki sürücülerin trafik kurallarına uyumu ve kaza sonrası yürütülen yasal süreç."
+   ],
+   "t": "2026-12-13T17:51:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574637/asthenoforo.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-9jmnvd"
+   ]
+  },
   {
    "id": "gn-l9mkjx",
    "kat": "Güney",
@@ -5220,32 +5242,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-q3scj8"
-   ]
-  },
-  {
-   "id": "gn-1hl13cn",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs Basel AML 2026 Endeksi'nde düşük risk kategorisine geriledi",
-   "s": "Güney Kıbrıs, 2026 Basel AML Endeksi'nde düşük risk kategorisine yükselerek önceki yılların orta risk dilimini geride bıraktı.",
-   "p": [
-    "Güney Kıbrıs, Basel Yönetişim Enstitüsü'nün hazırladığı 15. yıllık Basel AML Index 2026 raporunda para aklama ve finansal suçlar açısından \"düşük risk seviyesi\" kategorisine dahil edildi. Ülke, bu sonuçla birlikte geçtiğimiz yıllarda yer aldığı \"orta risk\" kuşağını geride bırakmayı başardı.",
-    "Güney Kıbrıs, 2025 yılında 4,77 toplam puanla orta risk kategorisinde bulunuyordu (0'ın en düşük riski, 10'un ise en yüksek riski temsil ettiği 0-10 ölçeğinde, 2024 yılında bu oran 4,81 idi).",
-    "Düşük risk kademesine bu geçiş, değerlendirmeye alınan toplam 178 yargı alanı içerisinde bu kategoride yer alan ülke sayısının küresel ölçekte 55'ten 51'e düştüğü bir yılda gerçekleşti. Küresel ortalamanın 5,17 puana marjinal bir iyileşme göstermesine rağmen (2025'te 5,28 idi), sıralama sınırlarının yıllık bazda yeniden ayarlanması, düşük riskli ülkeler grubuna giriş koşullarını daha katı hale getirdi.",
-    "Raporu kaleme alanlar, ülkelerin risk kategorileri arasındaki bu hareketliliklerin sahadaki gelişmeleri yansıttığını ve aracın 18 alt göstergesine bu yıl dahil edilen dört önemli metodolojik değişikliğin etkili olduğunu belirtti. Özellikle %15 ağırlığa sahip yeni şeffaflık göstergesinin işleyişi Güney Kıbrıs açısından ayrı bir önem taşıyor.",
-    "Ekip içerisindeki ekonomik suçlar uzmanı Dr. Kristofer Nel, yeni metodolojinin her ülkenin ekonomisinin büyüklüğüne kıyasla sınır ötesi finansal hizmetlerin \"yoğunluğunu\" ağırlıklandırarak değerlendirdiğini açıkladı. Büyük bir hizmet sektörüne sahip küçük ekonomilerde, güçlü ve doğrulanabilir vergi şeffaflığı ile gerçek faydalanıcı kayıt mekanizmalarının bulunması durumunda artan yapısal maruziyet dengelenebiliyor ve bu durum artık puanda açıkça ödüllendiriliyor.",
-    "Bölgesel bazda Avrupa Birliği ve Batı Avrupa, 3,88 puanla küresel çapta en düşük ortalama riske sahip bölge konumunu sürdürürken (2025'e göre 0,23 puanlık bir iyileşme kaydedildi), en iyi performansı Letonya (2,71) gösterdi ve en yüksek risk ise Macaristan'da (4,92) ölçüldü. Buna rağmen sütun bazında yapılan analizler, Avrupalı üye devletler için en büyük baskıların hâlâ hangi alanlarda yoğunlaştığını net bir şekilde ortaya koyuyor.",
-    "Raporda vurgulandığı üzere, güçlü bir kurumsal ortama ve düşük toplam risk endeksine sahip Avrupalı yargı alanları dahi finansal şeffaflık, yolsuzluk ve dolandırıcılık riskleri alanlarında zorluklarla karşılaşmaya devam etmektedir. Bu yılki raporun ana başlığı olan \"Skorun ötesinde\", ulusal makamlara daha düşük bir risk kategorisine gerilemeyi bir bahaneye dönüştürmemeleri yönünde bir uyarı niteliği taşımaktadır."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın finansal suçlar ve para aklamale mücadeledeki uluslararası konumunun değiştiğini gösterir.",
-    "Küresel finans endekslerindeki yeni metodolojik kriterlerin küçük ve hizmet odaklı ekonomileri nasıl etkilediğini ortaya koyar.",
-    "Avrupa Birliği genelindeki finansal şeffaflık ve yolsuzluk risklerine dair güncel verileri sunar."
-   ],
-   "t": "2026-12-12T04:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573900/aml.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1hl13cn"
    ]
   }
  ]
