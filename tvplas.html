@@ -882,7 +882,8 @@ let SARKILAR = [
   { ad: "Sen Benden Gittin Gideli", kim: "Söz: Ahmet Ömerağa (Albayrak) · TVplas Band · Video klip", g: "muzik/sen-benden-gittin-gideli.jpg", v: "https://2-29-142-134.sslip.io/muzik/sen-benden-gittin-gideli.mp4" },
   { ad: "Yarın Geç Olabilir", kim: "Ahmet Ömerağa (Albayrak) · TVplas Band", g: "muzik/yarin-gec-olabilir.jpg", s: "muzik/yarin-gec-olabilir.m4a" }
 ];
-fetch("muzik/sarkilar.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(l => {
+// 2026-12-14 (aynı gün): yönetim kartından silinebilsin diye liste sunucuda (muzik_liste.py yazar)
+fetch("https://2-29-142-134.sslip.io/muzik/sarkilar.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(l => {
   if (!Array.isArray(l) || !l.length) return;
   SARKILAR = l;
   if (typeof bolum !== "undefined" && bolum === "Müzik") ciz();
