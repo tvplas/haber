@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-13T17:36:45.622Z",
+ "guncel": "2026-12-13T17:51:51.239Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-l9mkjx",
+   "kat": "Güney",
+   "b": "Larnaka'da trafik kazası: Motosiklet sürücüsü hastaneye kaldırıldı",
+   "s": "Larnaka bölgesinde bir otomobil ile motosikletin çarpışması sonucu meydana gelen kazada, motosiklet sürücüsü yaralanarak hastaneye sevk edildi.",
+   "p": [
+    "Larnaka bölgesinde pazar günü öğleden sonra bir trafik kazası meydana geldi. Olay, bölgedeki trafik akışını etkileyen bir çarpışma ile gerçekleşti.",
+    "Polis ekiplerinden alınan bilgilere göre, henüz belirlenemeyen bir nedenle bir erkek sürücünün yönetimindeki motosiklet ile bir otomobil çarpıştı. Kazanın meydana gelmesine yol açan koşullar üzerinde incelemeler devam ediyor.",
+    "Çarpışmanın şiddetiyle motosiklet sürücüsü yaralandı. Yaralanan sürücü, sağlık ekiplerinin müdahalesinin ardından tedavi edilmek üzere hastaneye kaldırıldı.",
+    "Larnaka Trafik Şube Müdürlüğü ekipleri, kazanın oluş şeklini ve detaylarını aydınlatmak amacıyla soruşturma başlattı. Olayla ilgili incelemeler sürüyor."
+   ],
+   "n": [
+    "Bölgedeki trafik güvenliği ve sürücülerin dikkatli olması gerektiği konusunda uyarıcı niteliktedir.",
+    "Trafik kazalarının yarattığı sağlık risklerine ve acil müdahale süreçlerinin önemine dikkat çekmektedir."
+   ],
+   "t": "2026-12-13T17:45:14.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/04/asthenoforo-astinomia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-l9mkjx"
+   ]
+  },
   {
    "id": "gn-4txl25",
    "kat": "Güney",
@@ -5224,28 +5246,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1hl13cn"
-   ]
-  },
-  {
-   "id": "gn-1czo3cf",
-   "kat": "Güney",
-   "b": "Bugünkü nöbetçi eczaneler listesi açıklandı",
-   "s": "Güney Kıbrıs genelinde bugün hizmet verecek nöbetçi eczanelerin adres ve telefon bilgileri paylaşıldı.",
-   "p": [
-    "Güney Kıbrıs genelinde tüm bölgelerde bugün hizmet sürdürecek nöbetçi eczanelerin listesi yayımlandı. Sağlık rehberi niteliğindeki bu duyuru ile vatandaşların gün içerisinde ve gece boyunca açık olacak eczanelere ulaşması amaçlanıyor.",
-    "Yayımlanan listede, gün boyunca açık kalacak ve gece nöbet tutacak eczanelerin tam adresleri ile iletişim numaraları yer alıyor.",
-    "Hizmet verecek eczanelere ilişkin detaylı bilgiler, vatandaşların acil ilaç ve sağlık ihtiyaçlarını kolayca karşılayabilmesi için hazırlandı.",
-    "Güney Kıbrıs genelindeki tüm ilçe ve bölgelerde nöbetçi eczane düzenlemesi eksiksiz olarak duyuruldu."
-   ],
-   "n": [
-    "Nöbetçi eczanelerin adres ve telefon bilgilerine kolayca ulaşılmasını sağlar.",
-    "Acil ilaç ve sağlık ihtiyaçlarının aksamadan karşılanmasına yardımcı olur."
-   ],
-   "t": "2026-12-12T03:55:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmakeia-8.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1czo3cf"
    ]
   }
  ]
