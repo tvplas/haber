@@ -873,13 +873,20 @@ const BOLUMLER = ["Kıbrıs", "Güney", "Türkiye", "Dünya", "UK", "Video", "K�
 // menüde sayı sınırı yoktur (24 haber sınırı bu menüye uygulanmaz), yeni şarkılar eklendikçe hepsi görünür.
 // 2026-12-14 kullanıcı: "Sen Benden Gittin Gideli" video klibi. Klipler (v) büyük olduğundan depoda değil, Hetzner sunucusunda
 // /var/lib/tvplas-abr/muzik/ klasöründe durur (https://2-29-142-134.sslip.io/muzik/...); kapak (g) depodaki muzik/ klasöründe.
-const SARKILAR = [
+// 2026-12-14 kullanıcı: "yönetim kartında Yayındakiler listesinde müzik menüsü yok" -> liste artık muzik/sarkilar.json'da
+// (yonetim.html de onu okur). Yeni şarkı/klip oraya eklenir; aşağıdaki liste yalnızca dosya okunamazsa kullanılan yedektir.
+let SARKILAR = [
   { ad: "Aynı Candan Can", kim: "Söz: Ahmet Ömerağa (Albayrak) · TVplas Band · Video klip", g: "muzik/ayni-candan-can.jpg", v: "https://2-29-142-134.sslip.io/muzik/ayni-candan-can.mp4" },
   { ad: "Kapına Gelirim Sanma", kim: "Söz: Mahmut Taylan · TVplas Band · Video klip", g: "muzik/kapina-gelirim-sanma.jpg", v: "https://2-29-142-134.sslip.io/muzik/kapina-gelirim-sanma.mp4" },
   { ad: "Hastane Odam", kim: "Söz: Ahmet Ömerağa (Albayrak) · TVplas Band · Video klip", g: "muzik/hastane-odam.jpg", v: "https://2-29-142-134.sslip.io/muzik/hastane-odam.mp4" },
   { ad: "Sen Benden Gittin Gideli", kim: "Söz: Ahmet Ömerağa (Albayrak) · TVplas Band · Video klip", g: "muzik/sen-benden-gittin-gideli.jpg", v: "https://2-29-142-134.sslip.io/muzik/sen-benden-gittin-gideli.mp4" },
   { ad: "Yarın Geç Olabilir", kim: "Ahmet Ömerağa (Albayrak) · TVplas Band", g: "muzik/yarin-gec-olabilir.jpg", s: "muzik/yarin-gec-olabilir.m4a" }
 ];
+fetch("muzik/sarkilar.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(l => {
+  if (!Array.isArray(l) || !l.length) return;
+  SARKILAR = l;
+  if (typeof bolum !== "undefined" && bolum === "Müzik") ciz();
+}).catch(() => {});
 const GRUPLAR = {};
 // 2026-11-22 kullanıcı: "müzik menüsünü kaldırınız, yerine video menüsü ekleyiniz" -> Müzik menüsü yok; panelden "Müzik" bölümüne
 // eklenmiş eski kayıtlar Video menüsüne gider, otomatik gelen müzik haberleri Magazin'de çıkar, videolu bütün haberler Video'da da görünür.
