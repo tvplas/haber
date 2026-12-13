@@ -1273,6 +1273,24 @@ function kktcMi(h) {
 // ve başlık başka bir ülkeyle ilgili olmamalı
 const TR_KELIME = /t[üu]rkiye|t[üu]rk\b|t[üu]rk(ler|lerin|[üu]n|e)\b|ankara|[İiı]stanbul|izmir|antalya|bursa|adana|konya|gaziantep|[şs]anl[ıi]urfa|kocaeli|mersin|diyarbak[ıi]r|hatay|manisa|kayseri|samsun|bal[ıi]kesir|kahramanmara[şs]|van\b|ayd[ıi]n|denizli|sakarya|tekirda[ğg]|mu[ğg]la|eski[şs]ehir|malatya|trabzon|erzurum|ordu\b|afyon|sivas|tokat|zonguldak|bart[ıi]n|karab[üu]k|kastamonu|sinop|rize|artvin|giresun|amasya|[çc]orum|yozgat|k[ıi]r[şs]ehir|nev[şs]ehir|aksaray|ni[ğg]de|karaman|isparta|burdur|u[şs]ak|k[üu]tahya|bilecik|bolu|d[üu]zce|yalova|[çc]anakkale|edirne|k[ıi]rklareli|elaz[ıi][ğg]|tunceli|bing[öo]l|mu[şs]\b|bitlis|siirt|batman|mardin|[şs][ıi]rnak|hakkari|a[ğg]r[ıi]\b|kars\b|ardahan|[ıi][ğg]d[ıi]r|erzincan|g[üu]m[üu][şs]hane|bayburt|ad[ıi]yaman|kilis|osmaniye|karadeniz|ege b[öo]lge|anadolu|tbmm|meclis genel kurul|erdo[ğg]an|\bchp\b|\bakp\b|ak parti|\bmhp\b|\bdem parti|iyi parti|[öo]zg[üu]r [öo]zel|imamo[ğg]lu|bah[çc]eli|fidan\b|yarg[ıi]tay|dan[ıi][şs]tay|anayasa mahkemesi|t[üu][ıi]k|tcmb|diyanet|afad|emniyet genel|jandarma|valili[ğg]|\bvali\b|bakanl[ıi][ğg][ıi]|deaş|fet[öo]|pkk/i;
 const TR_DISI = /alman|abd\b|amerika|rusya|ukrayna|israil|gazze|bat[ıi] [şs]eria|filistin|iran\b|irak\b|suriye|l[üu]bnan|suudi|husi|yemen|m[ıi]s[ıi]r|ermenistan|pa[şs]inyan|azerbaycan|yunanistan|fransa|ingiltere|[çc]in\b|japonya|hindistan|avustralya|avrupa birli[ğg]i|\bnato\b|birle[şs]mi[şs] milletler|uluslararas[ıi] af|trump|putin|zelenski|netanyahu|woolworths/i;
+// 2026-12-14 kullanıcı: "Kıbrıs dışı haberleri Kıbrıs menüsünden çıkar". Sunucunun yazdığı haberler kaynağı Kıbrıs sitesi olunca
+// Kıbrıs bölümüne düşüyordu (Premier Lig, Sırbistan, Endonezya, Fenerbahçe, Hristodulidis...). Başlığında KKTC'ye özgü kelime
+// yoksa ve başlık açıkça Güney Kıbrıs / yabancı ülke-takım-lider / Türkiye ile ilgiliyse haber o menüye taşınır; emin olunamayan
+// her haber Kıbrıs'ta kalır. Başlık Türkçe küçük harfe çevrilip denenir (\b Türkçe harflerde çalışmadığından elle sınır).
+const HARF = "a-zçğıöşüâîû";
+const kelimeRx = s => new RegExp("(^|[^" + HARF + "])(" + s + ")", "");
+const KIB_GUNEY = kelimeRx("rum (yönetimi|lider|basın|hükümet)|hristodulidis|limasol|larnaka|baf(?![" + HARF + "])|ayia napa|güney kıbrıs");
+const KIB_YABANCI = kelimeRx("abd(?![" + HARF + "])|amerika birleşik|rusya|ukrayna|israil|gazze|filistin|batı şeria|iran|irak|suriye|lübnan|suudi|yemen|mısır|libya|ermenistan|azerbaycan|gürcistan|yunanistan|atina|fransa|paris|almanya|berlin|ingiltere|londra|italya|ispanya|portekiz|hollanda|belçika|isviçre|avusturya|polonya|macaristan|romanya|bulgaristan|sırbistan|hırvatistan|bosna|kosova|arnavutluk|makedonya|çin(?![" + HARF + "])|japonya|güney kore|kuzey kore|hindistan|pakistan|afganistan|endonezya|malezya|tayland|vietnam|filipinler|avustralya|kanada|meksika|brezilya|arjantin|şili(?![" + HARF + "])|kolombiya|venezuela|nijerya|güney afrika|kenya|etiyopya|sudan|cezayir|tunus|katar|dubai|kuveyt|ürdün|premier lig|la liga|bundesliga|serie a|şampiyonlar ligi|nba(?![" + HARF + "])|manchester|liverpool|chelsea|arsenal|tottenham|crystal palace|real madrid|barcelona|bayern|juventus|trump|putin|zelenski|netanyahu|macron|avrupa birliği|nato(?![" + HARF + "])|birleşmiş milletler|kahanist");
+const KIB_TURKIYE = kelimeRx("türkiye|ankara|istanbul|izmir|erdoğan|tbmm|fenerbahçe|galatasaray|beşiktaş|trabzonspor|süper lig|tcmb");
+function kibristanTasi(h) {
+  const baslik = h.b || "";
+  if (KKTC_KELIME.test(baslik)) return null;
+  const b = baslik.toLocaleLowerCase("tr");
+  if (KIB_GUNEY.test(b)) return "Güney";
+  if (KIB_YABANCI.test(b)) return "Dünya";
+  if (KIB_TURKIYE.test(b) || /(^|[^a-zçğıöşü])türk bilim/.test(b)) return "Türkiye";
+  return null;
+}
 function turkiyeMi(h) {
   const baslik = h.b || "", metin = (h.o || "").slice(0, 400);
   if (TR_KELIME.test(baslik)) return true;
@@ -2827,6 +2845,8 @@ async function yukle(sessiz) {
     // 2026-12-08 kullanıcı: "Türkiye menüsünde sadece Türkiye haberleri olmalı". Sunucu bazı dünya haberlerini (Almanya,
     // ABD, Batı Şeria, Ermenistan...) Türkiye bölümüne koyuyordu; konusu Türkiye olmayanlar Dünya menüsüne taşınır.
     for (const h of [...tum, ...thYazi]) if (h.kat === "Türkiye" && !turkiyeMi(h)) { h.kat = "Dünya"; h.tur = "Dünya"; }
+    // 2026-12-14: Kıbrıs menüsündeki Kıbrıs dışı otomatik haberler kendi menüsüne (panel ve Facebook haberlerimize dokunulmaz)
+    for (const h of [...tum, ...thYazi]) if (h.kat === "Kıbrıs") { const y = kibristanTasi(h); if (y) { h.kat = y; h.tur = y; } }
     [...benim, ...tum, ...tvh, ...thYazi].forEach(h => {
       h.ekBolum = [];
       // 2026-11-24: videolu haberler artık Video menüsüne çapraz eklenmez (her menü yalnızca kendi haberleri)
