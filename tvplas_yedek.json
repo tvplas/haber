@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-13T15:24:23.407Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-13T15:51:34.905Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-zuvnth",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta alkol ve uyuşturucu etkisinde araç kullanımına karşı denetimler başlıyor",
+   "s": "Polis ekipleri, Avrupa Trafik Polisi Ağı ROADPOL iş birliğiyle alkol ve uyuşturucu etkisinde araç kullanımına karşı farkındalık ve denetim kampanyası başlatıyor.",
+   "p": [
+    "Güney Kıbrıs polisi, alkol ve uyuşturucu etkisinde araç kullanımına karşı kapsamlı bir farkındalık ve denetim kampanyası başlatmaya hazırlanıyor. 16 Aralık Pazartesi günü başlayacak olan çalışmalar, 20 Aralık tarihine kadar devam edecek.",
+    "Söz konusu kampanya, Avrupa Trafik Polisi Ağı ROADPOL ile yürütülen iş birliği çerçevesinde gerçekleştirilecek. Bu girişim, Avrupa genelinde uygulanan bir trafik güvenliği programının parçası olarak hayata geçiriliyor.",
+    "Yetkililer, kampanya süresince sürücülerin alkol ve uyuşturucu madde etkisi altında direksiyon başına geçmelerini engellemek için denetimlerin artırılacağını belirtti. Amaç, trafik güvenliğini sağlamak ve kazaların önüne geçmek olarak açıklandı.",
+    "Polis verilerine göre, 2021 ile 2025 yılları arasında Güney Kıbrıs'ta meydana gelen ölümlü trafik kazalarının temel nedenleri arasında alkol veya uyuşturucu etkisinde araç kullanımı ilk sırada yer alıyor. Bu durum, ölümlü kazaların yüzde 24'ünü oluşturuyor.",
+    "Aynı dönemde dikkatsiz ve tedbirsiz araç kullanımı da ölümlü kazaların yüzde 18,8'ine neden oldu. İstatistikler, bu iki faktörün trafik güvenliği üzerindeki ciddi etkisini gözler önüne seriyor."
+   ],
+   "n": [
+    "Alkol ve uyuşturucu etkisinde araç kullanımının ölümlü kazalardaki yüksek payı hakkında sürücüleri bilgilendirir.",
+    "Avrupa genelindeki trafik güvenliği standartlarına uyum sağlanmasına katkıda bulunur.",
+    "Denetimlerin artırılmasıyla trafik kurallarına uyumun teşvik edilmesi hedeflenir."
+   ],
+   "t": "2026-12-13T15:47:05.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2019/01/alcotest.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-zuvnth"
+   ]
+  },
   {
    "id": "gn-1epc0zx",
    "kat": "Güney",
@@ -5232,28 +5256,6 @@
    "gk": "Fotoğraf: Kıbrıs Postası",
    "u": [
     "n35qx"
-   ]
-  },
-  {
-   "id": "gh-bydbr1",
-   "kat": "Kıbrıs",
-   "b": "Türkiye'den Somali'ye helikopter kazası sonrası başsağlığı mesajı",
-   "s": "Somali Ulusal Ordusu'na ait bir helikopterin düşmesi sonucu 13 kişi yaşamını yitirdi. Türkiye Dışişleri Bakanlığı, olayla ilgili taziye mesajı yayımladı.",
-   "p": [
-    "Somali'de askeri bir helikopterin düşmesiyle sonuçlanan trajik bir kaza meydana geldi. Yaşanan bu olay sonucunda toplam 13 kişi hayatını kaybetti.",
-    "Kazanın gerçekleştiği bölgeye dair detaylar paylaşıldı. Söz konusu helikopterin War Ciisho bölgesinde düştüğü bildirildi.",
-    "Türkiye Cumhuriyeti Dışişleri Bakanlığı, Somali'de yaşanan can kayıplarına ilişkin resmi bir açıklama yaptı. Bakanlık tarafından yayımlanan mesajda derin üzüntüler ifade edildi.",
-    "Yayımlanan taziye mesajında şu ifadelere yer verildi: “Somali Ulusal Ordusu’na ait bir helikopterin War Ciisho bölgesinde düşmesi sonucunda yaşanan can kayıplarından üzüntü duyuyoruz. Hayatını kaybedenlere Allah’tan rahmet, Somali Hükümeti’ne ve halkına başsağlığı diliyoruz.”"
-   ],
-   "n": [
-    "Somali ordusunda meydana gelen ciddi can kaybı.",
-    "Türkiye'nin Somali ile olan diplomatik ilişkileri ve dayanışması."
-   ],
-   "t": "2026-12-11T21:34:02.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/06/disisleri-bakanligi-depo-1761806.jpg",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "bydbr1"
    ]
   }
  ]
