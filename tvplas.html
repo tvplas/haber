@@ -134,6 +134,7 @@ dialog#ilPencere .il-kapat{position:absolute;z-index:2;top:10px;right:12px;width
 /* 2026-11-25 kullanıcı: MÜZİK menüsü, kendi şarkılarımız (kapak görseli + çalar) */
 .muzik-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .sarki-kart{background:#000;border:1px solid rgba(255,255,255,.12);border-top:4px solid #db2777;border-radius:14px;overflow:hidden;color:#f3f1f6;max-width:720px}
+.sarki-kart video{width:100%;aspect-ratio:16/9;display:block;background:#000}   /* 2026-12-14 video klipler */
 .sarki-kart img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#111}
 .sarki-bilgi{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px}
 .sarki-bilgi b{font-size:19px;letter-spacing:.3px}
@@ -870,7 +871,10 @@ const BOLUMLER = ["Kıbrıs", "Güney", "Türkiye", "Dünya", "UK", "Video", "K�
 // ses .m4a (AAC), kapak .jpg (16:9). Yeni şarkı için bu listeye bir satır eklenir.
 // 2026-11-25 kullanıcı: "bu menüye girecek müzikler hiç silinmeyecek" -> listeden ve muzik/ klasöründen şarkı çıkarılmaz;
 // menüde sayı sınırı yoktur (24 haber sınırı bu menüye uygulanmaz), yeni şarkılar eklendikçe hepsi görünür.
+// 2026-12-14 kullanıcı: "Sen Benden Gittin Gideli" video klibi. Klipler (v) büyük olduğundan depoda değil, Hetzner sunucusunda
+// /var/lib/tvplas-abr/muzik/ klasöründe durur (https://2-29-142-134.sslip.io/muzik/...); kapak (g) depodaki muzik/ klasöründe.
 const SARKILAR = [
+  { ad: "Sen Benden Gittin Gideli", kim: "Söz: Ahmet Ömerağa (Albayrak) · TVplas Band · Video klip", g: "muzik/sen-benden-gittin-gideli.jpg", v: "https://2-29-142-134.sslip.io/muzik/sen-benden-gittin-gideli.mp4" },
   { ad: "Yarın Geç Olabilir", kim: "Ahmet Ömerağa (Albayrak) · TVplas Band", g: "muzik/yarin-gec-olabilir.jpg", s: "muzik/yarin-gec-olabilir.m4a" }
 ];
 const GRUPLAR = {};
@@ -2188,12 +2192,20 @@ function ciz() {
     const izgara = el("div", "muzik-izgara");
     for (const s of SARKILAR) {
       const kart = el("article", "sarki-kart");
-      const img = el("img"); img.src = s.g; img.alt = s.ad; img.loading = "lazy";
-      const ses = el("audio"); ses.controls = true; ses.preload = "metadata"; ses.src = s.s;
-      ses.addEventListener("play", () => document.querySelectorAll("audio, video").forEach(a => { if (a !== ses) a.pause(); }));   // aynı anda tek ses
       const bilgi = el("div", "sarki-bilgi");
-      bilgi.append(el("b", "", s.ad), el("span", "", s.kim), ses);
-      kart.append(img, bilgi);
+      if (s.v) {   // 2026-12-14: video klip kartı (kapak resmi poster, tıklayınca oynar)
+        const vid = el("video"); vid.controls = true; vid.preload = "none"; vid.poster = s.g; vid.src = s.v; vid.playsInline = true;
+        vid.setAttribute("aria-label", s.ad + " video klibi");
+        vid.addEventListener("play", () => document.querySelectorAll("audio, video").forEach(a => { if (a !== vid) a.pause(); }));
+        bilgi.append(el("b", "", s.ad), el("span", "", s.kim));
+        kart.append(vid, bilgi);
+      } else {
+        const img = el("img"); img.src = s.g; img.alt = s.ad; img.loading = "lazy";
+        const ses = el("audio"); ses.controls = true; ses.preload = "metadata"; ses.src = s.s;
+        ses.addEventListener("play", () => document.querySelectorAll("audio, video").forEach(a => { if (a !== ses) a.pause(); }));   // aynı anda tek ses
+        bilgi.append(el("b", "", s.ad), el("span", "", s.kim), ses);
+        kart.append(img, bilgi);
+      }
       izgara.append(kart);
     }
     const kutu = el("section", "il-bolum");
