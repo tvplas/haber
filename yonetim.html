@@ -694,6 +694,38 @@ function reklamBolumu(liste) {
   ciz();
 }
 
+// 2026-12-14 kullanıcı: "Yayındakiler listesinde MÜZİK menüsü yok" -> portalın MÜZİK menüsündeki şarkı ve klipler
+// (muzik/sarkilar.json; e-tabloda değil) ayrı başlık altında. Kullanıcı kuralı: bu menüden şarkı silinmez, bu yüzden Sil düğmesi yok;
+// her satırda dinle/izle bağlantısı var. Yeni şarkı/klip sarkilar.json'a eklenir.
+async function muzikBolumu(yer) {
+  const alt = document.createElement("h3");
+  alt.style.cssText = "margin:22px 0 2px;font-size:16px;color:var(--vurgu);border-bottom:2px solid var(--vurgu);padding-bottom:4px";
+  alt.textContent = "🎵 Müzik";
+  yer.append(alt);
+  try {
+    const r = await fetch("muzik/sarkilar.json", { cache: "no-cache" });
+    const liste = await r.json();
+    alt.textContent = "🎵 Müzik (" + liste.length + ")";
+    liste.forEach(s => {
+      const d = document.createElement("div");
+      d.className = "kayit";
+      const img = document.createElement("img");
+      img.src = s.g; img.alt = "";
+      const b = document.createElement("div");
+      b.className = "bilgi";
+      b.innerHTML = '<div class="bas"></div><div class="det"><span class="durum-yayinda">Yayında</span> · <span class=t></span></div>';
+      b.querySelector(".bas").textContent = s.ad + (s.v ? " 🎬" : " 🎧");
+      b.querySelector(".t").textContent = (s.t ? tarihYaz(s.t) + " · " : "") + s.kim;
+      const a = Object.assign(document.createElement("a"), { href: s.v || s.s, target: "_blank", rel: "noopener", textContent: s.v ? "İzle" : "Dinle" });
+      a.style.cssText = "padding:6px 12px;font-size:14px;color:var(--vurgu);text-decoration:none;font-weight:600;flex:none";
+      d.append(img, b, a);
+      yer.append(d);
+    });
+  } catch (e) {
+    yer.append(Object.assign(document.createElement("div"), { className: "det", textContent: "Müzik listesi alınamadı: " + e.message }));
+  }
+}
+
 async function listele() {
   const yer = $("listeIcerik");
   yer.textContent = "Yükleniyor…";
@@ -727,6 +759,7 @@ async function listele() {
       yer.append(alt);
       gruplar.get(m).forEach(k => yer.append(kayitYap(k, "Haberlerim")));
     });
+    await muzikBolumu(yer);
   } catch (e) {
     yer.textContent = "Liste alınamadı: " + e.message;
   }
