@@ -745,6 +745,95 @@ async function muzikBolumu(yer) {
   }
 }
 
+// 2026-12-14 kullanıcı: "kartta yayında olan her menüdeki haber, görsel veya videoların hepsi görünmeli" -> portal (tvplas.html)
+// görünmez bir çerçevede açılır (?kapakcek: ziyaret sayılmaz) ve ziyaretçinin gördüğü haberler (haberler dizisi: panel kayıtları,
+// sunucunun TVplas Haber yazıları, Facebook paylaşımları, köşe yazıları, bülten videoları) menü menü listelenir.
+// Otomatik gelen içerik buradan silinmez (kaynağı e-tablo değil); panelden eklenenler aşağıdaki "Panelden eklediklerim"de silinir.
+function portalVerisi() {
+  return new Promise((tamam, hata) => {
+    document.getElementById("portalCerceve")?.remove();
+    const f = document.createElement("iframe");
+    f.id = "portalCerceve";
+    f.src = "tvplas.html?kapakcek&yonetim=" + Date.now();
+    f.setAttribute("aria-hidden", "true"); f.tabIndex = -1;
+    f.style.cssText = "position:absolute;left:-10000px;top:0;width:1200px;height:800px;border:0;visibility:hidden";
+    document.body.append(f);
+    const bas = Date.now();
+    const bak = () => {
+      try {
+        const w = f.contentWindow, z = w.document.getElementById("zaman")?.textContent || "";
+        if (/son güncelleme/.test(z)) {
+          const menu = [...w.document.querySelectorAll(".menu button[data-k]")]
+            .filter(b => b.style.display !== "none" && !b.hidden && !b.id).map(b => ({ k: b.dataset.k, ad: b.textContent.trim() }));
+          return tamam({ haberler: w.eval("haberler"), menu });
+        }
+        if (/yüklenemedi/.test(w.document.getElementById("liste")?.textContent || "")) return hata(new Error("portal haberleri yükleyemedi"));
+      } catch (e) { }
+      if (Date.now() - bas > 60000) return hata(new Error("portal 60 sn içinde açılmadı"));
+      setTimeout(bak, 700);
+    };
+    setTimeout(bak, 1500);
+  });
+}
+function portalTuru(h) {
+  if (h.fb) return "Facebook sayfamız";
+  if (h.tvplas && !h.th) return "Panelden eklendi";
+  if (h.vh || (h.v && h.kat === "Video")) return "Haber bülteni videosu";
+  if (h.kat === "Yazarlar") return "Köşe yazısı" + (h.yz ? " · " + h.yz : "");
+  if (h.thf || h.tvy) return "TVplas Haber (otomatik)";
+  return "Otomatik";
+}
+async function portalBolumu(yer) {
+  const h = document.createElement("h2");
+  h.textContent = "🌐 Portalda şu an yayında olanlar";
+  const not = Object.assign(document.createElement("div"), { className: "det",
+    textContent: "Ziyaretçinin portalda gördüğü her şey, menü menü (panelden eklenenler, otomatik TVplas Haber yazıları, Facebook paylaşımları, köşe yazıları, videolar, müzik). Yükleniyor…" });
+  yer.append(h, not);
+  const kutu = document.createElement("div");
+  yer.append(kutu);
+  try {
+    const { haberler, menu } = await portalVerisi();
+    const ICERIKSIZ = new Set(["Anket", "İletişim", "Müzik", "Canlı"]);
+    let toplam = 0;
+    menu.filter(m => !ICERIKSIZ.has(m.k)).forEach(m => {
+      const liste = haberler.filter(x => x.kat === m.k).sort((a, b) => (b.t || b.bas || "").localeCompare(a.t || a.bas || ""));
+      toplam += liste.length;
+      const alt = document.createElement("h3");
+      alt.textContent = m.ad + " (" + liste.length + ")";
+      alt.style.cssText = "margin:22px 0 2px;font-size:16px;color:var(--vurgu);border-bottom:2px solid var(--vurgu);padding-bottom:4px";
+      kutu.append(alt);
+      if (!liste.length) kutu.append(Object.assign(document.createElement("div"), { className: "det", textContent: "Bu menüde şu an içerik yok." }));
+      liste.forEach(x => {
+        const d = document.createElement("div");
+        d.className = "kayit";
+        const g = x.g || x.vp || "";
+        if (g && /^(https?:|\/\/|[\w-]+\/)/.test(g)) { const img = document.createElement("img"); img.src = g; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer"; d.append(img); }
+        else d.append(Object.assign(document.createElement("div"), { className: "bos" }));
+        const b = document.createElement("div");
+        b.className = "bilgi";
+        b.innerHTML = '<div class="bas"></div><div class="det"><span class="durum-yayinda">Yayında</span> · <span class=t></span></div>';
+        b.querySelector(".bas").textContent = (x.v || x.vu ? "🎬 " : "") + (x.sabit ? "📌 " : "") + (x.b || "(başlıksız)");
+        const t = x.t || x.bas;
+        b.querySelector(".t").textContent = (t ? new Date(t).toLocaleString("tr-TR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) + " · " : "") + portalTuru(x);
+        d.append(b);
+        const adres = [x.l, x.vu, x.v].find(a => typeof a === "string" && /^https?:/.test(a));
+        if (adres) {
+          const a = Object.assign(document.createElement("a"), { href: adres, target: "_blank", rel: "noopener", textContent: "Aç" });
+          a.style.cssText = "padding:6px 12px;font-size:14px;color:var(--vurgu);text-decoration:none;font-weight:600;flex:none";
+          d.append(a);
+        }
+        kutu.append(d);
+      });
+    });
+    not.textContent = "Ziyaretçinin portalda gördüğü her şey, menü menü: " + toplam + " içerik + Müzik. Otomatik gelenler buradan silinmez; panelden eklediklerinizi en alttaki listeden silebilirsiniz.";
+  } catch (e) {
+    not.textContent = "Portal içeriği alınamadı: " + e.message + " (Yenile'ye basıp tekrar deneyin)";
+  } finally {
+    document.getElementById("portalCerceve")?.remove();
+  }
+  await muzikBolumu(kutu);
+}
+
 async function listele() {
   const yer = $("listeIcerik");
   yer.textContent = "Yükleniyor…";
@@ -753,8 +842,9 @@ async function listele() {
     if (!c.tamam) throw new Error(c.hata);
     yer.replaceChildren();
     reklamBolumu(c.reklamlar);
+    await portalBolumu(yer);
     const h = document.createElement("h2");
-    h.textContent = "📰 Haberlerim (" + c.haberler.length + ")";
+    h.textContent = "📰 Panelden eklediklerim (" + c.haberler.length + ")";
     yer.append(h);
     if (!c.haberler.length) yer.append(Object.assign(document.createElement("div"), { className: "det", textContent: "Henüz kayıt yok." }));
     // 2026-11-22 kullanıcı: "Yayındakiler tıklandığında en yeni haberden en eski habere göre sıralansın" -> yayın tarihine göre
@@ -778,7 +868,6 @@ async function listele() {
       yer.append(alt);
       gruplar.get(m).forEach(k => yer.append(kayitYap(k, "Haberlerim")));
     });
-    await muzikBolumu(yer);
   } catch (e) {
     yer.textContent = "Liste alınamadı: " + e.message;
   }
