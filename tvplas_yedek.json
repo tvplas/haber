@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-13T12:07:15.168Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-13T12:21:37.245Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1gp3nk4",
+   "kat": "Güney",
+   "b": "Moody’s, Bank of Cyprus’un kredi notunu yükseltti",
+   "s": "Uluslararası kredi derecelendirme kuruluşu Moody’s, Bank of Cyprus’un uzun vadeli mevduat notunu A3’ten A2’ye yükseltti ve görünümünü durağan olarak belirledi.",
+   "p": [
+    "Uluslararası kredi derecelendirme kuruluşu Moody’s, Bank of Cyprus’un varlık kalitesindeki iyileşme, güçlü sermaye ve likidite seviyeleri ile sürdürülebilir kârlılığını gerekçe göstererek uzun vadeli mevduat notunu A3 seviyesinden A2 seviyesine çıkardı. Kuruluş, bankanın uzun vadeli mevduat ve kıdemli teminatsız borç notlarına ilişkin görünümü pozitiften durağana çevirerek, bankanın finansal pozisyonunun sağlam kalmaya devam edeceği beklentisini vurguladı. Bu not artışı, bankanın Temel Kredi Değerlendirmesi (BCA) ve düzeltilmiş BCA’sının baa3’ten baa2’ye yükseltilmesi de dahil olmak üzere bir dizi kredi notunu kapsıyor.",
+    "Bankanın uzun ve kısa vadeli mevduat notları sırasıyla A2 ve Prime-1 seviyesine yükseltilirken, kıdemli teminatsız ve kıdemli olmayan teminatsız Orta Vadeli Tahvil programı notları (P)Baa2 seviyesine çıkarıldı. Moody’s ayrıca Bank of Cyprus’a, olağanüstü devlet desteğine ihtiyaç duymadan kıdemli teminatsız borç yükümlülüklerini yerine getirme kapasitesini ölçen Baa2.xg seviyesinde bir XG ihraççı notu atadı. Bankanın takipteki kredi oranı (NPE) Eylül 2026 sonu itibarıyla bir önceki yıla göre düşüş göstererek yüzde 1 seviyesine geriledi.",
+    "Kredi zarar karşılıkları karşılama oranı Eylül 2025’te yüzde 124 iken, Eylül 2026’da yüzde 144 seviyesine yükselerek olası kayıplara karşı daha güçlü bir tampon oluşturdu. Bankanın çekirdek sermaye gücünün temel göstergesi olan Ana Sermaye (CET1) oranı yüzde 20,3 olarak kaydedilirken, Likidite Karşılama Oranı (LCR) ise yüzde 299 seviyesinde gerçekleşti. Banka, 30 günlük stres dönemi boyunca öngörülen net nakit çıkışlarını karşılamak için gereken miktarın yaklaşık üç katı kadar likit varlığa sahip olduğunu kanıtladı.",
+    "Bank of Cyprus’un 2026 yılının ilk dokuz ayındaki maddi varlıklara oranla net kârı, yıllık bazda yüzde 1,7 seviyesinde sabit kalarak güçlü kârlılığını korudu. Bankanın holding şirketi olan Bank of Cyprus Holdings Public Ltd’nin de çeşitli uzun vadeli notları yükseltildi; kıdemli teminatsız Orta Vadeli Tahvil programı (P)Baa2’ye, ikincil borç programı ise (P)Ba1’den (P)Baa3’e çıkarıldı. Moody’s, bu notların bankanın veya holdingin başarısız olması durumunda alacaklıların ve yatırımcıların karşılaşabileceği potansiyel kayıpları yansıttığını belirtti.",
+    "Moody’s, durağan görünümün bankanın finansal temellerinin Güney Kıbrıs’ın ekonomik koşullarıyla desteklenerek sağlam kalacağı beklentisini yansıttığını ifade etti. Kuruluş, bankanın yaklaşan borç vadelerini ve yeni borçlanma ile yeniden finansman planlarını da değerlendirmeye dahil etti. Gelecekte yerel faaliyet ortamının iyileşmesi ve bankanın finansal gücünü koruması durumunda notların daha da artabileceği belirtilirken, faaliyet ortamının zayıflaması veya varlık kalitesindeki iyileşmenin sürdürülememesi durumunda notların baskı altına girebileceği uyarısında bulunuldu."
+   ],
+   "n": [
+    "Bank of Cyprus’un kredi notunun yükselmesi, bankanın finansal istikrarının ve Güney Kıbrıs ekonomisinin genel sağlığına dair olumlu bir gösterge olarak kabul ediliyor.",
+    "Not artışı, bankanın borçlanma maliyetlerini etkileyebilecek ve yatırımcı güvenini doğrudan ilgilendiren bir gelişme niteliği taşıyor."
+   ],
+   "t": "2026-12-13T12:16:32.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/BOC-branch-2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1gp3nk4"
+   ]
+  },
   {
    "id": "gn-13pi9b2",
    "kat": "Güney",
@@ -5236,30 +5259,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "1uo2tcg"
-   ]
-  },
-  {
-   "id": "gn-rnuk2l",
-   "kat": "Güney",
-   "b": "Dört yeni geçiş noktası için güvenlik planlaması: En az 100 polis ihtiyacı",
-   "s": "Güney Kıbrıs'ta açılması planlanan dört yeni geçiş noktası için operasyonel hazırlıklar başladı; emniyet birimleri en az 100 yeni polis görevlendirilmesinin gerekeceğini öngörüyor.",
-   "p": [
-    "Güney Kıbrıs'ta açılması kararlaştırılan dört yeni geçiş noktası için emniyet teşkilatı operasyonel planlama sürecini başlattı. İlk değerlendirmelere göre, bu noktaların güvenliğini sağlamak ve işleyişini yürütmek amacıyla 100'den fazla polise ihtiyaç duyulacağı tahmin ediliyor.",
-    "Geçtiğimiz Kasım ayında açılması kararlaştırılan Lurucina-Lumbuç ve Kampos-Karavostasi geçişleri için ilgili birimler arasında toplantılar yapılarak bir taslak hazırlandı. Bu süreçte polis, Milli Muhafız Ordusu, Kadastro ve Harita Dairesi, Orman Dairesi ve yerel yönetim temsilcilerinden oluşan bir teknik komite kuruldu.",
-    "New York'taki üçlü görüşmede açılması kararlaştırılan Mia Milia (Haspolat) ile Athienou (Kiracıköy)-Piroi (Gaziler)-Aglantzia (Eğlence) güzergahı için ise emniyet birimlerine henüz resmi bir bilgilendirme yapılmadı. Bu nedenle söz konusu iki nokta için henüz operasyonel bir planlama aşamasına geçilemedi.",
-    "Polis teşkilatı, personel ihtiyacını yaklaşan yeni polis alımı ilanlarına dahil etmeyi planlıyor. 100 kişilik rakamın resmi bir çalışmadan ziyade ilk tahminlere dayandığı, nihai personel dağılımının ise geçiş noktalarının yoğunluğu, çalışma saatleri ve vardiya düzenlerine göre belirleneceği ifade edildi.",
-    "Özellikle Athienou-Piroi-Aglantzia güzergahı, diğer geçiş noktalarından farklı bir yapı arz ediyor. 1974'ten beri kapalı olan eski Larnaka-Lefkoşa yolunun kullanılması durumunda, bölgedeki askeri karakolların durumu ve yol üzerindeki engellerin kaldırılması gibi güvenlik parametrelerinin çözülmesi gerekiyor."
-   ],
-   "n": [
-    "Yeni geçiş noktalarının açılması, bölgedeki ulaşım ağını ve sınır güvenliği operasyonlarını doğrudan etkileyecek.",
-    "Polis teşkilatındaki personel eksikliği ve artan operasyonel yük, güvenlik planlamasının kritik bir başlığı haline geldi.",
-    "Piroi hattındaki askeri varlık ve karakolların durumu, geçişlerin güvenli bir şekilde sağlanması için diplomatik ve askeri bir düzenleme gerektiriyor."
-   ],
-   "t": "2026-12-11T17:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-134.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-rnuk2l"
    ]
   }
  ]
