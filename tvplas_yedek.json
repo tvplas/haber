@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-13T18:51:42.162Z",
+ "guncel": "2026-12-13T19:21:27.767Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1l801bn",
+   "kat": "Güney",
+   "b": "Baf-Limasol otoyolunda toprak kayması uyarısı",
+   "s": "Baf-Limasol otoyolunun bazı noktalarında yoğun yağışlar nedeniyle toprak ve kaya parçaları yola düştü, sürücülere dikkatli olmaları çağrısı yapıldı.",
+   "p": [
+    "Baf-Limasol otoyolunun Limasol istikametinde, Kukla ve Petra tu Romiu bölgeleri civarında toprak ve kaya kaymaları meydana geldi. 13 Aralık 2026 tarihinde saat 20.30 sularında gerçekleşen bu durum, bölgede etkili olan şiddetli yağışlardan kaynaklandı.",
+    "Otoyol güzergahı boyunca devam eden yoğun yağışlar, yolun bazı noktalarında güvenlik riski oluşturdu. Yetkililer, söz konusu bölgelerde ulaşımın aksamaması için gerekli önlemleri almaya çalışıyor.",
+    "Baf ve Limasol bölgelerinin yanı sıra Gazimağusa, Güzelyurt ve Trodos bölgelerinde de yağışlı hava etkisini sürdürüyor. Şu ana kadar bu bölgelerdeki yol ağında herhangi bir ciddi sorun yaşanmadığı bildirildi.",
+    "Polis ekipleri, otoyolu kullanan sürücülerin özellikle dikkatli olmaları gerektiğini vurguladı. Sürücülerden araçlarını güvenli ve düşük hızda kullanmaları, ayrıca önlerinde seyreden araçlarla aralarındaki takip mesafesini korumaları istendi."
+   ],
+   "n": [
+    "Bölgedeki sürücülerin olası kaza riskine karşı bilgilendirilmesi.",
+    "Şiddetli yağışların yol güvenliği üzerindeki etkilerine karşı tedbir alınması.",
+    "Güzergahı kullanacak olanların trafik akışındaki aksamalara karşı uyarılması."
+   ],
+   "t": "2026-12-13T18:55:08.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/11/katolisthisi.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1l801bn"
+   ]
+  },
   {
    "id": "gn-oyy1fs",
    "kat": "Güney",
@@ -5218,31 +5241,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1r3xt8e"
-   ]
-  },
-  {
-   "id": "gn-1eddq24",
-   "kat": "Güney",
-   "b": "Kıbrıs Meselesinde Belirsizlik Sürüyor: Yeni Geçiş Noktaları ve Üçlü Görüşme Kararı",
-   "s": "New York'ta gerçekleşen üçlü görüşme sonucunda Mia Milia ile Athienou-Pyroi-Aglandzia geçiş noktalarının eş zamanlı açılması ve üç ay içinde yeniden bir araya gelinmesi kararlaştırıldı.",
-   "p": [
-    "Birleşmiş Milletler Genel Sekreteri Antonio Guterres, Kıbrıs meselesiyle on yıl boyunca periyodik olarak ilgilendikten sonra görevinden ayrılıyor. Guterres, halefine iki yeni geçiş noktası ve içeriği belirsiz bir yakınsama belgesi bırakıyor. Ayrıca, yeni Genel Sekreter'in görev süresinin ilk üç ayı içinde bir üçlü görüşme daha yapılması öngörülüyor.",
-    "Perşembe akşamı New York'ta gerçekleştirilen üçlü görüşmenin sonuçları iki lider tarafından selamlandı. Bununla birlikte her iki lider, kendi sundukları tekliflerin karşı tarafça reddedildiğini özellikle belirtti.",
-    "Görüşmeler kapsamında Mia Milia ile Athienou-Pyroi-Aglandzia bölgelerindeki yol engellerinin eş zamanlı olarak açılması konusunda anlaşmaya varıldı. Bu gelişme, Lefkoşa ve Athienou belediye başkanları ile Belediyeler Birliği tarafından memnuniyetle karşılandı.",
-    "İki liderin sunduğu öneriler ve sağlanan bazı yakınsamalara rağmen, müzakerelerin yeniden başlatılması yönünde bir ilerleme kaydedilemedi. Ada'nın yeniden birleşmesine dair net bir perspektif de henüz oluşmuş değil.",
-    "Gelecekteki müzakerelerin temelini oluşturması planlanan yakınsama belgesinin içeriği konusundaki belirsizlikler sürüyor. Antonio Guterres, genişletilmiş bir konferans çağrısı yapmadan görev süresini tamamlayarak ayrılıyor.",
-    "On yıllık diplomatik çabalar, yeni geçiş noktalarının belirlenmesiyle sonuçlansa da teslim edilmeyen yakınsamalarla tamamlanıyor. Süreç, yeniden birleşme konusunda net bir yol haritası olmadan sona eriyor."
-   ],
-   "n": [
-    "Yeni geçiş noktalarının açılmasıyla iki toplum arasındaki fiziksel temasın artması bekleniyor.",
-    "BM Genel Sekreteri'nin değişimiyle birlikte çözüm sürecinde yeni bir döneme giriliyor.",
-    "Müzakerelerin yeniden başlaması için somut bir takvim oluşmaması belirsizliği koruyor."
-   ],
-   "t": "2026-12-12T04:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573910/trimerhs.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1eddq24"
    ]
   }
  ]
