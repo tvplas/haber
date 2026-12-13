@@ -1,7 +1,55 @@
 {
- "guncel": "2026-12-13T11:38:14.789Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-13T11:53:18.703Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-pxmg6c",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik kesintileri yaklaşan enerji krizini gözler önüne serdi",
+   "s": "Kışın en soğuk gününde Vasiliko ve Dikelya santrallerindeki dört ünitenin arızalanmasıyla başlayan dönüşümlü elektrik kesintileri, Güney Kıbrıs'ın yıllardır süregelen altyapı ve planlama sorunlarını yeniden gündeme taşıdı.",
+   "p": [
+    "Vasiliko ve Dikelya santrallerinde ikişer ünitenin devre dışı kalması ve 300 megavattan fazla kapasite kaybı yaşanmasıyla baş gösteren elektrik kesintileri, Güney Kıbrıs'taki üretim krizini derinleştirdi. Yaşanan kesintilerin ardından milletvekili İrini Haralambidu duruma tepki göstererek Güney Kıbrıs'ın \"üçüncü dünya ülkesi\" gibi yönetildiğini belirtti. Toplam 1.478 megavat kurulu güce sahip olan sistemde, arızalar ve artan tüketim sebebiyle arz güvenliği tehlikeye girerken, temmuz ayında 1.321 megavata ulaşan talebin turizm ve Limasol'a taşınan yabancı şirketlerle birlikte daha da artması bekleniyor.",
+    "Mevcut krizin temel nedenlerinden birini, 2010'lu yılların başından bu yana planlanan ancak sürekli ertelenen sıvılaştırılmış doğal gaz (LNG) dönüşümü oluşturuyor. Rum Elektrik İdaresi (EAC) eski Genel Müdürü Stelios Stilyanu, birbirini izleyen hükümetlerin doğal gazın geleceğini vaat ederek konvansiyonel ünitelerin kurulmasını engellediğini ifade etti. Bu sürecin sonucunda, Vasiliko Santrali'nde yalnızca doğal gazla çalışabilen ve 160 milyon avroya mal olan 6 numaralı 160 megavatlık ünite iki yıldır atıl durumda bekliyor. Santraldeki 4 ve 5 numaralı kombine çevrim üniteleri motorinle çalıştırılırken, fuel-oil (mazut) ile çalışan ilk üç ünite ise Avrupa Birliği emisyon kuralları nedeniyle yıllık para cezalarına yol açıyor.",
+    "Dikelya'daki ünitelerin 1982-1993 yılları arasında, Vasiliko'daki ilk iki etabın ise 2000 ve 2005 yıllarında inşa edildiği ve 20-25 yıllık tasarım ömürlerini doldurduğu ya da aşmak üzere olduğu kaydediliyor. Rum Elektrik İdaresi eski Başkanı Yorgos Petru, doğal gaz gecikmelerinin yanı sıra karar alma mekanizmasındaki hantallık sebebiyle yeni üretim üniteleri ihalesinin yıllar sonra ancak birkaç ay önce verilebildiğine dikkat çekti. Dikelya için sipariş edilen üç ünitenin toplam 81 megavat kapasiteye sahip olduğu ve 2028-2029 döneminde devreye girmesinin öngörüldüğü belirtildi.",
+    "Rum Temsilciler Meclisi Enerji Komitesi'nin olağanüstü toplantısında konuşan DİKO Milletvekili Nikolas Papadopulos, 1 Ocak 2030 itibarıyla mazut ve motorin muafiyetinin sona ereceğine işaret ederek uyardı: \"Hiçbir şey yapılmazsa 740 megavatlık bir açıkla karşılaşacağız; bu felaket bir gelişme olur. İhtiyacımız olan elektriğin yalnızca yarısına sahip olacağız ve sadece mahalleleri değil, tüm şehirleri karanlığa gömen kesintiler yapmak zorunda kalacağız.\" Vasiliko LNG terminalinin en erken 2029'da tamamlanması ve test süreçlerinin 12-18 ay sürmesi beklendiği için en az bir yıllık ciddi bir enerji açığı riski bulunuyor.",
+    "Enerji Komitesi Başkanı DİSİ Milletvekili Nikos Yeoryiu, konunun ulusal güvenlik meselesi olduğunu belirterek Avrupa Komisyonu'ndan beşinci kez erteleme talep edilmesi gerektiğini savundu. Krizin önüne geçebilmek amacıyla Elektrik Piyasası Düzenleme Yasası'nın 34. maddesi kapsamında ilave kapasite temini için ihale yetkisi devreye sokulurken, IMF raporlarında ekonomik uygulanabilirliği vurgulanan Great Sea Interconnector elektrik enterkonneksiyon projesi de alternatif bir çözüm olarak değerlendiriliyor. Yenilenebilir enerji tarafında ise Dikelya'da Eylül 2027'de devreye girmesi hedeflenen ve Moni'de planlanan depolama tesislerinin yanı sıra, Rum İçişleri Bakanlığı'nın evsel enerji depolama sistemlerine yönelik yasal çerçeve hazırladığı açıklandı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta üretim altyapısının eskimesi ve LNG projelerindeki gecikmeler nedeniyle 2030 yılına kadar elektrik arzında büyük bir kriz riski bulunuyor.",
+    "AB'nin fosil yakıt muafiyetini 2030 başında kaldırması halinde sistemde 740 megavatlık açık oluşabilir ve kent çapında planlı elektrik kesintileri gündeme gelebilir.",
+    "Olası enerji açığını kapatmak için acil durum ihaleleri, depolama tesisleri ve uluslararası enterkonneksiyon hattı projeleri hızlandırılmaya çalışılıyor."
+   ],
+   "t": "2026-12-13T11:46:43.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/feature-theo-Some-units-at-Vasiliko-can-only-run-on-natural-gas-which-of-course-has-not-yet-arrived.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-pxmg6c"
+   ]
+  },
+  {
+   "id": "gn-10uf6pu",
+   "kat": "Güney",
+   "b": "Larnaka'da kırsal kadınlar gelenekleri ve yeşil dönüşümü buluşturdu",
+   "s": "Larnaka Kırsal Kadınlar Derneği, kadınların güçlendirilmesi, sürdürülebilir uygulamalar ve kültürel mirasın yaşatılması amacıyla özel bir etkinlik ve müze açılışı düzenledi.",
+   "p": [
+    "Larnaka Kırsal Kadınlar Derneği tarafından pazar günü düzenlenen \"Kırsal Kadınlar: Lezzetler, Gelenek ve Yeşil Dönüşüm\" başlıklı etkinlikte geleneklerin korunması, kadınların güçlendirilmesi ve sürdürülebilir uygulamalar ele alındı. Etkinlik kapsamında ayrıca geçmiş nesillerin günlük yaşamında kullandığı eşyaların yer aldığı yeni bir müze alanının da açılışı gerçekleştirildi.",
+    "Etkinlikte konuşan Rum Denizcilik Müsteşarı Marina Hacimanoli, kırsal kesimdeki kadınların geçmiş kuşakların bilgi ve becerilerini geleceğe aktararak geleneğin muhafızları olduğunu vurguladı. Kırsal mesleklerin başta iklim değişikliği olmak üzere önemli zorluklarla karşı karşıya kaldığını belirten Hacimanoli, üreticilerin desteklenmesinin ve yeşil dönüşümün teşvik edilmesinin zorunlu hale geldiğini ifade etti.",
+    "Mevcut kaynakların daha akılcı ve sürdürülebilir biçimde kullanılması gerektiğini kaydeden Hacimanoli, ilerleme ve teknolojinin geleneğin yerini almadığını, tam aksine geleneği koruyarak ona yeni perspektifler kazandırdığını söyledi. Rum Yönetimi'nin kırsal alanları öncelikleri arasına aldığını ve kent merkezleri dışındaki bölgeleri canlandırmayı hedeflediğini aktaran Hacimanoli, 2024-2026 ile 2027-2029 Toplumsal Cinsiyet Eşitliği Stratejilerinde \"Toplumsal Cinsiyet ve Kırsal Kalkınma\" başlığının yer aldığını ve kadınların tüm meslek alanlarına eşit katılımının desteklendiğini dile getirdi. Hacimanoli ayrıca, Birleşmiş Milletler Genel Kurulu'nun 2026 yılını kadınların tarımdaki katkısını da tescilleyecek şekilde \"Uluslararası Çiftçi Yılı\" ilan ettiğini hatırlattı.",
+    "Larnaka Kırsal Kadınlar Derneği Başkanı Yeoryia Poyitaridu ise derneğin 2004 yılında kırsal topluluklardaki kadınları bir araya getirmek, yaratıcılıklarını artırmak ve kırsalın zenginliğini tanıtmak amacıyla kurulduğunu, faaliyetlerinin bugün Larnaka bölgesinde 27 topluluğu kapsadığını açıkladı. Larnaka Turizm Kurulu'nun katkılarıyla bölge köylerine ait dokuz efsane ve mitin kayıt altına alındığını belirten Poyitaridu, ziyaretçilerin bu hikâyeleri öğrenebilmesi için hazırlanan QR kodlu tabelaların köy ihtiyar heyetlerine teslim edildiğini aktardı.",
+    "Açılışı yapılan müze alanında önceki nesillerin gündelik yaşamına ait nesnelerin sergilendiğini belirten Poyitaridu, derneğin temel vizyonunun mevcut binayı ve çevresini kademeli olarak modernize etmek olduğunu söyledi. Poyitaridu, kadınlara, ailelere, çocuklara ve tüm kırsal halka açık, Larnaka'nın turizm potansiyeline katkı sunacak modern ve sıcak bir kültür alanı oluşturmayı hedeflediklerini sözlerine ekledi."
+   ],
+   "n": [
+    "Kırsal kesimde kadınların ekonomik ve toplumsal hayata katılımı, yeşil dönüşüm ve teknolojik olanaklarla destekleniyor.",
+    "Larnaka bölgesindeki 27 köyü kapsayan kültürel miras ve efsaneler, QR kod teknolojisiyle turizme kazandırılıyor.",
+    "İklim değişikliğinin kırsal meslekler üzerindeki olumsuz etkilerine karşı sürdürülebilir stratejiler ve uluslararası destekler öne çıkıyor."
+   ],
+   "t": "2026-12-13T11:45:57.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/marina-hadjimanoli.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-10uf6pu"
+   ]
+  },
   {
    "id": "gn-mde42a",
    "kat": "Güney",
@@ -5212,58 +5260,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1japrgs"
-   ]
-  },
-  {
-   "id": "gn-18xbyp6",
-   "kat": "Güney",
-   "b": "Porsche ile Kurgu Kaza: Sigorta Tazminatı İçin Minibüsü Devirdiler",
-   "s": "Güney Kıbrıs'ta sigorta şirketinden yüksek tazminat almak amacıyla kurgu kaza yapan altı kişi gözaltına alındı. Olayın detayları, güvenlik kameraları tarafından saniye saniye kaydedildi.",
-   "p": [
-    "Mağusa Bölge Mahkemesi'ne çıkarılan altı şüpheli, sigorta tazminatı almak için kurgu bir trafik kazası düzenlemekle suçlanıyor. Şüpheliler arasında 34, 43, 47, 51 ve 57 yaşlarında beş erkek ile 41 yaşında bir kadın bulunurken, olayla ilgili bir kişinin daha arandığı belirtildi.",
-    "Organize Suçlarla Mücadele Daire Başkanlığı tarafından gözaltına alınan şahıslar; ağır suç işlemek için komplo kurmak, dolandırıcılık, evrakta sahtecilik, suç örgütüne üyelik ve kara para aklama gibi suçlamalarla karşı karşıya. Polis, şüphelilerin sekiz gün süreyle gözaltında tutulmasını talep etti.",
-    "2 Kasım tarihinde Kapo Greko Bulvarı'nda gerçekleşen olay, kapalı devre kamera sistemleri tarafından kaydedildi. Görüntülerde, saat 20:30 sularında iki aracın Kapo Greko Bulvarı'ndan Kapo Greko sokağına saptığı, birinin park ettiği ve diğerinin şahsın yanına durduğu görülüyor.",
-    "Kayıtlara göre, Ayia Napa yönüne giden koyu renkli bir minibüs, duran bir Porsche Panamera'ya çarpıyor. Çarpışmadan yaklaşık üç dakika sonra gelen bir çekici minibüsü yan tarlaya taşıyıp ters çevirirken, ardından gelen ikinci bir çekici aracı tekrar düzeltip bölgeden ayrılıyor.",
-    "Polisin Kasım ayı ortasında ulaştığı bilgiler, kiralık minibüs ile Porsche arasındaki kazanın tamamen hayali olduğunu ortaya çıkardı. Lüks aracın Mart 2025'ten beri hareketsiz olduğu ve kaza tarihinden iki hafta önce 1.559 euro ödenerek yeniden tescil edildiği saptandı.",
-    "43 yaşındaki şahıs, aracın sahibi olan 41 yaşındaki eşinin kardeşi olan 47 yaşındaki bir sigortacı aracılığıyla Porsche'yi sigortalatmış ve gerçek değeri olan 50 bin euronun çok üzerinde bir bedel beyan etmiş. Olay yerinde bulunan 51 yaşındaki çekici sahibi ise 43 yaşındaki şahsı kazanın sorumlusu olarak göstermiş.",
-    "35 yaşındaki bir kişi tarafından sürülen minibüsün içinde estetik lazer makineleri bulunduğu, minibüsü kiralayan 57 yaşındaki şirket sahibinin ise bu makinelerin tazminatından pay beklediği iddia ediliyor. Porsche sürücüsü sorumluluğu üstlenip sigortaya başvururken, minibüs sahibi Mağusa Genel Hastanesi'ne giderek boyun ağrısı şikayetinde bulunmuş."
-   ],
-   "n": [
-    "Sigorta dolandırıcılığına yönelik organize bir şebekenin faaliyetlerinin ortaya çıkarılması.",
-    "Lüks araçlar ve tıbbi cihazlar kullanılarak yüksek miktarlarda haksız kazanç elde edilmeye çalışılması.",
-    "Güvenlik kameralarının organize suçların kanıtlanmasındaki kritik rolü."
-   ],
-   "t": "2026-12-11T16:44:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573891/pasted_image.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-18xbyp6"
-   ]
-  },
-  {
-   "id": "gn-md9zhc",
-   "kat": "Güney",
-   "b": "KEBE, Bankalar ve CCA Arasında İş Birliği Kanalı Kurulması Hedefleniyor",
-   "s": "Güney Kıbrıs'ta KEBE, Kıbrıs Bankalar Birliği ve Kıbrıs Uyumluluk Derneği (CCA) temsilcileri, işletmelere sunulan hizmetleri iyileştirmek ve iş birliğini artırmak amacıyla bir araya geldi.",
-   "p": [
-    "KEBE, Kıbrıs Bankalar Birliği ve Kıbrıs Uyumluluk Derneği (CCA) temsilcileri, Cuma günü KEBE ofislerinde düzenlenen bir toplantıda işletmelerle bankalar arasındaki ilişkilerin geliştirilmesini görüştü. Toplantıya iş dünyası temsilcileri, bankacılık kurumları ve ilgili kuruluşların yetkilileri katılım sağladı.",
-    "KEBE tarafından yapılan açıklamada, toplantının temel amacının iş dünyası ile bankacılık sektörü arasındaki diyaloğu ve iş birliğini güçlendirmek olduğu belirtildi. Ayrıca, işletmelere yönelik sunulan hizmetlerin kalitesinin artırılması hedeflendi.",
-    "Söz konusu girişim, ticaret odasının modern, etkili ve işletme dostu bir bankacılık ortamı oluşturma çabalarının bir parçası olarak hayata geçirildi. Bu ortamın, işletmelerin gerçek ihtiyaçlarını karşılarken aynı zamanda yasal, denetleyici ve düzenleyici çerçevede öngörülen prosedürlerin doğru uygulanmasını sağlaması amaçlanıyor.",
-    "Katılımcılar, iş dünyası ve bankalar arasındaki günlük iş birliğini etkileyen sorunları kayıt altına alarak deneyim ve görüşlerini paylaştı. Mevcut uygulama ve prosedürlerin nasıl iyileştirilebileceği konusunda çeşitli yöntemler değerlendirildi.",
-    "Toplantıda, her iki tarafın ihtiyaç ve yükümlülüklerinin karşılıklı olarak anlaşılmasına, bankacılık işlemlerinde şeffaflık ve netliğe ile etkili iletişime vurgu yapıldı. KEBE, \"Ortak hedef, bankacılık işlemlerini kolaylaştıracak, gereksiz gecikmeleri azaltacak ve işletmelerin üretken ve gelişimsel faaliyetlerine odaklanmalarına olanak tanıyacak uygulamalar oluşturmaktır\" ifadesini kullandı.",
-    "KEBE, Kıbrıs Bankalar Birliği ve CCA, bu girişim aracılığıyla iş dünyası ile bankacılık sektörü arasında istikrarlı bir iletişim kanalı kurmayı hedefliyor. Bu sayede karşılıklı fayda sağlayacak etkili ve verimli çözümlerin aranması ve iş birliğinin artırılması planlanıyor.",
-    "Görüşmelerden elde edilen sonuçlar ve öneriler, ticari faaliyetlerin kolaylaştırılması ve iyileştirilmesi amacıyla hazırlanacak somut teklifler içeren bir muhtıraya temel oluşturacak. Açıklamada, bankalar ve işletmeler arasındaki iş birliğinin güçlendirilmesinin, sağlam bir yönetişim ve düzenleyici uyum çerçevesinde Güney Kıbrıs ekonomisinin rekabet gücünü, sürdürülebilirliğini ve büyümesini destekleyecek daha etkili bir iş ortamı oluşturmak için önemli bir ön koşul olduğu kaydedildi."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki işletmelerin bankacılık işlemlerinde yaşadığı gereksiz gecikmelerin azaltılması hedefleniyor.",
-    "İş dünyası ile finans sektörü arasında daha şeffaf, net ve etkili bir iletişim kanalı kurulması amaçlanıyor.",
-    "Ekonomik büyüme ve rekabet gücünü artırmak için yasal uyumla paralel, modern bir bankacılık ortamı oluşturulması planlanıyor."
-   ],
-   "t": "2026-12-11T16:33:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573882/kebe_new_size.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-md9zhc"
    ]
   }
  ]
