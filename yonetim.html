@@ -765,7 +765,7 @@ function portalVerisi() {
         if (/son güncelleme/.test(z)) {
           const menu = [...w.document.querySelectorAll(".menu button[data-k]")]
             .filter(b => b.style.display !== "none" && !b.hidden && !b.id).map(b => ({ k: b.dataset.k, ad: b.textContent.trim() }));
-          return tamam({ haberler: w.eval("haberler"), menu });
+          return tamam({ haberler: w.eval("haberler.map(h => ({ ...h, _id: kimlik(h) }))"), menu });
         }
         if (/yüklenemedi/.test(w.document.getElementById("liste")?.textContent || "")) return hata(new Error("portal haberleri yükleyemedi"));
       } catch (e) { }
@@ -803,6 +803,7 @@ async function portalBolumu(yer) {
       alt.style.cssText = "margin:22px 0 2px;font-size:16px;color:var(--vurgu);border-bottom:2px solid var(--vurgu);padding-bottom:4px";
       kutu.append(alt);
       if (!liste.length) kutu.append(Object.assign(document.createElement("div"), { className: "det", textContent: "Bu menüde şu an içerik yok." }));
+      const sayac = { n: liste.length };
       liste.forEach(x => {
         const d = document.createElement("div");
         d.className = "kayit";
@@ -822,16 +823,76 @@ async function portalBolumu(yer) {
           a.style.cssText = "padding:6px 12px;font-size:14px;color:var(--vurgu);text-decoration:none;font-weight:600;flex:none";
           d.append(a);
         }
+        // 2026-12-14 kullanıcı: "hepsinde sil düğmesi koy" -> içerik portalda gizlenir (sunucudaki silinenler listesi; geri alınabilir)
+        const sil = document.createElement("button");
+        sil.textContent = "Sil";
+        sil.onclick = async () => {
+          if (!confirm("\"" + (x.b || "") + "\" portaldan kaldırılsın mı?\n(Aşağıdaki \"Silinenler\" listesinden geri alabilirsiniz.)")) return;
+          sil.disabled = true;
+          try {
+            await gizliIstek("gizle", { id: x._id, b: x.b || "", kat: m.k, g: typeof g === "string" ? g : "" });
+            d.remove();
+            alt.textContent = m.ad + " (" + (--sayac.n) + ")";
+            silinenlerCiz();
+          } catch (e) {
+            alert("Silinemedi: " + e.message);
+            sil.disabled = false;
+          }
+        };
+        d.append(sil);
         kutu.append(d);
       });
     });
-    not.textContent = "Ziyaretçinin portalda gördüğü her şey, menü menü: " + toplam + " içerik + Müzik. Otomatik gelenler buradan silinmez; panelden eklediklerinizi en alttaki listeden silebilirsiniz.";
+    not.textContent = "Ziyaretçinin portalda gördüğü her şey, menü menü: " + toplam + " içerik + Müzik. Sil'e basılan içerik portaldan hemen kalkar (sayfayı yenileyen ziyaretçide); yanlışlıkla silinenler aşağıdaki \"Silinenler\" listesinden geri alınır.";
   } catch (e) {
     not.textContent = "Portal içeriği alınamadı: " + e.message + " (Yenile'ye basıp tekrar deneyin)";
   } finally {
     document.getElementById("portalCerceve")?.remove();
   }
   await muzikBolumu(kutu);
+  const sb = document.createElement("div");
+  sb.id = "silinenler";
+  yer.append(sb);
+  await silinenlerCiz();
+}
+async function gizliIstek(islem, veri) {
+  const r = await fetch(MUZIK_SUNUCU + "/muzik-api/" + islem, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...veri, sifre }) });
+  const c = await r.json();
+  if (!c.tamam) throw new Error(c.hata || "işlem yapılamadı");
+  return c;
+}
+// Silinenler: portalda gizlenen içerikler; "Geri al" ile portala döner (menü sınırı içindeyse)
+async function silinenlerCiz() {
+  const sb = document.getElementById("silinenler");
+  if (!sb) return;
+  let liste = [];
+  try { liste = await (await fetch(MUZIK_SUNUCU + "/gizli/gizli.json", { cache: "no-cache" })).json(); } catch (e) { }
+  const h = document.createElement("h3");
+  h.textContent = "🗑 Silinenler (" + liste.length + ")";
+  h.style.cssText = "margin:26px 0 2px;font-size:16px;color:var(--soluk);border-bottom:2px solid var(--cizgi);padding-bottom:4px";
+  const ic = [h];
+  if (!liste.length) ic.push(Object.assign(document.createElement("div"), { className: "det", textContent: "Silinen içerik yok." }));
+  liste.forEach(s => {
+    const d = document.createElement("div");
+    d.className = "kayit";
+    if (s.g) { const img = document.createElement("img"); img.src = s.g; img.alt = ""; img.referrerPolicy = "no-referrer"; d.append(img); }
+    else d.append(Object.assign(document.createElement("div"), { className: "bos" }));
+    const b = document.createElement("div");
+    b.className = "bilgi";
+    b.innerHTML = '<div class="bas"></div><div class="det"><span class="durum-bitti">Silindi</span> · <span class=t></span></div>';
+    b.querySelector(".bas").textContent = s.b || s.id;
+    b.querySelector(".t").textContent = (s.kat || "") + " · " + tarihYaz(s.zaman);
+    const geri = document.createElement("button");
+    geri.textContent = "Geri al";
+    geri.onclick = async () => {
+      geri.disabled = true;
+      try { await gizliIstek("goster", { id: s.id }); silinenlerCiz(); }
+      catch (e) { alert("Geri alınamadı: " + e.message); geri.disabled = false; }
+    };
+    d.append(b, geri);
+    ic.push(d);
+  });
+  sb.replaceChildren(...ic);
 }
 
 async function listele() {
