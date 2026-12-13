@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-13T05:36:31.737Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-13T05:51:40.436Z",
+ "model": "gemini-flash-latest",
  "haberler": [
   {
    "id": "gn-13n12ci",
@@ -24,6 +24,29 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-13n12ci"
+   ]
+  },
+  {
+   "id": "gn-uwhewz",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sarı uyarı: Şiddetli fırtına, dolu ve kar yağışı bekleniyor",
+   "s": "Bölgeyi etkisi altına alan alçak basınç sistemi nedeniyle Güney Kıbrıs'ta şiddetli fırtına, sağanak, dolu ve Trodos zirvelerine kar beklenirken, meteoroloji sarı alarm verdi.",
+   "p": [
+    "Güney Kıbrıs genelinde etkisini artıran alçak basınç sistemi hava koşullarını olumsuz yönde değiştirmeye hazırlanıyor. Rum Meteoroloji Dairesi tarafından cumartesi öğleden sonra yayımlanan sarı uyarı, pazar günü saat 17.00'den pazartesi gece yarısına kadar geçerli olacak. Yetkililer, beklenen şiddetli fırtınaların ilk olarak adanın batı kesimlerini etkisi altına alacağını ve kısa sürede tüm adaya yayılacağını bildirdi.",
+    "Hava tahminlerine göre yağış yoğunluğunun saatte 35 ila 55 milimetre arasında gerçekleşmesi bekleniyor. Fırtınalar sırasında yön değiştiren rüzgarların kuvvetli hamleler yapacağı, bazı noktalarda ise dolu yağışının görülebileceği uyarısı yapıldı. Trodos'un en yüksek zirvelerine ise kar düşmesi beklenirken, ada genelindeki sıcaklıkların kademeli olarak mevsim normallerinin altına gerileyeceği açıklandı.",
+    "Pazar günü havanın ilk saatlerde parçalı bulutlu geçmesi ve yerel yağmur geçişleri görülmesi öngörülüyor. Ancak öğleden sonra geç saatlerden itibaren havanın çok bulutlu hale gelerek yerel yağışlara ve münferit gök gürültülü fırtınalara teslim olacağı tahmin ediliyor. Rüzgar güneybatıdan başlangıçta hafif ve orta kuvvette 3 ila 4 bofor, daha sonra ise rüzgar alan bölgelerde yer yer 5 ila 6 bofora kadar çıkarak kuvvetli ve çok kuvvetli esecek. Dalgalı bir denizin beklendiği günde en yüksek sıcaklık iç kesimlerde 18, sahillerde 20, en yüksek dağlık alanlarda ise 6 derece civarında seyredecek.",
+    "Gece saatlerinde gökyüzü parçalı ve çok bulutlu kalmaya devam edecek, yer yer sağanak ve fırtınalar etkisini sürdürecek. Trodos'un zirvelerinde kar yağışının devam etmesi beklenirken, gece sıcaklığı iç kesimlerde 8 dereceye, kıyılarda 11 dereceye ve en yüksek dağlık bölgelerde 2 dereceye kadar düşecek; zirvelerde yerel olarak don olayı meydana gelecek. Gece rüzgarların önce güneybatıdan 5 ila 6 bofor şiddetinde eseceği, ardından kuzeybatıya dönerek 4 bofor orta kuvvete gerileyeceği bildirildi.",
+    "Haftanın ilk günlerinde de serin ve dengesiz hava hakimiyetini koruyacak. Pazartesi ve salı günleri havanın parçalı bulutlu geçmesi, tek tük yağışlar ile yerel fırtınaların görülmesi ihtimal dahilinde bulunuyor. Çarşamba günü ise özellikle öğleden sonra çok bulutlu bir hava ve yer yer sağanak ile gök gürültülü fırtınalar bekleniyor. Sıcaklıklar kademeli olarak hafif düşüş göstererek mevsim normallerinin biraz altında kalmaya devam edecek."
+   ],
+   "n": [
+    "Saatte 55 milimetreye ulaşabilecek şiddetli yağış ve fırtına nedeniyle özellikle batı kıyılarında ve dağlık bölgelerde taşkın riski bulunuyor.",
+    "Trodos'un zirvelerinde kar yağışı ve gece saatlerinde don beklendiğinden dağ yollarını kullanacak sürücülerin tedbirli olması gerekiyor."
+   ],
+   "t": "2026-12-13T05:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574344/image.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-uwhewz"
    ]
   },
   {
@@ -5286,31 +5309,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1ojekt2"
-   ]
-  },
-  {
-   "id": "gh-1daoq2e",
-   "kat": "Kıbrıs",
-   "b": "Asım Akansoy: Halka verdiğimiz sözlerden geri adım atmayacağız",
-   "s": "CTP Milletvekili Asım Akansoy, olası koalisyon seçenekleri, siyasi partilerle yapılacak görüşmeler ve bakanlıkların dağılımı hakkında değerlendirmelerde bulundu.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Milletvekili Asım Akansoy, hükümet kurma sürecine dair önemli açıklamalarda bulundu. Akansoy, bu süreçte olası koalisyon seçenekleri ve siyasi partilerle gerçekleştirilecek görüşmeler üzerine değerlendirmelerini paylaştı.",
-    "Görüşme trafiği kapsamında Toplumcu Demokrasi Partisi (TDP) ve Yeniden Doğuş Partisi (YDP) ile bir araya geleceklerini belirten Akansoy, bu temasların önemine değindi. Hangi partinin koalisyon ortaklığına dahil olacağının ise ayrı bir tartışma konusu olduğunu ifade etti.",
-    "Gerçekleştirilecek görüşmelerde karşı tarafın taleplerini ve görüşlerini dinleyeceklerini kaydeden Akansoy, CTP'nin kendi ilkelerini ve görüşlerini net bir şekilde ortaya koyacağını dile getirdi. Parti kimliğinin bu süreçte belirleyici olacağını vurguladı.",
-    "Hükümet kurma aşamasında halka karşı sorumlu olduklarını hatırlatan Akansoy, verilen sözlerin arkasında duracaklarını belirtti. Koalisyon görüşmelerinde parti ilkelerinin temel belirleyici olacağını mesajı veren Akansoy, “Çünkü bu süreçte halka verdiğimiz sözler var. O sözlerden biz geri adım atmayacağız” şeklinde konuştu.",
-    "Bakanlıkların dağılımı konusuna da değinen Akansoy, bu meselenin koalisyon görüşmelerinin doğal bir parçası olduğunu söyledi. Söz konusu konunun göz ardı edilemeyeceğini ve mutlaka ele alınması gerektiğini belirtti.",
-    "Ancak Akansoy, hükümet kurma sürecindeki asıl önceliğin güven ve ortak program olması gerektiğinin altını çizdi. Görüşmelerin öncelikle bu iki temel unsur üzerinde yoğunlaşmasının kritik bir önem taşıdığını ifade etti."
-   ],
-   "n": [
-    "CTP'nin koalisyon stratejisi ve görüşme yapacağı partiler netleşiyor.",
-    "Hükümet kurma sürecinde halka verilen sözlerin ve parti ilkelerinin önceliği vurgulanıyor.",
-    "Bakanlık dağılımı ve hükümet programı gibi kritik süreçlerin nasıl yönetileceği belirtiliyor."
-   ],
-   "t": "2026-12-11T14:30:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/06/gorsel-2026-06-09-155309180.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1daoq2e"
    ]
   }
  ]
