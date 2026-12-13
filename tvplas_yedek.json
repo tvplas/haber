@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-13T07:39:03.179Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-13T08:06:45.887Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-130uesv",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta geniş çaplı polis denetimi: 9 kişi tutuklandı",
+   "s": "Güney Kıbrıs'ta polis ekiplerinin cumartesi gecesi gerçekleştirdiği kapsamlı denetimlerde dokuz kişi tutuklanırken yüzlerce araç ve sürücü kontrol edildi.",
+   "p": [
+    "Güney Kıbrıs'ta polis güçlerinin cumartesi gecesi yürüttüğü kapsamlı operasyonlar kapsamında dokuz kişi gözaltına alındı. Yetkililer, gözaltına alınan kişilerin trafik suçları ve yasa dışı uyuşturucu madde tasarrufu başta olmak üzere çeşitli suçlardan dolayı yakalandığını bildirdi.",
+    "Polis tarafından yapılan resmi açıklamaya göre, gece boyunca sürdürülen kontroller sırasında toplam 465 araç durduruldu. Bu denetimler çerçevesinde ekipler, araçlardaki 579 sürücü ve yolcunun kimlik ve genel kontrollerini eksiksiz şekilde gerçekleştirdi.",
+    "Trafik denetimlerinin yanı sıra çeşitli mekan ve işletmelere yönelik denetimler de icra edildi. Bu doğrultuda 42 işletmede incelemelerde bulunan polis birimleri, mevzuata aykırı durumlar tespit ettiği işletmeler hakkında yedi resmi şikayet ve cezai işlem kayda geçirdi.",
+    "Gerçekleştirilen trafik denetimleri sonucunda farklı kural ihlallerine yönelik toplam 253 ceza tutanağı düzenlendi. Bu ihlallerin 92'sinin sürat sınırlarının aşılmasıyla ilgili olduğu belirtilirken, yapılan 225 alkol testinden 23'ünün sonucu pozitif çıktı. Ekiplerin uyguladığı beş ön uyuşturucu testinden biri de pozitif sonuç verdi ve operasyonlar neticesinde 14 araca el konularak bağlandı.",
+    "Polis açıklamasında denetimlerin kararlılıkla süreceği vurgulanarak, \"Suçun önlenmesi ve bastırılmasına yönelik polis operasyonları; vatandaşların korunması ve kamu düzeninin sağlanması amacıyla artırılmış polis varlığı, hedefli denetimler ve anında operasyonel müdahale ile her gün devam etmektedir\" ifadelerine yer verildi."
+   ],
+   "n": [
+    "Trafik güvenliğine yönelik denetimlerde aşırı hız ve alkollü araç kullanımı gibi hayati risk taşıyan ihlallerin yaygınlığı bir kez daha gözler önüne serildi.",
+    "Güney Kıbrıs genelinde artırılan gece denetimleri ve işletme teftişleriyle kamu düzeni ve genel güvenliğin sıkı takibe alındığı görülüyor."
+   ],
+   "t": "2026-12-13T07:50:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574383/peripoliko.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-130uesv"
+   ]
+  },
   {
    "id": "gn-u50yj4",
    "kat": "Güney",
@@ -5254,31 +5277,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-prh8oc"
-   ]
-  },
-  {
-   "id": "gn-1gy95sn",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta sendikalar adil ücret ve gelir dağılımı talebiyle Rum Yönetimi'ne yüklendi",
-   "s": "PEO sendikası, Güney Kıbrıs'ta ekonomik büyümenin çalışanlara yansıtılmadığını belirterek, adil bir gelir dağılımı için maaşların derhal artırılmasını istedi.",
-   "p": [
-    "Rum İşçi Federasyonu (PEO) Genel Sekreteri Sotirula Haralambus, Kıbrıs Çalışma Enstitüsü (INEK) ile birlikte hazırlanan 2026 yılı ekonomi ve istihdam raporunun tanıtımında konuştu. Haralambus, Güney Kıbrıs'taki ekonomik büyüme ve verimlilik artışının ücretlere yansıtılması gerektiğini belirterek, Rum Yönetimi'nin bu alanda hiçbir somut adım atmadığını savundu. Çalışanların ulusal refahtan aldığı payın yeniden artırılmasının sendikanın temel önceliklerinden biri olduğunu ifade eden Haralambus, büyümenin çalışanlar ile şirketler arasında adaletsiz biçimde paylaşıldığını dile getirdi.",
-    "Yeterli ve adil ücretlere ilişkin Avrupa Direktifi'nin yürürlüğe girme süresinin üzerinden iki yıl geçmesine rağmen Rum Yönetimi'nin hiçbir şey yapmadığını vurgulayan Haralambus, toplu iş sözleşmelerini destekleyecek ve çalışma hayatının kuralsızlaşmasını önleyecek siyasi iradenin bulunmadığını söyledi. Haralambus, son dönemde ekonominin iyi gittiğine ve işsizliğin düştüğüne yönelik kutlamalara değinerek, çalışanların ülkenin kalkınmasına sundukları katkının karşılığını talep etme hakkı olduğunu ve bu payı almak için mücadele edeceklerini kaydetti.",
-    "Raporda yer alan verilere göre, işletme sektöründe ücretli emeğin katma değer içindeki payı 2013 ile 2026 yılları arasında 9 yüzde puanlık düşüş kaydetti. Aynı dönemde işletme sektörünün sermaye gelirinin gayrisafi yurt içi hasıla (GSYİH) içindeki payı ise 2012 yılına kıyasla 8 yüzde puan arttı. Bu tablonun emek kesiminden sermaye sektörüne devasa bir gelir transferini kanıtladığını belirten Haralambus, 'ekonomi büyüyor, herkes memnun olmalı' şeklindeki açıklamaların gerçeği yansıtmadığını dile getirdi.",
-    "Hazırlanan raporda, ücretlerin Güney Kıbrıs'ın mevcut ekonomik gelişmişlik düzeyini yakalayabilmesi için yüzde 19 oranında artırılması gerektiği hesaplandı. Ortalama reel ücretlerin 2006-2012 ortalamasına göre yüzde 17 yükselmiş olmasına rağmen, araştırmacılar bu durumun gelirin emekten uzaklaşma sürecini yalnızca durdurduğunu, ancak tersine çeviremediğini vurguladı. INEK uzmanı Elias Yoakimoğlu, Güney Kıbrıs'ın 2026'da kişi başına düşen GSYİH bakımından 27 Avrupa Birliği üyesi arasında 11'inci sırada bulunmasına rağmen, ortalama ücretlerin satın alma gücünde 17'nci sıraya gerilediğini aktardı.",
-    "Raporda ayrıca ulusal asgari ücretin, ülkenin ekonomik çıktısının belirgin biçimde altında kaldığı ve kalkınma düzeyine uyum sağlaması için yüzde 27 oranında yükseltilmesi gerektiği kaydedildi. 2021 ile 2025 yılları arasında iş gücü verimliliğinin kümülatif olarak yüzde 24 arttığına işaret edilen raporda, toplu iş sözleşmesi kapsamı dışında kalan 50 binden fazla çalışanın doğrudan asgari ücretten etkilendiği bildirildi. Haralambus, saatlik asgari ücretin yükseltilmesinin yanı sıra 13'üncü maaş ve fazla mesai ödemeleri gibi temel hakların güvence altına alınması gerektiğini ifade ederken, yeni asgari ücret kararnamesinin 2027 sonunda yürürlüğe girmesinin beklendiği aktarıldı.",
-    "INEK Genel Müdürü Pavlos Kalosunatos ise Güney Kıbrıs'ın bugüne dek görülmemiş düzeyde zenginlik ürettiğini ancak bu zenginliği adil biçimde dağıtamadığını belirterek, sorunun ücret geliriyle yaşayanlar ile gelirini kâr ve ranta dayandıran sermaye kesimi arasındaki dengesizlikten kaynaklandığını vurguladı. Sendika ayrıca üçüncü ülke vatandaşlarının çalışma sistemini de eleştirerek, toplu sözleşmesi bulunmayan sektörlerde verilen izinlerin ucuz ve yoğunlaştırılmış bir emek sömürüsü mekanizması yarattığını, bunun da işverenler arasında haksız rekabete yol açtığını bildirdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta kişi başına düşen milli gelir AB genelinde üst sıralarda yer almasına rağmen çalışanların satın alma gücünün gerilediğini ortaya koyuyor.",
-    "Asgari ücretin ülkedeki ekonomik kalkınmaya yetişebilmesi için yüzde 27 oranında artırılması gerektiğine dikkat çekiliyor.",
-    "Toplu sözleşme kapsamı dışındaki 50 bini aşkın çalışanın düşük ücretler ve sosyal hak eksikliği nedeniyle yaşadığı mağduriyet vurgulanıyor."
-   ],
-   "t": "2026-12-11T15:23:47.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/peo-copy.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1gy95sn"
    ]
   }
  ]
