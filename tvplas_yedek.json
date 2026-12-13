@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-13T12:51:59.077Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-13T13:08:38.741Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-jk514c",
+   "kat": "Güney",
+   "b": "Baf sokaklarında Noel coşkusu: Geleneksel 'Santa Run' etkinliği düzenlendi",
+   "s": "Baf Belediyesi tarafından düzenlenen Noel etkinliği 'Santa Run', çok sayıda kişinin katılımıyla kentin merkezinde gerçekleştirildi.",
+   "p": [
+    "Güney Kıbrıs'ın Baf kentinde, Baf Belediyesi tarafından organize edilen büyük Noel etkinliği 'Santa Run', 13 Aralık Pazar günü yoğun bir katılımla hayata geçirildi. Onlarca çocuk ve yetişkinin bir araya geldiği etkinlik, kent merkezini neşe, Noel havası ve sevgi ile dayanışma mesajlarıyla doldurdu.",
+    "Kırmızı Noel Baba şapkalarını takan katılımcılar, Baf'ın ana caddelerinde yürüyüş gerçekleştirdi. Kent sokaklarında bayram atmosferi oluşturan katılımcılar, Noel'in her şeyden önce paylaşma, sevgi ve dayanışma bayramı olduğu yönündeki mesajı çevreye aktardı.",
+    "Kentin 28 Ekim Meydanı'nda ise gönüllü kuruluşlar ve derneklerin katılımıyla Noel yardım kermesi kuruldu. Ziyaretçiler kermesi gezerek bu kuruluşların yürüttüğü önemli sosyal çalışmaları destekleme fırsatı buldu. Meydandaki etkinlikler kapsamında çalınan Noel müzikleri, dans gösterileri, çeşitli oyunlar ve etkinlikler hem küçüklere hem de büyüklere keyifli anlar yaşattı.",
+    "Baf Belediyesi yayımladığı açıklamada, sanatsal programa katkı sağlayan tüm dans okullarına, alanda yer alan gönüllü kuruluşlara, hayır derneklerine ve organizasyonun başarısına katkıda bulunan tüm paydaşlara teşekkürlerini sundu."
+   ],
+   "n": [
+    "Baf'ta düzenlenen etkinlik, yerel halkı bir araya getirerek Noel öncesinde dayanışma ve yardımlaşma bilincini pekiştirdi.",
+    "28 Ekim Meydanı'nda açılan kermes sayesinde gönüllü dernekler ve sosyal yardım kuruluşları projeleri için maddi destek sağladı."
+   ],
+   "t": "2026-12-13T13:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574446/fb_img_1797166191462.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-jk514c"
+   ]
+  },
   {
    "id": "gn-1226ncq",
    "kat": "Güney",
@@ -5240,31 +5262,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-bxzjo9"
-   ]
-  },
-  {
-   "id": "gn-1lkc3xw",
-   "kat": "Güney",
-   "b": "Larnaka Limanı ve marinasının geliştirilmesine ilişkin duyurular haftaya yapılacak",
-   "s": "Rum Temsilciler Meclisi Ulaştırma Komitesi Larnaka Havalimanı kontrol kulesi ile limanı ziyaret etti. Projeye dair resmi açıklamaların önümüzdeki hafta Rum Ulaştırma Bakanı tarafından yapılacağı bildirildi.",
-   "p": [
-    "Rum Temsilciler Meclisi Ulaştırma Komitesi, cuma günü Larnaka Havalimanı kontrol kulesi ile şehir limanını ziyaret ederek iki tesisin işleyişi hakkında bilgi aldı. Temaslar kapsamında gerçekleştirilen görüşmelerde liman ve marinanın geliştirilmesi projesine odaklanıldı.",
-    "Güney Kıbrıs Limanlar İdaresi Başkanı Zenonas Apostolu, Rum Ulaştırma Bakanı'nın söz konusu meseleye ilişkin resmi duyuruları önümüzdeki hafta yapacağını ifade etti. Ziyarette komite üyeleri ile Larnaka bölgesinden Rum milletvekilleri yer aldı.",
-    "Komite Başkanı ve Elam Milletvekili Sotiris Yoannu, toplantı sırasında limandaki endişelerin ve çözüm bekleyen konuların ele alındığını söyledi. Yoannu, hem liman ve marinanın geleceği hem de ilgili çalışanların istihdam durumları konusunda mutabakata varıldığını kaydetti.",
-    "Yoannu ayrıca, liman ve marinanın statüsünü güvence altına almak, tesisleri Limanlar İdaresi'ne devretmek ve çalışmaların başlamasını sağlamak amacıyla ocak ayında meclise değiştirilmiş yasa tasarılarının sunulmasının beklendiğini belirtti. Belirlenen yol haritasının gerisinde kalmadıklarını vurgulayan Yoannu, bu hedefe ulaşmak için şehrin tüm ilgili makamları, Limanlar İdaresi ve ulaştırma bakanlığı ile aynı yaklaşımı sergilediklerini dile getirdi.",
-    "Rum Ulaştırma Bakanı'nın ortaya çıkan çeşitli hukuki meselelerin çözümüne ilişkin nihai bilgilendirmeyi ay sonuna kadar yapması bekleniyor. Larnaka Belediye Başkanı Andreas Viras ise ortaya çıkan tüm sorunları ele alan kesin bir çözüm bulunacağı yönünde bilgiye sahip olduklarını açıkladı.",
-    "Belediye Başkanı Viras, duyurunun ardından şehir paydaşlarının üzerinde anlaşılan ve yol haritasında belirlenen hususları uygulamak üzere Limanlar İdaresi ve kurulan çalışma grubuyla mesaisini sürdüreceğini ifade etti. Yeni bir gecikme yaşanmayacağı konusunda iyimser olup olmadığı sorulan Viras, Larnaka halkına iyimserlik ve teorilerden söz edemeyeceklerini belirterek, halkın ancak ilk çalışmaları gördüğünde ikna olacağını, artık büyük sözler yerine mutabık kalınan adımların uygulanması gerektiğini vurguladı."
-   ],
-   "n": [
-    "Larnaka Limanı ve marinasının devri ve geleceğine ilişkin yasal düzenlemeler ocak ayında meclis gündemine gelecek.",
-    "Tesislerdeki çalışanların istihdam durumları ve ortaya çıkan hukuki sorunlar için kesin çözüm hedefleniyor.",
-    "Rum Ulaştırma Bakanlığı'nın yapacağı duyurularla birlikte projenin yol haritası netleşecek."
-   ],
-   "t": "2026-12-11T17:40:05.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/Larnaca-Port.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1lkc3xw"
    ]
   }
  ]
