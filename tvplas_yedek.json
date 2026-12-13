@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-13T17:21:37.499Z",
+ "guncel": "2026-12-13T17:36:45.622Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-4txl25",
+   "kat": "Güney",
+   "b": "Larnaka'da trafik kazası: Motosiklet sürücüsü hastaneye kaldırıldı",
+   "s": "Larnaka'da pazar akşamı meydana gelen trafik kazasında bir motosiklet sürücüsü yaralanarak hastaneye sevk edildi.",
+   "p": [
+    "Güney Kıbrıs'ın Larnaka kentinde 13 Aralık Pazar günü akşam saatlerinde bir trafik kazası meydana geldi. Saat 19.00 sularında gerçekleşen olayda, bir motosiklet ile otomobil çarpıştı.",
+    "Kazanın ardından olay yerine sağlık ekipleri sevk edildi. Çarpışma sonucu yaralanan motosiklet sürücüsü, ilk müdahalenin ardından tedavi edilmek üzere hastaneye kaldırıldı.",
+    "Polis ekiplerinden yapılan açıklamada, kazanın meydana geliş şekli ve koşullarının henüz araştırıldığı belirtildi. Olayın nasıl gerçekleştiğine dair detaylı incelemeler devam ediyor.",
+    "Hastaneye kaldırılan motosiklet sürücüsünün sağlık durumuna ilişkin şu aşamada herhangi bir resmi bilgi paylaşılmadı. Larnaka Trafik Şube Müdürlüğü ekipleri bölgedeki çalışmalarını sürdürüyor."
+   ],
+   "n": [
+    "Bölgedeki trafik güvenliği ve sürücülerin dikkatli olması gerektiği konusunda uyarı niteliği taşıyor.",
+    "Larnaka bölgesindeki ulaşım güzergahlarında meydana gelen kazaların güncel takibi açısından önem arz ediyor."
+   ],
+   "t": "2026-12-13T17:33:32.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/08/asthenoforo2-1536x864-1-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-4txl25"
+   ]
+  },
   {
    "id": "gn-7zq545",
    "kat": "Güney",
@@ -5224,31 +5246,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1czo3cf"
-   ]
-  },
-  {
-   "id": "gn-17turlv",
-   "kat": "Güney",
-   "b": "IMF raporu Great Sea Interconnector projesinin ekonomik gerekçelerini güçlendiriyor",
-   "s": "Uluslararası Para Fonu (IMF) tarafından yayımlanan yeni bir çalışma, Güney Kıbrıs'ın elektrik izolasyonunu sona erdirmesinin ekonomik faydalarını ortaya koyarken, Vasilikos LNG terminalinin geleceğini de tartışmaya açıyor.",
-   "p": [
-    "Uluslararası Para Fonu (IMF) ekonomistlerinin Avrupa elektrik piyasalarının entegrasyonuna ilişkin yayımladığı kapsamlı çalışma, Great Sea Interconnector (GSI) projesi için bir dönüm noktası olabilir. Rapor, Güney Kıbrıs Sayıştay Başkanı'nın projeye dair çekincelerini dile getirdiği, deniz tabanı araştırmalarının kesintisiz sürdüğü ve Avrupa Yatırım Bankası'nın (EIB) değerlendirmesinin beklendiği bir dönemde yayımlandı.",
-    "Çalışma, Güney Kıbrıs'ın elektrik izolasyonunu sona erdirmesinin sağlayacağı ekonomik faydalara dair güçlü kanıtlar sunuyor. Araştırmaya göre, 2040 yılına kadar elektrik fiyatlarının baz senaryoya kıyasla yüzde 56 oranında düşebileceği öngörülüyor. Bu senaryoda, iç tüketimin yaklaşık yüzde 45'inin elektrik ithalatı ile karşılanması bekleniyor.",
-    "IMF'nin öngördüğü yüzde 56'lık fiyat düşüşü, nihai perakende tarifelerini değil, elektrik arz maliyetini kapsıyor. Tüketiciler ağ ücretleri, altyapı maliyetleri ve vergileri ödemeye devam edecek olsa da, toptan satış fiyatlarındaki düşüşün tüketicilere önemli bir tasarruf olarak yansıması bekleniyor. Ayrıca, düşük karbonlu elektrik üretiminin hızlandırıldığı senaryolarda dahi, enterkonnekte sistemin fiyatları yaklaşık yüzde 30 oranında düşürebileceği belirtiliyor.",
-    "Raporun en kritik sonuçlarından biri, Güney Kıbrıs'ın gelecekteki doğal gaz ihtiyacına yönelik. GSI projesinin hedeflenen miktarlarda elektrik sağlaması ve yenilenebilir enerji kapasitesinin artması durumunda, doğal gaz ihtiyacı dramatik şekilde azalabilir. Bu durum, Vasilikos LNG terminalinin ölçeği, maliyeti ve uzun vadeli ekonomik uygulanabilirliği konusunda temel soru işaretleri yaratıyor.",
-    "Doğal gaz tüketimi azaldıkça birim başına altyapı maliyetleri artacak ve bu da hem gaz hem de elektrik fiyatlarını yükseltebilecektir. Bu nedenle, Vasilikos terminalinin ikinci aşamasına yönelik sözleşme imzalanmadan önce, daha esnek ve düşük maliyetli LNG ithalat düzenlemelerinin değerlendirilmesi gerektiği vurgulanıyor. Güney Kıbrıs'ın arz güvenliği için gaza ihtiyacı olsa da, bu durum büyük miktarlarda gaz tüketilmesi gerektiği anlamına gelmiyor.",
-    "IMF'nin bulguları ile Sayıştay Başkanı'nın çekinceleri birbiriyle çelişmiyor; IMF ekonomik faydalara odaklanırken, Sayıştay projenin maliyetleri ve uygulama risklerini sorguluyor. EIB'nin yapacağı teknik ve ekonomik değerlendirme, projenin finansal uygulanabilirliğini netleştirecek. Sonuç olarak, elektrik üretimi, depolama ve iletim hatlarının birbirinden bağımsız değil, koordineli bir şekilde planlanması gerektiği ifade ediliyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın elektrik fiyatlarında 2040 yılına kadar %56'ya varan bir düşüş potansiyeli taşıyor.",
-    "Vasilikos LNG terminali gibi devasa altyapı yatırımlarının, değişen enerji stratejileri ışığında yeniden gözden geçirilmesi gerektiğini ortaya koyuyor.",
-    "Elektrik arzı, depolama ve iletimin bütüncül bir planlama ile yönetilmesinin önemini vurguluyor."
-   ],
-   "t": "2026-12-12T02:25:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/comment-GSI-Seabed-surveys-for-the-Great-sea-Interconnector-have-reportedly-been-progressing-without-interference-file-photo.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-17turlv"
    ]
   }
  ]
