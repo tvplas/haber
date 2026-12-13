@@ -657,7 +657,7 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
   <div class="ust-satir">
     <div>
       <h1 class="tv-marka"><img class="tv-logo-img" src="tvplas_logo.png" alt="TVPLAS" width="759" height="156"></h1>
-      <div class="bilgi">Canlı yayın · Kıbrıs, Türkiye ve dünyadan güncel haberler · <span id="zaman">yükleniyor…</span></div>
+      <div class="bilgi"><!-- 2026-12-13: canlı yayın kaldırıldı; geri gelince başa "Canlı yayın · " ekleyin -->Kıbrıs, Türkiye ve dünyadan güncel haberler · <span id="zaman">yükleniyor…</span></div>
     </div>
     <div class="iletisim">
       <!-- 2026-11-17 kullanıcı: sağ üstteki WhatsApp düğmesi kaldırıldı (ihbar hattı İLETİŞİM menüsünde) -->
@@ -1063,7 +1063,10 @@ document.getElementById("tamEkran").onclick = () => {
 // sayfa açılınca sessiz başlar); manşet slider'ı MANŞETLER menüsünde (eski CANLI YAYIN menüsünün yeri, data-k "Canlı").
 // Kapak görevi (?kapakcek) Facebook kapakları için eski düzeni görür: manşet sahnede kalır, yayın açılmaz.
 // Geri almak için CANLI_USTTE = false yapın ve menü düğmesini yeniden "CANLI YAYIN" (class menu-canli) yapın.
-const CANLI_USTTE = !KAPAK_MODU;
+// 2026-12-13 kullanıcı: "canlı yayını ileri bir tarihe kadar kaldır" -> CANLI_YAYIN_ACIK = false: oynatıcı yok, manşet üstte,
+// Yayın Akışı gizli, yayın indirilmez. Canlı yayın yeniden başlayınca true yapmak yeterli (önceki düzen aynen geri gelir).
+const CANLI_YAYIN_ACIK = false;
+const CANLI_USTTE = CANLI_YAYIN_ACIK && !KAPAK_MODU;
 const canliCerceve = document.getElementById("canliCerceve");
 if (!CANLI_USTTE) canliCerceve.remove();
 let canliAcik = false, canliSayfa = null;
@@ -2306,7 +2309,8 @@ if (CANLI_USTTE) {
   }, true);
 }
 // Yayın akışındaki "Şu an yayında" da canlı yayını açar; portal.../tvplas.html#canli bağlantısı doğrudan canlı yayınla açılır
-const canliMenuAc = () => CANLI_USTTE ? canliCerceve.scrollIntoView({ behavior: "smooth", block: "center" })
+if (!CANLI_YAYIN_ACIK) { const a = document.querySelector(".sahne-yan .akis"); a.hidden = true; a.style.display = "none"; }
+const canliMenuAc = () => !CANLI_YAYIN_ACIK ? undefined : CANLI_USTTE ?canliCerceve.scrollIntoView({ behavior: "smooth", block: "center" })
   : document.querySelector('.menu button[data-k="Canlı"]').click();
 const simdiKutu = document.getElementById("simdi");
 simdiKutu.classList.add("tikla"); simdiKutu.title = "Canlı yayını izle"; simdiKutu.onclick = canliMenuAc;
