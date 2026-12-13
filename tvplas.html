@@ -2735,7 +2735,9 @@ async function yukle(sessiz) {
       fetch(CANLI_SUNUCU + "/haber/fb_sayfa.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
       // 2026-12-04: yedeğin de hafif kopyası (bölüm başına en yeni 40 + eskilerin kaynak kimlikleri ku); yoksa tam dosya
       fetch("tvplas_yedek_hafif.json?t=" + Date.now()).then(r => r.ok ? r.json() : Promise.reject())
-        .catch(() => fetch("tvplas_yedek.json?t=" + Date.now()).then(r => r.ok ? r.json() : {})).catch(() => ({}))]);
+        .catch(() => fetch("tvplas_yedek.json?t=" + Date.now()).then(r => r.ok ? r.json() : {})).catch(() => ({})),
+      // 2026-12-14 kullanıcı: yönetim kartında her içerikte Sil -> silinen (gizlenen) içeriklerin kimlikleri (muzik_liste.py yazar)
+      fetch(CANLI_SUNUCU + "/gizli/gizli.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : []).catch(() => [])]);
     ekSoz.catch(() => {});
     const r = await fetch(API + "?ziyaret=" + (sayilacakMi() ? "1" : "0"));
     const veri = await r.json();
@@ -2766,7 +2768,8 @@ async function yukle(sessiz) {
     }
     // Etkinlikler bölümü kaldırıldı: sunucunun önbelleğinden gelebilecek eski etkinlik haberleri atlanır
     const vh = veri.videoHaber || {};
-    const [elleYazi, sunucuJson, yazarJson, fbJson, yedekJson] = await ekSoz;
+    const [elleYazi, sunucuJson, yazarJson, fbJson, yedekJson, gizliJson] = await ekSoz;
+    const gizli = new Set((Array.isArray(gizliJson) ? gizliJson : []).map(x => x.id));
     // 2026-11-19 kullanıcı: Facebook Sayfamızdaki (TVplas Production) Kıbrıs paylaşımları Kıbrıs bölümünde.
     // Sunucu (fb_sayfa.py) 20 dakikada bir okur, videolu paylaşımları almaz. Tıklanınca metin portal penceresinde,
     // "Facebook'taki paylaşımı aç" ile asıl paylaşım açılır.
@@ -2857,6 +2860,7 @@ async function yukle(sessiz) {
       ...tum.filter(h => h.kat !== "Kıbrıs"), ...thYazi.filter(h => h.kat !== "Kıbrıs"), ...tvh.filter(h => h.v)];   // TVplas Haber menüsünde yalnızca video haberler
     // 2026-11-19 kullanıcı: "kıbrıs haberleri içine video haber koyma" -> videolu haberler Kıbrıs menüsünde yok
     // 2026-11-22 kullanıcı: yönetim panelinden kendi eklediğimiz videolu haberler (benim) Kıbrıs menüsünde çıkar; kural yalnızca otomatik gelenler için
+    if (gizli.size) haberler = haberler.filter(h => !gizli.has(kimlik(h)));   // 2026-12-14: yönetim kartından silinenler (24 sınırından önce: menü bir sonrakiyle dolar)
     haberler = haberler.filter(h => h.kat && (VIDEO_HABER_ACIK || !(h.v || h.vu || h.kat === "Video")) && (!(h.kat === "Kıbrıs" && (h.v || h.vu)) || benim.includes(h)));   // 2026-11-24: menüsü olmayan haber hiçbir menüde çıkmaz
     // 2026-11-19 kullanıcı: "kıbrıs haberleri neden 24 adet değil?" -> son teklemesi 24'e kesmeden ÖNCE yapılır
     // (önceden kesimden sonra yapılıyordu, atılan benzerler yüzünden menü 21'e düşüyordu)
