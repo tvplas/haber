@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-13T10:25:41.283Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-13T10:38:59.226Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-1ouu8o5",
+   "kat": "Güney",
+   "b": "Yunan heyeti 1974'te ölen askerlerin kemiklerini incelemek üzere Güney Kıbrıs'a geliyor",
+   "s": "Yunanistan Milli Savunma Bakanlığı heyeti, 1974'te Güney Kıbrıs'ta hayatını kaybeden 30'u aşkın Yunan askerine ait kemiklerin kimlik tespit çalışmalarını yerinde incelemek üzere adaya geliyor.",
+   "p": [
+    "Yunanistan Milli Savunma Bakanlığı'ndan bir heyet, 1974 yılındaki askeri harekat sırasında adada yaşamını yitiren 30'dan fazla Yunan askerinin kalıntılarına odaklanmak amacıyla pazartesi günü Güney Kıbrıs'ı ziyaret edecek.",
+    "Heyet, Rum Başkanlık Komiseri Marios Harçotis eşliğinde Kıbrıs Antropoloji Laboratuvarı ile Nöroloji ve Genetik Enstitüsü'nü (CING) ziyaret ederek yürütülen özel incelemelerdeki ilerleme hakkında doğrudan bilgi alacak.",
+    "Söz konusu kemikler 1980'li yıllarda Lakatamya askeri mezarlığından çıkarılmıştı. Ancak kalıntıların maruz kaldığı kimyasallar mevcut genetik materyale zarar verdiği için geleneksel yöntemlerle kimlik tespiti yapılması imkansız hale gelmişti.",
+    "Güney Kıbrıs yönetiminin sağladığı 1 milyon euroluk yatırımın ardından enstitü, kitlesel paralel dizileme de dahil olmak üzere daha modern ve özel analiz yöntemlerini devreye sokma imkanına kavuştu.",
+    "Rum Başkanlık Komiseri Marios Harçotis, elde edilen ilk sonuçların cesaret verici olduğunu belirterek, kimlik tespitlerinin 2027 yılı içerisinde tamamlanabileceğine dair temkinli bir iyimserlik oluştuğunu dile getirdi.",
+    "Açıklanan verilere göre, kayıp statüsündeki toplam 77 Yunan askerinden şu ana kadar 40'ının kimliği tespit edilirken, geriye kalan 37 askerin akıbeti ise henüz netlik kazanmadı."
+   ],
+   "n": [
+    "1980'lerde çıkarılan ve kimyasallar nedeniyle bugüne kadar tanımlanamayan kalıntıların tespiti için yeni genetik yöntemler devreye giriyor.",
+    "1 milyon euroluk teknoloji yatırımıyla kimlik tespitlerinin 2027 yılı içinde neticelenmesi hedefleniyor.",
+    "Kayıp olan 77 Yunan askerinden akıbeti hala belirsiz olan 37'si için süreç yeniden hız kazanıyor."
+   ],
+   "t": "2026-12-13T10:34:03.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2018/06/cmp.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1ouu8o5"
+   ]
+  },
   {
    "id": "gn-1veijp9",
    "kat": "Güney",
@@ -5242,32 +5267,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "b5e7mo"
-   ]
-  },
-  {
-   "id": "gh-ou321z",
-   "kat": "Kıbrıs",
-   "b": "Günay Kibrit'ten Yeni Hükümet ve Belediye Başkanlarına Eşitlik Çağrısı",
-   "s": "6 Aralık seçimlerinin ardından yeni yönetime seslenen Günay Kibrit, engelli bireylerin haklarının korunması ve yaşam koşullarının iyileştirilmesi için somut adımlar atılmasını istedi.",
-   "p": [
-    "Günay Kibrit, 6 Aralık seçimleri sonrası göreve gelecek olan yeni hükümet ve belediye başkanlarına yönelik beklentilerini paylaştı. Yazılı bir açıklama yapan Kibrit, seçilen tüm temsilcilere görevlerinde başarılar dilerken engelli bireylerin sorunlarının ertelenemeyecek kadar kritik olduğunu hatırlattı.",
-    "Engelli bireylerin toplumsal yaşamın her alanında özgür, onurlu, bağımsız ve eşit şekilde yer almasının hem yerel hem de merkezi yönetimlerin temel sorumluluğu olduğunu belirten Kibrit, “Bizler ayrıcalık değil eşitlik, yardım değil hak, geçici çözümler değil sürdürülebilir politikalar talep ediyoruz.” ifadelerini kullandı.",
-    "Yeni hükümetten beklentilerini detaylandıran Kibrit; engelli hakları mevzuatının Birleşmiş Milletler Engelli Hakları Sözleşmesi ilkelerine göre yeniden düzenlenmesini, bütçesi ve takvimi belli, ölçülebilir hedefleri olan ulusal bir eylem planının hazırlanmasını istedi. Ayrıca kamu ve özel sektörde istihdam olanaklarının artırılması, istihdam yükümlülüklerinin etkin denetlenmesi ve sosyal desteklerin güncel ekonomik koşullara uygun hale getirilmesi çağrısında bulundu.",
-    "Sağlık, rehabilitasyon, fizik tedavi, psikolojik destek ile ortez, protez ve yardımcı cihaz hizmetlerine eşit erişimin sağlanması gerektiğini belirten Kibrit, okul öncesinden yükseköğretime kadar kapsayıcı eğitim politikalarının etkin biçimde uygulanmasını talep etti. Bağımsız yaşamı destekleyen evde destek, kişisel asistanlık ve toplum temelli hizmet modellerinin geliştirilmesinin yanı sıra kamu binalarının, ulaşım sistemlerinin ve dijital kamu hizmetlerinin erişilebilir kılınmasını istedi.",
-    "Engelli bireylerin afet ve acil durum planlarına dahil edilmesinin önemine değinen Kibrit, engelli örgütlerinin karar alma süreçlerinde ve yasal düzenlemelerde etkin şekilde yer alması gerektiğini ifade etti. Belediye başkanlarından ise her belediyenin bütçelendirilmiş ve takvimlendirilmiş bir erişilebilirlik eylem planı hazırlamasını beklediklerini açıkladı.",
-    "Belediye hizmet binalarının, parkların, plajların, yolların, kaldırımların ve yaya geçitlerinin herkes için erişilebilir olması gerektiğini vurgulayan Kibrit, yeni yapıların ruhsatlandırılması ve mevcutların denetiminde standartların eksiksiz uygulanmasını istedi. Erişilebilir toplu taşıma ve alternatif ulaşım hizmetlerinin geliştirilmesi, engelli park yerlerinin denetimi ve kültürel, sportif, sosyal etkinliklerin eşit katılıma uygun düzenlenmesi gerektiğini belirtti.",
-    "Belediyelerin dijital hizmetleri ile internet sitelerinin erişilebilirlik standartlarına uygun hale getirilmesini, engelli örgütleriyle sürdürülebilir iş birliği mekanizmaları kurulmasını ve bütçeden özel kaynak ayrılmasını isteyen Kibrit, ilerlemelerin yıllık olarak kamuoyuyla paylaşılmasını talep etti. Göreve gelenlerin ilk 100 gün içinde engelli örgütleriyle buluşup somut bir takvim oluşturmasını beklediklerini söyleyen Kibrit, “Eşitlik ve kapsayıcılık, yönetimlerin görev süreleri boyunca uygulamakla yükümlü oldukları temel ilkelerdir. Artık beklentimiz yeni vaatler değil, somut adımlar ve ölçülebilir sonuçlardır.” dedi."
-   ],
-   "n": [
-    "Engelli bireylerin toplumsal hayata tam ve eşit katılımı için gerekli olan yasal ve fiziksel düzenlemelerin altını çiziyor.",
-    "Yeni yönetimlerin ilk 100 günündeki önceliklerini belirlemeleri için somut bir yol haritası sunuyor.",
-    "Sadece vaatlerle değil, ölçülebilir sonuçlar ve bütçelendirilmiş planlarla gerçek bir değişim hedefleniyor."
-   ],
-   "t": "2026-12-11T16:03:00.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/2ccd7dce-48e2-4a50-82ff-fa5b3b0fb496.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "ou321z"
    ]
   }
  ]
