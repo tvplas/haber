@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-13T07:23:16.050Z",
+ "guncel": "2026-12-13T07:39:03.179Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-u50yj4",
+   "kat": "Güney",
+   "b": "Vasiliko davasında İoannis Kontonis'in tutukluluk süresi uzatıldı",
+   "s": "Avrupa Savcılığı tarafından yürütülen Vasiliko terminali soruşturması kapsamında, iş insanı İoannis Kontonis'in tutukluluk süresi 4 gün daha uzatıldı.",
+   "p": [
+    "Avrupa Savcılığı (EPPO) tarafından yürütülen Vasiliko terminali projesine ilişkin soruşturma kapsamında, İoannis Kontonis'in gözaltı süresi 4 gün daha uzatıldı. Karar, Lefkoşa Bölge Mahkemesi'nde gerçekleştirilen duruşma sonucunda alındı.",
+    "Mahkeme, Rum Polisi Ekonomik Suçlarla Mücadele Şubesi'nin sunduğu tutukluluk süresinin uzatılması talebini onayladı. Bu gelişme, Kontonis'in 2 Aralık tarihinde Limasol'da gerçekleştirilen bir operasyonla gözaltına alınmasının ardından tutukluluk süresinin ikinci kez uzatılması anlamına geliyor.",
+    "Söz konusu operasyon, Avrupa Savcılığı'nın talimatları doğrultusunda Rum Polisi ekipleri tarafından yürütülmüştü. 64 yaşındaki Yunanistan vatandaşı iş insanı Kontonis, Vasiliko'daki doğal gaz altyapı çalışmalarını üstlenen Çinli konsorsiyuma taşeronluk hizmeti veren iki şirketi üzerinden yürüttüğü faaliyetler nedeniyle mercek altına alındı.",
+    "İoannis Kontonis'in, bu taşeronluk hizmetleri karşılığında toplam 20 milyon Euro tutarında bir ödeme aldığı iddia ediliyor. Avrupa Savcılığı, söz konusu ödemelerin yasal dayanaklarını ve projedeki usulsüzlük iddialarını detaylı bir şekilde araştırmaya devam ediyor."
+   ],
+   "n": [
+    "Vasiliko terminali projesindeki yolsuzluk iddialarının Avrupa Savcılığı tarafından titizlikle takip edildiğini gösteriyor.",
+    "Projenin finansmanında kullanılan 20 milyon Euro'luk kaynağın akıbeti, kamu kaynaklarının kullanımı açısından önem taşıyor.",
+    "Soruşturmanın kapsamı, uluslararası iş birlikleri ve taşeronluk süreçlerindeki şeffaflık tartışmalarını gündeme getiriyor."
+   ],
+   "t": "2026-12-13T07:33:46.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/vasiliko.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-u50yj4"
+   ]
+  },
   {
    "id": "gn-10b5dct",
    "kat": "Güney",
@@ -97,6 +120,54 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-5gkr6n"
+   ]
+  },
+  {
+   "id": "gn-1d5n3qi",
+   "kat": "Güney",
+   "b": "DigiPol platforması ile polis hizmetlerinde dijitalleşme dönemi",
+   "s": "Güney Kıbrıs'ta hizmete giren DigiPol dijital portalı, altı ayda 26 bin işlemi tamamlayarak vatandaşların polis merkezlerine gitme zorunluluğunu ortadan kaldırdı.",
+   "p": [
+    "Güney Kıbrıs'ta polis teşkilatının dijital portalı DigiPol, faaliyete geçişinin altıncı ayını doldurdu. Bu süre zarfında vatandaşlar, belirli işlemler için polis merkezlerine gitmek yerine yaklaşık 26 bin dijital işlem gerçekleştirdi.",
+    "Portalın sorumlusu 2. Sınıf Emniyet Müdürü Hrisov Angeli, platform üzerinden sunulan hizmetler arasında en çok tercih edilenin sabıka kayıt belgesi olduğunu belirtti. Şu ana kadar platform aracılığıyla yaklaşık 24 bin sabıka kaydı başvurusu yapıldı.",
+    "Hrisov Angeli, sabıka kaydı sürecinin tamamen otomatikleştirildiğini ve sistemlerin polis müdahalesi olmaksızın birbiriyle iletişim kurduğunu açıkladı. Bu sayede vatandaşlar, taleplerine yaklaşık üç dakika içinde yanıt alabiliyor.",
+    "Sabıka kayıt belgesi, işe alım süreçlerinde işverenler, çeşitli izinlerin alınması için işletmeler ve Güney Kıbrıs'ta yaşamış olup kendi ülkelerinde bu belgeye ihtiyaç duyan üçüncü ülke vatandaşları tarafından sıklıkla talep ediliyor.",
+    "DigiPol yalnızca sabıka kaydı ile sınırlı kalmıyor; avukatlar ve sigorta şirketleri gibi organize gruplara da hizmet veriyor. Platform üzerinden trafik kazalarına ilişkin polis raporları alınabiliyor ve ceza davalarındaki sanıklar için tanık materyallerine erişim sağlanabiliyor.",
+    "Sistem, elektronik ödeme imkanı sunarken, işlemler tamamlandığında vatandaşlara bildirim gönderiliyor. Kullanıcılar, telefonla aramak veya polis merkezine gitmek zorunda kalmadan yanıtlarını platform üzerinden takip edebiliyor.",
+    "Hrisov Angeli, 2027 yılı itibarıyla yeni bir program dönemine girileceğini ve Avrupa Birliği fonlarıyla platformun daha da geliştirilmesinin hedeflendiğini belirtti. DigiPol, pandemi sonrası dönemde kamu hizmetlerinde fiziksel teması azaltmak amacıyla İyileştirme ve Dayanıklılık Planı kapsamında hayata geçirilmişti."
+   ],
+   "n": [
+    "Vatandaşların polis merkezlerine gitmeden, sadece üç dakika gibi kısa bir sürede sabıka kaydı gibi resmi belgeleri alabilmesini sağlar.",
+    "Bürokrasiyi azaltarak hem vatandaşların zaman kazanmasına hem de polis personelinin iş yükünün hafiflemesine yardımcı olur.",
+    "Dijitalleşme sayesinde kamu hizmetlerine erişimi kolaylaştırarak, fiziksel temas gerektirmeyen şeffaf bir işlem süreci sunar."
+   ],
+   "t": "2026-12-13T06:59:22.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/digipol-dyo.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1d5n3qi"
+   ]
+  },
+  {
+   "id": "gn-xmo2l3",
+   "kat": "Güney",
+   "b": "Troodos bölgesinde yollar tehlikeli: Görüş mesafesi düşük ve buzlanma var",
+   "s": "Troodos bölgesinde etkili olan olumsuz hava koşulları nedeniyle yollar kayganlaştı, sürücülere dikkatli olmaları çağrısı yapıldı.",
+   "p": [
+    "Troodos bölgesinde etkisini sürdüren olumsuz hava koşulları, ulaşım ağını olumsuz yönde etkiledi. Bölgedeki yolların kayganlaşması ve tehlikeli bir hale gelmesi nedeniyle sürücülerin dikkatli olması gerektiği belirtildi.",
+    "Bölgede hakim olan yoğun sis, görüş mesafesini ciddi oranda kısıtlıyor. Ayrıca yol ağının bazı noktalarında buzlanma meydana geldiği gözlemleniyor.",
+    "Yetkililer, sürücülerin son derece dikkatli hareket etmeleri gerektiğini vurguladı. Araçların düşük hızda sürülmesi, önündeki araçla güvenli takip mesafesinin korunması ve kısa farların açık tutulması hayati önem taşıyor.",
+    "Yapılan bu bilgilendirme, saat 08:40 itibarıyla yol ağındaki mevcut durumu yansıtmaktadır. Polis ekipleri, hava koşullarının değişken yapısı nedeniyle yol durumunun her an değişebileceği konusunda uyarıda bulundu."
+   ],
+   "n": [
+    "Bölgedeki buzlanma ve yoğun sis, trafik kazası riskini artırdığı için sürücülerin can güvenliği açısından kritik önem taşımaktadır.",
+    "Hava koşullarının anlık değişebilmesi, bölgeyi kullanacak olanların yola çıkmadan önce güncel durumu kontrol etmesini zorunlu kılmaktadır."
+   ],
+   "t": "2026-12-13T06:53:42.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/02/624084805_1245024910747317_8859018052910473715_n.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-xmo2l3"
    ]
   },
   {
@@ -5208,83 +5279,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1gy95sn"
-   ]
-  },
-  {
-   "id": "gn-fv3bgv",
-   "kat": "Güney",
-   "b": "Rum Yönetimi'nde Engelli Mahkumların Bakımı Diğer Mahkumlara Kaldı",
-   "s": "Yönetim ve İnsan Hakları Koruma Komiseri Maria Stylianou-Lottidou, Merkezi Hapishaneler'deki engelli mahkumların temel ihtiyaçlarının uzman personel eksikliği nedeniyle diğer mahkumlar tarafından karşılandığını açıkladı.",
-   "p": [
-    "Yönetim ve İnsan Hakları Koruma Komiseri Maria Stylianou-Lottidou, Merkezi Hapishaneler'de fiziksel engelli veya hareket kabiliyeti kısıtlı kişilerin tutukluluk koşullarına ilişkin ciddi sorunlar olduğunu belirtti. Komiser, uzman personel ve uygun altyapı eksikliğinin bu sorunlara yol açtığını vurgulayan bir açıklama yaptı.",
-    "Konu, Mart 2025'te tahliye edilen eski bir mahkumun şikayeti üzerine yeniden gündeme geldi. Söz konusu kişi, \"Engelli olan ve günlük ihtiyaçlarını karşılayamayan, hatta kendi başlarına giyinemeyen mahkumlar vardı. Uzman bakıcılar olmadığı için bu kişilerin günlük ihtiyaçları diğer mahkumlar tarafından karşılanıyordu\" şeklinde beyanda bulundu.",
-    "Komiser Lottidou, Merkezi Hapishaneler'de durumları nedeniyle temel ihtiyaçlarını karşılamak için günlük desteğe muhtaç kişilerin bulunduğunu ifade etti. Hapishane Dairesi Yönetimi'nin, engelli veya hareket kabiliyeti kısıtlı mahkumlar için 24 saat kesintisiz gözetim ve bakım sağlayacak personelin bulunmadığını onayladığı belirtildi.",
-    "Personel eksikliği nedeniyle bez değişimi, banyo, beslenme, sıvı alımı ve ilaç kullanımı gibi temel hizmetlerin sağlanamadığı kaydedildi. Lottidou, uygun altyapı eksikliği ve mahkumların üçüncü kişilere bağımlılığının, engellilik nedeniyle ayrımcılık yasağı ve Avrupa İnsan Hakları Sözleşmesi'nin 3. maddesiyle çeliştiğini savundu.",
-    "Rum Yönetimi'nin yeni hapishaneler inşa etme planları kapsamında Lottidou, yeni tesislerin tasarım aşamasından itibaren erişilebilirlik ve engelli ihtiyaçlarına uygun olması gerektiğini önerdi. Ayrıca, Merkezi Hapishaneler'de teknik olarak mümkün olan yerlerde, özellikle hijyen alanlarına erişimi artıracak küçük ölçekli düzenlemelerin öncelikle yapılması istendi.",
-    "Adalet ve Kamu Düzeni Bakanlığı'nın; Sağlık Bakanlığı, Sosyal Refah Bakan Yardımcılığı ve Hapishane Dairesi ile iş birliği yaparak kişisel ve hemşirelik bakımı için özel bir protokol hazırlaması önerildi. Bu protokolün; sorumlu kurumları, bildirim süreçlerini, müdahale sürelerini ve eğitimli personelin koğuşlara erişimini net bir şekilde belirlemesi gerektiği vurgulandı.",
-    "Bakım sorumluluğunun diğer mahkumlara veya gardiyanlara devredilmemesi için her mahkuma özel değerlendirme yapılması ve bireysel bakım planları oluşturulması gerektiği belirtildi. Ayrıca, tekerlekli sandalye ve hareket yardımcıları gibi ekipmanların sağlanması, yatalak hastalar için uygun alanlar oluşturulması ve süreçleri takip edecek bir irtibat görevlisinin atanması tavsiye edildi."
-   ],
-   "n": [
-    "Engelli mahkumların temel insan haklarının ve onurunun korunması gerekliliği.",
-    "Rum Yönetimi'nin hapishane koşullarının uluslararası sözleşmelere uyumsuzluğu.",
-    "Yeni inşa edilecek hapishanelerde benzer altyapı hatalarının önlenmesi hedefi."
-   ],
-   "t": "2026-12-11T15:07:40.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2018/08/kentrikes-fylakes-345-0-3-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-fv3bgv"
-   ]
-  },
-  {
-   "id": "gn-1wyjbbq",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs Gençlik Senfoni Orkestrası'nın \"La Traviata\" Gösterimi Tarihi Rekora İmza Attı",
-   "s": "Güney Kıbrıs Gençlik Senfoni Orkestrası tarafından sahnelenen \"La Traviata\" operası, bilet satışlarında kurum tarihinin en yüksek gelirini elde ederek büyük bir başarıya imza attı.",
-   "p": [
-    "Giuseppe Verdi'nin \"La Traviata\" operası, Güney Kıbrıs Gençlik Senfoni Orkestrası tarafından Lefkoşa'nın güneyindeki Belediye Tiyatrosu'nda sahnelendi. İki gece boyunca gerçekleştirilen gösterimlerin her ikisinde de tüm biletler tükendi. Bu performanslar, Kıbrıs Senfoni Orkestrası Vakfı'nın yirmi yıllık tarihinde bilet satışlarından elde edilen en yüksek geliri sağladı.",
-    "Vakıf Yönetim Kurulu Başkanı Marios Ioannou Elia, bu yapımın orkestra için önemli bir dönüm noktası olduğunu belirtti. Elia, Alfredo rolünü canlandıran sanatçı dışındaki tüm şarkıcıların Güney Kıbrıslı olduğunu vurguladı. Gösterimler sırasında izleyicilerin eserin gelişimini takip edebilmesi için Yunanca ve İngilizce altyazılar kullanıldı.",
-    "Yönetim Kurulu Başkanı Marios Ioannou Elia, \"La Traviata\"nın vakfın yirmi yıllık faaliyet süresinde önemli bir adım olduğunu ifade etti. Vakfın temel hedefinin her iki yılda bir opera prodüksiyonu gerçekleştirmek olduğunu dile getiren Elia, bu sayede Güney Kıbrıslı genç lirik şarkıcıların ve müzisyenlerin uluslararası repertuvarın önemli eserlerinde çalışma fırsatı bulacağını söyledi.",
-    "Genç müzisyenlerin tam teşekküllü bir sahne prodüksiyonunda yer almasının büyük önem taşıdığını belirten Elia, bu deneyimin şarkıcılarla koordinasyon kurma ve orkestra içinden sahne aksiyonunu takip etme imkanı sunduğunu aktardı. Elia ayrıca, izleyici ilgisinin bilet gelirlerini artırarak daha büyük ölçekli projelerin ve faaliyetlerin desteklenmesi için uygun ortamı oluşturduğunu altını çizdi.",
-    "Vakfın öncelikleri arasında izleyicilerin sunulan eserlerle olan bağını güçlendirmek de yer alıyor. Bu kapsamda, gösterim öncesinde dinleyicilerin eserin hikayesi ve müziği hakkında bilgi sahibi olmalarını sağlayan tanıtım sunumları düzenleniyor. Yönetim Kurulu Başkanı, prodüksiyona katkı sağlayan herkese ve iki gece boyunca Lefkoşa'nın güneyindeki Belediye Tiyatrosu'nu dolduran izleyicilere teşekkürlerini sundu.",
-    "Güney Kıbrıs Gençlik Senfoni Orkestrası'nın etkinlikleri, 12 Aralık Cumartesi günü Akropolis Lise Tiyatrosu'nda düzenlenecek \"Sahnede Mükemmeliyet\" etkinliği ile devam edecek. Bu programda Rum Yönetimi'nin İlk Hanımı, orkestranın üstün başarı gösteren müzisyenlerini ödüllendirecek. Ayrıca bu yıl ilk kez \"Yılın Müzisyeni Ödülü\" verilerek yeni bir gelenek başlatılacak.",
-    "Ödül töreninin ardından orkestranın 2027 yılına ait sanatsal programı resmi olarak tanıtılacak. Marios Ioannou Elia, \"La Traviata\"nın başarısının, genç müzisyenlere büyük bir prodüksiyonun sorumluluğu verildiğinde neler yapabileceklerini kanıtladığını belirtti. Elia, ödüllerle sadece başarılı performansların değil, aynı zamanda müzisyenlerin gösterdiği sistematik çabanın, çalışmanın ve sorumluluk bilincinin takdir edilmesinin hedeflendiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta genç müzisyenlerin uluslararası eserlerle deneyim kazanması ve sektörel gelişimleri destekleniyor.",
-    "Kültürel etkinliklerin yüksek finansal başarı yakalaması, gelecekteki daha büyük ölçekli sanat projelerine imkan tanıyor.",
-    "Yeni ödül sistemleri ve sanatsal programlarla genç yeteneklerin teşvik edilmesi amaçlanıyor."
-   ],
-   "t": "2026-12-11T15:05:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/573827/4e7c74fe_f70e_48e1_9851_d0519f66215e.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1wyjbbq"
-   ]
-  },
-  {
-   "id": "gh-1va8cne",
-   "kat": "Kıbrıs",
-   "b": "Ahmet Serdaroğlu: 28 Milletvekiliyle İstikrarlı Hükümet Kurulabilir",
-   "s": "Kamu-İş ve Hür-İş Başkanı Ahmet Serdaroğlu, istikrarlı bir yönetim için geniş tabanlı koalisyonun şart olmadığını ve 28 milletvekilinin desteğinin yeterli olacağını belirtti.",
-   "p": [
-    "Kamu İşçileri Sendikası (Kamu-İş) ve Hür İşçi Sendikaları Federasyonu (Hür-İş) Başkanı Ahmet Serdaroğlu, hükümet kurma süreçlerine dair değerlendirmelerde bulundu. Serdaroğlu, istikrarlı bir hükümetin tesisi için geniş tabanlı bir koalisyonun zorunlu olmadığını ifade etti.",
-    "Seçim sonrası hükümet arayışları, ekonomik problemler ve siyasi partilere yönelik eleştirilerini dile getiren Serdaroğlu, 28 milletvekilinin desteğiyle de ülkenin yönetilebileceğini savundu. Bu konuda, “28 ile istikrarlı hükümet olur. Yeter ki niyetler tamam olsun” diyerek ortak iradenin belirleyici olduğunu vurguladı.",
-    "Ulusal Birlik Partisi (UBP) ve Yeniden Doğuş Partisi'nin (YDP) yeniden hükümete dahil edilmesine karşı olduğunu belirten Serdaroğlu, YDP'nin geçmişteki hükümetten çekilme kararlarının uygulanmadığına dikkat çekti. Bu durumun sorumlularının hesap vermesi gerektiğini söyleyen Serdaroğlu, her iki partinin de yeni yönetimde yer almaması gerektiğini yineledi.",
-    "Yeni kurulacak hükümetin ciddi ekonomik ve mali sorumluluklarla karşılaşacağını ifade eden Serdaroğlu, devletin tahsil edemediği alacakların ve teşvik adı altında verilen vergi muafiyetlerinin sorgulanmasını istedi. Önceki yönetime yönelttikleri soruları yeni hükümete de yönelteceklerini belirterek, “Sözde teşvik adı altında vergi muafiyetlerini ne yapacaksınız?” sorusunu sordu.",
-    "Ekonomik sıkıntıların aşılması adına kamu maliyesindeki uygulamaların yeniden gözden geçirilmesi gerektiğini savunan Serdaroğlu, UBP içerisindeki siyasi yapıya da yönelik eleştirilerde bulundu. Milletvekillerinin kendi konumlarını korumak için birlikte hareket ettiklerini ve yeni adayların siyasi çıkarlar doğrultusunda kullanıldığını ileri sürdü.",
-    "UBP'deki gençlerin mevcut yapıyı sorgulaması gerektiğini belirten Serdaroğlu, partideki genel başkanlık tartışmalarına da değindi. Faiz Sucuoğlu'nun yeniden UBP Genel Başkanı olabileceği yönündeki tartışmalar hakkında, sadece genel başkanın değişmesinin partideki mevcut zihniyeti değiştirmeyeceği görüşünü paylaştı."
-   ],
-   "n": [
-    "Hükümet kurma sürecinde milletvekili sayısı ve koalisyon yapısına dair alternatif bir görüş sunması.",
-    "Kamu maliyesi, vergi muafiyetleri ve devlet alacakları konusundaki denetim çağrıları.",
-    "UBP ve YDP'nin yönetimdeki rolüne ve parti içi yapılarına yönelik sert eleştiriler."
-   ],
-   "t": "2026-12-11T15:04:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/gorsel-2026-12-11-171312386.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1va8cne"
    ]
   }
  ]
