@@ -697,13 +697,17 @@ function reklamBolumu(liste) {
 // 2026-12-14 kullanıcı: "Yayındakiler listesinde MÜZİK menüsü yok" -> portalın MÜZİK menüsündeki şarkı ve klipler
 // (muzik/sarkilar.json; e-tabloda değil) ayrı başlık altında. Kullanıcı kuralı: bu menüden şarkı silinmez, bu yüzden Sil düğmesi yok;
 // her satırda dinle/izle bağlantısı var. Yeni şarkı/klip sarkilar.json'a eklenir.
+// 2026-12-14 (aynı gün) kullanıcı: "silme düğmesi de ekleyiniz" -> liste sunucuda; Sil, sunucudaki muzik_liste.py'ye gider
+// (şifre orada yönetim girişiyle doğrulanır; video silinmez, sunucuda SILINEN klasörüne taşınır).
+const MUZIK_SUNUCU = "https://2-29-142-134.sslip.io";
 async function muzikBolumu(yer) {
   const alt = document.createElement("h3");
   alt.style.cssText = "margin:22px 0 2px;font-size:16px;color:var(--vurgu);border-bottom:2px solid var(--vurgu);padding-bottom:4px";
   alt.textContent = "🎵 Müzik";
   yer.append(alt);
   try {
-    const r = await fetch("muzik/sarkilar.json", { cache: "no-cache" });
+    const r = await fetch(MUZIK_SUNUCU + "/muzik/sarkilar.json", { cache: "no-cache" });
+    if (!r.ok) throw new Error("sunucu " + r.status);
     const liste = await r.json();
     alt.textContent = "🎵 Müzik (" + liste.length + ")";
     liste.forEach(s => {
@@ -718,7 +722,22 @@ async function muzikBolumu(yer) {
       b.querySelector(".t").textContent = (s.t ? tarihYaz(s.t) + " · " : "") + s.kim;
       const a = Object.assign(document.createElement("a"), { href: s.v || s.s, target: "_blank", rel: "noopener", textContent: s.v ? "İzle" : "Dinle" });
       a.style.cssText = "padding:6px 12px;font-size:14px;color:var(--vurgu);text-decoration:none;font-weight:600;flex:none";
-      d.append(img, b, a);
+      const sil = document.createElement("button");
+      sil.textContent = "Sil";
+      sil.onclick = async () => {
+        if (!confirm("\"" + s.ad + "\" MÜZİK menüsünden silinsin mi? Portaldan hemen kalkar.")) return;
+        sil.disabled = true;
+        try {
+          const c = await (await fetch(MUZIK_SUNUCU + "/muzik-api/sil", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ sifre, ad: s.ad }) })).json();
+          if (!c.tamam) throw new Error(c.hata || "Silinemedi");
+          d.remove();
+          alt.textContent = "🎵 Müzik (" + c.kalan + ")";
+        } catch (e) {
+          alert("Silinemedi: " + e.message);
+          sil.disabled = false;
+        }
+      };
+      d.append(img, b, a, sil);
       yer.append(d);
     });
   } catch (e) {
