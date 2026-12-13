@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-13T15:51:34.905Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-13T16:37:29.096Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-10idixk",
+   "kat": "Güney",
+   "b": "65 Yaş Üstünde Hobiler Mutluluğu Artırıyor ve Depresyon Belirtilerini Azaltıyor",
+   "s": "16 ülkede 93 binden fazla kişinin verileriyle yapılan kapsamlı araştırma, hobi edinmenin 65 yaş üzerindeki bireylerde yaşam doyumunu artırdığını ve depresif belirtileri hafiflettiğini ortaya koydu.",
+   "p": [
+    "\"Nature Medicine\" dergisinde yayımlanan uluslararası bir araştırma, 65 yaş üzerindeki bireylerin serbest zaman etkinlikleriyle ilgilenmesinin ruhsal iyilik halini güçlendirdiğini gösterdi. Araştırmacılar; Amerika Birleşik Devletleri, Çin, Japonya ve pek çok Avrupa ülkesinin yer aldığı 16 ülkeden 93 bin 263 kişiyi kapsayan beş çalışmanın meta-analizini gerçekleştirdi. Üç kıtayı kapsayan bu geniş çalışma, hobilerin sağlıklı yaşlanma ve zihinsel refah üzerindeki etkilerini küresel ölçekte değerlendirdi.",
+    "Daha önce yürütülen araştırmalar, bireylerin boş zamanlarında gerçekleştirdikleri aktivitelerin yalnızlık hissini hafiflettiğini ve depresyon belirtilerine karşı koruyucu bir etki sunduğunu ortaya koymuştu. Ne var ki bu incelemeler yalnızca tek bir ülkeye odaklandığı için sonuçlar evrensel düzeyde kıyaslanamamıştı. Yeni meta-analiz ise farklı coğrafi bölgeleri aynı çerçevede inceleyerek daha kapsamlı bulgular sundu.",
+    "İncelenen araştırmalardaki katılımcıların yaş ortalamasının 71,7 ile 75,9 arasında değiştiği belirtildi. Yapılan değerlendirmelerde, bir hobiyle uğraşan katılımcıların, hiçbir hobisi olmayanlara kıyasla kendi sağlık durumlarını daha iyi bildirdikleri, yaşamdan daha yüksek tatmin sağladıkları ve daha mutlu oldukları tespit edildi. Bu kişilerde depresif belirtilerin belirgin biçimde daha az görüldüğü ve hane halkı geliri, istihdam veya birlikte yaşama durumu gibi unsurlar hesaba katıldığında dahi sonuçların geçerliliğini koruduğu bildirildi.",
+    "Dünya Mutluluk Endeksi ve beklenen yaşam süresi sıralamasında üst sıralarda yer alan Danimarka, İsveç ve İsviçre gibi ülkelerde hobi edinme oranlarının da oldukça yüksek olduğu belirlendi. Bu ülkelerdeki araştırmaya katılan kişilerin yüzde 90'ından fazlasının düzenli bir uğraşa sahip olduğu kaydedildi. Araştırmacılar, hobi edinme ile ruhsal refah arasındaki bağlantının incelenen bütün ülkelerde benzer ve genel geçer bir özellik taşıdığını ifade etti.",
+    "Uzmanlar, araştırmanın gözlemsel verilere dayandığını ve doğrudan bir nedensellik kanıtlamadığını vurguladı. Bununla birlikte elde edilen verilerin, yaşlı bireylerin hobilerle buluşmasını kolaylaştıracak kamu ve toplum programlarının geliştirilmesine zemin hazırlayabileceği aktarıldı. Bu tür projelerin, yaşlı nüfusun daha sağlıklı yaşlanmasına ve ruhsal dengesini korumasına doğrudan katkı sağlayabileceği değerlendiriliyor."
+   ],
+   "n": [
+    "93 binden fazla yaşlı bireyi kapsayan araştırma, hobilerin depresyon belirtilerini azaltmada ve yaşam doyumunu yükseltmede evrensel bir rol oynadığını gösteriyor.",
+    "Gelir durumu veya yalnız yaşama gibi faktörler değişse bile hobi sahibi olmanın sağladığı psikolojik faydalar geçerliliğini koruyor.",
+    "Uzmanlar, yaşlı nüfusun sağlıklı yaşlanması ve ruh sağlığının desteklenmesi için hobilere erişim imkanlarının artırılmasını öneriyor."
+   ],
+   "t": "2026-12-13T16:33:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574576/ilikiomenoi_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-10idixk"
+   ]
+  },
   {
    "id": "gn-zuvnth",
    "kat": "Güney",
@@ -5234,28 +5258,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "efk1lc"
-   ]
-  },
-  {
-   "id": "gh-n35qx",
-   "kat": "Kıbrıs",
-   "b": "Güney Kıbrıs'tan firar eden Ahmed Zafar Rascoli KKTC'de yakalandı",
-   "s": "Güney Kıbrıs Rum Yönetimi'ndeki karakoldan kaçan Ahmed Zafar Rascoli, KKTC'ye yasa dışı geçiş yapmaya çalışırken güvenlik güçlerince yakalanarak tutuklandı.",
-   "p": [
-    "Güney Kıbrıs Rum Yönetimi bünyesindeki bir polis karakolunda tutuklu bulunan Ahmed Zafar Rascoli, dün gece saatlerinde bulunduğu yerden firar etti. 25 yaşındaki şahsın karakoldan kaçışının ardından bölgedeki güvenlik birimleri teyakkuza geçti.",
-    "Firari şahıs, kaçışının ertesi günü Gazimağusa bölgesi üzerinden yasa dışı yollarla Kuzey Kıbrıs Türk Cumhuriyeti topraklarına giriş yapmaya çalıştı. Ancak bu girişim, bölgede görev yapan KKTC Güvenlik Güçleri tarafından tespit edildi.",
-    "Güvenlik güçlerinin gerçekleştirdiği müdahale sonucunda Ahmed Zafar Rascoli yakalanarak tutuklandı. Yakalanma anının ardından şahıs, ilgili birimler tarafından kontrol altına alındı.",
-    "Olayla ilgili yürütülen soruşturma neticesinde, şahsın iade süreci başlatıldı. Ahmed Zafar Rascoli, Güney Kıbrıs Rum Yönetimi'nin yetkili makamlarına geri gönderilmek amacıyla Birleşmiş Milletler görevlilerine teslim edildi."
-   ],
-   "n": [
-    "Sınır güvenliğinin korunması ve yasa dışı geçiş girişimlerinin engellenmesi.",
-    "Uluslararası protokoller gereği firari şahsın iade sürecinin işletilmesi."
-   ],
-   "t": "2026-12-11T21:42:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.4Qzst0tF2NeO6Lfz5OGTYw&pid=News",
-   "gk": "Fotoğraf: Kıbrıs Postası",
-   "u": [
-    "n35qx"
    ]
   }
  ]
