@@ -688,6 +688,13 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
       <div class="simdi" id="simdi"><small>ŞU AN YAYINDA</small><b>TVPLAS Canlı Yayın</b><span></span></div>
       <ul class="sira" id="sira"></ul>
     </div>
+    <!-- 2026-12-13 kullanıcı: "boş kalan yere TOP10 müzik anketini koyunuz" -> canlı yayın kapalıyken Yayın Akışı'nın yerinde
+         anketin bu haftaki TOP 10'u; tıklanınca anket penceresi açılır (anketYanCiz) -->
+    <div class="an-yan" id="anketYan" hidden role="button" tabindex="0" aria-label="TOP 10 müzik klipleri anketi: oy vermek için açın">
+      <div class="an-yan-ust"><span class="an-yan-baslik">🏆 <b>TOP 10</b> MÜZİK ANKETİ</span><small id="anYanHafta">yükleniyor…</small></div>
+      <ol class="an-yan-liste" id="anYanListe"></ol>
+      <span class="an-yan-dugme">🗳 Oy ver · Sonuçları gör</span>
+    </div>
     <!-- 2026-11-19 kullanıcı: "dövizle hava durumu yer değişsin" -> önce hava, sonra döviz -->
     <!-- Kıbrıs'ta hava durumu (MET Norway, Norveç Meteoroloji Enstitüsü): sunucu yarım saatte bir alır -->
     <div class="kurlar hava" id="hava" hidden aria-label="Kıbrıs'ta hava durumu">
@@ -795,6 +802,25 @@ dialog#gazeteGoster::backdrop{background:rgba(0,0,0,.85);-webkit-backdrop-filter
 #anket details{margin-top:18px;border-top:1px solid rgba(255,255,255,.1);padding-top:10px}
 #anket summary{cursor:pointer;color:#c9cde0;font-weight:700}
 .menu button.menu-anket{color:#ffc400}
+/* 2026-12-13: yan sütundaki TOP 10 anket kutusu (canlı yayın kapalıyken Yayın Akışı'nın yerinde) */
+.an-yan{display:flex;flex-direction:column;gap:8px;flex:1 1 auto;min-height:0;padding:14px 16px;border-radius:20px;background:linear-gradient(150deg,rgba(90,40,160,.35),rgba(255,255,255,.03) 65%);border:1px solid rgba(255,196,0,.28);cursor:pointer;color:#fff;margin-bottom:2px}
+.an-yan[hidden]{display:none}
+.an-yan:hover,.an-yan:focus-visible{border-color:#ffc400;outline:none}
+.an-yan-ust{display:flex;flex-direction:column;gap:2px}
+.an-yan-baslik{font-weight:800;font-size:14px;letter-spacing:.06em}
+.an-yan-baslik b{color:#ffc400}
+.an-yan-ust small{color:#c9cde0;font-size:12px}
+.an-yan-liste{list-style:none;margin:0;padding:0 2px 0 0;display:grid;gap:4px;align-content:start;overflow-y:auto;min-height:0;flex:1 1 auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.15) transparent}
+.an-yan-liste li{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:8px;padding:5px 8px;border-radius:9px;background:rgba(255,255,255,.05);font-size:12.5px;line-height:1.2}
+.an-yan-liste li .no{font-weight:800;color:#ffc400;text-align:center;font-size:14px}
+.an-yan-liste li:nth-child(n+4) .no{color:#fff}
+.an-yan-liste li b{display:block;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.an-yan-liste li small{display:block;color:#c9cde0;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.an-yan-liste li > div{min-width:0}
+.an-yan-liste li .oy{font-weight:800;font-variant-numeric:tabular-nums;font-size:12px;white-space:nowrap}
+.an-yan-liste li.bos{display:block;color:#c9cde0}
+.an-yan-dugme{align-self:stretch;text-align:center;background:#ed0329;color:#fff;border-radius:999px;padding:8px 12px;font-weight:800;font-size:13px}
+@media (max-width:980px){.an-yan-liste{max-height:320px}}
 .menu button.menu-kibristv{color:#4cc9f0}
 </style>
 <dialog id="anket" aria-label="TOP 10 müzik klipleri anketi">
@@ -1914,8 +1940,25 @@ const anketCihaz = (() => {
   return c;
 })();
 let anketSon = null;
+// 2026-12-13: yan sütundaki küçük TOP 10 kutusu (canlı yayın kapalıyken)
+function anketYanCiz(d) {
+  const kutu = document.getElementById("anketYan");
+  if (!kutu || !d || !d.adaylar) return;
+  const ad = Object.fromEntries(d.adaylar.map(a => [a.id, a]));
+  document.getElementById("anYanHafta").textContent = "🗓 " + d.hafta_yazi + " · " + d.toplam + " oy";
+  const liste = document.getElementById("anYanListe");
+  liste.replaceChildren(...d.ilk10.filter(id => ad[id]).map((id, i) => {
+    const a = ad[id], li = el("li"), ic = el("div");
+    ic.append(el("b", "", a.sanatci), el("small", "", a.sarki));
+    li.append(el("span", "no", String(i + 1)), ic, el("span", "oy", a.oy + " oy"));
+    return li;
+  }));
+  if (!d.ilk10.length) liste.append(el("li", "bos", "Bu hafta henüz oy verilmedi. İlk oyu siz verin!"));
+  kutu.hidden = false;
+}
 function anketCiz(d) {
   anketSon = d;
+  anketYanCiz(d);
   const pen = document.getElementById("anket");
   document.getElementById("anHafta").textContent = "🗓 " + d.hafta_yazi + " · " + d.toplam + " oy" + (d.oy_verdin ? " · bugünkü oyunuzu kullandınız" : " · her gün 1 oy");
   const fb = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(d.paylas);
@@ -1983,6 +2026,17 @@ async function anketOy(id, dugme) {
   }
 }
 document.querySelector("#anket .an-kapat").onclick = () => document.getElementById("anket").close();
+// 2026-12-13: canlı yayın kapalıyken yan sütunda TOP 10 kutusu; 5 dakikada bir tazelenir, tıklanınca anket penceresi açılır
+if (!CANLI_YAYIN_ACIK && !KAPAK_MODU) {
+  const kutu = document.getElementById("anketYan");
+  kutu.onclick = anketAc;
+  kutu.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); anketAc(); } };
+  const yanTazele = async () => {
+    if (document.hidden) return;
+    try { const r = await fetch(ANKET_API + "durum?c=" + anketCihaz, { cache: "no-store" }); const d = await r.json(); anketSon = d; anketYanCiz(d); } catch (x) { }
+  };
+  yanTazele(); setInterval(yanTazele, 300000);
+}
 document.getElementById("anket").addEventListener("click", e => { if (e.target.id === "anket") e.target.close(); });
 // Facebook paylaşımından gelen (?anket=1) ya da #anket bağlantısı: anket ana sayfanın önünde pencerede açılır
 if (new URLSearchParams(location.search).has("anket") || /^#anket$/i.test(location.hash)) {
