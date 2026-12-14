@@ -1,7 +1,79 @@
 {
- "guncel": "2026-12-14T11:03:59.682Z",
+ "guncel": "2026-12-14T11:09:59.555Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-12tv05r",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 'Polise Karşı Gün' eylemlerinde şiddet azaldı",
+   "s": "Rum Polisi Sözcüsü Byron Byronos, alınan önleyici tedbirler sayesinde 'Polise Karşı Gün' kapsamında yaşanan olayların önceki yıllara göre daha düşük şiddetli geçtiğini açıkladı.",
+   "p": [
+    "Rum Polisi Sözcüsü Byron Byronos, Pazartesi günü yaptığı açıklamalarda, 'Polise Karşı Gün' olarak adlandırılan eylemler sırasında yaşanan olayların, önceki yıllara kıyasla daha düşük yoğunlukta gerçekleştiğini belirtti. Byronos, bu durumun temelinde polisin geliştirdiği önleyici tedbirlerin ve yürüttüğü faaliyetlerin yattığını ifade etti.",
+    "Güney Kıbrıs genelinde yaşanan olaylar çerçevesinde emniyet güçlerinin harekete geçtiğini belirten Byronos, Limasol'da toplam beş kişinin gözaltına alındığını duyurdu. Sözcü, bu müdahalelerin olayların kontrol altında tutulmasında etkili olduğunu vurguladı.",
+    "Byronos, şiddetin sınırlı kalmasında polisin okullarda yürüttüğü bilgilendirme çalışmalarının büyük payı olduğunu kaydetti. Ayrıca, ebeveynlere ve belirli şahıslara yönelik yapılan uyarıların ve bilgilendirmelerin de olayların tırmanmasını engellediğini belirtti.",
+    "Bir otobüsün kundaklanması olayının 'Polise Karşı Gün' ile bağlantılı olup olmadığına dair bir soruya yanıt veren Byronos, bu ihtimalin kapsamlı bir şekilde araştırıldığını söyledi. Sözcü, aynı bölgede daha önce de başka kundaklama vakalarının kaydedildiğine dikkat çekti.",
+    "Otobüsün sahibi ile yapılan görüşmelere de değinen Byronos, araç sahibinin herhangi bir kimseden şüphelenmediğini ve kimseyle husumeti bulunmadığını beyan ettiğini aktardı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki toplumsal olayların seyri ve güvenlik stratejileri hakkında bilgi sağlar.",
+    "Polisin önleyici faaliyetlerinin kamu düzeni üzerindeki etkisini gözler önüne serer.",
+    "Limasol'daki asayiş operasyonları ve kundaklama vakalarına dair güncel gelişmeleri aktarır."
+   ],
+   "t": "2026-12-14T11:05:29.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astinomia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-12tv05r"
+   ]
+  },
+  {
+   "id": "gn-1epuac8",
+   "kat": "Güney",
+   "b": "Rum Çalışma Bakanı emeklilik reformu için sosyal taraflarla bir araya geliyor",
+   "s": "Rum Çalışma Bakanı Marinos Musiutas, emeklilik reformu sürecinde yaşanan tıkanıklığı aşmak amacıyla işverenler ve sendikalarla ayrı ayrı görüşmeler gerçekleştirecek.",
+   "p": [
+    "Rum Çalışma Bakanı Marinos Musiutas, işverenlerin emeklilik reformunun ikinci ayağı olan ihtiyat sandıklarıyla ilgili tartışmalara katılmama yönündeki açıklamalarını \"talihsiz bir an\" olarak nitelendirdi. Süreci ilerletmek adına sosyal taraflarla ayrı ayrı toplantılar düzenleyeceğini duyuran Musiutas, tüm tarafları uzlaşıya davet etti.",
+    "Pazartesi günü emeklilik reformunu görüşmek üzere toplanan çalışma danışma kurulunun açılışında konuşan Musiutas, işverenlere bakanlık ile masaya geri dönmeleri çağrısında bulundu. Bakan, \"Diyalog olmadan ilerleyemeyiz\" ifadesini kullanarak taraflar arasındaki iletişimin önemine vurgu yaptı.",
+    "Musiutas, sendikalarla 21 Aralık tarihinde bir araya geleceğini açıkladı. Pazartesi günkü toplantıda ise emeklilik reformunun birinci ayağını oluşturan emeklilik ölçekleri ve uygunluk kriterlerine ilişkin yasal sorunlar nedeniyle yapılan değişiklikler ele alındı. Bakan, iki aylık yoğun çabaların ardından sorunu aşacak yasal formülün bulunduğunu ve \"altın orta yolun\" yakalandığını belirtti.",
+    "Bakan Musiutas, tasarının Bakanlar Kurulu'na sunulması için hazırlıkların tamamlanmaya çalışıldığını ve bu sürecin önümüzdeki hafta gerçekleşmesinin beklendiğini ifade etti. Birinci ayağa ilişkin tasarı, bakanın birkaç hafta önce öngördüğü tarihten daha geç bir aşamaya gelmiş durumda.",
+    "Mevcut görüş ayrılıklarının yeni olmadığını belirten Musiutas, bunların hükümetin önerilerine yönelik bazı sosyal ortakların itirazlarından kaynaklandığını kaydetti. Reformun mali parametreleri konusunda ise hükümetin sunduğu imkanların daha önce belirtilenlerle sınırlı olduğunu hatırlatan Bakan, sosyal tarafların daha fazlasını talep etmesini saygıyla karşıladıklarını dile getirdi.",
+    "Bakanlar Kurulu'nun onayının ardından emeklilik reformuna ilişkin tasarı Rum Temsilciler Meclisi'ne gönderilecek. Öte yandan Musiutas, Hukuk Dairesi'nin hak sahibi olan kişilere geriye dönük ödemelerin yapılmasına onay vermesini olumlu bir gelişme olarak değerlendirdi."
+   ],
+   "n": [
+    "Emeklilik reformu, Güney Kıbrıs'taki tüm çalışanların ve emeklilerin mali geleceğini doğrudan etkileyen kritik bir düzenleme niteliği taşıyor.",
+    "İşverenler ve sendikalar arasındaki uzlaşmazlık, reform sürecinin takvimini ve uygulanabilirliğini doğrudan etkileyerek sosyal taraflar arasındaki gerilimi artırıyor."
+   ],
+   "t": "2026-12-14T11:04:42.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/Labour-Minister-Mousiouttas-3.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1epuac8"
+   ]
+  },
+  {
+   "id": "gn-voe1vb",
+   "kat": "Güney",
+   "b": "Eurobank 19,47 milyon euroluk hisse geri alımı gerçekleştirdi",
+   "s": "Eurobank, devam eden hisse geri alım programı kapsamında 7-11 Aralık tarihleri arasında yaklaşık 4 milyon adet hissesini geri topladı.",
+   "p": [
+    "Eurobank, Atina Borsası'nda 7 Aralık ile 11 Aralık tarihleri arasında gerçekleştirdiği işlemlerle kendi hisselerinden yaklaşık 4 milyon adet geri aldı. Banka tarafından Pazartesi günü yapılan açıklamada, bu süreçte toplam 19,47 milyon euro harcandığı belirtildi.",
+    "Beş iş günü süren işlemler sonucunda toplam 3.981.270 adet hisse satın alındı. Söz konusu hisselerin ortalama alım fiyatı ise hisse başına 4,8914 euro olarak kaydedildi. İşlemler, Atina Borsası üyesi olan Eurobank Equities Single Member Investment Firm SA aracılığıyla yürütüldü.",
+    "Hisse alımlarının en yoğun olduğu gün 7 Aralık oldu; bu tarihte 4,7946 euro ortalama fiyatla 1.014.267 adet hisse için 4,86 milyon euro ödendi. 8 Aralık tarihinde 4,8789 euro ortalama fiyatla 807.932 adet hisse 3,94 milyon euro karşılığında geri alındı.",
+    "9 Aralık'ta 801.871 adet hisse 3,90 milyon euro bedelle ve 4,8680 euro ortalama fiyatla portföye eklendi. 10 Aralık'ta ise 736.700 adet hisse, 5,0303 euro ile dönemin en yüksek günlük ortalama fiyatı üzerinden 3,71 milyon euroya satın alındı.",
+    "İşlem döneminin son günü olan 11 Aralık'ta banka, 4,9315 euro ortalama fiyatla 620.500 adet hisseyi yaklaşık 3,06 milyon euro karşılığında geri topladı. Beş günlük süreçteki en yüksek bireysel alım fiyatı 10 Aralık'ta 5,0860 euro, en düşük alım fiyatı ise 7 Aralık'ta 4,7360 euro olarak gerçekleşti.",
+    "Bu son işlemlerin ardından Eurobank'ın elinde bulundurduğu toplam kendi hissesi sayısı 50.707.723 adede yükseldi. Söz konusu alımlar, 28 Nisan 2026 tarihindeki yıllık genel kurul toplantısında hissedarların onayı ve 29 Nisan 2026 tarihli yönetim kurulu kararı ile 10 Haziran 2026'da duyurulan hisse geri alım programı kapsamında gerçekleştirildi."
+   ],
+   "n": [
+    "Eurobank'ın gerçekleştirdiği bu büyük ölçekli geri alım, bankanın sermaye yapısı ve hisse değeri üzerindeki stratejik hamlelerini yansıtıyor.",
+    "Yatırımcılar için bankanın kendi hisselerine olan güvenini ve mevcut geri alım programının ilerleyişini göstermesi açısından önem taşıyor."
+   ],
+   "t": "2026-12-14T11:02:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/5-Eurobank-Ltd_Headquarters_Meeting-Room.jpeg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-voe1vb"
+   ]
+  },
   {
    "id": "gn-1ep90rp",
    "kat": "Güney",
@@ -5143,74 +5215,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1lj98nd"
-   ]
-  },
-  {
-   "id": "gn-1q9jscz",
-   "kat": "Güney",
-   "b": "Limasol'da otoyolun ortasında lastik yaktılar",
-   "s": "Limasol'da sabahın erken saatlerinde bir grup genç, otoyolun ortasında lastik ateşe vererek trafiği ve güvenliği tehlikeye attı.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol kentinde sabahın erken saatlerinde meydana gelen bir olay, bölgede büyük bir huzursuzluğa yol açtı. Kimliği belirsiz bir grup genç, otoyolun tam ortasında lastik ateşe vererek trafiği tehlikeye düşürdü.",
-    "Olay, Limasol'daki Mesa Yitonia kavşağı yakınlarında gerçekleşti. Bölgeden geçmekte olan bir sürücü, yaşanan tehlikeli anları cep telefonu kamerasıyla saniye saniye kaydetti.",
-    "Söz konusu görüntüler RoadReportCY isimli platform tarafından paylaşıldı. Paylaşılan videoda, otoyolun ortasında yükselen alevler ve gençlerin eylemi net bir şekilde görülüyor.",
-    "Edinilen bilgilere göre, olaya karıştığı iddia edilen kişi sayısının dörtten fazla olduğu belirtiliyor. Olayın ardından bölgedeki güvenlik endişeleri artarken, yetkililerin konuyla ilgili incelemeleri sürüyor."
-   ],
-   "n": [
-    "Otoyol üzerinde gerçekleştirilen bu tür eylemler, sürücülerin can ve mal güvenliğini doğrudan tehdit etmektedir.",
-    "Kamu düzenini bozan ve trafik akışını engelleyen bu tür olaylar, bölgedeki güvenlik zafiyetlerini gözler önüne sermektedir."
-   ],
-   "t": "2026-12-13T06:21:14.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/LIMASSOL-ELASTIKA-FIRE.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1q9jscz"
-   ]
-  },
-  {
-   "id": "gn-evbi77",
-   "kat": "Güney",
-   "b": "Limasol'da 21 yaşındaki gence saldırı ve soygun",
-   "s": "Limasol'un Zakaki bölgesinde motosikletli bir genç, 15-20 kişilik bir grubun saldırısına uğrayarak soyuldu.",
-   "p": [
-    "Limasol'da 21 yaşındaki bir gence yönelik gerçekleştirilen soygun olayı, polis ekipleri tarafından soruşturuluyor. Olayla ilgili başlatılan geniş çaplı inceleme devam ediyor.",
-    "21 yaşındaki gencin polise yaptığı şikayete göre olay, dün gece saat 22.30 sularında meydana geldi. Genç, motosikletiyle Zakaki bölgesinde seyir halindeyken 15-20 kişilik bir grup tarafından durduruldu.",
-    "Grup üyeleri, motosikletli gence fiziksel saldırıda bulundu. Saldırının ardından gencin cep telefonunu zorla alan şahıslar, olay yerinden hızla uzaklaşarak kaçtı.",
-    "İhbar üzerine bölgeye intikal eden polis ekipleri, olay yerinde gerekli incelemelerde bulundu. Saldırıya uğrayan 21 yaşındaki genç, sağlık ekiplerinin hastaneye gitme teklifini reddetti.",
-    "Olayla ilgili soruşturma Limasol Adli Şube (TAE) tarafından yürütülüyor. Polis ekipleri, saldırganların kimliklerini tespit etmek için çalışmalarını sürdürüyor."
-   ],
-   "n": [
-    "Bölgedeki güvenlik zafiyetini ve gençlere yönelik artan şiddet olaylarını gözler önüne seriyor.",
-    "Toplu saldırıların bireysel güvenlik üzerindeki risklerini vurguluyor."
-   ],
-   "t": "2026-12-13T06:12:26.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/09/astinomia-vrady.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-evbi77"
-   ]
-  },
-  {
-   "id": "gn-191yq27",
-   "kat": "Güney",
-   "b": "Limasol'da motosikletli gence saldırı: 15-20 kişilik grup telefonu çaldı",
-   "s": "Limasol'un Zakaki bölgesinde 21 yaşındaki bir motosiklet sürücüsü, 15-20 kişilik bir grubun saldırısına uğradı.",
-   "p": [
-    "Limasol polisi, 21 yaşındaki bir gence yönelik gerçekleştirilen soygun olayıyla ilgili geniş çaplı bir soruşturma başlattı. Olayın mağduru olan genç, polise giderek yaşadıklarını detaylı bir şekilde anlattı.",
-    "Mağdurun ifadesine göre olay, dün gece saat 22.30 sularında meydana geldi. Genç, motosikletiyle Zakaki bölgesinde seyir halindeyken 15 ila 20 kişiden oluşan bir grup tarafından önü kesilerek durduruldu.",
-    "Grup üyeleri, motosiklet sürücüsüne fiziksel saldırıda bulundu. Saldırganlar, genci etkisiz hale getirdikten sonra cep telefonunu zorla alarak olay yerinden hızla uzaklaştı.",
-    "İhbar üzerine bölgeye intikal eden polis ekipleri, olay yerinde gerekli incelemeleri gerçekleştirdi. Saldırıya uğrayan 21 yaşındaki genç, sağlık ekiplerinin hastaneye gitme teklifini reddetti.",
-    "Olayla ilgili soruşturma Limasol Adli Soruşturma Birimi (TAE) tarafından titizlikle yürütülüyor. Polis, saldırganların kimliklerini tespit etmek için çalışmalarını sürdürüyor."
-   ],
-   "n": [
-    "Bölgede artan gençlik gruplarının karıştığı şiddet olaylarına karşı güvenlik endişelerini artırıyor.",
-    "Gece saatlerinde ıssız bölgelerde yaşanan saldırılar, vatandaşların güvenlik önlemlerini sorgulamasına neden oluyor."
-   ],
-   "t": "2026-12-13T06:11:13.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astinomia-3.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-191yq27"
    ]
   }
  ]
