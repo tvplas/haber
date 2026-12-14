@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-14T08:11:19.656Z",
+ "guncel": "2026-12-14T08:27:04.233Z",
  "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-1gpxcjo",
+   "kat": "Güney",
+   "b": "Baf’a bağlı Kissonerga’da üç katlı bir evin bodrum katında yangın çıktı",
+   "s": "Baf kazasındaki Kissonerga köyünde bulunan üç katlı bir evin bodrum katında çıkan yangın büyük çapta hasara yol açtı. Konut sakinleri güvenli şekilde tahliye edilirken yangının saunadaki kısa devreden çıkmış olabileceği değerlendiriliyor.",
+   "p": [
+    "Güney Kıbrıs’ta Baf kazasına bağlı Kissonerga köyünde pazar sabahı üç katlı bir ikametgâhın bodrum katında yangın meydana geldi. Yangın ihbarının ardından bölgeye sevk edilen itfaiye ekipleri alevlere müdahale etti.",
+    "İtfaiye birimine yangınla ilgili ilk çağrı saat 11.43’te ulaştı. Yapılan ihbar üzerine Baf İtfaiye İstasyonu ile Peyia İtfaiye İstasyonundan üç itfaiye aracı olay yerine sevk edildi ve ekiplerin müdahalesi sonucunda yangın saat 13.35’te kontrol altına alındı.",
+    "Yangın ve yükselen yoğun ısı nedeniyle bodrum katı ile içerisindeki tüm eşyalar geniş çapta zarar gördü. Alevlerin ve ısının etkisiyle ayrıca yapının duvar boyaları bozulurken konutun elektrik tesisatında da ciddi tahribat oluştu.",
+    "Olay sırasında evde bulunan sakinlerin hızla güvenli bir noktaya geçmesi sağlandı. Yaşanan olayda herhangi bir kimsenin tehlikeye girmediği ve yaralanma meydana gelmediği aktarıldı.",
+    "Yangının kesin çıkış nedeninin tespiti için yetkili makamlarla iş birliği içinde kapsamlı bir inceleme yürütülüyor. İlk değerlendirmeler kapsamında, alevlerin bodrum katındaki sauna bölümünde meydana gelen bir kısa devreden kaynaklanmış olabileceği ihtimali araştırılıyor."
+   ],
+   "n": [
+    "Konutlarda bulunan sauna gibi özel alanlardaki elektrik tesisatlarının düzenli kontrol edilmesinin önemini ortaya koyuyor.",
+    "Hızlı müdahale ve vaktinde yapılan tahliye sayesinde olası bir can kaybı ya da yaralanmanın önüne geçildi."
+   ],
+   "t": "2026-12-14T08:11:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574855/image.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1gpxcjo"
+   ]
+  },
   {
    "id": "gn-1amz79y",
    "kat": "Güney",
@@ -94,6 +117,30 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-171zn3h"
+   ]
+  },
+  {
+   "id": "gn-o7xehc",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 'ACAB' gerekçesiyle kundaklama dalgası: İki günde 69 yangın",
+   "s": "Güney Kıbrıs'ta 13 Aralık tarihi ve polis karşıtı 'ACAB' kısaltmasıyla bağlantılı kundaklama olayları sebebiyle İtfaiye iki günde 69 yangına müdahale etti.",
+   "p": [
+    "Güney Kıbrıs'ta 13/12 tarihi ve polis karşıtı 'ACAB' kısaltması gerekçe gösterilerek gerçekleştirilen kasıtlı eylemler sonucunda son iki 24 saatlik zaman diliminde toplam 69 yangın olayı meydana geldi. İtfaiye ekipleri art arda çıkan yangınlara müdahale etmek için yoğun çaba harcadı.",
+    "İtfaiye Sözcüsü Andreas Kettis tarafından yapılan bilgilendirmeye göre, çıkartılan yangınların ağırlıklı olarak çöp konteynerleri, atık malzemeler, araç lastikleri ve diğer muhtelif nesneleri kapsadığı belirtildi. Olayların büyük bir kısmının organize bir biçimde çevreye zarar vermeyi amaçladığı aktarıldı.",
+    "Yetkililer, 12-13 Aralık tarihlerini kapsayan ilk 24 saatlik dilimde 32 yangın olayının kayıtlara geçtiğini, 13-14 Aralık tarihlerini kapsayan ikinci 24 saatlik dilimde ise vaka sayısının 37'ye yükseldiğini duyurdu. Kundaklama vakalarının özellikle Lefkoşa'nın güneyi, Limasol ve Larnaka kazalarında yoğunlaştığı açıklandı.",
+    "Cuma günü sabah saat 06.00 ile pazartesi sabah saat 06.00 arasındaki üç günlük sürede İtfaiye teşkilatına toplam 166 yardım çağrısı ulaştı. Bu çağrıların 116'sını yangın ihbarları oluştururken, 39'u özel hizmet taleplerinden ve 11'i ise asılsız ihbarlardan meydana geldi.",
+    "Sadece son 24 saatlik dönem incelendiğinde ise İtfaiye birimlerinin 69 çağrıya yanıt verdiği bildirildi. Söz konusu çağrıların 50'sinin yangınlarla, 17'sinin özel hizmet görevleriyle ve 2'sinin asılsız bildirimlerle ilişkili olduğu kaydedildi."
+   ],
+   "n": [
+    "Polis karşıtı sembollerle bağlantılı eş zamanlı kundaklamalar, Güney Kıbrıs genelinde ciddi güvenlik ve asayiş zaafiyetlerini gün yüzüne çıkardı.",
+    "Çöp konteynerleri ve lastiklerin ateşe verilmesi, yerleşim yerlerinde hem kamu düzenini hem de çevre güvenliğini doğrudan tehdit etti.",
+    "İtfaiye teşkilatının iki günde onlarca olaya müdahale etmek zorunda kalması, acil müdahale ekiplerinin kapasitesini zorlayarak diğer acil durumlara müdahaleyi riske atıyor."
+   ],
+   "t": "2026-12-14T07:53:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/574844/pyrosbestikh_1_1.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-o7xehc"
    ]
   },
   {
@@ -797,29 +844,6 @@
    ]
   },
   {
-   "id": "gh-xizms3",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıslı Türk genç profesyonellerin dönüş için şartları belli oldu",
-   "s": "Yurt dışında kariyerlerini sürdüren Kıbrıslı Türk gençler, ülkelerine dönmek için ekonomik istikrar, liyakate dayalı istihdam ve sektörel yatırımların artırılmasını bekliyor.",
-   "p": [
-    "Kıbrıslı Türk Genç Profesyoneller Birliği (KTGPB) çatısı altında bir araya gelen ve Avrupa’nın çeşitli ülkelerinde önemli görevler üstlenen gençler, ülkelerine dönme isteklerini ve bu süreçteki beklentilerini paylaştı. Bilim, teknoloji, enerji, uluslararası kurumlar ve yaratıcı sektörlerde deneyim kazanan profesyoneller, beyin göçünün tersine çevrilmesi için kapsamlı adımlar atılması gerektiğini vurguladı. Gençler, liyakate dayalı istihdamın yanı sıra konut ve girişimcilik desteklerinin sağlanmasının dönüş kararlarında belirleyici olacağını ifade etti.",
-    "Belçika’da Avrupa Komisyonu Rekabet Genel Müdürlüğü’nde İletişim Uzmanı olarak çalışan Meril Taşeli, önümüzdeki 5 yıl içinde dönmeyi planlamadığını ancak uzun vadede iş koşullarına bağlı olarak bu isteğinin sürdüğünü belirtti. University College London ve London School of Economics mezunu olan Taşeli, Kıbrıs’ta uluslararası standartlarda kariyer fırsatlarının ve bağlantılı iş imkânlarının kısıtlı olmasının dönüşün önündeki en büyük engel olduğunu dile getirdi.",
-    "Biyokimya alanında uzmanlaşan ve Hollanda’da bir biyoteknoloji firmasında araştırma görevlisi olarak çalışan Bensu Erbekir, adada biyoteknoloji ve Ar-Ge altyapısının eksikliğine dikkat çekti. “Kıbrıs benim evim” diyen Erbekir, laboratuvar ekosistemlerinin yetersizliği nedeniyle genç bilim insanlarının adaya dönmekte zorlandığını belirtti. Erbekir, bilim ve teknoloji alanındaki yatırımların artırılması ve uluslararası iş birliklerinin liyakat temelinde kurulması gerektiğini savundu.",
-    "İtalya’da 10 yıldır yaşayan ve Milano’da kurumsal iletişim sorumlusu olarak görev yapan Güncel Kozal, İtalyan devletinin gençlere sunduğu konut ve iş kurma avantajlarının ülkede kalmasında etkili olduğunu söyledi. Hibrit çalışma modeliyle yaşam kalitesini koruyabildiğini belirten Kozal, Kıbrıs’a dönmek isteyen gençlere yönelik özel destek paketleri oluşturulması ve ülkenin genel refah seviyesinin yükseltilmesi gerektiğini vurguladı.",
-    "Sürdürülebilir Enerji Mühendisliği ve Enerji Yönetimi alanlarında eğitim alan Tuğçe Demirsöz ise İsveç’te yenilenebilir enerji sektöründe İş Geliştirme Uzmanı olarak çalışıyor. Kıbrıs’ta enerji dönüşümü ve iklim politikaları konusunda uzmanlaşmış yeterli kurumsal yapı bulunmadığını belirten Demirsöz, bu alanda faaliyet gösterecek özel bir birimin kurulmasının hem uzmanlara alan açacağını hem de gençlerin önünü açacağını ifade etti."
-   ],
-   "n": [
-    "Ülkenin beyin göçü sorununu ve nitelikli iş gücünün geri kazanılması için gereken yapısal ihtiyaçları ortaya koymaktadır.",
-    "Genç profesyonellerin beklentileri üzerinden ekonomi, enerji ve istihdam politikalarına dair somut çözüm önerileri sunmaktadır."
-   ],
-   "t": "2026-12-14T05:50:48.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797214569-1985-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "xizms3"
-   ]
-  },
-  {
    "id": "gn-1lr26ca",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ın dağlık bölgelerinde kaya düşmesi uyarısı",
@@ -1031,30 +1055,6 @@
    ]
   },
   {
-   "id": "gh-1dyvcse",
-   "kat": "Kıbrıs",
-   "b": "Doç. Dr. Ömer Diker: Biyopsi kanseri yaymaz",
-   "s": "İç Hastalıkları ve Medikal Onkoloji Uzmanı Doç. Dr. Ömer Diker, toplumda yanlış bilinen biyopsi korkusunun tedaviyi aksattığını belirterek, erken tanının hayati önemine dikkat çekti.",
-   "p": [
-    "İç Hastalıkları ve Medikal Onkoloji Uzmanı Doç. Dr. Ömer Diker, katıldığı bir televizyon programında kanserle ilgili toplumda yerleşmiş yanlış inanışların tedavi süreçlerini olumsuz etkilediğini vurguladı. Günde ortalama 40-50 hasta gördüğünü belirten Diker, hastaların tanı aşamasında büyük bir şok ve korku yaşadıklarını ifade etti. \"Kanser eşittir ölüm\" algısının gerçeği yansıtmadığını belirten uzman, güncel tedavi yöntemleriyle birçok kanser türünde başarılı sonuçlar elde edildiğini kaydetti.",
-    "Toplumda en sık karşılaşılan yanlışlardan birinin biyopsinin kanseri yaydığı düşüncesi olduğunu belirten Doç. Dr. Diker, bu inanışın hiçbir bilimsel dayanağı olmadığını vurguladı. Doku tanısının, kanserin alt tipini belirlemek ve hastaya en uygun tedavi planını oluşturmak için zorunlu olduğunu ifade eden Diker, biyopsinin metastaz riskini artırmadığını dile getirdi. Hekimlerin biyopsi sırasında tümörün özelliklerine göre gerekli tüm önlemleri aldığını da sözlerine ekledi.",
-    "Erken tanının tedavi sürecini kökten değiştirdiğini belirten Diker, meme, rahim ağzı ve kolon kanserleri gibi taranabilir hastalıklarda düzenli kontrollerin önemine işaret etti. Meme kanseri için 40-45 yaş aralığında mamografi taramalarına başlanması gerektiğini belirten uzman, rahim ağzı kanserinde ise HPV aşısı ve taramaların bir arada uygulanmasının koruyucu olduğunu ifade etti. Kolon kanseri taramalarının ise 45 yaşından itibaren gaitada gizli kan testi, sigmoidoskopi veya kolonoskopi yöntemleriyle yapılması gerektiğini belirtti.",
-    "Akciğer kanserinin genellikle ileri evrede belirti verdiğini hatırlatan Diker, yüksek risk grubundaki bireylerin taranmasının kritik olduğunu söyledi. 50 yaş üstü ve sigara kullanım öyküsü bulunan kişilere yıllık düşük doz bilgisayarlı göğüs tomografisi öneren Diker, öksürük, nefes darlığı veya kilo kaybı gibi belirtilerin ortaya çıkmasının hastalığın ilerlemiş olabileceğine işaret ettiğini belirtti. Erken evrede cerrahi ile tedavi edilebilecek vakaların, geç kalındığında kemoterapi, hedefe yönelik tedaviler ve immünoterapi gibi daha kapsamlı süreçlere ihtiyaç duyduğunu ifade etti.",
-    "Kanser tedavisinin yalnızca kemoterapiden ibaret olmadığını belirten Diker, her kemoterapi ilacının saç dökülmesine yol açmadığını açıkladı. Günümüzde moleküler çalışmalar sayesinde genetik değişikliklerin belirlenerek hedefe yönelik tedavilerin uygulandığını belirten uzman, bazı hastaların artık ağızdan alınan tabletlerle tedavi edilebildiğini söyledi. Diker, kanser vakalarının yüzde 80'inin genetik faktörlerle doğrudan ilişkili olmadığını da sözlerine ekledi."
-   ],
-   "n": [
-    "Biyopsi gibi tanı yöntemlerinin kanseri yaydığına dair yanlış inanışların, hastaların tedaviye erişimini geciktirmesinin önüne geçilmesi hedeflenmektedir.",
-    "Düzenli tarama programlarının (meme, rahim ağzı, kolon ve akciğer) erken evrede teşhis sağlayarak tedavi başarısını artırdığı konusunda farkındalık oluşturulmaktadır.",
-    "Kanser tedavisinde kişiselleştirilmiş tıp ve hedefe yönelik yeni nesil tedavilerin, hastaların yaşam kalitesi üzerindeki olumlu etkileri vurgulanmaktadır."
-   ],
-   "t": "2026-12-14T05:20:34.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797213266-9262-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1dyvcse"
-   ]
-  },
-  {
    "id": "gn-10lfh3r",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta gece denetimleri: 232 sürücüye ceza kesildi",
@@ -1101,32 +1101,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-19ty69q"
-   ]
-  },
-  {
-   "id": "gh-103e023",
-   "kat": "Kıbrıs",
-   "b": "Meclis'te bütçe maratonunda final haftası",
-   "s": "21 Ekim'de başlayan 2027 yılı bütçe görüşmelerinde sona gelindi. Meclis Genel Kurulu, bu hafta bakanlık bütçelerini ve kanun teklifinin maddelerini oylayarak süreci tamamlayacak.",
-   "p": [
-    "Türkiye Büyük Millet Meclisi Genel Kurulu, 21 Ekim tarihinde komisyon aşamasıyla başlayan bütçe maratonunun son haftasına giriyor. Yeni haftada 5 bakanlığın yanı sıra Cumhurbaşkanlığı bütçesinin de görüşmeleri gerçekleştirilecek.",
-    "Görüşme takvimine göre bugün Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Tarım ve Orman Bakanlığı bütçeleri ele alınacak. Yarın ise Adalet Bakanlığı ile Gençlik ve Spor Bakanlığı bütçeleri Genel Kurul gündemine gelecek.",
-    "Çarşamba günü Çalışma ve Sosyal Güvenlik Bakanlığı ile Cumhurbaşkanlığı bütçelerinin müzakereleri tamamlanacak. Bu oturumlarla birlikte kurumlara ayrılan bütçe mesaisi sona ermiş olacak.",
-    "Kurum bütçelerinin ardından 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi’nin maddeleri görüşülmeye başlanacak. Teklifin ilk iki maddesi çarşamba günü, 3 ile 8’inci maddeleri ise perşembe günü oylanacak. Cuma günü 14’üncü maddeye kadar olan kısım görüşülürken, cumartesi günü 2025 yılı kesin hesap teklifinin kalan maddeleri oylamaya sunulacak.",
-    "Bütçe görüşmelerinin her turunda siyasi parti gruplarına ve hükümete 55’er dakikalık konuşma süresi tanınacak. İlgili bakanlar 2027 yılı hedeflerini açıklayacak ve milletvekillerinden gelen soruları yanıtlayacaklar.",
-    "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, çarşamba günü Cumhurbaşkanlığı bütçesinin sunumunu gerçekleştirecek. Yılmaz, pazar günü yapılacak son görüşmeler için de Genel Kurul’da hazır bulunacak.",
-    "Bütçe maratonunun kapanış oturumu 20 Aralık tarihinde yapılacak ve bu oturumu Meclis Başkanı Numan Kurtulmuş yönetecek. Yapılacak son konuşmaların ardından 2027 yılı bütçesi milletvekillerinin oylamasına sunularak yaklaşık iki aylık süreç nihayete erecek."
-   ],
-   "n": [
-    "2027 yılı kamu harcamalarının ve yatırımlarının yasal çerçevesini belirler.",
-    "Hükümetin gelecek yılki ekonomi ve hizmet hedeflerinin Meclis denetiminden geçmesini sağlar.",
-    "Devletin bir yıllık finansal planının yasalaşma sürecini tamamlar."
-   ],
-   "t": "2026-12-14T05:04:02.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/tbmm-butce-2026-aa-2509095.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "103e023"
    ]
   },
   {
@@ -1795,29 +1769,6 @@
    ]
   },
   {
-   "id": "gh-1spy2st",
-   "kat": "Kıbrıs",
-   "b": "Cumhurbaşkanı Erdoğan, G20 Zirvesi kapsamında Endonezya Cumhurbaşkanı Subianto ile görüştü",
-   "s": "ABD'nin Miami kentinde düzenlenen 21. G20 Liderler Zirvesi'ne katılan Cumhurbaşkanı Recep Tayyip Erdoğan, ikili temaslarına Endonezya Cumhurbaşkanı Prabowo Subianto ile başladı.",
-   "p": [
-    "Cumhurbaşkanı Recep Tayyip Erdoğan, 21. G20 Liderler Zirvesi'ne iştirak etmek amacıyla gittiği Amerika Birleşik Devletleri'nde yoğun bir diplomasi trafiği yürütüyor. Zirve kapsamındaki ilk ikili görüşmesini Endonezya Cumhurbaşkanı Prabowo Subianto ile gerçekleştiren Erdoğan, temaslarına hızlı bir giriş yaptı.",
-    "Basına kapalı olarak gerçekleştirilen bu kritik görüşmede, Türkiye adına Dışişleri Bakanı Hakan Fidan, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Hazine ve Maliye Bakanı Mehmet Şimşek de hazır bulundu. Heyetler arası görüşmelerde iki ülke arasındaki ilişkilerin ve küresel meselelerin ele alındığı öngörülüyor.",
-    "G20 ülkelerinin liderleri, 14-15 Aralık tarihleri arasında Miami'de bir araya gelerek dünya gündemindeki önemli başlıkları masaya yatıracak. Zirve süresince Cumhurbaşkanı Erdoğan'ın “Büyüme ve Deregülasyon; Enerji Bolluğu; İnovasyon” başlıkları altında düzenlenecek üç ayrı oturumda konuşma yapması planlanıyor.",
-    "Cumhurbaşkanı Erdoğan'ın zirve gündeminin ilk sırasında Gazze'deki insani durum yer alıyor. Bunun yanı sıra dünyada tırmanan çatışmaların ve ülkeler arasındaki gerilimlerin küresel ekonomi üzerindeki olumsuz etkileri de liderlerin ana tartışma konularından biri olacak.",
-    "Erdoğan, zirve boyunca yürüteceği diplomasi trafiğinde Türkiye'nin barışçıl çözüm arayışlarını vurgulamaya devam edecek. Özellikle Rusya-Ukrayna savaşının sona erdirilmesi noktasında Türkiye'nin yürüttüğü barış diplomasisi, zirve temaslarının önemli bir parçasını oluşturacak."
-   ],
-   "n": [
-    "Türkiye'nin küresel krizlerin çözümündeki arabulucu rolünün G20 platformunda pekiştirilmesi açısından önem taşıyor.",
-    "Gazze ve Rusya-Ukrayna savaşı gibi bölgesel çatışmaların küresel ekonomi üzerindeki etkilerinin tartışılması, Türkiye'nin dış politika stratejisi için kritik bir zemin sunuyor."
-   ],
-   "t": "2026-12-14T02:04:02.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/cumhurbaskani-erdogan-ndonezya-cumhurbaskani-subianto-2510648.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1spy2st"
-   ]
-  },
-  {
    "id": "gh-1xii5ii",
    "kat": "Kıbrıs",
    "b": "Erhürman'ın önerisi gerçekçi bulunmadı",
@@ -1837,29 +1788,6 @@
    "gk": "Fotoğraf: Star Kıbrıs",
    "u": [
     "1xii5ii"
-   ]
-  },
-  {
-   "id": "gh-1cqn2s4",
-   "kat": "Kıbrıs",
-   "b": "5. Mehmet Alptürk Anı Rallisi'nde zafer Bozalanlar ve Evrensel'in oldu",
-   "s": "2026 Kuzey Kıbrıs Ralli Şampiyonası'nın final yarışı olan 5. Mehmet Alptürk Anı Rallisi, Balıkesir bölgesinde gerçekleştirilen heyecanlı etaplarla tamamlandı.",
-   "p": [
-    "2026 Kuzey Kıbrıs Ralli Şampiyonası'nın sekizinci ve aynı zamanda final ayağı olan 5. Mehmet Alptürk Anı Rallisi, Balıkesir bölgesinde düzenlendi. Mehmet Alptürk anısına organize edilen yarış, zaman zaman serin zaman zaman ise güneşli bir havada gerçekleşirken, ralliye seyircilerin ilgisi oldukça yoğundu. Özellikle Balıkesir zıplama noktası, rallinin en çok ilgi çeken bölümlerinden biri olarak çok sayıda izleyiciyi ağırladı. Sprint formatında düzenlenen organizasyonda ekipler, yaklaşık 11.4 kilometrelik özel etabı en kısa sürede tamamlamak için kıyasıya mücadele etti.",
-    "Genel klasman mücadelesinde Çağkan Bozalanlar ve Hasan Evrensel ikilisi, 5 dakika 44,654 saniyelik dereceleriyle birinciliğe ulaştı. Yarışta ikinciliği 5 dakika 54,167 saniyelik süreleriyle Sami Doğan ve Halil Mulla elde ederken, Hüseyin Şüküroğlu ile Kemal Topcuoğlu ikilisi 6 dakika 00,308 saniyelik dereceleriyle podyumun üçüncü basamağında yer aldı.",
-    "2026 Ömer Yıldız Mahalli Ralli Kupası genel klasmanında ise Hasan Piro Türkmen ve Baran Bozok Noroğlu birinciliği kazandı. Bu kategoride İlke Koçak ile Ümit Koçak ikinciliği, Erdaş Uçaner ile Berke Zeki ise üçüncülüğü elde etti. Sınıf 2'de Doruk Doğan ve Buğra Tabak birinci, Salih Çelikkaya ve Özker Özçelebi ikinci oldu. Sınıf 1'de İlke Koçak ve Ümit Koçak birinciliği, Buse Bilgimer ve Sabahattin Dağlı ikinciliği paylaştı. Sınıf N'de Hasan Piro Türkmen ve Baran Bozok Noroğlu, Sınıf R'de Erdaş Uçaner ve Berke Zeki birinci olurken, Yaz Muratoğlu ve Hüseyin Evliya ikinci sırada yer aldı. Sınıf 4'te ise Hasan Macila ve Doğa Koyuncu birinci, Remzi Hürkol ve Barış Hürkol ikinci, Pembe Kaplan ve Emel Koçak üçüncü oldu.",
-    "Organizasyonda çeşitli kategorilerde özel ödüller de sahiplerini buldu. Master Pilot birincisi Sami Doğan, Master Co-pilot birincisi Hüseyin Çocuk olurken, Oktay Çocuk Master Pilot ikinciliğini elde etti. Genç pilotlarda Doruk Doğan birinci, Hasan Piro Türkmen ikinci, Buse Bilgimer üçüncü oldu. Genç co-pilotlarda ise birinciliği Baran Bozok Noroğlu kazandı. Kadın pilotlar kategorisinde Buse Bilgimer birinci, Yaz Muratoğlu ikinci, Pembe Kaplan üçüncü olurken; Kadın co-pilotlar birincisi Emel Koçak oldu. 2026 Vahide Çobanoğlu Yarışın En Centilmen Sporcuları ödülleri ise Hasan Macila ve Pembe Kaplan'a takdim edildi.",
-    "Basel Holding'in şampiyona sponsorluğunda gerçekleştirilen yarışa Fina Petrol, Prowin Exchange ve Eager Insurance sponsor olarak destek verdi. Ayrıca Polaris, Genpower, Gopro, Limon Fatura Ödeme, Near East Bank, Chagla Food&Drink, Aveon Sigorta, İkas Süpermarket, Chagla Car Care, Doill, Seyhun Bıkmaz Şoför Okulu ve Basel Energy organizasyona katkı sağlayan diğer kurumlar oldu. Ralli, Chagla Food & Drink'te düzenlenen ödül töreniyle sona erdi."
-   ],
-   "n": [
-    "2026 Kuzey Kıbrıs Ralli Şampiyonası'nın final yarışı olması nedeniyle sezonun genel sonuçlarını belirleyen kritik bir organizasyondur.",
-    "Yerel sporcuların performanslarını sergilediği ve farklı kategorilerde şampiyonların belirlendiği önemli bir otomobil sporları etkinliğidir."
-   ],
-   "t": "2026-12-13T21:58:18.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797199081-2398-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1cqn2s4"
    ]
   },
   {
