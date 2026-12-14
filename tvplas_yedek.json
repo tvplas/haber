@@ -1,7 +1,128 @@
 {
- "guncel": "2026-12-14T08:43:28.008Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-14T08:58:31.469Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-sidfjl",
+   "kat": "Güney",
+   "b": "Limasol'da kanser tedavileri iptal edildi, Lefkoşa'da biyopsiler gecikti",
+   "s": "Güney Kıbrıs'taki devlet hastanelerinde yaşanan idari krizler ve laboratuvar sorunları nedeniyle kan kanseri hastalarının tedavileri iptal ediliyor, biyopsi sonuçları gecikiyor.",
+   "p": [
+    "Güney Kıbrıs'taki iki büyük devlet hastanesinde yaşanan yapısal ve yönetimsel sorunlar doğrudan hastaları etkiliyor. Limasol Genel Hastanesi ile Lefkoşa Genel Hastanesi'nde geciken teşhisler ve iptal edilen kanser tedavileri, hastaların sağlığını ciddi şekilde tehlikeye atıyor.",
+    "Limasol Genel Hastanesi'nde yönetim ile Hematoloji Kliniği arasında çözülemeyen anlaşmazlıklar nedeniyle kan kanseri hastalarının planlanmış tedavileri iptal edildi. Bu durum üzerine Hasta Hakları Savunucusu Marios Haralambidis, Devlet Sağlık Hizmetleri Örgütünün (OKYpY) merkez yönetimine acil müdahale çağrısında bulundu. Geçtiğimiz cuma günü OKYpY Genel İcra Direktörü Kipros Stavridis'e ivedi bir mektup gönderen Haralambidis, sorunun bir an önce çözülmesini talep etti.",
+    "Haralambidis, kan kanseri hastalarının planlı tedavilerinin idari anlaşmazlıklar yüzünden iptal edildiği yönünde bilgilendirildiğini belirtti. Hastaların idari ya da kurumsal ihtilaflara rehin edilemeyeceğinin altını çizen Haralambidis, tedavilerin ertelenmesinin basit bir organizasyon kusuru olarak görülemeyeceğini vurguladı. Söz konusu hastaların zaten oldukça hassas ve zorlu bir sağlık mücadelesi verdiğini hatırlatan Haralambidis, tedavinin sürekliliğinin bürokratik tartışmaların sonlanmasına bırakılamayacağını ve çözüm sorumluluğunun derhal adım atması gereken OKYpY merkez yönetiminde olduğunu ifade etti.",
+    "Eş zamanlı olarak Lefkoşa'nın güneyindeki Lefkoşa Genel Hastanesi'nde de hastalar teşhis konulması veya tedavilerine başlanması için biyopsi sonuçlarını beklemeye devam ediyor. Pankıbrıs Hükümet Doktorları Sendikası (PASİKİ), Patoloji Laboratuvarı'nın işleyişindeki sorunların kuruma yapılan yazılı uyarılara rağmen çözümsüz bırakıldığını duyurdu.",
+    "Yazılı bildirimlerine rağmen OKYpY'den yanıt alamadıklarını belirten hekimler sendikası, çalışma koşullarının güvenli laboratuvar şartlarını karşılamadığını ve bu yüzden biyopsi sonuçlarının açıklanmasında gecikmelerin sürdüğünü aktardı. Yapılan açıklamada, 'Bekleyen her biyopsinin ardında bir yanıt bekleyen bir hasta bulunmaktadır. Birçok hasta için histolojik teşhis, tedavinin belirlenmesi veya başlatılması için bir ön koşuldur' denildi.",
+    "PASİKİ, OKYpY yönetiminden şu an toplam kaç biyopsi sonucunun beklemede olduğunu, bu sonuçların ne zaman çıkacağını ve sorunun iletildiği günden bu yana hangi önlemlerin alındığını kamuoyuna açıklamasını istedi. Sendika ayrıca biriken biyopsilerin ivedilikle incelenmesi için gerekli tedbirlerin hayata geçirilmesini ve laboratuvardaki çalışma koşullarının düzeltilmesine dair net bir takvim sunulmasını talep etti."
+   ],
+   "n": [
+    "Devlet hastanelerindeki idari krizler kan kanseri gibi kritik durumdaki hastaların tedavilerinin aksamasına yol açıyor.",
+    "Lefkoşa'daki laboratuvar aksaklıkları nedeniyle biyopsi sonuçları gecikiyor, bu da erken teşhis ve tedavi süreçlerini kilitliyor.",
+    "Hasta Hakları Savunucusu ve doktor sendikası, sağlık otoritesi OKYpY'yi acil ve somut adımlar atmaya çağırıyor."
+   ],
+   "t": "2026-12-14T08:50:12.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/ximiotherapeies-synigoros.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-sidfjl"
+   ]
+  },
+  {
+   "id": "gn-1em5mre",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs ilk kez Dünya Judo Masters'ta üç sporcuyla temsil edilecek",
+   "s": "Yannis Antoniu, Sofia Asvesta ve Petros Hristodulidis, elde ettikleri dünya sıralaması dereceleriyle 2026 Dünya Judo Masters turnuvasına katılma hakkı kazandı. Güney Kıbrıs bu prestijli organizasyonda ilk defa yer alacak.",
+   "p": [
+    "Güney Kıbrıs, 2026 Dünya Judo Masters turnuvasında ilk kez temsil edilmeye hazırlanıyor. Judocular Yannis Antoniu, Sofia Asvesta ve Petros Hristodulidis, dünya sıralamasında elde ettikleri konumlar sayesinde bu prestijli organizasyonda yarışma hakkı kazandı.",
+    "Uluslararası Judo Federasyonu'nun (IJF) en önemli organizasyonları arasında yer alan etkinlik, 18-20 Aralık tarihleri arasında Tacikistan'ın başkenti Duşanbe'de gerçekleştirilecek. Yapılan açıklamada, üç sporcunun bu turnuvaya katılım göstermesinin Kıbrıs Rum judosu adına tarihi bir dönüm noktası teşkil ettiği ve ilk kez böyle bir temsiliyetin sağlandığı vurgulandı.",
+    "Dünya Judo Masters turnuvası, her sıklette dünya sıralamasında ilk 36 basamakta yer alan kadın ve erkek sporcuların davet edildiği elit bir şampiyona niteliği taşıyor. Güney Kıbrıs adına yarışacak sporculardan Yannis Antoniu, +100 kilo kategorisinde topladığı 2 bin 416 puanla dünya 15'incisi durumunda bulunuyor.",
+    "Turnuvada mücadele edecek diğer sporculardan Sofia Asvesta, -52 kilo kategorisinde 1.872 puan toplayarak 23'üncü sırada yer alıyor. -66 kilo kategorisinde tatamiye çıkacak olan Petros Hristodulidis ise 1.430 puanla dünya sıralamasının 34'üncü basamağında bulunarak katılım hakkını elde etti.",
+    "Sporcuların Tacikistan'daki turnuvada yer alması, kendilerine dünyanın en üst düzey judocularıyla karşılaşma imkanı tanıyacak. Ayrıca sporcular bu sayede, 2028 Los Angeles Olimpiyat Oyunları öncesinde dünya sıralaması için kritik öneme sahip ek puanlar kazanma fırsatına da sahip olacak."
+   ],
+   "n": [
+    "Güney Kıbrıs, Uluslararası Judo Federasyonu'nun en üst düzey turnuvalarından biri olan Masters'a ilk kez sporcu gönderiyor.",
+    "Üç judocu, dünya sıralamasında kendi kategorilerinde ilk 36 içinde yer alarak organizasyona davet edilme başarısı gösterdi.",
+    "Turnuvada elde edilecek puanlar, sporcuların 2028 Los Angeles Olimpiyat Oyunları yolundaki sıralamalarını doğrudan etkileyecek."
+   ],
+   "t": "2026-12-14T08:47:19.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/judo.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1em5mre"
+   ]
+  },
+  {
+   "id": "gn-1t64suw",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta bankalar dolandırıcılık mağdurlarına 15 günde iade yapmak zorunda kalabilir",
+   "s": "Avrupa Birliği genelinde oylanacak yeni ödeme hizmetleri reform paketi kapsamında, Güney Kıbrıs'taki bankaların kimlik taklidiyle dolandırılan müşterilere 15 iş günü içinde geri ödeme yapması zorunlu hale gelebilir.",
+   "p": [
+    "Avrupa Parlamentosu'nun 15 Aralık Salı günü oylayacağı kapsamlı Avrupa Birliği reformları uyarınca, Güney Kıbrıs'taki tüketiciler bankacılık dolandırıcılığına karşı daha güçlü koruma haklarına kavuşuyor. Üçüncü Ödeme Hizmetleri Direktifi (PSD3) ve Ödeme Hizmetleri Tüzüğü'nden (PSR) oluşan yasa paketi; bankalar ile ödeme kuruluşlarına daha fazla mali sorumluluk yüklerken, alışveriş yapma zorunluluğu olmaksızın perakende mağazalarından 150 euroya kadar nakit çekilmesine de olanak tanıyor. Rum Merkez Bankası verilerine göre, Güney Kıbrıs'ta 2025 yılı boyunca hileli ödeme işlemlerinin toplam tutarı yaklaşık 7,7 milyon euroya ulaştı.",
+    "İlk olarak Haziran 2023'te Avrupa Komisyonu tarafından sunulan düzenlemeler, 27 Kasım 2025'te Parlamento ve Konsey müzakerecilerinin uzlaşısıyla ilerledi; Konsey 29 Ekim 2026'da tutumunu benimsedi ve Parlamento'nun Ekonomik ve Parasal İşler Komitesi de 1 Aralık'ta onay verdi. Taslak tüzüğün 60. maddesine göre, bankaların veya finans kurumlarının taklit edildiği 'spoofing' yöntemiyle kandırılarak işlem yaptırtılan müşterilere geri ödeme yapılması gerekecek. Mağdurların durumu gecikmeksizin ödeme sağlayıcılarına bildirmesi ve polise ihbarda bulunması şart koşulurken, polis raporunu alan bankanın tam tutarı iade etmesi ya da tazminatı reddetme gerekçesini sunması için 15 iş günü süresi olacak.",
+    "Müşterinin dolandırıcılık kastıyla hareket ettiği ya da ağır kusurlu olduğu durumlar tazminat kapsamı dışında tutulurken, ispat yükümlülüğü mağdur müşteriye değil bankaya ait olacak. Bu düzenleme, kredi transferi dolandırıcılıklarında Avrupa ortalamasının oldukça üzerinde kayıplar yaşayan Güney Kıbrıs açısından büyük önem taşıyor. Rum Merkez Bankası'nın Ağustos 2026'da yayımladığı verilere göre, 2025'in ikinci yarısında Güney Kıbrıs'ta hileli transfer başına ortalama kayıp 6 bin 300 euroya ulaşarak 1.800 euroluk Euro Bölgesi ortalamasının üç katını aştı. Ayrıca kayıpların yüzde 95'ini müşteriler yüklenirken, vakaların yüzde 70'i doğrudan hesap sahibinin kandırılmasıyla gerçekleşti; kartlı dolandırıcılıkların ise yüzde 96'sı internet alışverişlerinde yaşandı.",
+    "Yeni mevzuat çerçevesinde finans kuruluşlarının işlem takibini güçlendirmesi, diğer sağlayıcılarla işbirliğini artırması ve şüpheli durumlarda müdahale etmesi zorunlu kılınacak. Sosyal medya ağları, çevrim içi reklam mecraları ve telekomünikasyon şirketleri de dolandırıcılıkla mücadele sorumluluğuna dahil edilecek; yasa dışı içerikleri kaldırmayan platformlar geri ödeme yapan bankanın zararını karşılamak zorunda kalabilecek. Ayrıca büyük platformlar ve arama motorları, mali hizmet reklamı veren kuruluşların Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC) veya Rum Merkez Bankası gibi yetkili mercilerden izin alıp almadığını kontrol etmekle yükümlü olacak.",
+    "Yasa paketi banka komisyonları, döviz çevrimleri ve bağımsız ATM kullanım ücretlerinde de şeffaflık kuralları getiriyor. Perakendecilerin banka ekstrelerindeki ticari unvanlarının mağaza adıyla uyuşması şart koşulurken, güvenlik bildirimleri veya bloke kart açtırma gibi kritik işlemler için mesai saatlerinde ücretsiz insan desteği sağlanması zorunlu hale geliyor. Tüketiciler ayrıca perakende mağazalarından çip ve PIN teknolojisini kullanarak işlem başına 150 euroya kadar alışverişsiz nakit çekebilecek; üye ülkeler dilerse bu tavanı 100 eurodan az olmamak kaydıyla daha düşük belirleyebilecek."
+   ],
+   "n": [
+    "Dolandırıcılar tarafından banka yetkilisi sanılarak kandırılan tüketiciler, polise başvurduktan sonra 15 iş günü içinde paralarını geri alabilecek ve ispat yükü bankalarda olacak.",
+    "Güney Kıbrıs'ta ortalama transfer dolandırıcılığı kaybının 6 bin 300 euro ile AB ortalamasının üç katı olduğu dikkate alındığında, kayıpların yüzde 95'ini üstlenen tüketiciler mali güvence kazanacak.",
+    "Sosyal medya ve arama motorlarına yetkisiz finans reklamlarını engelleme zorunluluğu gelirken, mağazalardan alışveriş yapmadan 150 euroya kadar nakit çekme imkanı tanınacak."
+   ],
+   "t": "2026-12-14T08:47:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2022/07/Online-Investmen.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1t64suw"
+   ]
+  },
+  {
+   "id": "gn-7g42hm",
+   "kat": "Güney",
+   "b": "Larnaka'da saldırıyı protesto eden sosyal hizmet çalışanlarının maaşları kesildi",
+   "s": "Larnaka'daki Sosyal Refah Dairesi çalışanlarının, araçlarına yapılan levyeli saldırı sonrası katıldıkları iş bırakma eylemi nedeniyle maaşlarından kesinti yapılması tepkiye yol açtı. İSOTİTA Sendikası, ada genelindeki eyleme rağmen kesintinin yalnızca Larnaka personeline uygulandığını belirterek kararın derhal iptal edilmesini istedi.",
+   "p": [
+    "Güney Kıbrıs'ta İSOTİTA Sendikası Sosyal Hizmet Görevlileri Şube Konseyi, Larnaka'daki Ayioi Anargyroi Sosyal Hizmetler Bürosu çalışanlarının maaşlarından kesinti yapıldığını duyurdu. Hizmet alan bir kişinin meslektaşlarının araçlarına saldırmasının ardından 18 Haziran 2026 tarihinde ada genelinde iki saatlik iş bırakma eylemi gerçekleştirilmişti. Çalışanlar, söz konusu eylem tüm Güney Kıbrıs çapında düzenlenmesine ve kendilerine önceden herhangi bir bildirim yapılmamasına karşın, aralık ayı maaş bordrolarında iki saatlik kesinti yapıldığını belirledi.",
+    "Tepkilere yol açan süreç, 18 Haziran'da Sosyal Refah Dairesi'nden hizmet alan 51 yaşındaki bir kişinin demir levye kullanarak Larnaka'daki şube binasında çalışan beş personelin aracına zarar vermesiyle başlamıştı. Bu şiddet olayının hemen ardından çalışanlar, saldırıya uğrayan meslektaşlarıyla dayanışma göstermek amacıyla kendiliğinden iki saatlik iş bırakma kararı almıştı. İSOTİTA Sendikası, Rum Sosyal Refah Müsteşarlığı Genel Müdürü'nün girişimleriyle çalışanların araçlarında oluşan maddi hasarın karşılandığını teslim ederken, aradan altı ay geçtikten sonra maaş kesintisi uygulanmasını küçük düşürücü ve cezalandırıcı bir adım olarak nitelendirdi.",
+    "Sendikanın açıklamasına göre, 7 Temmuz tarihinde Larnaka personelinin isim listesi ile sosyal sigorta numaralarının istendiği öğrenildi ve aynı gün Sosyal Refah Dairesi Müdürlüğü'ne izahat isteyen bir mektup gönderildi ancak bu mektuba yanıt verilmedi. Şube Konseyi Başkanı Andri Mattheu'nun insan kaynakları sorumlusu Ilias Potsidis ile yaptığı telefon görüşmesinde, bilgilerin maaş kesintisi amacıyla talep edilmediği yönünde güvence verildiği aktarıldı. Daire Müdürü ile daha sonra yapılan yüz yüze görüşmede de olayın ciddiyeti karşısında yönetimin böyle bir adım atmasının beklenmediği ifade edilmesine rağmen, yaklaşık altı ay sonra yalnızca Larnaka çalışanlarının maaşlarına kesinti yansıtıldı.",
+    "Uygulamanın hukuka aykırı olduğunu savunan sendika, Güney Kıbrıs ve Avrupa Birliği mevzuatına işaret etti. Yüksek Mahkeme içtihatlarında maaşın iş karşılığı olduğu ve personelin görevinden keyfi şekilde kaçınması durumunda ödenmeyebileceğinin belirtildiğini hatırlatan sendika, çalışanların keyfi bir devamsızlık yapmadığını, iş yerinde yaşanan şiddet olayının hemen ardından can güvenliği gerekçesiyle işi durdurduğunu vurguladı. Açıklamada, ciddi ve yakın tehlike anında çalışanların iş yerinden uzaklaşmasını koruma altına alan 89/391/AET sayılı Avrupa Birliği Direktifi'nin 8. maddesi ile 1996 tarihli İş Sağlığı ve Güvenliği Yasası'na atıfta bulunuldu.",
+    "Sendika ayrıca tüm Güney Kıbrıs genelinde yapılan bir eylemde yalnızca Larnaka personelinin maaşının kesilmesinin Anayasa'nın 28. maddesinde düzenlenen eşitlik ilkesine ve İdari Hukuk Genel İlkeleri Yasası'na aykırı olduğunu bildirdi. Sürecin daha önce verilen güvenceler nedeniyle iyi niyet ilkesiyle bağdaşmadığı, kamu çalışanlarının sendikal eylemlere katılımı sebebiyle cezalandırılmasının ise Avrupa İnsan Hakları Sözleşmesi'nin 11. maddesindeki örgütlenme özgürlüğünü ihlal ettiği kaydedildi. Şube Konseyi, personelin güvenliği için polis koruması sağlanması ve hizmet binalarının taşınması talebiyle 23 Ekim 2026'da 24 saatlik uyarı grevi yaptıklarını da hatırlatarak, yönetimin çalışanları korumada göstermediği kararlılığı maaş kesintisinde sergilediğini ve kesintilerin derhal iptal edilmesi gerektiğini ifade etti."
+   ],
+   "n": [
+    "Saldırıya uğrayan sosyal hizmet uzmanlarının güvenlik talebiyle yaptıkları eyleme altı ay sonra maaş kesintisiyle karşılık verilmesi tepki topladı.",
+    "Ada genelinde yapılan ortak bir eylemde kesintinin sadece saldırının yaşandığı Larnaka personeline uygulanması ayrımcılık ve hukuk tartışması başlattı.",
+    "Sosyal hizmet çalışanlarının iş yerindeki can güvenliği ve fiziksel koruma tedbirlerine ilişkin kronik sorunlar yeniden gündeme taşındı."
+   ],
+   "t": "2026-12-14T08:45:33.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/06/ykestasiergasias.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-7g42hm"
+   ]
+  },
+  {
+   "id": "gn-jxnom",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta devlet yardımları için ulusal strateji hazırlanıyor",
+   "s": "Rum Devlet Yardımları Denetçisi Stella Mihailidu, devlet yardımlarının kalkınma hedefleri doğrultusunda daha etkin kullanılması amacıyla kapsamlı bir ulusal strateji oluşturulmasını hedeflediklerini açıkladı.",
+   "p": [
+    "Rum Devlet Yardımları Denetçisi Stella Mihailidu, devlet yardımlarının Rum Yönetimi'nin kalkınma öncelikleriyle uyumlu hale getirilmesi için kapsamlı bir ulusal strateji oluşturmayı hedeflediklerini belirtti. Vizyonunun uyum, kültür ve kalkınma olmak üzere üç temel sütun üzerine kurulu olduğunu ifade eden Mihailidu, Güney Kıbrıs ekonomisinin güçlendirilmesi için Avrupa Birliği kurallarından yararlanmanın önemine dikkat çekti. Mihailidu, \"Bir kurumun gerçek başarısı yalnızca kullandığı yetkilerle değil, ülke için yarattığı katma değerle ölçülür\" değerlendirmesinde bulundu.",
+    "Genel Blok Muafiyet Tüzüğü'nün 1 Ocak 2027'de yürürlüğe girmesi planlanan revizyonunun Güney Kıbrıs için yeni fırsatlar yaratacağını kaydeden Mihailidu, yetkili makamların zamanında hazırlanabilmesi amacıyla ilki 17 Aralık'ta yapılacak etkinlik olmak üzere hedefe yönelik eğitimler düzenleneceğini bildirdi. Bu kapsamda bakanlıklar ve müsteşarlıklara enerji, araştırma ve inovasyon, küçük ve orta boy işletmelerin finansmanı, sanayi, yeşil ve dijital dönüşüm, turizm, tarım, hayvancılık ve erişilebilir konut alanlarında somut öneriler sunulduğu aktarıldı.",
+    "Güney Kıbrıs'ın önemsiz yardımların (de minimis) ötesine geçerek Avrupa çerçevesinden çok daha fazla yararlanma potansiyeli taşıdığını vurgulayan Mihailidu, \"Uyum başlangıç noktasıdır, varış noktası ise kalkınma olmalıdır\" dedi. Mihailidu, mutlaka daha fazla yardıma değil, daha akıllı, daha etkili ve stratejik hedeflere odaklanmış yardımlara ihtiyaç duyulduğunu kaydetti. Enerji depolamaya yönelik yardımların enerji maliyetlerini düşürebileceğini, araştırma ve inovasyon müdahalelerinin ise yüksek katma değerli işletmeler yaratabileceğini örnek gösteren Mihailidu; yüzde 30 destek yoğunluğuna sahip 3 milyon euroluk bir devlet finansmanının gerçek bir teşvik oluşturması durumunda 7 milyon euro tutarında özel sermayeyi harekete geçirerek toplam 10 milyon euroluk yatırıma dönüşebileceğini anlattı.",
+    "Rum Devlet Yardımları Denetim Ofisi'nin en önemli başarıları arasında, idari maliyetleri azaltan ve şeffaflığı artıran Otomatik Merkezi Devlet Yardımları Sicili'nin ilk aşamasının hayata geçirilmesi yer alıyor. Avrupa Komisyonu tarafından iyi uygulama örneği olarak kabul edilen sicil için diğer üye ülkelere \"Güney Kıbrıs gibi yapın\" tavsiyesinde bulunulduğu kaydedildi. Süreç içinde yetkili makamlarda 50 irtibat görevlisinden oluşan bir ağ kurulurken, Avrupa Komisyonu ve meclis komiteleriyle işbirliğinin güçlendirildiği, bu işbirliğinin somut bir örneği olarak Limasol Stadyumu için sağlanan 45,5 milyon euroluk devlet yardımının kurallara uygun bulunması gösterildi.",
+    "Elde edilen ilerlemeye karşın personel eksikliğinin ofis için önemli bir sorun olmayı sürdürdüğü ifade edildi. 2001 yılından bu yana faaliyet gösteren ve yakın zamana kadar daimi kadrosu bulunmayan birimde, sağlanan dokuz daimi pozisyonun ardından acil önceliğin beş ilave kadronun doldurulması, teşkilat şemasının uygulanması ve personelin düzenli eğitimi olduğu belirtildi. İlerleyen süreçte süreçlerin daha fazla otomatikleştirilmesi, Merkezi Sicil verilerinin kullanımı ve ofisin devlet politikalarının tasarımına erken aşamada dahil edilmesi planlanıyor. Mihailidu, vizyonunun yalnızca daha büyük bir ofis kurmak değil, ülke için daha fazla katma değer üreten bir ofis oluşturmak olduğunu dile getirdi."
+   ],
+   "n": [
+    "Devlet teşviklerinin enerji maliyetlerini düşürme, konut erişimini kolaylaştırma ve KOBİ'leri destekleme yönünde daha stratejik kullanılması planlanıyor.",
+    "1 Ocak 2027'de yürürlüğe girecek yeni AB düzenlemeleriyle özel sektör yatırımlarına daha büyük oranda sermaye çekilmesi hedefleniyor.",
+    "Ofisin kurduğu dijital sicil sistemi, Avrupa Komisyonu tarafından diğer üye ülkelere örnek gösterilen bir başarı modeli haline geldi."
+   ],
+   "t": "2026-12-14T08:42:09.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/mixailidou.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-jxnom"
+   ]
+  },
   {
    "id": "gn-7d7pzd",
    "kat": "Güney",
@@ -5068,125 +5189,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "19xuleq"
-   ]
-  },
-  {
-   "id": "gh-12t3sd6",
-   "kat": "Kıbrıs",
-   "b": "Esentepe deplasmanda farklı kazandı",
-   "s": "Aksa Süper Lig'de galibiyet hasreti çeken Esentepe, Alsancak Yeşilova'yı deplasmanda 5-1 mağlup ederek kritik bir üç puanın sahibi oldu.",
-   "p": [
-    "Aksa Süper Lig'de uzun süredir galibiyet alamayan ve puan tablosunun alt sıralarına gerileyen Esentepe, Alsancak Yeşilova deplasmanında dikkat çekici bir sonuca imza attı. Alsancak Mustafa Hidayet Çağlar Stadı'nda oynanan mücadeleyi 5-1 kazanan konuk ekip, ligdeki kötü gidişatına son verdi.",
-    "Karşılaşmanın 15. dakikasında Frederic Koloto Vivien'in kafa vuruşuyla ağları havalandıran Esentepe, maçta 1-0 öne geçti. 33. dakikada sahneye çıkan Paul Olamide Kolawole farkı ikiye çıkaran golü kaydetti ve takımlar soyunma odasına 2-0'lık skorla gitti.",
-    "İkinci yarıya hızlı başlayan Esentepe, 46. dakikada Frederic Koloto Vivien ile bir gol daha bularak skoru 3-0'a getirdi. Vivien bu golle kendisinin ikinci, takımının ise üçüncü golünü kaydetmiş oldu.",
-    "Maçın ilerleyen bölümlerinde baskısını sürdüren Esentepe'de Kaya Miroğlu Bahadır, 57 ve 80. dakikalarda attığı gollerle farkı beşe çıkardı. Skorun 5-0'a gelmesinin ardından Alsancak Yeşilova, 82. dakikada Tamer Cem Haddur ile tek golünü buldu ve maç 5-1 sona erdi.",
-    "Mücadeleyi Burak Mandıralı, Rüya Sakallı ve Ali Eren Orçan hakem üçlüsü yönetti. Alsancak Yeşilova sahaya Aykut Kıratlı, Tamer Cem Haddur, Muhammet Kaan Turan, Al Ameen Onileramun Al Ameen, Halit Şakalak, Mert Nurel, Arda Dündar, Muhammet Kaynarca, Oluwafemi Junior Ajayi, Fidelis Iria ve Bill Osman Beyza kadrosuyla çıktı.",
-    "Esentepe ise sahada Onur Özbingül, Semih Arslan, Paul Olamide Kolawole, Boubacar Diedhiou Diallo, Uğurcan Başayak, Frederic Koloto Vivien, Muhammet Emin Işık, Mehmet Ada Arıkan, Bünyamin Ayaz, Kaya Miroğlu Bahadır ve Dursun Ali Karal onbiriyle mücadele etti."
-   ],
-   "n": [
-    "Esentepe'nin uzun süredir devam eden galibiyet hasretini sonlandırarak ligde moral bulmasını sağladı.",
-    "Farklı galibiyet, takımın puan tablosundaki yerini ve ligdeki konumunu doğrudan etkiledi."
-   ],
-   "t": "2026-12-12T18:34:21.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797100433-2258-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "12t3sd6"
-   ]
-  },
-  {
-   "id": "gh-1h3zy6r",
-   "kat": "Kıbrıs",
-   "b": "Mormenekşe, Geçitkale karşısında 11-2'lik tarihi galibiyet aldı",
-   "s": "AKSA Birinci Lig'in 14. haftasında Mormenekşe, sahasında ağırladığı Geçitkale'yi 11-2 mağlup ederek dikkat çekici bir skora imza attı.",
-   "p": [
-    "AKSA Birinci Lig'in 14. haftasında Mormenekşe ile Geçitkale, Mormenekşe Cemal Balses Stadı'nda karşı karşıya geldi. Mücadeleyi İsmail Ercan, Emre Çevikdal ve Özde Özdemir hakem üçlüsü yönetti.",
-    "Ev sahibi Mormenekşe sahaya Ali, Aziz, Fetin, Barış, Aykut, Mehmet Ali, Serkan, Oladimeji Adowole, Cenker, Erhan Çınar ve Modou Gadj ilk 11'i ile çıktı. Konuk ekip Geçitkale ise Hüseyin, Selçuk, Mustafa, Rifat, Onur, Batu, Arif, Remzi, Yarkın, Hasan Hüseyin ve Tochi Shaun Ukpeli kadrosuyla mücadele etti.",
-    "Karşılaşmaya damga vuran isim Erhan Çınar oldu. Erhan Çınar, 8, 12, 21, 39, 55, 57, 67, 80 ve 90+1. dakikalarda attığı toplam 9 golle tarihi bir performans sergiledi. Mormenekşe'nin diğer golleri ise 31. dakikada Cenker ve 63. dakikada Mustafa'dan geldi.",
-    "Geçitkale'nin maçtaki iki golünü ise 27. dakikada Onur ve 89. dakikada Semih kaydetti. Mormenekşe, rakibi karşısında bulduğu 11 golle sahadan 11-2'lik farklı bir galibiyetle ayrıldı.",
-    "Bu sonuçla birlikte Mormenekşe puanını 18'e yükselterek ligdeki konumunu güçlendirdi. Ligin son sırasında yer alan Geçitkale ise 3 puanda kalarak haftayı mağlubiyetle kapattı."
-   ],
-   "n": [
-    "Erhan Çınar'ın tek bir maçta 9 gol atması, lig tarihinde ender görülen bir bireysel başarı olarak kayıtlara geçti.",
-    "Mormenekşe'nin aldığı 11-2'lik skor, ligin bu sezonki en farklı galibiyetlerinden biri olarak dikkat çekti.",
-    "Geçitkale'nin ligin son sırasında bulunması nedeniyle aldığı bu ağır mağlubiyet, takımın puan durumundaki zorlu sürecini derinleştirdi."
-   ],
-   "t": "2026-12-12T18:25:44.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797099871-4542-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1h3zy6r"
-   ]
-  },
-  {
-   "id": "gn-mop3c2",
-   "kat": "Güney",
-   "b": "Troodos'ta 4x4 araçlar kayak pistine girerek kar örtüsüne zarar verdi",
-   "s": "Troodos'taki North Face kayak pistine gece saatlerinde giren 4x4 araçlar, pistteki kar tabakasını tahrip etti.",
-   "p": [
-    "Güney Kıbrıs'ın Troodos bölgesinde bulunan North Face kayak pisti, kimliği belirsiz kişilerin saldırısına uğradı. 12 Aralık 2026 tarihinde gece yarısından hemen önce bölgeye giren 4x4 arazi araçları, pistin zeminine ciddi şekilde zarar verdi.",
-    "Olay, özel meteoroloji şirketi Kitasweather tarafından sosyal medya üzerinden duyuruldu. Yapılan açıklamada, araçların pistin üzerine serilmiş olan kar tabakasını bozduğu ve bu durumun bölgedeki kayak faaliyetlerini olumsuz etkilediği belirtildi.",
-    "Kitasweather yetkilileri, tahrip edilen karın aslında önümüzdeki günlerde yaşanması beklenen yeni kar yağışları için sağlam bir zemin oluşturabileceğini vurguladı. Şirket, bu tür sorumsuz davranışların kabul edilemez olduğunu belirterek sert bir dille kınadı.",
-    "Yaşanan olay sonrası yetkililer harekete geçti. Görgü tanıklarının veya olayla ilgili herhangi bir bilgiye sahip olan vatandaşların, durumu ivedilikle Troodos Kayak Merkezi yönetimine ve polise bildirmeleri istendi.",
-    "Söz konusu tahribatın, kış turizmi için büyük önem taşıyan pistin operasyonel hazırlık sürecini aksattığı ifade ediliyor. Olayla ilgili soruşturma süreci devam ederken, bölgedeki güvenlik önlemlerinin artırılması bekleniyor."
-   ],
-   "n": [
-    "Kış turizmi için kritik öneme sahip olan kayak pistlerinin korunması ve sürdürülebilirliği açısından önem taşımaktadır.",
-    "Kamu malına ve spor tesislerine verilen zararların tespiti ve faillerin bulunması, benzer olayların tekrarlanmaması adına gereklidir."
-   ],
-   "t": "2026-12-12T17:54:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574252/khionodromiko_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-mop3c2"
-   ]
-  },
-  {
-   "id": "gn-18c6tw3",
-   "kat": "Güney",
-   "b": "Baf Belediyesi'nden yeni yıl coşkusunu artıracak etkinlikler",
-   "s": "Baf Belediyesi, aralık ayı boyunca düzenleyeceği çeşitli etkinliklerle şehre yeni yıl ruhunu taşıyor. Ücretsiz otobüs turları, Noel Baba koşusu ve klasik otomobil geçidi gibi organizasyonlar halkı bekliyor.",
-   "p": [
-    "Baf Belediyesi, yeni yıl coşkusunu tüm aya yaymak amacıyla kapsamlı bir etkinlik programı hazırladı. Bu kapsamda hizmete giren kırmızı renkli 'Aşk Otobüsü' (Love Bus), ziyaretçileri Baf'ın ışıklandırılmış sokaklarında keyifli bir yolculuğa çıkarıyor. Etkinlikler 24 Aralık tarihine kadar devam ederken, 27-30 Aralık tarihleri arasında da sürdürülecek.",
-    "28 Ekim Meydanı'ndan hareket eden otobüs, saat 17.00 ile 21.00 arasında her yarım saatte bir sefer düzenliyor ve tüm katılımcılar için ücretsiz hizmet veriyor. Aşk Otobüsü'nün festival yolculuğu, yeni yılın ardından 2 ve 3 Ocak tarihlerinde yapılacak son seferlerle tamamlanacak. Detaylı bilgiye belediyenin resmi internet sitesi olan www.pafos.org.cy adresinden ulaşılabiliyor.",
-    "Etkinlik takviminin dikkat çeken bir diğer parçası ise 13 Aralık Pazar günü gerçekleştirilecek olan '2026 Noel Baba Koşusu' olacak. Saat 10.30'da Belediye Binası Meydanı'nda başlayacak olan etkinlikte, Noel Baba kostümlü yetişkinler ve çocuklar bir araya gelerek renkli bir kortej oluşturacak. Katılımcılara ücretsiz Noel Baba şapkalarının dağıtılacağı etkinlikte, gönüllü kuruluşların yer alacağı bir yardım panayırı da kurulacak.",
-    "Noel Baba Koşusu kapsamında çocuklar için yüz boyama, Noel temalı el sanatları atölyeleri, şişme oyun parkları, maskotlar, uzun bacaklı göstericiler ve çeşitli oyunlar düzenlenecek. Şehirdeki eğlence ortamını desteklemek amacıyla organize edilen bu etkinlikler, Baf halkına ve ziyaretçilere keyifli anlar yaşatmayı hedefliyor.",
-    "Yılın son günlerine yaklaşırken, 29 Aralık tarihinde 'Noel Klasik Otomobil Geçidi' düzenlenecek. Saat 18.30'da 28 Ekim Meydanı'ndan başlayacak olan geçitte, yeni yıl süsleriyle donatılmış antika otomobiller yer alacak. Güzergah, Orta Çağ Kalesi ve şehrin diğer merkezi noktalarından geçerek devam edecek."
-   ],
-   "n": [
-    "Baf Belediyesi tarafından düzenlenen etkinlikler, bölgedeki sosyal yaşamı canlandırarak yerel halk ve turistler için ücretsiz eğlence imkanı sunuyor.",
-    "Yardım panayırı ve gönüllü kuruluşların katılımı, toplumsal dayanışmanın yeni yıl döneminde güçlendirilmesini hedefliyor.",
-    "Klasik otomobil geçidi ve Noel Baba koşusu gibi etkinlikler, şehrin turistik cazibesini artırarak kültürel bir hareketlilik sağlıyor."
-   ],
-   "t": "2026-12-12T17:13:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/paphos-xmas.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-18c6tw3"
-   ]
-  },
-  {
-   "id": "gn-fnkccr",
-   "kat": "Güney",
-   "b": "Der Spiegel'den Yunanistan ekonomisi için 'Yunan mucizesi' yorumu",
-   "s": "Alman Der Spiegel dergisi, Yunanistan'ın ekonomik toparlanmasını ve dijitalleşme reformlarını Almanya için bir örnek olarak gösterdi.",
-   "p": [
-    "Alman Der Spiegel dergisi, Yunanistan'ın ekonomik toparlanmasını ve gerçekleştirdiği reformları dört sayfalık kapsamlı bir dosyayla ele aldı. 'Yunan mucizesi' başlığıyla yayımlanan haberde, ülkenin krizden çıkış süreci ve bu deneyimin Almanya için taşıdığı dersler incelendi. Kamu borcunun hızla azaltılması, kurtarma kredilerinin vadesinden önce geri ödenmesi ve vergi kaçakçılığıyla mücadeledeki başarılar, toparlanmanın temel taşları olarak öne çıkarıldı.",
-    "Haberde, Yunanistan'ın artık Fransa ve İtalya'dan daha uygun şartlarda borçlanabildiğine dikkat çekildi. Dergi, on yıl önce borç batağındaki Yunanistan'ı sert bir dille eleştiren dönemin Alman Maliye Bakanı Wolfgang Schäuble'yi hatırlatarak, rollerin değiştiğini ve artık Almanya'nın Yunanistan'ı örnek alabileceğini belirtti. Avrupa İstikrar Mekanizması (ESM) Başkanı Pierre Gramegna, Yunanistan'ın kaydettiği ilerlemeyi överken, ekonomist Miranda Xafa da reformların başarısındaki katkılara vurgu yaptı.",
-    "Yunanistan Ulusal Ekonomi ve Maliye Bakanı ve Eurogroup Başkanı Kiriakos Pierrakakis, toparlanmanın mimarlarından biri olarak gösterildi. Pierrakakis, 2012 ve 2015 yıllarındaki ekonomik tablo ile bugünkü durumun kıyaslanamayacağını belirterek, 'On yılın sonunda kamu borcumuzu yaklaşık yüzde 110 seviyesine çekeceğiz. Dünyada kamu borcunu en hızlı azaltan ülkeyiz' ifadelerini kullandı. Bakan, 2019 seçimleri öncesinde Kiriakos Miçotakis ile birlikte hazırladıkları kalkınma planının, Yunan siyasi geleneği için alışılmadık derecede hazırlıklı bir süreç olduğunu belirtti.",
-    "Dijitalleşme hamlelerinin devletin yeni yüzü olduğunu ifade eden Pierrakakis, gov.gr platformu üzerinden 2 bin 500'den fazla idari işlemin dijitalleştirildiğini açıkladı. Vatandaşların devletle olan yaklaşık 5 bin 500 etkileşimini basitleştirdiklerini belirten Bakan, bu reformun vergi mükelleflerine duyulan saygının bir göstergesi olduğunu vurguladı. Ayrıca, dijitalleşmenin vergi kaçakçılığını önlemede kritik bir araç olduğunu ve elektronik ödeme terminallerinin vergi daireleriyle entegre edildiğini kaydetti.",
-    "Reformların popülizme karşı en iyi panzehir olduğunu savunan Pierrakakis, Almanya'ya tavsiye vermek yerine ilham kaynağı olabileceklerini ifade etti. İşsizlik oranlarının kriz başlangıcından bu yana en düşük seviyeye indiğini belirten Bakan, buna rağmen üretkenliği artırma ve sanayiyi güçlendirme gibi önlerinde hala uzun bir yol olduğunu kabul etti. Pierrakakis ayrıca, Yunan, Alman ve Fransız girişimlerin ABD'ye göç etmemesi için Avrupa'da birleşik bir sermaye piyasası oluşturulması gerektiğini savundu.",
-    "Krizin derslerini politikalarına entegre ettiklerini belirten Pierrakakis, mevcut yüklerin gelecek nesillere devredilmemesi gerektiğini vurguladı. 'Bu yükleri üstlenmek bizim sorumluluğumuz' diyen Bakan, Yunan halkının zorluklara rağmen bu bilince ulaştığını ifade etti."
-   ],
-   "n": [
-    "Yunanistan'ın ekonomik toparlanma sürecinin, benzer mali zorluklarla karşılaşan diğer Avrupa ülkeleri için bir model teşkil edebileceğini göstermesi.",
-    "Dijitalleşme ve vergi reformlarının, devlet yönetiminde verimliliği artırarak popülizmle mücadelede nasıl bir araç olarak kullanılabileceğine dair somut veriler sunması."
-   ],
-   "t": "2026-12-12T17:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574228/shutterstock_4234390283.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-fnkccr"
    ]
   }
  ]
