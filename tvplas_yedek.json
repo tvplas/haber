@@ -1,7 +1,77 @@
 {
- "guncel": "2026-12-14T06:36:40.191Z",
+ "guncel": "2026-12-14T06:53:29.179Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1lelc6s",
+   "kat": "Güney",
+   "b": "Limasol'un Zakaki bölgesinde park halindeki otobüs yandı",
+   "s": "Limasol'un Zakaki bölgesinde açık bir alanda park halinde bulunan bir otobüs, gece saatlerinde çıkan yangın sonucu tamamen kullanılamaz hale geldi.",
+   "p": [
+    "Güney Kıbrıs'ın Limasol şehrine bağlı Zakaki bölgesinde park edilmiş durumda bulunan bir otobüs, Pazar gecesi çıkan yangınla küle döndü. Açık bir alanda bekletilen araçta meydana gelen yangın, bölgedeki vatandaşlar tarafından fark edildi.",
+    "Polis tarafından yapılan bilgilendirmeye göre, yangın Pazar günü gece saat 23.40 sularında başladı. Olayın bildirilmesi üzerine bölgeye derhal itfaiye ekipleri sevk edildi.",
+    "İtfaiye ekiplerinin müdahalesiyle yangın kontrol altına alınarak söndürüldü. Ancak yapılan tüm müdahalelere rağmen otobüs tamamen yanarak kullanılamaz hale geldi.",
+    "Olayın ardından bölgede güvenlik önlemleri alınırken, yangının çıkış nedeninin belirlenmesi amacıyla soruşturma başlatıldı. Limasol Polis Müdürlüğü'ne bağlı Adli Şube (TAE) ekipleri, yangının nedenine ilişkin detaylı incelemelerini sürdürüyor."
+   ],
+   "n": [
+    "Park halindeki araçlarda meydana gelen yangınların güvenlik riskleri ve olası kundaklama şüpheleri hakkında kamuoyunu bilgilendirir.",
+    "Bölgedeki araç güvenliği ve yangın önlemleri konusunda farkındalık yaratır."
+   ],
+   "t": "2026-12-14T06:49:24.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/08/fotia-deh.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1lelc6s"
+   ]
+  },
+  {
+   "id": "gn-1w5cznu",
+   "kat": "Güney",
+   "b": "Larnaka'da ciddi trafik kazası: Sürücü olay yerinden kaçtıktan sonra geri dönüp tutuklandı",
+   "s": "Larnaka'da meydana gelen trafik kazasında 27 yaşındaki motosiklet sürücüsü ağır yaralandı. Olay yerinden kaçan 23 yaşındaki araç sürücüsü ise daha sonra geri dönerek gözaltına alındı.",
+   "p": [
+    "Larnaka bölgesinde dün akşam saatlerinde meydana gelen trafik kazasında 27 yaşındaki bir motosiklet sürücüsü ağır yaralandı. Kazanın ardından hastaneye kaldırılan gencin sağlık durumunun ciddiyetini koruduğu bildirildi.",
+    "Kaza, saat 18.15 sularında Artemidos Bulvarı üzerinde meydana geldi. 23 yaşındaki bir sürücü, yönetimindeki araçla Larnaka Havalimanı istikametine doğru seyrettiği sırada, henüz belirlenemeyen bir nedenle 27 yaşındaki şahsın kullandığı büyük hacimli motosikletle çarpıştı.",
+    "Çarpışma anında koruyucu kaskı takılı olan 27 yaşındaki motosiklet sürücüsü ağır yaralandı. İlk müdahalesi Larnaka Genel Hastanesi Acil Servisi'nde yapılan yaralı, durumunun kritik olması nedeniyle Lefkoşa Genel Hastanesi Yoğun Bakım Ünitesi'ne sevk edilerek tedavi altına alındı.",
+    "Olayın ardından kaza yerinden kaçan 23 yaşındaki araç sürücüsü, bir süre sonra bölgeye geri döndü. Yapılan kontrollerde sürücünün Güney Kıbrıs'ta yasal statüsünün bulunmadığı ve ülkede kaçak olarak yaşadığı tespit edilerek gözaltına alındı.",
+    "Soruşturma kapsamında 23 yaşındaki sürücü hakkında mahkeme emriyle yeniden tutuklama kararı çıkarıldı. Şahıs, ihmalkar sürüş ve kaza yerini terk etmek suçlarından yargılanacak."
+   ],
+   "n": [
+    "Trafik kazalarında olay yerini terk etmenin hukuki sonuçları ve cezai yaptırımları hakkında bilgi vermektedir.",
+    "Güney Kıbrıs'taki yasal statü ve kaçak ikamet eden şahısların karıştığı adli olayların takibi açısından önem taşımaktadır."
+   ],
+   "t": "2026-12-14T06:43:24.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/11/asthenoforo-2.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1w5cznu"
+   ]
+  },
+  {
+   "id": "gn-1eeowvq",
+   "kat": "Güney",
+   "b": "Gıda üreticilerinin adil kazanç sorunu ve tarım politikaları",
+   "s": "Güney Kıbrıs'ta tarım sektörünün karşılaştığı zorluklar ve Avrupa Birliği desteklerinin üretici gelirlerine etkisi, uzmanlar tarafından masaya yatırıldı.",
+   "p": [
+    "Market raflarındaki bir ürünün fiyatı, o ürünü üreten kişinin ekonomik gerçekliğini her zaman yansıtmıyor. Hasattan nihai satışa kadar geçen süreçteki işleme, lojistik ve pazarlama aşamaları, üreticinin eline geçen geliri doğrudan belirliyor. Çiftçiler bir yandan artan üretim maliyetleri ve piyasa istikrarsızlığıyla mücadele ederken, diğer yandan iklim değişikliğinin etkileri altında işletmelerini ayakta tutmaya çalışıyor.",
+    "Bu sorunlar, Avrupa Birliği destekli 'CAP ou Pas CAP' video podcast serisinin ilk bölümünde, Tarımsal Ödemeler Komiseri Andreas Kiprianu'nun katılımıyla ele alındı. Tartışmada, Ortak Tarım Politikası'nın (OTP) üreticilere onurlu bir gelir sağlama, pazarlık gücünü artırma ve Güney Kıbrıs tarımının özel zorluklarını aşma konusundaki rolü vurgulandı. Kiprianu, 2004 yılından bu yana Kıbrıs Tarımsal Ödemeler Örgütü (KOAP) aracılığıyla birincil sektöre 2,4 milyar avrodan fazla kaynak aktarıldığını belirtti.",
+    "Komiser Kiprianu, örgütün Avrupa fonlarını yönetme, başvuruları inceleme ve çiftçiler ile hayvancılara destek ödemelerini yapma görevlerini açıkladı. 2023-2027 Kıbrıs OTP Stratejik Planı kapsamında üreticilerin gelir desteği, işletmelerin modernizasyonu, yatırım ve tarımsal ürün işleme gibi alanlarda teşviklere erişimi bulunuyor. Ayrıca, tarım topluluğunun en büyük beklentilerinden biri olan bürokrasinin azaltılması konusunda Avrupa düzeyinde çalışmalar yürütülüyor.",
+    "Teknolojinin kullanımı, denetim süreçlerini de kökten değiştiriyor. Elektronik başvurular, uydu görüntüleri ve coğrafi etiketli fotoğraflar sayesinde üreticiler, tarlalarındaki verileri cep telefonları üzerinden doğrulayabiliyor, bu da yerinde denetim ihtiyacını azaltıyor. Kiprianu, Avrupa fonlarının doğru yönetimi ile üreticilerin üzerindeki idari yükün hafifletilmesi arasında bir denge kurulması gerektiğini ifade etti.",
+    "Tartışmanın bir diğer önemli başlığı ise çiftçilerin gıda zincirindeki pazarlık gücünün artırılmasıydı. Komiser, üretici gruplarına katılımın teşvik edilmesinin, aracı bağımlılığını azaltacağını ve ürünlerin daha iyi fiyatlarla pazarlanmasını sağlayacağını belirtti. Özellikle üzüm, zeytin, keçiboynuzu, Pitsilya bölgesi şarküteri ürünleri ve Kıbrıs şaraplarının yurt dışı pazarlarında büyük bir büyüme potansiyeline sahip olduğu vurgulandı.",
+    "Avrupa projesi 'CAP ou Pas CAP', önümüzdeki bölümlerde iklim değişikliği, tarımda nesil değişimi ve inovasyon gibi konuları işlemeye devam edecek. Serinin temel amacı, tarım sektörünün ihtiyaçlarını bilen uzmanlarla yapılan görüşmeler aracılığıyla vatandaşları Avrupa tarım politikaları hakkında bilgilendirmek. Proje hakkındaki detaylı bilgilere capinourlives.com adresinden ulaşılabiliyor."
+   ],
+   "n": [
+    "Tarımsal üretim maliyetlerinin artması ve üretici gelirlerinin korunması, gıda güvenliği açısından kritik bir öneme sahiptir.",
+    "Avrupa Birliği fonlarının kullanımı ve bürokrasinin azaltılması, Güney Kıbrıs'taki çiftçilerin rekabet gücünü doğrudan etkilemektedir.",
+    "Üretici örgütlenmesi ve teknolojik denetim yöntemleri, tarım sektörünün modernleşmesi ve sürdürülebilirliği için temel unsurlardır."
+   ],
+   "t": "2026-12-14T06:37:01.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/Συγκομιδή-Ντομάτας-στους-Λόφους-1.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1eeowvq"
+   ]
+  },
   {
    "id": "gn-g7wyyt",
    "kat": "Güney",
@@ -46,6 +116,28 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-7zea8e"
+   ]
+  },
+  {
+   "id": "gn-1k1erre",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta dağlık yollarda yağış ve sis uyarısı",
+   "s": "Güney Kıbrıs'ın dağlık kesimlerinde etkili olan yoğun yağış ve sis, görüş mesafesini düşürerek sürücüler için risk oluşturuyor.",
+   "p": [
+    "Güney Kıbrıs'ın dağlık bölgelerinde etkisini gösteren olumsuz hava koşulları ulaşımı zorlaştırıyor. Prodromos, Pedulas, Kalopanayiotis, Mutullas ve Oikos bölgelerinde görülen şiddetli yağışlar ve yoğun sis, görüş mesafesinin ciddi oranda azalmasına neden oldu.",
+    "Bölgedeki sürücülerin trafik güvenliğini sağlamaları adına dikkatli olmaları istendi. Yetkililer, araç kullanan vatandaşların hızlarını düşürmeleri ve araçlarının kısa farlarını mutlaka açık tutmaları gerektiği konusunda uyarılarda bulundu.",
+    "Polis teşkilatı tarafından yapılan açıklamada, bazı güzergahlarda toprak ve kaya kaymaları yaşandığı belirtildi. Bu nedenle sürücülerin ilgili yollarda seyir halindeyken ekstra tedbirli olmaları gerektiği vurgulandı.",
+    "Ülke genelinde devam eden yol yapım çalışmaları da trafik akışını etkileyebilecek unsurlar arasında yer alıyor. Sürücülerin güncel yol durumunu takip etmeleri ve çalışma yapılan bölgelerde trafik işaretlerine uymaları önem arz ediyor."
+   ],
+   "n": [
+    "Dağlık bölgelerde seyahat edecek sürücülerin kaza riskine karşı önceden bilgilendirilmesi.",
+    "Görüş mesafesinin düştüğü yollarda trafik güvenliğini artıracak önlemlerin hatırlatılması."
+   ],
+   "t": "2026-12-14T06:04:36.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/omixli-1.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1k1erre"
    ]
   },
   {
@@ -254,6 +346,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1lr26ca"
+   ]
+  },
+  {
+   "id": "gn-fgyytw",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta soğuk hava dalgası: Yağış, fırtına ve yüksek kesimlerde kar bekleniyor",
+   "s": "Güney Kıbrıs genelinde etkili olan alçak basınç sistemi nedeniyle hava sıcaklıkları düşüyor; yağışlı hava ve yüksek kesimlerde kar yağışı öngörülüyor.",
+   "p": [
+    "Güney Kıbrıs üzerinde etkili olan alçak basınç sistemi, hava koşullarının mevsim normallerinin altına düşmesine neden oluyor. Bugün hava parçalı bulutlu seyredecek olup, aralıklarla münferit yağışların görülmesi bekleniyor; yerel fırtına ihtimali de göz ardı edilmiyor.",
+    "Rüzgarların kuzeybatıdan kuzeydoğuya doğru, hafif ila orta şiddette, 3 ila 4 Beaufort hızında esmesi bekleniyor. Kuzey kıyılarında ise rüzgarın 5 Beaufort şiddetine kadar ulaşabileceği ve denizin yer yer çalkantılı olacağı tahmin ediliyor. Günün en yüksek sıcaklıkları iç kesimlerde 16, kıyı şeridinde 18, yüksek dağlık bölgelerde ise 6 derece civarında seyredecek.",
+    "Bu gece hava parçalı bulutlu kalmaya devam edecek ve özellikle adanın batı yarısında münferit yağışlar görülecek. Rüzgarların 3 Beaufort şiddetinde hafif esmesi beklenirken, deniz durumu çalkantılı kalmayı sürdürecek. Gece sıcaklıkları iç kesimlerde 6, kıyı bölgelerinde 10, yüksek dağlık kesimlerde ise 1 dereceye kadar düşecek; rüzgar almayan bölgelerde don olayı yaşanabilir.",
+    "Salı günü hava parçalı bulutlu olacak, münferit yağışlar ve fırtınalar görülebilecek. Yüksek dağlık kesimlerde ise hafif kar yağışı ihtimali bulunuyor. Çarşamba günü hava aralıklarla bulutlu seyredecek, yerel yağışlar ve münferit fırtınalar etkili olacak; yüksek dağlık bölgelerde kar yağışı bekleniyor.",
+    "Perşembe günü hava genel olarak açık olacak, ancak yer yer geçici bulutlanmalar gözlemlenebilecek. Çarşamba gününe kadar sıcaklıkların kademeli olarak düşmesi ve ortalama iklim değerlerinin altına inmesi bekleniyor."
+   ],
+   "n": [
+    "Hava sıcaklıklarının mevsim normallerinin altına düşmesi nedeniyle özellikle yüksek kesimlerde ulaşımda yaşanabilecek aksaklıklara karşı dikkatli olunması gerekiyor.",
+    "Don olayı ve kar yağışı ihtimali, dağlık bölgeleri kullanacak sürücülerin tedbirli olmasını zorunlu kılıyor."
+   ],
+   "t": "2026-12-14T05:42:28.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/02/kairos-kryo-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-fgyytw"
    ]
   },
   {
@@ -5072,128 +5187,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1gi1xl7"
-   ]
-  },
-  {
-   "id": "gn-8hapnf",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs iş dünyasında kayıp: Stephanis'in kurucusu Aleksandros Stefanis hayatını kaybetti",
-   "s": "Güney Kıbrıs'ın önde gelen teknoloji perakendecisi Stephanis'in kurucusu Aleksandros Stefanis, tedavi gördüğü hastanede yaşamını yitirdi.",
-   "p": [
-    "Güney Kıbrıs iş dünyası ve Agros topluluğu, teknoloji ve elektronik ürünleri zinciri Stephanis'in kurucusu Aleksandros Stefanis'in vefat haberiyle sarsıldı. İş insanının son iki haftadır tedavi altında olduğu bilgisi paylaşıldı.",
-    "Aleksandros Stefanis'in cenaze töreni, 13 Aralık Pazar günü saat 12.00'de Agros'ta gerçekleştirilecek. Vefatı, hem iş çevresinde hem de doğup büyüdüğü bölgede derin bir üzüntüyle karşılandı.",
-    "Stefanis, iş hayatındaki ilk adımlarını Lefkoşa'da, İppokratous Caddesi üzerinde bulunan küçük bir tamirhanede attı. Burada elektronik cihazların onarımı üzerine yoğunlaşan Stefanis, kısa sürede sektördeki yerini sağlamlaştırdı.",
-    "İşlerini daha sonra Dimostheni Severi Caddesi'ne taşıyan Stefanis, faaliyet alanını genişleterek elektronik parçaların ticaretine başladı. Bu hamlesiyle hem profesyonel teknisyenlere hem de bireysel tüketicilere hizmet veren önemli bir tedarikçi haline geldi.",
-    "Zaman içerisinde büyüyen şirket, 1993 yılında Aleksandros Stefanis'in emekliye ayrılmasıyla yeni bir döneme girdi. Şirketin yönetimi, kurucunun oğlu Hristodulos Stefanis'e devredildi.",
-    "Lefkoşa'daki küçük bir tamirhaneden yola çıkan Stephanis, bugün Güney Kıbrıs pazarındaki en büyük teknoloji ve elektronik perakendecilerinden biri konumuna ulaştı. Şirket, tüm bölgelerde faaliyet gösteren mağaza ağıyla hizmet vermeye devam ediyor.",
-    "Günümüzde 230'dan fazla çalışanı bulunan şirket, teknoloji perakendeciliğinin yanı sıra gayrimenkul geliştirme gibi farklı sektörlerde de yatırımlarını sürdürerek faaliyet alanını genişletmiş durumdadır."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın en köklü teknoloji perakendecilerinden birinin kurucusunun vefatı, yerel iş dünyasında bir dönemin kapanışını simgeliyor.",
-    "Stephanis markasının küçük bir tamirhaneden büyük bir zincire dönüşüm hikayesi, bölgedeki girişimcilik kültürü açısından önemli bir örnek teşkil ediyor."
-   ],
-   "t": "2026-12-12T11:27:14.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/stefanis-alexandros-1068x657-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-8hapnf"
-   ]
-  },
-  {
-   "id": "gn-cj74u2",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kurgu kaza operasyonu: Sigorta vurgunu planlayan altı kişi tutuklandı",
-   "s": "Kavo Greko Caddesi'nde sigortadan yüksek tazminat almak amacıyla kurgusal kaza düzenledikleri belirlenen altı zanlı hakkında beşer günlük tutukluluk kararı verildi.",
-   "p": [
-    "Güney Kıbrıs'ta Kavo Greko Caddesi üzerinde kurgusal bir trafik kazası organize ettikleri belirlenen 34, 43, 47, 51 ve 57 yaşlarındaki beş erkek ile 41 yaşındaki bir kadın hakkında mahkemece beşer günlük tutukluluk emri çıkarıldı. Zanlıların avukatlarının gözaltı talebine itiraz etmesi sebebiyle dünkü duruşma maraton şeklinde geçerken, mahkeme nihai kararını erteleyerek bugün açıkladı. Şüphelilerin, bir sigorta şirketinden yüklü miktarda tazminat temin edebilmek amacıyla kiralık bir panelvan ile lüks bir binek aracı kasıtlı olarak çarpıştırdıkları tespit edildi. Planlanan kurgu, Rum Polisi Organize Suçlarla Mücadele Şubesi'nin eline geçen güvenlik kamerası görüntüleriyle açığa çıkarıldı.",
-    "Tutuklama kararında yer verilen kamera kayıtlarına göre, 2 Kasım tarihinde meydana gelen olayda kiralık panelvanın hareketsiz durumdaki lüks araca çarptığı görülüyor. Kazadan yaklaşık üç dakika sonra bölgeye bir çekici ve beraberinde başka araçların ulaştığı belirlendi. Araçların yerinden oynatıldığı, panelvanın ilk gelen çekici yardımıyla yol kenarındaki tarlaya taşınarak ters devrildiği kayıtlara yansıdı. Ardından olay yerine gelen ikinci bir çekicinin tarladaki panelvanı bir kez daha devirdiği ve hızla uzaklaştığı, ilk çekicinin ise lüks aracı kasasına yükleyerek alandan ayrıldığı görüntülendi.",
-    "Organize Suçlarla Mücadele Şubesi, kasım ayı ortalarında söz konusu kurgusal kazaya dair gelen ihbar üzerine gizli bir soruşturma başlattı. Ekiplerin yaptığı ilk incelemelerde, kazaya karışan lüks otomobilin Mart 2025'ten itibaren trafikten men edilmiş durumda olduğu ve olaydan sadece iki hafta önce yeniden kaydettirildiği belirlendi.",
-    "Soruşturma dosyasındaki ayrıntılara göre, 41 yaşındaki kadına ait olan lüks aracın sigortası, aracı kullanan 43 yaşındaki eşi tarafından, kadının erkek kardeşi olan 47 yaşındaki sigortacı aracılığıyla yapıldı ve sigorta değerinin kasten yüksek gösterildiği anlaşıldı. İçerisinde medikal cihazlar taşınan panelvanı 35 yaşındaki zanlının sürdüğü, olayla bağlantılı olarak 57 yaşındaki araç kiralama şirketi sahibi ile yol yardım firmasında çalışan ve çekicileri bulunan 51 yaşındaki bir kişinin de tutuklandığı bildirildi. Çekici sahibinin, kazadaki sorumluluğu binek araç sürücüsüne yükleyecek beyanlarda bulunduğu öğrenildi.",
-    "Polisin tespitlerine göre lüks aracın sürücüsü, sigorta tazminat formunda panelvanın yolunu kestiğini, çarpışmanın ardından diğer aracın hendeye yuvarlandığını beyan etti. Kazanın ardından polise resmi bildirim yapılmadığı, ancak panelvan sahibinin boyun ağrısı şikayetiyle hastaneye başvurduğu saptandı. Zanlıların sigorta şirketinden binlerce euroluk araç hasar tazminatının yanı sıra, panelvanın içinde yer alan ve estetik amaçlı lazer ünitelerini de kapsayan medikal cihazlar için de para talep ettikleri açıklandı."
-   ],
-   "n": [
-    "Sigorta şirketlerini organize biçimde dolandırmayı amaçlayan yöntemlerin ulaştığı karmaşık boyutları gözler önüne seriyor.",
-    "Güvenlik kamerası kayıtlarının adli incelemelerde ve organize suçların deşifre edilmesinde oynadığı kritik rolü gösteriyor."
-   ],
-   "t": "2026-12-12T11:21:01.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/06/b_bbbbtroxaio1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-cj74u2"
-   ]
-  },
-  {
-   "id": "gn-12ohsbv",
-   "kat": "Güney",
-   "b": "Hristodulidis ve EDEK iş birliğini sürdürme mesajı verdi",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, EDEK’in meclis ve hükümet dışında kalmasına rağmen siyasi iş birliğini devam ettirme niyetinde olduğunu açıkladı.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Lefkoşa’daki Gazetecilik Evi’nde düzenlenen EDEK Seçim Kongresi’nde yaptığı konuşmada, partinin meclis ve hükümet yapısında yer almamasına rağmen siyasi iş birliğini sürdürme mesajı verdi. Hristodulidis, EDEK’in hükümet programında kendi imzası bulunduğunu belirterek, partiye sağladığı destekten dolayı teşekkürlerini iletti.",
-    "Kıbrıs sorununa değinen Hristodulidis, New York’taki üçlü görüşmenin ardından zorluklara rağmen geleceğe dair temkinli bir iyimserlik taşıdığını ifade etti. Türk tarafının çözüm çerçevesini değiştirme taleplerinin Birleşmiş Milletler ve uluslararası toplum tarafından kabul görmediğini vurgulayan Hristodulidis, iki devletli çözüm veya bölünme fikrini kesin bir dille reddederek, \"İki devlet veya bölünme benim için bir çözüm değil. Bir seçenek değil. Düşünce bile değil\" ifadelerini kullandı.",
-    "Hristodulidis, Kıbrıs sorunundaki yaklaşımını EDEK’in kurucusu Vasos Lissaridis’in \"iddialı realizm\" anlayışıyla ilişkilendirdi. Rum lider, Kıbrıs’ın haklı davalarını diğer devletlerin stratejik çıkarlarıyla birleştirme stratejisini benimsediğini belirtti.",
-    "2027 yılı hükümet önceliklerini açıklayan Hristodulidis, 3,5 milyar Euro’yu aşan Avrupa ve ulusal kaynakların kullanımı konusunda EDEK’ten somut öneriler beklediğini kaydetti. Ayrıca, Güney Kıbrıs’ın Schengen bölgesine tam üyeliği için Avrupa Komisyonu’nun olumlu tavsiyesinden duyduğu memnuniyeti dile getirerek, sürecin hızlandırılması için çalışacaklarını belirtti.",
-    "Hükümetin savunma ve ekonomi politikalarını da savunan Hristodulidis, Baf ve Mari’deki askeri üslerin yükseltileceğini ve 1,2 milyar Euro tutarındaki SAFE programına katılım sağlandığını açıkladı. Göç konusunda ise son dört yılda yasa dışı girişlerin yüzde 92, sığınma başvurularının yüzde 93 oranında azaldığını ve 40 bin kişinin ülkelerine geri gönderildiğini ifade etti.",
-    "Konuşmasının sonunda EDEK liderliğine seslenen Hristodulidis, partinin meclis koltuklarına geri döneceğine inandığını belirtti. Rum lider, daha modern, güvenli ve müreffeh bir Güney Kıbrıs yolunda EDEK ile \"yol arkadaşı\" kalmaya devam etmek istediğini vurguladı."
-   ],
-   "n": [
-    "Rum Yönetimi ile EDEK arasındaki siyasi ittifakın geleceğine dair net bir yol haritası çizildi.",
-    "Hristodulidis’in Kıbrıs sorunundaki iki devletli çözümü reddeden tutumu, müzakere sürecine dair resmi duruşu yansıtıyor.",
-    "2027 yılı için planlanan 3,5 milyar Euro’luk bütçe kullanımı ve Schengen üyeliği süreci, Güney Kıbrıs’ın ekonomik ve diplomatik hedefleri açısından kritik önem taşıyor."
-   ],
-   "t": "2026-12-12T10:57:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574023/khristodoylidis_edek_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-12ohsbv"
-   ]
-  },
-  {
-   "id": "gn-14t06gt",
-   "kat": "Güney",
-   "b": "Baf'ta beş kişiye yönelik suikast planı davasında iki zanlının tutukluluğu uzatıldı",
-   "s": "Güney Kıbrıs'ta beş kişiyi öldürmeyi planladıkları iddia edilen 24 ve 22 yaşlarındaki iki zanlının Baf Kaza Mahkemesi tarafından sekiz gün daha poliste tutuklu kalmasına karar verildi. Olayın azmettiricisi olduğu öne sürülen 26 yaşındaki şahıs hakkında ise uluslararası ve Avrupa tutuklama emirleri çıkarıldı.",
-   "p": [
-    "Güney Kıbrıs'ta beş kişiye yönelik planlanan suikast girişimiyle ilgili soruşturma kapsamında tutuklanan iki zanlı, cumartesi günü Baf Kaza Mahkemesi'ne çıkarıldı. Tahkikat memuru Çavuş Vekili Marinos Hristu'nun sunduğu tutukluluk süresinin uzatılması talebini değerlendiren yargıç, polisin önceki tutukluluk süresini verimli kullandığını, suçların işlendiğine dair emarelerin bulunduğunu ve soruşturmanın henüz tamamlanmadığını belirtti. Mahkeme, Savcı Hriso Pergandi'nin hazır bulunduğu ve savunma avukatı Valentina Haralambus'un herhangi bir itirazda bulunmadığı duruşmada, polisin talebini haklı bularak zanlıların sekiz gün daha tutuklu kalmasını onayladı.",
-    "Soruşturma kapsamında 22 yaşındaki kadın zanlı olayla hiçbir ilgisi olmadığını savunarak rolünün yalnızca araç kiralamakla sınırlı olduğunu öne sürdü. Güney Kıbrıs'a tatil amacıyla geldiğini iddia eden zanlı, konaklama yerlerinin de internet üzerinden bir platform aracılığıyla ayarlandığını ileri sürdü. Buna karşın polis, zanlıların telekomünikasyon ve banka verileri üzerinde yapılan incelemelerin, 24 yaşındaki erkek zanlının planın arkasındaki azmettirici tarafından internet üzerinden nasıl temasa geçildiğine dair verdiği ifadeyi doğruladığını aktardı.",
-    "Cinayetleri gerçekleştirmek üzere aldığı ön ödeme olduğunu polise itiraf eden 24 yaşındaki zanlının banka hesabında 4 bin avro tespit edildi. Zanlının iddialarına göre, hedeflenen beş kişiyle mali anlaşmazlıkları bulunan ve olayı yurt dışından organize ettiği düşünülen 26 yaşındaki şüpheli, suikastlar karşılığında kendisine 1 milyon avro vadetti. Geçmişte uzun yıllar Güney Kıbrıs'ta ikamet ettiği belirlenen 26 yaşındaki şüpheli hakkında hem Avrupa çapında hem de uluslararası düzeyde tutuklama emri çıkarıldı.",
-    "Polis ekipleri, 24 yaşındaki zanlının tasarrufunda bulunan tabanca üzerinde balistik ve DNA incelemelerini sürdürürken, ilk belirlemelere göre silahın henüz kullanılmadığı tespit edildi. Zanlıların cep telefonları incelenirken, Baf Adli Soruşturma Şubesi ekipleri şüphelilerin hareketlerini aydınlatmak için güvenlik kamerası kayıtlarını mercek altına aldı. Müfettişlerin zanlıların tasarrufundaki paraların ve adadaki konaklama masraflarının kaynağını araştırdığı, hedef listesinde yer alan kişilerin akrabalarından da ek ifadeler alınacağı bildirildi.",
-    "Soruşturmayla bağlantılı olarak daha önce gözaltına alınan ve Baf'ta daimi ikamet eden 35 yaşındaki Ukrayna vatandaşı bir kişi, mahkemede iki gün tutuklu kaldıktan sonra 20 bin avro kefaletle serbest bırakıldı. Cep telefonunda İsveç'ten gelen iki genç zanlının fotoğrafları bulunan bu kişinin cinayet planıyla doğrudan bir bağlantısı tespit edilemedi. Öte yandan, Anavargos bölgesinde terk edilmiş halde bulunan ve 24 yaşındaki zanlının tabancasıyla ilişkilendirilen bir araçla bağlantılı olduğu iddia edilen 23 yaşındaki bir diğer şüpheli ise Baf Kaza Mahkemesi tarafından beş gün süreyle tutuklandı; araç sahibi aracının bozulduğu için terk edildiğini belirterek suçlamaları reddetti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta mali anlaşmazlıklar nedeniyle planlandığı öne sürülen organize bir cinayet şebekesi soruşturması genişliyor.",
-    "Yurt dışından yönetildiği belirlenen suikast planının hedefindeki kişilerin ve tetikçi olduğu iddia edilen kişilerin uluslararası bağlantıları araştırılıyor.",
-    "Planlanan beş suikastın gerçekleşmeden önce polisin adli ve teknik takibiyle engellenmesi olayın ciddiyetini ortaya koyuyor."
-   ],
-   "t": "2026-12-12T10:53:38.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/10/paphos-court2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-14t06gt"
-   ]
-  },
-  {
-   "id": "gn-3ryol9",
-   "kat": "Güney",
-   "b": "AKEL Genel Sekreteri Stefanu'dan 'kara van' skandalı için yeni yanıt çağrısı",
-   "s": "AKEL Genel Sekreteri Stefanos Stefanu, Yunanistan'da Tal Dilian'ın şirketiyle ilgili ortaya çıkan yeni bilgiler ışığında, Güney Kıbrıs'taki 'kara van' skandalının aydınlatılmasını talep etti.",
-   "p": [
-    "AKEL Genel Sekreteri Stefanos Stefanu, Yunanistan'daki bir mahkemede Yunanistan Ulusal İstihbarat Teşkilatı'nın (EYP), Tal Dilian'ın şirketinden ekipman satın aldığına dair yapılan itirafların ardından, Güney Kıbrıs'taki 'kara van' skandalını yeniden gündeme taşıdı. Stefanu, Cumartesi günü yaptığı yazılı açıklamada, bu yeni gelişmelerin konunun üzerindeki sis perdesinin kaldırılması gerektiğini bir kez daha ortaya koyduğunu belirtti.",
-    "Stefanu, \"O dönemde sorduğumuz ve Yunanistan'daki itiraflardan sonra bugün çok daha ısrarlı bir şekilde yinelediğimiz soru çok nettir: Kıbrıs makamları kimleri, kaç kişiyi ve ne kadar süre boyunca izledi?\" ifadelerini kullandı. Stefanu, bu soruya bugüne kadar hiçbir yetkili makam tarafından tatmin edici bir yanıt verilmediğini vurguladı.",
-    "Hükümetin bu konuda açıklama yapma borcu olduğunu belirten Stefanu, \"Kara van skandalı, temel insan ve demokratik hakları, haberleşme gizliliğinin korunmasını ve hukuk devletinin işleyişini doğrudan ilgilendirmektedir\" değerlendirmesinde bulundu. Stefanu, meselenin sadece teknik bir konu değil, demokrasiyi ilgilendiren bir devlet krizi olduğunu savundu.",
-    "Açıklamasında geçmişe de değinen Stefanu, AKEL'in girişimleri sonucunda hükümet yetkililerinin Rum İstihbarat Teşkilatı'nın (KİP) da söz konusu şirketten ekipman satın aldığını Rum Temsilciler Meclisi'nde kabul etmek zorunda kaldığını hatırlattı. Stefanu, bu alımlara ilişkin faturaların da kamuoyuna yansıdığını belirtti.",
-    "Rum Başsavcılığı'nın tutumunu eleştiren Stefanu, \"Başsavcılık, hiçbir zaman tanımlamadığı 'kamu yararı' gerekçesini öne sürerek, şirket sahipleri Dilian ve Avni'nin Güney Kıbrıs'tan ellerini kollarını sallayarak ayrılmalarına izin verdi\" dedi. Stefanu, bu kararın arkasında yatan gerçek nedenlerin sorgulanması gerektiğini dile getirdi.",
-    "Stefanu, açıklamasını şu şüphe dolu soruyla tamamladı: \"Acaba Başsavcılık tarafından öne sürülen kamu yararı, aslında hükümet edenlerin ve DİSİ'nin kirli çamaşırlarının ortaya dökülmemesi için gösterilen bir çaba mıydı?\""
-   ],
-   "n": [
-    "Haberleşme gizliliği ve kişisel verilerin korunması gibi temel demokratik hakların ihlal edilip edilmediği konusundaki şüpheleri gidermeyi amaçlıyor.",
-    "Devlet kurumlarının şeffaflığı ve yargı süreçlerinin bağımsızlığına dair kamuoyu denetimini tetikliyor.",
-    "Güney Kıbrıs'taki istihbarat faaliyetlerinin yasal sınırları ve denetimi konusundaki tartışmaları yeniden alevlendiriyor."
-   ],
-   "t": "2026-12-12T10:38:56.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/05/stefanos-stefanou-akel-scaled-e1780065916556.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-3ryol9"
    ]
   }
  ]
