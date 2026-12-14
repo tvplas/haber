@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-14T12:21:46.149Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-14T12:37:58.065Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-8pdw80",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta GeSY sisteminde laboratuvar hataları: OAY ceza uyarısında bulundu",
+   "s": "Güney Kıbrıs Sağlık Sigortası Kurumu, Genel Sağlık Sistemi'ne (GeSY) girilen laboratuvar test sonuçlarındaki hata ve eksikliklerin sürdüğünü belirterek laboratuvarlara para cezası uyarısı yaptı.",
+   "p": [
+    "Güney Kıbrıs'ta Genel Sağlık Sistemi (GeSY) bünyesindeki laboratuvar test sonuçlarının sisteme işlenmesinde tespit edilen hata ve eksiklikler nedeniyle Sağlık Sigortası Kurumu (OAY) harekete geçti. Kurum, Aralık 2019 ile Temmuz 2025 tarihleri arasında konuyla ilgili dört ayrı duyuru yayımlamış olmasına rağmen, laboratuvar testlerine yönelik tazminat ve ödeme taleplerinin iletilmesi sırasında hataların devam ettiğini açıkladı.",
+    "Kurum tarafından yapılan açıklamada, laboratuvarların sunduğu sonuç dosyalarında yapılan testlerin eksik kaydedildiği ve GeSY Bilgi Sistemi'ne yüklenen dosyalarda belirli kodların bulunmadığı belirtildi. Özellikle \"panel\" olarak adlandırılan gruplandırılmış laboratuvar testlerinin sisteme girilmesinde sıklıkla uyumsuzluklar saptandığı, bu tür durumlarda sonuçlara hem test grubunun ana kodunun hem de grubu oluşturan tüm alt testlerin eksiksiz şekilde işlenmesi gerektiği hatırlatıldı.",
+    "Sisteme sonradan ek dosya yüklenmesi konusunda da önemli bir uyarı yapıldı. OAY, bir laboratuvarın ek bir dosya yüklemesi gerektiğinde, bu dosyada yalnızca yeni eklenen sonuçların değil, gerçekleştirilen tüm testlerin yer almasının zorunlu olduğunu vurguladı. Bunun nedeni olarak GeSY sisteminde hastanın elektronik geçmişinde yalnızca en son yüklenen güncel dosyanın görüntülenmesi gösterildi; yeni dosyanın tüm testleri içermemesi durumunda hastanın tıbbi geçmişinin sistemde eksik kalacağı kaydedildi.",
+    "2019 tarihli ilgili mevzuat uyarınca laboratuvar sonuç raporlarının belirlenmiş 21 unsuru içermek zorunda olduğu hatırlatıldı. Bu unsurlar arasında hasta ve sevk eden hekimin kimlik bilgileri, numune türü, numunenin alınma ve testin yapılma tarihleri, testlerin adları ve kodları, sonuçlar, ölçüm birimleri, biyolojik referans aralıkları ile başvurulan laboratuvar yöntemi bulunuyor. Ayrıca sonuçları kontrol eden ve onaylayan kişilerin isimleri ile belirli testleri üstlenen iş birliği halindeki laboratuvarlara ilişkin bilgilerin de raporlarda yer alması gerekiyor.",
+    "OAY, doğru veri girişinin hem hastaların ve sağlık çalışanlarının güvenilir şekilde bilgilendirilmesi hem de denetim ile geri ödeme mekanizmalarının sağlıklı işlemesi için temel bir koşul olduğunu vurguladı. Sözleşmeli laboratuvarları gerekli ve etkili göreceği her türlü yöntemle denetleme yetkisine sahip olduğunu bildiren kurum, asgari koşulları taşımayan tazminat taleplerinin reddedileceğini, kurallara uymayan laboratuvarlara ise yasa çerçevesinde idari para cezaları ve diğer yaptırımların uygulanacağını duyurdu."
+   ],
+   "n": [
+    "GeSY sistemine eksik veya hatalı dosya yükleyen laboratuvarlar tazminat alamayacak ve idari para cezalarıyla karşılaşacak.",
+    "Ek dosya yüklemelerinde tüm testler yer almadığı takdirde hastaların GeSY sistemindeki tıbbi geçmişi eksik görünebiliyor.",
+    "Laboratuvar raporlarında hasta kimliğinden onaylayan uzmana ve referans aralıklarına kadar 21 zorunlu unsurun yer alması gerekiyor."
+   ],
+   "t": "2026-12-14T12:34:53.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/gesy123-2.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-8pdw80"
+   ]
+  },
+  {
+   "id": "gn-1vuf4c0",
+   "kat": "Güney",
+   "b": "Erhürman'dan geçiş noktaları değerlendirmesi: Adım adım ilerliyoruz",
+   "s": "Cumhurbaşkanı Tufan Erhürman, New York'ta varılan mutabakatla toplam dört yeni geçiş noktası üzerindeki müzakerelerin tamamlandığını ve sürecin adım adım ilerlediğini belirtti.",
+   "p": [
+    "Cumhurbaşkanı Tufan Erhürman, New York'ta Haspolat ile Gaziler üzerinden Kiracıköy-Eğlence güzergahı konusunda varılan mutabakatı değerlendirerek toplam dört yeni geçiş noktasının açılmasına yönelik görüşmelerin tamamlandığını bildirdi. Erhürman, bu uzlaşıdan önce Akıncılar ve Gaziveren geçiş noktaları konusunda da mutabakat sağlandığını anımsatarak, \"Adım adım ilerlemeye devam ediyoruz\" ifadesini kullandı.",
+    "Sosyal medya hesabı üzerinden açıklamada bulunan Erhürman, ara bölge dahilindeki geçiş güzergahlarında Kıbrıslı Türk ve Kıbrıslı Rum polislerin eşit yetkilerinin netleştirilmesine yönelik önerisinin bütünüyle kabul edildiğini aktardı. Cumhurbaşkanı, bu düzenlemenin söz konusu bölgelerde herhangi bir egemenlik iddiasının ortaya çıkmasını engellemek amacıyla yapıldığını kaydetti.",
+    "Erhürman'ın aktardığına göre, Rum Yönetimi Başkanı Nikos Hristodulidis, Doğrudan Ticaret Tüzüğü'nün yürürlüğe girmesi ve buna karşılık Türkiye'deki bir limanın Kıbrıslı Rumlara açılması yönünde çalışma başlatılmasını öngören ikinci önerisini ise reddetti. Kıbrıs Türk tarafının lideri ayrıca temaslarında karma evliliklerden doğan çocukların Avrupa Birliği vatandaşlığı hakkı, spor ve mülkiyet konularını da gündeme getirdiğini belirtti.",
+    "Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in basına yaptığı bilgilendirmeye de değinen Erhürman, Lefkoşa'da gerekli ön hazırlıkların tamamlanmasının ardından iki liderin üç ay içerisinde BM Genel Sekreteri'nin halefiyle yeni bir görüşme gerçekleştirmesi ihtimalinin bulunduğunu aktardı. Erhürman değerlendirmesini, \"Adım adım ilerlemeye devam ediyoruz\" sözleriyle tamamladı."
+   ],
+   "n": [
+    "Dört yeni geçiş noktasının açılması yönündeki süreç ve ara bölgedeki polis yetkilerinin çerçevesi netleşti.",
+    "Kıbrıs Türk tarafının Doğrudan Ticaret Tüzüğü ve Türkiye limanının açılmasına dair önerisi Rum liderliği tarafından reddedildi.",
+    "Liderlerin Lefkoşa'daki hazırlıkların ardından üç ay içinde yeni BM yetkilisiyle bir araya gelmesi öngörülüyor."
+   ],
+   "t": "2026-12-14T12:24:55.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/b_berxiourman-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1vuf4c0"
+   ]
+  },
   {
    "id": "gn-fsk9h1",
    "kat": "Güney",
@@ -5177,52 +5224,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1bg35ec"
-   ]
-  },
-  {
-   "id": "gn-k1bndd",
-   "kat": "Güney",
-   "b": "Larnaka'da park halindeki araçta yangın çıktı: Elektrik arızası şüphesi",
-   "s": "Larnaka'da terk edilmiş bir binanın açık otoparkında duran özel bir araçta yangın meydana geldi. İtfaiye ekipleri alevleri söndürürken, yangının elektrik kaynaklı bir arızadan çıktığı değerlendiriliyor.",
-   "p": [
-    "Larnaka'da dün akşam saatlerinde özel bir araca ait yangın paniğe neden oldu. Terk edilmiş bir binanın açık otopark alanında park halinde bulunan araçta aniden alevler yükseldi.",
-    "İtfaiye Teşkilatı Sözcüsü Andreas Kettis'in pazar sabahı 'X' platformu üzerinden yaptığı açıklamaya göre, yangın ihbarı saat 19.11'de alındı. İhbarın hemen ardından ekipler hızla olay yerine sevk edildi.",
-    "Yangına müdahale amacıyla Lefkoşa İtfaiye İstasyonları'ndan bir adet tam teçhizatlı ve personelli itfaiye aracı bölgeye gönderildi. Ekiplerin yürüttüğü çalışma sonucunda alevler kontrol altına alınarak söndürüldü, ancak aracın ön kısmında maddi hasar oluştu.",
-    "Yangının çıkış nedenine ilişkin olarak İtfaiye Teşkilatı ve Polis ekipleri tarafından ortak bir inceleme gerçekleştirildi. Yapılan ilk tespit ve değerlendirmeler sonucunda, alevlerin araçtaki bir elektrik probleminden kaynaklandığı belirlendi."
-   ],
-   "n": [
-    "Araçlardaki elektriksel arızaların park halindeyken bile yangın riski oluşturabileceğini gösteriyor.",
-    "İtfaiye ve polis ekiplerinin zamanında müdahalesi ile alevlerin çevredeki terk edilmiş yapıya sıçraması engellendi."
-   ],
-   "t": "2026-12-13T09:56:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574405/pirosvestiki.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-k1bndd"
-   ]
-  },
-  {
-   "id": "gn-1robc69",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta gençlik taşkınlıkları alarmı: Polise taşlı saldırı ve çok sayıda yangın",
-   "s": "Güney Kıbrıs'ta polis karşıtı eylemler ve gençlik suçlarıyla anılan 13 Aralık öncesinde kriz masaları kurulurken, gece boyunca yaşanan olaylarda polise taşlı saldırı düzenlendi ve çok sayıda yangın çıktı.",
-   "p": [
-    "Güney Kıbrıs'ta son yıllarda polis karşıtı protestolar ve gençlik taşkınlıklarıyla anılan 13 Aralık Pazar günü öncesinde, ada genelinde kriz yönetim merkezleri kuruldu. Gece saatlerinde Limasol, Lefkoşa'nın güneyi ve Larnaka'da gençlerin karıştığı çeşitli olaylara müdahale edildiği bildirildi.",
-    "Olaylar sırasında genç grupların bir araya gelerek araç lastikleri ile çöp konteynerlerini ateşe verdiği belirtildi. Limasol'da yaşanan bir vakada ise bir grup genç görev başındaki polis ekiplerine taşlarla saldırdı.",
-    "Gece yarısından hemen sonra Kolossi bölgesindeki Apostolos Lukas Caddesi'nde lastik yakıldığı ihbarı üzerine bölgeye giden polis devriyesi, yaklaşık 15 kişilik bir genç grubun taşlı saldırısına uğradı. Saldırı sonucunda polis hizmet aracı hasar görürken, saldırganlar olay yerinden kaçtı.",
-    "Müdahaleler kapsamında 16 yaşındaki iki çocuk yasa dışı uyuşturucu madde bulundurmaktan gözaltına alındı. Ayrıca 19 ve 22 yaşlarındaki iki kişi serserilik suçlamasıyla tutuklanırken, 14 yaşındaki bir çocuk hakkında da bıçak taşımaktan yasal işlem yapıldı. Lefkoşa bölgesinde ise 15 yaşında bir çocuğun moped, 16 yaşında bir diğer gencin ise ehliyetsiz ve sigortasız araç kullandığı tespit edildi.",
-    "İtfaiye Sözcüsü Andreas Kettis, sosyal medya platformu X üzerinden yaptığı açıklamada, cumartesi günü saat 19.00'dan sonra Lefkoşa, Limasol ve Larnaka'daki ekiplerin çöp bidonları, araç lastikleri, hurda malzemeler, kaldırımlardaki ağaçlar ve Larnaka Kalo Horyo'da lastik yığını içindeki bir motosiklet yangınına müdahale ettiğini duyurdu. Kettis, yangın olayları kapsamında Lefkoşa itfaiyesinin 23, Limasol istasyonlarının 7 ve Larnaka ekiplerinin 2 vakaya sevk edildiğini, son 24 saatte ise 54'ü yangın, 14'ü özel hizmet ve 6'sı asılsız çağrı olmak üzere toplam 74 olaya müdahale edildiğini aktardı."
-   ],
-   "n": [
-    "Gençlerin karıştığı asayiş olayları ve polise yönelik saldırılar Güney Kıbrıs'ta güvenlik önlemlerinin en üst düzeye çıkarılmasına yol açtı.",
-    "Çok sayıda noktada çıkarılan kasıtlı yangınlar itfaiye ekiplerinin iş yükünü ciddi oranda artırdı.",
-    "Olaylarda reşit olmayan yaştaki kişilerin uyuşturucu, kesici alet ve ehliyetsiz araç kullanımı gibi suçlara karışması dikkat çekti."
-   ],
-   "t": "2026-12-13T09:55:16.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/fire2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1robc69"
    ]
   }
  ]
