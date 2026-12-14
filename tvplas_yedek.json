@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-14T22:45:47.885Z",
+ "guncel": "2026-12-14T23:21:00.540Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-snizyl",
+   "kat": "Kıbrıs",
+   "b": "Ercan-Lefkoşa ana yolunda trafik kazası: Bir yaralı",
+   "s": "Balıkesir köyü yakınlarında meydana gelen trafik kazasında, iki aracın çarpışması sonucu 23 yaşındaki Emin Yiğit yaralandı.",
+   "p": [
+    "Balıkesir köyü Ercan-Lefkoşa ana yolunda 14 Aralık 2026 tarihinde saat 21.15 sıralarında trafik kazası meydana geldi. Kazanın, KM 637 plakalı salon araçla doğu istikametinde seyreden Muhammed Emir Duruel'in dikkatsizliği sonucu yaşandığı bildirildi.",
+    "Polis ekiplerinin aktardığı bilgilere göre, Muhammed Emir Duruel yönetimindeki araç, ana yolda seyreden diğer araçlara öncelik hakkı tanımadan yolun karşısında bulunan Alpet Petrol istasyonuna giriş yapmaya çalıştı. Bu manevra sırasında Duruel, o esnada seyir halinde olan SB 020 plakalı aracın önünü tıkadı.",
+    "Yaşanan bu ihlal sonucunda iki araç birbirine çarptı. Kazada, kuzey istikametinden güney istikametine doğru soldan ikinci şeritte süratli ve dikkatsiz bir şekilde seyrettiği belirtilen SB 020 plakalı araç sürücüsü 23 yaşındaki Emin Yiğit yaralandı.",
+    "Olayın ardından yaralı Emin Yiğit, sağlık ekipleri tarafından Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi'ne kaldırıldı. Yiğit'in hastanedeki tedavisinin halen devam ettiği açıklandı.",
+    "Kazayla ilgili olarak polis ekiplerinin başlattığı soruşturma süreci ise devam ediyor. Olay yerindeki incelemeler ve kazanın oluş şekline dair detaylı araştırmalar sürüyor."
+   ],
+   "n": [
+    "Ana yollarda kavşaklara girişlerde öncelik kurallarına uyulmaması, ciddi yaralanmalı kazalara davetiye çıkarıyor.",
+    "Süratli ve dikkatsiz araç kullanımı, olası bir kaza anında çarpışmanın şiddetini ve yaralanma riskini artırıyor."
+   ],
+   "t": "2026-12-14T22:46:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/17832401460677335fe4becb9dd06e41f4741822372d5-29.jpg",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "snizyl"
+   ]
+  },
   {
    "id": "gh-175xkbw",
    "kat": "Kıbrıs",
@@ -5226,29 +5249,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-12pqoan"
-   ]
-  },
-  {
-   "id": "gn-nmm6wt",
-   "kat": "Güney",
-   "b": "Lefkoşa'nın Strovolos bölgesinde bir evde yangın çıktı",
-   "s": "Lefkoşa'nın Strovolos bölgesinde iki katlı bir evin çatısındaki kazan dairesinde yangın meydana geldi. Olayda can kaybı yaşanmazken, kazan dairesinde ciddi hasar oluştu.",
-   "p": [
-    "Lefkoşa'nın Strovolos bölgesinde bulunan iki katlı bir konutta, bugün sabah saat 07:30 sularında yangın çıktı. Yangının evin çatısında yer alan kazan dairesi kısmında başladığı tespit edildi.",
-    "İhbar üzerine olay yerine Akropolis 'Çavuş Spiros Ttantis' İtfaiye İstasyonu'ndan ekipler sevk edildi. İtfaiye ekipleri, yangına müdahale etmek üzere iki adet yangın söndürme aracıyla bölgeye ulaştı.",
-    "Yangın sırasında evde bulunan sakinler, herhangi bir zarar görmeden güvenli bir alana tahliye edildi. Olayda herhangi bir yaralanma veya can kaybı yaşanmadığı bildirildi.",
-    "İtfaiye ekiplerinin yoğun çabaları sonucunda yangın saat 08:05 itibarıyla kontrol altına alındı. Yangın nedeniyle kazan dairesi ve içerisindeki ekipmanlarda geniş çaplı maddi hasar meydana geldi.",
-    "Yapılan ilk incelemeler neticesinde, yangının çıkış nedeninin hatalı veya eksik yanmadan kaynaklandığı değerlendiriliyor."
-   ],
-   "n": [
-    "Konutlardaki kazan dairesi gibi teknik alanların düzenli bakımının hayati önem taşıdığını göstermektedir.",
-    "Hatalı yanma sistemlerinin ciddi yangın riskleri oluşturabileceği konusunda uyarıcı niteliktedir."
-   ],
-   "t": "2026-12-14T07:12:09.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/142977203_xl-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-nmm6wt"
    ]
   }
  ]
