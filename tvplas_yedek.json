@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-15T19:30:53.669Z",
+ "guncel": "2026-12-15T19:49:57.622Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-6q1biy",
+   "kat": "Güney",
+   "b": "Avukat Aleksandros Kleridis hakkında cinayet davasında tanığı etkileme suçlaması",
+   "s": "Rum Yönetimi'nde avukat Aleksandros Kleridis ve üç kişi, bir cinayet davasındaki tanığın ifadesini değiştirmesi için rüşvet teklif ettikleri iddiasıyla yargılanacak.",
+   "p": [
+    "Polis tarafından yapılan açıklamada, avukat Aleksandros Kleridis ve beraberindeki üç kişinin, Yorgos Ksuruppas'a yönelik cinayet planı davasında bir mahkumu ifadesini geri çekmeye zorladıkları iddiasıyla yargılanacakları duyuruldu. Söz konusu davanın Çarşamba sabahı Limasol Bölge Mahkemesi'nde kayda geçirilmesi bekleniyor.",
+    "Olay, Ksuruppas davasının üçüncü sanığı olan 36 yaşındaki Bulgaristan vatandaşı Stefan Slivkov'un, ifadesini değiştirmesi karşılığında kendisine 30 bin Euro teklif edildiğini öne sürmesiyle ortaya çıktı. Bu iddialar üzerine geçen hafta avukat Kleridis, 49 yaşında bir polis memuru ve iki mahkum tutuklandı. Slivkov, cinayete teşebbüs suçlamasıyla Lefkoşa Ceza Mahkemesi'nde yargılanan diğer iki sanıkla birlikte davanın kilit isimlerinden biri konumunda bulunuyor.",
+    "İddiaya göre, 4 Aralık tarihinde bir mahkum Slivkov'a rüşvet teklif etti. 6 Aralık'ta ise Kleridis, Slivkov'u ziyaret ederek Bulgarca hazırlanmış iki sayfalık bir belge sundu; belgede Slivkov'un aranan 'Angelos' ve 'Bader' isimli şahısları tanımadığı ve ifadesini baskı altında vermediği beyan ediliyordu. Slivkov belgeyi imzalamayı reddedip görüşmeyi gizli tutması istendiğini belirtirken, Kleridis'in ayrılmadan önce kendisine 50 Euro verdiği iddia edildi.",
+    "Slivkov, ertesi gün başka bir hücreye nakledildiğini ve parayı ödeyen kişinin gecikmeden rahatsız olduğunun kendisine iletildiğini aktardı. Bu süreçte kendisine 10 bin Euro avans teklif edildiğini belirten Slivkov, görevli polis memuruna bir cep telefonu verildiğine şahit olduğunu da iddia etti. Kleridis'e eşlik eden bir tasdik memuru ise ifadesinde, Slivkov'un belgeleri okuduğunu ancak imzalamayı reddettiğini doğruladı.",
+    "Kleridis, 41 yaşındaki bir mahkum ve 38 yaşındaki bir diğer sanık; suç işlemek için komplo kurmak, yargı sürecine müdahale etmek, yalan yere tanıklık yapmaya teşvik ve tehdit gibi suçlamalarla karşı karşıya. Görevden uzaklaştırılan polis memuru ise dolandırıcılık, kamu görevlisinin güveni kötüye kullanması ve görev ihmaliyle suçlanıyor. Ayrıca iki mahkum, cezaevine cep telefonu sokmakla da itham ediliyor.",
+    "Kleridis iddiaları reddederken, müfettişlere Slivkov'un kendisi tarafından temsil edilmeyi kabul ettiğini ve elektronik bir vekalet formu imzaladığını savundu. 8 Aralık'ta hücrelerde yapılan aramalarda telefonlar ve bir güç kaynağı ele geçirildi; bir mahkum telefonun kendisine ait olduğunu itiraf etti. Polis, cihazlardan gelecek adli tıp sonuçlarını bekliyor.",
+    "Kleridis'in babası Hristos, hukuk bürolarının aranmasına tepki göstererek Rum yönetimini 'polis devleti' gibi davranmakla suçladı ve 'bunun yanlarına kalmayacağını' ifade etti. Hukuk bürosu, diğer davalara ait dosyaların da incelendiği gerekçesiyle devletten ve ilgili memurlardan 50 bin Euro tazminat talep ediyor. Barolar Birliği Başkanı Mihalis Vorkas, aramaların arama emriyle sınırlı kalması gerektiğini vurgularken, Polis Sözcüsü Viron Vironos yolsuzluğa karşı 'sıfır tolerans' politikası izlediklerini belirtti."
+   ],
+   "n": [
+    "Yargı sürecine müdahale ve tanık etkileme iddiaları, hukuk sisteminin güvenilirliğini doğrudan sarsan ciddi bir gelişme olarak değerlendiriliyor.",
+    "Bir avukatın ve bir polis memurunun cinayet davası gibi ağır bir dosyada rüşvet ve komplo ile suçlanması, Güney Kıbrıs'taki kamu kurumlarında yolsuzluk tartışmalarını yeniden alevlendirdi."
+   ],
+   "t": "2026-12-15T19:39:19.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/clerides.png",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-6q1biy"
+   ]
+  },
   {
    "id": "gn-xfubpa",
    "kat": "Güney",
@@ -5186,29 +5211,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1pi4kk8"
-   ]
-  },
-  {
-   "id": "gn-1edkhtx",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta gece operasyonları: 7 gözaltı ve 42 hız ihlali",
-   "s": "Güney Kıbrıs genelinde gerçekleştirilen gece denetimlerinde çeşitli suçlardan 7 kişi gözaltına alınırken, trafik kontrollerinde 42 sürücüye hız sınırını aştığı gerekçesiyle işlem yapıldı.",
-   "p": [
-    "Güney Kıbrıs'ta güvenlik güçleri tarafından gece boyunca yürütülen operasyonlarda 7 kişi çeşitli suçlamalarla gözaltına alındı. Şüphelilerin hırsızlık aletleri bulundurma, yasa dışı mal tasarrufu ve Güney Kıbrıs'ta izinsiz ikamet etme gibi suçlardan tutuklandığı bildirildi.",
-    "Polis ekipleri, suç oranlarını düşürmek ve trafik güvenliğini sağlamak amacıyla geniş çaplı denetimler gerçekleştirdi. Bu kapsamda toplam 480 araç durdurulurken, 612 sürücü ve yolcu üzerinde kimlik ve güvenlik kontrolleri yapıldı.",
-    "Trafik denetimleri sonucunda toplam 183 rapor hazırlandı. Bu raporların 42'sini hız sınırını aşan sürücüler oluştururken, iki sürücüye alkollü araç kullanmaktan, bir sürücüye ise uyuşturucu etkisi altında araç kullanmaktan işlem uygulandı.",
-    "Denetimler sırasında kurallara uymadığı tespit edilen 8 araca el konularak yediemin otoparkına çekildi. Trafik ekipleri, sürücülerin güvenliğini sağlamak adına denetimlerin kararlılıkla süreceğini belirtti.",
-    "Güvenlik güçleri, suçla mücadele operasyonları çerçevesinde 23 farklı iş yeri ve mekana baskın düzenledi. Yapılan aramalarda herhangi bir suç unsuruna rastlanmadığı ve bu mekanlarla ilgili herhangi bir rapor düzenlenmediği açıklandı."
-   ],
-   "n": [
-    "Güney Kıbrıs genelinde artan güvenlik denetimlerinin kapsamı ve suçla mücadele stratejileri hakkında bilgi verir.",
-    "Trafik kurallarına uyumun denetlenmesi ve yasa dışı ikamet eden kişilere yönelik operasyonların sonuçlarını özetler."
-   ],
-   "t": "2026-12-15T05:35:24.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/police-speeding-radar-3.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1edkhtx"
    ]
   }
  ]
