@@ -1,7 +1,124 @@
 {
- "guncel": "2026-12-15T11:51:50.814Z",
+ "guncel": "2026-12-15T12:07:51.045Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-p4divv",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs emlak piyasasında Limasol zirveye yerleşti",
+   "s": "Güney Kıbrıs'ta 2015-2025 yılları arasında konut fiyatları genel olarak yükselirken, Limasol metrekare başına fiyat artışında ilk sıraya yerleşti.",
+   "p": [
+    "Güney Kıbrıs'ta konut fiyatları 2015 ile 2025 yılları arasında genel bir yükseliş eğilimi gösterdi. Rum İstatistik Servisi (Cystat) tarafından Salı günü yayımlanan rapora göre, Konut Fiyat Endeksi (HPI) 2025 yılının dördüncü çeyreğinde yaklaşık 153 puana ulaştı. On yıllık süreçte yeni konutlara ait alt endeks 97 puandan 175 puana çıkarken, mevcut konutlara ait endeks daha düşük seviyelerde kaldı.",
+    "Coğrafi dağılım açısından incelendiğinde, metrekare başına düşen ortalama fiyatlarda en büyük artış yüzde 89 ile Limasol'da kaydedildi. Limasol'u yüzde 71 artışla Larnaka ve yüzde 52 artışla Baf takip etti. Gazimağusa'da metrekare başına ortalama fiyat yüzde 30 artarken, beş bölge arasında en düşük artış yüzde 24 ile Lefkoşa'da görüldü.",
+    "Raporda, daire ve müstakil evlerin metrekare maliyetlerinde önemli bir değişim yaşandığı ortaya kondu. 2025 yılında dairelerin metrekare başına ortalama fiyatı 2.350 Euro'ya ulaşarak, 2.204 Euro olan müstakil ev fiyatlarını geride bıraktı. Bu durum, 2022 yılına kadar müstakil evlerin dairelerden daha pahalı olduğu eğilimin tersine döndüğünü gösterdi.",
+    "Yabancı alıcıların tercihlerine bakıldığında, 2025 yılında Baf, Larnaka ve Limasol'da konut alımlarının çoğunluğunu yabancıların oluşturduğu görüldü. Baf'ta alıcıların yüzde 79'unu, Larnaka'da yüzde 65'ini ve Limasol'da yüzde 59'unu yabancılar oluşturdu. Buna karşılık Lefkoşa piyasası yerel ağırlıklı kalmaya devam etti ve alıcıların yüzde 83'ünü Güney Kıbrıs vatandaşları oluşturdu.",
+    "Cystat'ın önceki verileriyle yapılan karşılaştırma, kıyı bölgelerinde yabancı alıcı payının arttığını gösterdi. Baf'ta yabancı alıcı oranı 2024'te yüzde 66 iken, 2025'te yüzde 79'a yükselerek bir yıl içinde 13 puanlık bir artış kaydetti. Aynı dönemde yabancı alıcı payı Larnaka'da yüzde 59'dan yüzde 65'e, Limasol'da ise yüzde 53'ten yüzde 59'a çıktı.",
+    "Raporda ayrıca yerel ve yabancı alıcıların ödediği fiyatlar arasındaki makasın açıldığına dikkat çekildi. 2024 verilerine göre yabancı alıcılar daireleri metrekare başına yaklaşık 2.540 Euro'ya alırken, yerel alıcılar için bu rakam 1.900 Euro seviyesinde kaldı. Benzer bir fiyat farkı müstakil ev piyasasında da gözlemlendi; yabancılar 2.360 Euro öderken, yerel alıcılar 1.880 Euro ödedi."
+   ],
+   "n": [
+    "Limasol'daki yüksek fiyat artışı, bölgenin yatırımcılar için cazibe merkezi haline geldiğini ve piyasa dinamiklerinin değiştiğini gösteriyor.",
+    "Daire fiyatlarının müstakil evleri geçmesi, konut tercihlerindeki değişimi ve kentsel yoğunlaşmayı yansıtıyor.",
+    "Kıyı bölgelerinde yabancı alıcı oranındaki hızlı artış, yerel halkın konuta erişim maliyetleri üzerindeki baskıyı artırıyor."
+   ],
+   "t": "2026-12-15T12:01:09.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/12/Cyprus-Business-Now-property-flats-apartment-Limassol-Kyriacos-Nicolaou-5.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-p4divv"
+   ]
+  },
+  {
+   "id": "gn-1gqj0v4",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 'Plegma' operasyonu: 512 bin Euro değerinde mal varlığına el konuldu",
+   "s": "Güney Kıbrıs'ta uyuşturucu kaçakçılığına yönelik yürütülen 'Plegma' operasyonu kapsamında, mahkeme kararıyla 512 bin 681 Euro değerinde yeni mal varlığı donduruldu.",
+   "p": [
+    "Lefkoşa Kaza Mahkemesi, uyuşturucu kaçakçılığı soruşturması kapsamında yürütülen 'Plegma' operasyonu çerçevesinde 512 bin 681 Euro değerindeki mal varlığına el konulmasına yönelik yeni bir emir yayımladı. Polis tarafından yapılan açıklamada, operasyonun başlangıcından bu yana dondurulan toplam mal varlığı değerinin 1 milyon 262 bin 681 Euro seviyesine ulaştığı belirtildi.",
+    "Pazartesi günü yayımlanan mahkeme emri, Narkotik ile Mücadele Birimi (YKAN) ile Mali Suçlarla Mücadele Birimi'nin (MOKAS) ortak çalışmaları sonucunda hayata geçirildi. Söz konusu karar; taşınmaz malları, nakit parayı, bir aracı, banka hesaplarındaki mevduatları ve çeşitli değerli eşyaları kapsıyor. Operasyon kapsamında bugüne kadar el konulan mal varlıkları arasında toplam 19 adet aracın bulunduğu kaydedildi.",
+    "Polis teşkilatı, 5 Kasım 2026 tarihinde gerçekleştirilen operasyon kapsamında 26 kişinin tutuklandığını duyurdu. Soruşturmanın başlangıç aşaması olan 19 Şubat tarihindeki operasyonda ise çok miktarda uyuşturucu madde ele geçirilmişti. Bu kapsamda 153 kilogram 443 gram kuru kenevir, 63 kilogram 689 gram kokain, 4 kilogram 329 gram kenevir reçinesi, 380 gram kannabidiol (CBD) ve uyuşturucu madde emdirilmiş altı adet kağıt ele geçirildi.",
+    "Şubat ayındaki operasyonlarda uyuşturucu maddelerin yanı sıra yasa dışı mühimmat ve patlayıcılar da bulundu. Ele geçirilenler arasında bir tabanca, iki tabanca replikası, mermiler, iki adet el yapımı patlayıcı düzenek ve 11 bin 340 adet maytap yer aldı. Narkotik ile Mücadele Birimi'nin olayla ilgili soruşturma ve incelemelerinin devam ettiği bildirildi."
+   ],
+   "n": [
+    "Operasyon, Güney Kıbrıs'taki uyuşturucu ağlarının finansal kaynaklarına büyük bir darbe vurmayı hedefliyor.",
+    "El konulan mal varlıklarının büyüklüğü, yasa dışı uyuşturucu ticaretinden elde edilen gelirin boyutlarını gözler önüne seriyor.",
+    "Soruşturmanın kapsamı, sadece uyuşturucu maddeleri değil, bu suçtan elde edilen ekonomik kazançları da kapsayarak genişliyor."
+   ],
+   "t": "2026-12-15T11:59:06.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/335316406_xl-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1gqj0v4"
+   ]
+  },
+  {
+   "id": "gn-4cfvdx",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta toptan ticaret yükselişte, otomotiv sektörü ise yavaşladı",
+   "s": "Güney Kıbrıs İstatistik Servisi verilerine göre, 2026 yılının üçüncü çeyreğinde toptan ticaret hacmi önemli ölçüde artarken, motorlu taşıt satışları düşüş gösterdi.",
+   "p": [
+    "Güney Kıbrıs İstatistik Servisi (Cystat) tarafından açıklanan verilere göre, 2026 yılının üçüncü çeyreğinde toptan ticaret ciro endeksi, 2025 yılının aynı dönemine kıyasla yüzde 20,2 oranında artarak 171,2 puana ulaştı. Aynı dönemde motorlu taşıtların satışı ve onarımı sektöründeki ciro endeksi ise yıllık bazda yüzde 2,2 oranında gerileyerek 152,7 puana düştü.",
+    "Toptan ticaret sektörü içerisinde en yüksek yıllık artış yüzde 46,8 ile diğer uzmanlaşmış toptan ticaret faaliyetlerinde kaydedildi ve endeks 209 puana yükseldi. Bunu yüzde 20,2 artışla ücret veya sözleşme bazlı toptan ticaret ve yüzde 17,2 artışla ev eşyaları toptan ticareti izledi. Uzmanlaşmamış toptan ticaret yüzde 5,6, tarımsal ham maddeler ve canlı hayvan toptan ticareti ile diğer makine, ekipman ve malzeme toptan ticareti ise yüzde 3,7 oranında büyüme kaydetti.",
+    "Gıda, içecek ve tütün ürünleri toptan ticareti yüzde 3,4 oranında artışla 156,4 puana ulaşırken, bilgi ve iletişim ekipmanları toptan ticareti yüzde 4,6 düşüşle 116,8 puana geriledi ve bu kategoride düşüş yaşayan tek alan oldu. Motorlu taşıtlar sektöründe ise araç satışlarından elde edilen ciro yüzde 10,1 azalarak 149,1 puana indi. Buna karşın, motorlu taşıtların bakım ve onarımı yüzde 9,8, yedek parça ve aksesuar satışları ise yüzde 7,4 oranında artış gösterdi; motosiklet ve ilgili parçaların satış, bakım ve onarım faaliyetleri de yüzde 8,1 yükseldi.",
+    "Yılın ilk dokuz ayını kapsayan verilerde, toptan ticaret ciro endeksi geçen yılın aynı dönemine göre yüzde 16,6 artış sergiledi. Bu dönemde diğer uzmanlaşmış toptan ticaret faaliyetleri yüzde 37,7 ile en büyük artışı yaşarken, ev eşyaları toptan ticareti yüzde 14,9 oranında büyüdü. Motorlu taşıt satış ve onarım sektöründe ise dokuz aylık dönemde yüzde 2,8'lik bir daralma gözlemlendi; araç satışlarındaki yüzde 8,7'lik düşüş, bakım ve onarım faaliyetlerindeki yüzde 6,2'lik artışa rağmen genel performansı aşağı çekti.",
+    "Cystat, ciro değer endekslerinin Avrupa Birliği'nin ekonomik faaliyetlerin istatistiksel sınıflandırmasına uygun olarak kısa vadeli gelişmeleri izlemek amacıyla tasarlandığını belirtti. Ciro, işletmelerin referans döneminde faturalandırdığı, KDV hariç ancak diğer vergi ve harçları içeren toplam tutarları ifade etmektedir. İstatistik servisi, verileri aylık olarak telefon veya e-posta yoluyla toplamakta olup, endeksler 2021 baz yılı kullanılarak cari fiyatlarla hesaplanmaktadır."
+   ],
+   "n": [
+    "Toptan ticaretin genel ekonomideki güçlü büyüme eğilimini ortaya koymaktadır.",
+    "Otomotiv sektöründeki satış düşüşünün, bakım ve onarım hizmetlerine olan talebi artırdığını göstermektedir."
+   ],
+   "t": "2026-12-15T11:58:44.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/03/wholesale-trade.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-4cfvdx"
+   ]
+  },
+  {
+   "id": "gn-19sfn9v",
+   "kat": "Güney",
+   "b": "Santi davasında yeni gelişme: Europol ve FBI raporları dosyada yok",
+   "s": "Lefkoşa Ağır Ceza Mahkemesi'nde görülen Santi davası 27 Ocak 2027 tarihine ertelenirken, sanık Makarios Drousiotis dosyada Europol ve FBI raporlarının bulunmadığını iddia etti.",
+   "p": [
+    "Lefkoşa Ağır Ceza Mahkemesi'nde görülen ve sanıkları arasında Makarios Drousiotis ile Kiriaki Kiriaku'nun bulunduğu 'Santi' davası, 27 Ocak 2027 tarihine ertelendi. Duruşma sürecinde, sanık Drousiotis kendisine teslim edilen tanık materyalleri arasında Europol raporlarının veya FBI ile ilgili herhangi bir atfın bulunmadığını öne sürdü.",
+    "Drousiotis, Rum Yönetimi Başkanı'nın daha önce davanın soruşturulması için bizzat Europol ve FBI ile iş birliği talep ettiğini açıkladığını hatırlattı. Ayrıca 3 Haziran tarihinde Emniyet Genel Müdürlüğü'nün adli inceleme sonuçlarını kamuoyuna sunduğunu belirten Drousiotis, elindeki polis adli raporlarının da söz konusu mesajların sahte olduğunu doğrulamadığını savundu.",
+    "Savunma avukatı Lito Kariolu'nun 25 Kasım tarihinde Hukuk Dairesi'ne ek tanık materyallerinin açıklanması için yazılı başvuruda bulunduğu belirtildi. Duruşma sırasında Cumhuriyet Savcısı Elli Papagapiu'nun, elektronik ortamda gönderilmesine rağmen üç hafta geçmesine karşın söz konusu mektuptan haberdar olmadığını beyan ettiği kaydedildi.",
+    "Duruşma öncesinde savunma tarafına yeni bir iddianame sunulduğu ifade edildi. 16 Eylül'de verilen iddianameyle aynı olduğu belirtilmesine rağmen, yeni belgede eski Başsavcı Kostas Kliridis'in iddia makamı tanığı olarak eklendiği tespit edildi.",
+    "Santi davası kapsamında sanıklara toplam 101 suçlama yöneltiliyor. Bu suçlamaların 73'ü Makarios Drousiotis'e, 28'i ise Kiriaki Kiriaku'ya ait. Drousiotis sahte haber yaymak, sahte belge dolaşıma sokmak ve tacizle suçlanırken, Kiriaku sahte belge düzenlemek ve tacizle itham ediliyor."
+   ],
+   "n": [
+    "Dava, Rum Yönetimi'ndeki üst düzey yetkililerin soruşturma süreçlerine dair şeffaflık tartışmalarını gündeme getiriyor.",
+    "Uluslararası kurumların (Europol ve FBI) soruşturmalara katılımı konusundaki çelişkili beyanlar, hukuki sürecin güvenilirliği açısından önem taşıyor."
+   ],
+   "t": "2026-12-15T11:58:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575585/makarios_drusioths.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-19sfn9v"
+   ]
+  },
+  {
+   "id": "gn-1bkk9l4",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sanayi üretimi dört aydır düşüşte",
+   "s": "Eurostat verilerine göre, Güney Kıbrıs'ta sanayi üretimi Ekim 2026'da yıllık bazda yüzde 0,9, aylık bazda ise yüzde 0,1 oranında geriledi.",
+   "p": [
+    "Eurostat tarafından Salı günü yayımlanan ön verilere göre, Güney Kıbrıs'ta sanayi üretimi Ekim 2026'da yıllık bazda yüzde 0,9, aylık bazda ise yüzde 0,1 oranında düşüş kaydetti. Bu sonuçla birlikte Güney Kıbrıs'ta sanayi üretimi, Temmuz 2026'dan bu yana yıllık bazda sürekli bir gerileme eğilimi göstererek dört ay üst üste düşüş yaşamış oldu.",
+    "Avrupa Birliği genelinde sanayi üretimi yıllık bazda yüzde 0,5 artış gösterirken, aylık bazda değişmedi. Euro Bölgesi'nde ise yıllık bazda yüzde 0,2'lik bir düşüş, aylık bazda ise yüzde 0,2'lik bir artış kaydedildi. Güney Kıbrıs'taki aylık yüzde 0,1'lik düşüş, Eylül ayındaki yüzde 1,1'lik artışın ardından gerçekleşti.",
+    "Sanayi üretimindeki dalgalanmalar yılın genelinde dikkat çekti. Mayıs ayında yüzde 1,6 artış ve Haziran ayında stabilizasyonun ardından, Temmuz ayında yüzde 0,3 artış, Ağustos ayında ise yüzde 0,9 düşüş yaşandı. Geçmiş aylara bakıldığında, Mayıs ayında yüzde 0,5 ve Haziran ayında yüzde 1 oranında düşüşler kaydedilmişti.",
+    "Avrupa Birliği genelinde Ekim ayında sermaye malları üretimi yüzde 3,1, ara malları üretimi ise yüzde 0,9 oranında arttı. Buna karşılık dayanıklı tüketim malları yüzde 2,6, dayanıksız tüketim malları yüzde 2,3 ve enerji üretimi yüzde 1,9 oranında azaldı. Euro Bölgesi'nde ise sermaye malları yüzde 3, ara malları yüzde 0,3 artarken; dayanıksız tüketim malları yüzde 4,2, dayanıklı tüketim malları yüzde 2,8 ve enerji üretimi yüzde 2,6 oranında geriledi.",
+    "Üye ülkeler bazında yıllık en büyük düşüşler Lüksemburg'da yüzde 9,8, Romanya'da yüzde 6,4 ve Slovakya'da yüzde 3,4 olarak gerçekleşti. Aylık bazda ise en büyük üretim artışları İrlanda'da yüzde 11,5, Bulgaristan'da yüzde 4,9 ve Slovenya'da yüzde 4,5 oldu. En büyük aylık düşüşler ise Almanya'da yüzde 3,2, İsveç'te yüzde 3 ve Slovakya'da yüzde 2,9 seviyesinde kaydedildi."
+   ],
+   "n": [
+    "Sanayi üretimindeki sürekli düşüş, Güney Kıbrıs ekonomisinin üretim kapasitesindeki daralmaya işaret ediyor.",
+    "Avrupa Birliği ve Euro Bölgesi verileriyle karşılaştırmalı analiz, ülkenin sanayi performansının genel Avrupa trendlerinden ayrıştığını gösteriyor."
+   ],
+   "t": "2026-12-15T11:56:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/04/b_b_viomixania1_ID_880969.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1bkk9l4"
+   ]
+  },
   {
    "id": "gn-cl9bx2",
    "kat": "Güney",
@@ -5118,125 +5235,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-4cck7f"
-   ]
-  },
-  {
-   "id": "gn-1d3zz0f",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta ekonomik büyümede yavaşlama ve yaşam maliyeti krizi uyarısı",
-   "s": "Rum Temsilciler Meclisi Maliye Komitesi, Güney Kıbrıs'ta ekonomik göstergelerin olumlu olmasına rağmen hanehalkı ve işletmelerin yüksek yaşam maliyeti ve barınma sorunlarıyla mücadele ettiğini vurguladı.",
-   "p": [
-    "Rum Temsilciler Meclisi Maliye Komitesi tarafından 11 Aralık'ta onaylanan ve nihai karar için genel kurula sunulan bütçe raporu, Güney Kıbrıs ekonomisinin genel performansını değerlendirdi. Raporda, ekonominin uluslararası jeopolitik istikrarsızlığa ve belirsizliklere rağmen büyümeye devam ettiği belirtilse de, 2026 ve 2027 yıllarında ekonomik büyümede kademeli bir yavaşlama beklendiği ifade edildi. Devlet bütçesindeki tahminlere göre, 2026 yılında yüzde 3,1 olması beklenen ekonomik büyümenin 2027'de yüzde 2,9'a gerilemesi öngörülüyor. Büyümenin 2028 ve 2029 yıllarında ise yüzde 3 seviyesine hafif bir toparlanma göstermesi bekleniyor.",
-    "Raporda, enflasyonun 2025 yılındaki yüzde 0,8 seviyesinden 2026 yılında enerji ve yakıt fiyatlarındaki artış nedeniyle yüzde 4'e yükseleceği tahmin ediliyor. Hükümetin beklentilerine göre enflasyonun 2027'de yüzde 2,5'e, sonraki iki yılda ise yüzde 2'ye düşmesi öngörülüyor. Kamu maliyesinin tüm dönem boyunca fazla vermesi beklenirken, genel hükümet fazlasının 2026'da GSYİH'nin yüzde 2,7'si, 2027'de ise yüzde 3,9'u olması hedefleniyor. Kamu borcunun 2025'teki yüzde 55 seviyesinden 2026'da yüzde 48,9'a düşeceği, işsizlik oranının ise 2026-2029 yılları arasında tam istihdam koşullarını yansıtan yüzde 3,8 seviyesinde kalacağı tahmin ediliyor.",
-    "Maliye Komitesi üyelerinin büyük çoğunluğu, makroekonomik göstergeler ile vatandaşların yaşadığı finansal gerçeklik arasındaki uçuruma dikkat çekti. Komite üyeleri, \"ekonomik göstergelere yansıyan olumlu performansın, hanehalkı ve işletmelerin refahına aynı ölçüde yansımadığını\" belirterek, yüksek fiyatlar, enerji maliyetleri, borçlanma faizleri ve barınma sorunlarının devam ettiğini vurguladı. Bu kapsamda, enflasyon ve enerji maliyetleriyle mücadele için geçici önlemlerin kalıcı hale getirilmesi ve küçük-orta ölçekli işletmelere yönelik hedeflenmiş müdahaleler yapılması tavsiye edildi.",
-    "Gelir eşitsizliği ve sosyal dışlanma verileri de raporda endişe verici bir tablo çiziyor. Yoksulluk veya sosyal dışlanma riski göstergesi (AROPE) 2024-2025 yılları arasında yüzde 17,1'de sabit kalsa da, gelir eşitsizliğini ölçen Gini katsayısı yüzde 30,1'den yüzde 31,2'ye yükseldi. En zengin yüzde 20'lik kesimin geliri ile en yoksul yüzde 20'lik kesimin gelirini karşılaştıran S80/S20 göstergesi de 4,4'ten 4,6'ya çıktı. Bu veriler, genel ekonomideki olumlu gidişata rağmen gelir dağılımında bozulma yaşandığını ortaya koyuyor.",
-    "2027 devlet bütçesi toplam 14,40 milyar Euro harcama öngörüyor. Bunun 4,17 milyar Euro'su Daimi Fon'dan, 9,07 milyar Euro'su düzenli harcamalardan ve 1,15 milyar Euro'su kalkınma harcamalarından oluşuyor. Kalkınma harcamalarının 2026'daki 1,62 milyar Euro'dan 2027'de 1,15 milyar Euro'ya düşmesi bekleniyor; bu düşüşün nedenleri arasında Kurtarma ve Dayanıklılık Planı'nın tamamlanması ve devlet hibelerinin sınıflandırılmasındaki değişiklikler gösteriliyor. Sosyal yardımların ise 2026'daki 2,26 milyar Euro'dan 2027'de 2,33 milyar Euro'ya çıkması öngörülüyor.",
-    "Raporda ayrıca kamu maaş bordrosunun sürdürülebilirliği ve kamu sektöründeki istihdam seviyeleri sorgulanıyor. Mali Konsey, 2027 bütçesinde personel harcamalarında mütevazı bir artış olsa da, hükümetin kamu sektörü maaş maliyetlerini kalıcı olarak dizginleyemediğini belirtiyor. 2028 ve 2029 yılları için personel harcamalarında çok daha yüksek büyüme oranları öngörüldüğü ifade ediliyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta ekonomik büyüme beklentilerinin düşmesi ve enflasyonun 2026'da artış gösterecek olması, hanehalkı bütçelerini doğrudan etkileyecek.",
-    "Gelir eşitsizliğinin artması ve barınma maliyetlerinin yüksek seyretmesi, sosyal refahın makroekonomik verilerden ayrıştığını gösteriyor.",
-    "Kalkınma harcamalarındaki düşüş ve kamu maaş yükünün artması, orta ve uzun vadeli kamu maliyesi sürdürülebilirliği açısından risk oluşturuyor."
-   ],
-   "t": "2026-12-14T14:25:15.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/euro-cash-money-economy-loan-lending-banking-bank-finance-mortgage-house-housing-foreclosure-1-inflation-cost-of-living-2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1d3zz0f"
-   ]
-  },
-  {
-   "id": "gn-18x8k4f",
-   "kat": "Güney",
-   "b": "Kış aylarında saç derisinde kepek ve kaşıntı sorunuyla başa çıkma yöntemleri",
-   "s": "Özellikle kış aylarında artış gösteren kepek ve saç derisi kaşıntısı, doğru bakım yöntemleri ve gerektiğinde uzman desteğiyle kontrol altına alınabiliyor.",
-   "p": [
-    "Saçlarda ve özellikle koyu renkli kıyafetlerin omuz kısımlarında beliren beyaz pullanmalar, pek çok kişi için sık karşılaşılan ve rahatsızlık veren bir durumdur. Kepeklenme sorunu genellikle saç derisinde kuruluk ve kaşıntı ile birlikte seyretmektedir. Birçok insan için bu belirtiler, hava koşullarının değiştiği kış aylarında çok daha belirgin ve yoğun bir hale gelmektedir.",
-    "Kepek oluşumu, yaygın inanışın aksine kişisel hijyen eksikliğinden kaynaklanmak zorunda değildir. Saçın yeterince yıkanmaması tek başına kepeğin nedeni değildir. Bu durum, saç derisinin genel sağlığıyla ilgili farklı faktörlerden kaynaklanabilmektedir.",
-    "Kepeklenme problemi; seboreik dermatit, egzama veya sedef hastalığı gibi çeşitli saç derisi rahatsızlıkları ile doğrudan bağlantılı olabilir. Bu nedenle, saç derisinin ihtiyaçlarına uygun bakım ürünlerinin seçilmesi büyük önem taşımaktadır. Doğru ürün tercihi, mevcut semptomların hafifletilmesinde temel bir rol oynar.",
-    "Kepek sorununun oldukça yoğun seyrettiği, şiddetli kaşıntı, kızarıklık veya ödem gibi belirtilerin eşlik ettiği durumlarda tıbbi değerlendirme yapılması önerilmektedir. Eğer kepek önleyici şampuanların bir ay boyunca düzenli kullanımına rağmen herhangi bir iyileşme gözlemlenmiyorsa, bir dermatoloğa başvurulması gerekmektedir.",
-    "Ayrıca, pullanma şeklindeki lezyonların sadece saç derisiyle sınırlı kalmayıp yüz veya kulak çevresi gibi vücudun diğer bölgelerine de yayıldığı durumlarda uzman muayenesi şarttır. Sağlık otoriteleri, bu tür inatçı belirtilerin ihmal edilmemesi gerektiğini vurgulamaktadır."
-   ],
-   "n": [
-    "Kış aylarında artan saç derisi sorunlarının altında yatan tıbbi nedenleri anlamaya yardımcı olur.",
-    "Hangi durumlarda profesyonel dermatolojik destek alınması gerektiği konusunda rehberlik eder.",
-    "Kepek sorununun sadece hijyenle ilgili olmadığını belirterek doğru tedavi yöntemlerine yönlendirir."
-   ],
-   "t": "2026-12-14T14:21:20.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/05-pityrida.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-18x8k4f"
-   ]
-  },
-  {
-   "id": "gn-1klwde8",
-   "kat": "Güney",
-   "b": "CTP Genel Başkanı Sılâ Usar İncirli Ankara'da: Gündemde ekonomik kriz ve yeni hükümet var",
-   "s": "CTP Genel Başkanı Sılâ Usar İncirli, Kuzey Kıbrıs'taki mali darboğazı görüşmek üzere Ankara'ya gitti; eş zamanlı olarak yeni hükümet kurma çalışmaları da başlatıldı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sılâ Usar İncirli, Kuzey Kıbrıs'taki borç yükü ve kötüleşen mali tabloyu görüşmek üzere Türkiye Cumhuriyeti Cumhurbaşkanı Yardımcısı Cevdet Yılmaz ile bir araya gelmek için Ankara'ya gitti. İncirli, Ercan Havalimanı'ndan ayrılmadan önce yaptığı açıklamada, bazı konuların yeni bir hükümetin kurulmasını bekleyemeyecek kadar acil olduğunu vurguladı.",
-    "İncirli, mali dengenin 2023 yılından itibaren bozulmaya başladığını ve 2024 yılında bu durumun keskin bir şekilde kötüleştiğini belirtti. Borçlanmanın sadece mevcut açıkların kapatılması için kullanıldığını ifade eden İncirli, mali ve ekonomik verilere erişimin zor olduğunu, en son verilerin Temmuz 2026'da yayımlandığını kaydetti. Biriken borç yükü ve faiz ödemelerinin ağırlığına dikkat çeken İncirli, Ankara dönüşünde partisinin değerlendirmelerini kamuoyuyla paylaşacağını açıkladı.",
-    "Ankara ziyareti öncesinde Türkiye'nin Lefkoşa Büyükelçisi Ali Murat Başçeri ile bir araya gelen İncirli, Cevdet Yılmaz'ın girişimiyle Türkiye ve Kuzey Kıbrıs'tan uzmanların verileri incelemek üzere bir araya geldiğini belirtti. İncirli, \"Konuları daha derinlemesine tartışmak için yüz yüze görüşmemiz gerektiği sonucuna vardık\" diyerek, teknik ekiplerin Ankara'da çalışmalarına devam edeceğini ifade etti.",
-    "Hükümet kurma çalışmaları kapsamında CTP, ilk ön görüşmesini 16 Aralık Çarşamba günü Toplumcu Demokrasi Partisi (TDP) ile gerçekleştirecek. 2027 bütçesinin onaylanması sürecinin yarattığı zaman baskısına dikkat çeken İncirli, tüm siyasi partilerle görüşeceklerini ve resmi koalisyon görüşmelerinin görevlendirme yapıldıktan sonra başlayacağını belirtti. 19 Aralık tarihinde milletvekillerinin yemin töreninin yapılması planlanıyor.",
-    "İncirli, koalisyon görüşmelerini şeffaf bir şekilde yürüteceklerini ifade ederek, hedeflerinin süreci en kısa sürede tamamlayıp parti programlarını uygulamaya koymak olduğunu söyledi. Bu süreçte koalisyon ortağının önceliklerinin de dikkate alınacağını belirten İncirli, Ankara'daki temasları sırasında Türkiye Ekonomi Politikaları Araştırma Vakfı'nda (TEPAV) bir konferans verecek."
-   ],
-   "n": [
-    "Kuzey Kıbrıs'taki mali krizin derinleşmesi ve bütçe disiplininin sağlanamaması, bölgedeki ekonomik istikrarı doğrudan etkiliyor.",
-    "CTP'nin hükümet kurma çalışmaları ve Ankara ile yürüttüğü mali müzakereler, 2027 bütçesinin yasallaşması ve kamu maliyesinin geleceği açısından kritik öneme sahip."
-   ],
-   "t": "2026-12-14T14:10:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575094/sila_intsirli.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1klwde8"
-   ]
-  },
-  {
-   "id": "gn-q4j6tr",
-   "kat": "Güney",
-   "b": "Limasol'da Maccabi Tel Aviv maçı için güvenlik önlemleri artırıldı",
-   "s": "Limasol'daki Spyros Kyprianou Arena'da oynanacak Maccabi Tel Aviv-Zalgiris basketbol maçı öncesinde polis, geniş kapsamlı güvenlik tedbirleri aldı.",
-   "p": [
-    "Polis teşkilatı, Maccabi Tel Aviv ile Litvanyalı rakibi Zalgiris arasında oynanacak Euro League basketbol karşılaşması öncesinde güvenlik önlemlerini üst seviyeye çıkardı. Limasol'daki Spyros Kyprianou Arena'da gerçekleşecek müsabakaya giriş yapacak taraftarlar için kimlik kontrolü ve üst araması uygulaması yapılacak.",
-    "Salı akşamı saat 19.00'da başlayacak olan maç için salon kapıları saat 17.30 itibarıyla taraftarlara açılacak. Güvenlik gerekçesiyle sırt çantaları, madeni paralar, meşaleler, havai fişekler ve tehlike arz edebilecek diğer nesnelerin salona sokulması yasaklandı. Ayrıca hem salon içerisinde hem de çevresindeki alanlarda alkol tüketimi yasak kapsamında bulunuyor.",
-    "Yasaklar listesinde motosiklet kaskları ve yüzü gizlemeye yarayabilecek diğer eşyalar da yer alıyor. Taraftarların siyasi, ırkçı, hakaret içerikli veya kışkırtıcı pankartlar açması yasaklanırken, gerginliğe yol açabilecek siyasi semboller veya mesajlar içeren kıyafetlerin giyilmesine de izin verilmeyecek.",
-    "Euro League yönetimi, 4 Kasım tarihinde aldığı kararla Spyros Kyprianou Arena'yı, İsrail kulübünün 2026-27 sezonundaki iç saha maçları için \"ikinci bir duyuruya kadar\" ev sahibi mekan olarak onaylamıştı. Polis birimleri, daha önce yaptıkları açıklamalarda Maccabi'nin iç saha maçlarında yüzlerce memurun görevlendirileceğini ve terörle mücadele ile istihbarat birimlerinin de sürece dahil edileceğini belirtmişti.",
-    "Maccabi Tel Aviv'in 12 Kasım'da Hapoel Tel Aviv ile oynadığı ve Güney Kıbrıs'ta gerçekleşen ilk iç saha maçı herhangi bir olay yaşanmadan tamamlanmıştı. Polis sendikaları, bu maçların güvenliğini sağlamak için yaklaşık 500 memurun görev yapması gerektiğini ifade ederken, bir polis kaynağı ise toplam maliyetin 1 milyon Euro'yu aşacağını belirtti.",
-    "Rum Adalet Bakanı Kostas Fitiris, Rum Temsilciler Meclisi milletvekillerine verdiği bilgide, ek güvenlik önlemleri için yapılacak harcamaların Maccabi kulübüne fatura edileceği konusunda güvence verdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta düzenlenen yüksek profilli spor müsabakalarında uygulanan güvenlik protokollerinin kapsamını gösterir.",
-    "Uluslararası spor organizasyonlarının yerel güvenlik bütçeleri ve operasyonel maliyetleri üzerindeki etkisini ortaya koyar."
-   ],
-   "t": "2026-12-14T14:09:35.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/10/maccabi-tel-aviv.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-q4j6tr"
-   ]
-  },
-  {
-   "id": "gn-1byvo80",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta mevduat faizleri Euro Bölgesi ortalamasının altında kaldı",
-   "s": "Güney Kıbrıs Merkez Bankası verilerine göre, yerel bankalar Ekim 2026'da hanehalkı ve işletme mevduatlarına Euro Bölgesi'nden daha düşük faiz uyguladı.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası tarafından 14 Aralık tarihinde yayımlanan Ekim 2026 verileri, Güney Kıbrıs'taki bankaların mevduat ve kredi faiz oranlarının Euro Bölgesi genelinden farklı bir seyir izlediğini ortaya koydu. Verilere göre, bir yıla kadar vadeli hanehalkı mevduatlarında Güney Kıbrıs'taki ortalama faiz oranı yüzde 1,58 seviyesinde kalırken, bu oran Euro Bölgesi genelinde yüzde 2,47 olarak kaydedildi. İşletme mevduatlarında ise Güney Kıbrıs'ta yüzde 1,86 olan ortalama faiz, Euro Bölgesi'nde yüzde 2,50 seviyesinde gerçekleşti.",
-    "Bireysel bankalar bazında incelendiğinde, bir yıla kadar vadeli hanehalkı mevduatlarında en yüksek faizi yüzde 2 ile National Bank of Greece (Cyprus) verdi. Bu bankayı yüzde 1,90 ile Alpha Bank Cyprus, yüzde 1,72 ile Ancoria Bank, yüzde 1,61 ile Eurobank ve yüzde 1,55 ile Societe Generale Bank Cyprus takip etti. Housing Finance Corporation yüzde 1,28, Bank of Cyprus ise yüzde 1,27 faiz oranıyla listenin alt sıralarında yer aldı.",
-    "İşletme mevduatları kategorisinde de National Bank of Greece (Cyprus) yüzde 2,45 ile en yüksek oranı sunan kurum oldu. Diğer bankaların oranları ise şu şekilde sıralandı: Societe Generale Bank Cyprus yüzde 1,99, Alpha Bank Cyprus yüzde 1,97, Eurobank yüzde 1,83, Ancoria Bank yüzde 1,81 ve Bank of Cyprus yüzde 1,80. Housing Finance Corporation ise yüzde 0,92 ile bu kategorideki en düşük faizi uygulayan kurum olarak kayıtlara geçti.",
-    "Konut kredilerinde ise Güney Kıbrıs'taki ortalama faiz oranı yüzde 3,36 ile Euro Bölgesi ortalaması olan yüzde 3,72'nin altında kaldı. Konut kredilerinde en yüksek faizi yüzde 3,51 ile Bank of Cyprus uygularken, onu yüzde 3,39 ile Housing Finance Corporation, yüzde 3,27 ile Eurobank ve yüzde 3,20 ile Ancoria Bank izledi. Alpha Bank Cyprus ise yüzde 3 ile konut kredilerinde en düşük faiz oranını sunan banka oldu.",
-    "İşletme kredilerinde ise 1 milyon Euro'ya kadar olan kredilerde ortalama faiz oranı yüzde 4,83 olarak belirlendi. Bu kategoride Banque SBA yüzde 7,43 ile en yüksek faizi uygularken, onu yüzde 5,33 ile Societe Generale Bank Cyprus ve yüzde 5,18 ile Alpha Bank Cyprus takip etti. 1 milyon Euro'yu aşan kredilerde ise ortalama faiz oranı yüzde 4,50 seviyesinde gerçekleşti; bu grupta en yüksek faizi yüzde 4,74 ile National Bank of Greece (Cyprus), en düşük faizi ise yüzde 4 ile Alpha Bank Cyprus sundu."
-   ],
-   "n": [
-    "Mevduat sahiplerinin, paralarını yerel bankalarda değerlendirdiklerinde Euro Bölgesi genelindeki diğer tasarruf sahiplerine göre daha az getiri elde ettiğini göstermektedir.",
-    "Kredi piyasasındaki faiz oranlarının Euro Bölgesi ile kıyaslanması, hem hanehalkı hem de işletmeler için borçlanma maliyetlerinin yerel düzeydeki rekabetçi yapısını ortaya koymaktadır."
-   ],
-   "t": "2026-12-14T14:00:48.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/09/euro-cash-npls-non-performing-loans-housing-cyprus-banks-bank-banking-foreclosure.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1byvo80"
    ]
   }
  ]
