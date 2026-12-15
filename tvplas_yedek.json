@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-15T08:16:00.126Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-15T08:37:51.666Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-1cnt712",
@@ -118,6 +118,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-zdr8ss"
+   ]
+  },
+  {
+   "id": "gn-1cqvl09",
+   "kat": "Güney",
+   "b": "Santi davasında erteleme: Lefkoşa Ağır Ceza Mahkemesi 28 Ocak'a ertelendi",
+   "s": "Makarios Drousiotis ve Kiriaki Kiriaku'nun yargılandığı Santi davasında, savunma tarafının ek tanık materyali talebi nedeniyle duruşma 28 Ocak 2027 tarihine ertelendi.",
+   "p": [
+    "Lefkoşa Ağır Ceza Mahkemesi'nde görülen ve kamuoyunda 'Santi' davası olarak bilinen süreçte yeni bir gelişme yaşandı. Sanıklar Makarios Drousiotis ve Kiriaki Kiriaku, davanın doğrudan mahkemeye sevk edilmesinin ardından ilk kez hakim karşısına çıktı. Ancak savunma tarafının, Başsavcılık'tan ek tanık materyallerinin açıklanması yönünde bir talepleri olduğunu belirtmesi üzerine duruşma ertelendi.",
+    "Mahkeme heyeti, savunmanın talebini değerlendirmeye alarak bir sonraki duruşma tarihini 28 Ocak 2027 olarak belirledi. Bu erteleme kararı nedeniyle, sanıklara yönelik suçlamaların okunması işlemi gerçekleştirilemedi. Duruşmada iddia makamını temsilen Cumhuriyet Kıdemli Savcısı Elli Papagapiu hazır bulundu.",
+    "Yazar Makarios Drousiotis'in savunma avukatları, Başsavcılığa 11 sayfalık kapsamlı bir dilekçe sundu. Savunma tarafı, bu dilekçede çeşitli raporların, sonuç bildirgelerinin, ham verilerin ve Güney Kıbrıs makamlarının Europol, FBI ve Yunan makamları ile olan yazışmalarının tamamının açıklanmasını talep etti.",
+    "Söz konusu dava dosyası, toplam 101 ayrı suçlamayı içeriyor. Bu suçlamaların 73'ü yazar Makarios Drousiotis'e yöneltilirken, geriye kalan 28 suçlama ise 'Santi' olarak bilinen Kiriaki Kiriaku'ya isnat ediliyor. Mahkeme süreci, savunmanın talep ettiği belgelerin akıbetine göre 28 Ocak'ta devam edecek."
+   ],
+   "n": [
+    "Dava, uluslararası kurumlarla (Europol, FBI) yapılan yazışmaların içeriği nedeniyle geniş kapsamlı bir hukuki incelemeyi beraberinde getiriyor.",
+    "Toplam 101 suçlamayı içeren dosya, sanıkların geleceği açısından kritik bir öneme sahip.",
+    "Savunmanın ek materyal talebi, yargılama sürecinin şeffaflığı ve delillerin kapsamı açısından davanın seyrini etkileyebilir."
+   ],
+   "t": "2026-12-15T07:53:16.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/04/santi-sms.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1cqvl09"
    ]
   },
   {
@@ -242,6 +265,78 @@
    ]
   },
   {
+   "id": "gn-1dmiov0",
+   "kat": "Güney",
+   "b": "Rum Meclisinde bayrak eylemi: Dimitris Baros konuşmasını yırtıp İsa tasvirli bayrak açtı",
+   "s": "Rum Temsilciler Meclisi'nde 2027 bütçe görüşmeleri sürerken milletvekili Dimitris Baros, konuşma metnini yırtarak kürsüde İsa Mesih tasvirli bayrak açtı.",
+   "p": [
+    "Rum Temsilciler Meclisi'nde gerçekleştirilen 2027 yılı bütçe görüşmeleri sırasında Doğrudan Demokrasi Hareketi'nin Baf milletvekili Dimitris Baros dikkat çeken bir eyleme imza attı. Kürsüdeki yazılı konuşma metnini yırtan Baros, üzerinde İsa Mesih'in resmi bulunan bir bayrağı havaya kaldırarak konuşmasına devam etti.",
+    "Bütçe üzerine geleneksel bir konuşmayla kendini sınırlamak yerine içinden geldiği gibi ve ruhundan konuşmayı tercih ettiğini söyleyen Baros, Rum Yönetimi'nin mali önceliklerini sorguladı. Baros; demografik yapı, tarım, eğitim ve savunma alanlarına ayrılan harcamalar konusundaki endişelerini ve çekincelerini dile getirdi.",
+    "Konuşmasının ana odağını inanç ve Hristiyanlık değerlerine kaydıran Baros, Güney Kıbrıs'ın karşı karşıya olduğu sorunların çözümünün bu değerlerde olduğunu öne sürdü. Baros, \"Bu topraklar için tedavimiz Nasıralı Rab İsa Mesih'tir\" ifadesini kullanarak, ülkenin iktidar, para ve şan şöhret gibi ayartmalara karşı koyabilecek Hristiyan liderlere ihtiyaç duyduğunu söyledi.",
+    "Açıklamasında yeni bir Kapodistrias figürünün ortaya çıkması gerektiğine işaret eden Baros, meclisteki milletvekillerine seslenerek ideolojik duruşları ne olursa olsun aralarındaki anlaşmazlıkları bir kenara bırakıp iş birliği yapmaları çağrısında bulundu. Kendi kişisel tecrübelerinden de bahseden milletvekili, meclise seçilmeden önce siyasetçiler hakkında olumsuz bir bakış açısına sahip olduğunu, ancak parlamentoya girdikten sonra bu düşüncesinin değiştiğini itiraf etti.",
+    "Milletvekili seçilmeden önce kaleme aldığı bir şiiri okuyarak konuşmasını tamamlayan Baros, \"Milletvekilliği için Tanrı'yı satmam. Tanrı'yı hiçbir şeye satmam\" sözleriyle siyaset uğruna inançlarından asla ödün vermeyeceğini vurguladı. Mecliste bulunmasını sağladığı için Tanrı'ya şükreden Baros, \"İsa Mesih kazanır hanımefendiler ve beyefendiler\" diyerek kürsüde İsa'nın yüzünün yer aldığı bayrağı kaldırdı."
+   ],
+   "n": [
+    "Rum Temsilciler Meclisi'ndeki bütçe oturumunda dini sembollerin ve söylemlerin açıkça öne çıkarılması parlamento teamülleri açısından tartışma yarattı.",
+    "Hükûmetin 2027 bütçesindeki savunma, demografi ve tarım politikalarına yönelik eleştirilerin yanı sıra siyasette radikal yaklaşımların yükselişine işaret etti."
+   ],
+   "t": "2026-12-15T07:42:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575428/mparos_shmaia_bulh_xristos.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1dmiov0"
+   ]
+  },
+  {
+   "id": "gn-1wlt25y",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın 81 günlük petrol rezervi bulunuyor",
+   "s": "Rum Yönetimi'nin stratejik akaryakıt rezervlerinin, yurt dışındaki stoklarla birlikte 81 günlük tüketim ihtiyacını karşılayabilecek düzeyde olduğu açıklandı.",
+   "p": [
+    "Kıbrıs Petrol Stoklama Yönetim Kurumu'nun (KODAP) Vasiliko'da bulunan kendi terminal tesislerindeki petrol ürünleri rezervleri, Güney Kıbrıs'ın 60 günlük gereksinimini karşılıyor. Bu miktar, Avrupa Birliği üyesi diğer ülkelerde tutulan stoklarla birleştiğinde toplam 81 günlük tüketime denk geliyor. Avrupa Birliği kuralları uyarınca üye ülkeler, hangisi daha yüksekse, en az 90 günlük ortalama net ithalat veya 61 günlük ortalama günlük iç tüketime karşılık gelen stratejik petrol stoku bulundurmakla yükümlü tutuluyor. Avrupa Komisyonu da enerji piyasasındaki baskılar nedeniyle 2 Aralık tarihinde özellikle benzin, dizel ve uçak yakıtına odaklanarak stoklara ilişkin kuralların revize edilmesini önermişti.",
+    "Rum Enerji Bakanı Damianos, DİSİ Milletvekili Nikos Yeorgiu'nun meclis denetimi kapsamında yönelttiği soru önergesine verdiği yanıtta, KODAP'a ait terminalde 400 bin tonluk petrol ürünü stoku yer aldığını bildirdi. Terminalin 30 Haziran 2026 itibarıyla tam kapasiteyle faaliyette olduğu, boru hatlarıyla bağlı bulunan akaryakıt şirketlerinin terminallerine ve Vasiliko Elektrik Santrali'ne stok aktarma kabiliyetine sahip bulunduğu kaydedildi. Açıklamada, uluslararası tedarik zincirinde aksamalar meydana gelmesi durumunda Güney Kıbrıs'taki stokların derhal tüketime sunulabileceği vurgulandı.",
+    "Rum Enerji Bakanı, diğer AB ülkelerinde Rum Yönetimi adına muhafaza edilen stokların da gereksinim duyulması halinde adaya taşınabileceğini belirtti. Damianos, eldeki rezervlerin, mevcut altyapı tesislerinin ve diğer üye ülkelerdeki stokların adaya nakledilme imkânının, geçici tedarik krizleriyle başa çıkma kapasitesi sunduğunu aktardı. Ağustos ayı verilerine göre, Rum Yönetimi adına tutulan toplam petrol ürünü rezervleri 519 bin 242 tona ulaşarak 81 günlük tüketimi karşılayacak seviyede gerçekleşti. Bu rakamlara akaryakıt şirketlerinin, Rum Elektrik İdaresi'nin (AHK) operasyonel stokları ile benzin istasyonlarındaki yakıtların dahil edilmediği bildirildi.",
+    "Bakan Damianos, tedarikte ciddi kesintiler yaşanması halinde Petrol Krizleri (Olağanüstü Yetkiler) Yasası'nın devreye gireceğini, bu çerçevede Enerji Bakanı'nın stokların piyasaya sürülmesi ve tüketimin sınırlandırılmasına yönelik kararnameler yayımlayabileceğini kaydetti. Çıkarılacak bakanlık kararnameleriyle pazarın düzenli işleyişini temin etmek adına stokların dağıtımı, fiyatlandırmalar ve rezervlerin ikame süreleri de kontrol edilebiliyor. Nitekim 2023, 2024 ve 2025 yıllarında, İsrail ve Gazze Şeridi'ndeki çatışmalar sebebiyle yabancı ülke vatandaşlarının tahliyesi ve ada üzerinden ülkelerine gönderilmesi sonucunda artan uçak yakıtı tüketimini karşılamak için acil satış kararnameleri çıkarılmıştı.",
+    "Söz konusu kriz süreçlerinin yasal çerçevenin işlerliğini ortaya koyduğunu belirten Bakan, KODAP ve ilgili şirketlerle iş birliği içerisinde beklenmedik durumların başarıyla yönetildiğini ifade etti. Güney Kıbrıs'ta 2025 yılı boyunca gerçekleşen yıllık toplam petrol ürünleri tüketimi 2 milyon 375 bin ton olurken, günlük ortalama tüketim ise 6 bin 500 ton olarak kayıtlara geçti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın Vasiliko'daki ve AB genelindeki stratejik yakıt depoları, olası bir küresel kriz durumunda adanın 81 günlük enerji güvenliğini garanti altına alıyor.",
+    "Enerji piyasalarındaki belirsizliklere ve Orta Doğu'daki bölgesel çatışmalara karşı olağanüstü yetkiler yasası kapsamında hızlı müdahale mekanizmaları hazır tutuluyor.",
+    "Açıklanan resmi rezerv rakamlarına şirketlerin ve benzin istasyonlarının kendi operasyonel yakıt stokları dahil edilmiyor."
+   ],
+   "t": "2026-12-15T07:39:37.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/kodap-1.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1wlt25y"
+   ]
+  },
+  {
+   "id": "gn-1ypzxge",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs bankacılık sektöründe faiz oranları: Mevduat ve kredide son durum",
+   "s": "Güney Kıbrıs Merkez Bankası'nın Ekim 2026 verileri, ülkede mevduat faizlerinin Avrupa ortalamasının altında, konut kredisi maliyetlerinin ise Avrupa ortalamasından daha düşük olduğunu ortaya koyuyor.",
+   "p": [
+    "Güney Kıbrıs Merkez Bankası tarafından yayımlanan Ekim 2026 verileri, ülkedeki bankacılık sektöründe iki farklı hızda ilerleyen bir piyasa yapısını ve Euro Bölgesi'nin geri kalanına kıyasla dikkat çekici bir yapısal çelişkiyi gözler önüne seriyor. Güney Kıbrıslı mevduat sahipleri Avrupa ortalamasının oldukça altında getiriler elde ederken, konut kredisi arayanlar Avrupa vatandaşlarına kıyasla daha düşük borçlanma maliyetlerinden yararlanıyor. Bu durum, yerel piyasadaki temel özellik olan aşırı likiditeyi de vurguluyor.",
+    "Hanehalkı mevduatlarında (1 yıla kadar) Güney Kıbrıs'taki ortalama yüzde 1,58 seviyesinde kalarak, yüzde 2,47 olan Euro Bölgesi ortalamasının yaklaşık bir puan altında seyrediyor. Yeni konut kredilerinde ise tablo tamamen tersine dönüyor; Güney Kıbrıs'ta ortalama faiz oranı yüzde 3,36 iken, Euro Bölgesi'nde bu oran yüzde 3,72 seviyesinde bulunuyor. Bu durum, ülkede konut kredisini Avrupa ortalamasına göre belirgin şekilde daha ucuz hale getiriyor.",
+    "Mevduat tarafında, 1 yıla kadar vadeli hesaplarda en yüksek getiriyi yüzde 2,00 ile Etniki Trapeza sunarken, onu yüzde 1,90 ile Alpha Bank Cyprus, yüzde 1,72 ile Ancoria Bank ve yüzde 1,61 ile Eurobank Ltd takip ediyor. Güçlü bir mevduat tabanına sahip olan Kıbrıs Bankası (Trapeza Kyprou) yüzde 1,27 ve Konut Finansman Kurumu (OXS) yüzde 1,28 ile çok daha düşük getiriler sunuyor. 100 bin Euro'luk bir mevduat için piyasadaki en yüksek ve en düşük faiz oranı arasındaki fark, yıllık 730 Euro ek getiri anlamına geliyor.",
+    "Konut kredilerinde en rekabetçi teklifi yüzde 3,00 faiz oranıyla Alpha Bank Cyprus sunarken, onu yüzde 3,20 ile Ancoria Bank ve yüzde 3,27 ile Eurobank Limited izliyor. Konut Finansman Kurumu (OXS) yüzde 3,39 ve Kıbrıs Bankası yüzde 3,51 ile daha yüksek oranlarda seyrediyor. 20 yıl vadeli 200 bin Euro'luk bir konut kredisinde, en düşük faiz oranını (yüzde 3,00) seçmek, en yüksek olana (yüzde 3,51) kıyasla borçluya aylık yaklaşık 52 Euro veya ödeme süresi boyunca 12 bin 400 Euro'dan fazla tasarruf sağlıyor.",
+    "Küçük işletme kredilerinde (1 milyon Euro'ya kadar) piyasa ortalaması yüzde 4,83 iken, en ucuz finansmanı yüzde 4,36 ile Eurobank ve yüzde 4,42 ile Etniki Trapeza sağlıyor. Bu kategoride Kıbrıs Bankası yüzde 4,97, Alpha Bank yüzde 5,18 ve Societe Generale yüzde 5,33 oranlarını uygularken, uzmanlaşmış bir kurum olan Banque SBA yüzde 7,43 ile piyasanın üzerinde kalıyor. İşletme mevduatlarında ise ortalama yüzde 1,86 seviyesine yükselirken, Etniki Trapeza yüzde 2,45 ile Avrupa seviyelerine yaklaşıyor.",
+    "Bankaların stratejileri incelendiğinde, Kıbrıs Bankası'nın düşük mevduat maliyetinden yararlanarak perakende bankacılıkta en yüksek faiz marjını koruduğu görülüyor. Buna karşılık Alpha Bank ve Etniki Trapeza, pazar payı kazanmak adına marjlarından fedakarlık ediyor. Eurobank ise tüm kategorilerde dengeli bir fiyatlandırma politikası izleyerek, kredi faizlerinde piyasa ortalamasının altında kalmaya devam ediyor."
+   ],
+   "n": [
+    "Mevduat sahipleri için banka seçimi, yıllık bazda yüzlerce Euro'luk getiri farkı yaratabiliyor.",
+    "Konut kredisi kullanacaklar için bankalar arasındaki faiz farkları, toplam geri ödemede 12 bin Euro'yu aşan tasarruf imkanı sunuyor.",
+    "Piyasadaki aşırı likidite, bankaların kredi ve mevduat faizlerini belirlerken farklı ticari stratejiler izlemesine neden oluyor."
+   ],
+   "t": "2026-12-15T07:35:57.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/trapezes.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ypzxge"
+   ]
+  },
+  {
    "id": "gn-450y5k",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta organ nakli yasasında önemli değişiklikler yolda",
@@ -310,6 +405,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-9ct4b1"
+   ]
+  },
+  {
+   "id": "gn-q1iiwu",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sıcaklıklar düşüyor: Yağışlar baraj doluluğunu artırabilir",
+   "s": "Doğu Akdeniz'i etkisi altına alan alçak basınç sistemiyle birlikte Güney Kıbrıs'ta hava sıcaklıklarının düşmesi, yağışların ise ada genelinde etkisini sürdürmesi bekleniyor. Meteoroloji Dairesi Sözcüsü Andreas Hrisanthu, son yağışların barajlara olumlu yansımasının umulduğunu belirtti.",
+   "p": [
+    "Pazartesi gününden bu yana atmosferdeki yüksek nem oranı nedeniyle ada genelinde sabah saatlerinde sis etkili oldu. Ovalık kesimlerde sis dağılırken, dağlık ve yarı dağlık bölgelerde sisli havanın etkisini sürdürdüğü bildirildi. Meteoroloji Dairesi Sözcüsü Andreas Hrisanthu, katıldığı bir televizyon programında yaptığı değerlendirmede, gün boyunca ada genelinde hafif ve orta şiddette yağışların hakim olacağını, gece saatlerinde ise kıyı şeridinde fırtına görülebileceğini aktardı.",
+    "Hava sıcaklıklarının mevsim normallerine yakın seyrettiğini belirten Hrisanthu, gün içinde en yüksek sıcaklığın iç kesimlerde 14, kıyılarda 18 ve en yüksek dağlık alanlarda 4 derece civarında olacağını açıkladı. Gece saatlerinde ise termometrelerin iç kesimlerde 8, batı ve kuzey kıyılarda 12, güney ve doğu kıyılarda 10 dereceye kadar gerilemesi bekleniyor. En yüksek dağlık bölgelerde sıcaklığın 2 dereceye kadar düşeceği ve yerel olarak don olayının yaşanabileceği kaydedildi.",
+    "Doğu Akdeniz'deki alçak basınç sisteminin adanın güneyinde ve güneydoğusunda yeni bir alçak basınç merkezi oluşturduğunu vurgulayan Hrisanthu, bu durumun Çarşamba ve Perşembe günleri sıcaklıkları daha da düşüreceğini ifade etti. Bu sistemle birlikte adanın özellikle doğu yarısında yağmur ve yer yer gök gürültülü sağanak yağışların etkili olması bekleniyor. Perşembe gününden itibaren alçak basıncın zayıflamaya başlayacağı, havanın parçalı bulutlu ve genellikle açık bir seyre girerek hafta sonunda da bu durumun devam edeceği öngörülüyor.",
+    "Son günlerde kaydedilen yağışların ada için oldukça yararlı olduğunu ifade eden Hrisanthu, Aralık ayı yağış oranının şimdiden yaklaşık yüzde 65 seviyesine ulaştığını dile getirdi. Hrisanthu, \"Baf'taki değerler, özellikle de Baf Havalimanı son üç günde 100 milimetre civarında inanılmaz bir yağış aldı; bu da Baf Havalimanı için normallerin yüzde 150'sinin üzerine çıkıldığını gösteriyor\" değerlendirmesinde bulundu.",
+    "Mevcut hidrolojik yıl genelinde yağışların yüzde 100 seviyesinde seyrettiğini ve normal değerlerde olduğunu belirten Meteoroloji Sözcüsü, bu tablonun barajlardaki doluluk oranlarına da yansıması gerektiğine dikkat çekti. Barajlardaki su doluluk oranının şu anda yüzde 36 ile 37 seviyelerinde bulunduğunu hatırlatan Hrisanthu, ada için çok verimli olan bu tür uzun süreli, hafif ve orta şiddetteki yağışların baraj havzalarına güçlü su girişleri sağlamasını umut ettiklerini sözlerine ekledi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta Çarşamba ve Perşembe günleri sıcaklıklar hissedilir derecede düşecek ve özellikle doğu bölgelerde yağış etkili olacak.",
+    "Baf Havalimanı bölgesine üç günde 100 milimetre yağış düşerek dönemsel ortalamanın yüzde 150'si aşıldı.",
+    "Yıllık yağış oranı yüzde 100 seviyesine yaklaşırken, şu anda yüzde 36-37 civarında olan baraj doluluğunun bu yağışlarla yükselmesi hedefleniyor."
+   ],
+   "t": "2026-12-15T07:27:07.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/kryo-cold-ximonas-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-q1iiwu"
    ]
   },
   {
@@ -524,28 +643,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-15828k4"
-   ]
-  },
-  {
-   "id": "gh-1n3n68t",
-   "kat": "Kıbrıs",
-   "b": "Hasan Taçoy'dan UBP'de genel başkanlık ve yeniden yapılanma açıklaması",
-   "s": "UBP Milletvekili Hasan Taçoy, seçim sonuçlarının ardından parti içinde genel başkanlık tartışmalarının başladığını ve tüzük değişikliği gerektiğini belirtti.",
-   "p": [
-    "Ulusal Birlik Partisi (UBP) Milletvekili Hasan Taçoy, katıldığı bir televizyon programında seçim sonuçlarını, parti içindeki genel başkanlık tartışmalarını ve UBP'nin yeniden yapılanma sürecini değerlendirdi. Taçoy, Ünal Üstel'in genel başkanlık görevini sürdürüp sürdürmeyeceğinin tamamen kendisinin vereceği bir karar olduğunu ifade etti. Seçim sonuçlarının Üstel'e yönelik bir mesaj niteliği taşıdığını belirten Taçoy, bu sonuçların 'Otur, bir daha bak' şeklinde okunması gerektiğini dile getirdi.",
-    "Genel başkanlık konusunun kamuoyu önünde tartışılmasından ziyade parti içinde ele alınmasını tercih ettiğini belirten Taçoy, görüşmelerin başlayıp başlamadığı sorusuna ise 'Başladık, konuşuyoruz' yanıtını verdi. Ünal Üstel'in de bulunduğu ortamlarda bu konunun gündeme geldiğini doğrulayan Taçoy, 'Yemin töreninden sonra zaten çok daha farklı şeyler olacak' diyerek sürecin devamına işaret etti.",
-    "UBP'nin kapsamlı bir yeniden yapılanma sürecine girmesi gerektiğini savunan Taçoy, parti tüzüğünün baştan aşağı ele alınması gerektiğini belirtti. Özellikle mevcut üye sisteminden delege sistemine geçişin tartışılması gerektiğini vurgulayan Taçoy, bu konuda somut öneriler sundu. Tek tip delege sistemi ile ilçe ve kurultay delegelerinin ayrı ayrı belirlenmesi gibi seçeneklerin değerlendirilmesi gerektiğini kaydetti.",
-    "Tüzük çalışmalarının kişisel siyasi hesaplardan tamamen uzak bir şekilde yürütülmesi gerektiğinin altını çizen Taçoy, bu sürecin parti geleceği için kritik olduğunu ifade etti. Parti tabanının beklentilerine de dikkat çeken Taçoy, üyelerin Tüzük Kurultayı'nın bir an önce gerçekleştirilmesini talep ettiğini belirtti. Taçoy'un açıklamaları, UBP içerisinde yeni bir dönemin hazırlıklarının başladığı şeklinde yorumlandı."
-   ],
-   "n": [
-    "Ülkenin en büyük siyasi partisi olan UBP'deki yönetim tartışmaları, hükümetin geleceği ve siyasi istikrar açısından belirleyici bir rol oynuyor.",
-    "Parti tüzüğünde yapılması planlanan değişiklikler, UBP'nin gelecekteki seçim stratejilerini ve iç işleyişini doğrudan etkileyecek."
-   ],
-   "t": "2026-12-15T06:47:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/10/hasan-tacoy-meclis.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1n3n68t"
    ]
   },
   {
@@ -785,29 +882,6 @@
    ]
   },
   {
-   "id": "gh-19dc3o8",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de sağanak yağış ve fırtınamsı rüzgâr uyarısı",
-   "s": "KKTC genelinde 15 Aralık Salı günü itibarıyla sağanak yağışlı bir hava bekleniyor. Hafta boyunca etkili olacak yağışların ardından çarşamba ve perşembe günleri fırtınamsı rüzgârlar görülecek.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'nde 15 Aralık Salı günü hava durumu parçalı bulutlu ve yer yer sağanak yağışlı geçecek. Meteorolojik veriler, yağışlı sistemin hafta genelinde etkisini sürdüreceğini gösteriyor.",
-    "Hafta boyunca gündüz saatlerinde hava sıcaklıklarının 15 ile 18 derece arasında seyretmesi öngörülüyor. Gece saatlerinde ise sıcaklık değerleri iç kesimlerde 7 ile 10 derece, sahil şeridinde ise 10 ile 13 derece arasında değişecek.",
-    "Yağışlı havanın çarşamba gününe kadar bölgede etkili olmaya devam edeceği tahmin ediliyor. Vatandaşların hava koşullarındaki bu değişime karşı tedbirli olmaları önem taşıyor.",
-    "Hafta ortasında hava durumunda yeni bir değişim yaşanması bekleniyor. Çarşamba ve perşembe günleri, yağışların yanı sıra fırtınamsı rüzgârın da etkili olacağı tahmin ediliyor."
-   ],
-   "n": [
-    "Sağanak yağışlar nedeniyle oluşabilecek olumsuz hava koşullarına karşı hazırlıklı olunması gerekiyor.",
-    "Çarşamba ve perşembe günü etkili olacak fırtınamsı rüzgâr, ulaşım ve günlük faaliyetler üzerinde aksamalara yol açabilir.",
-    "Sıcaklık düşüşleri özellikle gece saatlerinde iç kesimlerde yaşayan vatandaşlar için önem arz ediyor."
-   ],
-   "t": "2026-12-15T05:52:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/girnede-saganak-yagis-uyarisi.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "19dc3o8"
-   ]
-  },
-  {
    "id": "gn-5k59gw",
    "kat": "Güney",
    "b": "Limasol'un kalbi Anexartisias Caddesi yenileniyor",
@@ -941,29 +1015,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1edkhtx"
-   ]
-  },
-  {
-   "id": "gh-1tn8ilr",
-   "kat": "Kıbrıs",
-   "b": "Omaç Cin: Yeni hükümetin önceliği kayıt dışı ekonomiyle mücadele olmalı",
-   "s": "Kıbrıs Türk Ticaret Odası Başkan adayı Omaç Cin, yeni kurulacak hükümetin kayıtlı işletmelere ek yük getirmek yerine kayıt dışı ekonomiyle mücadeleye odaklanması gerektiğini belirtti.",
-   "p": [
-    "Kıbrıs Türk Ticaret Odası Başkanlığına aday olan iş insanı Omaç Cin, katıldığı bir televizyon programında yeni hükümetten beklentilerini ve ekonomi politikalarına dair görüşlerini paylaştı. Cin, iş dünyasının hükümete destek vermeye hazır olduğunu ancak bu desteğin atılacak somut adımlara bağlı olduğunu ifade etti. Hükümette hangi partinin olduğundan ziyade, ülkenin ekonomik gelişimini sağlayacak politikaların uygulanmasının kritik önem taşıdığını vurguladı.",
-    "Ekonomik sorunların çözümünde ilk sıraya kayıt dışı ekonomiyle mücadeleyi koyan Cin, mevcut borçların karşılanması için kayıtlı işletmelere ve vergi mükelleflerine yeni yükler bindirilmesinin yanlış olduğunu savundu. Cin, \"Bizlerin en çok söylediği ve birinci sırada söylediğimiz konu hep kayıt dışı olan ekonominin kayıt altına alınmasıdır\" diyerek devletin herkesi yasal zemine çekmesi gerektiğini belirtti. Bu sayede devletin gelir kaynaklarının artırılabileceğini ve adil bir vergi sisteminin oluşturulabileceğini ifade etti.",
-    "İş dünyasının karar alma süreçlerine dahil edilmesi gerektiğini belirten Cin, geçmiş hükümet döneminde yeterli istişare yapılmamasını eleştirdi. Özellikle konut, ticaret ve su gibi alanlarda sektör temsilcileriyle doğrudan temas kurulmasının daha başarılı sonuçlar doğuracağını söyleyen Cin, ortak hedefin ülke ekonomisini geliştirmek olduğunu kaydetti. Yeni dönemde Meclis'in siyasi polemiklerden ziyade ülkenin gerçek sorunlarına odaklanması gerektiğini vurguladı.",
-    "Doğu Akdeniz'deki doğal gaz faaliyetlerine de değinen Cin, 2028 yılının bu konuda kritik bir dönemeç olabileceğine dikkat çekti. Doğal gazın çıkarılması ve taşınması süreçlerinin Kıbrıs sorununun çözüm süreciyle bağlantılı olduğunu belirten Cin, siyasi sorunların bu süreçten önce ele alınmasının avantaj sağlayacağını ifade etti. Türkiye'nin bölgedeki enerji projelerinde kilit bir aktör olduğunu vurgulayan Cin, Türkiye'nin dahil olmadığı bir enerji yapılanmasının gerçekçi olmadığını dile getirdi."
-   ],
-   "n": [
-    "Kayıt dışı ekonomiyle mücadelenin vergi adaleti üzerindeki etkilerini ortaya koymaktadır.",
-    "Ekonomik kararlarda sektör temsilcileriyle istişarenin önemine vurgu yapmaktadır.",
-    "Doğu Akdeniz enerji projelerinin Kıbrıs'ın geleceği ve siyasi çözüm süreciyle ilişkisini analiz etmektedir."
-   ],
-   "t": "2026-12-15T05:30:23.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797286729-5013-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1tn8ilr"
    ]
   },
   {
@@ -1132,28 +1183,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-q509yx"
-   ]
-  },
-  {
-   "id": "gh-rhusl1",
-   "kat": "Kıbrıs",
-   "b": "15 Aralık 2026 tarihinde Kuzey Kıbrıs genelinde hava durumu",
-   "s": "15 Aralık 2026 tarihinde Kuzey Kıbrıs genelinde beklenen hava koşulları kamuoyu ile paylaşıldı.",
-   "p": [
-    "15 Aralık 2026 tarihi itibarıyla Kuzey Kıbrıs genelindeki hava durumu verileri güncellendi. Meteorolojik tahminler, günün erken saatlerinden itibaren bölge genelindeki atmosferik koşulları yansıtmak amacıyla yayınlandı.",
-    "Hava durumu raporu, Kuzey Kıbrıs'ın çeşitli bölgelerini kapsayacak şekilde hazırlandı. Bu kapsamda Lefkoşa, Gazimağusa, Girne, Güzelyurt ve İskele gibi merkezlerdeki hava hareketliliği takip ediliyor.",
-    "Söz konusu hava durumu bilgileri, 15 Aralık 2026 tarihinde saat 07:00 itibarıyla kamuoyunun erişimine sunuldu. Bölge sakinlerinin günlük planlarını yaparken bu verileri dikkate almaları önem arz ediyor.",
-    "Meteorolojik verilerin yanı sıra, güncel piyasa bültenleri, spor haberleri ve bölgedeki diğer gelişmeler de eş zamanlı olarak takip edilebiliyor. Haber akışı içerisinde yerel yönetimlerin ve ilgili kurumların güncel duyuruları da yer alıyor."
-   ],
-   "n": [
-    "Günlük hava durumu bilgisi, bölge sakinlerinin ulaşım ve dış mekan planlamalarını sağlıklı bir şekilde yapmalarına yardımcı olur.",
-    "Meteorolojik tahminler, tarım ve yerel ticaret gibi hava koşullarına duyarlı sektörler için kritik bir öneme sahiptir."
-   ],
-   "t": "2026-12-15T05:00:25.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/08/kg-hava-durumu.webp",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "rhusl1"
    ]
   },
   {
@@ -1810,30 +1839,6 @@
    ]
   },
   {
-   "id": "gh-1f9onvv",
-   "kat": "Kıbrıs",
-   "b": "Balıkesir'de trafik kazası: İki genç hayatını kaybetti",
-   "s": "Ercan-Lefkoşa ana yolunda meydana gelen trafik kazasında 18 yaşındaki Muhammed Emir Duruel ve Abdulkadir Çürük yaşamını yitirdi.",
-   "p": [
-    "Balıkesir köyü mevkiinde, Ercan-Lefkoşa ana yolu üzerinde 14 Aralık 2026 tarihinde saat 21.15 sıralarında üzücü bir trafik kazası meydana geldi. Polis Basın Subaylığı tarafından yapılan açıklamaya göre, kazada 18 yaşındaki Muhammed Emir Duruel ve Abdulkadir Çürük hayatını kaybetti.",
-    "Kaza, Muhammed Emir Duruel yönetimindeki KM 637 plakalı salon aracın doğu istikametine doğru seyrettiği sırada yaşandı. Duruel, ana yolda ilerleyen diğer araçlara öncelik hakkı tanımadan yolun karşısında bulunan Alpet Petrol İstasyonu’na dönüş yapmaya çalıştı.",
-    "Bu manevra sırasında, karşı yönden gelen SB 020 plakalı araç ile KM 637 plakalı araç çarpıştı. Çarpışmanın etkisiyle her iki araçta da ciddi hasar meydana gelirken, olay yerinde büyük bir trajedi yaşandı.",
-    "Kazaya karışan SB 020 plakalı aracın 23 yaşındaki sürücüsü Emin Yiğit ise yaralandı. Yiğit'in, kuzey istikametinden güney istikametine doğru soldan ikinci şerit içerisinde süratli ve dikkatsiz bir şekilde seyrettiği tespit edildi.",
-    "Yaralanan Emin Yiğit, kaza sonrası sağlık ekipleri tarafından Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi’ne sevk edildi. Hastanede tedavi altına alınan Yiğit'in sağlık durumuna ilişkin süreç devam ediyor.",
-    "Polis ekipleri, kazanın oluş şekli ve detaylarına ilişkin kapsamlı bir soruşturma başlattı. Olayla ilgili incelemeler halen sürdürülüyor."
-   ],
-   "n": [
-    "Trafik kurallarına uyulmaması ve kavşaklarda öncelik hakkının ihlal edilmesinin ne kadar ağır sonuçlar doğurabileceğini göstermektedir.",
-    "Ana yollarda seyir halindeyken hız limitlerine uyulması ve dikkatli olunması, benzer acı olayların önlenmesi adına hayati önem taşımaktadır."
-   ],
-   "t": "2026-12-14T23:19:03.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1797286125101IMG-20241130-WA0005.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1f9onvv"
-   ]
-  },
-  {
    "id": "gh-fpfv4y",
    "kat": "Kıbrıs",
    "b": "Kıbrıs'ta beyin kanaması geçiren hasta Uşak'ta sağlığına kavuştu",
@@ -1876,28 +1881,6 @@
    "gk": "Fotoğraf: Kıbrıs Manşet",
    "u": [
     "snizyl"
-   ]
-  },
-  {
-   "id": "gh-175xkbw",
-   "kat": "Kıbrıs",
-   "b": "Erenköy Karpaz Belediyesi U13 Kızlar Ligi'nde şampiyon oldu",
-   "s": "Voleybol U13 Kızlar Ligi'nde final heyecanı sona erdi. Finalde rakibini mağlup eden Erenköy Karpaz Belediyesi, sezonu namağlup şampiyonlukla noktaladı.",
-   "p": [
-    "Voleybol U13 Kızlar Ligi, 15 Aralık 2026 tarihinde gerçekleştirilen Final Four final karşılaşmasıyla birlikte tamamlandı. Ligin zirvesini belirleyen mücadele, voleybolseverlerin yoğun ilgisiyle sonuçlandı.",
-    "Final müsabakasında Mağusa Spor Akademisi ile karşı karşıya gelen Erenköy Karpaz Belediyesi (EKB), rakibini 3-0'lık net bir skorla mağlup etmeyi başardı. Bu galibiyetle birlikte EKB, 2026-2027 sezonunu namağlup şampiyon olarak tamamlamış oldu.",
-    "Erenköy Karpaz Belediyesi, bu sezon gösterdiği üstün performansla dikkatleri üzerine çekti. Takım, U17 Kızlar Ligi'nde elde ettiği başarının ardından U13 Kızlar Ligi'nde de şampiyonluk sevinci yaşayarak önemli bir başarıya imza attı.",
-    "EKB'nin her iki kategoride de namağlup unvanını koruması, kulübün altyapıdaki başarısını gözler önüne serdi. Sezon boyunca sergilenen istikrarlı oyun, final maçındaki 3-0'lık skorla taçlandırıldı."
-   ],
-   "n": [
-    "Erenköy Karpaz Belediyesi'nin hem U17 hem de U13 kategorilerinde namağlup şampiyon olması, kulübün altyapı gelişimindeki başarısını gösteriyor.",
-    "Genç voleybolcuların gelişim süreçleri açısından ligdeki rekabet ortamı ve elde edilen dereceler büyük önem taşıyor."
-   ],
-   "t": "2026-12-14T22:06:50.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797286003-4961-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "175xkbw"
    ]
   },
   {
@@ -2059,28 +2042,6 @@
    ]
   },
   {
-   "id": "gh-13656j3",
-   "kat": "Kıbrıs",
-   "b": "Yonca Kavşağı ile Balıkesir arasında feci kaza: 2 ölü",
-   "s": "Yonca Kavşağı ile Ercan ana yolu üzerinde meydana gelen iki araçlı trafik kazasında iki kişi hayatını kaybetti, bir kişi ise yaralandı.",
-   "p": [
-    "Polis ekipleri tarafından yapılan resmi açıklamaya göre, 14 Aralık 2026 tarihinde saat 21.15 sularında üzücü bir trafik kazası meydana geldi. Yonca Kavşağı ile Ercan ana yolunun Balıkesir Kavşağı arasındaki güzergahta iki araç çarpıştı.",
-    "Meydana gelen şiddetli çarpışma sonucunda iki erkek şahıs olay yerinde hayatını kaybetti. Kazanın ardından bölgeye sevk edilen sağlık ve güvenlik ekipleri, olay yerinde gerekli incelemeleri başlattı.",
-    "Kazada yaralanan bir diğer erkek şahıs ise olay yerine gelen ambulansla Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi'ne kaldırıldı. Yaralının hastanedeki tedavisi halen devam ediyor.",
-    "Yetkililer, kazanın oluş şekli ve detaylarına ilişkin soruşturmanın sürdüğünü bildirdi. Bölgedeki trafik akışı, kaza sonrası yapılan çalışmalar nedeniyle bir süre kontrollü olarak sağlandı."
-   ],
-   "n": [
-    "Bölgedeki ana yollarda trafik güvenliğinin önemi bir kez daha ortaya çıktı.",
-    "Kazanın meydana geldiği güzergahı kullanan sürücülerin dikkatli olması hayati önem taşıyor."
-   ],
-   "t": "2026-12-14T19:50:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/1797281841415-i-m-g-20261214-w-a0000.jpg",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "13656j3"
-   ]
-  },
-  {
    "id": "gn-1ywaojh",
    "kat": "Güney",
    "b": "Yunan Hava Kuvvetleri'ne ait Mirage 2000 uçakları Güney Kıbrıs'a konuşlandırıldı",
@@ -2102,31 +2063,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1ywaojh"
-   ]
-  },
-  {
-   "id": "gh-tf3kyx",
-   "kat": "Kıbrıs",
-   "b": "KSTÜ Tazelenme Üniversitesi eğitim faaliyetlerine başladı",
-   "s": "Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi bünyesinde kurulan Tazelenme Üniversitesi, ileri yaştaki bireyleri eğitimle buluşturarak yaşam boyu öğrenme vizyonunu hayata geçiriyor.",
-   "p": [
-    "Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi (KSTÜ), ileri yaştaki bireylere yönelik hazırladığı Tazelenme Üniversitesi projesini başlattı. Düzenlenen oryantasyon programı ile birlikte katılımcılar üniversite sıralarındaki yerlerini alarak eğitim hayatına adım attı.",
-    "Yaşam boyu öğrenme felsefesi temel alınarak kurgulanan bu özel program, katılımcıların hem eğitim süreçlerinde hem de sosyal yaşamlarında yepyeni deneyimler elde etmelerini sağlamayı amaçlıyor. Eğitim faaliyetleri, bireylerin kişisel gelişimine katkı sunacak bir yapıda tasarlandı.",
-    "Toplamda üç yıl sürecek olan eğitim programı, katılımcılara çok çeşitli alanlarda bilgi ve beceri kazanma imkânı tanıyor. Öğrenciler bu süre zarfında akademik içeriklerin yanı sıra çeşitli sosyal ve kültürel etkinliklerde de aktif rol alabilecekler.",
-    "Aktif ve sağlıklı yaşlanma sürecini desteklemek amacıyla geliştirilen program, ileri yaştaki bireylerin toplumsal hayata daha güçlü ve etkin bir şekilde katılmalarını hedefliyor. Bu sayede bireylerin sosyal yaşamdaki rollerinin pekiştirilmesi amaçlanıyor.",
-    "KSTÜ Tazelenme Üniversitesi, sadece bir eğitim kurumu değil, aynı zamanda yeni dostlukların kurulacağı bir merkez olarak kurgulandı. Deneyimlerin paylaşıldığı ve sosyal ilişkilerin güçlendirildiği bir buluşma noktası olması hedefleniyor.",
-    "Program, her yaşta yeni başlangıçların mümkün olduğunu kanıtlamayı ve yaşam boyu öğrenme kültürünü teşvik etmeyi amaçlıyor. Eğitim faaliyetleri, katılımcıların hayatına değer katacak bir vizyonla sürdürülüyor."
-   ],
-   "n": [
-    "İleri yaştaki bireylerin sosyal hayata aktif katılımını destekleyerek toplumsal izolasyonun önüne geçilmesine katkı sağlar.",
-    "Yaşam boyu öğrenme bilincini yaygınlaştırarak her yaştan bireyin kişisel gelişim imkânlarına erişimini kolaylaştırır.",
-    "Kuşaklar arası etkileşimi ve deneyim paylaşımını teşvik ederek toplumsal dayanışmayı güçlendirir."
-   ],
-   "t": "2026-12-14T19:45:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/gorsel-2026-12-14-214513465.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "tf3kyx"
    ]
   },
   {
@@ -2152,28 +2088,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-w1sz65"
-   ]
-  },
-  {
-   "id": "gh-nekn69",
-   "kat": "Kıbrıs",
-   "b": "Filiz Besim'den Sıla Usar İncirli'ye tam destek mesajı",
-   "s": "Cumhuriyetçi Türk Partisi Milletvekili Filiz Besim, sosyal medya üzerinden yaptığı paylaşımla Genel Başkan Sıla Usar İncirli'ye olan güvenini dile getirdi.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Milletvekili Filiz Besim, kişisel sosyal medya hesabı üzerinden bir paylaşım yaparak CTP Genel Başkanı Sıla Usar İncirli'ye yönelik destek mesajı yayımladı.",
-    "Besim, mesajında geçmişte beyaz önlükleriyle başlattıkları toplumsal mücadeleyi, bugün siyaset sahnesinde de aynı inanç ve kararlılıkla sürdürdüklerini belirtti. Seçim başarısının ardından birlikte yürüdükleri bu yolun, artık çok daha büyük bir anlam taşıdığını ifade etti.",
-    "Paylaşımında doğrudan İncirli'ye seslenen Filiz Besim, \"Sevgili Sıla, yol arkadaşım… Seninle gurur duyuyor, sana ve liderliğine yürekten güveniyorum\" ifadelerini kullanarak bağlılığını vurguladı.",
-    "Yeni dönemde ülke adına üstlendikleri sorumlulukların daha da arttığına dikkat çeken Besim, mesajını \"Yine el ele, yine omuz omuza…\" sözleriyle noktaladı."
-   ],
-   "n": [
-    "CTP içerisindeki birlik ve beraberlik mesajlarının siyasi istikrar açısından önemi.",
-    "Parti içi liderlik desteğinin, yeni dönemdeki toplumsal ve siyasi hedeflere etkisi."
-   ],
-   "t": "2026-12-14T19:33:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/gorsel-2026-12-14-213452152.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "nekn69"
    ]
   },
   {
@@ -2338,29 +2252,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-ym2n54"
-   ]
-  },
-  {
-   "id": "gh-1pjp5kn",
-   "kat": "Kıbrıs",
-   "b": "Halkın Partisi yeni genel sekreterini 18 Aralık'ta belirleyecek",
-   "s": "Halkın Partisi Parti Meclisi, 6 Aralık seçimlerinin ardından başlayan yeniden yapılanma süreci kapsamında yeni genel sekreterini ve MYK üyelerini seçmek üzere toplanıyor.",
-   "p": [
-    "Halkın Partisi (HP), 6 Aralık Milletvekilliği Erken Genel Seçimi sonrasında başlattığı parti içi yeniden yapılanma çalışmalarını sürdürüyor. Bu kapsamda Parti Meclisi, 18 Aralık Cuma akşamı bir araya gelerek kritik atamaları gerçekleştirecek.",
-    "Yapılacak toplantıda partinin yeni genel sekreteri ile Merkez Yürütme Kurulu (MYK) üyelerinin seçimi gerçekleştirilecek. Toplantının tamamlanmasının ardından konuyla ilgili kamuoyuna resmi bir bilgilendirme yapılması planlanıyor.",
-    "Halkın Partisi, 6 Aralık'ta gerçekleştirilen erken genel seçimlerde yüzde 5,05 oranında oy almıştı. Parti, seçim barajını geçmeyi başarmasına rağmen milletvekili çıkaramamıştı.",
-    "Seçim sonuçlarının ardından HP Genel Sekreteri Turgut Alas, Kudret Özersay ve MYK üyelerinin görevlerini Parti Meclisi’ne iade ettiklerini duyurmuştu. Bu gelişme, parti yönetiminde kapsamlı bir değişikliğin önünü açmıştı.",
-    "Turgut Alas ayrıca, olağanüstü kurultaya gidilmesi yönündeki çevrim içi oylama sürecinin de başlatıldığını açıklamıştı. Yeni genel başkan seçilene kadar genel başkanlık görevini vekâleten Turgut Alas'ın yürüteceği bildirilmişti."
-   ],
-   "n": [
-    "Halkın Partisi'nin seçim sonrası yönetim kadrosunu yenileme süreci, partinin gelecekteki siyasi stratejileri açısından belirleyici olacak.",
-    "Genel sekreter ve MYK üyelerinin belirlenmesi, partinin kurumsal yapısının yeniden işlerlik kazanması adına kritik bir adım teşkil ediyor."
-   ],
-   "t": "2026-12-14T18:57:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/10/gorsel-2026-10-05-084329490.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1pjp5kn"
    ]
   },
   {
@@ -2838,30 +2729,6 @@
    ]
   },
   {
-   "id": "gh-c9k1kr",
-   "kat": "Kıbrıs",
-   "b": "Tütün ve nikotin ürünlerinde vergi düzenlemesi: Kaçakçılık endişesi",
-   "s": "AB Ekonomik ve Mali İşler Konseyi'nde tütün ürünlerinin vergilendirilmesi konusunda varılan uzlaşma, geçiş sürecini 2036 yılına kadar yayarak tüketicilere nefes aldırdı.",
-   "p": [
-    "Brüksel'de cuma günü düzenlenen AB Ekonomik ve Mali İşler Konseyi (ECOFIN) toplantısında, tütün ve nikotin ürünlerinin vergilendirilmesiyle ilgili önemli bir uzlaşmaya varıldı. Bu karar, yüz binlerce tüketici ve iç perakende pazarı için geçici bir rahatlama sağladı.",
-    "Alınan kararlar doğrultusunda, tütün ürünlerindeki fiyat artışlarına yönelik ilk endişeler, geçiş sürecinin ertelenmesiyle hafifledi. İlk değişikliklerin 2028 yazına ertelenmesi ve geleneksel sigaralar için tam uyumlaştırmanın 2036 yılına kadar uzatılması, tüketicilerin bu mali yükten bir süreliğine kurtulmasını sağladı.",
-    "Güney Kıbrıs'ın bu uzun vadeli geçiş döneminde ısrarcı olmasının temelinde, Yeşil Hat nedeniyle oluşan özel durum yatıyor. Yetkililer, bu özel durumun göz ardı edilmemesi gerektiğini vurgulayarak, vergi artışlarının yaratabileceği olumsuz etkileri önlemeyi hedefliyor.",
-    "Ekonomik unsurlar ve perakende ticaret temsilcileri, Güney Kıbrıs'taki olası bir vergi artışının tüketicileri tütün ürünlerinin çok daha ucuz olduğu KKTC'ye yöneltebileceği uyarısında bulundu. Bu durumun, devletin vergi gelirlerinde önemli bir kayba yol açabileceği ve yüzlerce perakende işletmesinin sürdürülebilirliğini tehlikeye atabileceği savunuluyor.",
-    "2028 ile 2036 yılları arasını kapsayan sekiz yıllık aşamalı geçiş dönemi, yasadışı ticaretin sınırlandırılması açısından kritik bir öneme sahip. Bu süreçte, denetimlerin güçlendirilmesi ve kaçakçılığın önlenmesi için gerekli önlemlerin alınması planlanıyor."
-   ],
-   "n": [
-    "Tütün ürünlerindeki vergi artışlarının ertelenmesi, tüketicilerin alım gücünü kısa vadede korumayı hedefliyor.",
-    "Yeşil Hat üzerinden yapılabilecek kaçakçılık faaliyetlerinin, yerel perakendeciler ve devlet bütçesi üzerindeki riskleri devam ediyor.",
-    "Uzun vadeli geçiş süreci, sektörün yeni vergi düzenlemelerine uyum sağlaması için bir hazırlık dönemi sunuyor."
-   ],
-   "t": "2026-12-14T17:42:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/9907b5bd-7d33-459b-9343-b0c5774a2a86.png",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "c9k1kr"
-   ]
-  },
-  {
    "id": "gn-2pbwot",
    "kat": "Güney",
    "b": "AKEL Genel Sekreteri Stefanos Stefanu'dan 2027 bütçesine sert eleştiri",
@@ -2882,30 +2749,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-2pbwot"
-   ]
-  },
-  {
-   "id": "gh-1tbakpj",
-   "kat": "Kıbrıs",
-   "b": "KKTC genelindeki nöbetçi eczanelere dijital erişim kolaylığı",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yaşayan vatandaşlar, ihtiyaç duydukları nöbetçi eczane bilgilerine internet üzerinden tek tıkla ulaşabiliyor.",
-   "p": [
-    "KKTC genelinde hizmet veren nöbetçi eczanelerin güncel listesine, internet sitesi üzerindeki özel bölümden hızlı ve pratik bir şekilde erişim sağlanabiliyor. Vatandaşların günlük yaşamlarını kolaylaştırmayı hedefleyen bu hizmet, sağlık ihtiyaçlarının karşılanmasında önemli bir kolaylık sunuyor.",
-    "Sistem üzerinden Lefkoşa, Girne, Gazimağusa, Güzelyurt, İskele ve Lefke bölgelerindeki nöbetçi eczanelerin bilgileri görüntülenebiliyor. Ayrıca Mesarya ve Karpaz bölgelerinde hizmet veren eczanelere dair güncel veriler de aynı platform üzerinden takip edilebiliyor.",
-    "Kullanıcılar, nöbetçi eczanelerin isimlerini, açık adreslerini ve iletişim numaralarını tek bir ekran üzerinden inceleyebiliyor. Listede yer alan nöbet saatleri sayesinde vatandaşlar, eczanelerin çalışma düzenine dair detaylı bilgi sahibi olabiliyor.",
-    "Özellikle gece saatlerinde, hafta sonlarında ve resmi tatil günlerinde ilaç temin etmek durumunda kalan vatandaşlar için bu dijital liste büyük önem taşıyor. Eczaneye gitmeden önce telefonla nöbet durumunun teyit edilmesi, yaşanabilecek aksaklıkların önüne geçmek adına öneriliyor.",
-    "Kamu yararını gözeten bir yayıncılık anlayışıyla sunulan bu hizmet, haber akışının yanı sıra günlük hayatta ihtiyaç duyulan pratik bilgileri de tek noktada topluyor. Vatandaşlar, sağlık hizmetlerine erişim noktasında ihtiyaç duydukları bilgilere herhangi bir ek çaba sarf etmeden ulaşabiliyor."
-   ],
-   "n": [
-    "Sağlık ihtiyaçlarının acil olduğu durumlarda eczane arama sürecini kısaltarak zaman kazandırır.",
-    "Resmi tatil ve gece saatleri gibi eczanelerin kapalı olduğu zamanlarda ilaç teminini kolaylaştırır.",
-    "Bölgesel bazda güncel eczane bilgilerine tek bir platform üzerinden erişim imkanı sağlar."
-   ],
-   "t": "2026-12-14T17:39:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/nobetci-eczaneler-duzenlenmis-1280x720.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "1tbakpj"
    ]
   },
   {
@@ -3119,28 +2962,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-159bqgg"
-   ]
-  },
-  {
-   "id": "gh-11e06jb",
-   "kat": "Kıbrıs",
-   "b": "Uluslararası Orman Yangını Semineri Girne'de düzenleniyor",
-   "s": "Girne'de gerçekleştirilecek seminerde orman yangınlarıyla mücadelede teknoloji, iş birliği ve gönüllülük konuları masaya yatırılacak.",
-   "p": [
-    "SAT-DER Proje Koordinatörü Öykü Kaya tarafından yapılan açıklamaya göre, Uluslararası Orman Yangını Semineri çarşamba günü Girne'de düzenlenecek. Acapulco Resort'ta gerçekleştirilecek olan etkinlik, 09.30 ile 16.00 saatleri arasında yapılacak.",
-    "Seminer kapsamında farklı ülkelerden ve çeşitli kurumlardan gelen uzmanlar bir araya gelecek. Uzmanlar, orman yangınlarıyla mücadele konusundaki bilgi ve deneyimlerini katılımcılarla paylaşacak.",
-    "Etkinlikte orman yangınlarıyla mücadelede teknolojinin kullanımı, kurumlar arası iş birliğinin gerekliliği ve gönüllü katılımının önemi detaylı bir şekilde ele alınacak.",
-    "Söz konusu seminer, SAT-DER tarafından yürütülen bir proje kapsamında organize ediliyor. Etkinlik, Avrupa Birliği’nin Kıbrıs Türk toplumuna yönelik Yardım Programı çerçevesinde hayata geçirilen “Entegre Teknolojik Araçlar Yardımıyla Toplum Temelli Orman Yangını Yönetimi Projesi” dahilinde gerçekleştirilecek."
-   ],
-   "n": [
-    "Orman yangınlarıyla mücadelede teknolojik yeniliklerin ve stratejik iş birliklerinin önemini vurgular.",
-    "Toplum temelli yangın yönetimi konusunda uluslararası uzmanlıkların paylaşılmasına olanak tanır."
-   ],
-   "t": "2026-12-14T16:37:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2024/06/cinarliyangin.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "11e06jb"
    ]
   },
   {
@@ -3411,29 +3232,6 @@
    "gk": "Fotoğraf: Giynik Gazetesi",
    "u": [
     "1vhfye8"
-   ]
-  },
-  {
-   "id": "gh-1gm5s66",
-   "kat": "Kıbrıs",
-   "b": "Lapta'da 1974 yılından kalma dört Kıbrıslı Rum askerin kalıntıları bulundu",
-   "s": "1974 olayları sırasında kaybolan dört Kıbrıslı Rum askerin kemik kalıntılarına Lapta bölgesinde ulaşıldı.",
-   "p": [
-    "Lapta bölgesinde gerçekleştirilen kazı çalışmaları sonucunda, 1974 yılındaki olaylar sırasında kaybolan dört Kıbrıslı Rum askere ait kemik kalıntıları tespit edildi. Uzun süredir devam eden arama faaliyetleri kapsamında ulaşılan bu bulgular, kayıp şahısların akıbetinin aydınlatılması adına önemli bir gelişme olarak kaydedildi.",
-    "Kıbrıs Cumhuriyeti Başkanlık Komiseri Marios Hartsiotis, konuyla ilgili yaptığı açıklamada, 2026 yılı içerisinde kalıntılarına ulaşılan kayıp kişi sayısının bu son bulgularla birlikte 13'e yükseldiğini belirtti. Hartsiotis ayrıca, aynı zaman dilimi içerisinde toplam 25 kayıp kişinin kimlik tespit işlemlerinin başarıyla tamamlandığını ifade etti.",
-    "Kayıp kişilerin bulunmasına yönelik yürütülen saha çalışmalarının kararlılıkla sürdüğünü vurgulayan Hartsiotis, şu an itibarıyla Kıbrıs'ın kuzeyinde altı ayrı ekibin aktif olarak görev yaptığını açıkladı. Ekipler, geçmişe ait izleri sürmeye ve kayıp şahısların kalıntılarına ulaşmaya devam ediyor.",
-    "Süreçle ilgili temaslarını sürdüren Marios Hartsiotis, Yunanistan Savunma Bakanlığından gelen bir heyeti ağırlayarak Kıbrıs Nöroloji ve Genetik Enstitüsü'ne bir ziyaret gerçekleştirdi. Ziyaret sırasında, 1974 yılında kaybolan Yunanistanlı kişilerin kimliklerinin belirlenmesine yönelik yürütülen çalışmaların mevcut durumu hakkında detaylı bilgiler paylaşıldı."
-   ],
-   "n": [
-    "1974 yılından bu yana kayıp olan kişilerin akıbetinin belirlenmesi, aileleri için insani bir öneme sahiptir.",
-    "Kayıp şahısların kimlik tespit çalışmaları, bölgedeki geçmişe dair belirsizliklerin giderilmesine katkı sağlamaktadır.",
-    "Saha çalışmaları ve uluslararası iş birliği, kayıp şahıslar konusundaki sürecin şeffaf bir şekilde ilerlediğini göstermektedir."
-   ],
-   "t": "2026-12-14T15:55:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155288.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1gm5s66"
    ]
   },
   {
