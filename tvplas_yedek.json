@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-15T04:36:26.259Z",
+ "guncel": "2026-12-15T04:51:44.119Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-dytz9s",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta geniş çaplı polis denetimi: Bir gecede yedi gözaltı ve 183 trafik cezası",
+   "s": "Güney Kıbrıs genelinde düzenlenen kapsamlı asayiş ve trafik operasyonlarında yedi kişi gözaltına alınırken, çok sayıda sürücüye çeşitli ihlallerden ceza kesildi.",
+   "p": [
+    "Güney Kıbrıs genelinde polis ekipleri, kamu düzenini sağlamak, ciddi suçları önlemek ve halkın güvenlik duygusunu artırmak amacıyla kentsel bölgelerin kritik noktalarında yoğunlaştırılmış devriye faaliyetleri gerçekleştirdi. Gece boyunca süren operasyonlar, suçla mücadele ve önleyici polislik stratejileri kapsamında yürütüldü.",
+    "Gerçekleştirilen önleyici operasyonların sonucunda yedi kişi çeşitli suçlamalarla gözaltına alındı. Gözaltına alınan şahısların işlediği suçlar arasında hırsızlık aleti bulundurma, yasa dışı mal tasarrufu ve Güney Kıbrıs topraklarında yasal izni olmaksızın bulunma yer aldı.",
+    "Operasyonlar kapsamında gece boyunca toplam 480 araç durdurularak kontrol edildi ve araçlarda bulunan 612 kişinin kimlik denetimi yapıldı. Ayrıca, suç unsurlarının tespitine yönelik 23 farklı iş yeri denetlendi; bu denetimlerde herhangi bir olumsuzluğa veya şikayete rastlanmadı.",
+    "Trafik ekiplerinin yürüttüğü denetimlerde ise toplam 183 sürücüye çeşitli trafik ihlalleri nedeniyle ceza kesildi ve sekiz ayrı trafik suçuyla ilgili soruşturma başlatıldı. Kesilen cezaların 42'sinin hız sınırını aşmaktan kaynaklandığı belirtilirken, denetimler sırasında sekiz araca el konuldu.",
+    "Alkol ve uyuşturucu denetimleri de operasyonun bir parçasıydı. Yapılan 21 alkol testinde iki sürücünün yasal sınırın üzerinde olduğu tespit edilerek haklarında işlem yapıldı; üç uyuşturucu testinden ise birinin sonucu pozitif çıktı.",
+    "Suçun önlenmesi ve bastırılmasına yönelik bu tür polis operasyonlarının günlük olarak devam edeceği açıklandı. Yetkililer, artırılmış polis varlığı, hedefe yönelik denetimler ve hızlı operasyonel müdahalelerle vatandaşların güvenliğinin korunmasının ve kamu düzeninin sürekliliğinin hedeflendiğini vurguladı."
+   ],
+   "n": [
+    "Güney Kıbrıs genelindeki güvenlik seviyesini ve suç oranlarını doğrudan etkileyen operasyonel verileri sunar.",
+    "Trafik kurallarına uyum ve yasal statü denetimlerinin bölgedeki güncel durumunu yansıtır.",
+    "Polisin suçla mücadele stratejileri ve halkın güvenliğine yönelik aldığı önlemler hakkında bilgi sağlar."
+   ],
+   "t": "2026-12-15T04:37:28.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/peripolika-astinomia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-dytz9s"
+   ]
+  },
   {
    "id": "gn-aj2o4o",
    "kat": "Güney",
@@ -72,6 +97,31 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-jqleru"
+   ]
+  },
+  {
+   "id": "gh-10gn01q",
+   "kat": "Kıbrıs",
+   "b": "Kuzey Kıbrıs'taki klinik ziyaretçilerinin yapay zeka destekli sohbet botlarına güveni düşük",
+   "s": "Lefkoşa'daki sağlık merkezlerinde yapılan bir araştırma, hastaların yapay zeka kullanımına aşina olduğunu ancak bu teknolojinin tıbbi yanıtlarına duyulan güvenin sınırlı kaldığını ortaya koydu.",
+   "p": [
+    "Lefkoşa Tren Yolu Sağlık Merkezi ve Yakın Doğu Üniversitesi Hastanesi polikliniklerinde yürütülen çalışma, 2.825 katılımcı ile gerçekleştirildi. Katılımcıların 1.853'ünü hastalar, 972'sini ise hasta yakınları oluştururken, %79,1'lik bir katılım oranı sağlandı. Örneklem grubu, Kuzey Kıbrıs Türk Cumhuriyeti, Türkiye ve diğer ülkelerden gelen bireyleri kapsarken, katılımcıların yaş ortalaması 35,68 olarak belirlendi. Araştırma, sağlık tesislerine başvuran kişilerle sınırlı olduğu için genel nüfusu değil, sadece klinik ziyaretçilerini temsil ediyor.",
+    "Yüz yüze görüşmelerle uygulanan 42 maddelik anket, katılımcıların demografik özelliklerini, sağlık alışkanlıklarını ve yapay zeka kullanımına dair tutumlarını sorguladı. Kesitsel ve analitik bir yöntemle hazırlanan çalışma, deneyimlerin raporlanmasına odaklanıyor ancak neden-sonuç ilişkisi kurmuyor. Araştırmacılar, anketin resmi olarak doğrulanmış bir ölçüm aracı olmadığını ve sohbet botlarının tıbbi doğruluk testlerinin yapılmadığını, sonuçların sadece katılımcıların algılarını yansıttığını belirtti.",
+    "Yapay zeka farkındalığı oldukça yüksek seviyede seyrediyor; katılımcıların %91,1'i yapay zekayı, %87,4'ü ise ChatGPT gibi programları duyduğunu ifade etti. Genel örneklemin %73,7'si sağlıkla ilgili bir soru için sohbet botu kullandığını belirtirken, bu kullanımın temel amaçları arasında hastalık bilgisi arama (%50,8) ve semptom sorgulama (%45,6) öne çıkıyor. Ayrıca katılımcıların %82,9'u internet üzerinden sağlık bilgisi aradığını, %56,8'i ise sağlık uygulamalarını kullandığını bildirdi.",
+    "Sağlık sorunlarında ilk başvurulan kaynaklar incelendiğinde, katılımcıların %42,4'ü doktoru, %27,3'ü interneti ve %23,2'si yapay zekayı tercih ediyor. Dijital bilgilere olan güven ise oldukça karışık; katılımcıların sadece %28,8'i bu bilgilere güvendiğini belirtirken, %83'ü çevrimiçi sağlık bilgilerinin yanlış bilgi içerdiğine inanıyor. Sohbet botlarının yanıtlarına güven oranı ise tüm örneklemde %31,9 seviyesinde kalırken, yapay zeka kullanıcıları arasında bu oran %71,2'ye çıkıyor.",
+    "Araştırma, yapay zekanın sağlık hizmeti kullanımına etkisinin çift yönlü olduğunu gösteriyor. Katılımcıların %22,5'i yapay zekanın doktor ziyaretini geciktirdiğini, %43,2'si ise teşvik ettiğini ifade etti. Yaş grupları arasındaki tutum farkları dikkat çekici; 39 yaş ve üzerindeki katılımcılar, daha genç gruplara kıyasla yapay zekaya karşı daha olumsuz bir tutum sergiliyor. Eğitim düzeyi arttıkça yapay zekaya yönelik olumlu tutumların da yükseldiği gözlemlendi.",
+    "Gelecekte yapay zeka kullanma isteği üzerine yapılan çok değişkenli lojistik regresyon analizi, yaş, cinsiyet ve eğitim düzeyi gibi faktörlerin etkili olduğunu gösteriyor. 39 yaş ve üzerindekilerin, 11-27 yaş grubuna göre yapay zeka kullanmaya daha az istekli olduğu saptandı. Ayrıca, Türkiye veya diğer ülkelerde ikamet edenlerin ve yüksek eğitim seviyesine sahip olanların, KKTC'de yaşayanlara ve ilköğretim mezunlarına göre daha yüksek bir eğilim gösterdiği belirlendi."
+   ],
+   "n": [
+    "Sağlık arayışında dijital araçların kullanımının yaygınlaşmasına rağmen, güven eksikliği klinik süreçlerdeki belirsizliği artırıyor.",
+    "Yaş ve eğitim düzeyi gibi demografik faktörlerin, yeni nesil sağlık teknolojilerine adaptasyon sürecini doğrudan etkilediğini gösteriyor.",
+    "Yapay zekanın doktor ziyaretlerini hem geciktirebilen hem de teşvik edebilen karmaşık bir role sahip olduğu gerçeğini ortaya koyuyor."
+   ],
+   "t": "2026-12-15T04:16:57.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.XR84eVfJoQT0XkhWu2Nuzg&pid=News",
+   "gk": "Fotoğraf: Bioengineer.org",
+   "u": [
+    "10gn01q"
    ]
   },
   {
@@ -240,6 +290,56 @@
    ]
   },
   {
+   "id": "gn-hvaf14",
+   "kat": "Güney",
+   "b": "Rezene: Kalp ve bağırsak sağlığı için potasyum, C vitamini ve lif kaynağı",
+   "s": "Akdeniz mutfağının vazgeçilmezlerinden olan rezene, içeriğindeki zengin besin değerleriyle kalp sağlığını desteklerken sindirim sistemine de yardımcı oluyor.",
+   "p": [
+    "Anasonu andıran karakteristik tadıyla bilinen rezene, hem salatalarda hem de tencere yemeklerinde sıkça kullanılan aromatik bir sebzedir. Foeniculum vulgare bitkisinin kültür formu olan bu sebze, yaprak tabanlarının birleşmesiyle oluşan şişkin bir yapıya sahiptir.",
+    "Rezene, yüksek su içeriğinin yanı sıra lif, potasyum, C vitamini ve diğer temel besin maddeleri açısından oldukça zengindir. Yaklaşık 87 gramlık bir fincan dilimlenmiş çiğ rezene, herhangi bir zeytinyağı veya ek malzeme ilave edilmeden yaklaşık 27 kalori değerindedir.",
+    "İçeriğindeki potasyum, kalp, kaslar ve sinir sisteminin normal işleyişi için hayati önem taşır ve vücuttaki sıvı dengesinin düzenlenmesine yardımcı olur. Beslenme yoluyla yeterli potasyum alımı, sağlıklı kan basıncının korunmasına da katkı sağlamaktadır.",
+    "Rezenede bulunan C vitamini ise bağışıklık sisteminin normal fonksiyonlarını desteklerken, kolajen üretimine ve bitkisel kaynaklı demirin emilimine yardımcı olur. Bu vitamin deposu sebze, genel sağlık üzerinde olumlu etkiler sunmaktadır.",
+    "Lif içeriği sayesinde bağırsakların düzenli çalışmasına destek olan rezene, dengeli bir beslenme ve yeterli sıvı tüketimi ile kabızlık sorunlarının çözümüne yardımcı olabilir. Geleneksel olarak sindirim rahatsızlıklarını hafifletmek için kullanılan bu bitki, mutfaklarda önemli bir yere sahiptir.",
+    "Ancak, rezenenin sindirim üzerindeki etkilerine dair araştırmaların büyük bir kısmı bitkinin tohumlarına veya özel bitkisel preparatlarına odaklanmaktadır. Bu nedenle, bitkinin diğer kısımları için yapılan bilimsel çalışmaların sonuçlarını doğrudan sebzenin kendisine atfetmek mümkün değildir.",
+    "Çiğ tüketildiğinde oldukça gevrek bir dokuya ve yoğun bir aromaya sahip olan rezene, pişirildiğinde daha yumuşak bir yapıya ve daha tatlı, hafif bir tada bürünür. Özellikle kış aylarında ve oruç dönemlerinde günlük beslenmeyi zenginleştirmek için farklı bir seçenek olarak öne çıkmaktadır."
+   ],
+   "n": [
+    "Kalp ve damar sağlığını destekleyen potasyum ve C vitamini içeriği hakkında bilgi sağlar.",
+    "Lifli yapısı sayesinde sindirim sistemi ve bağırsak sağlığı üzerindeki olası etkilerini açıklar.",
+    "Mutfaklarda farklı pişirme yöntemleriyle nasıl değerlendirilebileceğine dair pratik bilgiler sunar."
+   ],
+   "t": "2026-12-15T04:07:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/marathoriza.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-hvaf14"
+   ]
+  },
+  {
+   "id": "gn-fkoab0",
+   "kat": "Güney",
+   "b": "Rum Adalet Bakanı Fytiris'ten polis teşkilatına yolsuzluk uyarısı",
+   "s": "Rum Adalet Bakanı Kostas Fytiris, polis teşkilatının üst düzey yetkilileriyle bir araya gelerek yıl sonu değerlendirmesi yaptı. Toplantıda aşırı kalabalık nezarethaneler ve teşkilat içindeki yolsuzluk iddiaları masaya yatırıldı.",
+   "p": [
+    "Rum Adalet ve Kamu Düzeni Bakanı Kostas Fytiris, polis teşkilatı liderliği, bölge müdürleri ve birim amirleriyle bir araya geldi. Toplantıda geride kalan yılın değerlendirmesi yapılırken, karşılaşılan sorunlar, eksiklikler ve gelecek yılın hedefleri ele alındı. Polis müdürleri, suçla mücadele, trafik güvenliği ve vatandaşların huzuru için yürüttükleri çalışmaları sundu.",
+    "Polis müdürlerinin ortak tespiti, nezarethanelerdeki aşırı yoğunluğun yarattığı ciddi güvenlik ve sağlık riskleri oldu. Kapasitenin üzerinde doluluk nedeniyle kaçış olayları ve sağlık sorunlarının yaşanma ihtimalinin arttığı vurgulandı. Öte yandan, bazı bölgelerde ölümcül trafik kazalarında ve ciddi yaralanmalarda düşüş yaşanması olumlu bir gelişme olarak kaydedildi.",
+    "Suçla mücadele kapsamında, Organize Suçlarla Mücadele Birimi'nin operasyonları ve önleyici faaliyetler öne çıkarıldı. Özellikle Baf bölgesinde, iki ayrı olayda toplam sekiz kişinin öldürülmesinin önlenmesi özel olarak vurgulandı. Bakan Fytiris ise polis teşkilatı içindeki yolsuzluk vakalarına sert tepki göstererek, bu durumun ciddiyetine dikkat çekti.",
+    "Bu yıl yolsuzluk veya görev ihmali şüphesiyle ondan fazla polisin tutuklandığı ve birçok personelin açığa alındığı belirtildi. Bakan Fytiris, İç Denetim Servisi'nin rolünü sorgulayarak, doğrudan Başsavcılığa bağlı olan bu birimin kaç dosyayı ilettiğini sordu. Ayrıca, polis üniformalarına kamera takılması projesinin Mart ayından bu yana yasal düzenlemesi yapılmasına rağmen henüz ihaleye çıkılmamış olması eleştirildi.",
+    "Bakan Fytiris, ihalelerin daha hızlı sonuçlanması için bakanlık bünyesinde özel bir birim kurulacağını açıkladı. Menoyia'daki göçmen merkezinin merkezi nezarethane olarak kullanılması için bakım çalışmalarının tamamlandığı ve ilk tutukluların transferine başlanacağı bildirildi. Bazı bölgelerde doluluk oranının yüzde 200'ü aştığı polis nezarethanelerinin bu sayede rahatlatılması hedefleniyor.",
+    "Menoyia'daki merkeze tüm bölgelerden tutukluların nakledilmesi planlanırken, buranın personel ihtiyacının kademeli olarak karşılanacağı belirtildi. Bakan Fytiris, toplantı sırasında Menoyia'daki nezarethanelerde asılı olan yırtık bayrakların fotoğrafını göstererek, detaylara gösterilmesi gereken özene dikkat çekti ve bu tür ihmallerin kabul edilemez olduğunu vurguladı."
+   ],
+   "n": [
+    "Polis teşkilatı içerisindeki yolsuzluk vakalarının artması, kamu güvenliğine olan inancı zedelediği için kritik bir öneme sahip.",
+    "Nezarethanelerdeki aşırı doluluk sorunu, hem tutukluların temel hakları hem de genel güvenlik açısından acil çözüm bekleyen bir kriz olarak öne çıkıyor."
+   ],
+   "t": "2026-12-15T04:05:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/fitiris-astinomia-1-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-fkoab0"
+   ]
+  },
+  {
    "id": "gn-1glxj27",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta sağlık sisteminde yeni dönem: Kamu ve özel hastaneler aynı yasaya bağlanıyor",
@@ -310,6 +410,54 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-19zq44f"
+   ]
+  },
+  {
+   "id": "gn-fnctnx",
+   "kat": "Güney",
+   "b": "POED'den okullardaki idari personel eksikliğine tepki",
+   "s": "Kıbrıs İlkokul Öğretmenleri Sendikası (POED), okullardaki yetersiz idari personel nedeniyle öğretmenlerin ve müdürlerin üzerindeki iş yüküne karşı sert bir uyarıda bulundu.",
+   "p": [
+    "Kıbrıs İlkokul Öğretmenleri Sendikası (POED), ilkokullardaki idari personel yetersizliği sorununu yeniden gündeme taşıdı. Sendika, özellikle e-DEA sistemi üzerinden gerçekleştirilen anaokulu ve ilkokul öğrenci kayıt işlemlerinin okullara yüklediği ek iş yüküne dikkat çekerek tepkisini dile getirdi.",
+    "POED, Rum Eğitim Bakanı'na gönderdiği mektupta, ilkokullardaki idari personel ihtiyacının karşılanması konusunda bugüne kadar hiçbir somut adım atılmamış olmasından duyulan memnuniyetsizliği vurguladı. Mevcut düzenlemelerin, 271'den fazla öğrencisi olan büyük ilkokullarda dahi tam zamanlı idari destek sağlamaktan uzak olduğu belirtildi.",
+    "Sendikanın verdiği bilgilere göre, idari personelin haftalık 38 saatlik çalışma süresinin üç saati komşu anaokullarına destek için ayrılıyor. Daha az öğrencisi olan okullarda ise idari destek süresi haftalık 26 ile 32 saat arasında değişiyor.",
+    "2027-2028 eğitim yılı kayıtları öncesinde POED, okul yöneticilerinin ve öğretmenlerin idari görevleri üstlenmeyeceğini net bir dille ifade etti. Sendika, bu tür idari süreçlerin öğretmenlerin pedagojik görevlerini ve okulun genel işleyişini aksattığını savundu.",
+    "POED, okul müdürlerinin e-DEA platformu üzerinden veliler adına kayıt yapma zorunluluğu bulunmadığını belirtti. Özellikle velilerin bu sürece karşı çıktığı veya işlemi gerçekleştiremediği durumlarda, okul yönetimlerinin bu sorumluluğu almaması gerektiğini vurguladı.",
+    "Sendika, okul yönetimlerinin 'sanal ebeveyn' rolü üstlenerek çocukların kaydını yapmasına kesinlikle karşı olduklarını açıkladı. Bu durumun, okul idarelerinin görev tanımının dışında kaldığı yinelendi."
+   ],
+   "n": [
+    "Okullardaki idari personel eksikliği, öğretmenlerin asli görevleri olan eğitim ve öğretim faaliyetlerine ayırdıkları zamanı kısıtlıyor.",
+    "Elektronik kayıt sistemindeki süreçlerin okul idareleri üzerindeki yükü, eğitim kurumlarının işleyişinde aksamalara yol açma riski taşıyor."
+   ],
+   "t": "2026-12-15T04:04:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/sxoleio-mathitis.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-fnctnx"
+   ]
+  },
+  {
+   "id": "gn-1214y2v",
+   "kat": "Güney",
+   "b": "Rum Temsilciler Meclisi'nde bütçe görüşmeleri: Seçim atmosferi ve sert eleştiriler",
+   "s": "Rum Temsilciler Meclisi'ndeki bütçe görüşmeleri, Kıbrıs sorunu, ekonomi ve yolsuzluk iddialarıyla gergin bir havada geçti; siyasi parti liderleri hükümete yönelik sert eleştirilerde bulundu.",
+   "p": [
+    "Rum Temsilciler Meclisi'nde gerçekleştirilen bütçe görüşmeleri, Kıbrıs sorunu, ekonomi, sosyal politika, enerji ve yolsuzluk gibi temel başlıklarla gündeme geldi. Erken bir seçim atmosferinin hissedildiği oturumda; Annita Dimitriu, Stefanos Stefanu, Hristos Hristu, Nikolas Papadopulos, Odisseas Mihailidis ve Daiana Konstandinidu kürsüden mesajlarını iletti.",
+    "DİSİ Başkanı Annita Dimitriu, mevcut hükümetin tarihi bir fırsatı kaçırdığını savunarak, yönetimi atalet, kararsızlık ve vizyonsuzlukla suçladı. Kıbrıs sorununda 2026 hedefinin kaybedildiğini belirten Dimitriu, Birleşmiş Milletler Genel Sekreteri'nin görev süresinin müzakereler yeniden başlamadan sona erdiğini ifade etti. Dimitriu, New York'taki üçlü görüşmenin sonuçlarının Ulusal Konsey'de değerlendirilmesini beklediklerini vurguladı.",
+    "AKEL Genel Sekreteri Stefanos Stefanu, 'kara van' ve yasa dışı dinlemeler konusunu gündeme getirerek, hükümetten bu konudaki raporun Meclis'e sunulmasını talep etti. Kıbrıs sorununda Crans Montana'da kesilen noktadan, Guterres Çerçevesi temelinde ve siyasi eşitliğe dayalı iki bölgeli, iki toplumlu federasyon çözümüne bağlı olduklarını yineledi. Stefanu ayrıca, geçmişte bir yazılım ihracatı talebi üzerinden Averof Neofitu'ya yönelik eleştirilerde bulundu.",
+    "ELAM Başkanı Hristos Hristu, savunma ve göç konularına odaklanarak, yolsuzlukla mücadelede hesap verilebilirlik eksikliğini eleştirdi. Kıbrıs sorununda iki bölgeli, iki toplumlu federasyon çözümünü reddettiklerini belirten Hristu, işgal tarafına verilen güven artırıcı önlemleri sorguladı. Hristu, 52 yıldır uygulanan politikaların sonuçsuz kaldığını ifade ederek, büyük partilerin bu süreçteki sorumluluklarını hatırlattı.",
+    "DİKO Başkanı Nikolas Papadopulos, Rum Yönetimi Başkanı Nikos Hristodulidis'in hükümetine destek vererek, ekonominin daha üretken ve güçlü bir noktada olduğunu savundu. Küresel ekonomik durgunluğa rağmen Kıbrıs ekonomisinin performansını öven Papadopulos, konut, emeklilik ve enerji maliyetleri gibi sosyal koruma alanındaki eksikliklerin farkında olduklarını belirtti. Ayrıca, Vasiliko projesindeki sorunların kökeninin 2007 yılına dayandığını iddia etti.",
+    "ALMA lideri Odisseas Mihailidis, Vasiliko projesi ve hükümetin bu konudaki sorumlulukları üzerinden Başkan Hristodulidis'e sert eleştiriler yöneltti. Hükümetin hazırlanan raporları dikkate almadığını savunan Mihailidis, Hristodulidis'in siyasi sorumluluğunun ağır olduğunu öne sürdü. Kıbrıs sorunuyla ilgili olarak ise New York'taki görüşmenin, Hristodulidis'in müzakerelerin yeniden başlayacağına dair yarattığı yanılsamaların sonu olduğunu iddia etti."
+   ],
+   "n": [
+    "Rum Yönetimi'ndeki siyasi partilerin bütçe üzerinden hükümete yönelik eleştirileri, yaklaşan seçim sürecindeki temel tartışma konularını belirlemektedir.",
+    "Kıbrıs sorunu ve enerji projeleri (Vasiliko) gibi kritik başlıklardaki görüş ayrılıkları, Güney Kıbrıs'ın iç siyasi dengelerini ve müzakere sürecine bakışını yansıtmaktadır."
+   ],
+   "t": "2026-12-15T04:04:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/VOYLI-PROIPOLOGISMOS.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1214y2v"
    ]
   },
   {
@@ -5113,150 +5261,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1t64suw"
-   ]
-  },
-  {
-   "id": "gn-7g42hm",
-   "kat": "Güney",
-   "b": "Larnaka'da saldırıyı protesto eden sosyal hizmet çalışanlarının maaşları kesildi",
-   "s": "Larnaka'daki Sosyal Refah Dairesi çalışanlarının, araçlarına yapılan levyeli saldırı sonrası katıldıkları iş bırakma eylemi nedeniyle maaşlarından kesinti yapılması tepkiye yol açtı. İSOTİTA Sendikası, ada genelindeki eyleme rağmen kesintinin yalnızca Larnaka personeline uygulandığını belirterek kararın derhal iptal edilmesini istedi.",
-   "p": [
-    "Güney Kıbrıs'ta İSOTİTA Sendikası Sosyal Hizmet Görevlileri Şube Konseyi, Larnaka'daki Ayioi Anargyroi Sosyal Hizmetler Bürosu çalışanlarının maaşlarından kesinti yapıldığını duyurdu. Hizmet alan bir kişinin meslektaşlarının araçlarına saldırmasının ardından 18 Haziran 2026 tarihinde ada genelinde iki saatlik iş bırakma eylemi gerçekleştirilmişti. Çalışanlar, söz konusu eylem tüm Güney Kıbrıs çapında düzenlenmesine ve kendilerine önceden herhangi bir bildirim yapılmamasına karşın, aralık ayı maaş bordrolarında iki saatlik kesinti yapıldığını belirledi.",
-    "Tepkilere yol açan süreç, 18 Haziran'da Sosyal Refah Dairesi'nden hizmet alan 51 yaşındaki bir kişinin demir levye kullanarak Larnaka'daki şube binasında çalışan beş personelin aracına zarar vermesiyle başlamıştı. Bu şiddet olayının hemen ardından çalışanlar, saldırıya uğrayan meslektaşlarıyla dayanışma göstermek amacıyla kendiliğinden iki saatlik iş bırakma kararı almıştı. İSOTİTA Sendikası, Rum Sosyal Refah Müsteşarlığı Genel Müdürü'nün girişimleriyle çalışanların araçlarında oluşan maddi hasarın karşılandığını teslim ederken, aradan altı ay geçtikten sonra maaş kesintisi uygulanmasını küçük düşürücü ve cezalandırıcı bir adım olarak nitelendirdi.",
-    "Sendikanın açıklamasına göre, 7 Temmuz tarihinde Larnaka personelinin isim listesi ile sosyal sigorta numaralarının istendiği öğrenildi ve aynı gün Sosyal Refah Dairesi Müdürlüğü'ne izahat isteyen bir mektup gönderildi ancak bu mektuba yanıt verilmedi. Şube Konseyi Başkanı Andri Mattheu'nun insan kaynakları sorumlusu Ilias Potsidis ile yaptığı telefon görüşmesinde, bilgilerin maaş kesintisi amacıyla talep edilmediği yönünde güvence verildiği aktarıldı. Daire Müdürü ile daha sonra yapılan yüz yüze görüşmede de olayın ciddiyeti karşısında yönetimin böyle bir adım atmasının beklenmediği ifade edilmesine rağmen, yaklaşık altı ay sonra yalnızca Larnaka çalışanlarının maaşlarına kesinti yansıtıldı.",
-    "Uygulamanın hukuka aykırı olduğunu savunan sendika, Güney Kıbrıs ve Avrupa Birliği mevzuatına işaret etti. Yüksek Mahkeme içtihatlarında maaşın iş karşılığı olduğu ve personelin görevinden keyfi şekilde kaçınması durumunda ödenmeyebileceğinin belirtildiğini hatırlatan sendika, çalışanların keyfi bir devamsızlık yapmadığını, iş yerinde yaşanan şiddet olayının hemen ardından can güvenliği gerekçesiyle işi durdurduğunu vurguladı. Açıklamada, ciddi ve yakın tehlike anında çalışanların iş yerinden uzaklaşmasını koruma altına alan 89/391/AET sayılı Avrupa Birliği Direktifi'nin 8. maddesi ile 1996 tarihli İş Sağlığı ve Güvenliği Yasası'na atıfta bulunuldu.",
-    "Sendika ayrıca tüm Güney Kıbrıs genelinde yapılan bir eylemde yalnızca Larnaka personelinin maaşının kesilmesinin Anayasa'nın 28. maddesinde düzenlenen eşitlik ilkesine ve İdari Hukuk Genel İlkeleri Yasası'na aykırı olduğunu bildirdi. Sürecin daha önce verilen güvenceler nedeniyle iyi niyet ilkesiyle bağdaşmadığı, kamu çalışanlarının sendikal eylemlere katılımı sebebiyle cezalandırılmasının ise Avrupa İnsan Hakları Sözleşmesi'nin 11. maddesindeki örgütlenme özgürlüğünü ihlal ettiği kaydedildi. Şube Konseyi, personelin güvenliği için polis koruması sağlanması ve hizmet binalarının taşınması talebiyle 23 Ekim 2026'da 24 saatlik uyarı grevi yaptıklarını da hatırlatarak, yönetimin çalışanları korumada göstermediği kararlılığı maaş kesintisinde sergilediğini ve kesintilerin derhal iptal edilmesi gerektiğini ifade etti."
-   ],
-   "n": [
-    "Saldırıya uğrayan sosyal hizmet uzmanlarının güvenlik talebiyle yaptıkları eyleme altı ay sonra maaş kesintisiyle karşılık verilmesi tepki topladı.",
-    "Ada genelinde yapılan ortak bir eylemde kesintinin sadece saldırının yaşandığı Larnaka personeline uygulanması ayrımcılık ve hukuk tartışması başlattı.",
-    "Sosyal hizmet çalışanlarının iş yerindeki can güvenliği ve fiziksel koruma tedbirlerine ilişkin kronik sorunlar yeniden gündeme taşındı."
-   ],
-   "t": "2026-12-14T08:45:33.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/06/ykestasiergasias.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-7g42hm"
-   ]
-  },
-  {
-   "id": "gn-sz6so3",
-   "kat": "Güney",
-   "b": "Lefkoşa'da kazan dairesi ve baca yangınları itfaiyeyi alarma geçirdi",
-   "s": "Lefkoşa'nın Strovolos bölgesinde bir kazan dairesinde, Mammari köyünde ise bir ev bacasında yangın çıktı. Her iki olayda da can kaybı yaşanmadı.",
-   "p": [
-    "Lefkoşa'nın Strovolos bölgesinde iki katlı bir evin çatısında bulunan kazan dairesinde, hatalı yanma nedeniyle Pazartesi sabahı yangın meydana geldi. Akropolis 'Çavuş Spiros Tantis' İtfaiye İstasyonu, saat 07:30'da iki itfaiye aracıyla olay yerine müdahale etti.",
-    "İtfaiye Teşkilatı tarafından yapılan açıklamaya göre, ev sakinleri güvenli bir alana tahliye edildi ve herhangi bir yaralanma yaşanmadı. Saat 08:05'te kontrol altına alınan yangın, kazan dairesinde ve içerisindeki ekipmanlarda geniş çaplı hasara yol açtı.",
-    "Bir diğer olay ise Pazar gecesi saat 23:48'de Lefkoşa kazasına bağlı Mammari köyünde yaşandı. Bir evin bacasında çıkan yangına Lakatamya İtfaiye İstasyonu iki araçla müdahale etti ve yangın saat 00:56'da kontrol altına alındı.",
-    "Baca yapısındaki bir kusurdan kaynaklanan yangın ve oluşan ısı nedeniyle çatının bir kısmı zarar gördü ve söndürme çalışmaları sırasında çatının kısmen sökülmesi gerekti. Ev sakinleri güvenli bir şekilde tahliye edildi ve olayda kimse zarar görmedi.",
-    "İtfaiye Teşkilatı, 13-14 Aralık 2026 tarihleri arasında Lefkoşa, Limasol ve Larnaka bölgelerinde yoğunlaşan toplam 37 olaya müdahale etti. Ayrıca 13 Aralık tarihi ve 'A.C.A.B.' kısaltmasıyla bağlantılı kötü niyetli eylemler sonucu çöp konteynerleri, atık malzemeler ve lastiklerin yakılmasıyla ilgili 69 ayrı yangın vakasına müdahale edildi.",
-    "11 Aralık 2026 saat 06:00 ile 14 Aralık 2026 saat 06:00 arasındaki üç günlük sürede İtfaiye, 116 yangın, 39 özel hizmet ve 11 asılsız ihbar olmak üzere toplam 166 çağrıya yanıt verdi. 13 Aralık saat 06:00 ile 14 Aralık saat 06:00 arasındaki 24 saatlik dilimde ise 50 yangın, 17 özel hizmet ve 2 asılsız ihbarla birlikte toplam 69 yardım çağrısı karşılandı."
-   ],
-   "n": [
-    "Kış aylarında artan ısınma kaynaklı yangın risklerine karşı baca ve kazan dairesi bakımlarının hayati önem taşıdığını hatırlatır.",
-    "İtfaiye ekiplerinin yoğun dönemlerdeki müdahale kapasitesi ve asılsız ihbarların operasyonel süreçlere etkisi hakkında bilgi verir."
-   ],
-   "t": "2026-12-14T08:44:38.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/pirosvestiki.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-sz6so3"
-   ]
-  },
-  {
-   "id": "gn-jxnom",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta devlet yardımları için ulusal strateji hazırlanıyor",
-   "s": "Rum Devlet Yardımları Denetçisi Stella Mihailidu, devlet yardımlarının kalkınma hedefleri doğrultusunda daha etkin kullanılması amacıyla kapsamlı bir ulusal strateji oluşturulmasını hedeflediklerini açıkladı.",
-   "p": [
-    "Rum Devlet Yardımları Denetçisi Stella Mihailidu, devlet yardımlarının Rum Yönetimi'nin kalkınma öncelikleriyle uyumlu hale getirilmesi için kapsamlı bir ulusal strateji oluşturmayı hedeflediklerini belirtti. Vizyonunun uyum, kültür ve kalkınma olmak üzere üç temel sütun üzerine kurulu olduğunu ifade eden Mihailidu, Güney Kıbrıs ekonomisinin güçlendirilmesi için Avrupa Birliği kurallarından yararlanmanın önemine dikkat çekti. Mihailidu, \"Bir kurumun gerçek başarısı yalnızca kullandığı yetkilerle değil, ülke için yarattığı katma değerle ölçülür\" değerlendirmesinde bulundu.",
-    "Genel Blok Muafiyet Tüzüğü'nün 1 Ocak 2027'de yürürlüğe girmesi planlanan revizyonunun Güney Kıbrıs için yeni fırsatlar yaratacağını kaydeden Mihailidu, yetkili makamların zamanında hazırlanabilmesi amacıyla ilki 17 Aralık'ta yapılacak etkinlik olmak üzere hedefe yönelik eğitimler düzenleneceğini bildirdi. Bu kapsamda bakanlıklar ve müsteşarlıklara enerji, araştırma ve inovasyon, küçük ve orta boy işletmelerin finansmanı, sanayi, yeşil ve dijital dönüşüm, turizm, tarım, hayvancılık ve erişilebilir konut alanlarında somut öneriler sunulduğu aktarıldı.",
-    "Güney Kıbrıs'ın önemsiz yardımların (de minimis) ötesine geçerek Avrupa çerçevesinden çok daha fazla yararlanma potansiyeli taşıdığını vurgulayan Mihailidu, \"Uyum başlangıç noktasıdır, varış noktası ise kalkınma olmalıdır\" dedi. Mihailidu, mutlaka daha fazla yardıma değil, daha akıllı, daha etkili ve stratejik hedeflere odaklanmış yardımlara ihtiyaç duyulduğunu kaydetti. Enerji depolamaya yönelik yardımların enerji maliyetlerini düşürebileceğini, araştırma ve inovasyon müdahalelerinin ise yüksek katma değerli işletmeler yaratabileceğini örnek gösteren Mihailidu; yüzde 30 destek yoğunluğuna sahip 3 milyon euroluk bir devlet finansmanının gerçek bir teşvik oluşturması durumunda 7 milyon euro tutarında özel sermayeyi harekete geçirerek toplam 10 milyon euroluk yatırıma dönüşebileceğini anlattı.",
-    "Rum Devlet Yardımları Denetim Ofisi'nin en önemli başarıları arasında, idari maliyetleri azaltan ve şeffaflığı artıran Otomatik Merkezi Devlet Yardımları Sicili'nin ilk aşamasının hayata geçirilmesi yer alıyor. Avrupa Komisyonu tarafından iyi uygulama örneği olarak kabul edilen sicil için diğer üye ülkelere \"Güney Kıbrıs gibi yapın\" tavsiyesinde bulunulduğu kaydedildi. Süreç içinde yetkili makamlarda 50 irtibat görevlisinden oluşan bir ağ kurulurken, Avrupa Komisyonu ve meclis komiteleriyle işbirliğinin güçlendirildiği, bu işbirliğinin somut bir örneği olarak Limasol Stadyumu için sağlanan 45,5 milyon euroluk devlet yardımının kurallara uygun bulunması gösterildi.",
-    "Elde edilen ilerlemeye karşın personel eksikliğinin ofis için önemli bir sorun olmayı sürdürdüğü ifade edildi. 2001 yılından bu yana faaliyet gösteren ve yakın zamana kadar daimi kadrosu bulunmayan birimde, sağlanan dokuz daimi pozisyonun ardından acil önceliğin beş ilave kadronun doldurulması, teşkilat şemasının uygulanması ve personelin düzenli eğitimi olduğu belirtildi. İlerleyen süreçte süreçlerin daha fazla otomatikleştirilmesi, Merkezi Sicil verilerinin kullanımı ve ofisin devlet politikalarının tasarımına erken aşamada dahil edilmesi planlanıyor. Mihailidu, vizyonunun yalnızca daha büyük bir ofis kurmak değil, ülke için daha fazla katma değer üreten bir ofis oluşturmak olduğunu dile getirdi."
-   ],
-   "n": [
-    "Devlet teşviklerinin enerji maliyetlerini düşürme, konut erişimini kolaylaştırma ve KOBİ'leri destekleme yönünde daha stratejik kullanılması planlanıyor.",
-    "1 Ocak 2027'de yürürlüğe girecek yeni AB düzenlemeleriyle özel sektör yatırımlarına daha büyük oranda sermaye çekilmesi hedefleniyor.",
-    "Ofisin kurduğu dijital sicil sistemi, Avrupa Komisyonu tarafından diğer üye ülkelere örnek gösterilen bir başarı modeli haline geldi."
-   ],
-   "t": "2026-12-14T08:42:09.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/10/mixailidou.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-jxnom"
-   ]
-  },
-  {
-   "id": "gn-15g7vy8",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta ev sahipleri için Airbnb mi yoksa uzun dönem kiracı mı daha kârlı?",
-   "s": "Güney Kıbrıs'ta 2027 yılına girerken mülk sahipleri, tatil amaçlı kısa dönem kiralamalar ile geleneksel uzun dönem kiralamalar arasındaki finansal farkları yeniden değerlendiriyor.",
-   "p": [
-    "Güney Kıbrıs'ta mülk sahipleri, 2027 yılı için stratejilerini belirlerken tatil amaçlı daire kiralarının geleneksel konut kiralarından daha hızlı arttığını gözlemliyor. RICS tarafından KPMG iş birliğiyle 24 Kasım'da yayımlanan emlak endeksine göre, tatil amaçlı dairelerin kira değerleri 2026'nın üçüncü çeyreğinde yıllık bazda yüzde 9,26 artış gösterdi. Aynı dönemde geleneksel dairelerdeki kira artışı yüzde 7,98 seviyesinde kaldı. Tatil evleri yüzde 7,43 artış kaydederken, geleneksel evlerde bu oran yüzde 6,02 olarak gerçekleşti.",
-    "Kira getirileri açısından da benzer bir tablo ortaya çıkıyor. Tatil amaçlı dairelerin gösterge niteliğindeki getirisi, bir önceki yıl yüzde 5,68 iken 2026'nın üçüncü çeyreğinde yüzde 5,92'ye yükseldi. Geleneksel dairelerde ise bu oran yüzde 5,42'den yüzde 5,54'e çıktı. İlginç bir şekilde, geleneksel evler yüzde 3,02 ile yüzde 2,90 getiri sunan tatil evlerinden daha yüksek bir kazanç sağladı. Bu durum, finansal avantajların mülk türüne göre önemli ölçüde değişebileceğini gösteriyor.",
-    "Daire sahipleri için aradaki fark, kısa dönem kiralamaların getirdiği ek iş yükü ve masraflar göz önüne alındığında oldukça daralıyor. Örneğin, ayda 1.200 Euro'dan kiralanan bir daire yıllık 14.400 Euro gelir sağlarken, Airbnb üzerinden geceliği 100 Euro'dan 180 gün kiralanan aynı mülk, yüzde 25'lik işletme giderleri düşüldüğünde 13.500 Euro net gelir bırakıyor. Ancak, kiracının çıkması durumunda bir aylık boşluk ve tadilat süreci, geleneksel kira gelirini 13.200 Euro'ya düşürerek Airbnb seçeneğini 300 Euro daha avantajlı hale getirebiliyor.",
-    "Hesaplamalar, doluluk oranlarına ve işletme maliyetlerine göre değişkenlik gösteriyor. Eğer tatil amaçlı kiralamada giderler yüzde 30'a çıkarsa veya doluluk oranı hedeflenenin altında kalırsa, mülk sahibi geleneksel kiralamaya göre ciddi zarara uğrayabiliyor. Ayrıca, Protaras veya Baf gibi bölgelerde yaz aylarında ulaşılan gecelik 100 Euro'luk fiyatların kış aylarında sürdürülebilirliği oldukça zor. Mülk sahiplerinin, ortak alan giderleri, bina sigortası, asansör bakımı ve bahçe düzenlemesi gibi yıllık sabit maliyetleri de dikkate alması gerekiyor.",
-    "Ortak mülkiyetli binalardaki ortak gider sorumluluğu, daire boş olsa dahi mülk sahibine aittir. Uzun dönemli kiracı bu giderlerin bir kısmını üstlense bile, yönetim komitesine karşı nihai sorumluluk ev sahibindedir. Ayrıca, mobilya, beyaz eşya ve klima gibi demirbaşların yıpranması, mülkün kaç kişi tarafından kullanıldığından bağımsız olarak zamanla yenilenmesini gerektiriyor. Mülk yönetimi şirketleri ile çalışılması durumunda, yönetim ücretlerinin neleri kapsadığının netleştirilmesi, yatırımın gerçek getirisini anlamak için kritik önem taşıyor.",
-    "Güney Kıbrıs İstatistik Servisi (Cystat) verilerine göre, 2026'nın Ocak-Ekim döneminde turist gelişleri bir önceki yıla göre yüzde 5,6 azalarak 3.909.839 olarak kaydedildi. Ekim ayında ise 508.301 turist girişi gerçekleşti. Ziyaretçi sayısındaki bu genel düşüşe rağmen, RICS emlak endeksi tatil odaklı gayrimenkullere olan talebin güçlü kalmaya devam ettiğini işaret ediyor."
-   ],
-   "n": [
-    "Kısa dönem kiralamalarda doluluk oranları ve işletme giderleri, net kazancı doğrudan etkileyen en kritik değişkenlerdir.",
-    "Ortak bina giderleri ve demirbaş yenileme maliyetleri, yatırımın karlılık hesaplamalarında genellikle göz ardı edilen önemli kalemlerdir.",
-    "Turizm verilerindeki dalgalanmalar, tatil amaçlı kiralama yapan mülk sahipleri için gelir öngörülebilirliğini zorlaştırmaktadır."
-   ],
-   "t": "2026-12-14T08:42:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2018/04/Airbnb-2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-15g7vy8"
-   ]
-  },
-  {
-   "id": "gn-d954rk",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta olumsuz hava koşulları ulaşımı etkiliyor",
-   "s": "Güney Kıbrıs genelinde etkili olan kötü hava koşulları nedeniyle yollarda görüş mesafesi düştü, heyelanlar meydana geldi ve zemin kayganlaştı.",
-   "p": [
-    "Güney Kıbrıs genelinde etkisini sürdüren olumsuz hava koşulları, ulaşım ağında ciddi aksamalara yol açmaya devam ediyor. Özellikle Trodos bölgesindeki kötü hava şartları nedeniyle yolların oldukça kaygan bir hale geldiği bildirildi.",
-    "Bölgede etkili olan yoğun sis, sürücülerin görüş mesafesini önemli ölçüde kısıtlıyor. Polis ekipleri, yola çıkacak olan vatandaşları dikkatli olmaları konusunda uyararak, araçlarını düşük hızda kullanmalarını ve önlerindeki araçla güvenli takip mesafesini korumalarını istedi.",
-    "Sürücülerin görüşü artırmak adına araçlarının kısa farlarını açık tutmaları gerektiği vurgulandı. Polis, özellikle toprak ve kaya parçalarının yola düşmesi sonucu meydana gelen heyelanlar nedeniyle bazı güzergahlarda ekstra dikkatli olunması gerektiğini belirtti.",
-    "Bunun yanı sıra, Güney Kıbrıs genelinde devam eden yol çalışmaları da trafik akışını yer yer etkileyebiliyor. Sürücülerin güncel yol durumu ve devam eden çalışmalar hakkında bilgi sahibi olmaları öneriliyor."
-   ],
-   "n": [
-    "Trodos bölgesindeki yoğun sis ve kaygan zemin, trafik kazası riskini artırıyor.",
-    "Heyelan riski bulunan yollar, sürücülerin can güvenliğini doğrudan tehdit ediyor.",
-    "Güncel yol durumu bilgisi, sürücülerin seyahat planlarını güvenli bir şekilde yapmalarını sağlıyor."
-   ],
-   "t": "2026-12-14T08:35:31.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/10/police-car-1170x780-1.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-d954rk"
-   ]
-  },
-  {
-   "id": "gn-7d7pzd",
-   "kat": "Güney",
-   "b": "Averof Neofitu'dan Rum Yönetimi'ne 'seçim ekonomisi' uyarısı ve yeni sözleşme vaadi",
-   "s": "Rum Yönetimi Başkan adayı Averof Neofitu, bütçe görüşmeleri öncesinde hükümeti seçim odaklı harcamalara karşı uyararak yeni bir toplumsal sözleşme sunacağını açıkladı.",
-   "p": [
-    "Rum Yönetimi Başkan adayı Averof Neofitu, Rum Temsilciler Meclisi'nde başlayan bütçe görüşmeleri vesilesiyle yazılı bir açıklama yaparak seçim kampanyasının ana çerçevesini duyurdu. Hükümetin seçim hesaplarıyla yapacağı hedefsiz ekonomik yardımları ifşa etmekten geri durmayacağını belirten Neofitu, halka yeni bir toplumsal sözleşme sunmaya hazırlandığını bildirdi.",
-    "Açıklamasında kaliteli ve dürüst bir seçim kampanyası yürütmek istediğini vurgulayan Neofitu, adayların planlarını halkla açıkça tartışması gerektiğini ifade etti. Vizyonunun güçlü bir ekonominin getirilerini herkesin hissettiği adil bir toplum olduğunu dile getiren siyasetçi, hayat pahalılığıyla dengeli gelirler, gençlerin erişebileceği konutlar ve faturaları karşılamaya yetecek emekli maaşları hedeflediğini kaydetti.",
-    "Halka sunacağı yeni toplumsal sözleşmede neyin nasıl finanse edileceğini ve hangi takvimle hayata geçirileceğini tek tek ortaya koyacağını belirten Neofitu, sürecin hesabını kamuoyu önünde vereceğini ifade etti. Neofitu, mevcut hükümetin aileleri ekonomik baskılardan kurtaracak gerçek adımlarını destekleyeceğini ancak 'seçim ekonomisi' gördüğü uygulamaları sert bir dille eleştireceğini vurguladı.",
-    "Hükümetin seçimden önceki yıl aniden ve hedefsizce para dağıtması durumunda vatandaşların önceki dört yılın hesabını soracağını dile getiren Neofitu, zor durumdaki ailelerin yalnızca sandık yaklaşırken hatırlanmasının iktidarda kalma arzusunun halkın geleceğinden üstün tutulduğu anlamına geleceğini belirtti.",
-    "Kıbrıs konusuna da değinen Averof Neofitu, güvenliği, kurtuluşu ve halkın uzun vadeli çıkarlarını sağlayacak gerçek bir çözüm çabasına tam destek vereceğini bildirdi. Buna karşılık seçim öncesi bir gösteri veya tiyatro sergilenmesi halinde buna karşı çıkacağını kaydeden Neofitu, şu an herhangi bir müzakerenin bulunmadığını ve statükonun devam ettiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki başkanlık seçimi öncesinde bütçe ve kamu harcamaları tartışmaları yeniden alevlendi.",
-    "Başkan adayı Averof Neofitu, ekonomik vaatlerini şeffaflık ve hesap verebilirlik ilkelerine dayandıracağını duyurdu.",
-    "Kıbrıs sorunundaki durağanlık ve yaklaşan seçimlerin müzakere sürecine olası etkileri eleştirilerin merkezinde yer aldı."
-   ],
-   "t": "2026-12-14T08:30:04.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/averof.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-7d7pzd"
    ]
   }
  ]
