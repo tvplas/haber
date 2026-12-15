@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-14T23:21:00.540Z",
+ "guncel": "2026-12-15T00:21:40.373Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-1f9onvv",
+   "kat": "Kıbrıs",
+   "b": "Balıkesir'de trafik kazası: İki genç hayatını kaybetti",
+   "s": "Ercan-Lefkoşa ana yolunda meydana gelen trafik kazasında 18 yaşındaki Muhammed Emir Duruel ve Abdulkadir Çürük yaşamını yitirdi.",
+   "p": [
+    "Balıkesir köyü mevkiinde, Ercan-Lefkoşa ana yolu üzerinde 14 Aralık 2026 tarihinde saat 21.15 sıralarında üzücü bir trafik kazası meydana geldi. Polis Basın Subaylığı tarafından yapılan açıklamaya göre, kazada 18 yaşındaki Muhammed Emir Duruel ve Abdulkadir Çürük hayatını kaybetti.",
+    "Kaza, Muhammed Emir Duruel yönetimindeki KM 637 plakalı salon aracın doğu istikametine doğru seyrettiği sırada yaşandı. Duruel, ana yolda ilerleyen diğer araçlara öncelik hakkı tanımadan yolun karşısında bulunan Alpet Petrol İstasyonu’na dönüş yapmaya çalıştı.",
+    "Bu manevra sırasında, karşı yönden gelen SB 020 plakalı araç ile KM 637 plakalı araç çarpıştı. Çarpışmanın etkisiyle her iki araçta da ciddi hasar meydana gelirken, olay yerinde büyük bir trajedi yaşandı.",
+    "Kazaya karışan SB 020 plakalı aracın 23 yaşındaki sürücüsü Emin Yiğit ise yaralandı. Yiğit'in, kuzey istikametinden güney istikametine doğru soldan ikinci şerit içerisinde süratli ve dikkatsiz bir şekilde seyrettiği tespit edildi.",
+    "Yaralanan Emin Yiğit, kaza sonrası sağlık ekipleri tarafından Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi’ne sevk edildi. Hastanede tedavi altına alınan Yiğit'in sağlık durumuna ilişkin süreç devam ediyor.",
+    "Polis ekipleri, kazanın oluş şekli ve detaylarına ilişkin kapsamlı bir soruşturma başlattı. Olayla ilgili incelemeler halen sürdürülüyor."
+   ],
+   "n": [
+    "Trafik kurallarına uyulmaması ve kavşaklarda öncelik hakkının ihlal edilmesinin ne kadar ağır sonuçlar doğurabileceğini göstermektedir.",
+    "Ana yollarda seyir halindeyken hız limitlerine uyulması ve dikkatli olunması, benzer acı olayların önlenmesi adına hayati önem taşımaktadır."
+   ],
+   "t": "2026-12-14T23:19:03.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1797286125101IMG-20241130-WA0005.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1f9onvv"
+   ]
+  },
   {
    "id": "gh-snizyl",
    "kat": "Kıbrıs",
@@ -204,6 +228,28 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "p198ok"
+   ]
+  },
+  {
+   "id": "gh-13656j3",
+   "kat": "Kıbrıs",
+   "b": "Yonca Kavşağı ile Balıkesir arasında feci kaza: 2 ölü",
+   "s": "Yonca Kavşağı ile Ercan ana yolu üzerinde meydana gelen iki araçlı trafik kazasında iki kişi hayatını kaybetti, bir kişi ise yaralandı.",
+   "p": [
+    "Polis ekipleri tarafından yapılan resmi açıklamaya göre, 14 Aralık 2026 tarihinde saat 21.15 sularında üzücü bir trafik kazası meydana geldi. Yonca Kavşağı ile Ercan ana yolunun Balıkesir Kavşağı arasındaki güzergahta iki araç çarpıştı.",
+    "Meydana gelen şiddetli çarpışma sonucunda iki erkek şahıs olay yerinde hayatını kaybetti. Kazanın ardından bölgeye sevk edilen sağlık ve güvenlik ekipleri, olay yerinde gerekli incelemeleri başlattı.",
+    "Kazada yaralanan bir diğer erkek şahıs ise olay yerine gelen ambulansla Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi'ne kaldırıldı. Yaralının hastanedeki tedavisi halen devam ediyor.",
+    "Yetkililer, kazanın oluş şekli ve detaylarına ilişkin soruşturmanın sürdüğünü bildirdi. Bölgedeki trafik akışı, kaza sonrası yapılan çalışmalar nedeniyle bir süre kontrollü olarak sağlandı."
+   ],
+   "n": [
+    "Bölgedeki ana yollarda trafik güvenliğinin önemi bir kez daha ortaya çıktı.",
+    "Kazanın meydana geldiği güzergahı kullanan sürücülerin dikkatli olması hayati önem taşıyor."
+   ],
+   "t": "2026-12-14T19:50:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/1797281841415-i-m-g-20261214-w-a0000.jpg",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "13656j3"
    ]
   },
   {
@@ -5205,50 +5251,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-onfft3"
-   ]
-  },
-  {
-   "id": "gn-18oj0f6",
-   "kat": "Güney",
-   "b": "Rum Yönetimi'nde devlet yardımları için stratejik yol haritası",
-   "s": "Devlet Yardımlarını Denetleme Komiseri Stella Hristodulidis, devlet yardımlarının sadece bir uyum süreci değil, kalkınma için stratejik bir kaldıraç olarak kullanılması gerektiğini vurguladı.",
-   "p": [
-    "Rum Yönetimi Devlet Yardımlarını Denetleme Komiseri Stella Hristodulidis, Güney Kıbrıs'ın kalkınma öncelikleriyle uyumlu, kapsamlı bir ulusal strateji oluşturmayı hedeflediklerini açıkladı. Hristodulidis, vizyonunu \"Uyum, Kültür ve Kalkınma\" olarak tanımladığı üç temel sütun üzerine kurduğunu belirtti. Bir kurumun başarısının sadece görevlerini yerine getirmesiyle değil, ülke için yarattığı katma değerle ölçüldüğünü ifade eden Hristodulidis, Devlet Yardımlarını Denetleme Ofisi'nin (GEEKE) küçük bir yapı olmasına rağmen işletme maliyetinin çok üzerinde bir ekonomik değer yaratabileceğini vurguladı.",
-    "Hristodulidis, \"Otomatikleştirilmiş Merkezi Devlet Yardımları ve De Minimis Yardımları Sicili\"nin ilk aşamasının hayata geçirilmesini önemli bir başarı olarak nitelendirdi. Avrupa Komisyonu tarafından iyi bir uygulama örneği olarak kabul edilen bu sistemin, idari maliyetleri düşürdüğünü, verimliliği artırdığını ve şeffaflığı güçlendirdiğini belirtti. Ofisin, bürokratik bir engel olmaktan ziyade kamu yönetimi için güvenilir bir kurumsal ortak olarak hareket etmesi gerektiğini savunan Hristodulidis, karar alma süreçlerini kolaylaştırmayı hedeflediklerini dile getirdi.",
-    "Ofis bünyesinde yeni bir kültür oluşturmak amacıyla eğitimler, sunumlar ve bakanlıklarla iş birlikleri yürütüldüğünü belirten Komiser, 50 irtibat görevlisinden oluşan bir ağ kurulduğunu kaydetti. Personel eksikliği sorununun dokuz daimi kadro ile giderildiğini ve personele yönelik uzman eğitimleri verildiğini ifade etti. Ayrıca, Limasol'daki stadyum için verilen 45,5 milyon euroluk devlet yardımının Avrupa Komisyonu tarafından uyumlu bulunmasının, Avrupa Birliği ile kurulan güven ilişkisinin bir göstergesi olduğunu vurguladı.",
-    "Hristodulidis, devlet yardımlarının sadece bir uyum zorunluluğu olmadığını, asıl hedefin kalkınma olması gerektiğini belirterek, yardımların daha akıllı ve stratejik bir şekilde hedeflenmesi gerektiğini savundu. Enerji depolama, araştırma-inovasyon ve küçük-orta ölçekli işletmelerin finansmana erişimi gibi alanlarda Avrupa Birliği kurallarının daha etkin kullanılabileceğini belirtti. Örneğin, 3 milyon euroluk bir devlet desteğinin, doğru kurgulandığında 7 milyon euroluk özel sermayeyi harekete geçirebileceğine dikkat çekti."
-   ],
-   "n": [
-    "Devlet yardımlarının şeffaf ve stratejik kullanımı, Güney Kıbrıs'taki yatırımların artırılması ve ekonomik büyüme için kritik bir rol oynuyor.",
-    "AB kurallarına uyum, yasa dışı yardımların geri istenmesi riskini azaltarak kamu maliyesini koruyor ve sağlıklı rekabet ortamını destekliyor."
-   ],
-   "t": "2026-12-14T07:13:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574807/stella_mikhailidoy_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-18oj0f6"
-   ]
-  },
-  {
-   "id": "gn-12pqoan",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta A.C.A.B. eylemleri: 48 saatte 69 yangın",
-   "s": "Güney Kıbrıs genelinde 13 Aralık tarihiyle ilişkilendirilen A.C.A.B. kısaltması altındaki kundaklama olayları nedeniyle İtfaiye Teşkilatı alarma geçti.",
-   "p": [
-    "Güney Kıbrıs'ta İtfaiye Teşkilatı, 13 Aralık tarihi ve A.C.A.B. kısaltmasıyla bağlantılı olduğu değerlendirilen kötü niyetli eylemler nedeniyle yoğun bir 48 saat geçirdi. Söz konusu eylemler sonucunda çöp konteynerleri, atık malzemeler, araç lastikleri ve çeşitli nesneler ateşe verildi.",
-    "İtfaiye ekipleri, 12 Aralık ile 13 Aralık 2026 tarihleri arasındaki 24 saatlik süre zarfında toplam 32 yangın olayına müdahale etti. Takip eden 13 Aralık ile 14 Aralık 2026 tarihleri arasındaki 24 saatlik dilimde ise müdahale edilen olay sayısı 37'ye yükseldi.",
-    "İki gün içerisinde meydana gelen toplam 69 yangın vakası, özellikle Lefkoşa, Limasol ve Larnaka bölgelerinde yoğunlaştı. Ekipler, kundaklama sonucu çıkan bu yangınları kontrol altına almak için büyük çaba sarf etti.",
-    "Yetkililer, söz konusu olayların belirli bir tarih ve ideolojik sembolle ilişkilendirilmiş olmasının, kamu düzenini bozmaya yönelik planlı bir hareket olduğunu işaret ediyor. İtfaiye ekiplerinin bölge genelindeki teyakkuz hali, olayların ardından bir süre daha devam etti."
-   ],
-   "n": [
-    "Kamu düzenini tehdit eden kundaklama eylemlerinin yaygınlığı hakkında bilgi verir.",
-    "Lefkoşa, Limasol ve Larnaka bölgelerindeki güvenlik durumu ve itfaiye operasyonlarının yoğunluğu konusunda uyarıcı niteliktedir."
-   ],
-   "t": "2026-12-14T07:12:25.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/pirosvestiki-kipros.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-12pqoan"
    ]
   }
  ]
