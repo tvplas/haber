@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-15T03:04:41.199Z",
+ "guncel": "2026-12-15T03:35:35.929Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-lbztxv",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava soğuyor: Yağmur, kar ve fırtına uyarısı",
+   "s": "Güney Kıbrıs genelinde etkili olan alçak basınç sistemi nedeniyle sıcaklıklar mevsim normallerinin altına düşüyor; yüksek kesimlerde kar yağışı bekleniyor.",
+   "p": [
+    "Güney Kıbrıs'ı etkisi altına alan alçak basınç sistemi, hava koşullarının sertleşmesine neden oluyor. Bugün hava parçalı ve zaman zaman çok bulutlu olacak, yerel yağışlar görülecek. Trodos Dağları'nın yüksek zirvelerinde kar veya karla karışık yağmur yağma ihtimali bulunurken, dağlık bölgelerde yer yer sis etkili olacak.",
+    "Rüzgarlar başlangıçta değişken ve hafif, 3 Beaufort şiddetinde esecek. Gün içerisinde rüzgarın güney ve güneybatı yönlerinden hafif ila orta kuvvette, 3 ila 4 Beaufort şiddetinde esmesi bekleniyor. Güneydoğu kesimlerinde ise rüzgar zaman zaman 4 ila 5 Beaufort şiddetine çıkarak güçlenecek; deniz genel olarak hafif dalgalı olacak.",
+    "Sıcaklıklar iç kesimlerde 14, kıyı şeridinde 18, yüksek dağlık kesimlerde ise 4 derece civarında seyredecek. Gece saatlerinde hava parçalı bulutlu kalmaya devam edecek, kıyı bölgelerinde yerel yağışlar ve münferit fırtınalar görülebilecek. Rüzgarlar kuzeydoğu ve güneydoğu yönlerinden hafif, kıyılarda ise zaman zaman orta kuvvette, 3 ila 4 Beaufort şiddetinde esecek.",
+    "Gece sıcaklıkları iç kesimlerde 8, batı ve kuzey kıyılarında 12, güney ve doğu kıyılarında 10, yüksek dağlık kesimlerde ise 2 dereceye kadar düşecek. Yüksek kesimlerde yerel olarak don olayı yaşanması bekleniyor. Çarşamba günü hava parçalı bulutlu başlayacak, kıyılarda münferit yağışlar görülecek; gün ilerledikçe özellikle adanın doğu yarısında yerel yağışlar ve münferit fırtınalar etkili olacak.",
+    "Perşembe ve Cuma günleri hava genel olarak açık olacak, zaman zaman yerel bulutlanmalar görülecek. Perşembe gününe kadar sıcaklıklarda kademeli bir düşüş yaşanacak ve değerler mevsim normallerinin altına inecek. Cuma günü ise sıcaklıklarda küçük bir artış bekleniyor."
+   ],
+   "n": [
+    "Sıcaklıkların mevsim normallerinin altına düşmesi ve don riski, tarımsal faaliyetler ve sürücüler için dikkat gerektiriyor.",
+    "Yüksek kesimlerde beklenen kar yağışı ve fırtına, dağ yollarını kullanacak olanlar için ulaşım güvenliği açısından önem taşıyor."
+   ],
+   "t": "2026-12-15T03:30:45.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/03/xionia-troodos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-lbztxv"
+   ]
+  },
   {
    "id": "gn-j64bj7",
    "kat": "Güney",
@@ -5231,30 +5254,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1hsgikz"
-   ]
-  },
-  {
-   "id": "gn-1p80p5j",
-   "kat": "Güney",
-   "b": "Atriyal fibrilasyon tedavisinde zamanlama kritik önem taşıyor",
-   "s": "Kardiyolog Dr. Zisis Dimitriadis, paroksismal atriyal fibrilasyonun hafife alınmaması gerektiğini belirterek, erken müdahalenin ve yeni teknolojilerin hayati önemini vurguladı.",
-   "p": [
-    "Mediterranean Hospital of Cyprus Kardiyoloji Bölümü Direktörü ve girişimsel kardiyolog Profesör Dr. Zisis Dimitriadis, atriyal fibrilasyonun (kalp çarpıntısı) hafife alınmaması gereken bir durum olduğunu belirtti. Kalbin ritmini kaybettiği, düzensiz ve hızlı çarptığı bu durumun, özellikle paroksismal (aralıklı) formunda kendiliğinden geçebildiği için hastalar tarafından önemsenmediğini ifade etti. Ancak bu geçici atakların, felç ve kalp yetmezliği riskini artıran ciddi bir tablonun habercisi olabileceği konusunda uyardı.",
-    "Atriyal fibrilasyonun, Avrupa kökenli 55 yaş üstü her üç kişiden birinde yaşamlarının bir döneminde görülen en yaygın uzun süreli kalp ritim bozukluğu olduğunu belirten Dr. Dimitriadis, hastalığın nefes darlığı, baş dönmesi ve yorgunluk gibi belirtilerle ortaya çıkabildiğini, bazen ise hiçbir semptom vermediğini söyledi. Zamanla tekrarlayan atakların kalbin yapısında elektriksel ve yapısal değişikliklere yol açarak hastalığı daha zor tedavi edilebilir kronik bir forma dönüştürdüğünü vurguladı. EAST-AFNET 4 adlı uluslararası çalışmanın, erken ritim kontrol stratejilerinin ciddi kardiyovasküler olayları önemli ölçüde azalttığını kanıtladığını hatırlattı.",
-    "Tedavi sürecinde ilaç kullanımının tek seçenek olmadığını belirten Dr. Dimitriadis, 2024 Avrupa kılavuzlarının, uygun hastalarda kateter ablasyonunu birinci basamak tedavi seçeneği olarak tanıdığını ifade etti. Hastaların ilaç tedavilerinin başarısız olmasını veya hastalığın ilerlemesini beklemelerine gerek kalmadığını belirten uzman, girişimsel tedavinin artık daha erken aşamalarda değerlendirilebileceğini kaydetti.",
-    "Modern elektrofizyolojideki en önemli gelişmelerden biri olan 'Nabız Alanı Ablasyonu' (PFA) teknolojisine değinen Dr. Dimitriadis, bu yöntemin ısı veya soğutma yerine kısa elektrik darbeleri kullanarak kalp kası hücrelerine daha seçici müdahale ettiğini açıkladı. PFA'nın operasyon süresini kısalttığını, çevre dokulara zarar verme riskini azalttığını ve iyileşme sürecini hızlandırdığını belirten doktor, 17 binden fazla hastayı kapsayan uluslararası bir kayıtta ciddi komplikasyon oranının yaklaşık yüzde 1 olduğunu belirtti.",
-    "Mediterranean Hospital of Cyprus bünyesinde bu modern teknolojilerin kullanıldığını ifade eden Dr. Dimitriadis, hastaların felç riskine göre kişiselleştirilmiş bir tedavi planı uyguladıklarını söyledi. Başarılı bir ablasyon işleminin her zaman kan sulandırıcı ilaçların bırakılması anlamına gelmediğini, kararın hastanın bireysel felç riskine göre verildiğini belirtti. Son olarak, hastaların ritim bozukluğu ilerlemeden uzman desteği almalarının hayati önem taşıdığını yineledi."
-   ],
-   "n": [
-    "Atriyal fibrilasyonun felç ve kalp yetmezliği gibi ciddi sağlık sorunlarına yol açabileceği konusunda farkındalık sağlar.",
-    "Erken teşhis ve modern tedavi yöntemlerinin (PFA gibi) hastalık seyrini nasıl değiştirebileceği hakkında bilgi verir.",
-    "İlaç tedavisi dışında girişimsel yöntemlerin ilk seçenek olarak değerlendirilebileceği konusunda güncel tıbbi rehberlik sunar."
-   ],
-   "t": "2026-12-14T07:25:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574824/dr_zisis_dimitriadis.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1p80p5j"
    ]
   }
  ]
