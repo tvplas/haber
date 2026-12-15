@@ -1,7 +1,104 @@
 {
- "guncel": "2026-12-15T14:22:34.717Z",
+ "guncel": "2026-12-15T14:36:47.124Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-10wv522",
+   "kat": "Güney",
+   "b": "Santi davasında iddianame hazır: 44 kişilik tanık listesi belli oldu",
+   "s": "Lefkoşa Ağır Ceza Mahkemesi'nde görülecek olan Santi davasında iddianame resmen sunuldu; eski Başsavcı Kostas Kliridis ve Yunanistan Başbakanlık Müsteşarı Yorgos Milonakis gibi isimler tanık listesinde yer alıyor.",
+   "p": [
+    "Lefkoşa Ağır Ceza Mahkemesi'nde görülecek olan ve kamuoyunda 'Santi' davası olarak bilinen süreçte iddianame resmen sunuldu. Toplam 101 suçlamanın yer aldığı iddianamede, 73 suçlama araştırmacı yazar Makarios Drusiotis'e, 28 suçlama ise 'Santi' olarak tanınan Kiriaki Kiriaku'ya yöneltildi. Mahkemeye sunulan 44 kişilik tanık listesinde eski Başsavcı Kostas Kliridis ve iddiaların gündeme geldiği dönemde Yunanistan Başbakanlık Müsteşarı olan Yorgos Milonakis gibi dikkat çeken isimler bulunuyor.",
+    "Yunanistan Başbakanı Kiriakos Miçotakis'in yakın çalışma arkadaşı olan Yorgos Milonakis'in tanık listesinde yer alması büyük ilgi uyandırdı. Milonakis, daha önce şahsına atfedilen telefon görüşmeleri ve yazışmaların sahte olduğunu savunarak Yunanistan Yargıtay Başsavcılığı'na suç duyurusunda bulunmuştu. Polis soruşturması sonucunda, söz konusu ses kayıtlarındaki kişinin Milonakis olmadığı tespit edilmişti; bu nedenle Milonakis'in mahkemedeki ifadesi, delillerin gerçekliği açısından kritik önem taşıyor.",
+    "Tanık listesinde yargı dünyasından da çok sayıda isim bulunuyor. Eski Yüksek Mahkeme Başkanı Mironas Nikolatos, eski Yüksek Mahkeme Başkanı Stelios Natanael, Yüksek Anayasa Mahkemesi yargıcı Stalo Haciyanni ve kıdemli bölge yargıcı Marinos Mitidis listede yer alan isimler arasında. Ayrıca, eski yargıç Mihalakis Hristodulu ve eşi Stalo Haciyanni de, Drusiotis'in iddialarıyla bağlantılı olarak mahkemede dinlenebilecek isimler arasında gösteriliyor.",
+    "Siyasi ve hukuki çevrelerden de önemli isimler tanık listesine dahil edildi. Eski AKEL Genel Sekreteri Andros Kiprianu, Drusiotis'in Yorgos Savvidis'in Başsavcılık görevine atanmasıyla ilgili iddiaları üzerine ifade vermişti ve bu iddiaları kesin bir dille reddetmişti. Ayrıca milletvekili Nikos Tornaritis ile hukukçular Polıs Poliviu ve Kostis Efstathiu da tanıklar arasında yer alıyor. Eski Avrupa Parlamentosu üyesi Dimitris Papadakis ve Morfakis Solomonidis de listede bulunan diğer isimler olarak öne çıkıyor.",
+    "Listede ayrıca eski Posta Dairesi Müdürü Andreas Grigoriu ile Adli Tıp Servisi Başkanı Dr. Angeliki Papetta da bulunuyor. Drusiotis'in iddialarına konu olan Kiriaki Kiriaku'nun istihdam koşulları ve sağlık durumuyla ilgili süreçlerin bu isimlerin ifadeleriyle aydınlatılması bekleniyor. Öte yandan, avukat Hristos Triantafillidis de tanıklar arasında yer alırken, avukat Nikos Kliridis'in tanık listesinde yer almaması dikkat çekti; ancak kendisinin savunma tanığı olarak çağrılması ihtimal dışı değil.",
+    "Davanın duruşma süreci 28 Ocak 2027 tarihine ertelendi. Savunma tarafı, ek delillerin açıklanması yönündeki taleplerine yanıt bekliyor. İki sanık henüz suçlamalara yanıt vermedi ve masumiyet karinesi gereği suçsuz kabul ediliyorlar."
+   ],
+   "n": [
+    "Dava, Rum Yönetimi'ndeki üst düzey yargı ve siyaset mensuplarının karıştığı iddiaların gerçekliğini ortaya koyması açısından büyük önem taşıyor.",
+    "İddianamede yer alan 101 suçlama, ifade özgürlüğü ile kişilik hakları arasındaki sınırların yargı önünde tartışılacağı kapsamlı bir süreci işaret ediyor.",
+    "Yunanistan ve Güney Kıbrıs arasındaki siyasi bağlantıları da içine alan iddialar, davanın uluslararası boyutta da takip edilmesine neden oluyor."
+   ],
+   "t": "2026-12-15T14:32:41.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/09/santi_droysiotis.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-10wv522"
+   ]
+  },
+  {
+   "id": "gn-xxuw7",
+   "kat": "Güney",
+   "b": "Acil durum butonlu sağlık uygulaması ocak ayında kullanıma sunuluyor",
+   "s": "Güney Kıbrıs'ta sağlık hizmetlerini dijitalleştirmeyi hedefleyen myHealth uygulaması, acil durum butonu ve merkezi erişim imkanıyla ocak ayında vatandaşlarla buluşacak.",
+   "p": [
+    "Rum Sağlık Bakanı Neofitos Hristodulidis, salı günü yaptığı açıklamada, kullanıcıların konumlarını seçtikleri kişilerle paylaşmalarına olanak tanıyan acil durum butonuna sahip yeni bir mobil sağlık uygulamasının ocak ayında halkın kullanımına açılacağını duyurdu.",
+    "Bakan Hristodulidis, myHealth isimli uygulamanın sağlık sektöründeki dijitalleşme çalışmaları kapsamında geliştirildiğini belirterek, uygulamanın temel sağlık hizmetlerine telefondan 'kolay ve güvenli erişim' sağlayacağını ifade etti.",
+    "Uygulamanın ilk aşamasında vatandaşlar, devletin resmi portalı olan CY Login üzerinden sisteme giriş yapabilecekler. Bu girişin ardından kullanıcılar, ihtiyaç duydukları doktorları ve eczaneleri arayıp bulma imkanına sahip olacaklar.",
+    "Projenin geliştirilme süreci, Sağlık Sigortası Örgütü (HIO), Rum Sağlık Bakanlığı ve Araştırmadan Sorumlu Bakan Yardımcılığı'nın iş birliğiyle yürütülüyor. Çalışmaların koordineli bir şekilde ilerlediği ve uygulamanın teknik altyapısının bu kurumlar tarafından hazırlandığı belirtildi.",
+    "Salı günü gerçekleştirilen görüşmelerde ayrıca yaklaşık bir yıldır Güney Kıbrıs'ta faaliyet gösteren ve 11 ülke arasında sağlık bilgilerinin güvenli bir şekilde paylaşılmasına olanak tanıyan Avrupa ağı MyHealth@EU da ele alındı.",
+    "Mevcut hizmetler kapsamında hastaların alerjileri, kronik hastalıkları, kullandıkları ilaçlar ve reçete geçmişleri gibi özet bilgileri sistem üzerinden görüntülenebiliyor. Bakanlık, bu sisteme tıbbi raporlar, laboratuvar sonuçları, taramalar ve hastane taburcu belgelerinin de eklenmesi için çalışmaların sürdüğünü kaydetti."
+   ],
+   "n": [
+    "Vatandaşların acil durumlarda konumlarını hızlıca paylaşabilmesi sayesinde güvenlik ve sağlık müdahale hızı artırılıyor.",
+    "Sağlık verilerinin dijitalleşmesi, hastaların tıbbi geçmişlerine ve gerekli hizmetlere daha kolay ulaşmasını sağlıyor.",
+    "Avrupa ağıyla entegrasyon, sınır ötesi sağlık hizmetlerinde veri paylaşımını ve tedavi süreçlerini kolaylaştırıyor."
+   ],
+   "t": "2026-12-15T14:29:26.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/phone-social-media.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-xxuw7"
+   ]
+  },
+  {
+   "id": "gn-1379kr8",
+   "kat": "Güney",
+   "b": "Constantinou Bros Hotels 2026 yılı için kâr düşüşü bekliyor",
+   "s": "Constantinou Bros Hotels Public Company Ltd, 2026 yılı finansal sonuçlarının bir önceki yıla göre daha düşük gerçekleşeceğini öngördüğünü duyurdu.",
+   "p": [
+    "Constantinou Bros Hotels Public Company Ltd, 2026 yılına ilişkin finansal beklentilerini güncelledi. Şirket, yılın ilk 11 ayındaki performansını ve aralık ayı projeksiyonlarını değerlendirdikten sonra, 2026 yılı finansal sonuçlarının 2025 yılına kıyasla daha düşük seviyede kalmasının beklendiğini açıkladı.",
+    "Salı günü Kıbrıs Menkul Kıymetler Borsası'na (CSE) yapılan resmi bildirimde, şirketin yönetim kurulu mevcut finansal verilerin yıl sonu sonuçlarının 2025 yılı rakamlarının altında kalacağına işaret ettiğini belirtti. Bu değerlendirme, 30 Kasım 2026 tarihine kadar olan finansal performansın analizi ve yılın son ayı için yapılan tahminler temel alınarak hazırlandı.",
+    "Yönetim kurulu, 11 aylık döneme ait sonuçların detaylı bir şekilde incelendiğini ifade etti. Bu ön bildirim, Kıbrıs Menkul Kıymetler Borsası ile Kıbrıs Menkul Kıymetler ve Borsa Komisyonu'nun (CySEC) kural ve düzenlemelerine uygun olarak gerçekleştirildi.",
+    "Şirket tarafından yapılan açıklamada, bu bilgilendirmenin temel amacının hissedarları ve yatırımcıları şirketin beklenen finansal performansı hakkında mümkün olduğunca şeffaf bir şekilde bilgilendirmek olduğu vurgulandı.",
+    "Bununla birlikte, yayınlanan duyuruda beklenen düşüşe dair herhangi bir somut rakam verilmedi. Ayrıca, zayıf finansal sonuçların arkasında yatan temel faktörler veya kârlılığın ne oranda etkileneceğine dair detaylı bir açıklama yapılmadı.",
+    "Söz konusu açıklama, şirketin yıl sonu finansal sonuçlarının tam raporunun yayınlanmasından önce yapılan ön değerlendirme niteliği taşıyor."
+   ],
+   "n": [
+    "Yatırımcılar için şirketin 2026 yılındaki finansal sağlığı ve kârlılık beklentileri hakkında önemli bir gösterge sunmaktadır.",
+    "Borsa düzenlemeleri gereği yapılan bu bildirim, piyasa şeffaflığı ve yatırımcıların bilgilendirilmesi açısından kritik bir süreçtir."
+   ],
+   "t": "2026-12-15T14:27:12.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/financial-results-1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1379kr8"
+   ]
+  },
+  {
+   "id": "gn-14cpjf3",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs genelinde polis operasyonu: 7 gözaltı ve 183 trafik cezası",
+   "s": "Güney Kıbrıs'ta suçla mücadele kapsamında düzenlenen koordineli operasyonlarda 7 kişi gözaltına alınırken, trafik denetimlerinde 183 ihlal tespit edildi.",
+   "p": [
+    "Güney Kıbrıs genelindeki kentsel bölgelerde, suçun önlenmesi ve kamu düzeninin sağlanması amacıyla düzenlenen koordineli polis operasyonları ve devriyeleri sırasında 7 kişi çeşitli suçlardan dolayı gözaltına alındı. Emniyet birimleri tarafından yapılan açıklamada, gözaltına alınan şahısların yasa dışı yollarla hırsızlık aleti bulundurma, yasa dışı mal tasarrufu ve Güney Kıbrıs topraklarında izinsiz ikamet etme gibi suçlarla bağlantılı olduğu belirtildi.",
+    "Operasyonlar kapsamında polis ekipleri toplam 480 aracı durdurarak kontrol etti ve araçlarda bulunan 612 kişinin kimlik kontrollerini gerçekleştirdi. Ayrıca, suç unsurlarının tespiti amacıyla 23 farklı iş yeri ve mekanda denetim yapıldı; bu mekanlarda herhangi bir yasal aykırılığa rastlanmadığı ve ceza kesilmediği ifade edildi.",
+    "Trafik güvenliğini sağlamaya yönelik yapılan denetimlerde ise toplam 183 trafik kuralı ihlali tespit edilerek ceza kesildi ve 8 ayrı trafik suçuyla ilgili soruşturma başlatıldı. Yapılan kontroller sonucunda 8 araca el konularak trafikten men edildiği açıklandı. Trafik cezalarının 42'sinin hız sınırının aşılması nedeniyle uygulandığı belirtildi.",
+    "Alkol ve uyuşturucu denetimlerinde de ciddi ihlaller saptandı. Toplam 21 alkol testinin yapıldığı denetimlerde, iki sürücünün alkollü araç kullandığı tespit edilerek haklarında yasal işlem başlatıldı. Ayrıca, üç uyuşturucu testinden birinin pozitif sonuç verdiği kaydedildi.",
+    "Polis teşkilatı, suçun önlenmesi ve bastırılmasına yönelik bu tür operasyonların günlük olarak devam edeceğini duyurdu. Artırılmış polis varlığı ve hedeflenen denetimlerle, ciddi suç eylemlerinin engellenmesi, vatandaşların korunması ve kamu düzeninin tesis edilerek toplumdaki güvenlik algısının güçlendirilmesi hedefleniyor."
+   ],
+   "n": [
+    "Trafik denetimlerinin sıkılaştırılması, sürücülerin kurallara uyumunu artırarak yol güvenliğini doğrudan etkiliyor.",
+    "Düzenli polis operasyonları, suç oranlarının düşürülmesinde ve kamu düzeninin korunmasında caydırıcı bir rol oynuyor."
+   ],
+   "t": "2026-12-15T14:24:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575638/astynomia_peripoliko_lemessos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-14cpjf3"
+   ]
+  },
   {
    "id": "gn-sah0lb",
    "kat": "Güney",
@@ -95,6 +192,30 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-14rv0j1"
+   ]
+  },
+  {
+   "id": "gn-4jsods",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta ani ölümlerin soruşturulmasında 'İstor' planı dönemi",
+   "s": "Rum Adalet ve Sağlık Bakanlıkları, ani ve şüpheli ölümlerin soruşturulması sürecini hızlandırmak ve iyileştirmek amacıyla 'İstor' adlı yeni bir operasyonel eylem planı hazırladı.",
+   "p": [
+    "Güney Kıbrıs'ta ani ve doğal olmayan ölümlerin soruşturulma süreçlerini yeniden düzenleyen 'İstor' adlı operasyonel eylem ve iş birliği planı, Rum Adalet ve Kamu Düzeni Bakanlığı'nda gerçekleştirilen üçüncü bakanlıklar arası toplantıda sunuldu. Toplantı, Adalet Bakanlığı ile Sağlık Bakanlığı yetkililerinin katılımıyla gerçekleştirildi ve adli tıp hizmetlerinin daha etkin yürütülmesi hedeflendi.",
+    "Söz konusu planın hazırlık süreci, iki bakanın 2 Aralık tarihinde gerçekleştirdiği önceki toplantıda belirledikleri 20 Aralık 2026 tarihli son teslim tarihinden önce tamamlandı. Bakanlar, tespit edilen sorunların çözümü konusunda verdikleri ortak taahhüde sadık kalarak planın belirlenen süreden önce bitirilmesini sağladı.",
+    "Yeni hazırlanan operasyonel plan, ani ölümlerin ardından izlenecek prosedürleri, her bir kurumun görev ve sorumluluklarını net bir şekilde tanımlıyor. Ayrıca, vakaların yönetimi sırasında yaşanabilecek gecikmelerin, yetki karmaşalarının ve boşlukların önlenmesi amacıyla kurumlar arası koordinasyon ve iş birliği çerçevesi de bu planla belirlenmiş oldu.",
+    "Plan, incelenmesi ve gerekli görülen görüş veya önerilerin sunulması amacıyla ilgili tüm birimlere iletildi. İlgili birimlerin hafta sonuna kadar yapacakları geri bildirimlerin ardından planın son hali verilecek ve iki bakan tarafından ortaklaşa onay için Bakanlar Kurulu'na sunulacak.",
+    "İki bakanlığın ortak hedefi, her bir vakada zamanında, eksiksiz ve bilimsel olarak kanıtlanmış bir soruşturma yürütülmesini sağlamaktır. Bu süreçte, hayatını kaybeden kişilere ve ailelerine gösterilmesi gereken saygının en üst düzeyde tutulması temel öncelik olarak belirlendi."
+   ],
+   "n": [
+    "Ani ve şüpheli ölümlerdeki bürokratik gecikmelerin ve yetki karmaşasının önüne geçilmesi hedefleniyor.",
+    "Adli tıp süreçlerinin bilimsel standartlara uygun, daha hızlı ve şeffaf bir şekilde yürütülmesi amaçlanıyor.",
+    "Vefat eden kişilerin aileleri için hassas olan soruşturma sürecinde mağduriyetlerin azaltılması planlanıyor."
+   ],
+   "t": "2026-12-15T14:06:18.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/nekrotomeio-e1782382832416.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-4jsods"
    ]
   },
   {
@@ -5106,125 +5227,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1psgwj7"
-   ]
-  },
-  {
-   "id": "gn-1ypc3gf",
-   "kat": "Güney",
-   "b": "Rum Meclisinde 2027 bütçe maratonu: Muhalefetin itirazlarına rağmen onay bekleniyor",
-   "s": "Rum Temsilciler Meclisinde başlayan 2027 bütçe görüşmelerinde muhalefet partileri makroekonomik verilerle halkın refahı arasındaki uçurumu eleştirirken, bütçenin çarşamba günü onaylanması bekleniyor.",
-   "p": [
-    "Rum Temsilciler Meclisinde üç gün sürecek 2027 bütçesi görüşmeleri pazartesi günü başladı ve çarşamba günü yapılacak oylamayla bütçenin kabul edilmesi öngörülüyor. Rum Yönetimi 2027 yılı için 14,4 milyar avroluk bir harcama planlarken, kamu maaş bordrosu için 3,75 milyar avro, kalkınma harcamaları için 1,1 milyar avro ve sosyal harcamalar için bu yıla göre yüzde 1,3 artışla 2,3 milyar avro ayrıldı. Ekonomik tahminlere göre gayrisafi yurt içi hasılanın (GSYİH) bu yıl yüzde 3,1, 2027'de yüzde 2,9 büyüyeceği hesaplanırken; 2025'te yüzde 0,8 olan yıllık enflasyonun 2026'da yüzde 4'e yükselip 2027'de yüzde 2,5'e gerilemesi, kamu borcunun GSYİH'ye oranının bu yıl yüzde 48,9'a inmesi ve 2026-2029 döneminde işsizliğin yüzde 3,8 seviyesinde kalması bekleniyor.",
-    "Bütçe oturumunda konuşan ana muhalefet AKEL Genel Sekreteri Stefanos Stefanu, resmi kayıtları inkâr etmediklerini ancak tablonun diğer ekonomik ve sosyal göstergelerle birlikte ele alınması gerektiğini belirtti. Stefanu, “Bunlar, toplumun ve genel olarak ekonominin karşı karşıya olduğu birçok sorunu vurgulayan olumsuz bir duruma işaret ediyor; ekonomi büyüyor olabilir ancak toplum refaha kavuşmuyor” dedi. Güney Kıbrıs'ta 167 bin kişinin yoksulluk veya sosyal dışlanma riski altında bulunduğunu vurgulayan Stefanu, nüfusun üçte birinden fazlasının geçinmekte zorlandığını, her üç kişiden birinin beklenmedik bir harcamayı karşılayamayacağını ve çalışanların üçte birinin brüt 1.500 avrodan az kazandığını kaydetti. Stefanu ayrıca, 2014-2024 yılları arasında GSYİH neredeyse iki katına çıkarken ortalama maaşların yalnızca yüzde 31, hanehalkı reel kullanılabilir gelirinin ise AB genelindeki yüzde 20'yi aşan artışa kıyasla sadece yüzde 3 arttığını, 2022 verilerine göre en zengin yüzde 10'luk kesimin servetin yaklaşık üçte ikisine sahipken en yoksul yüzde 50'nin yalnızca yüzde 4,1 pay alabildiğini aktardı.",
-    "Hükümeti destekleyen DİKO'nun Genel Başkanı Nikolas Papadopulos ise ekonominin durumunu “bir başarı öyküsü, adeta bir mucize” olarak niteleyerek ekonominin tarihin en iyi seviyesinde olduğunu savundu. Hayat pahalılığını ve kırılgan haneler için sosyal koruma ağının genişletilmesi gerektiğini kabul eden Papadopulos, olumlu tablonun tamamen göz ardı edilmesini kabul etmeyeceğini dile getirdi. Eleştirilerini önceki Nikos Anastasiadis yönetimi döneminde duraksayan Vasiliko'daki LNG projesine yönelten Papadopulos, “Yirmi yıldır doğal gaz bekliyoruz; oysa 20 yıl boyunca daha ucuz elektriğe sahip olabilirdik” dedi. Güney Kıbrıs ile Yunanistan elektrik şebekelerini birbirine bağlayacak Great Sea Interconnector (GSI) projesini hararetle savunan Papadopulos, kablonun sağlayacağı 500 ila 1.000 megavatlık ek kapasiteyle elektrik açığı sorununu çözeceğini belirterek “Başka ne alternatif var, mum mu almaya başlayalım?” ifadelerini kullandı.",
-    "Alma lideri ve eski Sayıştay Başkanı Odiseas Mihailidis ise GSYİH büyümesini teslim etmekle birlikte bunun gelecekteki refah için bir teminat olmadığını dile getirdi. Geleceğin kalkınma koşullarının üretkenlik, altyapı, araştırma ve inovasyona yatırım yapılarak hazırlanması gerektiğini vurgulayan Mihailidis, kamu ihalelerinde meclis denetiminin artırılmasını talep etti. Partisinin başkanlık sarayının danışmanlık hizmeti alımı gibi harcamalarını sınırlandırmak için bütçeye değişiklik önergeleri sunduğunu söyleyen Mihailidis, “Vergi mükellefleri, hükümetin halkla ilişkiler faaliyetlerini ve esasında başkanın seçim kampanyasını finanse etmemelidir” şeklinde konuştu. Bu yıl meclise giren Doğrudan Demokrasi Partisi Milletvekili Diana Konstandinidis de yolsuzluk ve hesap vermezlikten bıkan kesimleri temsil ettiklerini ifade ederek; konut arzının 10 bin adet artırılması, asgari emekli maaşının 1.088 avroya yükseltilmesi, kalabalık aileler ile öğrencilere yardımların artırılması ve yapay zekâya yönelik özel bir meclis komitesi kurulması hedeflerini paylaştı.",
-    "ELAM lideri Hristos Hristu ise geçmişteki hatalı stratejiler neticesinde tırmanan enerji maliyetlerinin enflasyonu körüklediğine değinerek, halkın yüksek faturaların yanı sıra verilen sözlerin tutulmaması ve devletin sürekli geç kalması sebebiyle öfkeli olduğunu, ülkede bir güven krizi yaşandığını söyledi. Düzensiz göçün sınırlandırılması yönündeki hükümet adımlarını olumlu bulduğunu ancak rehavete kapılmamak gerektiğini belirten Hristu, her şehirde gettolar oluştuğunu ve şiddet vakalarının sürdüğünü savundu. Limasol'da kuryelere yapılan saldırıların ELAM'a mal edilmek istendiğini ancak polisin yakaladığı faillerin yabancı uyruklular olduğunu öne süren Hristu'nun konuşmasının yanı sıra, Meclis Maliye Komitesinin bütçe raporu da dikkat çekti. Raporda; Vasiliko'daki LNG projesi, kamu kurumları aracılığıyla geçmişte verilen batık krediler, kamu kuruluşlarının sürdürülemez durumdaki emeklilik fonları, aleyhte sonuçlanabilecek yargı süreçleri ve devlet sağlık hizmetleri örgütü OKYPY'nin açıklarının finanse edilme riski temel mali tehditler olarak sıralandı."
-   ],
-   "n": [
-    "2027 bütçesi Güney Kıbrıs için 14,4 milyar avroluk harcama öngörürken, kamu maaşları ve kalkınma payları ekonomik dengeleri şekillendirecek.",
-    "Büyüme rakamlarına rağmen nüfusun üçte birinin geçim sıkıntısı çekmesi ve gelir adaletsizliği, meclis görüşmelerindeki temel çatışma alanını oluşturuyor.",
-    "Vasiliko LNG tesisi ve GSI elektrik kablosu projelerindeki gecikmeler, Güney Kıbrıs'ın enerji maliyetleri ve mali disiplini üzerinde risk yaratmayı sürdürüyor."
-   ],
-   "t": "2026-12-14T17:45:20.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/06/House-plenum-voting-session-2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1ypc3gf"
-   ]
-  },
-  {
-   "id": "gn-i9mwvm",
-   "kat": "Güney",
-   "b": "Baf bölgesindeki balıkçılara yangınla mücadele eğitimi verildi",
-   "s": "Baf'taki balıkçılara, teknelerde çıkabilecek yangınlara karşı hazırlıklı olmaları ve müdahale becerilerini geliştirmeleri amacıyla uygulamalı eğitim verildi.",
-   "p": [
-    "Baf bölgesinde faaliyet gösteren balıkçılara yönelik, teknelerde meydana gelebilecek yangın olaylarına karşı hazırlıklı olmalarını sağlamak amacıyla uygulamalı bir eğitim gerçekleştirildi. 14 Aralık 2026 tarihinde düzenlenen bu çalışma, denizdeki acil durumlara karşı balıkçıların müdahale kapasitesini artırmayı hedefliyor.",
-    "Baf Afrodit Kalkınma Şirketi tarafından yapılan açıklamada, eğitimin temel odağının bir balıkçı teknesinde yangın çıkması durumunda gösterilmesi gereken hızlı ve doğru tepkiler olduğu belirtildi. Uygulamalı tatbikatta, bu tür tehlikeli durumların yönetilmesi ve en önemlisi insan hayatının korunması için atılması gereken adımlar üzerinde duruldu.",
-    "Balıkçıların mesleklerini daha güvenli bir şekilde icra edebilmeleri için gerekli bilgi ve becerileri kazanmalarını amaçlayan eğitim programı devam ediyor. Yetkililer, deniz güvenliğinin bir öncelik olduğunu vurgulayarak, bu tür eğitim yatırımlarının acil durumların önlenmesinde ve yönetilmesinde kritik bir rol oynadığını ifade etti.",
-    "Söz konusu faaliyet, Baf Afrodit Kalkınma Şirketi tarafından, Balıkçılık ve Deniz Araştırmaları Dairesi Ara Birimi ve Genel Kalkınma Müdürlüğü ile iş birliği içinde yürütülüyor. Eğitim, Avrupa Birliği'nin eş finansmanıyla desteklenen 2021-2027 Deniz, Balıkçılık ve Su Ürünleri Programı kapsamında gerçekleştiriliyor.",
-    "Yapılan açıklamada, bu girişimin temel mesajının denizdeki insan hayatını korumak adına bilgi, eğitim ve hazırlıklı olma gerekliliği olduğu vurgulandı. Balıkçıların becerilerinin güçlendirilmesinin, denizdeki güvenliğin sağlanması adına atılmış önemli bir adım olduğu kaydedildi."
-   ],
-   "n": [
-    "Denizcilik faaliyetlerinde acil durum yönetimi ve yangın güvenliği bilincinin artırılması.",
-    "Avrupa Birliği destekli programlarla yerel balıkçıların mesleki yetkinliklerinin geliştirilmesi.",
-    "Deniz kazalarında can güvenliğini ön planda tutan önleyici tedbirlerin yaygınlaştırılması."
-   ],
-   "t": "2026-12-14T17:45:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575217/fb_img_1797269725936.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-i9mwvm"
-   ]
-  },
-  {
-   "id": "gn-1wtt771",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kuaför ve spor salonlarına kayıt dışı istihdam denetimi",
-   "s": "Rum Çalışma ve Sosyal Güvenlik Bakanlığı, Aralık ayı boyunca kuaför, berber ve spor salonlarında kayıt dışı istihdam ile çalışma yasalarına uyumu denetleyecek.",
-   "p": [
-    "Rum Çalışma ve Sosyal Güvenlik Bakanlığı Denetim Servisi, Aralık 2026 ayı içerisinde Güney Kıbrıs genelinde kuaför, berber ve spor salonlarına yönelik kapsamlı denetimler gerçekleştirileceğini duyurdu. Söz konusu denetimlerin, kayıt dışı istihdamla mücadele ve temel iş hukuku mevzuatlarına uyumun sağlanması amacıyla yürütüleceği belirtildi.",
-    "Denetim Servisi tarafından yapılan açıklamada, bu kampanyanın temel amacının ilgili ekonomik faaliyetlerde bulunan tüm tarafların, kayıt dışı istihdamın sonuçları ve yasal düzenlemelere uyulmaması durumunda karşılaşılabilecek yaptırımlar konusunda bilinçlendirilmesi olduğu vurgulandı. Denetimler kapsamında sadece kayıt dışı çalışma değil, aynı zamanda maaş, çalışma saatleri ve haftalık izin gibi temel istihdam koşullarının yerine getirilip getirilmediği de kontrol edilecek.",
-    "İlgili mevzuat hükümleri uyarınca, Sosyal Sigortalar Dairesi'ne kayıtlı olmayan bir çalışanın tespit edilmesi durumunda, ihlalin tespit edildiği ay için her bir çalışan başına 1000 Euro idari para cezası uygulanacak. Bu ceza miktarı, altı ay boyunca her ay 500 Euro artış gösterecek şekilde düzenlenmiştir.",
-    "Kayıt dışı istihdam ihlalinin iki yıl içerisinde ikinci kez tekrarlanması durumunda, 1000 Euro olan ceza miktarı 2000 Euro'ya yükselecek. Üçüncü ve sonraki tekrarlarda ise ceza miktarı 3000 Euro'ya çıkacak; ancak işverenin ihlal süresinin daha kısa olduğunu kanıtlaması durumunda bu miktar değişebilecek. İhlal süresinin daha uzun olduğunun kanıtlanması halinde ise ceza, gerçek ay sayısı ile çarpılarak katlanacak.",
-    "Denetim Servisi, vatandaşlara kayıt dışı istihdam veya çalışma koşullarının ihlali ile ilgili şikayet ve ihbarlarını 77778577 numaralı Güney Kıbrıs geneli telefon hattına iletebileceklerini hatırlattı. Şikayetlerin hem isimli hem de isimsiz olarak yapılabileceği ifade edildi."
-   ],
-   "n": [
-    "İşletme sahiplerinin ağır idari para cezalarıyla karşılaşmamaları için yasal yükümlülüklerini yerine getirmeleri önem arz etmektedir.",
-    "Çalışanların haklarının korunması ve kayıt dışı ekonominin önlenmesi adına denetimlerin sıkılaştırılması, çalışma hayatındaki standartları doğrudan etkilemektedir."
-   ],
-   "t": "2026-12-14T17:42:47.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/04/kommotiria_ID_924701.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1wtt771"
-   ]
-  },
-  {
-   "id": "gn-2pbwot",
-   "kat": "Güney",
-   "b": "AKEL Genel Sekreteri Stefanos Stefanu'dan 2027 bütçesine sert eleştiri",
-   "s": "AKEL Genel Sekreteri Stefanos Stefanu, Rum Yönetimi'nin 2027 bütçesinin vizyonsuz olduğunu belirterek, hükümetin ekonomik politikalarının halkı yoksulluğa sürüklediğini savundu.",
-   "p": [
-    "AKEL Genel Sekreteri Stefanos Stefanu, Rum Temsilciler Meclisi'nde başlayan üç günlük bütçe görüşmeleri sırasında yaptığı konuşmada, partisinin 2027 bütçesine 'hayır' oyu vereceğini açıkladı. Stefanu, bu kararın mali istikrara karşı çıkmak anlamına gelmediğini, aksine sürdürülebilir bir kalkınma ve toplumun geneline yayılan bir refah arayışı olduğunu vurguladı. Hükümetin mevcut ekonomik modelinin bağımlılıkları ve yapısal zayıflıkları yeniden ürettiğini belirten Stefanu, bu yaklaşımın toplumu yoksulluk ve güvensizliğe terk ettiğini ifade etti.",
-    "Stefanu, hükümetin ekonomik başarı iddialarına karşın, 167 bin kişinin yoksulluk veya sosyal dışlanma riskiyle karşı karşıya olduğunu belirtti. Üç kişiden birinin aylık geçimini sağlamakta zorlandığını, çalışanların üçte birinin 1.500 euronun altında brüt maaş aldığını ve yaşlıların da gelir yoksulluğu tehdidi altında olduğunu hatırlattı. Hükümetin AB'nin mali kısıtlamalarını gerekçe gösterdiğini ancak vergi ve kaynak dağılımı konusundaki önceliklerin tamamen hükümetin sorumluluğunda olduğunu söyleyen Stefanu, Hristodulidis hükümetinin bu konuda başarısız olduğunu savundu.",
-    "Ekonomik büyümenin turizm, inşaat ve yabancı sermaye gibi dış faktörlere aşırı bağımlı olduğunu belirten Stefanu, yerli üretim tabanının güçlendirilmediğine dikkat çekti. 2017 yılında Gayri Safi Yurtiçi Hasıla'nın (GSYİH) yüzde 97'sine denk gelen ulusal gelirin, 2025 yılında yüzde 85,7'ye gerilediğini belirten Stefanu, Güney Kıbrıs'ta üretilen gelirin büyük kısmının ülkede kalmadığını vurguladı. Enerji politikalarına da değinen Stefanu, Vasiliko'daki skandalı hatırlatarak, Hristodulidis hükümetinin sorunları çözmek yerine durumu daha da karmaşık hale getirdiğini ifade etti.",
-    "GSI (Büyük Deniz Elektrik Hattı) projesiyle ilgili hükümete 'nihayet organize olun' çağrısında bulunan Stefanu, hükümetin çelişkili açıklamalar yaptığını belirtti. Sosyal politikaları eleştiren Stefanu, çocuk ödeneğindeki artışın bir çocuklu aileler için aylık sadece altı euroya denk geldiğini, gıda fiyatlarının ise beş yılda yüzde 26,5 arttığını kaydetti. Konut politikası konusunda ise Hristodulidis'in seçim vaadi olan Devlet Konut Kurumu'nun kurulmadığını ve 2017'de bankaya dönüştürülen Konut Finansman Örgütü'nün asli görevini yapamadığını söyledi."
-   ],
-   "n": [
-    "Rum Yönetimi'nin 2027 bütçesine yönelik ana muhalefet partisinin temel eleştirilerini ve ekonomik vizyonunu ortaya koymaktadır.",
-    "Hükümetin enerji, konut ve sosyal politika alanlarındaki icraatlarına dair somut veriler ve eleştiriler içermektedir.",
-    "Yaklaşan başkanlık seçimleri öncesinde siyasi partilerin ekonomik vaatleri ve toplumsal sorunlara bakış açıları hakkında önemli ipuçları sunmaktadır."
-   ],
-   "t": "2026-12-14T17:41:11.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-166.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-2pbwot"
-   ]
-  },
-  {
-   "id": "gn-3pogvh",
-   "kat": "Güney",
-   "b": "AKEL Genel Sekreteri Stefanu'dan 2027 bütçesine ret: Vizyonsuz ve yönetici bir bütçe",
-   "s": "AKEL Genel Sekreteri Stefanos Stefanu, 2027 bütçesinin ekonomik kalkınma vizyonundan yoksun olduğunu belirterek, bütçeye ret oyu vereceklerini açıkladı.",
-   "p": [
-    "AKEL Genel Sekreteri Stefanos Stefanu, Rum Temsilciler Meclisi'nde gerçekleştirilen 2027 bütçe görüşmelerinde partisinin neden ret oyu kullanacağını açıkladı. Stefanu, bu kararın mali istikrarı reddetmek anlamına gelmediğini, aksine kaynakların daha adil dağıtılmasını ve farklı ekonomik önceliklerin benimsenmesini talep ettiklerini vurguladı.",
-    "Stefanu, mevcut bütçeyi 'vizyonsuz ve sadece yönetici' olarak nitelendirerek, hükümetin ekonomik başarı iddialarına rağmen toplumun büyük bir kesiminin yoksulluk, hayat pahalılığı ve güvensizlik ile karşı karşıya olduğunu ifade etti. Bir ekonominin başarısının sadece üretilen zenginlikle değil, bu zenginliğin halkın yaşam kalitesine yansımasıyla ölçülebileceğini belirten Stefanu, AKEL'in yaklaşan başkanlık seçimlerinde hükümet değişikliği ile ilerici bir değişim hedeflediğini dile getirdi.",
-    "Hükümetin ekonomik modelini eleştiren Stefanu, 167 bin vatandaşın yoksulluk veya sosyal dışlanma riski altında olduğunu, her üç çalışandan birinin brüt 1.500 euronun altında maaş aldığını ve her üç yaşlıdan birinin gelir yoksulluğu tehlikesiyle karşı karşıya olduğunu belirtti. Stefanu, Rum Yönetimi Başkanı Nikos Hristodulidis hükümetinin bu tablo karşısında 'sınıfta kaldığını' savunarak, hükümetin ekonomik başarı olarak sunduğu durumun binlerce aile için günlük bir hayatta kalma mücadelesi olduğunu söyledi.",
-    "Ekonomik büyümenin turizm, inşaat ve yabancı sermaye gibi dış faktörlere aşırı bağımlı olduğunu vurgulayan Stefanu, yerel üretim tabanının güçlendirilmediğini belirtti. 2017 yılında Gayri Safi Yurt İçi Hasıla'nın (GSYİH) yüzde 97'sine denk gelen ulusal gelirin 2025 yılında yüzde 85,7'ye gerilediğine dikkat çeken Stefanu, Kıbrıs'ta üretilen gelirin giderek daha büyük bir kısmının ülkede kalmadığını ifade etti.",
-    "Enerji politikalarına da değinen Stefanu, Vasiliko'daki skandala atıfta bulunarak hükümetin sorunları çözmek yerine daha da karmaşık hale getirdiğini savundu. Kamu altyapısının güçlendirilmesi, yenilenebilir enerji kaynaklarında halkın yararına bir geçiş ve elektrik kurumunun (AHK) bu süreçte etkin rol alması gerektiğini belirten Stefanu, enerji alanının spekülasyon alanı olmaması gerektiğini vurguladı.",
-    "Stefanu ayrıca, Kıbrıs'taki Rum mallarının gaspı konusuna değinerek, Aykut davası üzerinden yasal süreçlerin kararlılıkla işletilmesi gerektiğini savundu. Hükümetin su yönetimi, demografik sorunlar, emeklilik reformu ve konut politikalarındaki yetersizliklerini eleştiren Stefanu, AKEL'in bu sorunlara karşı somut çözüm önerileriyle hareket etmeye devam edeceğini belirtti."
-   ],
-   "n": [
-    "Ana muhalefet partisinin bütçeye karşı duruşu, Rum Yönetimi'nin ekonomik ve sosyal politikalarının gelecekteki yönünü belirleme potansiyeli taşıyor.",
-    "Stefanu'nun eleştirileri, halkın yaşadığı hayat pahalılığı ve yoksulluk sorunlarının siyasi gündemin merkezinde kalmaya devam edeceğini gösteriyor.",
-    "Enerji ve konut gibi stratejik alanlardaki politika farklılıkları, yaklaşan seçim sürecinde temel tartışma konularından biri olmaya aday."
-   ],
-   "t": "2026-12-14T17:31:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575211/screenshot_2026_12_14_194151.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-3pogvh"
    ]
   }
  ]
