@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-15T11:09:08.927Z",
+ "guncel": "2026-12-15T11:23:51.970Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-bfnfug",
+   "kat": "Güney",
+   "b": "Sandy davası 28 Ocak tarihine ertelendi",
+   "s": "Yazar ve gazeteci Makarios Drousiotis ile 'Sandy' olarak bilinen Kyriaki Kyriakou'nun yargılandığı dava, savunmanın ek delil talebi nedeniyle ertelendi.",
+   "p": [
+    "Lefkoşa Ceza Mahkemesi, yazar ve gazeteci Makarios Drousiotis ile 'Sandy' lakaplı Kyriaki Kyriakou'nun sanık olduğu yüksek profilli davayı 28 Ocak 2027 tarihine erteledi. Mahkeme, savunma tarafının ek delillerin açıklanması yönündeki talebine Hukuk Dairesi'nden gelecek yanıtı beklemek üzere bu kararı aldı.",
+    "Sanıklar, doğrudan yargılanmak üzere mahkemeye sevk edilmelerinin ardından ilk kez hakim karşısına çıktı. Söz konusu duruşmada sanıklardan henüz haklarındaki suçlamalara yanıt vermeleri istenmedi. Dava, sanıkların savunmalarını yapmaları için 28 Ocak günü saat 09.00'a ertelendi.",
+    "Duruşma sırasında savunma avukatları, etkili bir savunma hazırlığı için tüm delil materyallerine tam ve zamanında erişimin şart olduğunu belirterek ek delil talebinde bulundu. Drousiotis'in avukatı Lito Karoliou, 25 Kasım tarihinde Başsavcılığa bir mektup göndererek tüm delil materyallerinin açıklanmasını talep ettiğini mahkemeye bildirdi.",
+    "İddia makamını temsil eden Kıbrıs Cumhuriyeti Kıdemli Savcısı Elli Papagapiou, talep edilen materyallerin savunmaya iletilmesi için gerekli talimatları verdiğini belirtti. Papagapiou ayrıca, Hukuk Dairesi'nin davanın mümkün olan en kısa sürede görülmesini arzu ettiğini vurguladı.",
+    "Duruşmada iddianame ve tanık listesindeki değişiklikler de gündeme geldi. Lefkoşa Kaza Mahkemesi'ndeki ilk sevk sürecinde 43 olan tanık sayısı, bir kişinin daha eklenmesiyle 44'e yükseldi. Savunma tarafı ayrıca suçlamalarda yapılan değişikliklere de dikkat çekti.",
+    "İddianamede toplam 101 suçlama yer alırken, bunların 73'ü Drousiotis'e, 28'i ise Kyriakou'ya yöneltildi. Kyriakou'nun avukatlığını adli yardım kapsamında Robert Vrachimis üstleniyor. Mahkeme, her iki sanığın da 10 bin Euro'luk kefalet senedi imzalaması şartıyla serbest kalmasına karar verdi.",
+    "Sandy davası, gazeteci Makarios Drousiotis'in kamuoyuna taşıdığı iddialar etrafında şekilleniyor. Drousiotis, üst düzey isimlerin dahil olduğu bir 'Gül-Haç Kardeşliği'nin varlığını öne sürmüştü. Tecavüz ve yolsuzluk iddialarını da içeren bu suçlamalar soruşturulmaya devam ederken, iddiaların hedefindeki isimler suçlamaları reddediyor. Müfettişler, 'Sandy'ye atfedilen mesajlar, ses kayıtları ve video materyalleri dahil binlerce dijital dosyayı incelerken, bilgilerin gizlenmesiyle bağlantılı olduğu iddia edilen finansal işlemleri de değerlendiriyor."
+   ],
+   "n": [
+    "Dava, kamuoyunda geniş yankı uyandıran yolsuzluk ve 'Gül-Haç Kardeşliği' iddialarının hukuki sürecini belirlemesi açısından kritik önem taşıyor.",
+    "İddianamedeki 101 farklı suçlama, gazetecilik faaliyetleri ile yasal sınırlar arasındaki tartışmaları yeniden gündeme getiriyor.",
+    "Davanın seyri, dijital delillerin kullanımı ve ifade özgürlüğü ile kişisel haklar arasındaki denge konusunda emsal teşkil edebilir."
+   ],
+   "t": "2026-12-15T11:13:49.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/04/makariosdrousiotis-3-1024x790-1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-bfnfug"
+   ]
+  },
   {
    "id": "gn-co7q8v",
    "kat": "Güney",
@@ -73,6 +99,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1tb124m"
+   ]
+  },
+  {
+   "id": "gn-7sf111",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs merkezli dev kripto para dolandırıcılığı çökertildi",
+   "s": "Fransız yetkililer, Güney Kıbrıs üzerinden yürütülen ve Avrupa genelinde 48 milyon avroluk vurgun yapan bir kripto para dolandırıcılık şebekesini etkisiz hale getirdi.",
+   "p": [
+    "Fransız makamları, bu ayın başlarında Güney Kıbrıs'ta gerçekleştirilen bir operasyonla, Avrupa genelinde faaliyet gösteren devasa bir kripto para yatırım dolandırıcılığının çökertildiğini duyurdu. Fransa'daki savcılık birimleri, Avrupa çapında 2 bin 600 mağdurun tespit edildiğini ve bu kişilerin toplamda yaklaşık 48 milyon avro (51,6 milyon dolar) kaybettiğini açıkladı.",
+    "Troyes şehri savcılığına göre, mağdurların 600'ü Fransa'da bulunuyor ve bu kişilerin toplam zararı yaklaşık 11 milyon avro (11,8 milyon dolar) seviyesinde. Soruşturma süreci, Troyes savcılığının yanı sıra Güney Kıbrıs makamları, Avrupa Birliği'nin sınır ötesi adli iş birliği kuruluşu Eurojust ve Europol'ün ortak çalışmasıyla yürütüldü.",
+    "Savcı Isabelle Verissimo, kurumunun 2025 yaz aylarında yaklaşık 12 şikayet almasının ardından soruşturma başlattığını belirtti. Yapılan ilk incelemeler, fonların çeşitli sahte platformlar ve Polonya merkezli paravan şirketler aracılığıyla dolandırıcılık yoluyla ele geçirildiğini ortaya koydu. Söz konusu şirketlerin yöneticilerinin ise büyük oranda Güney Kıbrıs vatandaşları olduğu tespit edildi.",
+    "Lefkoşa ve Limasol'da 3 ile 8 Aralık tarihleri arasında gerçekleştirilen operasyonlarda, lüks eşyalar ve banka hesaplarını kapsayan 5,6 milyon avro ile 6,8 milyon avro arasında değer biçilen 'önleyici cezai el koyma' işlemleri yapıldı. Savcı Verissimo, AFP haber ajansına verdiği demeçte, olayla bağlantılı olarak yaklaşık 15 kişinin sorgulandığını ancak şu ana kadar herhangi bir tutuklama gerçekleşmediğini ifade etti.",
+    "Bu operasyon, hem Avrupa'da hem de dünya genelinde dijital varlıklarla bağlantılı suçlara yönelik denetimlerin arttığı bir dönemde gerçekleşti. Blockchain veri analiz şirketi TRM Labs'in verilerine göre, 2025 yılında siber suçlular yaklaşık 150 farklı olayda 2,87 milyar dolar değerinde kripto para çaldı.",
+    "Ekim ayında FBI, tarihin en büyük kripto para hırsızlığı olarak nitelendirilen Binance platformundaki 6,3 milyar dolarlık vurgundan Kuzey Kore yönetimi güdümündeki hackerları sorumlu tutmuştu. Kuzey Kore lideri Kim Jong Un'un kız kardeşi Kim Yo Jong ise bu iddiayı reddederek, suçlamayı 'Washington'un uzun süredir devam eden düşmanca politikasının bir uzantısı' olarak tanımlamıştı."
+   ],
+   "n": [
+    "Dijital varlıklar üzerinden gerçekleştirilen sınır ötesi dolandırıcılık yöntemlerinin karmaşıklığını ve yatırımcıların karşı karşıya olduğu riskleri gözler önüne sermektedir.",
+    "Güney Kıbrıs'ın uluslararası adli iş birliği süreçlerindeki rolünü ve Avrupa genelindeki finansal suçlarla mücadeledeki önemini vurgulamaktadır."
+   ],
+   "t": "2026-12-15T10:47:18.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/11/AP18072429600784.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-7sf111"
    ]
   },
   {
@@ -5188,57 +5238,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1pnnalz"
-   ]
-  },
-  {
-   "id": "gn-1bbcu48",
-   "kat": "Güney",
-   "b": "Limasol Ticaret ve Sanayi Odası'ndan sosyal sorumluluk ve çevre hamlesi",
-   "s": "Limasol Ticaret ve Sanayi Odası, aralık ayında gerçekleştirdiği gıda yardımı ve ağaç dikme etkinlikleriyle hem sosyal dayanışmaya hem de kentin çevresel gelişimine katkı sağladı.",
-   "p": [
-    "Limasol Ticaret ve Sanayi Odası (Evel), aralık ayında iki önemli toplumsal girişime öncülük etti. Oda, sosyal dayanışmayı ve çevresel duyarlılığı bir araya getirerek, gıda toplama kampanyası ve kentin kentsel çevresini iyileştirmeyi hedefleyen bir ağaç dikme etkinliği düzenledi.",
-    "Oda yönetimi, bu girişimlerin sadece yerel işletmelerin çıkarlarını temsil eden kurumsal rolün ötesine geçerek, geniş Limasol toplumuna destek olma taahhüdünü yansıttığını belirtti. Ayrıca, bölge genelinde sosyal refahı, çevre bilincini ve sürdürülebilir kalkınmayı teşvik eden projeleri desteklemeye devam ettiklerini vurguladı.",
-    "İlk girişim kapsamında, Limasol Belediyesi'nin Sosyal Market projesine beşinci kez destek verildi. Belediyenin Noel kampanyasının bir parçası olarak temel ihtiyaç maddeleri toplandı. Oda, \"Girişim her yıl giderek daha olumlu bir yanıt alıyor; daha fazla işletme temel ihtiyaç maddeleri ve hediye çekleri bağışlayarak bu çabayı benimsiyor\" açıklamasında bulundu.",
-    "Toplanan bağışlar, 11 Aralık tarihinde belediyenin Sosyal Marketine teslim edildi. Katılımcı işletmeler, ihtiyaç sahibi kişilere destek olmak amacıyla hem temel gıda ürünlerini hem de alışveriş çeklerini ulaştırdı.",
-    "İkinci girişim ise 12 Aralık tarihinde Kolonakiou Caddesi üzerinde gerçekleştirilen ağaç dikme etkinliği oldu. Kentsel yeşil alanları genişletmeyi ve çevre bilincini artırmayı amaçlayan proje, daha yeşil ve sürdürülebilir bir Limasol vizyonuna katkıda bulunmayı hedefledi. Etkinlik, Amathus Belediyesi ile iş birliği içinde ve Rum Turizm Bakan Yardımcılığı'nın desteğiyle organize edildi.",
-    "Etkinliğe Evel'in yanı sıra Limasol Turizm Geliştirme ve Tanıtma Şirketi (Etap Limasol), Mouskas Vakfı ve Foley’s Okulu katıldı. Ayrıca bölgedeki işletmeler, yerel sakinler ve öğrenciler de ağaç dikme faaliyetinde aktif rol aldı.",
-    "Oda, bu iki girişimin Limasol'un sadece ekonomik kalkınmasına değil, aynı zamanda sosyal refahına ve çevresel iyileşmesine katkıda bulunma niyetini gösterdiğini belirtti. Girişimciliğin, kurumsal sosyal sorumluluğun ve çevresel duyarlılığın bir arada yürütülebileceğini kanıtlayan tüm işletmelere, ortak kuruluşlara ve halka teşekkür edildi."
-   ],
-   "n": [
-    "İş dünyasının yerel sosyal yardım projelerine katılımının önemini vurgular.",
-    "Kentsel yeşil alanların artırılmasına yönelik kurumsal iş birliklerini gösterir.",
-    "Ekonomik faaliyetlerin sosyal sorumlulukla birleştirilmesinin toplumsal etkisini ortaya koyar."
-   ],
-   "t": "2026-12-14T13:44:10.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/gh4.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1bbcu48"
-   ]
-  },
-  {
-   "id": "gn-vlzifg",
-   "kat": "Güney",
-   "b": "ABD'den Güney Kıbrıs'a yönelik silah ambargosu muafiyetini 5 yıla çıkarma girişimi",
-   "s": "ABD Kongresi, Güney Kıbrıs'a uygulanan silah ambargosunun kaldırılmasına yönelik muafiyet süresini yıllık yerine beş yıllık periyotlara yaymayı hedefleyen savunma yasa tasarısını yeniden gündeme alıyor.",
-   "p": [
-    "ABD'li yasa yapıcılar, geçtiğimiz hafta yaşanan usule ilişkin bir engelin ardından, Güney Kıbrıs'a yönelik silah ambargosunu beş yıllık sürelerle kaldırmayı öngören savunma yasa tasarısını yeniden oylamaya hazırlanıyor. Temsilciler Meclisi Kurallar Komitesi, gelecek yıla ait ulusal savunma yetkilendirme yasasının önünü açmak amacıyla yerel saatle 23.00'te toplanacak. Söz konusu tasarı, geçtiğimiz Perşembe günü 197'ye karşı 224 oyla reddedilen usul oylamasının ardından tekrar değerlendirilecek.",
-    "Mevcut düzenleme, silah ambargosunun kaldırılmasına yönelik muafiyetin yıllık olarak yenilenmesini zorunlu kılıyor. Yeni tasarı ise bu süreyi beş yıla çıkararak, Güney Kıbrıs'ın savunma alımları planlamasında daha fazla güvenceye sahip olmasını amaçlıyor. Mevcut muafiyetin geçerlilik süresi ise önümüzdeki Eylül ayının sonuna kadar devam ediyor.",
-    "Askeri tedarik süreçlerinin karar aşamasından teslimat ve teknik desteğe kadar yıllar sürebilmesi nedeniyle, daha uzun süreli bir muafiyet büyük önem taşıyor. Bu düzenleme, Güney Kıbrıs'ın Milli Muhafız Ordusu'nu modernize etme planlarına ABD menşeli ekipmanları dahil etmesine ve kademeli olarak Rus silah sistemlerinden uzaklaşmasına olanak tanımayı hedefliyor. Ancak beş yıllık muafiyet, Güney Kıbrıs'ın kara para aklama ile mücadele reformları ve mali denetim konularında Washington ile iş birliğini sürdürmesi şartına bağlı kalmaya devam edecek.",
-    "Tasarı ayrıca Güney Kıbrıs'ın, Rus askeri gemilerinin yakıt ikmali ve bakım hizmetleri için limanlara erişimini engelleme yönündeki adımlarını sürdürmesini de şart koşuyor. Hem Demokratlar hem de Cumhuriyetçiler tarafından desteklenen bu hüküm, Temsilciler Meclisi ve Senato arasındaki müzakerelerden başarıyla geçerek onay şansını artırdı. Tasarının yasalaşması için her iki kanattan da geçmesi ve Başkan Donald Trump tarafından imzalanması gerekiyor.",
-    "Yasanın onaylanması durumunda, Başkan veya halefi, ABD ulusal güvenliği için gerekli görülen hallerde beş yıllık muafiyet yetkisini kullanabilecek. ABD, 1987 yılında yeniden birleşmeyi teşvik etmek amacıyla bu kısıtlamaları uygulamaya koymuştu; ancak bu adımın öngörülemeyen bir sonucu olarak Güney Kıbrıs Rus tedarikçilere yönelmiş ve Batılı müttefiklerle iş birliği sınırlı kalmıştı.",
-    "Eylül ayında yapılan son yıllık yenileme, Türkiye ve Kıbrıs Türk tarafının tepkisine yol açmış ve bu tür adımların bir silahlanma yarışını tetikleyebileceği uyarısında bulunulmuştu. Rum Yönetimi Başkanı Nikos Hristodulidis ise o dönemde yaptığı açıklamada, yenilemenin Güney Kıbrıs ile ABD arasındaki ilişkilerin, özellikle savunma ve güvenlik alanında güçlendiğine dair 'net bir mesaj' verdiğini ifade etmişti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın savunma envanterini Rus sistemlerinden ABD menşeli ekipmanlara dönüştürme sürecini hızlandırabilir.",
-    "ABD'nin bölgedeki askeri ve stratejik ortaklıklarını uzun vadeli bir çerçeveye oturtma niyetini ortaya koymaktadır.",
-    "Türkiye ve Kıbrıs Türk tarafının bölgedeki silahlanma yarışı endişelerini yeniden gündeme getirmektedir."
-   ],
-   "t": "2026-12-14T13:40:14.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/09/2026-09-01T222557Z_1233314236_RC2KANA2EYYU_RTRMADP_3_USA-CONGRESS-SHUTDOWN.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-vlzifg"
    ]
   }
  ]
