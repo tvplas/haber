@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-15T03:35:35.929Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-15T03:55:27.020Z",
+ "model": "gemini-flash-latest",
  "haberler": [
   {
    "id": "gn-lbztxv",
@@ -233,6 +233,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-yi0wlz"
+   ]
+  },
+  {
+   "id": "gh-1tkcluv",
+   "kat": "Kıbrıs",
+   "b": "Yonca Kavşağı ile Ercan Ana Yolunda Trafik Kazası: İki Kişi Hayatını Kaybetti",
+   "s": "Yonca Kavşağı ile Ercan ana yolu üzerinde iki aracın çarpışması sonucu iki kişi yaşamını yitirdi, bir kişi yaralandı.",
+   "p": [
+    "Yonca Kavşağı ile Ercan ana yolunun Balıkesir Kavşağı mevkiinde akşam saatlerinde çift taraflı ağır bir trafik kazası meydana geldi. Saat 21.15 sıralarında gerçekleşen kazada iki araç birbiriyle çarpıştı.",
+    "Polis tarafından yapılan açıklamada, iki aracın karıştığı şiddetli çarpışmanın ardından iki kişinin olay yerinde yaşamını yitirdiği bildirildi. Çevredeki vatandaşların ihbarı üzerine kaza bölgesine ivedilikle polis ve sağlık ekipleri intikal ettirildi.",
+    "Feci kazada yaralanan bir kişi, sağlık görevlilerinin olay yerindeki ilk müdahalesinin hemen ardından Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi’ne nakledildi. Yaralı şahsın hastanedeki tedavisinin devam ettiği belirtildi.",
+    "Güvenlik güçleri kaza alanında geniş güvenlik önlemleri alırken, iki kişinin yaşamını yitirdiği ve bir kişinin yaralandığı trajik olaya ilişkin resmi soruşturmanın çok yönlü olarak sürdürüldüğü kaydedildi."
+   ],
+   "n": [
+    "Yonca Kavşağı ile Ercan ana yolu güzergâhında gerçekleşen kaza sonucunda iki kişi hayatını kaybetmiştir.",
+    "Kazada yaralanan bir kişinin tedavisi Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi bünyesinde devam etmektedir.",
+    "Polis ekipleri kazanın meydana geliş koşullarını aydınlatmak üzere soruşturma başlatmıştır."
+   ],
+   "t": "2026-12-14T20:36:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.2zmtK_KrA1Zw6alA-hBmZg&pid=News",
+   "gk": "Fotoğraf: Kıbrıs Türk Haber",
+   "u": [
+    "1tkcluv"
    ]
   },
   {
@@ -700,6 +723,29 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-6d3qf3"
+   ]
+  },
+  {
+   "id": "gh-r4pcc3",
+   "kat": "Kıbrıs",
+   "b": "Kuzey Kıbrıs'ta sahte diploma soruşturmasında Öztürkler ve Yeşilırmak'a yurt dışı yasağı",
+   "s": "Sahte diploma soruşturması kapsamında mahkemeye sevk edilen Öztürkler ve Yeşilırmak hakkında 12 ay süreyle yurt dışına çıkış yasağı ve ağır teminat şartları getirildi.",
+   "p": [
+    "Polis tarafından yürütülen soruşturmada Öztürkler'in, 2021-2022 yılları arasında UBP Girne Kadın Kolları eski Başkanı Fatma Ünal ile Muhittin Özsağlam'ın sahte diploma almasına aracılık ettiği öne sürüldü. Soruşturma bulgularına göre Ünal'ın kayıt tarihi ve sınav notlarının Öztürkler'in bilgisi dâhilinde değiştirildiği kaydedildi.",
+    "Fatma Ünal'ın hiçbir ders ve sınava girmeden mezun edilmiş gibi gösterildiği belirtilirken, hazırlanan sahte diplomanın Eğitim Bakanlığı'na onaylatılması sürecinde de Öztürkler'in devreye girdiği iddia edildi. İncelemelerde usulsüz işlemlerin resmi onay aşamasına kadar taşındığı aktarıldı.",
+    "Soruşturmanın diğer şüphelisi Yeşilırmak'a ise sahte kayıt temin etme, sahte belge düzenleme ve bu belgelerin düzenlenmesini teşvik etme suçlamaları yöneltildi. Polisin tespitlerine göre Yeşilırmak'ın İngilizce İşletme Bölümü'ne gerçek kayıt tarihi 2023 iken geriye dönük şekilde 2019'a çekildi.",
+    "Yeşilırmak'ın toplam 47 derslik lisans programında derslere ve sınavlara katılmadan mezun edilmiş gibi gösterildiği belirlendi. Şüphelinin, usulsüz biçimde temin ettiği lisans diplomasını Lefke Avrupa Üniversitesi'ndeki yüksek lisans başvurusunda kullandığı ileri sürüldü.",
+    "Mahkeme, her iki ismin de 200'er bin TL nakdî teminat yatırmasına ve haftada bir gün polise ispat-ı vücutta bulunarak imza vermesine hükmetti. Karar doğrultusunda ikişer kefilin 2'şer milyon TL'lik kefalet senedi imzalaması istenirken, şüphelilere 12 ay süreyle yurt dışına çıkış yasağı getirildi."
+   ],
+   "n": [
+    "Yükseköğretim ve kamu kurumlarındaki sahte diploma iddialarına yönelik yargı sürecinin ayrıntılarını gösteriyor.",
+    "Üst düzey isimlerin adının karıştığı resmi belgede sahtecilik soruşturmasında getirilen ağır adli kontrol tedbirlerini ortaya koyuyor."
+   ],
+   "t": "2026-12-14T18:28:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.n-2GoIXvm8cVVAm7c9RqFA&pid=News",
+   "gk": "Fotoğraf: Türkiye Gazetesi",
+   "u": [
+    "r4pcc3"
    ]
   },
   {
@@ -5207,53 +5253,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1scy78e"
-   ]
-  },
-  {
-   "id": "gn-w05gmz",
-   "kat": "Güney",
-   "b": "Kıbrıs sorununda ivme kaybı: Hristodulidis döneminin müzakeresiz kapanma riski",
-   "s": "Siyasi analist Marina İkonomidu, liderlerin taktiksel hamleleri ve BM Genel Sekreteri Guterres'in görev süresinin dolması nedeniyle Kıbrıs sorununda çözüm fırsatının kaçtığını belirtti.",
-   "p": [
-    "Gazeteci ve siyasi analist Marina İkonomidu, katıldığı bir radyo programında Kıbrıs sorunundaki son gelişmeleri değerlendirdi. İkonomidu, Rum Yönetimi Başkanı Nikos Hristodulidis'in görev süresini, müzakereler yeniden başlamadan tamamlama riskinin oldukça yüksek olduğunu ifade etti. Seçim süreçlerinin ulusal mesele üzerindeki etkilerine dikkat çeken İkonomidu, liderlerin taktiksel oyunlar peşinde koştuğunu savundu.",
-    "New York'taki üçlü görüşmenin sonuçlarını değerlendiren İkonomidu, iki yeni sınır kapısının açılmasına yönelik anlaşmayı olumlu bulduğunu ancak bunun için liderlerin New York'a gitmesinin gerekip gerekmediğini sorguladı. Geçmişte teknik komitelerin ele aldığı günlük yaşam konularının artık liderlerin ana gündem maddesi haline geldiğini belirten İkonomidu, bu durumun Kıbrıs sorununun özünden uzaklaşıldığını gösterdiğini vurguladı.",
-    "BM Genel Sekreteri Antonio Guterres'in görev süresinin dolmasının önemli bir fırsat kaybı olduğunu belirten analist, Guterres'in çözüm konusundaki iradesinin ve yaz aylarında Kıbrıs'a yaptığı ziyaretin kritik bir dönemeç olduğunu hatırlattı. Guterres'in halefinin 52 yıldır çözülemeyen bu soruna aynı ilgiyi gösterip göstermeyeceğinin belirsiz olduğunu ifade eden İkonomidu, liderlerin yaklaşık on yıldır somut bir ilerleme kaydedemediğini belirtti.",
-    "Hristodulidis'in Crans Montana'ya kadar olan yakınlaşmaları içeren belgeyi sunma isteğini olumlu bir adım olarak nitelendiren İkonomidu, bunun iç siyasete verilen bir mesaj olduğunu kaydetti. Ancak bu belgenin tartışılmasının süreci ilerletebileceği gibi zaman kaybına da yol açabileceğini ekledi. Türkiye'nin çözüm sürecindeki rolüne de değinen analist, Maraş ve doğrudan ticaret gibi önerilerin, Avrupa-Türkiye ilişkileriyle bağlantı kurularak değerlendirilmesi gerektiğini savundu.",
-    "İkonomidu, DİSİ partisinin İoannis Kasulidis'in açıklamalarına yönelik tutumunu ise 'son derece sorunlu' olarak nitelendirdi. Partinin, AKEL ile herhangi bir uzlaşıyı çağrıştıran her şeyden uzaklaşma çabasını eleştiren İkonomidu, Kasulidis'in Kıbrıs sorunundaki duruşunun Annan Planı döneminden bu yana sabit olduğunu hatırlattı. Analist, çözüm sürecinin desteklenmesi konusunda siyasi liderliklerin takınacağı tavrın endişe verici olduğunu belirterek sözlerini tamamladı."
-   ],
-   "n": [
-    "Kıbrıs müzakere sürecinin mevcut tıkanıklığı ve liderlerin taktiksel yaklaşımları hakkında güncel bir analiz sunmaktadır.",
-    "BM Genel Sekreteri'nin görev değişimi ve yaklaşan seçim süreçlerinin çözüm umutları üzerindeki olası etkilerini ortaya koymaktadır.",
-    "Güney Kıbrıs iç siyasetindeki kutuplaşmanın, Kıbrıs sorununun çözümüne yönelik yaklaşımları nasıl etkilediğine dair önemli ipuçları içermektedir."
-   ],
-   "t": "2026-12-14T07:35:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574836/erkhioyrman_khristodoylidis.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-w05gmz"
-   ]
-  },
-  {
-   "id": "gn-1hsgikz",
-   "kat": "Güney",
-   "b": "Larnaka'daki sosyal hizmet çalışanlarına maaş kesintisi tepkisi",
-   "s": "İsotita Sendikası, 18 Haziran'da güvenlik gerekçesiyle yapılan iş bırakma eylemi nedeniyle Larnaka'daki çalışanların maaşlarından kesinti yapılmasına sert tepki gösterdi.",
-   "p": [
-    "İsotita Sendikası Sosyal Hizmetler Uzmanları Şubesi, Aralık ayı maaş bordrolarında Larnaka'daki Sosyal Refah Hizmetleri (YKE) çalışanlarının maaşlarından kesinti yapıldığını duyurdu. Söz konusu kesintinin, 18 Haziran 2026 tarihinde gerçekleştirilen ülke çapındaki iki saatlik iş bırakma eylemiyle bağlantılı olduğu belirtildi.",
-    "İş bırakma eylemi, 18 Haziran 2026 tarihinde Larnaka'daki Ayioi Anargyroi Sosyal Hizmetler Ofisi'nde hizmet alan bir şahsın, demir bir çubukla beş çalışanın aracına zarar vermesi üzerine dayanışma amacıyla yapılmıştı. Sendika, eylemin ülke genelinde olmasına rağmen maaş kesintilerinin sadece Larnaka'daki çalışanlara uygulanmasını 'cezalandırıcı ve yasa dışı' olarak nitelendirdi.",
-    "Sendika Başkanı Andri Matthaiou, 7 Temmuz 2026 tarihinde çalışanların isim ve sosyal güvenlik numaralarının istendiğini, ancak insan kaynakları yetkililerinden bu bilgilerin maaş kesintisi için kullanılmayacağına dair güvence aldıklarını ifade etti. YKE Müdürü ile yapılan görüşmede de benzer bir şaşkınlık ifadesiyle karşılaşıldığını belirten sendika, altı ay sonra hiçbir ön bilgilendirme yapılmadan kesintilerin uygulandığını vurguladı.",
-    "Sosyal Refah Müsteşarlığı Genel Müdürü'nün girişimleriyle araçlardaki zararların tazmin edildiğini hatırlatan sendika, buna rağmen yönetimin bu tutumunu 'derinlemesine aşağılayıcı ve cezalandırıcı' bulduğunu açıkladı. Sendika, yönetimin çalışanların güvenliğini sağlama konusundaki kararlılığını, maaş kesme konusundaki kararlılığı kadar göstermesi durumunda bu eylemlere gerek kalmayacağını savundu.",
-    "İsotita, 23 Ekim 2026'daki 24 saatlik uyarı grevinde de güvenlik önlemlerinin artırılması ve ofislerin taşınması gibi taleplerin dile getirildiğini hatırlattı. Sendika, maaş kesintilerinin derhal iptal edilmesini talep ederken, yönetimin iyi idare, eşit muamele ve personele saygı ilkelerine aykırı hareket ettiğini belirtti."
-   ],
-   "n": [
-    "Çalışanların güvenlik talebiyle yaptıkları eylemin cezalandırılması, kamu kurumlarındaki çalışma barışını zedelemektedir.",
-    "Sendika, maaş kesintilerinin yasal dayanağını sorgulayarak, yönetimin personele yönelik tutumunu eleştirmektedir."
-   ],
-   "t": "2026-12-14T07:28:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574823/autokinhto_zesth.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1hsgikz"
    ]
   }
  ]
