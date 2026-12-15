@@ -1,7 +1,128 @@
 {
- "guncel": "2026-12-15T03:55:27.020Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-15T04:05:54.108Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1glxj27",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sağlık sisteminde yeni dönem: Kamu ve özel hastaneler aynı yasaya bağlanıyor",
+   "s": "Güney Kıbrıs'ta kamu ve özel hastaneleri tek bir yasal çatı altında toplayan yeni yasa tasarısı, personel eksikliği durumunda esneklik, birleşme teşvikleri ve sıkı denetim mekanizmaları getiriyor.",
+   "p": [
+    "Güney Kıbrıs Sağlık Bakanlığı tarafından hazırlanan ve kamuoyunun görüşüne sunulan yeni yasa tasarısı, ülkedeki hastane haritasını kökten değiştirmeyi hedefliyor. Tasarı, ilk kez kamu ve özel hastaneleri aynı yasal şemsiye altına alarak ruhsatlandırma, işletme ve personel istihdamı konusunda standart kurallar getiriyor. Düzenleme, hastane yöneticileri ile yönetim kurulu üyelerine sorumluluk yüklerken, denetim ve gözetim mekanizmalarını da güçlendiriyor.",
+    "Tasarı, ciddi personel eksikliği veya olağanüstü durumlarda Sağlık Bakanı'na, yasal hükümlerin geçici olarak askıya alınması veya esnetilmesi yetkisini veriyor. Tasarının 41. maddesine göre; halk sağlığı krizleri, doğal afetler veya teknolojik felaketler gibi durumlarda Bakan, ilgili paydaşlarla istişare ettikten sonra gerekçeli bir kararla yasal düzenlemeleri geçici olarak esnetebilecek. Bu süreçte Kıbrıs Özel Hastaneler Birliği (PASİN), Devlet Sağlık Hizmetleri Örgütü (OKYPY) ve ilgili tıp birlikleriyle görüş alışverişinde bulunulması zorunlu tutuluyor.",
+    "Yeni düzenleme, hastanelerin birleşmesini teşvik etmek amacıyla özel programlar öngörüyor. Bakanlık, hastanelerin kurulması, yeniden yapılandırılması ve birleşmesi için teşvikler sunacak. Bu teşviklerin kapsamı ve uygulama yöntemleri, yasanın yürürlüğe girmesinden itibaren en geç altı ay içinde Meclis'e sunulacak yönetmeliklerle belirlenecek.",
+    "Tasarı, hemşire-hasta oranlarını vardiyalara göre net bir şekilde tanımlıyor. Genel servislerde sabah vardiyasında bir hemşireye altı hasta, akşam vardiyasında yedi hasta, gece vardiyasında ise dokuz hasta düşecek. Pediatri birimlerinde bu oranlar 1:4, 1:5 ve 1:6 olarak belirlenirken, doğum, jinekoloji ve onkoloji birimlerinde 1:6, 1:7 ve 1:9 oranları uygulanacak. Ayrıca yoğun bakım ünitelerinde her sekiz yatak için bir sorumlu hemşire bulunması zorunlu olacak.",
+    "Denetim mekanizmalarını sıkılaştıran tasarı, müfettişlere ani denetim yapma yetkisi tanıyor. Yasalara aykırı durumlarda 2.500, 5.000 ve 10.000 Euro'ya kadar idari para cezaları öngörülüyor. Personel eksikliği gibi durumlarda 5.000 Euro'luk cezanın yanı sıra, uyumsuzluğun devam etmesi halinde günlük 300 Euro ek ceza uygulanabilecek. Ciddi suç teşkil eden durumlarda ise dört yıla kadar hapis cezası verilebilecek.",
+    "2001 yılından kalma mevcut özel hastaneler yasasını değiştirecek olan tasarı, OKYPY hastaneleri ve özel hastaneler için 24 aylık bir geçiş süreci öngörüyor. Hastanelerin idari sorumluluğu, atanacak idari direktörlere verilirken, kamu hastanelerinde bu sorumluluğu OKYPY Genel Direktörü ve yönetim ekibi üstlenecek. Bilimsel sorumluluk ise tanınmış bir uzmanlığa sahip olan tıbbi direktörlerde olacak."
+   ],
+   "n": [
+    "Kamu ve özel tüm hastanelerin tek bir yasal mevzuata tabi tutulması, sağlık hizmetlerinde standart bir kalite ve denetim mekanizması oluşturulmasını sağlıyor.",
+    "Hemşire-hasta oranlarının yasal zorunluluk haline getirilmesi, hasta güvenliğini ve sağlık çalışanlarının çalışma koşullarını doğrudan etkiliyor.",
+    "Bakanlığa tanınan esneklik yetkisi, kriz anlarında sağlık sisteminin işleyişini korumayı amaçlarken, denetim ve cezai yaptırımlar hastane yönetimlerinin sorumluluklarını artırıyor."
+   ],
+   "t": "2026-12-15T04:05:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/nosokomeio.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1glxj27"
+   ]
+  },
+  {
+   "id": "gn-15pn7vp",
+   "kat": "Güney",
+   "b": "Rum Temsilciler Meclisi'nde 2027 bütçe görüşmeleri 2028 seçimlerinin provasına dönüştü",
+   "s": "Rum Temsilciler Meclisi'nde başlayan 2027 bütçe görüşmeleri, siyasi partilerin 2028 başkanlık seçimleri öncesindeki stratejilerini belirlediği bir hesaplaşma alanına dönüştü.",
+   "p": [
+    "Rum Temsilciler Meclisi'nde 2027 yılı devlet bütçesinin görüşülmesine başlandı. Siyasi parti liderleri ve temsilcileri, bütçe rakamlarından ziyade 2028 başkanlık seçimlerine giden süreçte belirleyici olacak temel siyasi meselelere odaklanarak görüşlerini dile getirdi.",
+    "Bütçe görüşmeleri sırasında DİKO, hükümete destek veren bir tutum sergilerken; DİSİ, AKEL ve ALMA partileri hükümeti farklı gerekçelerle sert bir şekilde eleştirdi. Tartışmaların merkezinde Kıbrıs sorunu, Vasiliko enerji terminali projesi ve 'kara van' davası gibi konular yer aldı.",
+    "Görüşmelerin ana gündem maddelerinden biri, New York'ta gerçekleştirilen ve müzakerelerin yeniden başlaması veya somut bir tarih belirlenmesi konusunda sonuçsuz kalan üçlü görüşme sonrası Kıbrıs sorununun seyri oldu. Konuşmacılar, bu durumun sorumluluğu ve gelecekteki stratejiler üzerine yoğun tartışmalar yürüttü.",
+    "Elektrik bağlantısı projesi (GSI) konusunda ise partiler arasında görüş ayrılıkları netleşti. DİSİ ve DİKO projeye destek verirken, ALMA projenin geleceği konusunda 'açık çek' vermeyi reddetti. AKEL ise bütçe görüşmeleri sırasında bu projeye ilişkin herhangi bir değerlendirmede bulunmadı.",
+    "Siyasi parti liderleri, bütçe görüşmelerini bir kürsü olarak kullanarak 2028 seçim kampanyalarının ana hatlarını çizmeye çalıştı. Vasiliko projesindeki sorumluluklar ve enerji politikaları, hükümet ile muhalefet arasındaki gerilimin temel unsurlarından birini oluşturmaya devam etti."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki siyasi partilerin 2028 başkanlık seçimlerine yönelik stratejik konumlanışlarını ve önceliklerini ortaya koymaktadır.",
+    "Kıbrıs sorunu ve enerji projeleri gibi kritik konularda Rum siyasetindeki kutuplaşmanın boyutlarını göstermektedir."
+   ],
+   "t": "2026-12-15T04:05:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575300/olomelia_bulhs.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-15pn7vp"
+   ]
+  },
+  {
+   "id": "gn-19zq44f",
+   "kat": "Güney",
+   "b": "Menelaos: BM'deki yeni liderlikle süreç devam edecek",
+   "s": "Rum tarafı müzakerecisi Menelaos Menelau, BM'deki liderlik değişimine rağmen sürecin devam edeceğini ve 2017 Crans-Montana mutabakatlarının korunmasının temel hedefleri olduğunu belirtti.",
+   "p": [
+    "Rum tarafı müzakerecisi Menelaos Menelau, dört yeni geçiş noktasının eş zamanlı olarak ilerletileceğini açıkladı. Lurucina ve Çamlıbel-Karavostasi geçişleri için henüz net bir takvim bulunmadığını belirten Menelau, BM'deki liderlik değişimi sürecinde Lefkoşa'nın Crans-Montana'ya kadar sağlanan yakınlaşmaların korunması konusundaki ısrarını sürdürdüğünü ifade etti.",
+    "Atienu-Piroyi-Aglantza güzergahı hakkında detay veren Menelau, yaklaşık 12 kilometrelik yolun 3,3 kilometresinin ara bölgede yer aldığını belirtti. Yeni yolun kuzeyden Geri seviyesine kadar uzanıp ardından ara bölge üzerinden Aglantza'daki üniversite yakınına ulaşacağını ve girişlerde kontrol noktaları bulunacağını aktardı. Mia Milia (Haspolat) geçişi için ise halihazırda bir kontrol noktası bulunduğu için erişimin daha kolay olduğunu kaydetti.",
+    "Lurucina ve Çamlıbel-Karavostasi geçişleri için teknik planlamanın öncelikli olduğunu vurgulayan Menelau, bu noktaların diğerleriyle aynı anda açılmasının hedeflendiğini belirtti. İki toplantı yapıldığını ancak teknik çalışmalar tamamlanmadan bir takvim verilemeyeceğini ifade etti. Ayrıca, Çamlıbel için iki veya üç yıl gerekeceği yönündeki iddiaların gerçeği yansıtmadığını dile getirdi.",
+    "Menelau, yeni geçiş noktalarının yaya ve araç trafiğine açık olacağını, ticari mal geçişi konusunun ise daha sonra kararlaştırılacağını belirtti. New York'ta varılan anlaşmanın, Türk tarafının Pile ile ilgili engeli kaldırması sayesinde mümkün olduğunu ifade eden müzakereci, bunun geniş bir gündemin önemli bir sonucu olduğunu vurguladı.",
+    "BM Genel Sekreteri'nin süreçteki tutumunu değerlendiren Menelau, Maria Angela Holguin'in raporunun sürecin yeni BM yönetimiyle de devam edeceğine dair olumlu bir işaret olduğunu belirtti. BM Güvenlik Konseyi kararlarının bağlayıcılığına dikkat çeken Menelau, Antonio Guterres'in 2017'den bu yana Crans-Montana'da elde edilen kazanımları korumaya odaklandığını ifade etti.",
+    "Müzakereci, Kıbrıs Türk tarafının tutumu nedeniyle sürecin yavaş ilerlediğini kabul ederken, temel hedeflerinin Crans-Montana mutabakatlarının yeniden teyit edilmesi olduğunu yineledi. Türkiye'nin iki devletli çözüm gibi pozisyonlarının süreci yavaşlattığını savunan Menelau, Tufan Erhürman'ın liman önerisine ise Türkiye'nin Gümrük Birliği gereği tüm limanlarını açması gerektiğini ve Rum tarafı için Maraş'ın vazgeçilmez olduğunu belirterek yanıt verdi."
+   ],
+   "n": [
+    "Yeni geçiş noktalarının açılmasıyla adadaki hareketliliğin artması bekleniyor.",
+    "BM'deki yönetim değişikliğinin Kıbrıs müzakere sürecine etkisi belirsizliğini koruyor.",
+    "Crans-Montana mutabakatlarının korunması, müzakerelerin gelecekteki seyri açısından kritik önem taşıyor."
+   ],
+   "t": "2026-12-15T04:05:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/trimeris-synantisi-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-19zq44f"
+   ]
+  },
+  {
+   "id": "gn-1yb2uha",
+   "kat": "Güney",
+   "b": "Kyndryl Güney Kıbrıs'a 'Harika İş Yeri' sertifikası",
+   "s": "Teknoloji hizmetleri şirketi Kyndryl, çalışanlarının geri bildirimleri doğrultusunda Güney Kıbrıs'ta 'Great Place to Work' sertifikasını almaya hak kazandı.",
+   "p": [
+    "Teknoloji hizmetleri alanında faaliyet gösteren Kyndryl, Güney Kıbrıs'taki çalışma kültürü ve koşullarına yönelik yapılan değerlendirmeler sonucunda 'Great Place to Work' sertifikası ile ödüllendirildi. Şirket tarafından bu hafta yapılan açıklamada, söz konusu sertifikanın çalışanların anonim geri bildirimleri temel alınarak verildiği belirtildi.",
+    "Sertifika, Kyndryl'in çalışanların kendilerini değerli ve desteklenmiş hissettikleri, aynı zamanda mesleki gelişimlerini sürdürebildikleri kapsayıcı bir çalışma ortamı yaratma çabalarını tescilliyor. Değerlendirme süreci, çalışanların şirket kültürü, iş ilişkileri ve genel deneyimlerine dair olumlu algılarını ön plana çıkardı.",
+    "Uluslararası düzeyde tanınan 'Great Place to Work' sertifikası, iş yeri kültürü ve çalışan deneyimi konusunda uzmanlaşmış bir kuruluş tarafından veriliyor. Bu değerlendirme kriterleri, kurumların günlük çalışma ortamlarında güven, saygı ve iş birliğini ne ölçüde teşvik ettiğine odaklanıyor.",
+    "Great Place to Work Güney Kıbrıs Genel Müdürü Kiriakos İakovides, Kyndryl'i tebrik ederek bu başarının güven ve saygının günlük iş deneyiminin temel parçaları haline geldiğini gösterdiğini ifade etti. İakovides, bu tanınmanın doğrudan çalışanlardan gelmesinin, şirketin insan kaynağına ve profesyonel gelişimi destekleyen bir kültüre yaptığı yatırımın bir kanıtı olduğunu vurguladı.",
+    "Kyndryl Güney Kıbrıs Ülke Lideri Marios Kapiris ise sertifikanın çalışanların kendi deneyimlerini yansıtması nedeniyle büyük önem taşıdığını belirtti. Kapiris, şirketin müşterilerin karmaşık teknoloji sorunlarını çözmelerine yardımcı olmak amacıyla çalışanlarına sürekli öğrenme ve mesleki gelişim imkanları sunduğunu dile getirdi.",
+    "Kapiris, bu yatırımların müşterilerin yapay zeka adaptasyonunu hızlandırmasına ve iş dönüşümlerini ilerletmesine katkı sağladığını kaydetti. Şirketin çalışan gelişimine olan bağlılığının bir göstergesi olarak, Kyndryl çalışanlarının 2026 mali yılı içerisinde dünya genelinde toplam 3,5 milyon saatlik eğitim aldığı açıklandı.",
+    "New York Borsası'nda KD sembolüyle işlem gören Kyndryl, işletmelere kritik öneme sahip kurumsal teknoloji hizmetleri sağlıyor. Marios Kapiris, elde edilen bu başarının çalışanların güveni ve tutkusu sayesinde gerçekleştiğini belirterek, onlara teşekkürlerini iletti."
+   ],
+   "n": [
+    "Şirketlerin çalışan memnuniyetine verdiği önemin, teknoloji sektöründeki verimlilik ve hizmet kalitesi üzerindeki doğrudan etkisini gösteriyor.",
+    "Çalışan geri bildirimlerine dayalı sertifikasyon süreçlerinin, kurumsal kültürün şeffaflığı ve gelişimi açısından taşıdığı önemi vurguluyor."
+   ],
+   "t": "2026-12-15T04:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Cyprus-Team.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1yb2uha"
+   ]
+  },
+  {
+   "id": "gn-brz7t",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta emeklilik reformu tartışmaları: 135 milyon euroluk ek maliyet",
+   "s": "Güney Kıbrıs'ta planlanan emeklilik reformu, önümüzdeki altı yıl için devlete 135 milyon euroluk ek yük getirirken, işverenler ve sendikalar arasında gerilime neden oldu.",
+   "p": [
+    "Güney Kıbrıs'ta gündeme gelen emeklilik reformu, önümüzdeki altı yıllık süreçte devlet bütçesine 135 milyon euroluk ek bir maliyet yükleyecek. Bu artışın temel nedeninin, sosyal emeklilik düzenlemeleri ve sübvanse edilen primler olduğu belirtiliyor. Yetkililer, bu ek maliyetin Sosyal Sigortalar Fonu'nun sürdürülebilirliğini olumsuz yönde etkilemeyeceğini ifade ediyor.",
+    "İşveren örgütleri olan OEB (İşveren ve Sanayiciler Federasyonu) ve KEBE (Ticaret ve Sanayi Odası), reformun ikinci ayağına ilişkin görüşmelerin derinleşmesinden önce kapsamlı ve resmi bir maliyet analizi talep ediyor. İşveren tarafı, ortaya çıkan ek maliyetin kamu maliyesi üzerindeki etkileri konusunda ciddi endişeler taşıyor.",
+    "Sendikalar ise emekli maaşlarının yeterliliği ve çalışanların hakları konusunda hala çözülmemiş birçok sorun olduğunu savunuyor. Hükümetin mevcut tutumunu eleştiren sendika temsilcileri, reform tasarısının bu haliyle meclise taşınmaması çağrısında bulunuyor.",
+    "Sendikaların tüm itirazlarına rağmen, Rum Çalışma Bakanı'nın reform tasarısını Bakanlar Kurulu'na sunmaya kararlı olduğu öğrenildi. Bakanın, tasarıyı Bakanlar Kurulu'ndaki görüşmelerin ardından Rum Temsilciler Meclisi'ne sevk etmeyi planladığı belirtiliyor.",
+    "Reformun getirdiği ek maliyet yükü, iş dünyasında huzursuzluk yaratırken, sendikalar hükümetin izlediği politikaları sert bir dille eleştiriyor. Taraflar arasındaki görüş ayrılıkları, reform sürecinin önümüzdeki günlerde daha da gerginleşeceğine işaret ediyor."
+   ],
+   "n": [
+    "Reformun devlet bütçesine getirdiği 135 milyon euroluk ek yük, kamu maliyesi ve vergi politikaları açısından kritik bir öneme sahip.",
+    "İşveren ve sendikalar arasındaki anlaşmazlık, emeklilik sisteminin geleceği ve çalışan hakları üzerinde doğrudan etkili olacak yasal düzenlemelerin seyrini belirliyor."
+   ],
+   "t": "2026-12-15T04:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575316/erghatiko_new_size_14126.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-brz7t"
+   ]
+  },
   {
    "id": "gn-lbztxv",
    "kat": "Güney",
@@ -5135,124 +5256,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-171zn3h"
-   ]
-  },
-  {
-   "id": "gn-o7xehc",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta 'ACAB' gerekçesiyle kundaklama dalgası: İki günde 69 yangın",
-   "s": "Güney Kıbrıs'ta 13 Aralık tarihi ve polis karşıtı 'ACAB' kısaltmasıyla bağlantılı kundaklama olayları sebebiyle İtfaiye iki günde 69 yangına müdahale etti.",
-   "p": [
-    "Güney Kıbrıs'ta 13/12 tarihi ve polis karşıtı 'ACAB' kısaltması gerekçe gösterilerek gerçekleştirilen kasıtlı eylemler sonucunda son iki 24 saatlik zaman diliminde toplam 69 yangın olayı meydana geldi. İtfaiye ekipleri art arda çıkan yangınlara müdahale etmek için yoğun çaba harcadı.",
-    "İtfaiye Sözcüsü Andreas Kettis tarafından yapılan bilgilendirmeye göre, çıkartılan yangınların ağırlıklı olarak çöp konteynerleri, atık malzemeler, araç lastikleri ve diğer muhtelif nesneleri kapsadığı belirtildi. Olayların büyük bir kısmının organize bir biçimde çevreye zarar vermeyi amaçladığı aktarıldı.",
-    "Yetkililer, 12-13 Aralık tarihlerini kapsayan ilk 24 saatlik dilimde 32 yangın olayının kayıtlara geçtiğini, 13-14 Aralık tarihlerini kapsayan ikinci 24 saatlik dilimde ise vaka sayısının 37'ye yükseldiğini duyurdu. Kundaklama vakalarının özellikle Lefkoşa'nın güneyi, Limasol ve Larnaka kazalarında yoğunlaştığı açıklandı.",
-    "Cuma günü sabah saat 06.00 ile pazartesi sabah saat 06.00 arasındaki üç günlük sürede İtfaiye teşkilatına toplam 166 yardım çağrısı ulaştı. Bu çağrıların 116'sını yangın ihbarları oluştururken, 39'u özel hizmet taleplerinden ve 11'i ise asılsız ihbarlardan meydana geldi.",
-    "Sadece son 24 saatlik dönem incelendiğinde ise İtfaiye birimlerinin 69 çağrıya yanıt verdiği bildirildi. Söz konusu çağrıların 50'sinin yangınlarla, 17'sinin özel hizmet görevleriyle ve 2'sinin asılsız bildirimlerle ilişkili olduğu kaydedildi."
-   ],
-   "n": [
-    "Polis karşıtı sembollerle bağlantılı eş zamanlı kundaklamalar, Güney Kıbrıs genelinde ciddi güvenlik ve asayiş zaafiyetlerini gün yüzüne çıkardı.",
-    "Çöp konteynerleri ve lastiklerin ateşe verilmesi, yerleşim yerlerinde hem kamu düzenini hem de çevre güvenliğini doğrudan tehdit etti.",
-    "İtfaiye teşkilatının iki günde onlarca olaya müdahale etmek zorunda kalması, acil müdahale ekiplerinin kapasitesini zorlayarak diğer acil durumlara müdahaleyi riske atıyor."
-   ],
-   "t": "2026-12-14T07:53:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/574844/pyrosbestikh_1_1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-o7xehc"
-   ]
-  },
-  {
-   "id": "gn-sxw6j2",
-   "kat": "Güney",
-   "b": "Kombos ve Lapid, Güney Kıbrıs-İsrail stratejik ilişkilerini teyit etti",
-   "s": "Rum Dışişleri Bakanı Konstantinos Kombos, yeni İsrailli mevkidaşı Yair Lapid ile gerçekleştirdiği telefon görüşmesinde ikili stratejik ilişkilerin mükemmel düzeyde olduğunu vurguladı.",
-   "p": [
-    "Rum Dışişleri Bakanı Konstantinos Kombos ile yeni İsrail Dışişleri Bakanı Yair Lapid, pazar günü bir telefon görüşmesi gerçekleştirdi. Görüşmede, Güney Kıbrıs ile İsrail arasındaki stratejik ilişkilerin \"mükemmel durumu\" bir kez daha karşılıklı olarak teyit edildi.",
-    "Kombos, X platformu üzerinden yaptığı açıklamada mevkidaşıyla ele aldıkları konuları paylaştı. Rum Bakan, ikili bağları daha da ileriye taşımak, mevcut iş birliğini pekiştirmek ve ortak ilgi alanına giren yeni sektörleri araştırmak hususundaki müşterek kararlılıklarını ifade ettiklerini aktardı.",
-    "Görüşmede Doğu Akdeniz'deki son durum da kapsamlı şekilde ele alındı. Kombos, tarafların barışçıl, güvenli ve istikrarlı bir Doğu Akdeniz oluşturma hedefi doğrultusunda birlikte çalışmanın önemine dikkat çektiklerini belirtti.",
-    "Görevine resmen başlayan yeni İsrailli mevkidaşı Yair Lapid'i tebrik ettiğini belirten Kombos, kendisiyle \"yakın gelecekte\" yüz yüze görüşmeyi sabırsızlıkla beklediğini kaydetti. Lapid ise X platformunda İbranice yayımladığı yanıtta Kombos'a \"dostum\" şeklinde hitap etti ve Güney Kıbrıs'ın \"İsrail'in yakın ve önemli bir dostu\" olduğunu belirtti."
-   ],
-   "n": [
-    "Güney Kıbrıs ile İsrail arasındaki stratejik ortaklığın yeni İsrail yönetimi döneminde de süreceği vurgulandı.",
-    "Doğu Akdeniz'in güvenliği ve istikrarına yönelik ikili koordinasyonun devam ettirilmesi kararlaştırıldı."
-   ],
-   "t": "2026-12-14T07:51:41.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/Kombos-Constantinos2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-sxw6j2"
-   ]
-  },
-  {
-   "id": "gn-1wscu6o",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta uygun fiyatlı konut projesinde ilk adım: 124 daire inşa edilecek",
-   "s": "Rum Yönetimi, devlet arazileri üzerinde inşa edilecek 460 konutluk projenin ilk aşamasını başlattı. Lefkoşa'nın Geri bölgesinde yapılacak 124 daire için ihalelere çıkıldı.",
-   "p": [
-    "Rum Yönetimi'nin devlet arazileri üzerinde toplam 460 uygun fiyatlı konut inşa etmeyi hedefleyen projesi, ilk uygulama aşamasına girdi. Bu kapsamda, Laçya-Geri Belediyesi'ne bağlı Geri bölgesinde inşa edilecek 124 konutluk iki ayrı proje için ihaleye çıkıldı.",
-    "Rum İçişleri Bakanlığı'na bağlı Şehir Planlama ve İskân Dairesi tarafından 11 Aralık 2026 tarihinde duyurulan ihaleler, devlet arazileri üzerine inşa edilecek iki apartmanı kapsıyor. Bu binalardan biri 60, diğeri ise 64 konut biriminden oluşacak.",
-    "İhaleler için teklif sunma süreci 5 Mart 2027 tarihinde sona erecek. İnşaat çalışmalarının ise Aralık 2027 itibarıyla başlaması planlanıyor. Söz konusu ihaleler, Kıbrıs Bilim ve Teknik Odası (ETEK) ve Kıbrıs Mimarlar Birliği ile iş birliği içinde düzenlenen mimari yarışmanın devamı niteliğini taşıyor.",
-    "Rum İçişleri Bakanlığı'nın geniş kapsamlı planı, Lefkoşa, Limasol, Larnaka ve Baf bölgelerindeki devlet arazilerinde toplam yedi apartman ve 460 konutun inşa edilmesini öngörüyor. Bakanlık, bu ilk iki ihalenin, ilgili birimlerin yürüttüğü hazırlık süreçlerinin tamamlanmasıyla mümkün olduğunu belirtti.",
-    "Konutlar, Kıbrıs Konut Geliştirme Kurumu (KOAG) aracılığıyla hak sahiplerine kiralanacak. Projenin temel amacı, uygun fiyatlı konut piyasasına erişimde zorluk yaşayan haneler için seçenekleri artırmak. Kira bedellerinin belirlenmesi için ise konutların erişilebilirliğini koruyacak farklı senaryolar üzerinde çalışmalar sürüyor.",
-    "Rum İçişleri Bakanı Konstantinos İoannu, 124 konutluk ihalelerin açılmasını memnuniyetle karşıladığını belirterek, bunun konut politikalarının uygulanmasında somut bir adım olduğunu vurguladı. İoannu, devlet arazilerinin kullanımının, vatandaşlara daha fazla seçenek sunmak adına önemli bir araç olduğunu ifade etti.",
-    "Bakan İoannu, \"Hedefimiz, tasarladığımız politikaların toplum için somut sonuçlara dönüşmesidir. Planın sonraki aşamalarını tutarlılıkla ilerletmeye devam ediyoruz\" diyerek, konut sorununa çözüm üretme konusundaki kararlılıklarını dile getirdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta artan konut maliyetlerine karşı devlet eliyle uygun fiyatlı kiralık konut arzı oluşturulması hedefleniyor.",
-    "Proje, Lefkoşa, Limasol, Larnaka ve Baf gibi ana merkezlerdeki devlet arazilerinin konut ihtiyacını karşılamak üzere dönüştürülmesini içeriyor.",
-    "İhalelerin başlamasıyla birlikte, dar ve orta gelirli vatandaşlar için uzun vadeli bir kiralama modelinin temelleri atılıyor."
-   ],
-   "t": "2026-12-14T07:39:28.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/05/FPA-KATOIKIA_ID_1698498.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1wscu6o"
-   ]
-  },
-  {
-   "id": "gn-1cg5kvw",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta pazar günü üç ev yangını yaşandı",
-   "s": "Güney Kıbrıs genelinde pazar günü meydana gelen üç ayrı ev yangını itfaiye ekipleri tarafından kontrol altına alındı. Yangınlardan ikisinin hatalı şöminelerden kaynaklandığı belirlendi.",
-   "p": [
-    "İtfaiye ekipleri, pazar günü yaşanan üç ayrı ev yangınına müdahale etti. Yangınlardan ikisinin hatalı şöminelerden kaynaklandığı tespit edilirken, olaylarda herhangi bir can kaybı veya yaralanma yaşanmadı.",
-    "Baf'ın Kissonerga bölgesinde üç katlı bir binanın bodrum katında saat 11.43'te yangın çıktı. Saat 13.35'te kontrol altına alınan yangın, bodrum katında ve içerisindeki eşyalarda büyük hasara yol açarken, binanın boya ve elektrik tesisatı da zarar gördü. İtfaiye ekipleri, yangının çıkış sebebine ilişkin soruşturmanın sürdüğünü ve binadaki saunada meydana gelen kısa devrenin yangını başlatmış olabileceği ihtimalinin değerlendirildiğini belirtti.",
-    "Limasol'un Kato Amiantos köyünde ise saat 12.44'te ahşap bir evde yangın meydana geldi. Saat 16.12'de kontrol altına alınan yangın sonucunda evin duvarları ve çatısının bir bölümü alevlerden ve ısıdan zarar gördü. İtfaiye yetkilileri, bu yangının hatalı bir şömineden kaynaklandığını açıkladı.",
-    "Hatalı şömine kaynaklı bir diğer yangın ise Lefkoşa'nın Mammari bölgesindeki bir evde yaşandı. Saat 23.48'de gelen ihbar üzerine harekete geçen ekipler, yangını pazartesi günü saat 01.00'den hemen önce kontrol altına alabildi. Yangın sonucunda evin çatısının bir kısmı zarar görürken, içeride bulunan sakinlerin herhangi bir tehlike yaşamadığı bildirildi.",
-    "Güney Kıbrıs genelinde itfaiye ekipleri cuma gününden bu yana 116'sı yangın olmak üzere toplam 166 yardım çağrısına yanıt verdi. Sadece pazar günü 50'si yangın olmak üzere toplam 69 çağrı alındı. Pazar günü gerçekleşen olaylar arasında, 'ACAB' kısaltmasıyla bağlantılı kötü niyetli eylemler sonucunda çöp kutularında, atık maddelerde, lastiklerde ve diğer nesnelerde çıkan yangınlar da yer aldı."
-   ],
-   "n": [
-    "Kış aylarında şömine kullanımının artmasıyla birlikte hatalı kurulum ve bakımsızlığın ciddi yangın riskleri oluşturduğu görülmektedir.",
-    "İtfaiye verileri, sadece pazar günü 50 yangın vakasına müdahale edildiğini göstererek yangın güvenliği konusundaki genel hassasiyetin önemini ortaya koymaktadır."
-   ],
-   "t": "2026-12-14T07:39:08.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2017/12/fire-trucks.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1cg5kvw"
-   ]
-  },
-  {
-   "id": "gn-1scy78e",
-   "kat": "Güney",
-   "b": "Holguin: Geçiş kapıları anlaşması olumlu ancak süreç için daha fazlası gerekiyor",
-   "s": "BM Genel Sekreteri'nin kişisel temsilcisi Maria Angela Holguin, geçiş kapıları anlaşmasını memnuniyetle karşılarken, müzakere sürecinin canlı kalması için liderlere daha fazla ilerleme çağrısı yaptı.",
-   "p": [
-    "BM Genel Sekreteri'nin kişisel temsilcisi Maria Angela Holguin, Rum Yönetimi Başkanı Nikos Hristodulidis ile Kıbrıslı Türk lider Tufan Erhürman arasında Athienou (Kiracıköy) ve Mia Milia (Haspolat) bölgelerinde iki yeni geçiş kapısının açılması konusunda varılan anlaşmayı olumlu bir adım olarak değerlendirdi. Politis gazetesine verdiği röportajda Holguin, müzakere sürecinin \"canlı\" kalması ve BM'nin bir sonraki Genel Sekreteri'ni görüşmeleri sürdürmeye ikna edebilmek adına her iki liderin de daha fazla ilerleme kaydetmesi gerektiğini vurguladı.",
-    "Yeni bir üçlü görüşme ihtimaline de değinen Holguin, bu adımın iki liderin 2027 yılının ilk çeyreğinde ortaya koyacağı çalışmalara bağlı olduğunu belirtti. Holguin, \"Eğer bu süre zarfında hazır olurlarsa, önerilerini BM'nin yeni Genel Sekreteri ile yapılacak yeni bir üçlü toplantıda ele alma fırsatına sahip olacaklar\" ifadelerini kullandı.",
-    "BM tarafından hazırlanan belgeler ve taraflar arasındaki yakınlaşmalar konusuna da açıklık getiren Holguin, her iki tarafın da ilgili tüm belgelere sahip olduğunu ve bunları diledikleri gibi kullanmakta tamamen özgür olduklarını ifade etti. Bununla birlikte Holguin, eldeki tüm belgelerin doğrudan \"yakınlaşma\" olarak kabul edilemeyeceğinin altını çizdi.",
-    "Neden 5+1 formatında bir toplantı düzenlenmediği sorusuna ise BM temsilcisi, garantör güçlerin sürece dahil edilmesinden önce liderlerin Güven Artırıcı Önlemler (GAÖ) ve müzakere metodolojisi konusunda daha fazla ilerleme kaydetmiş olmaları gerektiğini belirterek yanıt verdi."
-   ],
-   "n": [
-    "Kıbrıs müzakere sürecinin geleceği ve BM'nin yeni dönem stratejisi hakkında önemli ipuçları içeriyor.",
-    "Liderlerin 2027 yılı başındaki performansının, uluslararası toplumun sürece olan ilgisini belirleyeceğini gösteriyor.",
-    "Geçiş kapıları gibi somut adımların, daha geniş kapsamlı müzakereler için bir ön koşul niteliğinde olduğunu ortaya koyuyor."
-   ],
-   "t": "2026-12-14T07:35:11.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/09/olgkin-xristodoulides-2.webp",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1scy78e"
    ]
   }
  ]
