@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-16T01:19:59.430Z",
+ "guncel": "2026-12-16T02:35:03.823Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-5u3tfw",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik piyasasında reform ihtiyacı",
+   "s": "Ekim 2025'te başlatılan rekabetçi elektrik piyasası, tüketicilere beklenen fiyat düşüşlerini sağlamakta yetersiz kalıyor.",
+   "p": [
+    "Güney Kıbrıs, Ekim 2025'te rekabetçi elektrik piyasasını hayata geçirdi ancak aradan geçen bir yılı aşkın süreye rağmen tüketiciler elektrik faturalarında anlamlı bir düşüş göremedi. Rekabetin yatırımları teşvik etmesi, verimliliği artırması ve maliyetleri düşürmesi hedeflenmişti. Ancak uzmanlar, elektrik ticaretinin başlatılmasının tek başına etkin bir rekabet ortamı yaratmadığını belirtiyor.",
+    "Mevcut sistemin temel zayıflığı; küçük bir elektrik şebekesi, yoğunlaşmış mülkiyet yapısı, geleneksel üretimde sınırlı rekabet ve kısıtlı şebeke erişimi gibi faktörlerden kaynaklanıyor. Yenilenebilir enerji kaynaklarının işletme maliyetleri petrol bazlı üretime göre çok daha düşük olmasına rağmen, güneş enerjisi kapasitesindeki artış faturalara aynı oranda yansımadı. Yetersiz depolama, şebeke kısıtlamaları ve piyasa gücünün belirli ellerde toplanması, tüketicilerin ucuz enerjiden faydalanmasını engelliyor.",
+    "Geleneksel enerji santralleri, yenilenebilir enerjinin yaygınlaşmasıyla birlikte daha az saat çalışacak olsa da güvenilirlik için kritik önemini koruyor. 2035 senaryosuna göre elektriğin yüzde 60'ının yenilenebilir kaynaklardan, yüzde 10'unun Great Sea Interconnector (GSI) üzerinden, yüzde 30'unun ise doğalgazdan sağlanması öngörülüyor. Bu durum, geleneksel santrallerin sabit maliyetlerini karşılamasını zorlaştırarak ticari açıdan cazibelerini yitirmelerine neden oluyor.",
+    "Kıbrıs Elektrik Kurumu (EAC) ve Power Energy Cyprus (PEC) arasındaki rekabet, verimliliği artırma potansiyeline sahip olsa da gelecekteki operasyonel belirsizlikler her iki tarafı da zorluyor. EAC, 2029 sonuna kadar eskiyen üniteleri devreden çıkarmayı planlarken, Dhekelia için üç küçük gaz türbini sipariş etti. Ancak acil durum için kurulan bu kapasitelerin 2031 sonrasında atıl kalma riski bulunuyor ve tüketiciler mükerrer sabit maliyetleri ödemek zorunda kalabiliyor.",
+    "Güvenilir yedek güç sağlayan geleneksel jeneratörler için kapasite ödemeleri bir çözüm olabilir ancak bu ödemelerin kötü tasarlanması pahalı sübvansiyonlara dönüşebilir. Bu nedenle, bağımsız sistem modellemelerine dayalı şeffaf ve rekabetçi bir tedarik süreci hayati önem taşıyor. Ödemelerin, sadece gerçek kullanılabilirlik ve performansı ödüllendirmesi gerektiği vurgulanıyor.",
+    "Uzmanlar, merkezi olarak koordine edilen rekabetçi tedarik ile toptan elektrik ticaretini birleştiren hibrit bir model öneriyor. Bu modelde yenilenebilir enerji, depolama ve esneklik sistem değerlerine göre rekabet edecek, uzun vadeli sözleşmeler ise yatırım güvenliği sağlayacaktır. Bağımsız yönetişim ve adil erişim kurallarıyla desteklenecek bu reform, Güney Kıbrıs'ın elektrik piyasasını daha verimli ve tüketici dostu bir yapıya kavuşturabilir."
+   ],
+   "n": [
+    "Mevcut piyasa yapısı, yenilenebilir enerji yatırımlarının tüketicinin faturasına yansımasını engelliyor.",
+    "Yanlış planlanan kapasite ödemeleri, tüketicilerin gereksiz yere yüksek maliyetler üstlenmesine yol açıyor.",
+    "Hibrit bir piyasa modeli, hem rekabeti koruyup hem de sistemin güvenilirliğini artırarak fiyat istikrarı sağlayabilir."
+   ],
+   "t": "2026-12-16T02:25:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/electricity.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-5u3tfw"
+   ]
+  },
   {
    "id": "gn-147soli",
    "kat": "Güney",
@@ -5186,30 +5211,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1dmiov0"
-   ]
-  },
-  {
-   "id": "gn-1wlt25y",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ın 81 günlük petrol rezervi bulunuyor",
-   "s": "Rum Yönetimi'nin stratejik akaryakıt rezervlerinin, yurt dışındaki stoklarla birlikte 81 günlük tüketim ihtiyacını karşılayabilecek düzeyde olduğu açıklandı.",
-   "p": [
-    "Kıbrıs Petrol Stoklama Yönetim Kurumu'nun (KODAP) Vasiliko'da bulunan kendi terminal tesislerindeki petrol ürünleri rezervleri, Güney Kıbrıs'ın 60 günlük gereksinimini karşılıyor. Bu miktar, Avrupa Birliği üyesi diğer ülkelerde tutulan stoklarla birleştiğinde toplam 81 günlük tüketime denk geliyor. Avrupa Birliği kuralları uyarınca üye ülkeler, hangisi daha yüksekse, en az 90 günlük ortalama net ithalat veya 61 günlük ortalama günlük iç tüketime karşılık gelen stratejik petrol stoku bulundurmakla yükümlü tutuluyor. Avrupa Komisyonu da enerji piyasasındaki baskılar nedeniyle 2 Aralık tarihinde özellikle benzin, dizel ve uçak yakıtına odaklanarak stoklara ilişkin kuralların revize edilmesini önermişti.",
-    "Rum Enerji Bakanı Damianos, DİSİ Milletvekili Nikos Yeorgiu'nun meclis denetimi kapsamında yönelttiği soru önergesine verdiği yanıtta, KODAP'a ait terminalde 400 bin tonluk petrol ürünü stoku yer aldığını bildirdi. Terminalin 30 Haziran 2026 itibarıyla tam kapasiteyle faaliyette olduğu, boru hatlarıyla bağlı bulunan akaryakıt şirketlerinin terminallerine ve Vasiliko Elektrik Santrali'ne stok aktarma kabiliyetine sahip bulunduğu kaydedildi. Açıklamada, uluslararası tedarik zincirinde aksamalar meydana gelmesi durumunda Güney Kıbrıs'taki stokların derhal tüketime sunulabileceği vurgulandı.",
-    "Rum Enerji Bakanı, diğer AB ülkelerinde Rum Yönetimi adına muhafaza edilen stokların da gereksinim duyulması halinde adaya taşınabileceğini belirtti. Damianos, eldeki rezervlerin, mevcut altyapı tesislerinin ve diğer üye ülkelerdeki stokların adaya nakledilme imkânının, geçici tedarik krizleriyle başa çıkma kapasitesi sunduğunu aktardı. Ağustos ayı verilerine göre, Rum Yönetimi adına tutulan toplam petrol ürünü rezervleri 519 bin 242 tona ulaşarak 81 günlük tüketimi karşılayacak seviyede gerçekleşti. Bu rakamlara akaryakıt şirketlerinin, Rum Elektrik İdaresi'nin (AHK) operasyonel stokları ile benzin istasyonlarındaki yakıtların dahil edilmediği bildirildi.",
-    "Bakan Damianos, tedarikte ciddi kesintiler yaşanması halinde Petrol Krizleri (Olağanüstü Yetkiler) Yasası'nın devreye gireceğini, bu çerçevede Enerji Bakanı'nın stokların piyasaya sürülmesi ve tüketimin sınırlandırılmasına yönelik kararnameler yayımlayabileceğini kaydetti. Çıkarılacak bakanlık kararnameleriyle pazarın düzenli işleyişini temin etmek adına stokların dağıtımı, fiyatlandırmalar ve rezervlerin ikame süreleri de kontrol edilebiliyor. Nitekim 2023, 2024 ve 2025 yıllarında, İsrail ve Gazze Şeridi'ndeki çatışmalar sebebiyle yabancı ülke vatandaşlarının tahliyesi ve ada üzerinden ülkelerine gönderilmesi sonucunda artan uçak yakıtı tüketimini karşılamak için acil satış kararnameleri çıkarılmıştı.",
-    "Söz konusu kriz süreçlerinin yasal çerçevenin işlerliğini ortaya koyduğunu belirten Bakan, KODAP ve ilgili şirketlerle iş birliği içerisinde beklenmedik durumların başarıyla yönetildiğini ifade etti. Güney Kıbrıs'ta 2025 yılı boyunca gerçekleşen yıllık toplam petrol ürünleri tüketimi 2 milyon 375 bin ton olurken, günlük ortalama tüketim ise 6 bin 500 ton olarak kayıtlara geçti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Vasiliko'daki ve AB genelindeki stratejik yakıt depoları, olası bir küresel kriz durumunda adanın 81 günlük enerji güvenliğini garanti altına alıyor.",
-    "Enerji piyasalarındaki belirsizliklere ve Orta Doğu'daki bölgesel çatışmalara karşı olağanüstü yetkiler yasası kapsamında hızlı müdahale mekanizmaları hazır tutuluyor.",
-    "Açıklanan resmi rezerv rakamlarına şirketlerin ve benzin istasyonlarının kendi operasyonel yakıt stokları dahil edilmiyor."
-   ],
-   "t": "2026-12-15T07:39:37.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/kodap-1.jpeg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1wlt25y"
    ]
   }
  ]
