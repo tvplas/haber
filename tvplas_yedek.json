@@ -1,7 +1,81 @@
 {
- "guncel": "2026-12-16T04:50:30.034Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-16T05:06:06.896Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-5qhwe4",
+   "kat": "Güney",
+   "b": "Panos Sobolos: Eşitliğe ulaşmak için katetmemiz gereken çok yol var",
+   "s": "Deneyimli gazeteci Panos Sobolos, 45 yıllık meslek hayatını ve kadına yönelik şiddeti konu alan son kitabını değerlendirdi.",
+   "p": [
+    "Yunanistan'da uzun yıllar boyunca polis muhabirliği yapan ve sayısız olayı yerinde takip eden gazeteci Panos Sobolos, meslek hayatındaki 45 yılını geride bıraktı. Gazete, radyo ve televizyonlarda 24 saat esasına göre çalışan Sobolos, emekliliğinin ardından mesleki birikimini kitaplaştırmaya odaklandı. Sekizinci kitabı olan 'Tüm Yunanistan'ı Sarsan Kadın Cinayetleri' vesilesiyle bir söyleşi gerçekleştiren Sobolos, gazetecilik serüvenini ve toplumsal cinsiyet eşitliği üzerine düşüncelerini paylaştı.",
+    "Meslek hayatına 1968 yılında başlayan Sobolos, polis muhabirliğinin gazetecilik dünyasındaki en zor alan olduğunu vurguladı. Yargı muhabirliğinin belirli bir programı olduğunu ancak polis muhabirliğinin 24 saat tetikte olmayı gerektirdiğini belirten Sobolos, 'Hırsızın ne zaman soygun yapacağını, katilin ne zaman cinayet işleyeceğini kimse söylemez. Bu yüzden en zoru budur' ifadelerini kullandı. Kariyeri boyunca hiçbir zaman 'yeter' demediğini belirten gazeteci, işini severek yaptığını ve bu alana adeta demir attığını dile getirdi.",
+    "Kariyerinin büyük fedakarlıklar gerektirdiğini belirten Sobolos, çocuklarının büyüme dönemlerini kaçırdığını itiraf etti. Eşi Tzeni'nin 2007 yılındaki vefatına kadar ailenin temel direği olduğunu söyleyen Sobolos, 'Ben Yunanistan'ın bir ucundan diğer ucuna olayları takip etmek için koşarken, eşim hem anne hem baba oldu' dedi. Şimdi ise yaşayamadığı o anları torunlarıyla telafi ettiğini ve 'çocuğun çocuğunun insanın kendi çocuğu gibi olduğunu' belirtti.",
+    "Gazetecilikten emekli olduktan sonra arşivlerini kitaplara dönüştüren Sobolos, son kitabında kadına yönelik şiddet konusunu ele aldı. Kitabın, kadını bir 'nesne' olarak gören ataerkil zihniyete karşı olduğunu belirten yazar, 'Kadın cinayetleri her yerde var. Yunanistan'da ve Güney Kıbrıs'ta koronavirüs döneminde ve sonrasında bir artış gözlemledik' dedi. Bu artışı, kadın-erkek eşitliğine doğru atılan adımların, bu eşitliği kabul etmek istemeyen bazı erkeklerde yarattığı tepkiye bağladı.",
+    "Eşitlik yolunda katedilmesi gereken çok yol olduğunu savunan Sobolos, kitabıyla bu konuda farkındalık yaratmayı amaçladığını söyledi. Cinayetlerin tamamen yok olmasının zor olduğunu kabul eden gazeteci, 'İnsanlık tarihinden beri suçlar ve savaşlar hiç bitmedi, bitmeyecek de. Ancak bizler, bu şiddetin azaltılması için üzerimize düşen sorumluluğu yerine getirmeliyiz' diyerek sözlerini tamamladı."
+   ],
+   "n": [
+    "Polis muhabirliğinin zorlukları ve gazetecilik etiği hakkında önemli bir perspektif sunuyor.",
+    "Kadına yönelik şiddet ve kadın cinayetleri gibi toplumsal bir soruna, deneyimli bir gazetecinin gözünden çözüm önerileri getiriyor.",
+    "Ataerkil zihniyetin modern toplumdaki yansımaları ve eşitlik mücadelesinin önemi üzerine düşündürüyor."
+   ],
+   "t": "2026-12-16T05:00:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Panos-Sobolos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-5qhwe4"
+   ]
+  },
+  {
+   "id": "gn-twanuq",
+   "kat": "Güney",
+   "b": "Avrupa Komisyonu'ndan çalışan hakları ve yapay zeka için yeni tasarı",
+   "s": "Avrupa Komisyonu, algoritmik kararların sınırlandırılması, bağlantıyı kesme hakkı ve taşeronluk zincirlerinde ücret sorumluluğunu içeren Nitelikli İş Yerleri Yasası önerisini onayladı.",
+   "p": [
+    "Avrupa Komisyonu, çalışanların haklarını güçlendirmek ve işletmeler için daha net kurallar belirlemek amacıyla Nitelikli İş Yerleri Yasası önerisini onayladı. Söz konusu tasarı; işin algoritmalar aracılığıyla insan odaklı yönetimini, mesai saatleri dışında bağlantıyı kesme hakkını, uzaktan çalışmada sağlık ve güvenliği ile taşeronluk zincirlerinde ödenmeyen maaşlardan sorumluluğu kapsıyor.",
+    "Kolej toplantısının ardından öneriyi sunan Kıdemli Başkan Yardımcısı Roxana Minzatu, kuralların yapay zekanın, sürekli ulaşılabilir olma kültürünün, karmaşık taşeronluk zincirlerinin ve sıcak hava dalgalarının çalışmayı etkilediği yeni bir gerçekliğe yanıt vermesi gerektiğini ifade etti. Avrupa Birliği genelinde yaklaşık 48 milyon çalışan yoğun bir algoritmik yönetime tabi tutuluyor ve hazırlanan öneri sayesinde algoritmalar işten çıkarma veya önemli disiplin cezalarına karar veremeyecek.",
+    "Çalışanlar, önemli kararlar için açıklama talep etme ve bu kararların insan tarafından yeniden incelenmesini isteme imkanına sahip olacak. Aynı zamanda işverenler, beyin aktivitesi verilerini işleyemeyecek veya kimin sendikaya katılacağı ya da ebeveyn izni alacağı gibi davranışları öngöremeyecek. Avrupa Birliği'ndeki çalışanların beşte birinden fazlası ayda birkaç kez mesai saatleri dışında iş konularında iletişimle karşılaşıyor ve tasarı, mesai saatleri dışındaki iş faaliyetlerine katılmama hakkını getirirken üye devletler bunu sosyal taraflarla iş birliği içinde uygulayacak.",
+    "1989-1990 yıllarına dayanan iş yerleri ve ekranlı ekipman kuralları, uzaktan çalışma ve taşınabilir cihazları kapsayacak şekilde gözden geçirilecek. İşverenlerin psikososyal riskleri, taciri, üçüncü şahısların şiddetini ve ayrıca aşırı sıcaklık ile hava olaylarından kaynaklanan riskleri ele alması gerekecek. Minzatu, uzaktan çalışma için ev ziyaretlerinin gerekli olmayacağını netleştirdi.",
+    "İnşaat, kara taşımacılığı, depolama, tarım ve temizlik sektörlerindeki çalışanlar, ödenmemiş alacaklarını taşeronluğu veren şirketten de talep edebilecek. Öneri ayrıca ödenmeyen sosyal güvenlik primleri için de sorumluluk öngörüyor ve şu anda inşaat sektöründeki yaklaşık 1 milyon görevlendirilen çalışanı kapsayan koruma, yaklaşık 40 milyon çalışan için genişletilecek.",
+    "Söz konusu öneri Avrupa Parlamentosu ve Konsey tarafından incelenecek ve onaylanmasının ardından üye devletlerin bu tasarıyı ulusal hukuklarına aktarmak için iki yılı olacak. Avrupa sendikalarının talep ettiği aşırı sıcaklıklara maruz kalma konusunda bağlayıcı sınırların veya ücret kaybı olmaksızın işi durdurma hakkının bulunmamasına ilişkin bir soruyu yanıtlayan Minzatu, Komisyonun tercihini savundu ve sıcak hava dalgalarının dışarıda çalışmayı tehlikeli hale getirdiği Yunanistan gibi ülkelerin durumuna atıfta bulundu.",
+    "Kıdemli Başkan Yardımcısı, önerinin 27 farklı iklim gerçeğini dikkate alması gerektiğini ve belirli sıcaklıklar belirlemenin AB düzeyinde doğru yanıtı oluşturmadığını savundu. Hidratasyon için molalar, gölgelik alanlar ve çalışmanın daha serin saatlere kaydırılmasının öngörüldüğünü hatırlatan Minzatu, \"Sunduğumuz Avrupa standardı budur\" dedi ve yönergelerin üye devletlerin yerel koşullara göre uygulaması gereken asgari standartları tanımladığını ekledi. Kolej ayrıca algoritmik yönetim faslının diğer yapay zeka yasalarıyla örtüşmesinin nasıl önleneceğini yoğun bir şekilde tartıştı."
+   ],
+   "n": [
+    "AB genelinde 48 milyon çalışanı etkileyen algoritmik kararlara ve işten çıkarmalara yasal sınırlamalar getiriyor.",
+    "Mesai saatleri dışında bağlantıyı koparma hakkını güvence altına alarak çalışanların özel hayatını koruyor.",
+    "Taşeronluk zincirlerinde ödenmeyen maaş ve prim sorumluluğunu genişleterek yaklaşık 40 milyon çalışana hak arama yolu açıyor."
+   ],
+   "t": "2026-12-16T05:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575788/jobs_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-twanuq"
+   ]
+  },
+  {
+   "id": "gn-1s1lmi0",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava durumu: Yağışlar ve sıcaklık seyri",
+   "s": "Güney Kıbrıs genelinde etkili olan alçak basınç sistemi nedeniyle yerel yağışlar ve fırtınalar beklenirken, sıcaklıklar mevsim normallerinin altında seyrediyor.",
+   "p": [
+    "Güney Kıbrıs bölgesi üzerinde etkili olan alçak basınç sistemi hava koşullarını belirlemeye devam ediyor. Perşembe gününden itibaren ise zayıf bir yüksek basınç sisteminin etkili olması öngörülüyor.",
+    "Bugün hava durumu, günün ilk saatlerinde parçalı bulutlu ve kıyı kesimlerde yerel yağışlı başlayacak. İlerleyen saatlerde ise havanın çok bulutluya dönmesi, yerel yağışların ve münferit fırtınaların etkili olması bekleniyor. Trodos Dağları'nın en yüksek zirvelerinde ise kar veya karla karışık yağmur yağışı tahmin ediliyor.",
+    "Rüzgarlar kuzey ve kuzeydoğu yönlerden hafif ila orta kuvvette, 3 ila 4 Beaufort şiddetinde esecek; zaman zaman yerel olarak 4 ila 5 Beaufort şiddetine ulaşarak kuvvetli rüzgarlar görülebilecek. Deniz durumu başlangıçta hafif dalgalı olacak, ancak ilerleyen saatlerde rüzgar alan bölgelerde dalgalı bir seyir izleyecek. Günün en yüksek sıcaklıkları iç kesimlerde 15, kıyı şeridinde 17, yüksek dağlık bölgelerde ise 5 derece civarında seyredecek.",
+    "Bu gece saatlerinde yer yer artan bulutluluk gözlemlenecek. Rüzgarlar kuzey ve kuzeydoğu yönlerden orta kuvvette, yerel olarak 4 ila 5 Beaufort şiddetinde kuvvetli esmeye devam edecek. Denizler hafif dalgalı ve yer yer dalgalı olacak.",
+    "Gece sıcaklıkları iç kesimlerde 7, batı ve kuzey kıyılarında 12, güney ve doğu kıyılarında 10 dereceye kadar düşecek. Yüksek dağlık kesimlerde ise sıcaklık 2 dereceye kadar gerileyecek ve buralarda yerel don olayı bekleniyor.",
+    "Perşembe ve Cuma günleri havanın genel olarak açık olması beklenirken, Cumartesi günü zaman zaman yüksek bulutların geçiş yapacağı tahmin ediliyor. Perşembe günü sıcaklıklarda önemli bir değişiklik beklenmiyor ve değerler iklimsel ortalamaların altında kalmaya devam edecek. Cuma ve Cumartesi günleri ise sıcaklıklarda kademeli bir artış öngörülüyor."
+   ],
+   "n": [
+    "Trodos Dağları'nda beklenen kar yağışı ve yüksek kesimlerdeki don riski nedeniyle sürücülerin ve bölge sakinlerinin dikkatli olması gerekiyor.",
+    "Sıcaklıkların mevsim normallerinin altında seyretmesi ve yerel fırtına ihtimali, günlük planlamalar ve dış mekan aktiviteleri için önem arz ediyor."
+   ],
+   "t": "2026-12-16T04:42:13.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/05/vroxes-kairos.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1s1lmi0"
+   ]
+  },
   {
    "id": "gn-1x8iotu",
    "kat": "Güney",
@@ -5161,78 +5235,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1wqr7df"
-   ]
-  },
-  {
-   "id": "gn-11ixayy",
-   "kat": "Güney",
-   "b": "Baf İlçe Yönetimi'nde çocuklarla renkli Noel kutlaması",
-   "s": "Baf İlçe Yönetimi, Panagia İlkokulu öğrencilerini ağırlayarak Noel coşkusunu çocukların neşesiyle birleştirdi.",
-   "p": [
-    "Baf İlçe Yönetimi, 15 Aralık 2026 tarihinde özel ve sevgi dolu bir Noel etkinliğine ev sahipliği yaptı. Baf İlçe Yönetimi Başkan Vekili Froso Yeorgiu'nun girişimiyle düzenlenen etkinlikte, Panagia İlkokulu öğrencileri misafir edildi.",
-    "Etkinlik kapsamında öğrenciler, Baf İlçe Yönetimi binasında bulunan iki Noel ağacını süsledi. Çocuklar, kendi hayal güçleri ve emekleriyle hazırladıkları renkli, el yapımı Noel kartlarını ağaçlara asarak mekana bayram havası kattılar.",
-    "Froso Yeorgiu, öğrencilerle bir araya gelerek sorularını yanıtladı ve onlara İlçe Yönetimi'nin görevleri ile yürüttüğü çalışmalar hakkında bilgiler verdi. Bu buluşma, çocukların kurumun işleyişini daha yakından tanımasına olanak sağladı.",
-    "Etkinliğin devamında öğrenciler Noel şarkıları seslendirerek binayı neşe ve müzikle doldurdu. Program, öğrencilere sunulan kahvaltı ikramıyla sona erdi.",
-    "Froso Yeorgiu tarafından gerçekleştirilen bu girişim, sadece bir Noel kutlaması değil, aynı zamanda bir sevgi ve dayanışma mesajı olarak değerlendirildi. Çocukların hazırladığı süslemeler, Noel'in gerçek anlamının paylaşmak ve birliktelik olduğunu bir kez daha hatırlattı."
-   ],
-   "n": [
-    "Kamu kurumlarının toplumun en küçük bireyleriyle kurduğu iletişimin önemini vurgular.",
-    "Baf bölgesindeki yerel yönetim faaliyetlerinin sosyal ve kültürel boyutuna ışık tutar."
-   ],
-   "t": "2026-12-15T09:20:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575491/f3721d62_defa_4084_813a_df745b01ac98.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-11ixayy"
-   ]
-  },
-  {
-   "id": "gn-ub7kgv",
-   "kat": "Güney",
-   "b": "Rehub Plc Kıbrıs Borsası'nda 95 yeni tahvili kote ettirmek için başvurdu",
-   "s": "Rehub Plc, biriken faizin sermayeye dönüştürülmesinin ardından ihraç ettiği 95 ek tahvilin Kıbrıs Borsası'nda işlem görmesi için başvuruda bulundu.",
-   "p": [
-    "Rehub Plc, 2 Ekim 2026 tarihinde sona eren yıllık dönem boyunca tahakkuk eden faizlerin sermayeye eklenmesi neticesinde 95 adet ek tahvil ihraç ettiğini duyurdu. Gerçekleştirilen bu yeni ihraç, şirketin mevcut tahvil serileriyle doğrudan bağlantılı şekilde yürütüldü.",
-    "Söz konusu yeni menkul kıymetler, piyasada 'Rehub1' olarak tanımlanan mevcut tahvil ihraçlarıyla ilişkili bulunuyor. Şirket, tahvillerin orijinal ihraç şartlarına ve kurallarına tam uyum sağlanarak piyasaya sürüldüğünü bildirdi.",
-    "Şirket, ihraç edilen 95 yeni tahvilin Kıbrıs Menkul Kıymetler Borsası'nda (CSE) kote edilmesi amacıyla resmi başvuruyu tamamladı. Başvuru, yeni tahvillerin borsada işlem gören mevcut menkul kıymetlerle tamamen aynı şart ve koşullar altında işlem görmesini kapsıyor.",
-    "Bahse konu tahviller, nominal değerleri üzerinden yıllık yüzde 7 oranında faiz getirisi sunuyor. Faiz hesaplamalarında ise her bir faiz dönemindeki fiili gün sayısını ve yıl içindeki gerçek gün sayısını temel alan ACT/ACT yöntemi kullanılıyor.",
-    "Yeni tahvillerin borsadaki işlem başlangıç tarihi henüz netleşmedi. Kıbrıs Menkul Kıymetler Borsası yetkilileri, yeni menkul kıymetlerin işlem görmeye başlayacağı kesin tarihi daha sonra yapacağı resmi bir duyuruyla kamuoyuna ilan edecek.",
-    "Yeni tahvillerin piyasaya sürülmesi işlemi, 2 Ekim 2025 ile 2 Ekim 2026 tarihleri arasındaki dönemi kapsayan faiz ödemelerine dair yürütülen kurumsal sürecin bir devamı niteliğinde gerçekleşti."
-   ],
-   "n": [
-    "Rehub Plc'nin faiz sermayelendirmesi yoluyla ihraç ettiği 95 yeni tahvil, şirketin Rehub1 serisindeki hacmini artırıyor.",
-    "Tahviller yatırımcılara yıllık yüzde 7 faiz oranı ve ACT/ACT hesaplama yöntemiyle getiri sağlamayı sürdürecek.",
-    "Kıbrıs Menkul Kıymetler Borsası'na yapılan kotasyon başvurusuyla tahvillerin tam işlem tarihi borsa tarafından duyurulacak."
-   ],
-   "t": "2026-12-15T09:11:19.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/01/cse.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-ub7kgv"
-   ]
-  },
-  {
-   "id": "gn-1xbcyho",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs emlak piyasasında yapay zeka insan muhakemesinin yerini alamaz",
-   "s": "Kıbrıs Emlak Acenteleri Kayıt Konseyi Başkanı Marinos Kineyirou, yapay zekanın emlak sektöründe verimliliği artırabileceğini ancak nihai kararın ve sorumluluğun insanda kalması gerektiğini vurguladı.",
-   "p": [
-    "Kıbrıs Emlak Acenteleri Kayıt Konseyi Başkanı Marinos Kineyirou, yapay zekanın Güney Kıbrıs'taki emlak piyasasının işleyişini iyileştirebileceğini, ancak gayrimenkul işlemlerinde insan muhakemesi ve güvenin temel unsur olmaya devam ettiğini belirtti. Kineyirou, yazılı bir açıklama yaparak teknolojinin sektördeki artan rolüne değindi ve bir insanın hayatındaki en önemli finansal kararlardan biri olan emlak alım-satım süreçlerinde algoritmaların insan rehberliğinin yerini alıp alamayacağını sorguladı.",
-    "Konsey tarafından düzenlenen yakın tarihli bir seminerin sonuçlarına atıfta bulunan Kineyirou, yapay zekanın doğru ve sistematik bir şekilde kullanılması koşuluyla hem lisanslı emlak acentelerini hem de potansiyel alıcıları, kiracıları ve yatırımcıları destekleyebileceğini açıkladı. \"Yapay zeka insanı ikame etmez\" diyen Kineyirou, emlak piyasasındaki başarının insan muhakemesi, güven ve teknoloji olmak üzere üç temel unsura bağlı olduğunu ifade etti. Yapay zekanın sihirli bir çözüm gibi görünse de aslında veriler üzerinden olasılıkları hesaplayan bir örüntü tanıma sistemi olduğunu hatırlattı.",
-    "Emlak acenteleri için temel zorluğun, bu araçları günlük operasyonlara nasıl entegre edeceklerini anlamak olduğunu belirten Kineyirou, etkin kullanımın faydalarının müşterilere de yansıyacağını vurguladı. Yapay zekanın emlak ilanları oluşturma, e-posta taslakları hazırlama ve sosyal medya içeriği üretme gibi zaman alıcı ve tekrarlayan görevleri üstlenebileceğini belirten Kineyirou, bu sayede lisanslı acentelerin doğrudan insan etkileşimi gerektiren ve gerçek değer yaratan faaliyetlere daha fazla zaman ayırabileceğini kaydetti. Müşteriler açısından ise bu durum, daha hızlı müşteri hizmeti, hedefe yönelik emlak önerileri ve kişiselleştirilmiş rehberlik anlamına geliyor.",
-    "Kineyirou, bu araçların kullanımının ciddi bir mesleki sorumluluk gerektirdiğini ve kontrolsüz teknoloji kullanımının hem sektör profesyonelleri hem de kamuoyu için risk oluşturabileceği konusunda uyardı. \"Yapay zekanın sadece önerilerde bulunduğunu, değerlendiren, karar veren ve nihayetinde sorumluluğu üstlenen kişinin insan olduğunu her zaman hatırlamalıyız\" diyen Kineyirou, dil modellerinin ikna edici ancak hatalı bilgiler üretebileceği riskine dikkat çekti. İkna edici bir emlak açıklaması veya otomatik bir fiyat tahmininin piyasa koşullarını tam olarak yansıtmayabileceğini belirten Kineyirou, hiçbir bilginin kontrol edilmeden ve doğrulanmadan bir emlak acentesi tarafından yayınlanmaması gerektiğini vurguladı.",
-    "Lisanslı emlak acentelerinin gayrimenkul işlemlerini güvence altına alma ve müşteri bilgilerini koruma sorumluluğuna dikkat çeken Kineyirou, hassas kişisel, finansal, sözleşmeye dayalı veya gizli bilgilerin onaylanmamış yapay zeka araçlarına asla girilmemesi gerektiği konusunda uyardı. Avrupa Birliği'nin Yapay Zeka Yasası'na (EU AI Act) atıfta bulunan Kineyirou, teknolojinin kullanımında şeffaflık, insan denetimi, doğruluk ve kişisel verilerin korunmasının önemini yineledi. Yapay zekanın yaygın erişilebilirliğine rağmen rekabet avantajının sürekli öğrenmeye yatırım yapan, gelişmelere uyum sağlayan ve teknolojiyi etkin kullanan profesyonellerde olacağını savundu.",
-    "Kineyirou, \"Günün sonunda yapay zeka güçlü bir araçtır ve gerçek değeri, onu nasıl, nerede ve ne zaman kullanacağına karar veren kontrol mekanizmasındaki kişiye bağlıdır\" dedi. Konseyin önceliklerine de değinen Kineyirou, üyelerinin sürekli mesleki gelişimine olan bağlılıklarını yineledi. Kineyirou, \"Konsey olarak üyelerimizin sürekli eğitimine bağlı kalmaya devam ediyoruz, çünkü Kıbrıslı emlak acentelerinin gelişmelere ayak uydurmasını ve kendilerine sunulan fırsat ve beklentilerden en iyi şekilde yararlanabilecek konumda olmalarını sağlamak istiyoruz\" diyerek sözlerini tamamladı."
-   ],
-   "n": [
-    "Yapay zeka araçlarının emlak sektöründe kullanımı sırasında oluşabilecek yanlış bilgi ve veri güvenliği risklerine karşı profesyonel sorumluluk hatırlatması yapılıyor.",
-    "Emlak işlemlerinde teknolojik araçların birer destek unsuru olduğu, nihai karar vericinin insan olması gerektiği vurgulanarak etik standartların korunması hedefleniyor."
-   ],
-   "t": "2026-12-15T09:03:56.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/09/euro-cash-money-currency-house-mortage-loan-loans-borrowing-banks-banking-foreclosures-NPLs-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1xbcyho"
    ]
   }
  ]
