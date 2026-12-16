@@ -116,7 +116,9 @@ async function istek(govde) {
 
 function girisGoster() { $("panel").style.display = "none"; $("giris").style.display = ""; }
 
+let sonVeri = null;
 function ciz(d) {
+  sonVeri = d;
   $("giris").style.display = "none"; $("panel").style.display = "block";
   $("hafta").textContent = "Bu hafta: " + (d.hafta_yazi || "") + " · Toplam " + (d.toplam || 0) + " oy";
   const ilk10 = new Set(d.ilk10 || []);
@@ -158,9 +160,13 @@ $("liste").onclick = async e => {
   const b = e.target.closest("button[data-i]"); if (!b) return;
   const tr = b.closest("tr"), id = tr.dataset.id, i = b.dataset.i;
   const ad = tr.querySelector("td.ad").textContent.replace("İLK 10", "").trim();
-  if (i === "duzenle") { duzenlenen = id; return calistir({ islem:"liste" }); }
-  if (i === "vazgec") { duzenlenen = null; return calistir({ islem:"liste" }); }
-  if (i === "kaydet") return calistir({ islem:"duzenle", id, sanatci:tr.querySelector(".dSanatci").value.trim(), sarki:tr.querySelector(".dSarki").value.trim() }, "Kaydedildi.");
+  if (i === "duzenle") { duzenlenen = id; ciz(sonVeri); mesaj(""); const k = $("liste").querySelector(".dSanatci"); if (k) k.focus(); return; }
+  if (i === "vazgec") { duzenlenen = null; ciz(sonVeri); mesaj(""); return; }
+  if (i === "kaydet") {
+    const sanatci = tr.querySelector(".dSanatci").value.trim(), sarki = tr.querySelector(".dSarki").value.trim();
+    if (!sanatci || !sarki) return mesaj("Sanatçı ve şarkı boş olamaz.", "hata");
+    return calistir({ islem:"duzenle", id, sanatci, sarki }, "Kaydedildi: " + sanatci + " – " + sarki);
+  }
   if (i === "cikar") return calistir({ islem:"cikar", id }, "Oylamadan çıkarıldı: " + ad);
   if (i === "geri") return calistir({ islem:"geri", id }, "Oylamaya geri alındı: " + ad);
   if (i === "sil" && confirm(ad + "\n\nBu aday ve bu haftaki oyları KALICI olarak silinecek. Emin misiniz?")) return calistir({ islem:"sil", id }, "Silindi: " + ad);
