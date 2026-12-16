@@ -1,7 +1,100 @@
 {
- "guncel": "2026-12-16T13:21:35.722Z",
+ "guncel": "2026-12-16T13:36:22.130Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1ghp4re",
+   "kat": "Güney",
+   "b": "Sigorta dolandırıcılığı şüphesiyle 50 yaşındaki şahsa 7 gün tutukluluk",
+   "s": "Güney Kıbrıs'ta sigorta şirketlerinden haksız kazanç sağlamak amacıyla kurgusal trafik kazaları düzenlediği iddia edilen 50 yaşındaki bir kişi tutuklandı.",
+   "p": [
+    "Lefkoşa Kaza Mahkemesi, sigorta şirketlerinden tazminat almak amacıyla sahte trafik kazaları düzenlediği şüphesiyle gözaltına alınan 50 yaşındaki bir şahıs hakkında yedi günlük tutukluluk emri verdi. Söz konusu şahsın, yürütülen soruşturmanın selameti açısından bir hafta boyunca cezaevinde tutulmasına karar verildi.",
+    "Olayla ilgili soruşturma, Rum Polisi bünyesindeki Suçla Mücadele Birimi tarafından titizlikle yürütülüyor. Yetkililer, şüphelinin kurgusal kazalar yoluyla sigorta şirketlerini zarara uğratarak haksız menfaat temin etmeye çalıştığını belirtiyor.",
+    "Rum Polisi, şahsın yakalanması için 14 Aralık tarihinde kamuoyuna çağrıda bulunmuş ve şüphelinin fotoğrafı ile kimlik bilgilerini paylaşarak vatandaşlardan yardım istemişti. Yapılan bu duyurunun ardından yürütülen çalışmalar sonuç verdi.",
+    "Polis ekipleri, 16 Aralık tarihinde yaptıkları açıklamada, aranan şahsın tespit edilerek yakalandığını duyurdu. Şüpheli, emniyetteki işlemlerinin ardından mahkeme huzuruna çıkarılarak hakkında yedi günlük tutukluluk kararı alındı."
+   ],
+   "n": [
+    "Sigorta dolandırıcılığı suçlamalarının, sektördeki prim maliyetlerini doğrudan etkileyerek vatandaşlara ek yük getirmesi.",
+    "Kurgusal kazaların trafik güvenliğini tehlikeye atması ve yargı sistemini gereksiz yere meşgul etmesi."
+   ],
+   "t": "2026-12-16T13:34:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576166/fylakh_syllhpsh_keli.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ghp4re"
+   ]
+  },
+  {
+   "id": "gn-10ywtfc",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sigorta dolandırıcılığı şüphesiyle bir kişi tutuklandı",
+   "s": "Lefkoşa'da sahte trafik kazaları düzenleyerek sigorta şirketlerini dolandırdığı iddia edilen 50 yaşındaki bir şahıs, mahkeme kararıyla yedi gün süreyle tutuklu yargılanacak.",
+   "p": [
+    "Lefkoşa'da gerçekleştirilen operasyon sonucunda, sigorta şirketlerini dolandırmak amacıyla kurgulanmış trafik kazalarına karıştığı şüphesiyle 50 yaşındaki bir erkek şahıs gözaltına alındı. Söz konusu şahıs, Salı günü gerçekleştirilen tutuklama işleminin ardından Çarşamba günü mahkeme huzuruna çıkarıldı.",
+    "Polis ekipleri, şüpheli şahsın yakalanması için 14 Aralık tarihinde harekete geçmişti. Şahsın fotoğrafını ve kimlik bilgilerini kamuoyuyla paylaşan yetkililer, yerinin tespit edilmesi için halktan yardım talebinde bulunmuştu.",
+    "Yapılan çağrıların ardından şüpheli şahıs, 15 Aralık tarihinde polis tarafından bulundu ve gözaltına alındı. Emniyet birimleri, şahsın yakalanmasıyla birlikte soruşturma sürecini derinleştirdi.",
+    "Lefkoşa Kaza Mahkemesi, Çarşamba günü görülen duruşmada şüpheli hakkında yedi günlük tutukluluk emri verdi. Polis ekiplerinin olayla ilgili soruşturması halen devam ediyor.",
+    "Yürütülen soruşturma, sigorta şirketlerinden haksız kazanç elde etmek amacıyla kurgulanan sahte trafik kazaları iddialarına odaklanıyor. Yetkililer, bu yöntemle gerçekleştirilen dolandırıcılık faaliyetlerinin tüm detaylarını aydınlatmak için çalışmalarını sürdürüyor."
+   ],
+   "n": [
+    "Sigorta dolandırıcılığı gibi suçların kamuoyuna duyurulması, benzer yöntemlerle mağduriyet yaşayan vatandaşların bilinçlenmesini sağlar.",
+    "Yargı sürecinin şeffaf bir şekilde ilerlemesi, sigorta sistemine olan güvenin korunması açısından önem arz eder."
+   ],
+   "t": "2026-12-16T13:31:03.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/police-arrest-handcuffs-3.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-10ywtfc"
+   ]
+  },
+  {
+   "id": "gn-1eixi42",
+   "kat": "Güney",
+   "b": "Mazot'taki mobil deniz suyu arıtma tesisi için yeşil ışık",
+   "s": "Rum Yönetimi Tarım Bakanlığı, Mazot bölgesinde kurulacak mobil deniz suyu arıtma tesisi projesini yasal güvence altına alarak hayata geçirme kararı aldı.",
+   "p": [
+    "Rum Yönetimi Tarım, Kırsal Kalkınma ve Çevre Bakanlığı, Mazot bölgesinde kurulması planlanan mobil deniz suyu arıtma tesisi projesini ilerletme kararı aldı. Bu karar, projenin yasal ve prosedürel açıdan sağlam temellere oturtulması amacıyla Rum Hukuk Dairesi'nde gerçekleştirilen geniş kapsamlı bir toplantının ardından alındı.",
+    "Tarım, Kırsal Kalkınma ve Çevre Bakanı Hristos Senekis'in girişimiyle düzenlenen toplantıya; Rum Başsavcı, Başsavcı Yardımcısı ve Rum Genel Muhasebeci katıldı. Toplantıda ayrıca Tarım ve Kırsal Kalkınma Genel Müdürlüğü ile Çevre Genel Müdürlüğü'nden üst düzey yetkililer ve ilgili departmanlardan teknik personel hazır bulundu.",
+    "Toplantının temel gündem maddesi, projenin sonraki aşamalarının yürütülmesi için gerekli olan hukuki ve idari rehberliğin sağlanmasıydı. Yetkili makamlar, sürecin yasallık ilkelerine ve iyi yönetim esaslarına tam uyum içerisinde ilerlemesini hedefliyor. Bu sayede Güney Kıbrıs'ın olası hukuki veya prosedürel engellere karşı korunması amaçlanıyor.",
+    "Hukuk Dairesi ve Genel Muhasebecilik tarafından sağlanan rehberlik doğrultusunda, Mazot'taki mobil tesisin inşası ve işletilmesi için gerekli tüm adımlar atılmaya başlandı. Projenin hayata geçirilmesi sürecinde kamu yararının korunması temel öncelik olarak belirlendi.",
+    "Bakanlık, bu girişimin devletin su sorununu çözmeye yönelik daha geniş stratejik planının bir parçası olduğunu vurguladı. Söz konusu tesisin, ülkenin su ihtiyacının karşılanması ve su yeterliliğinin sağlanması hedefiyle uyumlu bir şekilde, mevcut planlamayı bozmadan devreye alınacağı belirtildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın kronikleşen su ihtiyacını karşılamak adına atılan stratejik bir adım olması.",
+    "Projenin yasal süreçlerinin tamamlanarak kamu kaynaklarının korunması ve hukuki risklerin minimize edilmesi.",
+    "Mobil arıtma tesisi ile bölgedeki su arzının güvence altına alınması hedefleniyor."
+   ],
+   "t": "2026-12-16T13:28:32.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mazotos-afalatosi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1eixi42"
+   ]
+  },
+  {
+   "id": "gn-1u8y4el",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava durumu Noel öncesinde iyileşiyor",
+   "s": "Günlerdir süren yağışlı havanın ardından Güney Kıbrıs'ta sıcaklıkların artması ve Noel döneminde havanın düzelmesi bekleniyor.",
+   "p": [
+    "Güney Kıbrıs'ta etkili olan yağışlı hava koşullarının cuma gününden itibaren yerini daha güneşli bir havaya bırakması öngörülüyor. Meteoroloji yetkilisi Tasos Koulentis, hafta sonuna kadar havanın genel olarak yağışlı seyretmeye devam edeceğini belirtti.",
+    "Hafta ortasında Lefkoşa'da hava sıcaklığı 11 derece olarak ölçüldü ve sıcaklıkların 12 ile 13 dereceyi aşması beklenmiyor. Perşembe günü ise hava nispeten soğuk olacak ve mevsim normallerinin üzerinde olan 17 derecelik ortalamanın aksine, en yüksek sıcaklık 13 derece civarında kalacak.",
+    "Koulentis, rüzgarın şiddetinin artması nedeniyle hissedilen sıcaklığın 13 derecenin de altında olacağını ifade etti. Ancak perşembe gününden itibaren sıcaklıkların kademeli olarak yükselişe geçeceği ve pazar günü 18 dereceye ulaşacağı tahmin ediliyor.",
+    "Cuma gününden itibaren hava koşullarının iyileşmesi ve genel olarak daha iyi bir seyir izlemesi bekleniyor. Ada üzerinde etkili olacak yüksek basınç sistemlerinin bulutları dağıtmasıyla birlikte, Noel arifesi ve Noel Günü için güzel bir hava beklentisi hakim.",
+    "Koulentis, yüksek basınç sistemlerinin önümüzdeki birkaç gün boyunca ada üzerinde kalacağını belirterek, \"Tahminler o günler için hala uzak bir vadede olduğu için beklentilerimizi mütevazı tutuyoruz\" açıklamasında bulundu.",
+    "Son günlerdeki yağışlar barajlardaki doluluk oranlarını da olumlu etkiledi. Çarşamba günü itibarıyla Kalopanayiotis Barajı yüzde 100, Klirou-Malounta Barajı yüzde 93,5 ve Solea Barajı ise yüzde 85,6 doluluk oranına ulaştı."
+   ],
+   "n": [
+    "Yağışlı havanın yerini güneşli bir havaya bırakması, Noel tatili planları yapan vatandaşlar için önem taşıyor.",
+    "Barajlardaki doluluk oranlarının artması, bölgedeki su kaynaklarının durumu açısından kritik bir gelişme olarak değerlendiriliyor."
+   ],
+   "t": "2026-12-16T13:25:42.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/sea-5706212_1920.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1u8y4el"
+   ]
+  },
   {
    "id": "gn-19frzzh",
    "kat": "Güney",
@@ -47,6 +140,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1pw4zs3"
+   ]
+  },
+  {
+   "id": "gn-1c3ztdq",
+   "kat": "Güney",
+   "b": "Avrupa Komisyonu'ndan Güney Kıbrıs'a ücret şeffaflığı uyarısı",
+   "s": "Avrupa Komisyonu, ücret şeffaflığına ilişkin direktifi ulusal mevzuatına aktarmayan Güney Kıbrıs hakkında ihlal süreci başlattı.",
+   "p": [
+    "Avrupa Komisyonu, ücret şeffaflığı direktifinin tam olarak uygulanmasına yönelik gerekli önlemleri bildirmemesi nedeniyle Güney Kıbrıs hakkında yeni bir ihlal süreci başlattı. Sürecin ilk adımı olarak Güney Kıbrıs'a resmi bir uyarı mektubu gönderildi. Benzer uyarı mektupları Danimarka, Hırvatistan, Lüksemburg, Macaristan, Hollanda ve Portekiz'e de iletildi.",
+    "Üye devletlerin, söz konusu direktifi ulusal hukuklarına aktarmaları için 7 Haziran 2026 tarihine kadar üç yıllık bir süreleri bulunuyordu. Bugüne kadar, Güney Kıbrıs'ın da aralarında bulunduğu yedi üye devlet, gerekli aktarım önlemlerini Avrupa Komisyonu'na bildirmedi. Bu ülkelerin eksiklikleri gidermek ve yanıt vermek için iki aylık süreleri bulunuyor.",
+    "Avrupa Komisyonu, gelen yanıtların tatmin edici bulunmaması durumunda gerekçeli görüş bildirme aşamasına geçebilecek. Direktif, kadın ve erkekler arasında aynı iş veya eşit değerdeki iş için eşit ücret ilkesini, daha fazla şeffaflık ve etkili uygulama yöntemleriyle hayata geçirmeyi hedefliyor. Bu düzenleme, iş piyasasında cinsiyetler arası ücret farkını ortadan kaldırmayı amaçlayan temel bir adım olarak görülüyor.",
+    "Düzenleme kapsamında adayların, başvurdukları pozisyonun başlangıç ücreti veya ücret aralığı hakkında bilgilendirilme hakkı bulunuyor. Ayrıca çalışanlar, kendi bireysel ücret seviyeleri ve aynı işi yapan veya eşit değerde iş yapan meslektaşlarının cinsiyete göre ortalama ücret seviyeleri hakkında bilgi talep etme hakkına sahip oluyor.",
+    "Direktif, işverenlerin ücret belirleme kriterlerinin tarafsız olmasını sağlamalarını zorunlu kılıyor. Bunun yanı sıra, ücret ayrımcılığına maruz kalan mağdurların adalete erişimini iyileştiren mekanizmalar da getiriliyor. Güney Kıbrıs'ın bu yasal gereklilikleri yerine getirmemesi, Avrupa Birliği nezdinde hukuki yaptırımlarla karşı karşıya kalmasına neden olabilir."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın Avrupa Birliği direktiflerini uygulamaması nedeniyle karşı karşıya kaldığı hukuki yaptırımları ve ihlal sürecinin işleyişini gösterir.",
+    "Çalışanların ücret şeffaflığı konusundaki haklarını ve işverenlerin uyması gereken yeni standartları özetler."
+   ],
+   "t": "2026-12-16T13:14:42.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/istockphoto-1395706343-612x612-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1c3ztdq"
    ]
   },
   {
@@ -690,6 +806,30 @@
    "gk": "Fotoğraf: Gündem Kıbrıs",
    "u": [
     "hly5e8"
+   ]
+  },
+  {
+   "id": "gh-35gtss",
+   "kat": "Kıbrıs",
+   "b": "Geçitkale-Serdarlı Belediye Başkanı Kasım muhtarlarla buluştu",
+   "s": "Geçitkale-Serdarlı Belediye Başkanı Halil Kasım, beldeye bağlı 16 köyün muhtarıyla bir araya gelerek bölgedeki hizmet planlarını ve ihtiyaçları değerlendirdi.",
+   "p": [
+    "Geçitkale-Serdarlı Belediye Başkanı Halil Kasım, 16 Aralık 2026 tarihinde beldeye bağlı 16 köyün muhtarıyla kapsamlı bir değerlendirme toplantısı düzenledi. Toplantıda belediyenin sorumluluk alanındaki köylerin güncel durumu masaya yatırıldı.",
+    "Gerçekleştirilen görüşmede köylerin altyapı ve üstyapı ihtiyaçları detaylı bir şekilde ele alındı. Ayrıca vatandaşlardan gelen talep ve beklentiler ile belediye tarafından yürütülmekte olan mevcut çalışmalar hakkında fikir alışverişinde bulunuldu.",
+    "Toplantının ana gündem maddelerinden birini de önümüzdeki dönemde hayata geçirilmesi planlanan hizmetler ve projeler oluşturdu. Muhtarlar, kendi köylerine dair görüşlerini, önerilerini ve önceliklerini doğrudan Belediye Başkanı Kasım'a iletme fırsatı buldu.",
+    "Görüşmede belediye yönetimi ile muhtarlıklar arasındaki iş birliğinin ve koordinasyonun güçlendirilmesi gerektiği vurgulandı. Başkan Kasım, geçmiş dönemden gelen bilgi, tecrübe ve hizmet birikiminin yeni dönem çalışmalarına rehberlik edeceğini belirtti.",
+    "Hizmetlerin aynı kararlılıkla devam edeceğini ifade eden Halil Kasım, \"Beldemize bağlı 16 köyümüzün ihtiyaçlarını ve önceliklerini yakından biliyoruz. Bugüne kadar yürüttüğümüz hizmetleri yeni dönemde de geliştirerek sürdürmeyi hedefliyoruz\" dedi.",
+    "Başkan Kasım, muhtarlarla uyum içinde çalışmaya devam edeceklerini belirterek, \"Önceliğimiz, belediyemizin imkânlarını en verimli şekilde kullanarak tüm köylerimize planlı, eşit ve etkin hizmet ulaştırmaktır\" şeklinde konuştu."
+   ],
+   "n": [
+    "Belediye hizmetlerinin köylere daha planlı ve etkin bir şekilde ulaştırılması için yerel yönetim ile muhtarlıklar arasındaki koordinasyonun önemini vurgular.",
+    "Bölgedeki 16 köyün altyapı ve üstyapı ihtiyaçlarının doğrudan muhtarlar aracılığıyla tespit edilerek çözüm üretilmesini sağlar."
+   ],
+   "t": "2026-12-16T11:49:14.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797421752-1389-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "35gtss"
    ]
   },
   {
@@ -5111,148 +5251,6 @@
    "gk": "Fotoğraf: Hürriyet",
    "u": [
     "hbq7g9"
-   ]
-  },
-  {
-   "id": "gh-imtuix",
-   "kat": "Kıbrıs",
-   "b": "İncirli'den 13. maaş açıklaması: Ödemeler aralık ayında yapılacak",
-   "s": "Çalışma ve Sosyal Güvenlik Bakanı Sadık Gardiyanoğlu'nun yerine açıklamalarda bulunan İncirli, 13. maaş ödemelerinin takvimi hakkında bilgi verdi.",
-   "p": [
-    "15 Aralık 2026 tarihinde yapılan resmi açıklamaya göre, kamu çalışanlarının merakla beklediği 13. maaş ödemeleriyle ilgili süreç netleşti. İncirli, ödemelerin takvime uygun şekilde gerçekleştirileceğini duyurdu.",
-    "Yapılan açıklamada, 13. maaşların aralık ayı içerisinde hesaplara yatırılacağı belirtildi. Bu gelişme, kamu görevlileri ve emekliler için yıl sonu beklentilerini karşılayan bir adım olarak değerlendiriliyor.",
-    "Ödemelerin tam olarak hangi tarihte başlayacağı veya tamamlanacağı konusunda detaylı bir gün verilmemekle birlikte, aralık ayı takvimi içerisinde sürecin tamamlanacağı vurgulandı. İlgili birimlerin hazırlıklarını bu doğrultuda sürdürdüğü ifade edildi.",
-    "Mali disiplin ve bütçe planlaması çerçevesinde yürütülen çalışmaların ardından, ödemelerin herhangi bir aksaklık yaşanmadan yapılması hedefleniyor. Çalışanların yıl sonu ödemelerine ilişkin beklentileri, bu açıklama ile resmiyet kazanmış oldu."
-   ],
-   "n": [
-    "Kamu çalışanlarının ve emeklilerin yıl sonu bütçelerini planlamalarına olanak tanır.",
-    "Devletin mali yükümlülüklerini yerine getirme konusundaki takvimini belirleyerek ekonomik öngörülebilirliği artırır."
-   ],
-   "t": "2026-12-15T18:39:35.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.5me-O2e6GOHz8k1DJ5at5g&pid=News",
-   "gk": "Fotoğraf: Haber Kıbrıs",
-   "u": [
-    "imtuix"
-   ]
-  },
-  {
-   "id": "gh-1twd67b",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs üzerine hazırlanan akademik kitap Ankara'da tanıtıldı",
-   "s": "Enderun Hukuk Hareketi tarafından hazırlanan \"KIBRIS: Uluslararası Hukuk ve Siyaset Ekseninde Güncel Tartışmalar\" adlı kitap, Ankara'da düzenlenen bir lansman ve panel ile kamuoyuna sunuldu.",
-   "p": [
-    "Enderun Hukuk Hareketi (ENHAR) bünyesinde yürütülen akademik ve stratejik çalışmaların bir ürünü olan \"KIBRIS: Uluslararası Hukuk ve Siyaset Ekseninde Güncel Tartışmalar\" kitabı, Ankara Hacı Bayram Veli Üniversitesi Itri Konferans Salonu'nda düzenlenen bir programla tanıtıldı. Akademisyenlerin, hukukçuların, öğrencilerin ve çok sayıda davetlinin katıldığı etkinlikte, 21 Aralık Kanlı Noel Katliamı'nın yıl dönümü öncesinde Kıbrıs meselesine dair güncel hukuki, diplomatik ve siyasi tartışmalar ele alındı. 16 özgün makaleden oluşan eser, bölgeye dair bütüncül bir bakış açısı sunmayı hedefliyor.",
-    "ENHAR Başkanı Enes Beleda, 2022 yılında sürdürülebilir çalışmalar üretmek amacıyla yola çıktıklarını belirterek, temel amaçlarının nitelikli insan yetiştirmek ve ülkenin insan sermayesini hizmete sunmak olduğunu ifade etti. İlim insanı yetiştirmenin uzun soluklu bir süreç olduğunu vurgulayan Beleda, \"Diktikleri fidanın gölgesinde oturmayı beklemeden gelecek nesiller için planlama yaptıklarını\" dile getirdi. Kıbrıs çalışmasının bu hedefler doğrultusunda ulaşılan yeni bir merhale olduğunu belirten Beleda, kitabın hazırlık sürecinde katılımcıların komisyon marifetiyle seçildiğini ve saha çalışmalarıyla desteklendiğini aktardı.",
-    "Kitabın hazırlık sürecinde uygulanan Rapor Yazım Eğitimi (RAYE) programı hakkında bilgi veren Beleda, sürecin üç aşamadan oluştuğunu belirtti. İstanbul'da gerçekleştirilen dört günlük eğitimde katılımcılara rapor yazım tekniklerinin öğretildiğini ifade eden Beleda, eğitimin üçüncü safhasında ise Kıbrıs sahasının gözlemlenerek değerlendirilmesi ve yazıya dökülmesi üzerine odaklanıldığını kaydetti. Bu çalışmaların ardından kaleme alınan yazıların bir araya getirilmesiyle eserin ortaya çıktığını vurguladı.",
-    "Programda konuşan Araştırmacı Gazeteci Yazar Ertuğrul Cingil ise Kıbrıs'ın tarihsel derinliği ve Doğu Akdeniz'deki güç rekabeti üzerine değerlendirmelerde bulundu. Kıbrıs'ın sadece iki toplumlu bir anlaşmazlık değil, aynı zamanda küresel güç rekabetinin yaşandığı stratejik bir bölge olduğunu belirten Cingil, İngiliz hakimiyetiyle Ada'daki huzur ortamının bozulduğuna dikkat çekti. Geçmişte Türklere yönelik gerçekleştirilen katliamları anımsatan Cingil, Türkiye'nin tüm bu süreçlerin ardından Kıbrıs Barış Harekatı'nı gerçekleştirdiğini hatırlattı.",
-    "Doğu Akdeniz'deki enerji denklemine de değinen Cingil, 2010 yılından bu yana keşfedilen hidrokarbon kaynaklarının bölgeye yönelik ilgiyi değiştirdiğini ifade etti. Birleşmiş Milletler'in (BM) Kıbrıs sorununa çözüm üretmekte yetersiz kaldığını savunan Cingil, \"Ada tam bir müzakere mezarlığı\" ifadesini kullandı. Ayrıca İsrail, Rum ve Yunan lobilerinin ABD'de bir güç ittifakı kurmaya çalıştığını belirten Cingil, Türkiye'nin bu hegemonik yapıya karşı mücadele verdiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Kıbrıs meselesinin hukuki, diplomatik ve siyasi boyutlarını güncel verilerle bir araya getiren kapsamlı bir referans kaynağı sunuyor.",
-    "Doğu Akdeniz'deki enerji rekabeti ve bölge üzerindeki küresel güç mücadelelerine dair stratejik bir perspektif sağlıyor.",
-    "Akademik bir disiplinle hazırlanan eser, Kıbrıs'ın tarihsel ve jeopolitik önemine dair güncel tartışmalara ışık tutuyor."
-   ],
-   "t": "2026-12-15T18:39:03.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.CwRvMstGyTfsQ3nJtIfCKw&pid=News",
-   "gk": "Fotoğraf: Anadolu Ajansı",
-   "u": [
-    "1twd67b"
-   ]
-  },
-  {
-   "id": "gn-zd1rvx",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta sigorta dolandırıcılığı: Sahte trafik kazalarıyla 50 bin Euro vurgun",
-   "s": "Lefkoşa bölgesinde kurguladıkları sahte trafik kazalarıyla sigorta şirketlerini dolandıran üç kişi tespit edildi.",
-   "p": [
-    "Lefkoşa bölgesinin çeşitli yerlerinde sigorta şirketlerini dolandırmak amacıyla kurgulanan trafik kazaları, Rum Polisi Genel Müdürlüğü'ne bağlı Adli Soruşturma Birimi'ni harekete geçirdi. Yapılan operasyonlar sonucunda, şüphelilerin bu yöntemle toplam 50 bin Euro tutarında tazminat elde ettikleri belirlendi.",
-    "Polis ekipleri, 2024 yılından günümüze kadar gerçekleşen olayları incelemeye aldı ve toplamda 7 şüpheli kaza tespit etti. Bu olaylarla bağlantılı olarak 46, 76 ve 50 yaşlarında üç erkek şüpheli belirlendi. Polis açıklamasında, 46 ve 50 yaşındaki şüphelilerin üç kazada birlikte yer aldığı, daha sonra yapılan incelemelerde üç sahte kazanın daha ortaya çıkarıldığı belirtildi.",
-    "Polis tarafından yapılan açıklamada, 46 yaşındaki şüphelinin ayrıca iki farklı sigorta şirketine tehdit içerikli mektuplar gönderdiği ifade edildi. Şüphelilerin kurguladıkları kazalara dair sundukları gerekçeler ise dikkat çekti. Örneğin, Troodos bölgesindeki bir yolda meydana geldiği iddia edilen kazada, sürücünün aniden önüne çıkan bir yaban koyunundan (agrinon) kaçmaya çalışırken uçuruma yuvarlandığını öne sürdüğü kaydedildi.",
-    "Dolandırıcıların, araç içerisinde bulunan eşyaların zarar gördüğünü iddia ederek tazminat miktarını artırmaya çalıştıkları da ortaya çıktı. Şüphelilerin, araçlarında gezen tavuk yumurtası, bal ve porselen bebekler gibi değerli eşyalar taşıdıklarını beyan ederek ek ödeme talep ettikleri belirlendi.",
-    "Polis yetkilileri, sahte trafik kazası ağlarını çökertmeye yönelik operasyonların Mağusa'dan sonra Lefkoşa'ya da genişletildiğini duyurdu. Ülke genelinde yürütülen bu koordineli operasyonlar, sahte kaza şebekelerini hedef alıyor.",
-    "Mahkemeye çıkarılan şüpheliler hakkında sekiz gün tutukluluk kararı verildi. Öte yandan, kimlik bilgileri kamuoyuyla paylaşılan 50 yaşındaki şüphelinin halen arandığı bildirildi."
-   ],
-   "n": [
-    "Sigorta şirketlerini hedef alan organize dolandırıcılık faaliyetlerinin kamu maliyesine ve sigorta primlerine olan olumsuz etkisini gözler önüne seriyor.",
-    "Polisin sahte kaza şebekelerine yönelik ülke genelinde başlattığı operasyonların kapsamının genişlediğini gösteriyor."
-   ],
-   "t": "2026-12-15T18:35:59.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/01/eksodika-troxaia.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-zd1rvx"
-   ]
-  },
-  {
-   "id": "gn-1qvrbco",
-   "kat": "Güney",
-   "b": "Mazotos'taki 92 milyon euroluk deniz suyu arıtma tesisi Avrupa Komisyonu'na taşındı",
-   "s": "AKEL Avrupa Parlamentosu Üyesi Yorgos Yorgiu, Mazotos'ta yapılması planlanan 92 milyon euroluk deniz suyu arıtma tesisi ihalesindeki usulsüzlük iddialarını ve çevresel etkileri Avrupa Komisyonu'na taşıdı.",
-   "p": [
-    "AKEL Avrupa Parlamentosu Üyesi Yorgos Yorgiu, Güney Kıbrıs'ın Mazotos bölgesinde hayata geçirilmesi planlanan 92 milyon euroluk deniz suyu arıtma tesisi projesini Avrupa Komisyonu'na şikayet etti. Yorgiu, projenin deniz çevresi üzerindeki etkilerinin yeterince değerlendirilip değerlendirilmediğini ve ihale sürecinin Avrupa Birliği kurallarına uygun olup olmadığını sorguladı. Ayrıca, projenin ihale edilmesinde 'acil durum' gerekçesinin kullanılıp kullanılmadığının denetlenmesini talep etti.",
-    "Yorgiu, projenin mevcut prosedürle imzalanmaması ve bunun yerine açık ihale usulüne gidilmesi gerektiğini belirten Hazine'nin 7 Aralık tarihli görüşünün dikkate alınması gerektiğini vurguladı. Hazine, Su Geliştirme Dairesi'ne (WDD) gönderdiği yazıda mevcut yöntemin sakıncalarına dikkat çekmişti. Rum Tarım ve Çevre Bakanlığı ise içme suyu üretimini artırmanın acil bir ihtiyaç olduğunu savunarak, gerekli tüm onayların alındığını ve Hazine'nin uyarısının projenin gerekliliğine değil, yalnızca prosedüre yönelik olduğunu belirtti.",
-    "Çevresel kaygılar konusunda Yorgiu, tuzlu su deşarjı, kümülatif etkiler ve Posidonia deniz çayırları gibi hassas habitatların korunması konularında endişelerini dile getirdi. Avrupa Komisyonu'ndan, AB çevre hukukuna uyumun sağlanması için ek adımlar atılması gerekip gerekmediğini değerlendirmesini istedi. Yorgiu, 'Su kıtlığıyla mücadele, doğal zenginliğimizin pahasına olamaz' ifadesini kullanarak, su ihtiyacının tartışılmaz olduğunu ancak bunun tam çevresel denetimler yapılmadan projelerin ilerlemesi anlamına gelmediğini belirtti.",
-    "Su Geliştirme Dairesi, tesisin yedi yıl boyunca faaliyet göstereceğini ve günde 40 bin metreküpe kadar içme suyu sağlayacağını açıkladı. Daire Müdürü İliana Tofa Hristidu, 2 Aralık'ta Rum Temsilciler Meclisi'ne verdiği bilgide, 92 milyon euroluk tutarın yedi yıllık sürenin tamamını kapsadığını, bunun sadece inşaat maliyeti veya nihai sözleşme bedeli olmadığını ifade etti. Yorgiu ise Avrupa Komisyonu'nun geçen yıl yayımladığı 'önce su verimliliği' ilkesine atıfta bulunarak, arzı artıracak seçeneklerden önce su tasarrufu ve verimli kullanımın değerlendirilmesi gerektiğini savundu.",
-    "Rum Temsilciler Meclisi Çevre Komitesi, hükümetin açıklamalarını ikna edici bulmadı ve milletvekilleri ihale süreci ile tuzlu su deşarjı ve deniz suyu alım noktalarının konumlarını sorguladı. Yetkililer, dört farklı bölgenin değerlendirildiğini ve yalnızca Mazotos'un tüm gereklilikleri karşıladığını iddia etti. Balıkçılık Dairesi ise tuzlu su deşarj noktasının kıyıdan 630 metre açıkta ve yaklaşık sekiz metre derinlikte, deniz çayırlarından güvenli bir mesafede planlandığını savundu."
-   ],
-   "n": [
-    "Projenin ihale sürecindeki şeffaflık eksikliği ve kamu kaynaklarının kullanımı konusunda ciddi soru işaretleri doğurmaktadır.",
-    "Deniz ekosistemine ve hassas deniz çayırlarına verilebilecek kalıcı zararlar, bölgenin çevresel geleceği açısından kritik önem taşımaktadır.",
-    "AB çevre mevzuatına uyumun denetlenmesi, Güney Kıbrıs'taki büyük ölçekli altyapı projelerinin hukuki meşruiyeti açısından belirleyici olacaktır."
-   ],
-   "t": "2026-12-15T18:34:30.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2021/08/mazotos.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1qvrbco"
-   ]
-  },
-  {
-   "id": "gn-1r3rgfg",
-   "kat": "Güney",
-   "b": "Vasiliko LNG terminali soruşturmasında yeni gelişmeler",
-   "s": "Vasiliko LNG terminali projesindeki usulsüzlük iddialarıyla ilgili gözaltında bulunan Ioannis Kontonis'in serbest bırakılması beklenirken, projenin tamamlanma takviminin kamuoyuna açıklanandan çok daha uzun süreceği iddia ediliyor.",
-   "p": [
-    "Güney Kıbrıs'taki Vasiliko LNG terminali projesine ilişkin yürütülen soruşturma kapsamında gözaltında tutulan 64 yaşındaki Yunan vatandaşı Ioannis Kontonis'in, bu hafta içerisinde serbest bırakılması bekleniyor. Dolandırıcılık ve kara para aklama şüphesiyle tutuklanan Kontonis'in üçüncü kez uzatılan gözaltı süresi perşembe günü doluyor. Polis, mahkeme kararıyla bir kişiyi suçlama yöneltmeksizin üç aya kadar gözaltında tutabiliyor, ancak perşembe günü itibarıyla Kontonis'in ya suçlanması ya da serbest bırakılması öngörülüyor.",
-    "Avrupa Savcılığı (EPPO) tarafından yürütülen soruşturmada bugüne kadar başka bir tutuklama gerçekleşmedi. Yunanistan ve Güney Kıbrıs'ta 10 milyon Euro'yu aşkın varlığa el konulurken veya dondurulurken, EPPO'nun rüşvet iddialarıyla ilgili altı kişiyi incelediği belirtiliyor. Ayrıca, Çinli bir şahıs hakkında uluslararası tutuklama emri çıkarıldığı ancak şüphelinin halen firari olduğu ifade ediliyor. Söz konusu şahsın, projeyi yürüten ancak Temmuz 2024'te ödenmeyen faturalar ve anlaşmazlıklar nedeniyle sahadan çekilen CPP-Metron konsorsiyumunun eski genel müdürü olduğu düşünülüyor.",
-    "Gözaltındaki Kontonis'in ise Limasol merkezli şirketi Dynatron aracılığıyla CPP-Metron konsorsiyumuna insan kaynağı sağlayan bir taşeron olduğu ve proje koordinatörlüğü yaptığı biliniyor. Vasiliko projesinin mevcut durumu hakkında konuşan kaynaklar, tablonun kamuoyuna yansıtılandan çok daha vahim olduğunu savunuyor. Başlangıçta 2022'de bitmesi planlanan terminalin 2030 yılına kadar faaliyete geçeceği açıklanmış olsa da, bu takvimin aşırı iyimser olduğu ve projenin 2031 veya 2032 yıllarına, hatta daha sonrasına sarkabileceği belirtiliyor.",
-    "Projenin hayata geçmesi için henüz atılmamış birçok adım bulunuyor. Kara tesislerinin inşasının yanı sıra, terminali elektrik santrallerine bağlayacak olan gaz boru hattı için henüz bir ihale açılmadı. Ayrıca danışmanlık hizmetleri, tesisin bakımı, arazi kamulaştırma süreçleri ve gerekli izinlerin alınması gibi işlemlerin yaklaşık dört yıl süreceği ifade ediliyor. Tüm bu süreçlerin ardından, LNG ithalatı için bir gaz satış anlaşmasına da ihtiyaç duyulacağı vurgulanıyor.",
-    "Malezya'da demirli bulunan ve günlük 12 bin 500 Euro bakım maliyeti olan Prometheas gemisi de tartışmaların odağında yer alıyor. Rum Enerji Bakanı Mihalis Damianos, geminin teknik özelliklerinin başka limanlarda kullanımına engel teşkil ettiğini belirtirken, kaynaklar geminin bir LNG taşıyıcısı olarak neden kullanılmadığını sorguluyor. Geminin denize elverişli olmasına rağmen, buhar türbinlerinin kapasitesinin sadece yüzde 60-70 oranında çalışması nedeniyle düzenli seferler yapmaya uygun olmadığı iddia ediliyor."
-   ],
-   "n": [
-    "Vasiliko LNG terminali projesindeki gecikmelerin enerji maliyetleri üzerindeki uzun vadeli etkilerini ortaya koyuyor.",
-    "Projenin finansal ve teknik boyutundaki eksikliklerin, kamu kaynaklarının kullanımı açısından yarattığı riskleri gözler önüne seriyor.",
-    "Soruşturma sürecinin, projenin gelecekteki operasyonel kapasitesi üzerindeki belirsizlikleri netleştiriyor."
-   ],
-   "t": "2026-12-15T18:28:17.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/09/Vassiliko-port-LNG-terminal-Christos-photo.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1r3rgfg"
-   ]
-  },
-  {
-   "id": "gh-18fbeeb",
-   "kat": "Kıbrıs",
-   "b": "İncirli Ankara temaslarını tamamladı: Ekonomik iş birliği protokolleri üç yıla çıkıyor",
-   "s": "CTP Genel Başkanı Sıla Usar İncirli, Ankara'da Türkiye Cumhuriyeti yetkilileriyle yaptığı görüşmelerde ekonomik ve mali protokollerin üç yıllık döneme yayılması konusunda mutabakata varıldığını açıkladı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, Ankara'daki resmi temaslarını tamamlayarak KKTC'ye döndü. Ercan Havalimanı'nda bir basın toplantısı düzenleyen İncirli, Türkiye Cumhuriyeti Cumhurbaşkanı Yardımcısı Cevdet Yılmaz ile gerçekleştirdiği heyetler arası görüşmenin detaylarını paylaştı. İki saati aşkın süren toplantıda, teknik uzmanların da katılımıyla ekonomik ve mali konular derinlemesine ele alındı.",
-    "İncirli, seçim döneminde kamuoyuyla paylaştıkları Ortak Gelecek Programı'ndaki hedefleri Türkiye Cumhuriyeti yetkililerine aktardıklarını ve birçok önemli noktada tam bir anlayış birliği sağladıklarını belirtti. Yeni dönemde ülkenin planlı yönetilmesine büyük önem verdiklerini vurgulayan İncirli, orta vadeli mali çerçeveye duyulan ihtiyaca dikkat çekti. Bu kapsamda, Türkiye ile imzalanan ekonomik ve mali iş birliği protokollerinin bundan böyle üç yıllık olacağı konusunda mutabakata varıldı.",
-    "Yıllık protokollerin kurumsal kapasiteyi güçlendirme ve orta vadeli hedeflere ulaşma noktasında eksiklik yarattığını ifade eden İncirli, 2027 yılı protokol çalışmalarının erkene alınacağını ve 2028-2030 yıllarını kapsayan üç yıllık bir planlama yürütüleceğini duyurdu. İncirli, kurumsal kapasitenin artırılmasının yapısal dönüşümler için kritik olduğunu belirterek, TÜİK ile KKTC İstatistik Kurumu arasındaki iş birliğini örnek gösterdi. Kurumların güçlendirilmesiyle birlikte, Tapu Dairesi gibi alanlarda yaşanan sorunların aşılmasının hedeflendiği belirtildi.",
-    "Hayat pahalılığı ve alım gücü düşüklüğünün ticaretin kaymasına ve ülkeden kaynak çıkışına neden olduğunu belirten İncirli, bu sorunla mücadele etmek için Türkiye ile birlikte teşvik ve destek çalışmaları yürüteceklerini açıkladı. Kamu maliyesinin şeffaf, hesap verebilir ve adaletli yönetilmesi konusundaki kararlılıklarını yineleyen İncirli, her bir kuruşun hesabını vereceklerini vurguladı. Kamu harcamalarında disiplin sağlanacağını ancak sağlık ve eğitim gibi temel hizmetlerden tasarruf edilmeyeceğini, tasarrufun israfın önlenmesiyle yapılacağını ifade etti.",
-    "Yeni dönemin öncelikleri arasında kamudaki hantal yapının ve bürokrasinin yavaşlığının giderilmesi yer alıyor. Dijitalleşme konusundaki eksikliklerin aşılması için siyasi irade ve kararlılıkla hareket edeceklerini belirten İncirli, vatandaşların hizmetlere erişimini kolaylaştıracak adımların hızla atılacağını kaydetti."
-   ],
-   "n": [
-    "KKTC ile Türkiye arasındaki ekonomik iş birliği modelinin yıllık sistemden üç yıllık planlama sistemine geçmesi, mali öngörülebilirliği artırmayı hedefliyor.",
-    "Kamu maliyesinde şeffaflık ve disiplin vurgusu, bütçe yönetimi ve harcama politikalarında yeni bir dönemin başlayacağına işaret ediyor.",
-    "Dijitalleşme ve kurumsal kapasitenin güçlendirilmesi hedefleri, vatandaşın kamu hizmetlerine erişimindeki bürokratik engellerin azaltılması açısından önem taşıyor."
-   ],
-   "t": "2026-12-15T18:24:03.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797358996-1106-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "18fbeeb"
    ]
   }
  ]
