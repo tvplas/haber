@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-16T21:36:08.602Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-16T21:51:01.014Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-1362ryl",
+   "kat": "Güney",
+   "b": "Yeroskipu Yannakis Taliotis Lisesi’nin okul kütüphanesi edebiyat ve sanatla açıldı",
+   "s": "Yeroskipu Yannakis Taliotis Lisesi’nin yeni okul kütüphanesi, edebiyat, müzik ve sanat etkinliklerinin yer aldığı kapsamlı bir törenle hizmete girdi. Açılış programı kapsamında öğrencilerin edebi dinletilerinin yanı sıra özel eğitim öğrencilerinin eserlerini içeren bir sergi ve Noel pazarı da düzenlendi.",
+   "p": [
+    "Yeroskipu Yannakis Taliotis Lisesi'nde bilgiye, edebiyata ve kültüre adanan yeni okul kütüphanesi 15 Aralık 2026 Salı günü gerçekleştirilen törenle kapılarını açtı. Yeni kütüphanenin, öğrencilerin kitapların dünyasını keşfetmelerine ve okuma sevgisini geliştirmelerine imkân tanıyan, öğrenme, yaratıcılık ve zihinsel arayış için yaşayan bir alan olması amaçlanıyor.",
+    "Tören, okul topluluğu açısından önem taşıyan bu günde Okul Müdürü Alekos Themistokleus ile İerokipia Belediye Başkanı Nikos Palios’un gerçekleştirdiği selamlama konuşmalarıyla başladı. Program, yazılı sözün kalıcı gücünü ortaya koyan özel bir edebiyat ve sanat sunumuyla devam etti.",
+    "Etkinlik boyunca farklı dillerde şiirler ve edebi metinler seslendirilirken William Shakespeare, Odiseas Elitis, Yannis Ritsos ve Yorgos Seferis gibi önemli yazarların eserlerinden alıntılarla farklı kültürlere ve edebi geleneklere yer verildi. Müzik öğretmeni Spiros Spiru yönetimindeki okul müzik topluluğunun dinletisinin yanı sıra Annalise Shero da Fransız kornosu ile geceye müzikal katkı sundu.",
+    "Organizasyonun hazırlanmasında çok sayıda öğretmen görev aldı. Edebi metinlerin belirlenmesi ve öğrencilerin hazırlanması sürecini Eleni Gavriil-Dimokritu, Dimitra Sieli, Afroditi Neofitu, Marina Siambulli, Haralambia Vasiliu, Vasiliki Billi, Anaksagoras Stilianu, Elena Ahilleos ve İasonas Stavrakis yürüttü. Şarkıların seçimi, öğretimi ve teknik ses yönetimi Spiros Spiru tarafından sağlanırken afişi Elpida Kiriaku tasarladı, kitap ayracı tasarımını Afroditi Neofitu yaptı; etkinliğin yürütücülüğünü Dimitra Sieli ile Afroditi Neofitu, genel koordinatörlüğünü ise Birinci Muavin Eleni Gavriil-Dimokritu üstlendi.",
+    "Açılışın ardından Muavin Elpida Kiriaku gözetiminde Özel Eğitim ve Sanat Bölümü öğrencilerinin hazırladığı Sanat ve El Sanatları Sergisi ziyaretçilere sunuldu. Öğretmenler Odası alanında kurulan Noel Pazarı da etkinliğe bayram atmosferi kazandırdı. Yetkililer, kütüphanenin her öğrencinin araştırma yapabileceği, hayal kurabileceği ve eleştirel düşünce geliştirebileceği bir buluşma noktası olacağını ifade etti."
+   ],
+   "n": [
+    "Gençlerin kitap okuma alışkanlığını teşvik etmek ve eleştirel düşünce becerilerini geliştirmek amacıyla okula modern bir kültür ve öğrenme alanı kazandırıldı.",
+    "Edebi metinler, çok dilli sunumlar ve müzik dinletileriyle öğrencilerin sanat yoluyla kendilerini ifade etmelerine zemin hazırlandı.",
+    "Özel eğitim ve sanat bölümü öğrencilerinin üretimlerinin sergilenmesiyle okul genelinde kapsayıcı ve dayanışmacı bir eğitim ortamı pekiştirildi."
+   ],
+   "t": "2026-12-16T21:39:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576310/fb_img_1797456670123.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1362ryl"
+   ]
+  },
   {
    "id": "gn-smtvf",
    "kat": "Güney",
@@ -5218,29 +5242,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-22tkff"
-   ]
-  },
-  {
-   "id": "gn-16ddues",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta eğitim sendikalarından ocak ayı için eylem sinyali",
-   "s": "POED, OELMEK ve OLTEK sendikaları, hükümetin öğretmen atama yasa tasarısını acil koduyla meclise taşımasına tepki göstererek ocak ayından itibaren eylem kararı almaya hazırlanıyor.",
-   "p": [
-    "Güney Kıbrıs'taki eğitim sendikaları olan POED, OELMEK ve OLTEK, hükümetin eğitimdeki atama sistemiyle ilgili yasa tasarısını 'acil' statüsüyle Rum Temsilciler Meclisi'ne gönderme kararına karşı harekete geçiyor. Sendikalar, bu gelişmeye yanıt olarak ocak ayından itibaren dinamik eylem süreçleri başlatmayı planlıyor.",
-    "Sendikaların yönetim kurulları, 17 Aralık Perşembe günü ayrı ayrı toplanacak. Aynı günün akşamında ise üç sendika ortak bir toplantı gerçekleştirerek eylemlerin şeklini ve takvimini belirlemek üzere ortak bir yol haritası oluşturacak.",
-    "Sendikalar, hükümetin bu adımı atarken sosyal diyaloğu baltaladığını savunuyor. Özellikle Rum Yönetimi Başkanı'nın sendikalarla yaptığı görüşmede talep ettiği hukuki görüşlerin sunulması beklenmeden yasa tasarısının onaylanması, sendikalar nezdinde ciddi bir rahatsızlık yarattı. Eğitim örgütleri, bu durumu 'oldu bitti' yaratma çabası olarak nitelendiriyor.",
-    "Tartışmaların merkezinde, devlet okullarında görev yapan yüzlerce öğretmenin iş güvencesi yer alıyor. Sendikalar, önerilen düzenlemelerin öğretmenleri işsizliğe sürükleyebileceğini, yüzlerce kişinin kadroya geçişini engelleyeceğini ve mevcut belirsiz süreli sözleşmeli öğretmenlik statüsünü kalıcı hale getireceğini iddia ediyor. Ayrıca, öğretmenlerin işlerini koruyabilmek için sürekli sınavlara girmek zorunda bırakılmasına da sert tepki gösteriliyor.",
-    "Perşembe günü yapılacak ortak toplantı, eğitim sektöründeki gerilimin geleceği açısından bir dönüm noktası olarak görülüyor. Hükümetin önümüzdeki süreçte atacağı adımlara bağlı olarak, 2027 yılına Güney Kıbrıs'taki devlet okullarında eylemlerle girilmesi ihtimali oldukça yüksek görünüyor."
-   ],
-   "n": [
-    "Eğitim sistemindeki atama usullerinin değişmesi, binlerce öğretmenin iş güvencesini ve çalışma koşullarını doğrudan etkiliyor.",
-    "Sendikaların eylem kararı alması, ocak ayından itibaren Güney Kıbrıs genelinde okullarda eğitim faaliyetlerinin aksama riski taşıdığını gösteriyor."
-   ],
-   "t": "2026-12-16T09:19:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575968/ekpaideftiki1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-16ddues"
    ]
   }
  ]
