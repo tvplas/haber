@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-16T07:26:22.926Z",
+ "guncel": "2026-12-16T07:42:02.184Z",
  "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-mohwog",
+   "kat": "Güney",
+   "b": "Lefkoşa'da Makarios Caddesi'nin trafiğe açılması için dört siyasi gruptan baskı",
+   "s": "Lefkoşa Belediyesi'ndeki dört siyasi grup, Makarios Caddesi'nin yeniden trafiğe açılması için Ulaştırma Bakanlığı'nın görüşlerini değerlendirerek süreci hızlandırma çağrısında bulundu.",
+   "p": [
+    "Lefkoşa Belediyesi bünyesindeki DİSİ, DİKO, ELAM ve EDEK grupları, Ulaştırma Bakanlığı'nın Makarios Caddesi'nin trafiğe açılması yönündeki belediye meclisi kararına ilişkin ilk kez yazılı bir görüş bildirmesini memnuniyetle karşıladıklarını açıkladı. Söz konusu gruplar, bu gelişmenin kararın hayata geçirilmesi hedefiyle kurumsal bir diyalog süreci başlattığını belirtti.",
+    "Dört siyasi grup tarafından yayımlanan ortak açıklamada, Lefkoşa Belediyesi'nin Bakanlık tarafından iletilen yorumları vakit kaybetmeden değerlendirmesi gerektiği vurgulandı. Gruplar, caddenin trafiğe açılması için gerekli olan idari ve teknik süreçlerin en kısa sürede tamamlanması çağrısında bulundu.",
+    "Açıklamada, Makarios Caddesi'nin trafiğe açılmasının başkent merkezindeki yol ağının rahatlamasına önemli katkı sağlayacağı ifade edildi. Bu adımın trafik akışını iyileştireceği ve vatandaşların şehir merkezindeki hareketliliğini daha düzenli hale getireceği kaydedildi.",
+    "Siyasi gruplar ayrıca, caddenin trafiğe açılmasıyla birlikte bölgeye erişimin kolaylaşacağını ve mevcut otopark alanlarına ulaşımın daha verimli hale geleceğini belirtti. Bu düzenlemenin, bölgedeki ticari ve girişimsel faaliyetlerin canlanmasına da doğrudan destek olacağı vurgulandı."
+   ],
+   "n": [
+    "Başkent Lefkoşa'nın merkezindeki trafik yoğunluğunu doğrudan etkileyecek bir ulaşım kararıdır.",
+    "Ticari faaliyetlerin ve bölgeye erişimin yeniden düzenlenmesi açısından esnaf ve vatandaşlar için önem arz etmektedir."
+   ],
+   "t": "2026-12-16T07:29:48.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/09/Makariou-Str.-3.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-mohwog"
+   ]
+  },
+  {
+   "id": "gn-kcxh8v",
+   "kat": "Güney",
+   "b": "Avrupa Merkez Bankası'ndan yeni faiz artışı sinyali",
+   "s": "Avrupa Merkez Bankası, devam eden enflasyon baskıları nedeniyle faiz oranlarını 0,25 puan artırarak yüzde 2,75 seviyesine çekmeye hazırlanıyor.",
+   "p": [
+    "Avrupa Merkez Bankası (ECB), enflasyonist baskıların sürmesi nedeniyle üçüncü bir faiz artışına gitmeye hazırlanıyor. Piyasalar, ECB Başkanı Christine Lagarde'ın yarın düzenleyeceği basın toplantısında vereceği mesajlara ve para politikasının gelecekteki seyrine odaklanmış durumda.",
+    "ECB Yönetim Kurulu üyeleri, aralarında Almanya ve Fransa merkez bankası başkanları ile Yunanistan Merkez Bankası Başkanı Yannis Sturnaras'ın da bulunduğu isimler, faiz artışının devam edebileceği sinyalini verdi. Analistlerin ortak beklentisi, faizlerin 25 baz puan artırılarak mevcut yüzde 2,5 seviyesinden yüzde 2,75'e yükseltilmesi yönünde.",
+    "Bu olası artış, hem yeni kredi kullanacakları hem de değişken faizli mevcut kredisi bulunanları doğrudan etkileyecek. Özellikle değişken faizli kredilerde yaşanacak artış, hane halkının harcanabilir gelirini kısıtlarken, işletmelerin finansman maliyetlerini yükselterek borç ödeme kapasitelerini zorlayacak.",
+    "Örnek olarak, 150 bin euro tutarında, 20 yıl vadeli ve yüzde 4,45 değişken faizli bir konut kredisinde, 0,25 puanlık artışın tamamen yansıtılması durumunda faiz oranı yüzde 4,7'ye çıkacak. Bu durumda aylık taksit ödemesi 944,93 eurodan 965,24 euroya yükselecek; bu da borçluya aylık 20,31 euro, yıllık ise 243,72 euro ek maliyet getirecek.",
+    "Yunanistan'da konut sahibi olmayı planlayanlar için Ocak ayında başlaması öngörülen 'Evim 3' programı bir alternatif sunuyor. Program kapsamında kredinin yüzde 50'si devlet tarafından faizsiz olarak finanse edilirken, kalan yüzde 50'lik kısım banka kredisiyle karşılanacak.",
+    "İşletmeler için finansman maliyetleri halihazırda yüksek seyretmeye devam ediyor. Yunanistan Merkez Bankası verilerine göre, yeni değişken faizli ticari kredilerin ortalama faiz oranı yüzde 4,10, küçük ve orta ölçekli işletmelerde ise yüzde 4,76 seviyesinde bulunuyor. Tüketici kredileri ve kredi kartlarında ise ortalama faiz oranı yüzde 14,68 olarak kaydediliyor.",
+    "Öte yandan, kredi sözleşmelerinde sabit faiz oranını tercih eden borçlular, ECB'nin para politikası değişikliklerinden etkilenmeyecek. Bu gruptaki borçluların aylık ödeme planları, faiz oranlarındaki değişimlere karşı koruma altında kalmaya devam edecek."
+   ],
+   "n": [
+    "Değişken faizli kredi kullanan hane halkı için aylık borç yükü artacak.",
+    "İşletmelerin finansman maliyetleri yükselerek yatırım ve operasyonel bütçeleri etkileyecek.",
+    "Sabit faizli kredi sahipleri, ECB'nin faiz kararlarından etkilenmeyerek güvende kalacak."
+   ],
+   "t": "2026-12-16T07:20:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575886/efropaikh_kentrikh_trapeza.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-kcxh8v"
+   ]
+  },
+  {
+   "id": "gn-15ekvql",
+   "kat": "Güney",
+   "b": "Polis Hrisohus Belediyesi 18 Aralık'ta Hizmete Ara Veriyor",
+   "s": "Güney Kıbrıs'taki Polis Hrisohus Belediyesi, elektrik kurumunun yürüteceği planlı çalışmalar nedeniyle 18 Aralık 2026 tarihinde hizmet vermeyecek.",
+   "p": [
+    "Polis Hrisohus Belediyesi'ne bağlı tüm belediye hizmetleri, 18 Aralık 2026 Cuma günü geçici olarak faaliyetlerine ara verecek. Bu karar, bölgede gerçekleştirilecek olan teknik altyapı çalışmaları kapsamında alındı.",
+    "Hizmetlerin durdurulmasının temel nedeni, Güney Kıbrıs Elektrik Kurumu (ΑΗΚ) tarafından önceden programlanmış olan elektrik şebekesi çalışmalarıdır. Söz konusu planlı çalışmalar nedeniyle belediye birimlerinde enerji kesintisi yaşanması öngörülmektedir.",
+    "Belediye tarafından yapılan resmi duyuruda, hizmet kesintisinin kapsamı hakkında detaylı bilgi verildi. Belirtilen tarihte, belediyenin hem merkez ofisleri hem de tüm belediye şubeleri kapalı tutulacaktır.",
+    "Belediye yönetimi, vatandaşların hizmet alımı sırasında herhangi bir mağduriyet veya zorluk yaşamaması için bu bilgilendirmeyi dikkate almalarını istedi. İşlemlerini planlarken 18 Aralık tarihini göz önünde bulundurmaları çağrısında bulunuldu.",
+    "Kurum, hizmetlerin geçici olarak aksaması nedeniyle oluşabilecek olası rahatsızlıklar için kamuoyunu önceden bilgilendirmeyi amaçladı. Belediye yetkilileri, bu süreçte vatandaşların göstereceği anlayış için teşekkürlerini sundu.",
+    "Yapılan açıklamanın sonunda, belediye yönetimi tüm bölge sakinlerine sergiledikleri iş birliği ve anlayış için minnettar olduklarını iletti. Planlanan elektrik çalışmalarının tamamlanmasının ardından belediye hizmetlerinin normale dönmesi bekleniyor."
+   ],
+   "n": [
+    "Belediye hizmetlerine erişimin geçici olarak duracak olması.",
+    "Güney Kıbrıs Elektrik Kurumu'nun planlı çalışmaları nedeniyle yaşanacak kesinti.",
+    "Vatandaşların mağduriyet yaşamaması için önceden bilgilendirilmesi."
+   ],
+   "t": "2026-12-16T07:17:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575884/a056ec60_3001_4973_b9c6_96777038b0b4.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-15ekvql"
+   ]
+  },
   {
    "id": "gn-1h84r7b",
    "kat": "Güney",
@@ -68,6 +141,32 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1gddbgo"
+   ]
+  },
+  {
+   "id": "gn-1ttxv6q",
+   "kat": "Güney",
+   "b": "Lefkoşa'nın Güneyinde Makariou Bulvarı'na Araç Girişi İçin Karar Günü",
+   "s": "Lefkoşa Belediyesi Meclisi, Makariou Bulvarı'nın bir bölümünün belirli saatlerde özel araç trafiğine açılmasını öngören altı aylık pilot uygulama teklifini oylamaya sunuyor.",
+   "p": [
+    "Lefkoşa Belediyesi Meclisi, Makariou Bulvarı'nın yaklaşık 700 metrelik bir kısmının altı ay boyunca pilot olarak özel araçlara açılması teklifini oylayacak. Düzenleme kapsamında araçların sabah 09.00 ile akşam 17.00 saatleri arasında bölgeye giriş yapması planlanıyor.",
+    "Önerilen plana göre özel araçlar, Lycabettus Polis noktası ışıklarından, Landmark'tan merkez yönüne giriş yaparak Evagoras Bulvarı'na kadar ilerleyebilecek. Trafiğin ters yönünde ise toplu taşıma önceliğini korumak amacıyla yalnızca otobüslerin geçişine izin verilecek.",
+    "Altı ay sürecek olan bu deneme süreci boyunca, uygulamanın işlevselliği, trafik üzerindeki etkileri ve ticari bölgedeki mağazaların hizmet kapasitesi değerlendirilecek. Bu düzenleme, şehir merkezine erişim talepleri ile Avrupa Birliği finansman şartları arasında bir orta yol bulma çabası olarak öne çıkıyor.",
+    "Projenin toplam maliyeti 24,7 milyon euro olurken, bu tutarın 20,995 milyon eurosu Avrupa Birliği kaynaklarından karşılandı. Belediye ve Kamu İşleri birimleri, Avrupa Komisyonu'ndan herhangi bir mali talep gelmemesi için finansman şartlarına uygun bir düzenleme hazırladı.",
+    "Avrupa Komisyonu, projede yapılacak herhangi bir değişikliğin başlangıçtaki hedefler ve onaylanan finansman şartları çerçevesinde değerlendirilmesi gerektiğini belirtmişti. Komisyon, projenin temel amaçlarından ciddi bir sapma olması durumunda uyumluluk sorunu yaşanabileceği konusunda uyarıda bulunmuştu.",
+    "Araçların geri dönüşü tartışmaları Mayıs 2025'te, Belediye Meclisi'nin bulvarı 07.00 ile 21.00 saatleri arasında trafiğe açma kararı almasıyla başladı. Lefkoşa Belediye Başkanı Haralambos Prunzos, projede sorun yaratmayacak alternatif bir çözüm arayışına girdi.",
+    "Rum Ulaştırma Bakanı Evi Tsolaki, sürecin dikkatle değerlendirilmesi gerektiğini vurgularken, Ulaştırma Bakanlığı olası mali yükümlülüklerin vergi mükelleflerine yansımaması için gerekli belgeleri talep etti. Pilot uygulamanın, mağaza sahiplerinin talep ettiği canlanmayı sağlayıp sağlamayacağı ve sürdürülebilir şehir vizyonuna etkisi takip edilecek."
+   ],
+   "n": [
+    "Avrupa Birliği fonlarının geri ödenme riski nedeniyle finansal uyumluluk kritik önem taşıyor.",
+    "Şehir merkezindeki ticari hareketlilik ve trafik akışı yeniden şekilleniyor.",
+    "Sürdürülebilir ulaşım hedefleri ile yerel esnafın erişilebilirlik talepleri karşı karşıya geliyor."
+   ],
+   "t": "2026-12-16T07:11:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575881/makarioy_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ttxv6q"
    ]
   },
   {
@@ -255,6 +354,31 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-21jm3j"
+   ]
+  },
+  {
+   "id": "gn-7xiyy7",
+   "kat": "Güney",
+   "b": "Lefkoşa'nın güneyinde araçta ve kulübede kokainle yakalanan şahıs gözaltına alındı",
+   "s": "Güney Kıbrıs'ta polis, aracında ve kullandığı bir kulübede toplam 420 gram kokain ile mühimmat bulan 36 yaşındaki bir şahsı uyuşturucu madde bulundurmak suçundan tutukladı.",
+   "p": [
+    "Polis ekipleri, Salı günü öğleden sonra gerçekleştirdikleri operasyon kapsamında 36 yaşındaki bir şahsı yasa dışı uyuşturucu madde bulundurmak suçlamasıyla gözaltına aldı. Yapılan aramalarda, şahsın içinde bulunduğu araçta ve bir kulübede toplam 420 gram kokain tespit edildi.",
+    "Soruşturma sırasında, söz konusu aracın Lefkoşa'nın güneyi bölgesindeki açık bir alana park edilmiş olduğu belirlendi. Polis memurları araç içerisinde yaptıkları aramada, içinde kokain olduğu değerlendirilen beyaz madde bulunan ve toplam 165 gram ağırlığındaki iki küçük poşetin yer aldığı bir karton kutu buldu.",
+    "Yakalanan şahsın gözaltına alınmasının ardından polis ekipleri, şahsa ait cep telefonuna ve beraberindeki nakit paraya el koydu. Aracın geri kalan kısımlarında yapılan detaylı aramalar sonucunda, dört karton gümrüksüz tütün ürününe daha rastlandı ve bu ürünler de müsadere edildi.",
+    "Şahsın ikametgahında gerçekleştirilen aramada herhangi bir kanıta rastlanmazken, Lefkoşa'nın güneyi bölgesinde şahsın kullandığı bir kulübede uyuşturucu ve mühimmat bulundu. Kulübede yapılan incelemelerde kokain olduğu düşünülen 255 gram beyaz madde tespit edildi.",
+    "Ayrıca kulübede on beş adet 9 mm kalibreli fişek ile üzerinde kokain olabileceği değerlendirilen beyaz madde kalıntıları bulunan hassas teraziler ele geçirildi. Ele geçirilen tüm malzemeler polis ekipleri tarafından kayıt altına alındı.",
+    "Gözaltına alınan şahıs, tutuklama talebiyle Çarşamba günü Lefkoşa'nın güneyi bölge mahkemesine sevk edilecek. Emniyet güçleri tarafından yürütülen soruşturma süreci devam ediyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta uyuşturucuyla mücadele kapsamında önemli miktarda kokain ele geçirilmiş olması.",
+    "Uyuşturucu maddelerin yanı sıra ruhsatsız mühimmat ve hassas terazi gibi ekipmanların bulunması.",
+    "Yasa dışı madde ticaretine yönelik yürütülen operasyonların devam etmesi."
+   ],
+   "t": "2026-12-16T06:09:11.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/12/handcuffs-03.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-7xiyy7"
    ]
   },
   {
@@ -5123,126 +5247,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-ee9god"
-   ]
-  },
-  {
-   "id": "gn-1osw9mz",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta konut fiyatlarında on yıllık rekor artış",
-   "s": "Güney Kıbrıs'ta konut fiyatları 2015-2025 yılları arasında yüzde 50,9 oranında artarken, daire fiyatları müstakil evleri geride bıraktı.",
-   "p": [
-    "Rum İstatistik Servisi tarafından yayımlanan rapora göre, Güney Kıbrıs'ta konut fiyatları 2015-2025 döneminde yüzde 50,9 oranında artış gösterdi. 2025 yılında Genel Konut Fiyat Endeksi 150,9 puana ulaşırken, fiyatlardaki yükseliş eğiliminin 2022 yılından itibaren daha belirgin hale geldiği kaydedildi. Yeni konutların fiyatları yüzde 71 oranında artarken, mevcut konutlardaki artış yüzde 34,8 seviyesinde kaldı.",
-    "Bölgesel bazda en yüksek artış yüzde 89 ile Limasol'da yaşandı. 2025 yılında bir önceki yıla göre tüm bölgelerde fiyat artışı gözlemlenirken, en yüksek yıllık artış yüzde 19 ile Baf'ta kaydedildi. Daire fiyatlarında ise Limasol, metrekare başına 3.466 Euro ile en yüksek ortalama fiyatı korumaya devam ediyor.",
-    "2025 yılında piyasada önemli bir değişim yaşanarak dairelerin metrekare başına düşen ortalama fiyatı, müstakil evleri geçti. 2025'te dairelerin ortalama fiyatı metrekare başına 2.350 Euro, müstakil evlerin ise 2.204 Euro olarak belirlendi. Müstakil ev fiyatlarındaki artışlar, dairelere kıyasla bölgeler arasında daha az farklılık gösterdi.",
-    "Konut satışları 2025 yılında bir önceki yıla göre yüzde 2,8 azalarak 13.196 adede geriledi. Daire satışları yüzde 2,2, müstakil ev satışları ise yüzde 4,8 oranında düşüş gösterdi. Buna rağmen daireler, toplam satışların yüzde 78'ini oluşturarak piyasadaki hakimiyetini sürdürdü.",
-    "Lefkoşa, yerli halkın konut alımlarında çoğunluğu oluşturduğu tek bölge olma özelliğini korudu ve burada yerli alıcıların oranı yüzde 83 olarak gerçekleşti. Diğer dört bölgede ise yabancı alıcılar piyasaya hakim durumda. Ayrıca, yabancı alıcılar ile yerli alıcıların ödediği fiyatlar arasındaki makas da açıldı; 2025 yılında yabancıların satın aldığı dairelerin metrekare fiyatı 2.752 Euro iken, yerli alıcılar için bu rakam 2.043 Euro seviyesinde kaldı."
-   ],
-   "n": [
-    "Konut fiyatlarındaki hızlı artış ve yabancı alıcıların piyasadaki hakimiyeti, yerel halkın konuta erişimini zorlaştırıyor.",
-    "Daire fiyatlarının müstakil evleri geçmesi, yatırımcı tercihlerinin ve konut arzının değiştiğini gösteriyor.",
-    "Lefkoşa dışındaki bölgelerde yerli halkın mülk edinme oranının düşmesi, sosyal ve ekonomik dengeler açısından dikkat çekiyor."
-   ],
-   "t": "2026-12-15T11:33:27.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/07/akinita.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1osw9mz"
-   ]
-  },
-  {
-   "id": "gn-5f5ksa",
-   "kat": "Güney",
-   "b": "Erhürman'dan doğrudan ticaret önerisi: Maraş gündemde değil",
-   "s": "Tufan Erhürman, bir Türk limanının açılması karşılığında Doğrudan Ticaret Tüzüğü'nün uygulanmasını önerdi ve bu teklifin Maraş ile hiçbir bağlantısı olmadığını vurguladı.",
-   "p": [
-    "Tufan Erhürman, bir Türk limanının açılması karşılığında Kıbrıslı Türklerin Avrupa Birliği ile doğrudan ticaret yapmasını öngören tüzüğün uygulanmasını teklif etti. Anadolu Ajansı'na verdiği röportajda bu önerinin Maraş konusuyla hiçbir ilgisi olmadığını belirten Erhürman, \"Maraş bir konu olarak dahi gündeme gelmiyor. Genel Sekreter'e de söyledim, bizim tarafımızdan Maraş ile ilgili talepler yok hükmündedir\" ifadelerini kullandı.",
-    "Erhürman, Doğrudan Ticaret Tüzüğü'nün 2004 yılından önce Kıbrıslı Türklere verilen üç tüzük sözünden biri olduğunu hatırlattı. Önerinin kabul edilmesi durumunda Kıbrıslı Türklerin Avrupa ile doğrudan ticari ilişki kurabileceğini belirten Erhürman, teklif edilen limanın özel olarak Mersin olmadığını, Türkiye'deki herhangi bir limanın genel olarak kastedildiğini açıkladı.",
-    "Önerinin karşılıklı ve geri döndürülebilir olduğunu vurgulayan Erhürman, taraflardan birinin taahhütlerini yerine getirmemesi durumunda limanın kapatılabileceğini veya tüzüğün askıya alınabileceğini belirtti. Bu adımı \"ezber bozan\" bir hamle olarak nitelendiren Erhürman, Türkiye'nin limanlarını açmasının Güney Kıbrıs'ın uzun süredir devam eden bir talebi olduğunu, tüzüğün uygulanmasının ise Kıbrıslı Türklerin 2004'ten beri beklediği bir hak olduğunu ifade etti.",
-    "Erhürman, bu önerinin Ankara ile tam bir uyum ve istişare içinde hazırlandığını belirtti. Kıbrıs meselesindeki müzakerelerin Türkiye ile tam bir koordinasyon içinde yürütüleceğini daha önce de dile getirdiğini hatırlatan Erhürman, Güney Kıbrıs'ın bu öneriye karşı iyi niyet göstermesi gerektiğini, aksi takdirde durumun netleşeceğini savundu.",
-    "Kıbrıs meselesindeki gelecek adımlara değinen Erhürman, Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in yeni Genel Sekreter ile tarafların buluşmasına kadar üç aylık bir geçiş dönemi öngördüğünü belirtti. Bu süreçte güven artırıcı önlemler, metodoloji ve meselenin özü konusunda ilerleme beklendiğini ifade eden Erhürman, Kıbrıslı Türklerin pozisyonunun değişmediğini yineledi.",
-    "Erhürman, geçmişteki diplomatik süreçlere atıfta bulunarak Güney Kıbrıs'ı eleştirdi. Kıbrıs Rum tarafının adadaki yetkiyi ve zenginliği Kıbrıslı Türklerle paylaşmak istemediğini öne süren Erhürman, bu durumun bugüne kadar yaptıkları gözlemlerle sabit olduğunu iddia etti."
-   ],
-   "n": [
-    "Kıbrıs sorununun çözüm sürecinde yeni bir diplomatik önerinin detaylarını ortaya koymaktadır.",
-    "Doğrudan ticaret ve limanların açılması gibi ekonomik ve siyasi başlıkların müzakere masasındaki yerini göstermektedir.",
-    "Maraş konusunun mevcut müzakere gündemindeki statüsüne dair resmi bir beyan içermektedir."
-   ],
-   "t": "2026-12-15T11:31:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575572/toyfan_erkhioyrman.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-5f5ksa"
-   ]
-  },
-  {
-   "id": "gn-pyci7q",
-   "kat": "Güney",
-   "b": "Troodos Dağları'ndaki 15 doğa yürüyüş yolu hava koşulları nedeniyle kapatıldı",
-   "s": "Güney Kıbrıs'taki Troodos Dağları'nda etkili olan kar yağışı, toprak kaymaları ve don riski nedeniyle 15 farklı doğa yürüyüş yolu ikinci bir duyuruya kadar ziyarete kapatıldı.",
-   "p": [
-    "Rum Yönetimi Orman Dairesi, Salı günü yaptığı açıklamada, Troodos Dağları'nda bulunan 15 doğa yürüyüş yolunun Perşembe gününden itibaren kapatılacağını duyurdu. Kararın alınmasına gerekçe olarak bölgede meydana gelen şiddetli erozyon, toprak kaymaları, yoğun kar yağışı ve don olayları gösterildi.",
-    "Yetkililer, mevcut hava koşullarının ciddi güvenlik riskleri oluşturduğunu ve yürüyüş yapan kişilerin yönlerini kaybetmelerine yol açabileceğini belirtti. Bu nedenle söz konusu parkurlar, tehlike arz eden durumlar ortadan kalkana kadar süresiz olarak kapalı kalacak.",
-    "Kapatılan parkurlar arasında tekerlekli sandalye erişimine uygun olan Livadi'nin yanı sıra Artemis, Atalanti, Persephone, Kalidonia ve Psilo Dentro – Pouziaris yolları yer alıyor. Ayrıca Kato Amiantos – Loumata ton Aeton, Kampos tou Livadiou, Mnimata Piskopon ve Kakopetria'daki Kannoures – Ayios Nikolaos tis Stegis parkurları da listede bulunuyor.",
-    "Listenin devamında Prodromos barajı – Stavroulia, Prodromos – Zoumi, Troodos bölgesindeki E4 rotası, Madari – Doxa soi o Theos ve Teichia tis Madaris yolları da yer alıyor. Orman Dairesi, bu bölgelerin güvenlik gerekçesiyle erişime kapatıldığını vurguladı.",
-    "Rum Yönetimi Orman Dairesi, halka çağrıda bulunarak yasak süresince bu parkurların kesinlikle kullanılmaması gerektiğini hatırlattı. Kurum, alınan bu önlemler nedeniyle vatandaşların yaşayabileceği olası aksaklıklar için özür diledi."
-   ],
-   "n": [
-    "Troodos bölgesindeki doğa yürüyüş yollarını kullanmayı planlayan yerel halk ve turistlerin güvenlik risklerine karşı uyarılması.",
-    "Bölgedeki olumsuz hava koşullarının yarattığı erozyon ve toprak kayması tehlikesine karşı kamuoyunun bilgilendirilmesi."
-   ],
-   "t": "2026-12-15T11:28:28.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/07/nature2.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-pyci7q"
-   ]
-  },
-  {
-   "id": "gn-x6ld3a",
-   "kat": "Güney",
-   "b": "Eski Rum Polis Müdürü Kipros Mihailidis'ten 'Tal Dillian' iddialarına yalanlama",
-   "s": "Eski Rum Polis Müdürü Kipros Mihailidis, Rum polisinin Tal Dillian ile iş birliği yaptığı ve Predator yazılımını kullandığı iddialarını kesin bir dille reddetti.",
-   "p": [
-    "Eski Rum Polis Müdürü Kipros Mihailidis, Rum polis teşkilatının Tal Dillian ile herhangi bir iş birliği içerisinde olmadığını ve özellikle Predator yazılımının edinilmesi gibi bir durumun söz konusu olmadığını açıkladı. Mihailidis, AKEL eski Genel Sekreteri Andros Kiprianu'nun iddialarına yanıt vererek, polis teşkilatı tarafından bu yönde hiçbir kabulün yapılmadığını vurguladı.",
-    "Andros Kiprianu, bir röportajında 2019 yılında dönemin Rum Yönetimi Başkanı Nikos Anastasiadis ve diğer yetkililerle yapılan bir toplantıda, o dönemki Polis Müdürü'nün Dillian ile iş birliğini kabul ettiğini öne sürmüştü. Kiprianu, polislerin İsrail'e gönderilerek Dillian'ın şirketi tarafından izleme konularında eğitildiğini iddia etmişti. Mihailidis ise bu iddiaları reddederek, o dönemki olayları çok iyi hatırladığını belirtti.",
-    "Mihailidis, 22 Kasım 2019 tarihinde Başkanlık Sarayı'nda gerçekleştirilen toplantıya dönemin Başsavcısı Kostas Kliridis ve dönemin Adalet Bakanı Yorgos Savvidis'in de katıldığını hatırlattı. Polis teşkilatı üyelerinin Tal Dillian veya ortağı Avraam Sahak Avni ile hiçbir kişisel iş birliği yapmadığını ifade eden Mihailidis, yürütülen soruşturmalarda polisin sadece belirli bir şirketle temas kurduğunun tespit edildiğini açıkladı.",
-    "Eski Polis Müdürü, söz konusu şirketin çeşitli binalara kapalı devre televizyon (CCTV) sistemleri kurduğunu ve polisin adli süreçlerde kullanmak üzere bu sistemlerden görüntü talep ettiğini belirtti. Mihailidis, \"Polise atfedilebilecek tek ilişki budur\" diyerek, İsrail menşeli şirketin Kriminal Araştırmalar Birimi ile olan ilişkisinin sadece izleme sistemlerine sahip şirketlerin kayıt altına alınması ve mahkemelerde tanıklık yapacak şirketlerin belirlenmesiyle sınırlı olduğunu savundu.",
-    "Kasım 2019'da başlatılan soruşturmanın formalite icabı olmadığını belirten Mihailidis, soruşturma ekibinin başındaki Marios Papaeuriviadis'e dışarıdan gelen hiçbir baskıya boyun eğmemesi talimatını verdiğini söyledi. Bağımsız ceza soruşturmacısı İlias Stefanu ile de sürekli bilgi alışverişinde bulunduklarını kaydeden Mihailidis, sürecin titizlikle yürütüldüğünü vurguladı. Rum Polisi Basın Sözcüsü Vironos Vironos ise konuyla ilgili herhangi bir yorum yapmaktan kaçındı."
-   ],
-   "n": [
-    "Rum polis teşkilatının yasa dışı dinleme faaliyetlerine karışıp karışmadığına dair tartışmaları aydınlatması açısından önem taşıyor.",
-    "Üst düzey yetkililerin 2019 yılındaki iddialara yönelik çelişkili beyanları, Güney Kıbrıs'taki güvenlik ve istihbarat süreçlerinin şeffaflığı konusunda soru işaretleri yaratıyor."
-   ],
-   "t": "2026-12-15T11:26:34.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-1-2.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-x6ld3a"
-   ]
-  },
-  {
-   "id": "gn-i8pf88",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta sahte trafik kazalarıyla sigorta dolandırıcılığı şebekesi çökertildi",
-   "s": "Lefkoşa bölgesinde sahte trafik kazaları düzenleyerek yaklaşık 50 bin Euro haksız kazanç elde eden ve sigorta şirketlerini tehdit eden iki kişi tutuklandı.",
-   "p": [
-    "Güney Kıbrıs'ın Lefkoşa bölgesinde, sahte trafik kazaları düzenleyerek sigorta şirketlerinden haksız yere tazminat alan bir şebekeye yönelik polis operasyonu başlatıldı. Şu ana kadar yedi farklı kaza olayını inceleyen polis, şüphelilerin bu yöntemle yaklaşık 50 bin Euro tutarında tazminat elde ettiğini belirledi. Soruşturma kapsamında 46 ve 76 yaşlarındaki iki kişi tutuklanırken, 50 yaşındaki üçüncü bir şahsın ise arandığı bildirildi.",
-    "Lefkoşa Kaza Mahkemesi'ne çıkarılan şüpheliler hakkında sekiz günlük tutukluluk emri verildi. Mahkemede ifade veren polis müfettişi, kazaların tamamının gece saatlerinde ve şehir merkezinin dışında, tanık bulunmasının zor olduğu bölgelerde gerçekleştiğini belirtti. Şüphelilerin, kazalarda zarar gördüğünü iddia ettikleri eşyaları sürekli yanlarında bulundurdukları ve aralarında organik bir bağ olduğu tespit edildi.",
-    "Soruşturma dosyasında yer alan bilgilere göre, 17 Eylül 2024 tarihinde Pedulas yönüne giden kiralık bir araçla ilgili olarak, sürücü yola çıkan 'agrin' (yaban koyunu) nedeniyle direksiyon kırdığını ve duvara çarptığını iddia ederek 5 bin 500 Euro tazminat aldı. 9 Temmuz 2025'te Pentalya ana yolunda gerçekleşen bir başka olayda ise, aracın iki buçuk metre derinliğindeki bir hendeğe düşmesi sonucu 23 bin Euro tazminat ödemesi yapıldığı kaydedildi.",
-    "Şebekenin sadece dolandırıcılıkla kalmayıp sigorta şirketlerini tehdit ettiği de ortaya çıktı. Bir sigorta şirketi müdürüne mektup gönderen şüphelilerden birinin, tazminat ödenmemesi durumunda şiddete başvuracağı yönünde tehditler savurduğu belirtildi. Ayrıca, 76 yaşındaki şüphelinin ifadesinde hatasını kabul ettiği, diğer şüphelinin ise polise yönelik 'Zaten biliyorsun' şeklinde yanıt verdiği aktarıldı.",
-    "Soruşturma kapsamında bugüne kadar 11 ifade alındığı ve 31 ifadenin daha alınmasının beklendiği açıklandı. İkinci şüphelinin avukatı, müvekkilinin sadece bir olayla bağlantılı olduğunu ve suçunu kabul ettiğini belirterek tutukluluk süresine itiraz etti. Ancak savcılık makamını temsil eden Antigoni Mihail, suçların komplo, gasp, sahtecilik ve kara para aklama gibi ciddi boyutları olduğunu vurgulayarak sekiz günlük tutukluluk talebinin yerinde olduğunu savundu.",
-    "Mahkeme, suçların niteliği ve soruşturmanın genişliği göz önüne alındığında tutukluluk talebini onayladı. Şüpheliler; komplo kurma, dolandırıcılık, gasp, sahtecilik, polise yalan bilgi verme, kamu düzenini bozma ve kara para aklama gibi çok sayıda suçla itham ediliyor. Yetkililer, bu davanın Mağusa bölgesinde ortaya çıkarılan benzer bir sahte kaza şebekesiyle bağlantılı olmadığını belirtti."
-   ],
-   "n": [
-    "Sigorta şirketlerini hedef alan organize dolandırıcılık faaliyetlerinin kamuoyuna duyurulması.",
-    "Sahte kaza düzenleyerek haksız kazanç sağlayan şebekelerin yargı önündeki süreci.",
-    "Sigorta sektöründeki güvenlik açıklarına ve tehdit unsurlarına karşı alınan hukuki önlemler."
-   ],
-   "t": "2026-12-15T11:25:49.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-199.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-i8pf88"
    ]
   }
  ]
