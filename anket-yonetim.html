@@ -89,8 +89,13 @@
     <section>
       <h2>📣 Facebook sonuç kartı</h2>
       <p class="not">Her <b>çarşamba 23:30</b>'da, oylama kapanmadan önce bu haftanın sonuç kartı kendiliğinden hazırlanır ve bilgisayardaki <b>TOP10 ANKET KARTLARI</b> klasörüne de indirilir. İstediğiniz an aşağıdan da indirebilirsiniz. Biten haftaların kesin sonuç kartı "Geçmiş haftalar"da.</p>
+      <p class="not"><b>Facebook'ta tıklanınca anket açılsın diye:</b> kartı resim olarak yüklemeyin, <b>"Facebook'ta paylaş"</b> düğmesini kullanın (ya da bağlantıyı kopyalayıp gönderiye yapıştırın). Gönderide sonuç kartı görünür; tıklayan portala gelir ve yeni haftanın oylama penceresi açılır.</p>
       <div class="satir">
-        <button class="ana" id="kartIndir">Bu haftanın kartını indir</button>
+        <button class="ana" id="fbPaylas" data-h="">📣 Bu haftanın sonucunu Facebook'ta paylaş</button>
+        <button id="bagKopyala" data-h="">Bağlantıyı kopyala</button>
+      </div>
+      <div class="satir" style="margin-top:8px">
+        <button id="kartIndir">Kartı resim olarak indir</button>
         <button id="kartGoster">Önizle</button>
       </div>
       <img id="kartOnizleme" alt="Sonuç kartı önizleme" style="display:none;max-width:360px;width:100%;margin-top:12px;border-radius:10px;border:1px solid var(--cizgi)">
@@ -149,7 +154,20 @@ function ciz(d) {
   const ar = d.arsiv || [];
   $("arsiv").innerHTML = ar.length ? ar.map(h => `<details><summary>${kac(h.hafta)} haftası · ${h.toplam} oy · ${h.neden === "elle" ? "elle sıfırlandı" : "hafta bitti"} (${kac((h.bitti || "").replace("T", " "))})</summary>
       <ol>${(h.sonuc || []).map(s => `<li>${kac(s.sanatci)} – ${kac(s.sarki)} <b>(${s.oy})</b></li>`).join("")}</ol>
-      <button class="kucuk" data-kart="${kac(h.hafta)}">📣 Kesin sonuç kartını indir</button></details>`).join("") : "Henüz arşiv yok.";
+      <div class="satir"><button class="kucuk ana" data-fb="${kac(h.hafta)}">📣 Facebook'ta paylaş</button>
+      <button class="kucuk" data-kopya="${kac(h.hafta)}">Bağlantıyı kopyala</button>
+      <button class="kucuk" data-kart="${kac(h.hafta)}">Kartı resim olarak indir</button></div></details>`).join("") : "Henüz arşiv yok.";
+}
+
+const SONUC_SAYFA = "https://2.29.142.134.sslip.io/anket/sonuc";     // Facebook bu adresi okuyabiliyor
+const sonucBag = h => SONUC_SAYFA + "?h=" + encodeURIComponent(h || (sonVeri && sonVeri.hafta) || "");
+function fbPaylas(h) {
+  window.open("https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(sonucBag(h)), "fbpaylas", "width=640,height=560");
+}
+async function bagKopyala(h) {
+  const b = sonucBag(h);
+  try { await navigator.clipboard.writeText(b); mesaj("Bağlantı kopyalandı: " + b, "tamam"); }
+  catch (e) { prompt("Bağlantıyı kopyalayın:", b); }
 }
 
 const KART = "https://2-29-142-134.sslip.io/anket/sonuc.jpg";
@@ -202,7 +220,14 @@ $("sifirla").onclick = () => {
 };
 $("kartIndir").onclick = () => kartIndir("");
 $("kartGoster").onclick = () => { const i = $("kartOnizleme"); i.src = KART + "?t=" + Date.now(); i.style.display = "block"; };
-$("arsiv").onclick = e => { const b = e.target.closest("button[data-kart]"); if (b) kartIndir(b.dataset.kart); };
+$("fbPaylas").onclick = () => fbPaylas("");
+$("bagKopyala").onclick = () => bagKopyala("");
+$("arsiv").onclick = e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.kart) kartIndir(b.dataset.kart);
+  if (b.dataset.fb) fbPaylas(b.dataset.fb);
+  if (b.dataset.kopya) bagKopyala(b.dataset.kopya);
+};
 $("yenile").onclick =() => calistir({ islem:"liste" }, "Güncellendi.");
 $("cikis").onclick = () => { localStorage.removeItem(ANAHTAR); sifre = ""; girisGoster(); mesaj("Çıkış yapıldı."); };
 
