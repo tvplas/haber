@@ -161,8 +161,29 @@ function ciz(d) {
 
 const SONUC_SAYFA = "https://2.29.142.134.sslip.io/anket/sonuc";     // Facebook bu adresi okuyabiliyor
 const sonucBag = h => SONUC_SAYFA + "?h=" + encodeURIComponent(h || (sonVeri && sonVeri.hafta) || "");
-function fbPaylas(h) {
-  window.open("https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(sonucBag(h)), "fbpaylas", "width=640,height=560");
+const AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+function haftaYazi(bas) {
+  const a = new Date(bas + "T12:00:00"), b = new Date(a.getTime() + 7 * 864e5);
+  return a.getDate() + " " + AYLAR[a.getMonth()] + " – " + b.getDate() + " " + AYLAR[b.getMonth()];
+}
+// Seçilen haftanın sonuçlarıyla Facebook gönderi metni (paylaşım penceresine yapıştırmak için panoya kopyalanır)
+function gonderiMetni(h) {
+  const d = sonVeri || {};
+  let liste, toplam, bitti = true, hafta = h;
+  const a = (d.arsiv || []).find(x => x.hafta === h);
+  if (a) { liste = a.sonuc || []; toplam = a.toplam; }
+  else { hafta = d.hafta; bitti = false; liste = (d.tum || []).filter(x => x.oy > 0).sort((x, y) => y.oy - x.oy).slice(0, 10); toplam = d.toplam; }
+  const madalya = ["🥇", "🥈", "🥉"];
+  return "🏆 TOP 10 MÜZİK KLİPLERİ ANKETİ SONUÇLARI\n🗓 " + haftaYazi(hafta) + " · " + (toplam || 0) + " oy" + (bitti ? "" : " (oylama sürüyor)") + "\n\n" +
+    liste.map((s, i) => (madalya[i] || (i + 1) + ".") + " " + s.sanatci + " – " + s.sarki + " (" + s.oy + " oy)").join("\n") +
+    "\n\n" + (bitti ? "🎵 Yeni hafta başladı! " : "🎵 ") + "Sen de favori klibine oyunu ver 👉 " + sonucBag(hafta) +
+    "\n\n#TOP10 #KıbrısMüzik #TVPLAS";
+}
+async function fbPaylas(h) {
+  const pen = window.open("https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(sonucBag(h)), "fbpaylas", "width=680,height=620");
+  try { await navigator.clipboard.writeText(gonderiMetni(h)); mesaj("Facebook paylaşım penceresi açıldı. Kart bu haftanın sonuçlarıyla hazır; gönderi metni panoya kopyalandı – pencerede \"Sayfada paylaş\"ı seçip metni yapıştırın (Ctrl+V).", "tamam"); }
+  catch (e) { mesaj("Facebook paylaşım penceresi açıldı (kart hazır).", "tamam"); }
+  if (!pen) mesaj("Tarayıcı açılır pencereyi engelledi; adres çubuğundaki uyarıdan izin verin.", "hata");
 }
 async function bagKopyala(h) {
   const b = sonucBag(h);
