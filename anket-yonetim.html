@@ -90,8 +90,10 @@
       <h2>📣 Facebook sonuç kartı</h2>
       <p class="not">Her <b>çarşamba 23:30</b>'da, oylama kapanmadan önce bu haftanın sonuç kartı kendiliğinden hazırlanır ve bilgisayardaki <b>TOP10 ANKET KARTLARI</b> klasörüne de indirilir. İstediğiniz an aşağıdan da indirebilirsiniz. Biten haftaların kesin sonuç kartı "Geçmiş haftalar"da.</p>
       <p class="not"><b>Facebook'ta tıklanınca anket açılsın diye:</b> kartı resim olarak yüklemeyin, <b>"Facebook'ta paylaş"</b> düğmesini kullanın (ya da bağlantıyı kopyalayıp gönderiye yapıştırın). Gönderide sonuç kartı görünür; tıklayan portala gelir ve yeni haftanın oylama penceresi açılır.</p>
+      <p class="not" id="fbDurum"></p>
       <div class="satir">
-        <button class="ana" id="fbPaylas" data-h="">📣 Bu haftanın sonucunu Facebook'ta paylaş</button>
+        <button class="ana" id="sayfaPaylas">🤖 Bu haftanın sonucunu Sayfada otomatik paylaş</button>
+        <button id="fbPaylas" data-h="">📣 Paylaşım penceresiyle paylaş</button>
         <button id="bagKopyala" data-h="">Bağlantıyı kopyala</button>
       </div>
       <div class="satir" style="margin-top:8px">
@@ -151,10 +153,16 @@ function ciz(d) {
         <button class="kucuk tehlike" data-i="sil">Sil</button></td></tr>`;
   }).join("") || '<tr><td colspan="3" class="not">Aday yok.</td></tr>';
 
+  const fp = (d.fb_paylasim || {})[d.hafta];
+  $("fbDurum").innerHTML = d.fb_bagli
+    ? "✅ Facebook Sayfası bağlı: <b>" + kac(d.fb_sayfa || "") + "</b> – \"Sayfada otomatik paylaş\" kartı ve gönderi metnini tek tuşla sayfaya koyar." + (fp ? " Bu hafta paylaşıldı (" + kac(fp.zaman.replace("T", " ")) + ")." : "")
+    : "⚠️ Facebook Sayfası henüz bağlı değil: otomatik paylaşım için masaüstündeki <b>FACEBOOK SAYFA BAGLA</b> ile bir kez bağlayın. O zamana kadar \"Paylaşım penceresiyle paylaş\"ı kullanın.";
   const ar = d.arsiv || [];
   $("arsiv").innerHTML = ar.length ? ar.map(h => `<details><summary>${kac(h.hafta)} haftası · ${h.toplam} oy · ${h.neden === "elle" ? "elle sıfırlandı" : "hafta bitti"} (${kac((h.bitti || "").replace("T", " "))})</summary>
       <ol>${(h.sonuc || []).map(s => `<li>${kac(s.sanatci)} – ${kac(s.sarki)} <b>(${s.oy})</b></li>`).join("")}</ol>
-      <div class="satir"><button class="kucuk ana" data-fb="${kac(h.hafta)}">📣 Facebook'ta paylaş</button>
+      <div class="satir"><button class="kucuk ana" data-sayfa="${kac(h.hafta)}">🤖 Sayfada otomatik paylaş</button>
+      ${(d.fb_paylasim || {})[h.hafta] ? `<a class="rozet" target="_blank" rel="noopener" href="${kac(d.fb_paylasim[h.hafta].adres || "#")}">✓ sayfada paylaşıldı</a>` : ""}
+      <button class="kucuk" data-fb="${kac(h.hafta)}">📣 Paylaşım penceresiyle</button>
       <button class="kucuk" data-kopya="${kac(h.hafta)}">Bağlantıyı kopyala</button>
       <button class="kucuk" data-kart="${kac(h.hafta)}">Kartı resim olarak indir</button></div></details>`).join("") : "Henüz arşiv yok.";
 }
@@ -241,12 +249,30 @@ $("sifirla").onclick = () => {
 };
 $("kartIndir").onclick = () => kartIndir("");
 $("kartGoster").onclick = () => { const i = $("kartOnizleme"); i.src = KART + "?t=" + Date.now(); i.style.display = "block"; };
+// Sunucu, bağlı Facebook Sayfasına kartlı bağlantı + gönderi metnini doğrudan paylaşır
+async function sayfaPaylas(h) {
+  const hafta = h || (sonVeri && sonVeri.hafta) || "";
+  if (!confirm(haftaYazi(hafta) + " haftasının sonuç kartı Facebook Sayfasında hemen paylaşılacak. Devam edilsin mi?")) return;
+  const gonder = async tekrar => {
+    mesaj("Facebook Sayfasında paylaşılıyor…");
+    const r = await fetch(API, { method:"POST", headers:{ "Content-Type":"application/json", "X-Sifre":sifre }, body:JSON.stringify({ islem:"fb_paylas", h, tekrar }) });
+    let d = {}; try { d = await r.json(); } catch (e) {}
+    if (r.status === 409 && d.tekrar_sor) { mesaj(""); if (confirm(d.mesaj)) return gonder(true); return; }
+    if (!r.ok) return mesaj(d.mesaj || ("Hata " + r.status), "hata");
+    mesaj(d.mesaj, "tamam");
+    if (d.adres) window.open(d.adres, "_blank", "noopener");
+    calistir({ islem:"liste" }, d.mesaj);
+  };
+  try { await gonder(false); } catch (e) { mesaj("Sunucuya ulaşılamadı.", "hata"); }
+}
+$("sayfaPaylas").onclick = () => sayfaPaylas("");
 $("fbPaylas").onclick = () => fbPaylas("");
 $("bagKopyala").onclick = () => bagKopyala("");
 $("arsiv").onclick = e => {
   const b = e.target.closest("button"); if (!b) return;
   if (b.dataset.kart) kartIndir(b.dataset.kart);
   if (b.dataset.fb) fbPaylas(b.dataset.fb);
+  if (b.dataset.sayfa) sayfaPaylas(b.dataset.sayfa);
   if (b.dataset.kopya) bagKopyala(b.dataset.kopya);
 };
 $("yenile").onclick =() => calistir({ islem:"liste" }, "Güncellendi.");
