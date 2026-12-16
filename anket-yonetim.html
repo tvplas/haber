@@ -87,6 +87,16 @@
     </section>
 
     <section>
+      <h2>📣 Facebook sonuç kartı</h2>
+      <p class="not">Her <b>çarşamba 23:30</b>'da, oylama kapanmadan önce bu haftanın sonuç kartı kendiliğinden hazırlanır ve bilgisayardaki <b>TOP10 ANKET KARTLARI</b> klasörüne de indirilir. İstediğiniz an aşağıdan da indirebilirsiniz. Biten haftaların kesin sonuç kartı "Geçmiş haftalar"da.</p>
+      <div class="satir">
+        <button class="ana" id="kartIndir">Bu haftanın kartını indir</button>
+        <button id="kartGoster">Önizle</button>
+      </div>
+      <img id="kartOnizleme" alt="Sonuç kartı önizleme" style="display:none;max-width:360px;width:100%;margin-top:12px;border-radius:10px;border:1px solid var(--cizgi)">
+    </section>
+
+    <section>
       <h2>Geçmiş haftalar</h2>
       <div id="arsiv" class="not">Henüz arşiv yok.</div>
     </section>
@@ -138,7 +148,23 @@ function ciz(d) {
 
   const ar = d.arsiv || [];
   $("arsiv").innerHTML = ar.length ? ar.map(h => `<details><summary>${kac(h.hafta)} haftası · ${h.toplam} oy · ${h.neden === "elle" ? "elle sıfırlandı" : "hafta bitti"} (${kac((h.bitti || "").replace("T", " "))})</summary>
-      <ol>${(h.sonuc || []).map(s => `<li>${kac(s.sanatci)} – ${kac(s.sarki)} <b>(${s.oy})</b></li>`).join("")}</ol></details>`).join("") : "Henüz arşiv yok.";
+      <ol>${(h.sonuc || []).map(s => `<li>${kac(s.sanatci)} – ${kac(s.sarki)} <b>(${s.oy})</b></li>`).join("")}</ol>
+      <button class="kucuk" data-kart="${kac(h.hafta)}">📣 Kesin sonuç kartını indir</button></details>`).join("") : "Henüz arşiv yok.";
+}
+
+const KART = "https://2-29-142-134.sslip.io/anket/sonuc.jpg";
+async function kartIndir(h) {
+  try {
+    mesaj("Kart hazırlanıyor…");
+    const r = await fetch(KART + "?h=" + encodeURIComponent(h || "") + "&t=" + Date.now());
+    if (!r.ok) throw new Error();
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(await r.blob());
+    a.download = "top10-sonuc-" + (h || (sonVeri && sonVeri.hafta) || "bu-hafta") + ".jpg";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    mesaj("Kart indirildi: " + a.download, "tamam");
+  } catch (e) { mesaj("Kart indirilemedi.", "hata"); }
 }
 
 async function calistir(govde, tamamYazi) {
@@ -174,7 +200,10 @@ $("liste").onclick = async e => {
 $("sifirla").onclick = () => {
   if (confirm("Bu haftanın tüm oyları sıfırlanacak (ilk 10 arşive yazılır). Emin misiniz?")) calistir({ islem:"sifirla" }, "Oylar sıfırlandı, yeni hafta başladı.");
 };
-$("yenile").onclick = () => calistir({ islem:"liste" }, "Güncellendi.");
+$("kartIndir").onclick = () => kartIndir("");
+$("kartGoster").onclick = () => { const i = $("kartOnizleme"); i.src = KART + "?t=" + Date.now(); i.style.display = "block"; };
+$("arsiv").onclick = e => { const b = e.target.closest("button[data-kart]"); if (b) kartIndir(b.dataset.kart); };
+$("yenile").onclick =() => calistir({ islem:"liste" }, "Güncellendi.");
 $("cikis").onclick = () => { localStorage.removeItem(ANAHTAR); sifre = ""; girisGoster(); mesaj("Çıkış yapıldı."); };
 
 if (sifre) calistir({ islem:"liste" }); else girisGoster();
