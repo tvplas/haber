@@ -1,7 +1,76 @@
 {
- "guncel": "2026-12-16T16:06:24.115Z",
+ "guncel": "2026-12-16T16:21:58.163Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1hc3kdp",
+   "kat": "Güney",
+   "b": "Çocuğun dişi kırıldığında veya çıktığında ilk dakikalarda ne yapmalı?",
+   "s": "Okulda veya oyun sırasında yaşanan diş travmalarında doğru ilk yardım, kalıcı dişin kurtarılması için kritik önem taşıyor.",
+   "p": [
+    "Okulda yaşanan bir düşme, oyun esnasında meydana gelen bir kaza veya ağız bölgesine alınan bir darbe, dişin kırılmasına ya da tamamen yerinden çıkmasına neden olabilir. Ebeveynlerin, öğretmenlerin veya çocuğun yakınındaki kişilerin ilk dakikalarda sergileyeceği tutum, kalıcı bir dişin kurtarılma şansını doğrudan etkilemektedir.",
+    "İlk olarak, zarar gören dişin süt dişi mi yoksa kalıcı diş mi olduğunun belirlenmesi gerekir. Eğer yerinden çıkan bir süt dişi ise, altta gelişmekte olan kalıcı dişe zarar verme riski nedeniyle dişin tekrar yerine yerleştirilmeye çalışılmaması gerekmektedir. Ancak söz konusu kalıcı bir diş ise, hızlı ve doğru müdahale hayati önem taşır.",
+    "Kalıcı dişin tamamen çıkması durumunda, dişin hemen yerine yerleştirilmesi hedeflenmelidir. Eğer bu mümkün değilse, dişin kurumasına izin verilmemeli, kuru bir kağıt mendile sarılmamalı ve kök kısmına antiseptik veya dezenfektan uygulanmamalıdır. Diş, temiz bir kap içerisinde süt veya serum fizyolojik içinde muhafaza edilerek vakit kaybetmeden bir diş hekimine ulaştırılmalıdır. Eğer dişin süt dişi mi yoksa kalıcı diş mi olduğu kesin olarak bilinemiyorsa, profesyonel bir yönlendirme olmadan yerine yerleştirme denemesi yapılmamalıdır.",
+    "Dişin sadece bir kısmının kırıldığı durumlarda, kırılan parça bulunabiliyorsa süt içerisinde saklanarak diş hekimine götürülmelidir; hekim bu parçayı tekrar yapıştırabilir. Ayrıca dişin yerinden oynaması, sallanması veya diş etinin içine göçmesi gibi durumlarda da mutlaka diş hekimi değerlendirmesi gerekmektedir. Diş hekimi muayenesi, çocuk şiddetli bir ağrıdan şikayet etmese dahi, ileride ortaya çıkabilecek komplikasyonların önlenmesi açısından ihmal edilmemelidir.",
+    "Yüz veya çene bölgesindeki ciddi yaralanmalarda, durdurulamayan yoğun kanamalarda veya bilinç kaybı ve kusma gibi kafa travması belirtilerinde acil tıbbi değerlendirme önceliklidir. Hayatı tehdit eden durumlarda 112 numaralı acil yardım hattı aranmalıdır. Çocuklarda diş travmalarına yönelik bu talimatlar; Güney Kıbrıs Rum Yönetimi Sağlık Bakanlığı Diş Sağlığı Hizmetleri, Uluslararası Diş Travmatolojisi Derneği (IADT) ve İngiliz Ulusal Sağlık Sistemi (NHS) tarafından sağlanmaktadır."
+   ],
+   "n": [
+    "Kalıcı dişin kurtarılma şansını artırmak için ilk dakikalardaki müdahale yöntemlerini öğretir.",
+    "Süt dişi ile kalıcı diş arasındaki müdahale farklarını belirterek olası kalıcı hasarları önler.",
+    "Hangi durumlarda acil servise başvurulması gerektiği konusunda hayati bilgiler sunar."
+   ],
+   "t": "2026-12-16T16:06:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/donti.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1hc3kdp"
+   ]
+  },
+  {
+   "id": "gn-1foumds",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Borsası Çarşamba gününü düşüşle kapattı",
+   "s": "Güney Kıbrıs Borsası'nda Genel Endeks yüzde 0,23 oranında değer kaybederek 303,72 puana geriledi.",
+   "p": [
+    "Güney Kıbrıs Borsası, 16 Aralık 2026 Çarşamba günü gerçekleştirilen işlemleri düşüşle tamamladı. Genel Endeks yüzde 0,23 oranında bir kayıpla 303,72 puana inerken, FTSE/CySE 20 endeksi de aynı oranda düşüşle 178,42 puana geriledi. Günlük toplam işlem hacmi ise 259.119,91 Euro seviyesinde gerçekleşti.",
+    "Sektörel bazda bakıldığında Ana Pazar endeksi yüzde 0,22, Alternatif Pazar endeksi ise yüzde 0,13 oranında değer kaybetti. Yatırım Şirketleri endeksi yüzde 0,35 oranında artış göstererek günü yükselişle kapatırken, Oteller endeksi ise herhangi bir değişim göstermeyerek sabit kaldı.",
+    "Piyasada en yüksek yatırımcı ilgisini 190.657,74 Euro'luk işlem hacmiyle Kıbrıs Bankası (Bank of Cyprus) çekti. Kıbrıs Bankası hisseleri yüzde 1,09 değer kaybederek 10,02 Euro seviyesinden kapandı. Bu hisseyi 35.471,22 Euro hacim ve yüzde 0,82 düşüşle 1,23 Euro'dan kapanan Dimitra Yatırım ile 7.578,15 Euro hacim ve yüzde 1,67 düşüşle 1,18 Euro'dan kapanan Petrolina takip etti.",
+    "Vasiliko Çimento Fabrikası hisselerinde 5.426,90 Euro değerinde işlem gerçekleşti ve hisse 5,95 Euro seviyesinde sabit kaldı. Kıbrıs Çimento Şirketi hisseleri ise 5.326,46 Euro'luk işlem hacmiyle değişim göstermeyerek 1,31 Euro seviyesinde günü tamamladı.",
+    "Borsa genelinde işlem gören hisselerden üçü değer kazanırken, dördü değer kaybetti ve dördü ise sabit kaldı. Toplamda 116 adet işlem gerçekleştirilen gün, piyasalardaki genel durgunluğu yansıttı."
+   ],
+   "n": [
+    "Güney Kıbrıs finans piyasalarındaki genel eğilimi ve yatırımcı güvenini yansıtan önemli bir göstergedir.",
+    "Kıbrıs Bankası gibi büyük ölçekli şirketlerin hisse performansları, ada ekonomisinin genel seyri hakkında ipuçları sunmaktadır."
+   ],
+   "t": "2026-12-16T16:06:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576233/xak_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1foumds"
+   ]
+  },
+  {
+   "id": "gn-daanq7",
+   "kat": "Güney",
+   "b": "Limasol'da evcil hayvanlar için özel kutsama töreni",
+   "s": "Limasol'daki Panagia Pantanassis Katolik Metropolitlik Kilisesi'nde, hayvanların koruyucusu kabul edilen Aziz Modestos'un yortusu vesilesiyle evcil hayvanlar için kutsama töreni düzenlendi.",
+   "p": [
+    "Limasol'da yaşayan vatandaşlar, 16 Aralık 2026 Çarşamba günü öğleden sonra dört ayaklı dostlarıyla birlikte Panagia Pantanassis Katolik Metropolitlik Kilisesi'nde bir araya geldi. Etkinlik, hayvanların koruyucusu olarak kabul edilen Kudüs Patriği Aziz Modestos'un yortusu vesilesiyle gerçekleştirildi.",
+    "Limasol Metropolitliği tarafından yapılan çağrı üzerine kilise bahçesinde toplanan hayvanseverler, evcil hayvanlarını kutsatmak için özel bir törene katıldı. Törene katılanlar arasında köpeklerini tasmalarıyla getirenlerin yanı sıra kedilerini kucaklarında taşıyanlar da yer aldı.",
+    "Kilise bahçesinde düzenlenen kısa ayin sırasında katılımcılar, sırayla din görevlilerine yaklaşarak evcil hayvanlarını kutsama suyuna (ayazma) tutturdu. Tören boyunca birçok vatandaşın hayvanlarını kucaklarında tutarak sıralarını beklediği gözlemlendi.",
+    "Etkinliğe katılan hayvan sahipleri, bu özel anı ölümsüzleştirmek için cep telefonlarıyla bol bol fotoğraf ve video çekti. Limasol'daki bu etkinlik, bölge halkının evcil hayvanlarına olan bağlılığını ve Aziz Modestos'a duyulan saygıyı bir kez daha gözler önüne serdi."
+   ],
+   "n": [
+    "Hayvan hakları ve hayvan sevgisi konusunda toplumsal farkındalık oluşturması.",
+    "Kıbrıs'taki dini geleneklerin hayvanlara yönelik koruyucu ve şefkatli yönünü yansıtması."
+   ],
+   "t": "2026-12-16T16:02:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576238/agiasmos_katikidion.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-daanq7"
+   ]
+  },
   {
    "id": "gn-1cjzf1d",
    "kat": "Güney",
@@ -5165,78 +5234,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-21jm3j"
-   ]
-  },
-  {
-   "id": "gn-7xiyy7",
-   "kat": "Güney",
-   "b": "Lefkoşa'nın güneyinde araçta ve kulübede kokainle yakalanan şahıs gözaltına alındı",
-   "s": "Güney Kıbrıs'ta polis, aracında ve kullandığı bir kulübede toplam 420 gram kokain ile mühimmat bulan 36 yaşındaki bir şahsı uyuşturucu madde bulundurmak suçundan tutukladı.",
-   "p": [
-    "Polis ekipleri, Salı günü öğleden sonra gerçekleştirdikleri operasyon kapsamında 36 yaşındaki bir şahsı yasa dışı uyuşturucu madde bulundurmak suçlamasıyla gözaltına aldı. Yapılan aramalarda, şahsın içinde bulunduğu araçta ve bir kulübede toplam 420 gram kokain tespit edildi.",
-    "Soruşturma sırasında, söz konusu aracın Lefkoşa'nın güneyi bölgesindeki açık bir alana park edilmiş olduğu belirlendi. Polis memurları araç içerisinde yaptıkları aramada, içinde kokain olduğu değerlendirilen beyaz madde bulunan ve toplam 165 gram ağırlığındaki iki küçük poşetin yer aldığı bir karton kutu buldu.",
-    "Yakalanan şahsın gözaltına alınmasının ardından polis ekipleri, şahsa ait cep telefonuna ve beraberindeki nakit paraya el koydu. Aracın geri kalan kısımlarında yapılan detaylı aramalar sonucunda, dört karton gümrüksüz tütün ürününe daha rastlandı ve bu ürünler de müsadere edildi.",
-    "Şahsın ikametgahında gerçekleştirilen aramada herhangi bir kanıta rastlanmazken, Lefkoşa'nın güneyi bölgesinde şahsın kullandığı bir kulübede uyuşturucu ve mühimmat bulundu. Kulübede yapılan incelemelerde kokain olduğu düşünülen 255 gram beyaz madde tespit edildi.",
-    "Ayrıca kulübede on beş adet 9 mm kalibreli fişek ile üzerinde kokain olabileceği değerlendirilen beyaz madde kalıntıları bulunan hassas teraziler ele geçirildi. Ele geçirilen tüm malzemeler polis ekipleri tarafından kayıt altına alındı.",
-    "Gözaltına alınan şahıs, tutuklama talebiyle Çarşamba günü Lefkoşa'nın güneyi bölge mahkemesine sevk edilecek. Emniyet güçleri tarafından yürütülen soruşturma süreci devam ediyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta uyuşturucuyla mücadele kapsamında önemli miktarda kokain ele geçirilmiş olması.",
-    "Uyuşturucu maddelerin yanı sıra ruhsatsız mühimmat ve hassas terazi gibi ekipmanların bulunması.",
-    "Yasa dışı madde ticaretine yönelik yürütülen operasyonların devam etmesi."
-   ],
-   "t": "2026-12-16T06:09:11.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/12/handcuffs-03.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-7xiyy7"
-   ]
-  },
-  {
-   "id": "gn-1mn0f5j",
-   "kat": "Güney",
-   "b": "Lefkoşa'da 36 yaşındaki şahsa uyuşturucu operasyonu",
-   "s": "Lefkoşa'da gerçekleştirilen operasyonda 420 gram kokain olduğu değerlendirilen madde ve 15 adet mermi ele geçirildi.",
-   "p": [
-    "Lefkoşa bölgesinde uyuşturucu madde tasarrufuyla ilgili yürütülen bir soruşturma kapsamında, 36 yaşındaki bir şahıs Salı günü öğleden sonra polis tarafından tutuklandı. Yapılan iki ayrı aramada toplam 420 gram ağırlığında kokain olduğu tahmin edilen madde ele geçirilirken, şahsın kullandığı depoda 15 adet mermi bulundu.",
-    "Narkotik ve Kaçakçılığı Önleme Müdürlüğü (YKAN) ekipleri, 36 yaşındaki şahsı açık bir alanda park halindeki bir araç içerisinde tespit etti. Şahsın üzerinde yapılan kontrolde, içerisinde 165 gram ağırlığında beyaz katı madde bulunan iki paket ele geçirildi. Suçüstü yakalanan şahsın üzerinde ayrıca bir cep telefonu ve bir miktar nakit para bulundu.",
-    "Şahsın deposunda gerçekleştirilen aramalarda ise 255 gram ağırlığında beyaz toz madde, 9 milimetre çapında 15 adet mermi ve üzerinde beyaz toz kalıntıları bulunan hassas bir terazi ele geçirildi. Şahsın aracında yapılan incelemelerde ayrıca dört karton gümrüksüz tütün ürünü bulunarak emare olarak alındı. Ekiplerin şahsın evinde gerçekleştirdiği aramada ise herhangi bir bulguya rastlanmadı.",
-    "Gözaltına alınan 36 yaşındaki şahıs, emniyet birimleri tarafından yapılan açıklamanın ardından tutukluluk talebiyle Çarşamba sabahı Lefkoşa Kaza Mahkemesi'ne sevk edilecek."
-   ],
-   "n": [
-    "Bölgedeki uyuşturucu ticaretine yönelik emniyet güçlerinin yürüttüğü mücadelenin kapsamını göstermektedir.",
-    "Ele geçirilen mühimmat ve uyuşturucu miktarı, olayın ciddiyetini ve güvenlik risklerini ortaya koymaktadır."
-   ],
-   "t": "2026-12-16T06:03:55.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/146210774_xl-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1mn0f5j"
-   ]
-  },
-  {
-   "id": "gn-1mdzmze",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta işletmelere tatil dönemi için siber dolandırıcılık uyarısı",
-   "s": "Visa, Noel alışveriş sezonunda artan online işlemler nedeniyle Güney Kıbrıs'taki işletmeleri siber güvenlik önlemlerini artırmaları konusunda uyardı.",
-   "p": [
-    "Güney Kıbrıs'ta işletmeler, Noel alışveriş döneminin yoğunluğu nedeniyle siber güvenlik önlemlerini güçlendirmeye çağrıldı. Visa tarafından yapılan açıklamada, çevrimiçi işlemlerin ve tüketici faaliyetlerinin artmasıyla birlikte dolandırıcılık girişimlerinin de yükselişe geçtiği vurgulandı. Şirket, işletmeler için güçlü parolalardan çalışan eğitimine, yapay zeka destekli dolandırıcılık tespit sistemlerinden güvenli dijital ödeme yöntemlerine kadar 10 pratik güvenlik önerisi sundu.",
-    "Söz konusu uyarı, işletmelerin özellikle yüksek işlem hacimlerinin dolandırıcılar için fırsat yarattığı dönemlerde siber tehditlere karşı daha savunmasız kalması nedeniyle önem taşıyor. Visa, Temmuz ve Aralık 2025 tarihleri arasında dünya genelinde yaklaşık 1 milyar dolarlık dolandırıcılık faaliyeti tespit ettiğini açıkladı. Bu durum, dolandırıcılık tekniklerinin ne kadar hızlı geliştiğini ve sorunun ölçeğini gözler önüne seriyor.",
-    "Avrupa Komisyonu'nun 2025 KOBİ Ülke Bilgi Notu'na göre, Güney Kıbrıs'taki işletmelerin yüzde 99,8'ini küçük ve orta ölçekli işletmeler (KOBİ) oluşturuyor. Bu işletmeler, ülkedeki iş gücünün yüzde 81,8'ini istihdam ederken, finans dışı iş ekonomisindeki katma değerin yüzde 78,8'ini sağlıyor. Dijital operasyonlarını genişleten Kıbrıslı şirketler, finansal kayıpların yanı sıra satış kesintileri ve müşteri güveninin zedelenmesi gibi risklerle de karşı karşıya kalıyor.",
-    "Visa Kıbrıs Ülke Müdürü Mihail İoannidis, güvenliğin iş büyümesi için temel olduğunu belirterek, 'Dolandırıcılık taktikleri daha sofistike hale geldikçe, işletmelerin çalışan farkındalığını, güçlü operasyonel uygulamaları ve gelişmiş dolandırıcılık önleme teknolojilerini birleştiren katmanlı bir yaklaşıma ihtiyacı var' dedi. Visa, son beş yılda güvenliğe 13 milyar dolar yatırım yaptığını ve bunun Avrupa genelinde dolandırıcılık vakalarında yüzde 24'lük bir azalma sağladığını belirtti.",
-    "Şirketin önerileri arasında finansal hesapların korunması, müşteri bilgilerinin güvenliği ve tedarikçilerin güvenlik prosedürlerine uyumunun sağlanması yer alıyor. İşletmelere, en az 16 karakterli benzersiz parolalar kullanmaları, çok faktörlü kimlik doğrulama (MFA) sistemlerini devreye almaları ve banka hesaplarına erişimi yetkili personelle sınırlandırmaları tavsiye ediliyor. Ayrıca, 3-D Secure gibi sistemlerin aktif edilmesi ve çalışanlara oltalama e-postaları ile sahte web sitelerini tanıma eğitimi verilmesi kritik önem taşıyor.",
-    "Visa ayrıca, işletmelerin yapay zeka destekli dolandırıcılık önleme araçlarını ve tokenizasyon teknolojisini kullanmalarını öneriyor. Tokenizasyon, gerçek kart numaralarını güvenli dijital tanımlayıcılarla değiştirerek hassas verilerin doğrudan açığa çıkmasını engelliyor. Şirket, işletmelerin ödeme sağlayıcılarıyla görüşerek gerçek zamanlı dolandırıcılık tespit hizmetleri ve müşteri verilerini korumaya yönelik kimlik doğrulama teknolojileri hakkında bilgi almalarını tavsiye ediyor."
-   ],
-   "n": [
-    "Güney Kıbrıs ekonomisinin omurgasını oluşturan KOBİ'lerin siber saldırılara karşı korunması, ülke ekonomisinin sürekliliği için kritiktir.",
-    "Artan dijitalleşme ile birlikte işletmelerin finansal varlıklarını ve müşteri verilerini korumak, marka güvenilirliğini sürdürmek adına zorunluluk haline gelmiştir.",
-    "Visa'nın sunduğu teknik önlemler, işletmelerin dolandırıcılık girişimlerine karşı proaktif bir savunma hattı oluşturmasına yardımcı olmaktadır."
-   ],
-   "t": "2026-12-16T06:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/cybersecurity-cyber-security-Cyprus-digital-safety-3.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1mdzmze"
    ]
   }
  ]
