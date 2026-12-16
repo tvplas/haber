@@ -1,7 +1,126 @@
 {
- "guncel": "2026-12-16T14:10:28.518Z",
+ "guncel": "2026-12-16T14:22:27.204Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-4mgdqp",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sosyal koruma harcamaları 6,37 milyar euroya ulaştı",
+   "s": "Güney Kıbrıs İstatistik Servisi'nin verilerine göre, 2024 yılında sosyal koruma harcamaları artış gösterse de, bu harcamaların gayrisafi yurtiçi hasıla içindeki payı düşüşünü sürdürdü.",
+   "p": [
+    "Güney Kıbrıs İstatistik Servisi (Cystat) tarafından açıklanan verilere göre, 2024 yılında toplam sosyal koruma harcamaları bir önceki yıla kıyasla yüzde 5,5 oranında artarak 6,37 milyar euroya yükseldi. 2023 yılında 6,03 milyar euro olan bu harcamaların büyük bir kısmını yaşlılık ve sağlık yardımları oluşturdu. Bu iki kategori, toplam sosyal yardımların yüzde 77,1'ini kapsayarak 2023'teki yüzde 75,5'lik oranın üzerine çıktı.",
+    "Harcamalardaki parasal artışa rağmen, sosyal koruma harcamalarının gayrisafi yurtiçi hasıla (GSYH) içindeki payı 2023'te yüzde 18,2 iken 2024'te yüzde 17,5'e geriledi. 2020 yılında yüzde 23,3 ile zirve yapan bu oran, böylece üst üste dördüncü yıl düşüş kaydetmiş oldu. Parasal bazda ise harcamalar 2021'de 5,42 milyar euro, 2022'de 5,85 milyar euro, 2023'te 6,03 milyar euro ve 2024'te 6,37 milyar euro olarak istikrarlı bir yükseliş izledi.",
+    "Sosyal yardım ödemeleri 2024 yılında 6,28 milyar euroya ulaşarak toplam harcamaların en büyük kalemini oluşturdu. İdari giderler 58,1 milyon eurodan 63,1 milyon euroya çıkarken, diğer harcamalar 88,5 milyon eurodan 29 milyon euroya düştü. Yaşlılık yardımları yüzde 7 artışla 2,48 milyar euroya yükseldi; bunun 2,27 milyar eurosu düzenli emekli maaşlarından oluştu. Emekli maaşlarının 2,14 milyar eurosu ise finansal durum gözetilmeksizin (means-tested olmayan) sağlandı.",
+    "Sağlık ve hastalık yardımları, 227,8 milyon euroluk artışla 2,35 milyar euroya ulaşarak parasal bazda en büyük artışı kaydetti. 2021-2024 yılları arasında bu alandaki harcamalar yüzde 56,4 oranında büyüdü. İşsizlik yardımları ise 2023'te 247,1 milyon euro iken 2024'te yüzde 39,3 düşüşle 149,9 milyon euroya geriledi. Diğer kategorilerde konut yardımları yüzde 23,1, engelli yardımları yüzde 10,2, aile ve çocuk yardımları yüzde 8,2, sosyal dışlanma yardımları yüzde 6,6 ve dul-yetim yardımları yüzde 2,9 oranında artış gösterdi.",
+    "Güney Kıbrıs'ta sosyal yardımların dağılımında, finansal durum gözetilmeyen destekler 5,55 milyar euro ile toplamın yüzde 88,5'ini oluşturdu. Finansal durum gözetilen yardımlar ise yüzde 13,9 artışla 723 milyon euroya yükseldi. Ödemelerin 3,8 milyar eurosu nakit, 2,48 milyar eurosu ise ayni yardım şeklinde gerçekleşti. Düzenli nakit ödemeler olan emekli maaşları ve ödenekler, tüm nakit yardımların yüzde 87,2'sini temsil etti.",
+    "Sosyal Sigorta Fonu 2,08 milyar euro ile en büyük sağlayıcı olurken, Genel Sağlık Sistemi (Gesy) 1,64 milyar euro ile ikinci sırada yer aldı. Bu iki sistem toplam harcamaların yüzde 58,4'ünü karşıladı. Geriye kalan harcamalar ise merkezi hükümet sağlık hizmetleri, kamu görevlileri sosyal koruması, sivil toplum kuruluşları, yerel yönetimler, yükseköğretim kurumları ve kilise tarafından sağlanan yardımlardan oluştu."
+   ],
+   "n": [
+    "Sosyal koruma harcamalarının GSYH içindeki payının düşmesi, ekonomik büyüme ile sosyal yardımlar arasındaki dengenin değiştiğini gösteriyor.",
+    "Yaşlılık ve sağlık harcamalarının toplam içindeki ağırlığının artması, Güney Kıbrıs'ın demografik yapısı ve sağlık sistemi üzerindeki mali yükün önemini vurguluyor.",
+    "İşsizlik yardımlarındaki ciddi düşüş, istihdam piyasasındaki değişimlerin sosyal güvenlik bütçesine doğrudan yansıdığını ortaya koyuyor."
+   ],
+   "t": "2026-12-16T14:11:17.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/04/healthcare-health-doctor.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-4mgdqp"
+   ]
+  },
+  {
+   "id": "gn-1r36hlv",
+   "kat": "Güney",
+   "b": "Mazot'taki mobil su arıtma tesisi projesi Rum Meclisi'nin engeline rağmen devam ediyor",
+   "s": "Rum Tarım Bakanlığı, Mazot'ta kurulacak mobil su arıtma tesisi için Hukuk Dairesi'nden aldığı rehberlik doğrultusunda projeyi ilerletme kararı aldı.",
+   "p": [
+    "Rum Tarım, Kırsal Kalkınma ve Çevre Bakanı Hristos Senekis'in girişimiyle, Rum Hukuk Dairesi'nde bir toplantı gerçekleştirildi. Toplantıya Başsavcı, Başsavcı Yardımcısı ve Rum Genel Muhasebecisi katıldı. Görüşmenin temel amacı, Mazot'ta kurulması planlanan mobil su arıtma tesisi projesinin önündeki engelleri aşmak ve projenin ilerleyişini sağlamaktı.",
+    "Genel Muhasebecilik, daha önce yaptığı gibi projenin ana sözleşmesinin iptal edilerek açık ihaleye çıkılması gerektiği yönündeki görüşünü yineledi. Hukuk Dairesi ise bu görüşü anlayışla karşılayarak, Su İşleri Dairesi'ne kendi kararlarını alabilmesi için hukuki rehberlik sağladı. Bakanlık, bu rehberlik ışığında kamu yararını koruyarak ve yasalara uygun şekilde hareket ederek su arzı güvenliğini sağlamayı hedeflediğini açıkladı.",
+    "Projenin gelecekteki adımlarının açık bir ihale süreciyle mi yoksa farklı bir yöntemle mi ilerleyeceği henüz netleşmedi. Nihai kararlar, devletin hukuki danışmanı olan Hukuk Dairesi'nin yönlendirmeleri doğrultusunda Su İşleri Dairesi tarafından verilecek. Toplantıda ayrıca Tarım ve Çevre Genel Müdürlükleri ile ilgili birimlerin yetkilileri de hazır bulundu.",
+    "Bu gelişmeler, Rum Temsilciler Meclisi'nin tesis için ayrılan bütçeyi dondurma kararının hemen ardından yaşandı. Meclis, tesisle ilgili her türlü harcama için Maliye Komitesi'nden önceden yazılı onay alınmasını şart koştu. Bu kısıtlama, kara bağlantı boru hattı sözleşmesini, deniz çalışmaları ihalesini ve devam eden yol çalışmalarını da kapsıyor.",
+    "Bütçe dondurma kararına ilişkin yapılan oylamada DİSİ, AKEL, ELAM, ALMA ve Doğrudan Demokrasi partileri destek verirken, DİKO milletvekilleri ret oyu kullandı. Yan projelerle ilgili oylamada ise DİKO milletvekili Zaharias Kulias, partisinin aksine 'evet' oyu kullandı. Projenin yasal çerçevesi ve ihale süreçleri üzerindeki tartışmaların önümüzdeki günlerde devam etmesi bekleniyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın su arzı güvenliğini doğrudan etkileyen kritik bir altyapı projesinin hukuki ve siyasi süreçleri hakkında bilgi verir.",
+    "Rum Yönetimi'ndeki bütçe denetimi ve yürütme organları arasındaki yetki çatışmalarını gözler önüne serer."
+   ],
+   "t": "2026-12-16T14:08:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576173/afalatosh.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1r36hlv"
+   ]
+  },
+  {
+   "id": "gh-dz8hbk",
+   "kat": "Kıbrıs",
+   "b": "İncirli: Dürüst yönetim, sosyal adalet ve sosyal devlet önceliğimiz olacak",
+   "s": "CTP Genel Başkanı Sıla Usar İncirli, hükümet kurma çalışmaları kapsamında YDP ile bir araya gelerek, yeni dönemde dürüst yönetim ve sosyal adalet odaklı bir program izleyeceklerini açıkladı.",
+   "p": [
+    "CTP Genel Başkanı Sıla Usar İncirli ve beraberindeki heyet, YDP Genel Başkanı Erhan Arıklı ve parti yetkilileriyle hükümetin kuruluş süreci, ülkenin mevcut koşulları ve atılması gereken adımları görüşmek üzere bir araya geldi. Görüşmenin ardından açıklama yapan İncirli, YDP’nin kendilerine destek vereceğini ifade etmesinden memnuniyet duyduklarını belirtti. İncirli, YDP’nin toplum yararına gördüğü yasalar konusunda istişareye hazır olduklarını vurgulayarak, gösterilen nezaket ve samimiyet için teşekkürlerini iletti.",
+    "İncirli, ülkede geçmiş dönemde başlatılan ancak tamamlanamayan projelerin önemine dikkat çekerek, özellikle toplu taşıma projesinin yarım kaldığını ve en kısa sürede hayata geçirilmesi gerektiğini ifade etti. Ayrıca dört yıl önce geçirilmesine rağmen gerekli çalışmaları ve ihale süreci tamamlanamayan Hal Yasası’nın da bir an önce yürürlüğe girmesini beklediklerini belirtti. İncirli, bu tür projelerin yanı sıra diğer eksik çalışmaların tamamlanması için siyasi partilerle istişarelerin süreceğini kaydetti.",
+    "Hükümet kurma sürecine ilişkin değerlendirmelerde bulunan İncirli, seçimlerin ardından ortaya çıkan yeni siyasi tabloyla hükümeti kurma görevinin CTP’ye verildiğini hatırlattı. Demokratik temsiliyete ve siyasi nezakete önem verdiklerini belirten İncirli, bu kapsamda tüm siyasi partileri ziyaret edeceklerini yineledi. Seçim tarihi ile yeni hükümetin kurulması arasındaki sürecin boş geçirilmemesi gerektiğini vurgulayan İncirli, ülke yönetiminde herhangi bir zafiyet yaşanmaması adına sorumluluklarını eksiksiz yerine getirme konusunda kararlı olduklarını ifade etti.",
+    "Yeni dönemde izleyecekleri politikaların temel önceliklerini sıralayan İncirli, dürüst yönetim, sosyal adalet ve sosyal devlet anlayışının ön planda olacağını belirtti. Sağlık, eğitim ve bakım hizmetlerinin eksiksiz sunulmasının sosyal devletin bir gereği olduğunu ifade eden İncirli, vatandaşların hayat pahalılığı karşısında korunması ve alım gücünün iyileştirilmesi için adımlar atacaklarını söyledi. Ekonomik sorunların çözümünde toplumun tüm kesimlerini huzursuz edecek uygulamalardan kaçınılacağını, özellikle ihtiyaç sahibi kesimlerin korunacağını vurguladı.",
+    "Mali disiplin ve devlet gelirlerinin artırılması konusunda kararlı adımlar atacaklarını belirten İncirli, tasarrufun öncelikle kamu tarafından yapılması gerektiğini savundu. Vatandaşların ihtiyaç duyduğu temel hizmetlerden tasarruf edilmesini doğru bulmadıklarını ifade eden İncirli, sağlık ve eğitim gibi hizmetlerin aksamaması gerektiğinin altını çizdi. Yeni hükümetin hem mali gelirleri artırmaya hem de kamu giderlerinde tasarruf sağlamaya yönelik dengeli bir yaklaşım benimseyeceğini yineledi."
+   ],
+   "n": [
+    "Hükümet kurma sürecindeki siyasi diyalog ve iş birliği arayışlarını yansıtır.",
+    "Yeni hükümetin ekonomi, sosyal devlet ve yarım kalan projeler konusundaki yol haritasını ortaya koyar.",
+    "Kamu maliyesi ve tasarruf politikalarının vatandaşın temel hizmetlerine etkisine dair vizyonu açıklar."
+   ],
+   "t": "2026-12-16T14:07:55.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/v2normalhaberboyutuablonsuzkopyas-2026-12-16t155750106_1797429497.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "dz8hbk"
+   ]
+  },
+  {
+   "id": "gn-1mnlhh7",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta iş ilanı sayısı son bir yılın en düşük seviyesine geriledi",
+   "s": "Eurostat verilerine göre Güney Kıbrıs, 2026'nın üçüncü çeyreğinde Avrupa Birliği genelinde iş ilanlarındaki yıllık düşüşte ilk sırada yer aldı.",
+   "p": [
+    "Eurostat tarafından çarşamba günü yayımlanan verilere göre, Güney Kıbrıs 2026 yılının üçüncü çeyreğinde Avrupa Birliği genelindeki en büyük yıllık iş ilanı düşüşünü kaydetti. Ülkedeki iş ilanı oranı, 2025 yılının aynı döneminde yüzde 3, bu yılın ikinci çeyreğinde ise yüzde 2,6 seviyesindeyken, üçüncü çeyrekte yüzde 2,5'e geriledi. Bu 0,5 puanlık yıllık düşüş, AB üye devletleri arasında kaydedilen en yüksek oran olarak dikkat çekti.",
+    "İş ilanlarındaki bu azalmaya rağmen Güney Kıbrıs, yüzde 2 olan avro bölgesi ortalamasının ve yüzde 1,9 olan AB ortalamasının üzerinde bir boş pozisyon oranı sergilemeye devam etti. Veriler, işverenlerin bir yıl öncesine kıyasla daha az boş pozisyon ilanı verdiğini ve iş gücü talebinin genel olarak hafiflediğini ortaya koyuyor. Yine de Güney Kıbrıs'taki genel iş ilanı oranı, geniş Avrupa pazarına kıyasla nispeten yüksek kalmayı sürdürdü.",
+    "Sektörel bazda bakıldığında, iş ilanı oranındaki düşüş özellikle sanayi ve inşaat sektörlerinde belirginleşti. Bu sektörlerdeki oran, 2026'nın ilk çeyreğinde yüzde 3,4, ikinci çeyreğinde yüzde 2,6 iken, üçüncü çeyrekte yüzde 2,3 seviyesine indi. 2025'in üçüncü çeyreğinde yüzde 3,1 olan bu oran, bir yıl içinde toplamda 1,1 puanlık bir gerileme göstererek sektördeki işe alım talebinin zayıfladığını kanıtladı.",
+    "Hizmet sektörü ise sanayi ve inşaata göre daha istikrarlı bir seyir izledi. Hizmet sektöründe iş ilanı oranı hem ikinci hem de üçüncü çeyrekte yüzde 3 seviyesinde sabit kaldı. Bu oran, 2025'in üçüncü çeyreğindeki yüzde 3,4'lük seviyenin altında kalsa da, hizmet sektörünün boş pozisyon oranları açısından sanayi ve inşaat sektörünün önünde yer almaya devam ettiğini gösterdi.",
+    "İş ilanı oranı, işsizlerin veya iş arayanların sayısından ziyade, mevcut tüm işlerin ne kadarının boş olduğunu ölçen bir gösterge olarak kullanılıyor. Bu oran, işverenlerin iş gücü talebini ve işletmelerin pozisyonları doldurma kolaylığını yansıtıyor. Orandaki düşüş, işe alım faaliyetlerinin azaldığına, daha az ilan verildiğine veya işverenlerin iş gücünü genişletme konusunda daha temkinli davrandığına işaret ediyor.",
+    "AB genelinde iş ilanı oranı 2026'nın üçüncü çeyreğinde yüzde 1,9 olarak gerçekleşirken, avro bölgesinde bu oran yüzde 2 oldu. Üye devletler arasında en yüksek iş ilanı oranı yüzde 4 ile Hollanda'da, en düşük oran ise yüzde 0,5 ile Romanya'da kaydedildi. Güney Kıbrıs'ı, iş ilanı oranları 0,4 puan düşen Yunanistan ve Avusturya takip etti."
+   ],
+   "n": [
+    "İş ilanlarındaki düşüş, Güney Kıbrıs ekonomisinde işe alım iştahının azaldığını ve işverenlerin temkinli bir sürece girdiğini gösteriyor.",
+    "Sanayi ve inşaat sektörlerindeki belirgin daralma, bu alanlarda faaliyet gösteren işletmelerin büyüme hedeflerinde yavaşlama yaşanabileceğine işaret ediyor.",
+    "AB ortalamasının üzerinde seyreden iş ilanı oranı, ülkenin hala Avrupa genelinde iş gücü ihtiyacı yüksek pazarlardan biri olduğunu kanıtlıyor."
+   ],
+   "t": "2026-12-16T14:06:11.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/comment-munir-In-an-informal-economy-such-as-labourers-in-construction-wage-increases-further-struggle-to-keep-pace-with-inflation-Deposit-photos.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1mnlhh7"
+   ]
+  },
+  {
+   "id": "gh-1rmfb1i",
+   "kat": "Kıbrıs",
+   "b": "Umre ziyareti sırasında hayatını kaybeden Kıbrıs Gazisi Mevlüt Bülbül son yolculuğuna uğurlandı",
+   "s": "Erzurum'un Oltu ilçesi nüfusuna kayıtlı Kıbrıs Gazisi Mevlüt Bülbül, kutsal topraklarda gerçekleştirdiği Umre ziyareti sırasında vefat etti.",
+   "p": [
+    "Kıbrıs Barış Harekâtı'na katılarak gazi unvanı alan Mevlüt Bülbül, manevi bir yolculuk için gittiği Umre'de yaşamını yitirdi. Oltu ilçesinin sevilen isimlerinden olan Bülbül'ün vefatı, hem ailesini hem de ilçe halkını derin bir üzüntüye boğdu.",
+    "Kutsal topraklarda hayatını kaybeden gazi için memleketi Oltu'da cenaze töreni düzenlendi. Törene, merhumun yakınlarının yanı sıra çok sayıda vatandaş ve ilçe protokolü katılım sağladı.",
+    "Düzenlenen törenin ardından Mevlüt Bülbül, dualar ve tekbirler eşliğinde son yolculuğuna uğurlandı. Gazinin naaşı, kılınan cenaze namazının ardından toprağa verildi.",
+    "Mevlüt Bülbül, hem Kıbrıs Barış Harekâtı'ndaki kahramanlığıyla hem de çevresinde gösterdiği örnek kişiliğiyle hatırlanmaya devam edecek. Ailesi, taziyeleri kabul ederek bu zor günlerinde kendilerini yalnız bırakmayanlara teşekkürlerini iletti."
+   ],
+   "n": [
+    "Kıbrıs Barış Harekâtı'nda görev almış bir gazinin vefatı, bölgedeki toplumsal hafıza ve vefa duygusu açısından önem taşımaktadır.",
+    "Bir gazinin kutsal topraklarda vefat etmesi, yerel halk nezdinde manevi bir değer atfedilen bir veda olarak kabul edilmektedir."
+   ],
+   "t": "2026-12-16T14:05:51.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.CG2FV3yhbNJF60WZIHvLWg&pid=News",
+   "gk": "Fotoğraf: Yozgat Gazetesi",
+   "u": [
+    "1rmfb1i"
+   ]
+  },
   {
    "id": "gn-15a7jjv",
    "kat": "Güney",
@@ -28,6 +147,30 @@
    ]
   },
   {
+   "id": "gh-wl9fdl",
+   "kat": "Kıbrıs",
+   "b": "Demir Berova'dan aileye yönelik eleştirilere sert tepki",
+   "s": "Demir Berova, babasına yönelik yapılan eleştirilerin kabul edilebilir sınırları aştığını belirterek, ailesine yönelik saygısızlığa müsamaha göstermeyeceklerini vurguladı.",
+   "p": [
+    "Demir Berova, kişisel sosyal medya hesabı üzerinden yaptığı açıklamada siyasi görüşlerin farklılık gösterebileceğini ve herkesin eleştiri hakkının bulunduğunu belirtti. Ancak Berova, bu hakların kimseye hakaret etme yetkisi vermediğinin altını çizdi.",
+    "Son dönemde babasına yönelik kullanılan üslubun kabul edilebilir sınırların dışına çıktığını ifade eden Berova, siyasi bir kimlik olarak görülen kişinin aslında kendileri için bir baba ve ailenin en kıymetli değerlerinden biri olduğunu hatırlattı.",
+    "Aldıkları aile terbiyesi gereği bugüne kadar saygılı bir duruş sergilediklerini belirten Demir Berova, bu tutumlarının yanlış anlaşılmaması gerektiğini ifade etti. Berova, \"Kimse sessizliğimizi acizlik, saygımızı güçsüzlük olarak algılamasın\" uyarısında bulundu.",
+    "Siyasetin gelip geçici bir süreç olduğunu vurgulayan Berova, ailenin her şeyden önce geldiğini belirtti. Babasına ve ailesine yönelik yapılan saygısızlıkları hiçbir şekilde kabul etmeyeceklerini yineledi.",
+    "Açıklamasını sert bir dille noktalayan Demir Berova, herkesin kullandığı üslup ile kendi karakterini yansıttığını ifade etti. Ailesine yönelik saldırılara karşı net bir duruş sergileyeceklerini bir kez daha vurguladı."
+   ],
+   "n": [
+    "Siyaset ve aile değerleri arasındaki sınırların korunması gerekliliğini hatırlatıyor.",
+    "Eleştiri hakkı ile hakaret arasındaki farkın toplumsal düzeyde önemini vurguluyor.",
+    "Siyasi figürlerin aile bireylerine yönelik söylemlerin etik boyutunu tartışmaya açıyor."
+   ],
+   "t": "2026-12-16T14:03:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/g-u-n-d-e-m-p-r-o-j-e-1027.jpg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "wl9fdl"
+   ]
+  },
+  {
    "id": "gn-4yyj03",
    "kat": "Güney",
    "b": "Melios Hayvanat Bahçesi'ne yönelik eylemi çevreci aktivistler üstlendi",
@@ -51,6 +194,78 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-4yyj03"
+   ]
+  },
+  {
+   "id": "gh-gls1vr",
+   "kat": "Kıbrıs",
+   "b": "ArkeoSanat 2: Bağlam sergisi sanatseverlerle buluştu",
+   "s": "Doğu Akdeniz Üniversitesi'nde düzenlenen sergi, arkeoloji ve sanatı bir araya getirerek kültürel mirası çağdaş bir perspektifle yorumluyor.",
+   "p": [
+    "Doğu Akdeniz Üniversitesi (DAÜ) Sosyal ve Kültürel Aktiviteler biriminin organizasyonuyla hayata geçirilen ArkeoSanat 2 “Bağlam” Baskı Resim ve Seramik Sergisi, Lefkoşa'da kapılarını açtı. Güzel Sanatlar Kulübü ile Arkeoloji Kulübünün ortaklaşa düzenlediği etkinliğin açılışına akademisyenler, sanatçılar, öğrenciler ve çok sayıda sanatsever yoğun ilgi gösterdi.",
+    "Serginin küratörlüğünü Ayhatun Ateşin üstlenirken, ArkeoSanat projesinin sorumluluğunu Elif Doğru yürüttü. Etkinlik, 23 farklı sanatçının imzasını taşıyan baskı resim ve seramik eserleri ile DAÜ Fen ve Edebiyat Fakültesi öğrencilerinin dönem boyunca hazırladığı rölyef ve heykelleri aynı çatı altında birleştirdi.",
+    "Açılış konuşmasını gerçekleştiren küratör Ayhatun Ateşin, “Bağlam” kavramı üzerinden serginin düşünsel altyapısını detaylandırdı. Ateşin, arkeoloji ve sanat arasındaki derin ilişkiye dikkat çekerek, kültürel mirasın çağdaş sanat aracılığıyla yeniden yorumlanmasının taşıdığı önemi katılımcılarla paylaştı.",
+    "Sanatçıların tecrübeleriyle öğrencilerin yaratıcı üretimlerinin buluşmasının önemine vurgu yapan Ateşin, üniversitelerin sanat vasıtasıyla toplumla kurduğu bağın güçlendirilmesi gerektiğini ifade etti. Proje sorumlusu Elif Doğru ise Güzel Sanatlar Kulübü ve Arkeoloji Kulübünün ortak çalışmalarıyla kültürel mirasa yönelik farkındalığı artırmayı ve bu alandaki akademik çalışmaları daha görünür kılmayı hedeflediklerini belirtti.",
+    "Serginin kurulum ve mekân düzenleme süreçlerinde Güzel Sanatlar Kulübü ve Arkeoloji Kulübü öğrencileri aktif görev aldı. Etkinlik kapsamında ayrıca Güzel Sanatlar Kulübü üyesi bir öğrenci tarafından müzik dinletisi sunularak sergi atmosferi zenginleştirildi.",
+    "ArkeoSanat projesinin ikinci sergisi olan “Bağlam”, geçmiş ile bugün, bilim ile sanat ve akademik bilgi ile yaratıcı üretim arasındaki köprüleri görünür kılıyor. Sergi, kültürel mirasın sadece korunması gereken bir geçmiş değil, aynı zamanda yeniden yorumlanan ve üretilen yaşayan bir değer olduğunu gözler önüne seriyor."
+   ],
+   "n": [
+    "Arkeoloji ve sanat disiplinlerini birleştirerek kültürel mirasın güncel sanatla nasıl harmanlanabileceğini gösterir.",
+    "Üniversite öğrencilerinin profesyonel sanatçılarla aynı platformda üretimlerini sergilemelerine olanak tanır.",
+    "Kültürel mirasın korunması ve yaşayan bir değer olarak topluma aktarılması konusunda farkındalık oluşturur."
+   ],
+   "t": "2026-12-16T13:58:00.000Z",
+   "g": "https://d.yeniduzen.com/news/155365.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "gls1vr"
+   ]
+  },
+  {
+   "id": "gh-dbgg3b",
+   "kat": "Kıbrıs",
+   "b": "Kendisini polis olarak tanıtan şüpheliye 7 gün ek tutukluluk kararı",
+   "s": "Lefkoşa'da bir eve zorla girip kasti hasar veren ve ev sahibini ölümle tehdit eden A.S.A.D. isimli zanlı, mahkeme kararıyla 7 gün daha cezaevinde kalacak.",
+   "p": [
+    "Lefkoşa'da gerçekleşen mülke tecavüz, darp ve kasti hasar suçlamalarıyla gözaltına alınan A.S.A.D. isimli şüpheli, yürütülen soruşturma kapsamında yeniden hakim karşısına çıkarıldı. Mahkemede olaya ilişkin detayları aktaran polis memuru Ahmet Sinanoğlu, zanlının 13 Aralık tarihinde saat 04.45 sıralarında yaşanan olayla bağlantılı olarak tutuklandığını belirtti.",
+    "Polis memuru Sinanoğlu, zanlının kendisini polis olarak tanıtarak M.İ.G.'nin ikametgâhına gittiğini ifade etti. Zanlının, evin ahşap kapısına tekme atarak kırdığı ve içeri girdiği, ardından içerideki televizyon ile yatak odası kapısına zarar verdiği tespit edildi.",
+    "Soruşturma kapsamında zanlının müştekiye yönelik, “Balkondan atmazsan seni öldürürüm” şeklinde tehditlerde bulunduğu da mahkeme kayıtlarına geçti. Zanlının ifadesinde, olay sonrasında iki kişi tarafından darp edildiğini iddia ettiği bilgisi paylaşıldı.",
+    "Olay yerinde yapılan incelemelerde birçok emarenin toplandığını belirten polis, soruşturmanın devam ettiğini vurguladı. Alınması gereken tanık ifadeleri ve incelenmesi süren güvenlik kamerası görüntüleri olduğu ifade edildi.",
+    "Zanlıdan alkol ve uyuşturucu testi yapılması amacıyla kan örneği alındığı ve analiz sonuçlarının beklendiği açıklandı. Polis, bu süreçte zanlının 7 gün daha tutuklu kalmasını talep etti.",
+    "Sunulan şahadeti değerlendiren Yargıç Gizem Erciyas, soruşturmanın selameti açısından zanlının 7 gün süreyle tutuklu kalmasına emir verdi."
+   ],
+   "n": [
+    "Kişilerin kendilerini kamu görevlisi olarak tanıtarak gerçekleştirdikleri suçların yargı sürecindeki ciddiyetini gösterir.",
+    "Mülkiyet dokunulmazlığına yönelik saldırıların ve tehdit suçlarının hukuki sonuçlarını ortaya koyar."
+   ],
+   "t": "2026-12-16T13:56:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/mahkeme-kasti-hasar-14.jpg",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "dbgg3b"
+   ]
+  },
+  {
+   "id": "gh-1n07ujt",
+   "kat": "Kıbrıs",
+   "b": "Lefkoşa'da yasaklı madde operasyonu: İki zanlı cezaevine gönderildi",
+   "s": "Lefkoşa'da şüpheli hareketleri üzerine durdurulan bir araçta yasaklı madde ele geçirildi; mahkemeye çıkarılan iki zanlı tutuklu yargılanmak üzere cezaevine gönderildi.",
+   "p": [
+    "Lefkoşa'da kanunsuz yasaklı madde tasarrufu suçlamasıyla gözaltına alınan Ö.Z. ve İ.S. isimli şahıslar, haklarındaki soruşturmanın ardından yeniden hakim karşısına çıkarıldı. Olayla ilgili mahkemede detayları aktaran polis memuru Burak Ateş, sürecin 4 Aralık 2026 tarihinde başladığını belirtti.",
+    "Polis memuru Ateş'in verdiği bilgilere göre, 4 Aralık 2026 tarihinde saat 10.50 sıralarında Lefkoşa'da devriye görevi yürüten polis ekipleri, şüpheli hareketler sergileyen GG 109 plakalı aracı durdurarak kontrol etti. Yapılan kimlik tespitinde aracın sürücüsünün Ö.Z., yolcu koltuğunda oturan kişinin ise İ.S. olduğu tespit edildi.",
+    "Araç içerisinde gerçekleştirilen detaylı aramada, İ.S.'ye ait krem renkli bir cüzdanın içerisinde yasaklı madde içerdiği değerlendirilen üç adet mavi renkli kâğıt parçası bulundu. Farklı uzunluklardaki bu maddelerin ele geçirilmesinin ardından her iki zanlı da polis ekipleri tarafından suçüstü haliyle tutuklandı.",
+    "Mahkemede yürütülen soruşturmanın tamamlandığını ifade eden polis memuru, zanlıların geçmişte sabıkalarının bulunduğuna dikkat çekti. Polis, her iki şahsın da tutuklu yargılanması talebinde bulundu.",
+    "Yargıç Gizem Erciyas, huzurundaki şahadeti değerlendirerek zanlıların işsiz olmaları ve sabıka kayıtlarının bulunması gibi unsurları göz önünde bulundurdu. Yargıç Erciyas, Ö.Z. ve İ.S.'nin 40 günü aşmayacak bir süreyle cezaevine gönderilmesine emir verdi."
+   ],
+   "n": [
+    "Bölgedeki uyuşturucu ile mücadele çalışmalarının ve denetimlerin kararlılıkla sürdüğünü göstermektedir.",
+    "Mahkeme süreçlerinin ve zanlıların geçmiş sabıka kayıtlarının yargılama aşamasındaki belirleyici etkisini ortaya koymaktadır."
+   ],
+   "t": "2026-12-16T13:53:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/uyusturucu-mahkemem.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "1n07ujt"
    ]
   },
   {
@@ -5051,219 +5266,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "dad8np"
-   ]
-  },
-  {
-   "id": "gn-r8my0l",
-   "kat": "Güney",
-   "b": "Baf Neapolis Üniversitesi'nden toplumsal etki raporu",
-   "s": "Baf Neapolis Üniversitesi, 2025-2026 akademik yılına dair ilk Sosyal Etki Raporu'nu yayımlayarak topluma sağladığı katkıları ve destekleri kamuoyuyla paylaştı.",
-   "p": [
-    "Baf Neapolis Üniversitesi, 2025-2026 akademik yılına ilişkin hazırladığı ilk Sosyal Etki Raporu'nu 15 Aralık Salı günü üniversitenin 'Kerinya' amfisinde düzenlenen bir etkinlikle tanıttı. Raporun sunumu Rektör Yardımcısı Profesör Marios Arigiridis tarafından gerçekleştirilirken, Rektör Profesör Pantelis Skias da bir konuşma yaptı. Üniversite yönetimi, bu raporun kurumun akademik eğitim ve araştırmanın ötesindeki toplumsal faaliyetlerini ve etkisini belgelediğini vurguladı.",
-    "Rapora göre, üniversite bünyesindeki faaliyetlere, hizmetlere ve etkinliklere 17 bin 150'den fazla katılım sağlandı. Kurum, 1.560 öğrenciye 3 milyon Euro'yu aşan bir finansal destek sunarken, öğrencilere yönelik acil durum yardımları için de 265 bin Euro'nun üzerinde kaynak ayrıldı. Ayrıca halka açık 85'ten fazla etkinlik düzenlendiği ve üniversite kütüphanesinin haftada 65 saat boyunca halka ücretsiz erişim sağladığı belirtildi.",
-    "Üniversitenin sosyal sorumluluk projeleri kapsamında ruh sağlığı hizmetleri önemli bir yer tuttu. Bu dönemde 6 bin 600 saatlik denetimli psikolojik destek hizmeti sunulurken, 2025 yazında yaşanan orman yangınlarından etkilenen yaklaşık 100 bölge sakinine de psikososyal destek verildi. Eğitim alanında ise Kıbrıs ve Yunanistan'da 3 binden fazla öğretmene yapay zeka konusunda ücretsiz eğitimler verildi; ayrıca 70 adet psiko-eğitimsel atölye ve seminer düzenlendi.",
-    "Uluslararası alanda da aktif olan üniversite, 18'i yeni olmak üzere toplam 21 iş birliği anlaşmasına imza attı ve 21 farklı ülkeden ortaklarla sekiz Avrupa projesinde yer aldı. Rektör Yardımcısı Arigiridis, akademik bilgiyi vatandaşlarla buluşturmayı hedefleyen 'Daima Öğrenenler - Toplumun Üniversitesi' adlı yeni bir girişimi duyurdu. Bu program kapsamında sağlık, teknoloji, hukuk, felsefe ve çevre gibi konularda podcast serileri ve açık dersler düzenleneceği açıklandı.",
-    "Rektör Pantelis Skias, bu raporun üniversite ve Kıbrıs'taki yükseköğretim için bir dönüm noktası olduğunu ifade etti. Üniversitenin kurucusu merhum Mihalakis Leptos'un vizyonuna atıfta bulunan Skias, bir üniversitenin görevinin sadece bilgi üretmek değil, aynı zamanda Baf'ın ve genel olarak Kıbrıs'ın ekonomik ve sosyal uyumuna aktif katkı sağlamak olduğunu belirtti. Üniversite Başkanı Yorgos M. Leptos'un görüşü ise 'Bir üniversite sadece öğrettikleriyle değil, değiştirdikleriyle de değerlendirilmelidir' sözleriyle özetlendi."
-   ],
-   "n": [
-    "Üniversitenin eğitim dışındaki toplumsal katkılarını ve ekonomik destek mekanizmalarını şeffaf bir şekilde ortaya koyuyor.",
-    "Bölge halkına sunulan ücretsiz psikolojik ve eğitsel desteklerin kapsamı hakkında detaylı bilgi sağlıyor.",
-    "Üniversitenin yerel kalkınma ve sosyal uyum süreçlerindeki rolünü anlamak açısından önemli veriler sunuyor."
-   ],
-   "t": "2026-12-15T21:25:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575769/img_8763d4046db8d8a63cb4d4f70864f862_v.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-r8my0l"
-   ]
-  },
-  {
-   "id": "gn-19nbqh4",
-   "kat": "Güney",
-   "b": "Rum Temsilciler Meclisi'nde 2027 bütçe görüşmeleri: Hükümete sert eleştiriler",
-   "s": "Güney Kıbrıs'ta 2027 bütçe görüşmeleri kapsamında 24 milletvekili söz alarak hükümetin ekonomi, enerji ve sosyal politikalarını sert bir dille eleştirdi.",
-   "p": [
-    "Rum Temsilciler Meclisi'nde 2027 devlet bütçesi üzerindeki görüşmeler, 24 milletvekilinin yaptığı konuşmalarla devam etti. Oturumda hükümetin ekonomik ve sosyal politikaları, özellikle hayat pahalılığı, enerji projeleri ve yolsuzluk iddiaları üzerinden yoğun eleştirilere maruz kaldı.",
-    "Bağımsız Demokrat milletvekili Dimitris Suglis, yaklaşık 1,5 milyar avroluk bütçe fazlasına rağmen 167 bin vatandaşın yoksulluk sınırında olduğunu belirterek, daha adil bir gelir dağılımı talep etti. Suglis, haftalık 35 saatlik çalışma düzenine geçilmesi, düşük emekli maaşlarının iyileştirilmesi ve mülteciler ile savunmasız gruplara yönelik somut destek projeleri geliştirilmesi gerektiğini vurguladı. ALMA milletvekili Litsa Drusiotu ise mülteci konutlarının onarımı, hayvancılık sektöründeki şap hastalığı sorunları ve kamu hastanelerindeki personel eksikliklerine dikkat çekti.",
-    "Demokratik Seferberlik Partisi (DİSİ) milletvekili Yorgos Karaiskakis, Limasol bölgesindeki su kıtlığı, tarımsal zararların tazmini ve bölgedeki büyük yol projelerinin hızlandırılması gerektiğini ifade etti. AKEL milletvekili Marina Nikolau ise bütçeyi 'sınıfsal açıdan adaletsiz' olarak nitelendirerek, ülkedeki servetin yüzde 67'sinin nüfusun yüzde 10'unun elinde toplandığını savundu. Nikolau ayrıca, hükümeti tıbbi turizm yasa tasarısını geri çekmeye çağırarak, bu adımın Nikos Hristodulidis hükümetinin üçüncü bir ülkeye boyun eğmesi anlamına geldiğini iddia etti.",
-    "DİSİ milletvekili Yorgos Pamboridis, ekonomik göstergelerin tek başına başarılı bir yönetim kanıtı olmadığını belirterek, kamu hizmetinde reform, dijitalleşme ve yolsuzlukla mücadele için kurumsal denetim mekanizmalarının şart olduğunu dile getirdi. AKEL milletvekili Andreas Pasiurtidis ise 'videogate' skandalı ve casusluk aracı vakalarına değinerek, hükümetin şantaja açık olup olmadığını sordu. Pasiurtidis, Başsavcılık makamının yetkilerinin ayrıştırılması ve şeffaflık reformları yapılması gerektiğini vurguladı.",
-    "ELAM milletvekili Polıs Anoyiatis, Limasol'daki hastane ihtiyaçları ve okul altyapı eksikliklerine odaklanırken, DİSİ milletvekili Haralambos Pazaros, Baf bölgesindeki yol projeleri ve yeni hastane inşası gibi kalkınma yatırımlarının yetersizliğinden şikayet etti. DİKO milletvekili Hrisis Pantelidis ise 2030 yılına kadar elektrik enerjisi arzında yaşanabilecek açığa dikkat çekerek, '2030'a sadece 1.111 gün kaldı' uyarısında bulundu ve Vasiliko'daki doğal gaz terminalindeki gecikmeleri eleştirdi.",
-    "AKEL milletvekili Nikos Kettiros ise bütçenin devletin yerinden edilmiş kişilere karşı yükümlülüklerini yerine getirip getirmediği üzerinden değerlendirilmesi gerektiğini belirtti. Kettiros, 'Eğer işgalin bir faturası olsaydı, hükümet bunu 52 yıldır ödeyen aynı insanlara gönderirdi' diyerek sert bir eleştiride bulundu."
-   ],
-   "n": [
-    "2027 bütçesi, Güney Kıbrıs'ın önümüzdeki yıllardaki ekonomik rotasını ve sosyal refah politikalarını belirlemesi açısından kritik bir öneme sahip.",
-    "Vasiliko doğal gaz terminali ve elektrik arzı gibi enerji projelerindeki gecikmeler, ülkenin enerji güvenliği ve gelecekteki maliyetleri üzerinde doğrudan etkili olacak.",
-    "Hükümete yöneltilen yolsuzluk ve şeffaflık eleştirileri, Rum yönetimindeki siyasi istikrar ve kurumsal güvenin sorgulanmasına neden oluyor."
-   ],
-   "t": "2026-12-15T21:12:28.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/vouli-proypologismos-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-19nbqh4"
-   ]
-  },
-  {
-   "id": "gn-1epvbh9",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'tan AB Konseyi'nin Türkiye'nin üyelik sürecine ilişkin kararına destek",
-   "s": "Rum Dışişleri Bakanlığı, Avrupa Birliği Genel İşler Konseyi'nin Türkiye'nin üyelik süreciyle ilgili aldığı kararları ve Kıbrıs sorununun bu süreçteki önemine vurgu yapmasını olumlu karşıladı.",
-   "p": [
-    "Rum Dışişleri Bakanlığı, Salı günü yaptığı açıklamada, Avrupa Birliği Genel İşler Konseyi'nin (GAC) gün içerisinde Türkiye'nin AB'ye olası üyeliği konusunda vardığı sonuçları memnuniyetle karşıladığını duyurdu. Konsey, Türkiye'nin AB'ye katılım sürecinde ilerleme kaydedebilmesi için Kıbrıs sorununun çözümünün taşıdığı kritik öneme dikkat çekti.",
-    "Bakanlık açıklamasında, Türkiye ile ilgili olarak, tüm üye devletlerle ilişkilerin normalleştirilmesi, egemenlik haklarına saygı gösterilmesi ve Birleşmiş Milletler Şartı ilkeleri dahil olmak üzere uluslararası hukuka tam uyum sağlanmasının, Türkiye'nin Avrupa perspektifi ve genişleme süreci için temel parametreler olduğu vurgulandı. Rum yönetimi için, Kıbrıs meselesine yapılan açık atıf ve bu konunun AB-Türkiye ilişkileriyle doğrudan bağlantılı olduğunun belirtilmesi büyük önem taşıyor.",
-    "Konsey'in sonuç bildirisinde Türkiye'ye ilişkin kısımda, Birleşmiş Milletler'in Kıbrıs'ta müzakerelerin yeniden başlamasını kolaylaştırmaya yönelik devam eden çabalarının memnuniyetle karşılandığı ifade edildi. Bu çabaların, BM tarafından üzerinde mutabık kalınan çerçeve dahilinde yürütülmesi gerektiği belirtildi.",
-    "Bildiride, olası bir çözümün tüm ilgili BM Güvenlik Konseyi kararlarıyla uyumlu olması gerektiği kaydedildi. Ayrıca çözümün, Avrupa Birliği'nin üzerine kurulduğu temel ilkelere ve AB müktesebatına uygun olması gerektiği vurgulanarak, Türkiye'nin bu konudaki yapıcı katılımının belirleyici olmaya devam ettiği yinelendi.",
-    "Salı günü gerçekleştirilen Genel İşler Konseyi toplantısı, İrlanda'nın dönem başkanlığında yapılan son toplantı olma özelliğini taşıyor. İrlanda, yıl sonunda AB Konseyi'nin dönem başkanlığını Litvanya'ya devredecek.",
-    "İrlanda Avrupa İşleri Bakanı Thomas Byrne, genişleme çabalarına ilişkin değerlendirmesinde, ülkelerinin genişlemenin barış, istikrar ve refah için jeostratejik bir yatırım olduğu yönünde açık ve olumlu bir mesaj verdiğini belirtti. Byrne, görevi Litvanyalı dostlarına devrettiklerini ifade ederek, daha güçlü ve müreffeh bir Avrupa için yürüttükleri çalışmalarda onlara başarılar diledi."
-   ],
-   "n": [
-    "AB'nin Türkiye ile ilişkilerinde Kıbrıs sorununu temel bir kriter olarak tuttuğunu teyit eder.",
-    "Rum yönetiminin, Türkiye'nin AB sürecini Kıbrıs meselesi üzerinden denetleme stratejisinin devam ettiğini gösterir.",
-    "AB dönem başkanlığı devir teslim sürecinde genişleme politikalarının öncelikli gündem maddesi olduğunu ortaya koyar."
-   ],
-   "t": "2026-12-15T21:08:48.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/IMG_0139.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1epvbh9"
-   ]
-  },
-  {
-   "id": "gh-1192u4i",
-   "kat": "Kıbrıs",
-   "b": "AKSA 1. Lig'de 14. haftanın ardından puan durumu ve öne çıkanlar",
-   "s": "AKSA 1. Lig'de 14. hafta geride kalırken, Türk Ocağı liderliğini korudu. Haftanın en dikkat çeken galibiyetini ise Geçitkale'yi 11-2 mağlup eden Mormenekşe aldı.",
-   "p": [
-    "AKSA 1. Lig'de 14. hafta müsabakaları tamamlandı. Haftanın takımı Göçmenköy seçilirken, Mormenekşe forması giyen Erhan Çınar haftanın futbolcusu, Gönyeli antrenörü Hasan Özkan haftanın antrenörü ve Türk Ocağı-Lefke maçını yöneten Ali Özer ise haftanın hakemi oldu.",
-    "Haftanın sonuçlarına bakıldığında Türk Ocağı, Lefke'yi 3-1 mağlup etti. Mormenekşe, Geçitkale karşısında 11-2'lik farklı bir galibiyet elde ederken, Gönyeli ise Düzkaya'yı 4-2 ile geçti. Çello Dikmen Gücü, Mustafa Hacıali Yılmazköy'e 2-0 mağlup oldu. DND L. Gençler Birliği, Göçmenköy'e 2-0 yenilirken, Lapta, Yeniboğaziçi'ni 3-2 mağlup etti. Maraş ile Karaoğlanoğlu arasındaki mücadele ise 1-1 eşitlikle sonuçlandı.",
-    "Puan durumunda 30 puanla Türk Ocağı zirvede yer alıyor. Onu 29 puanla DND L. Gençler Birliği ve 27 puanla Göçmenköy takip ediyor. Mustafa Hacıali Yılmazköy ve Karaoğlanoğlu 25'er puanla sıralanırken, Lapta 24 puanla altıncı sırada bulunuyor. Ligin alt sıralarında ise 9 puanla Yeniboğaziçi, 7 puanla Çello Dikmen Gücü ve 3 puanla Geçitkale yer alıyor.",
-    "Gol krallığı yarışında Mormenekşe'den Erhan Çınar 17 golle zirvede bulunuyor. Türk Ocağı'ndan İlyas Yılmaz ve Lapta'dan Joseph Oforı 16'şar golle ikinci sırayı paylaşıyor. Mustafa Hacıali Yılmazköy'den Hakan Doğan 12 golle, Göçmenköy'den Arda Sözcü 11 golle ve Gönyeli'den Mustafa Sevim 9 golle sıralanıyor.",
-    "Ligde 15. hafta maç programı da belli oldu. Lefke-Göçmenköy, Geçitkale-Türk Ocağı, Akdoğan-Mormenekşe, Mustafa Hacıali Yılmazköy-Gönyeli, Karaoğlanoğlu-Lapta, Maraş-DND L. Gençler Birliği ve Yeniboğaziçi-Çello Dikmen Gücü karşılaşmaları oynanacak. Düzkaya ise 15. haftayı bay geçecek."
-   ],
-   "n": [
-    "Ligin zirvesindeki puan farkının azlığı, şampiyonluk yarışının ilerleyen haftalarda daha da kızışacağını gösteriyor.",
-    "Gol krallığı yarışındaki yakın rekabet, takımların hücum performanslarının ligin kaderini belirleyeceğine işaret ediyor.",
-    "15. hafta programı, alt ve üst sıralardaki takımların konumlarını doğrudan etkileyecek kritik mücadelelere sahne olacak."
-   ],
-   "t": "2026-12-15T21:04:56.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797368676-5921-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1192u4i"
-   ]
-  },
-  {
-   "id": "gh-zp8zl3",
-   "kat": "Kıbrıs",
-   "b": "Hamitköy Merhumlar Anı Turnuvası hava muhalefeti nedeniyle ertelendi",
-   "s": "Hamitköy Spor Kulübü'ne hizmet vermiş isimlerin anısına düzenlenen geleneksel turnuva, olumsuz hava koşulları nedeniyle ileri bir tarihe alındı.",
-   "p": [
-    "Hamitköy Masterler Derneği tarafından her yıl Aralık ayında organize edilen geleneksel Hamitköy Merhumlar Anı Turnuvası'nın takviminde değişikliğe gidildi. Hamitköy Spor Kulübü'ne geçmişte başkan, yönetici ve futbolcu olarak emek vermiş merhum isimleri anmak amacıyla düzenlenen etkinlik, bu yıl da büyük bir katılımla planlanmıştı.",
-    "Hamitköy Masterleri Başkanı Mustafa Şeytan'ın organizasyonunu üstlendiği turnuvanın, 14-21 Aralık tarihleri arasında Ağırdağ Ahmet Dayı Stadı'nda gerçekleştirilmesi hedefleniyordu. Ancak KKTC Meteoroloji Dairesi tarafından paylaşılan hava tahmin raporları, bölgenin yoğun yağışlı bir döneme gireceğini işaret etti.",
-    "Olumsuz hava koşullarının müsabakaların oynanmasına engel teşkil edeceği öngörülerek, katılımcı takımların ortak kararıyla turnuva takvimi güncellendi. Yapılan yeni planlamaya göre, Hamitköy Merhumlar Anı Turnuvası 21-28 Aralık tarihleri arasında düzenlenecek.",
-    "Turnuvada Hamitköy Masterleri, Kuzey Masterleri, Mr Pipe Masterleri ve Efsane Masterleri olmak üzere dört farklı takım şampiyonluk için mücadele edecek. Organizasyon, kulübe hizmet etmiş değerli isimleri bir kez daha yad etme fırsatı sunacak.",
-    "Etkinlik kapsamında anılacak isimler arasında Esat Erdoğmuş (Fahri başkan) ve Ahmet Beysoydan (Efsane başkan) ile birlikte Raif Mesda, Tegi Kalfa, İsmet Latifoğlu, Mustafa Hacımusa, Kemal Nalbant, Erol Buba, Alaaddin Coşkuner, Selçuk Yalızat, Asaf Cemal, Özgün Özzeki, Yusuf Çoban, Yusuf Çocuk, Adnan Bostancı, Rasım Okşaner, Gürsel Altınöre, Tuncer Dağaşaner, Rüstem Albayrak, Ahmet Hasan Sakallı, Mustafa Defteralı, Ergün Özsev ve Mustafa Sakallı (Hoca) yer alıyor."
-   ],
-   "n": [
-    "Spor camiasının vefa duygusunu yansıtan önemli bir anma etkinliğinin güncel takvimini duyurur.",
-    "Bölgedeki hava durumu kaynaklı spor organizasyonu değişiklikleri hakkında katılımcıları ve sporseverleri bilgilendirir."
-   ],
-   "t": "2026-12-15T21:03:38.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797368609-7225-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "zp8zl3"
-   ]
-  },
-  {
-   "id": "gh-xko31n",
-   "kat": "Kıbrıs",
-   "b": "Dünya Spor Kulübü Yıldızlar Ligi'nde namağlup şampiyon oldu",
-   "s": "KKTC Badminton Federasyonu tarafından düzenlenen Yıldızlar Ligi'nde Dünya Spor Kulübü, tüm rakiplerini geride bırakarak şampiyonluk kupasına uzandı.",
-   "p": [
-    "KKTC Badminton Federasyonu tarafından organize edilen Yıldızlar Ligi, 10 farklı kulübün katılımıyla büyük bir rekabete sahne oldu. Turnuva boyunca sergilediği performansla dikkat çeken Dünya Spor Kulübü, rakiplerine karşı üstünlük kurarak namağlup şekilde KKTC Yıldızlar Ligi Şampiyonu unvanını kazandı.",
-    "Organizasyon süresince sporcuların sergilediği mücadele azmi ve takım ruhu, bir yıllık yoğun çalışmanın meyvesi olarak değerlendirildi. 2023 yılında resmî olarak kurulan Dünya Spor Kulübü, bu zaferle birlikte kulüp tarihindeki ilk şampiyonluğunu elde ederek önemli bir başarıya imza attı.",
-    "Turnuvanın grup aşamasında 3'lü grup maçlarını lider olarak tamamlayan Dünya Spor Kulübü, yarı final müsabakalarını da başarıyla geçti. Final karşılaşmasında Lefkoşa Badminton Kulübü ile karşı karşıya gelen ekip, rakibini 3-0 mağlup ederek şampiyonluğunu ilan etti.",
-    "Kulüp Başkanı Ülfet Boşnak, elde edilen bu tarihi başarıya ilişkin yaptığı açıklamada, şampiyonluğun sadece bir kupa değil, disiplin ve birlikte başarma kültürünün bir yansıması olduğunu belirtti. Boşnak, \"Kurulduğumuz günden itibaren altyapıya ve genç sporcularımıza yaptığımız yatırımın karşılığını görmek bizleri gururlandırıyor\" ifadelerini kullandı.",
-    "Başarıda emeği geçen sporcuları, antrenörleri ve desteklerini esirgemeyen aileleri kutlayan Ülfet Boşnak, bu şampiyonluğun gelecekteki başarılar için bir başlangıç olmasını temenni etti. Dünya Spor Kulübü, bu sonuçla birlikte badminton branşındaki iddiasını da kanıtlamış oldu."
-   ],
-   "n": [
-    "Dünya Spor Kulübü'nün kuruluşundan kısa bir süre sonra ilk şampiyonluğunu kazanması, kulüp tarihine önemli bir not olarak geçti.",
-    "Altyapıya yapılan yatırımların genç sporcuların gelişimindeki ve başarıdaki rolünü somut bir şekilde ortaya koydu.",
-    "KKTC badminton camiasında rekabet düzeyinin yükseldiğini ve yeni kulüplerin başarı grafiğinin arttığını gösterdi."
-   ],
-   "t": "2026-12-15T20:47:03.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797367424-5267-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "xko31n"
-   ]
-  },
-  {
-   "id": "gh-1rwi63q",
-   "kat": "Kıbrıs",
-   "b": "KKTC Cimnastik Federasyonu'ndan uluslararası başarı vurgusu",
-   "s": "KKTC Cimnastik Federasyonu Başkanı Hasan Sapsızoğlu, Erbulut Cimnastik Kulübü'nün İtalya'daki uluslararası turnuvaya katılımını değerlendirdi.",
-   "p": [
-    "KKTC Cimnastik Federasyonu Başkanı Hasan Sapsızoğlu, Erbulut Cimnastik Kulübü'nün İtalya'nın Sicilya Adası'nda gerçekleştirilen International Gymnastics Competition organizasyonundaki performansına dair açıklamalarda bulundu. Söz konusu turnuva, 11-13 Aralık tarihleri arasında düzenlendi.",
-    "Organizasyona KKTC'nin yanı sıra İtalya, Slovenya ve Malta'dan sporcular katılım gösterdi. Sapsızoğlu, bu uluslararası platformda kendi bayraklarıyla yer almanın ve çocukların ülkeyi temsil etmesinin kendileri adına büyük bir gurur kaynağı olduğunu ifade etti.",
-    "Federasyon başkanı, sporcuların uluslararası arenada deneyim kazanmasının önemine dikkat çekti. Farklı ülkelerden gelen sporcularla rekabet etmenin ve çocukların yeni ufuklara açılmasının en büyük hedefleri arasında yer aldığını belirtti.",
-    "Sapsızoğlu, açıklamasında Erbulut Cimnastik Kulübü sporcularını ve antrenörlerini tebrik etti. Ayrıca Mustafa Erbulut ile bu süreçte emeği geçen tüm ailelere teşekkürlerini ileterek onları yürekten kutladığını vurguladı."
-   ],
-   "n": [
-    "KKTC'li sporcuların uluslararası platformlarda kendi bayraklarıyla temsil edilme imkanı bulması.",
-    "Genç sporcuların farklı ülkelerden rakiplerle deneyim kazanarak gelişim göstermesi."
-   ],
-   "t": "2026-12-15T20:45:12.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/CIM-1.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "1rwi63q"
-   ]
-  },
-  {
-   "id": "gh-136zs55",
-   "kat": "Kıbrıs",
-   "b": "Sıla Usar İncirli: 13. maaşlar aralık ayı içinde ödenecek",
-   "s": "Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli, 13. maaşların aralık ayı içerisinde ödeneceğini duyurarak, kamuoyundaki endişelerin yersiz olduğunu belirtti.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, 15 Aralık 2026 tarihinde yaptığı açıklamada, 13. maaş ödemeleriyle ilgili takvimi netleştirdi. İncirli, ödemelerin aralık ayı içerisinde gerçekleştirileceğini ifade ederek, bu konuda herhangi bir aksaklık yaşanmayacağını vurguladı.",
-    "İncirli, bu sabah Türkiye Cumhuriyeti Cumhurbaşkanı Yardımcısı Cevdet Yılmaz ile bir araya geldiğini belirtti. Görüşmede ekonomik ve mali konuların çok kapsamlı bir şekilde ele alındığını aktaran İncirli, süreçle ilgili önemli bilgiler paylaştı.",
-    "Türkiye Cumhuriyeti yetkilileriyle tam bir anlayış birliği içerisinde olduklarını dile getiren CTP Genel Başkanı, yürütülen çalışmaların olumlu sonuçlandığını ifade etti. İncirli, görüşmelerin verimli geçtiğini ve mali planlamaların bu doğrultuda yapıldığını belirtti.",
-    "Halkın konuyla ilgili yaşadığı endişelere de değinen İncirli, \"Boşu boşuna halkı germenin hiçbir manası yoktur\" şeklinde konuştu. Ödemelerin planlanan takvim çerçevesinde yapılacağını yineleyen İncirli, belirsizliklerin ortadan kalktığını kaydetti."
-   ],
-   "n": [
-    "Kamu çalışanlarının ve emeklilerin yıl sonu ödemeleriyle ilgili belirsizliği gidererek toplumsal huzuru sağlar.",
-    "Türkiye ile yürütülen mali iş birliği süreçlerinin güncel durumunu ve ödeme takvimini netleştirir."
-   ],
-   "t": "2026-12-15T20:42:37.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.5me-O2e6GOHz8k1DJ5at5g&pid=News",
-   "gk": "Fotoğraf: BRT",
-   "u": [
-    "136zs55"
-   ]
-  },
-  {
-   "id": "gh-1fxityj",
-   "kat": "Kıbrıs",
-   "b": "U18 basketbol liglerinde heyecan 6 maçla sürüyor",
-   "s": "KKTC Basketbol Federasyonu tarafından organize edilen U18 Kızlar ve Erkekler liglerinde 14-20 Aralık haftası programı belli oldu.",
-   "p": [
-    "KKTC Basketbol Federasyonu'nun düzenlediği 2026-2027 sezonu U18 Kızlar ve U18 Erkekler Ligleri, 14-20 Aralık haftasında oynanacak müsabakalarla hız kesmeden devam ediyor. Basketbolseverlerin yakından takip ettiği liglerde bu hafta toplam altı karşılaşma sahne alacak.",
-    "Haftanın fikstürüne bakıldığında U18 Erkekler Ligi'nde dört, U18 Kızlar Ligi'nde ise iki mücadelenin oynanacağı görülüyor. Liglerdeki rekabet, genç sporcuların gelişimine katkı sağlamaya devam ediyor.",
-    "Haftanın açılış karşılaşması 16 Aralık Çarşamba günü U18 Kızlar Ligi kapsamında Akdeniz Spor Birliği ile Base Kyrenia arasında oynanacak. Hemen ardından 17 Aralık Perşembe günü ise U18 Erkekler Ligi'nde Larnaka Gençler Birliği, Levent Spor Kulübü'nü kendi evinde ağırlayacak.",
-    "Haftanın en yoğun günü olan 19 Aralık Cumartesi günü, dört farklı spor salonunda dört kritik maç gerçekleştirilecek. Günün programı saat 13.00'te Atatürk Spor Salonu'nda oynanacak Soyer SK - Ada SK (U18 Erkek) karşılaşmasıyla başlayacak.",
-    "Cumartesi gününün devamında saat 15.00'te Ertuğrul Apakan Spor Salonu'nda Koop SK ile Akdeniz SB (U18 Erkek) kozlarını paylaşacak. Aynı gün saat 15.30'da Levent Spor Salonu'nda Levent SK - UP BA (U18 Kız) mücadelesi izlenebilecek.",
-    "Cumartesi gününün son karşılaşması ise saat 17.00'de RA25 Spor Salonu'nda Yakın Doğu ile Base Kyrenia (U18 Erkek) arasında oynanacak. Ayrıca 20 Aralık Pazar günü saat 20.30'da RA25 Spor Salonu'nda Akdeniz SB ile Base Kyrenia (U18 Kız) takımları karşı karşıya gelecek."
-   ],
-   "n": [
-    "Genç basketbolcuların gelişim süreçlerini ve ligdeki rekabet düzeyini takip etme imkanı sunuyor.",
-    "Haftalık maç programı sayesinde sporseverlerin müsabaka takvimini planlamasına yardımcı oluyor."
-   ],
-   "t": "2026-12-15T20:41:28.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/BAS-1.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "1fxityj"
    ]
   }
  ]
