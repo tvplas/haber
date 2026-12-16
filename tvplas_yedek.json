@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-16T04:41:41.346Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-16T04:50:30.034Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1x8iotu",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece denetimleri: 286 sürücüye ceza ve bir tutuklama",
+   "s": "Güney Kıbrıs genelinde düzenlenen geniş kapsamlı polis operasyonlarında 511 araç kontrol edildi, 286 sürücüye trafik cezası kesildi ve bir kişi tutuklandı.",
+   "p": [
+    "Güney Kıbrıs genelinde polis ekipleri, kamu düzenini sağlamak, ciddi suçları önlemek ve halkın güvenlik duygusunu artırmak amacıyla gece boyunca yoğun denetimler gerçekleştirdi. Şehir merkezlerindeki kritik noktalarda düzenlenen organize devriyelerle kapsamlı bir asayiş çalışması yürütüldü.",
+    "Yapılan operasyonlar sonucunda bir kişi tutuklandı. Söz konusu şahsın ehliyetsiz araç kullanma, sigorta belgesinin bulunmaması, trafikten men edilmiş bir aracı kullanma ve yasa dışı çalışma suçlarından dolayı gözaltına alındığı bildirildi.",
+    "Gece boyunca süren denetimlerde toplam 511 araç durduruldu ve bu araçlarda bulunan 653 kişinin kimlik kontrolü yapıldı. Ayrıca, suç unsurlarıyla mücadele kapsamında 27 farklı iş yeri denetlendi; bu denetimlerde herhangi bir yasal ihlale rastlanmadı.",
+    "Trafik ekiplerinin gerçekleştirdiği kontrollerde çeşitli ihlaller nedeniyle 286 sürücüye ceza kesilirken, 5 ayrı trafik suçuyla ilgili de soruşturma başlatıldı. Cezai işlem uygulanan ihlallerin 46'sını hız sınırının aşılması oluştururken, denetimler sırasında 5 araca el konuldu.",
+    "Alkol ve uyuşturucu denetimleri de operasyonun bir parçasıydı. Toplam 84 alkol testi yapıldı ve kurallara uymadığı tespit edilen 2 sürücüye ceza kesildi; 4 uyuşturucu testi ise negatif sonuçlandı.",
+    "Polis yetkilileri, suçun önlenmesi ve kamu düzeninin korunması amacıyla bu tür operasyonların günlük olarak devam edeceğini açıkladı. Artırılmış polis varlığı ve hedeflenmiş denetimlerle vatandaşların güvenliğinin sağlanması hedefleniyor."
+   ],
+   "n": [
+    "Trafik güvenliğini tehdit eden unsurların tespiti ve caydırıcılığın artırılması.",
+    "Kamu düzeninin korunması ve suç oranlarının düşürülmesi için yapılan operasyonların kapsamı hakkında bilgilendirme.",
+    "Sürücülerin yasal yükümlülüklerine ve trafik kurallarına uyumunun denetlenmesi."
+   ],
+   "t": "2026-12-16T04:39:16.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/police-car-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1x8iotu"
+   ]
+  },
   {
    "id": "gn-iceuyz",
    "kat": "Güney",
@@ -23,6 +48,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-iceuyz"
+   ]
+  },
+  {
+   "id": "gh-19gl2m7",
+   "kat": "Kıbrıs",
+   "b": "Halkı germenin anlamı yok",
+   "s": "16 Aralık 2026 tarihinde gündeme gelen açıklamalarda, toplumsal huzuru bozacak söylemlerden kaçınılması gerektiği vurgulandı.",
+   "p": [
+    "16 Aralık 2026 tarihinde kamuoyuna yansıyan bilgilere göre, toplumsal gerilimi artıracak tutum ve söylemlerden uzak durulması gerektiği ifade edildi. \"Halkı germenin anlamı yok\" başlığıyla öne çıkan bu değerlendirmeler, mevcut siyasi ve sosyal atmosferin sağduyu ile yönetilmesi gerektiğini ortaya koyuyor.",
+    "Yapılan açıklamalar, toplumun farklı kesimleri arasında huzursuzluk yaratabilecek her türlü söylemin, ülkenin genel menfaatlerine aykırı olduğunu savunuyor. Özellikle hassas dönemlerden geçildiği belirtilen bu süreçte, kullanılan dilin birleştirici olması gerektiğinin altı çiziliyor.",
+    "Söz konusu değerlendirmeler, toplumsal barışın korunmasının en temel önceliklerden biri olduğunu hatırlatıyor. Gerilimi tırmandırmanın kimseye fayda sağlamayacağı ifade edilirken, sağduyulu bir yaklaşımın benimsenmesi çağrısında bulunuluyor.",
+    "Haberin içeriğinde yer alan ifadeler, siyasi ve toplumsal aktörlerin sorumluluk bilinciyle hareket etmesi gerektiğini vurguluyor. Halkın huzurunu önceleyen bir dilin, demokratik süreçlerin sağlıklı işlemesi için vazgeçilmez olduğu belirtiliyor."
+   ],
+   "n": [
+    "Toplumsal huzurun korunması adına siyasi söylemlerin nasıl bir etki yarattığını anlamak açısından önem taşıyor.",
+    "Ülke gündemindeki gerilimin azaltılmasına yönelik atılan adımların ve yapılan çağrıların takibi için kritik bir veri sunuyor."
+   ],
+   "t": "2026-12-16T04:29:19.000Z",
+   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/55-8.jpg",
+   "gk": "Fotoğraf: Özgür Gazete",
+   "u": [
+    "19gl2m7"
    ]
   },
   {
@@ -223,6 +270,105 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1u3vgwt"
+   ]
+  },
+  {
+   "id": "gn-17gpieq",
+   "kat": "Güney",
+   "b": "Erhurman'dan doğrudan ticaret talebi: Maraş konusunu dışarıda tutuyor",
+   "s": "Tufan Erhurman, doğrudan ticaret talebini Maraş ve Gazimağusa Limanı konularından ayırarak, karşılığında Türkiye'de bir limanın açılmasını önerdi.",
+   "p": [
+    "Tufan Erhurman, doğrudan ticaret talebini somut bir karşılık vermeden hayata geçirmeyi hedefliyor. Erhurman, önerisinde Türkiye'deki bir limanın kullanıma açılmasını teklif ederken, bu önerisini Maraş ve Gazimağusa Limanı konularından kesin bir dille ayırdığını belirtti.",
+    "Erhurman'ın önerisi, Rum Yönetimi Başkanı Nikos Hristodulidis'in Gazimağusa Limanı'nın Avrupa Birliği denetimine girmesi ve bu sayede ticaretin başlaması yönündeki planını devre dışı bırakmayı amaçlıyor. Erhurman, doğrudan ticaretin 2004 yılı öncesinde Kıbrıslı Türklere verilen bir söz olduğunu hatırlatarak, önerisinin kabul edilmesi halinde Avrupa ile doğrudan ticaretin başlayabileceğini savundu.",
+    "Öneride spesifik bir liman ismi geçmediğini, sadece 'Türkiye'de bir liman' ifadesinin kullanıldığını belirten Erhurman, taraflardan birinin taahhüdünü yerine getirmemesi durumunda limanın kapatılabileceğini ve düzenlemenin askıya alınabileceğini ifade etti. Erhurman, 'Burada karşılıklılık var, mütekabiliyet var ve her iki adım da geri çevrilebilir' değerlendirmesinde bulundu.",
+    "Maraş konusunun öneriyle hiçbir bağlantısı olmadığını vurgulayan Erhurman, Birleşmiş Milletler Genel Sekreteri'ne Maraş ile ilgili taleplerin kendileri için geçersiz olduğunu ilettiğini belirtti. Erhurman, Türkiye'deki bir limanın açılması karşılığında doğrudan ticaretin başlamasını 'oyun değiştirici' olarak nitelendirdi.",
+    "Erhurman, önerinin Ankara ile tam bir istişare içerisinde hazırlandığını ve Türkiye'nin onayı olmadan böyle bir adım atamayacaklarını ifade etti. Kıbrıs müzakerelerinin Türkiye ile tam bir koordinasyon içinde yürütüldüğünü belirten Erhurman, Rum tarafının güç ve zenginliği paylaşmak istemediğini iddia ederek, dört maddelik metodoloji kabul edilmeden müzakerelere başlamayacaklarını yineledi.",
+    "Birleşmiş Milletler Genel Sekreteri'nin görev değişimi sürecine değinen Erhurman, yeni Genel Sekreter ile tarafların buluşmasına kadar geçecek üç aylık ara dönemde güven artırıcı önlemler üzerinde ilerleme beklediklerini kaydetti. Erhurman, Rum tarafının tutumunu değiştirmesi veya yeni güven artırıcı önlemler üzerinde uzlaşılması durumunda sürecin ilerleyebileceğini belirtti."
+   ],
+   "n": [
+    "Doğrudan ticaret talebinin Maraş gibi kritik konulardan ayrıştırılması, müzakere masasındaki dengeleri değiştirebilecek bir yaklaşım olarak öne çıkıyor.",
+    "Erhurman'ın dört maddelik metodoloji şartı, Kıbrıs müzakerelerinin geleceği ve tarafların masaya oturma koşulları açısından belirleyici bir rol oynuyor.",
+    "Türkiye ile tam koordinasyon vurgusu, Kıbrıs Türk tarafının çözüm sürecindeki stratejik duruşunu ve Ankara'nın sürece dahil olma biçimini netleştiriyor."
+   ],
+   "t": "2026-12-16T04:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/erhurman-ny.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-17gpieq"
+   ]
+  },
+  {
+   "id": "gn-1x5f6zj",
+   "kat": "Güney",
+   "b": "Güney Lefkoşa için 98 milyon euroluk dev altyapı projesi",
+   "s": "Güney Lefkoşa-İdali bölgesinin kanalizasyon sistemini kuracak olan 98 milyon euroluk dev proje için ihale süreci resmen başladı.",
+   "p": [
+    "Lefkoşa Bölgesel Yönetim Kurulu (EOA), Güney Lefkoşa-İdali Belediyesi sınırları içerisinde yer alan merkezi kanalizasyon sisteminin etüt ve inşaatı için açık ihale sürecini başlattı. KDV hariç 98 milyon euro değerindeki proje, Güney Kıbrıs genelinde henüz inşaatına başlanmamış 31 yerleşim birimini kapsayan altyapı çalışmalarının en önemli parçalarından biri olarak öne çıkıyor.",
+    "İhale dokümanlarına göre sözleşme iki ana bölümden oluşuyor. 40 ay sürecek olan A Bölümü, İdali, Pera Horio-Nisou ve Limpia belediye birimlerinde kanalizasyon sisteminin inşasını ve Vathia Gonia'daki arıtma tesisine bağlantı hatlarını kapsıyor. 18 ay sürecek olan B Bölümü ise, kanalizasyon hattı döşenen tüm kamu yollarının tamamen asfaltlanarak eski haline getirilmesini hedefliyor.",
+    "İhaleye teklifler 5 Mart 2027 tarihine kadar elektronik ortamda sunulabilecek. Sonuçların dört ay içerisinde açıklanması ve sözleşmenin 2027 sonbaharında imzalanması öngörülüyor. Projenin teknik karmaşıklığı nedeniyle katılımcı firmalardan son üç yılda yıllık ortalama en az 15 milyon euro ciro, 2 milyon euro teminat ve son 15 yılda en az 6 milyon euroluk benzer kanalizasyon işlerini tamamlama şartı aranıyor.",
+    "Güney Kıbrıs, Avrupa Birliği'ne katılımıyla birlikte 91/271/AET sayılı Kentsel Atık Su Direktifi'ne uyum sağlama yükümlülüğü altına girmişti. Tarım, Kırsal Kalkınma ve Çevre Bakanlığı, 57 yerleşim yerini kapsayan uyum programını Avrupa Komisyonu'na sunmuş durumda. Ülkenin bu direktife tam uyum sağlaması için belirlenen hedef tarih ise 31 Aralık 2030 olarak güncellendi.",
+    "EOA verilerine göre, İdali ve Pera Horio-Nisou bölgelerinin kanalizasyon ağına dahil edilmesine ilişkin Bakanlar Kurulu kararı ancak 15 Mart 2024 tarihinde alınabildi. Bu gecikme, projenin 2010'ların başında 30 milyon euro olan maliyetinin günümüzde 75 milyon euro seviyelerine çıkmasına neden oldu. Limpia bölgesindeki 30 kilometrelik ağ ise İdali hattı olmadan teknik olarak işlevsel olamayacağı için tüm çalışma tek bir proje olarak ele alınıyor.",
+    "EOA Başkanı Konstantinos Yorgacis, 23 Ocak 2026 tarihinde dönemin Tarım, Kırsal Kalkınma ve Çevre Bakanı'na başvurarak, 20 yıllık gecikmenin vergi mükelleflerine on milyonlarca euroya mal olması nedeniyle sorumluların belirlenmesi için bir soruşturma başlatılmasını talep etti."
+   ],
+   "n": [
+    "Güney Lefkoşa bölgesinde yaşayanlar için modern ve sağlıklı bir atık su yönetim altyapısı oluşturuluyor.",
+    "Avrupa Birliği standartlarına uyum sağlanarak, olası yaptırımların önüne geçilmesi hedefleniyor.",
+    "Yıllardır süren gecikmelerin ardından bölgedeki yol ve altyapı sorunlarının kalıcı olarak çözülmesi amaçlanıyor."
+   ],
+   "t": "2026-12-16T04:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-205.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1x5f6zj"
+   ]
+  },
+  {
+   "id": "gn-30obdx",
+   "kat": "Güney",
+   "b": "Soğan çorbası: Kış aylarında besleyici ve antioksidan deposu bir seçenek",
+   "s": "Fransız mutfağının vazgeçilmezi soğan çorbası, içeriğindeki kersetin, lif ve vitaminlerle kış günlerinde hem ekonomik hem de sağlıklı bir alternatif sunuyor.",
+   "p": [
+    "Soğan, günlük mutfak kültürümüzün en temel malzemelerinden biri olmasına rağmen, tabaklarımızda nadiren başrolü üstleniyor. Özellikle Fransız mutfağında oldukça popüler olan soğan çorbası, bu ekonomik ve kolay ulaşılabilir sebzeyi değerlendirmek için mükemmel bir fırsat yaratıyor. Soğan; lif, vitamin ve doğal antioksidan bileşenleri sayesinde hem beslenme hem de bilimsel açıdan büyük ilgi görüyor.",
+    "Soğanın içeriğinde bulunan kersetin, flavonoidler sınıfına ait doğal bir bitkisel bileşiktir. Kersetin, antioksidan özellikleri ve iltihaplanma ile kalp sağlığı üzerindeki olası etkileri nedeniyle birçok bilimsel araştırmaya konu olmuştur. Ancak bu durum, tek başına soğan veya soğan çorbası tüketiminin belirli hastalıkları önleyebileceği veya tedavi edebileceği anlamına gelmemektedir.",
+    "Journal of Nutritional Science and Vitaminology dergisinde yayımlanan bir bilimsel çalışma, pişirme yöntemlerinin soğandaki bu bileşikler üzerindeki etkisini ortaya koydu. Araştırmaya göre, soğan haşlandığında kersetin bileşiklerinin yaklaşık yüzde 30'u suya geçmektedir. Bu nedenle, soğan çorbası gibi suyunun da tüketildiği yemeklerde, suya geçen bu değerli bileşenlerden de faydalanmak mümkün olmaktadır.",
+    "Soğan ayrıca bağırsak mikroorganizmaları tarafından kullanılabilen fruktoz türevleri olan fruktanlar içerir. Bununla birlikte, huzursuz bağırsak sendromu gibi hassasiyeti olan bireylerde bu bileşikler şişkinlik ve sindirim rahatsızlığına yol açabilir. Çiğ soğanın besin değerleri, hazırlanan çorbanın içeriğine ve pişirme süresine bağlı olarak değişiklik gösterebilmektedir.",
+    "Klasik Fransız versiyonu genellikle tereyağı, et suyu ve eritilmiş peynir içerse de, soğan çorbası tamamen bitkisel malzemelerle de hazırlanabilir. Soğan, zeytinyağı, sebze suyu, kekik, karabiber ve kızarmış ekmek ile besleyici ve sıcak bir öğün oluşturulabilir. Yavaş pişirme yöntemi, şekere ihtiyaç duymadan soğanın doğal tatlılığını ortaya çıkarır.",
+    "Hazır bulyon veya paketlenmiş sebze suları kullanılırken, bu ürünlerin yüksek tuz içeriğine dikkat edilmesi önerilmektedir. Söz konusu bilgiler, University Hospitals beslenme veri tabanı ile Journal of Nutritional Science and Vitaminology ve Journal of Food Composition and Analysis dergilerindeki bilimsel yayınlardan derlenmiştir."
+   ],
+   "n": [
+    "Soğanın içeriğindeki kersetin gibi antioksidanların pişirme yöntemiyle nasıl korunduğuna dair bilimsel veriler sunar.",
+    "Kış aylarında evde yapılabilecek ekonomik, sağlıklı ve bitkisel bazlı bir beslenme alternatifi hakkında bilgi verir.",
+    "Sindirim sistemi hassasiyeti olan bireyler için soğan tüketiminde dikkat edilmesi gereken noktaları hatırlatır."
+   ],
+   "t": "2026-12-16T04:07:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kremmydosoupa.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-30obdx"
+   ]
+  },
+  {
+   "id": "gn-872ee2",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta rehabilitasyon hizmetlerinde aksaklıklar ve kapasite sorunu",
+   "s": "Rum Sayıştaylığı'nın raporuna göre, rehabilitasyon hizmetlerinde yaşanan eksiklikler ve yetersiz yatak kapasitesi, hastaların mağduriyetine yol açıyor.",
+   "p": [
+    "Güney Kıbrıs'ta rehabilitasyon hizmetlerinin Genel Sağlık Sistemi'ne (GeSY) dahil edilmesinin üzerinden yaklaşık dört yıl geçmesine rağmen, Rum Sayıştaylığı planlama, organizasyon ve denetim süreçlerinde ciddi zafiyetler tespit etti. Hizmetlerin sisteme tam entegre edilememesi, hastaların iki farklı sistem üzerinden desteklenmesine ve Sağlık Bakanlığı'nın, Sağlık Sigortası Kurumu (OAY) tarafından karşılanmayan vakaları üstlenmek zorunda kalmasına neden oluyor.",
+    "Sayıştaylık raporunda, rehabilitasyon merkezlerinde çocuk doktoru bulunmaması dikkat çeken bir bulgu olarak öne çıktı. 2024-2025 döneminde 14-17 yaş arası sekiz çocuk ve ergen için kurumsal rehabilitasyon talebi yapıldığı ve yedi vakanın merkezlere kabul edildiği belirlendi. Ancak bu merkezlerin ruhsatlandırma verileri incelendiğinde, tıbbi kadrolarında çocuk doktoru bulunmadığı görüldü. Sayıştaylık, bu durumun çocukların yaşlarına uygun bakım almalarını engellediğini vurgulayarak, İngiltere'deki NHS gibi uzmanlaşmış birimlerin kurulması gerektiğini belirtti.",
+    "GeSY bünyesinde sadece 166 sözleşmeli rehabilitasyon yatağı bulunuyor ve bu sayı her 100 bin hak sahibi için 16 yatağa denk geliyor. Eurostat'ın 2023 verilerine göre Avrupa ortalaması hastane içi rehabilitasyon yataklarında 100 bin kişi başına 61 iken, Güney Kıbrıs'taki mevcut yatakların doluluk oranı yüzde 100'e yaklaşıyor. OAY, artan talep nedeniyle bekleme listeleri oluştuğunu kabul ediyor.",
+    "Yasal düzenlemelere göre 1 Haziran 2020'de başlaması gereken rehabilitasyon hizmetleri, 31 aylık bir gecikmeyle Ocak 2023'te sisteme dahil edilebildi. Kas-iskelet sistemi hastalıklarına yönelik hizmetlerin sisteme girişi hala beklenirken, ortopedik cihazlar ve protezlerin temini için de bir tarih belirlenmiş değil. Ayrıca, OAY'nin kapsamı tıbbi teşhise göre belirlemesi, hastaların fonksiyonel ihtiyaçlarının göz ardı edilmesine yol açıyor.",
+    "Raporda, devletin GeSY ve Sağlık Bakanlığı aracılığıyla iki paralel sistem yürüttüğü ve farklı maliyet kriterleri uyguladığı belirtiliyor. GeSY kapsamında 300 Euro olan günlük ödeme, Sağlık Bakanlığı tarafından onaylanan vakalarda 415 ile 485 Euro arasında değişebiliyor. Ayrıca hastaların hastaneden rehabilitasyon merkezine geçiş sürecindeki boşluklar da ciddi maliyetlere yol açıyor; bir hasta ailesi, rehabilitasyon yatağı bulunamadığı için 18 gün boyunca hastanede kalmak zorunda kalarak 18.145 Euro ödemek durumunda kaldı."
+   ],
+   "n": [
+    "Rehabilitasyon hizmetlerine erişimdeki kısıtlamalar ve uzun bekleme süreleri, tedavi sürecindeki hastaların iyileşme şansını doğrudan etkiliyor.",
+    "Sistemdeki denetim eksiklikleri ve çocuk doktoru bulunmayan merkezler, özellikle savunmasız gruplar için ciddi sağlık riskleri barındırıyor.",
+    "İki farklı finansman modelinin yarattığı fiyat dengesizliği, kamu kaynaklarının verimli kullanılmadığını gösteriyor."
+   ],
+   "t": "2026-12-16T04:04:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/03/nosokoma-peo.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-872ee2"
    ]
   },
   {
@@ -5087,148 +5233,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1xbcyho"
-   ]
-  },
-  {
-   "id": "gn-1ei0s7f",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta genel idari personel iki saatlik iş bırakma eylemi yapıyor",
-   "s": "Güney Kıbrıs'ta genel idari personel, 2027 bütçesindeki düzenlemeleri protesto etmek amacıyla Maliye Bakanlığı önünde iki saatlik iş bırakma eylemi gerçekleştirdi.",
-   "p": [
-    "Güney Kıbrıs'ta genel idari personel, 2027 yılı devlet bütçesinde yer alan düzenlemelere tepki göstermek amacıyla bugün, Salı günü, iki saatlik bir iş bırakma eylemine gitti. Eylem, saat 12.30 ile 14.30 arasında Rum Maliye Bakanlığı binasının önünde gerçekleştirildi.",
-    "Kamu Çalışanları Sendikası (PASYDY), yaptığı resmi açıklama ile genel idari personelin gerçekleştirdiği bu iş bırakma eylemine tam destek verdiğini duyurdu. Sendika, çalışanların haklı taleplerinin arkasında durduklarını vurguladı.",
-    "PASYDY tarafından paylaşılan bilgilere göre, 2027 devlet bütçesindeki düzenlemeler, idari personel yapısındaki dokuz terfi pozisyonunun ve 52 giriş pozisyonunun kademeli olarak kaldırılmasını öngörüyor. Ayrıca, yedi adet 'Birinci İdari Memur' ve iki adet 'Kıdemli İdari Memur' pozisyonunun da iptal edilmesi planlanıyor.",
-    "Sendika, bu düzenlemelerin çalışanların mesleki yükselme beklentilerini ciddi şekilde olumsuz etkilediğini belirtti. Ayrıca, bu adımların personelin görevlendirilmesi ve idari yapının işleyişi konusunda ek sorunlar yaratacağı ifade edildi.",
-    "PASYDY, söz konusu düzenlemelerin sendika ile gerekli istişareler yapılmadan gündeme getirildiğini vurguladı. Sendika, ilgili makamları çalışanların endişelerini ciddiyetle değerlendirmeye ve kamu hizmetinin düzenli işleyişini korumak adına bu kararları yeniden gözden geçirmeye çağırdı."
-   ],
-   "n": [
-    "Kamu personelinin kariyer planlamasını ve terfi olanaklarını doğrudan etkileyen bütçe düzenlemeleri hakkında bilgi vermektedir.",
-    "Devlet kurumlarındaki kadro yapısının değiştirilmesinin, kamu hizmetlerinin verimliliği üzerindeki olası etkilerini ortaya koymaktadır.",
-    "Sendikal faaliyetlerin ve çalışanların toplu hak arama süreçlerinin kamu yönetimi üzerindeki yansımalarını göstermektedir."
-   ],
-   "t": "2026-12-15T09:01:08.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2023/11/ergazomenoi-2-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1ei0s7f"
-   ]
-  },
-  {
-   "id": "gn-f0z5jf",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kamu çalışanlarından kadro iptallerine karşı grev kararı",
-   "s": "Güney Kıbrıs'ta genel idari kamu personeli, 2027 bütçesinde yer alan kadro iptallerini protesto etmek amacıyla iki saatlik iş bırakma eylemi yapacak.",
-   "p": [
-    "Güney Kıbrıs'ta genel idari kamu personeli, 2027 yılı devlet bütçesinde yer alan ve kadroların kademeli olarak kaldırılmasını öngören düzenlemelere tepki gösteriyor. Çalışanlar, bu durumu protesto etmek amacıyla 15 Aralık Salı günü saat 12.30 ile 14.30 arasında iki saatlik bir grev gerçekleştirecek.",
-    "Kamu çalışanlarının bağlı olduğu Pasydy sendikası, Salı günü yaptığı açıklamada greve destek verdiğini duyurdu. Eylemin, Maliye Bakanlığı binası önünde gerçekleştirileceği belirtildi.",
-    "Pasydy tarafından paylaşılan verilere göre, 2027 devlet bütçesi dokuz terfi pozisyonunun, 52 giriş pozisyonunun, yedi idari memur A pozisyonunun ve iki kıdemli idari memur pozisyonunun kademeli olarak kaldırılmasını içeriyor. Sendika, bu düzenlemelerin kamu sektöründeki kadro yapısını doğrudan etkilediğini vurguluyor.",
-    "Sendika yönetimi, söz konusu düzenlemelerin çalışanların \"ilerleme beklentilerini etkilediğini\" ve \"sektörün personel ihtiyacı ile idari yapısında ek sorunlara yol açtığını\" ifade etti. Pasydy, bu değişiklikler yapılırken kendilerine danışılmadığını da özellikle belirtti.",
-    "Pasydy, hükümete çağrıda bulunarak çalışanların görüş ve endişelerinin dikkate alınmasını talep etti. Sendika, bütçedeki ilgili hükümlerin yeniden gözden geçirilmesi gerektiğini vurguladı."
-   ],
-   "n": [
-    "Kamu sektöründeki kadro iptallerinin, çalışanların kariyer planlaması ve terfi süreçleri üzerindeki olumsuz etkilerini gözler önüne seriyor.",
-    "Hükümetin bütçe planlaması ile sendikal haklar arasındaki gerilimi yansıtarak, kamu yönetimi reformlarının personel üzerindeki yansımalarını ortaya koyuyor."
-   ],
-   "t": "2026-12-15T09:00:15.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/05/pasydy.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-f0z5jf"
-   ]
-  },
-  {
-   "id": "gn-10i50o7",
-   "kat": "Güney",
-   "b": "Baf Kaza Tapu Dairesi önünde protesto: İşlemler iki ay bekliyor",
-   "s": "Baf Kaza Tapu Dairesi'ndeki personel eksikliği ve uzun bekleme süreleri, avukatlar ve vatandaşlar tarafından protesto edildi.",
-   "p": [
-    "Baf Kaza Tapu Dairesi önünde toplanan avukatlar, banka temsilcileri ve vatandaşlar, kurumdaki ciddi personel yetersizliğini ve kamu hizmetindeki aksamaları protesto etti. Eylem, Rum İçişleri Bakanlığı'nın yeni Genel Müdürü Haris Tsangaridis'in Baf'a gerçekleştirdiği ziyaret sırasında spontane bir şekilde düzenlendi.",
-    "Protestocular, personel eksikliğinin iş süreçlerini doğrudan etkilediğini ve vatandaşlar ile işletmeler için büyük mağduriyetler yarattığını belirtti. Yapılan açıklamalara göre, basit bir taşınmaz mal devri işlemi için dahi randevu almanın iki ayı bulduğu ifade edildi. Bu durumun, özellikle devam eden alım-satım işlemleri olan kişiler için ciddi ekonomik ve pratik sorunlara yol açtığı vurgulandı.",
-    "Meslek hayatında 47 yılı geride bırakan avukat Pinelopi Athenodoru, protestocular adına yaptığı konuşmada durumun kabul edilemez olduğunu belirtti. Athenodoru, Baf Tapu Dairesi'ne alınan personelin daha sonra Limasol'a kaydırılmasını eleştirerek, geçmişte aynı gün tamamlanabilen işlemlerin bugün iki ay bekletilmesine tepki gösterdi. Mevcut çalışanların özverili olduğunu ancak iş yükünün altında ezildiklerini belirten Athenodoru, yetkililere 'Bu devlet nereye gidiyor?' sorusunu yöneltti.",
-    "Eylemciler, hizmetin acilen ek personelle güçlendirilmesini ve biriken dosyaların eritilmesi için mesai saatlerinin artırılması gibi çözümlerin değerlendirilmesini talep etti. Baf Barosu tarafından da desteklenen protesto, sorunun sadece profesyonelleri değil, doğrudan vatandaşları da derinden etkilediğini ortaya koydu.",
-    "İçişleri Bakanlığı Genel Müdürü Haris Tsangaridis, protestocuların şikayetlerini dinleyerek, yaşanan sıkıntıları ve memnuniyetsizliği anladığını ifade etti. Göreve henüz on gün önce başladığını belirten Tsangaridis, Baf ziyaretinin tüm Güney Kıbrıs'taki birimlerin işleyişini yerinde inceleme kapsamında olduğunu açıkladı.",
-    "Tsangaridis, ilk ziyaretinden acele sonuçlar çıkarmayacağını, personel ihtiyacı ve iş yükü gibi konuların Lefkoşa'da kapsamlı bir şekilde değerlendirileceğini belirtti. Bakanlık yetkilisi, tüm verilerin incelenerek somut adımların atılacağını ve gerekli yanıtların verileceğini sözlerine ekledi."
-   ],
-   "n": [
-    "Baf'taki tapu işlemlerindeki iki aylık bekleme süresi, bölgedeki emlak piyasasını ve vatandaşların mülkiyet haklarını doğrudan olumsuz etkiliyor.",
-    "Kamu hizmetlerindeki personel eksikliği, hem profesyonel iş dünyasını hem de bireysel mülk sahiplerini ciddi ekonomik kayıplarla karşı karşıya bırakıyor.",
-    "Rum İçişleri Bakanlığı'nın yeni yönetimi, bu protestolarla birlikte kamu hizmeti verimliliği konusunda acil bir sınavla karşı karşıya kaldı."
-   ],
-   "t": "2026-12-15T08:58:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575470/0e551791_c466_4628_86a2_74efeba493cc.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-10i50o7"
-   ]
-  },
-  {
-   "id": "gn-172d4d8",
-   "kat": "Güney",
-   "b": "Deloitte Güney Kıbrıs liderlik kadrosunu Nikoletta Psillidu ile güçlendirdi",
-   "s": "Deloitte Güney Kıbrıs, danışmanlık hizmetleri ekibinde ortak ve insan kaynakları lideri görevine Nikoletta Psillidu'nun getirildiğini duyurdu. Atama 11 Ocak 2027 tarihinden itibaren geçerli olacak.",
-   "p": [
-    "Profesyonel hizmetler şirketi Deloitte Güney Kıbrıs, danışmanlık hizmetleri biriminde ortak ve insan kaynakları lideri olarak Nikoletta Psillidu'yu bünyesine kattığını açıkladı. Yapılan duyuruya göre, şirketin danışmanlık operasyonlarındaki büyüme hedefleri ve insan kaynakları hizmetlerini genişletme stratejisi doğrultusunda gerçekleşen bu atama, 11 Ocak 2027 tarihinde yürürlüğe girecek.",
-    "İnsan ve organizasyonel danışmanlık alanında geniş bir tecrübeye sahip olan Psillidu, kariyeri boyunca iş gücü gelişimi, kurumsal dönüşüm ve liderlik alanlarına odaklanan çeşitli stratejiler üzerinde çalıştı. Deloitte bünyesine katılmadan önce bir başka Dört Büyük (Big Four) profesyonel hizmetler firmasının danışmanlık departmanında İş Gücü Danışmanlık Hizmetleri biriminin başkanlığını yürüten Psillidu, profesyonel kariyerine 15 yıl önce Birleşik Krallık'ta başladıktan sonra Güney Kıbrıs'a döndü.",
-    "Psillidu'nun mesleki geçmişi, psikoloji ve yönetim alanlarındaki akademik derecelerinin yanı sıra yeminli mali müşavirlik unvanını da içeriyor. Avrupa Mentorluk ve Koçluk Konseyi (EMCC) onaylı sertifikalı üst düzey yönetici koçu olan Psillidu, aynı zamanda İnsan Kaynakları Geliştirme Kurumu onaylı eğitmen niteliğini taşıyor. Kariyeri boyunca pek çok sektörde kritik projelere liderlik eden Psillidu; yönetici koçluğu, kurumsal dönüşüm, şirket kültürü değişimi, liderlik gelişimi ve yetenek yönetimi konularında derin bir uzmanlık geliştirdi.",
-    "Atamaya ilişkin değerlendirmelerde bulunan Deloitte Güney Kıbrıs İcra Kurulu Başkanı Pieris Marku, Psillidu'nun firmaya katılmasından duydukları memnuniyeti dile getirdi. Marku, \"Nikoletta'yı aramıza katmaktan büyük mutluluk duyuyoruz; sunduğumuz hizmetlere teknik uzmanlık, stratejik öngörü ve uygulamalı dönüşüm deneyiminin istisnai bir birleşimini getiriyor. Atanması işimiz için önemli bir kilometre taşıdır ve daha geniş danışmanlık hizmetlerimize büyük bir değer katarak hem müşterilerimiz hem de çalışanlarımız için etki yaratacağına eminim\" ifadelerini kullandı.",
-    "Görevi devralmaya hazırlanan Nikoletta Psillidu ise Deloitte bünyesinde insan kaynakları hizmetlerinin geliştirilmesine katkıda bulunmayı sabırsızlıkla beklediğini ifade etti. Psillidu, \"Deloitte'a Ortak ve İnsan Kaynakları Lideri olarak katılmaktan ve firmanın İnsan Kaynakları alanındaki faaliyetleri ile daha geniş danışmanlık operasyonlarının büyümesini sağlamak için yetenekli bir ekiple çalışmaktan heyecan duyuyorum. Yeni çalışma arkadaşlarımı tanımayı, müşterilerimizi desteklemeyi ve hâlihazırda mevcut olan güçlü temeller üzerine yenilerini inşa etmeye yardımcı olmayı sabırsızlıkla bekliyorum\" dedi."
-   ],
-   "n": [
-    "Uluslararası danışmanlık devi Deloitte'un Güney Kıbrıs'taki insan kaynakları ve yönetim danışmanlığı kapasitesini artırma adımlarını gösteriyor.",
-    "Bölgedeki kurumsal şirketlerin iş gücü dönüşümü, yetenek yönetimi ve liderlik danışmanlığı alanlarındaki profesyonel hizmet talebinin önemini ortaya koyuyor."
-   ],
-   "t": "2026-12-15T08:45:55.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/2026-12-15_PR_Deloitte-New-Partner-HC-leader.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-172d4d8"
-   ]
-  },
-  {
-   "id": "gn-wufcwu",
-   "kat": "Güney",
-   "b": "İngiliz savunma şefi Güney Kıbrıs ve Yunanistan ile askeri iş birliğini vurguladı",
-   "s": "İngiltere Genelkurmay Başkanı Hava Mareşali Sir Richard Knighton, Rusya'nın oluşturduğu tehdide karşı NATO'nun 360 derecelik güvenlik yaklaşımını vurgularken, Güney Kıbrıs ve Yunanistan ile askeri ilişkilerin süreceğini belirtti.",
-   "p": [
-    "İngiltere Genelkurmay Başkanı Hava Mareşali Sir Richard Knighton, Londra'daki Kraliyet Birleşik Hizmetler Enstitüsü'nde (RUSI) gerçekleştirdiği yıllık konuşmasının ardından gazetecilere açıklamalarda bulundu. Knighton, İngiltere ve NATO müttefiklerini olası bir Rus saldırganlığına karşı hazırlamak amacıyla iki yeni askeri planı kamuoyuna duyurdu. Bu süreçte Güney Kıbrıs ve Yunanistan ile olan yakın askeri iş birliğinin önemine dikkat çeken Knighton, NATO'nun güvenlik konusundaki 360 derecelik yaklaşımının hayati olduğunu ifade etti.",
-    "Rusya'yı temel tehdit olarak tanımlayan Knighton, başka bir egemen devletin sınırlarını yeniden çizmeye çalışan bir aktörle karşı karşıya olduklarını belirtti. Yunan yayın kuruluşu ERTnews'in sorularını yanıtlayan İngiliz komutan, Güney Kıbrıs'taki İngiliz üslerinin yeni savunma planlarındaki rolüne dair detay vermekten kaçınsa da, hem Yunanistan hem de Güney Kıbrıs'taki mevkidaşlarıyla çok yakın ilişkiler sürdürdüğünü ve askeri iş birliğinin kesintisiz devam edeceğini vurguladı.",
-    "Knighton'ın açıkladığı 'Operation Forceful' adlı kampanya kapsamında iki ana plan öne çıkıyor. 'Operation Arculus' vatan savunması ve barış döneminden çatışma dönemine geçişi kapsarken, 'Operation Brasspipe' ise İngiltere'nin NATO'nun caydırıcılık ve kolektif savunma planlarına katkısını düzenliyor. NATO Avrupa Müttefik Kuvvetler Komutanlığı'nın, üye devletlerin silahlı kuvvetlerine olası bir Rus saldırganlığına karşı hazırlıklı olmaları yönünde talimat verdiği açıklandı.",
-    "İngiliz Ortak İstihbarat Komitesi'nin değerlendirmelerine göre, Rusya Devlet Başkanı Vladimir Putin'in 2027 yılında Ukrayna üzerindeki baskıyı artırması ve NATO ülkelerine yönelik hibrit faaliyetlerini yoğunlaştırması bekleniyor. Rusya'nın NATO ile doğrudan bir savaş istemediği düşünülse de, İngiliz savunma bakanının işaret ettiği '1000 gün' uyarısı, riskin zirve yapabileceği bir dönemi temsil ediyor. Knighton, bu sürenin kesin bir savaş tahmini olmadığını ancak tedbirli olunması gerektiğini belirtti.",
-    "İngiltere'nin askeri kapasitesine de değinen Knighton, geçmiş hükümetlerin entegre hava ve füze savunması yerine farklı alanlara öncelik verdiğini kabul etti. Sky Sabre ve Lightweight Modular Missile sistemlerinin bu yıl Orta Doğu'da kullanıldığını belirten Knighton, savunma harcamalarındaki yüzde 27'lik artışa rağmen modernizasyon sürecinin zaman alacağını ifade etti. Knighton, İngiltere'nin askeri gücünün azaldığı yönündeki iddiaları ise Mark Twain'in sözlerine atıfta bulunarak reddetti."
-   ],
-   "n": [
-    "İngiltere'nin Rusya tehdidine karşı NATO stratejisini ve Güney Kıbrıs'taki üslerin bu stratejik denklemdeki yerini anlamak açısından kritik öneme sahiptir.",
-    "İngiltere'nin bölgedeki askeri varlığını ve gelecekteki savunma iş birliği hedeflerini ortaya koymaktadır."
-   ],
-   "t": "2026-12-15T08:44:53.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/knighton.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-wufcwu"
-   ]
-  },
-  {
-   "id": "gn-1rv6521",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Noel alışverişi: Gıda fiyatlarında son durum",
-   "s": "Güney Kıbrıs'ta hane halkı, gıda fiyatlarındaki yıllık yüzde 7,76'lık artışın gölgesinde Noel ve yılbaşı hazırlıklarını sürdürüyor.",
-   "p": [
-    "Güney Kıbrıs'ta tüketiciler, Noel ve yılbaşı öncesinde artan yaşam maliyetleri ve market fiyatları arasında denge kurmaya çalışıyor. İstatistik Servisi (Cystat) verilerine göre, Kasım 2026 itibarıyla gıda ve alkolsüz içecek fiyatları, ülkedeki yüzde 4,8'lik genel enflasyon oranını geride bırakarak yıllık bazda yüzde 7,76 oranında artış gösterdi.",
-    "Tüketiciyi Koruma Servisi'nin 19 Kasım'da yayınladığı fiyat gözlem raporu, 400 perakende satış noktasında 250 ürünü inceledi. Ekim ayında izlenen 45 ürün kategorisinin 37'sinde yıllık fiyat artışı gözlemlenirken, taze balık ve yumuşakçalar aylık bazda yüzde 14,4, yapraklı yeşillikler ise yüzde 26,1 oranında zamlandı. Öte yandan, taze et fiyatları Eylül ayına göre yüzde 3,2, geçen yılın aynı dönemine göre ise yüzde 5,1 oranında düşüş kaydetti.",
-    "MoneyMatters adlı kişisel finans sitesinin 8 Aralık tarihli analizine göre, sekiz kişilik bir Noel yemeğinin evde hazırlanması yaklaşık 76,97 Euro'ya mal oluyor. Ana yemeğin dışarıdan sipariş edilmesi durumunda bu maliyet 218,44 Euro'ya, tüm menünün hazır alınması halinde ise 275,01 Euro'ya kadar çıkabiliyor. Bu hesaplamalara elektrik ve teslimat ücretleri dahil edilmediği belirtiliyor.",
-    "Rum Yönetimi, Noel döneminde bazı temel gıda ürünlerinde uygulanan sıfır KDV uygulamasını sürdürüyor. 30 Eylül'de alınan kabine kararıyla et, kümes hayvanları, balık, süt ürünleri, ekmek, kahve ve şeker gibi ürünlerdeki sıfır KDV uygulaması 31 Mayıs 2027'ye kadar uzatıldı. Ayrıca taze meyve ve sebzeler için de bu uygulama 31 Aralık 2027 tarihine kadar devam edecek.",
-    "Sosyal yardım alan düşük gelirli emekliler, tek ebeveynli haneler ve üç veya daha fazla çocuğu olan aileler için 16 milyon Euro tutarında olağanüstü Noel yardımı ödemeleri 17 Aralık'a kadar tamamlanacak. Tüketiciler, fiyat karşılaştırması yapmak için hükümetin 'e-kalathi' platformunu kullanmaya teşvik ediliyor. Marketler ise Noel öncesi rekabeti artırarak çeşitli indirim kampanyaları düzenliyor."
-   ],
-   "n": [
-    "Gıda fiyatlarındaki yıllık artışın genel enflasyonun üzerinde seyretmesi, hane halkı bütçesini doğrudan etkiliyor.",
-    "Sıfır KDV ve sosyal yardım ödemeleri gibi devlet desteklerinin kapsamı, dar gelirli aileler için kritik önem taşıyor.",
-    "Tüketicilerin fiyat karşılaştırma platformlarını kullanması, Noel sofrası maliyetlerini düşürmek için temel bir araç haline geliyor."
-   ],
-   "t": "2026-12-15T08:42:31.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/christmas-meal-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1rv6521"
    ]
   }
  ]
