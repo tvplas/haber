@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-16T21:20:45.896Z",
+ "guncel": "2026-12-16T21:36:08.602Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-smtvf",
+   "kat": "Güney",
+   "b": "Dimitris Baros'tan sürpriz karar: Doğrudan Demokrasi partisinden ayrıldığını duyurdu",
+   "s": "Rum Temsilciler Meclisi üyesi Dimitris Baros, bütçe görüşmeleri sırasındaki tartışmalı konuşmasının ardından Doğrudan Demokrasi partisinden istifa ettiğini açıkladı.",
+   "p": [
+    "Güney Kıbrıs siyasetinde hareketli saatler yaşanıyor. Rum Temsilciler Meclisi'nde bütçe görüşmeleri sırasında yaptığı konuşmayla büyük yankı uyandıran Doğrudan Demokrasi partisi milletvekili Dimitris Baros, partisinden ayrılma kararı aldığını duyurdu.",
+    "Baros, bu önemli siyasi kararını sosyal medya hesapları üzerinden paylaştığı kısa bir video ile kamuoyuna açıkladı. İstifasını duyurduğu videoda oldukça net ifadeler kullanan Baros, partiyle yollarını ayırdığını belirtti.",
+    "Milletvekili Baros, yayınladığı videoda şu ifadeleri kullandı: \"Doğrudan Demokrasi partisinden ayrılıyorum. Gözlerimle çok şey gördüm ve daha fazlasını duydum. İkiyüzlülükle ne arkadaş oldum ne de olacağım. En iyisi henüz gelmedi. Tanrı büyüktür.\"",
+    "Baros'un bu ani ayrılık kararı, bütçe görüşmeleri esnasında gerçekleştirdiği ve kamuoyunda geniş yer bulan konuşmasının hemen ardından gelmesiyle dikkat çekti. Milletvekilinin bundan sonraki siyasi yol haritasının ne olacağı ise merak konusu oldu."
+   ],
+   "n": [
+    "Rum parlamentosundaki güç dengelerini değiştirebilecek bir istifa olması.",
+    "Bütçe görüşmeleri gibi kritik bir süreçte yaşanan siyasi kopuşun yansımaları.",
+    "Milletvekilinin ikiyüzlülük vurgusuyla yaptığı sert eleştirilerin siyasi etik tartışmalarını tetiklemesi."
+   ],
+   "t": "2026-12-16T21:21:17.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mparos-apoxorisi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-smtvf"
+   ]
+  },
   {
    "id": "gn-k8j5ae",
    "kat": "Güney",
@@ -5218,31 +5241,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-16ddues"
-   ]
-  },
-  {
-   "id": "gn-px2gwo",
-   "kat": "Güney",
-   "b": "GeSY kapsamında fizyoterapi seanslarının 2027 yılına devri ve bilgilendirme süreci",
-   "s": "Sağlık Sigortası Örgütü, 2026 yılında onaylanan ancak kullanılmayan fizyoterapi seanslarının 2027 yılına aktarılacağını duyurdu.",
-   "p": [
-    "Sağlık Sigortası Örgütü (OAY), 2026 yılı içerisinde onaylanan ancak yıl sonuna kadar gerçekleştirilemeyen belirli fizyoterapi ziyaretlerinin 2027 yılına devredileceğini açıkladı. Örgüt, sözleşmeli fizyoterapistlere gönderdiği duyuru ile hangi seansların yeni yıla aktarılabileceğini ve bu süreçte hastaların nasıl bilgilendirileceğini detaylandırdı.",
-    "Söz konusu düzenleme, GeSY bünyesindeki Nörolojik ve Romatolojik Hastalıklar Kayıtları'nda yer alan hastaları kapsamamaktadır. Bu özel hasta grubu için OAY, 2027 yılı içerisinde hak kazanacakları fizyoterapi seanslarının hesaplanması ve sisteme kaydedilmesi işlemlerini ayrıca yürütmektedir.",
-    "Hak sahipleri, sistemde kayıtlı e-posta adresleri üzerinden veya cep telefonlarına gönderilecek kısa mesajlar aracılığıyla bilgilendirilecektir. Bu bildirimlerde, yapılan aktarımın gerçekleştiği ve 2027 yılına devredilen seansların kesin sayısı açıkça belirtilecektir.",
-    "GeSY Bilgi İşlem Sistemi'ne eklenen yeni bir işlevsellik sayesinde, hem hastalar hem de hizmet sağlayıcılar, mevcut ve kalan fizyoterapi seans sayılarını anlık olarak takip edebileceklerdir. Bu sistem, şeffaflığı artırarak hastaların tedavi süreçlerini daha kolay yönetmelerine olanak tanıyacaktır.",
-    "Nörolojik ve romatolojik hastalıkları bulunan hastalar için 2027 yılına ait yıllık fizyoterapi hakları, bulundukları yaş grubuna göre yeniden belirlenecektir. Hesaplama ve kayıt süreci tamamlanana kadar, GeSY Bilgi İşlem Sistemi'nde 2027 yılı haklarının henüz hesaplanmadığına dair özel bir uyarı notu yer alacaktır.",
-    "Bu geçiş süreci boyunca, söz konusu hastalar için toplam kullanılabilir seans sayısı veya kalan bakiye bilgisi sistemde görüntülenmeyecektir. Süreç tamamlandığında, ilgili veriler hastaların ve sağlık profesyonellerinin erişimine açılacaktır."
-   ],
-   "n": [
-    "2026 yılından kalan fizyoterapi haklarının kaybolmaması adına hastaların bilgilendirme mesajlarını takip etmesi önem arz etmektedir.",
-    "Nörolojik ve romatolojik hastalar için uygulanan farklı hesaplama yöntemi, tedavi sürekliliğinin yaş gruplarına göre optimize edilmesini sağlamaktadır.",
-    "GeSY sistemindeki yeni güncellemeler, hastaların tedavi haklarını dijital ortamda daha şeffaf bir şekilde izleyebilmelerine imkan tanımaktadır."
-   ],
-   "t": "2026-12-16T09:15:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Physiotherapy-Clinic.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-px2gwo"
    ]
   }
  ]
