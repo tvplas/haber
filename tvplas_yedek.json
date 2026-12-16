@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-16T00:20:38.263Z",
+ "guncel": "2026-12-16T01:19:59.430Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -571,6 +571,29 @@
    ]
   },
   {
+   "id": "gh-1t4bsum",
+   "kat": "Kıbrıs",
+   "b": "Lefkoşa-İskele ana yolunda trafik kazası: 4 yaralı",
+   "s": "Lefkoşa-İskele ana yolunda iki aracın çarpışması sonucu meydana gelen kazada 4 kişi yaralandı.",
+   "p": [
+    "Lefkoşa-İskele ana yolunda akşam saatlerinde meydana gelen trafik kazası bölgede endişe yarattı. Kazada toplam dört kişi yaralanarak hastaneye kaldırıldı.",
+    "Polis ekiplerinin yaptığı açıklamaya göre kaza, saat 17.45 sularında gerçekleşti. Cihangir köyü mevkiinde, Lefkoşa-İskele ana yolunda doğu istikametine doğru seyreden 50 yaşındaki Gaul Torsten yönetimindeki ZVG 861 plakalı salon araç, dikkatsiz bir şekilde önündeki aracı geçmeye çalıştı.",
+    "Gaul Torsten'in yönetimindeki aracın sağ şeride geçmesiyle birlikte, karşı istikametten gelen 45 yaşındaki Miktat Karakuş idaresindeki MC 859 plakalı araçla çarpışma yaşandı. Torsten'in, Karakuş'un kullandığı aracın önünü tıkaması sonucu meydana gelen kazada her iki araçta da ciddi hasar oluştu.",
+    "Kazanın ardından olay yerine sağlık ekipleri sevk edildi. Yaralanan Gaul Torsten ve aynı araçta yolcu olarak bulunan 38 yaşındaki Carolina Kamunya Wanbui ile diğer araç sürücüsü Miktat Karakuş ve aynı araçtaki yolcu Fettullah Altun ilk müdahalelerinin ardından hastaneye sevk edildi.",
+    "Yaralılar, kaza sonrası Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi'ne kaldırıldı. Dört yaralının da hastanedeki tedavilerinin halen devam ettiği bildirildi."
+   ],
+   "n": [
+    "Ana yollarda hatalı sollama ve şerit ihlallerinin ciddi yaralanmalarla sonuçlanan kazalara davetiye çıkardığını gösteriyor.",
+    "Bölge trafiğini kullanan sürücülerin, özellikle yoğun saatlerde dikkatli olmaları ve trafik kurallarına uymaları hayati önem taşıyor."
+   ],
+   "t": "2026-12-15T19:04:00.000Z",
+   "g": "https://d.yeniduzen.com/news/155336.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "1t4bsum"
+   ]
+  },
+  {
    "id": "gn-1r0pjgu",
    "kat": "Güney",
    "b": "Ayia Napa'da öldürülen İngiliz gencin ailesi adalet arayışını sürdürüyor",
@@ -1079,6 +1102,30 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1r568b9"
+   ]
+  },
+  {
+   "id": "gh-wjh7sh",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs üzerinden Avrupa'ya seyahatte yeni dönem: Schengen kuralları netleşiyor",
+   "s": "Güney Kıbrıs Rum Yönetimi'nin Schengen bölgesine tam üyelik süreci kapsamında, Kuzey Kıbrıs üzerinden Ada'ya giriş yapan üçüncü ülke vatandaşlarına yönelik yeni seyahat kısıtlamaları getiriliyor.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) sınırları içerisinde yer alan Ercan Havalimanı ile Girne ve Mağusa limanlarını kullanarak Ada'ya giriş yapan üçüncü ülke vatandaşları, Güney Kıbrıs Rum Yönetimi'nin (GKRY) Schengen bölgesine tam üyelik planı çerçevesinde yeni bir düzenlemeyle karşı karşıya kalacak. Hazırlanan taslak, kuzeydeki giriş noktalarından Ada'ya ulaşan yabancıların, güney kesiminden Avrupa'nın serbest dolaşım alanına doğrudan geçiş yapmalarını engelleyecek.",
+    "Yeni düzenleme, farklı pasaport ve oturum statüsüne sahip yolcular için üç temel kural öngörüyor. Schengen ülkelerinden birinde geçerli oturma izni bulunan Türkiye Cumhuriyeti vatandaşları ile diğer üçüncü ülke vatandaşları, kuzeydeki giriş noktalarını kullansalar dahi güneyden diğer Schengen ülkelerine uçabilecek. Buna karşın, vizesiz seyahat hakkı tanıyan hususi damgalı yeşil pasaport sahibi Türkiye Cumhuriyeti vatandaşları, Schengen bölgesinde ikamet izinleri yoksa bu muafiyetten yararlanamayacak. Ayrıca, pasaportunda yalnızca geçerli Schengen vizesi bulunan ancak oturma izni taşımayan üçüncü ülke vatandaşlarının da kuzeyden giriş yapmaları durumunda güneyden Avrupa'ya geçişlerine izin verilmeyecek.",
+    "Güney Kıbrıs'taki havalimanları ve deniz limanlarında seyahat öncesinde kapsamlı denetimler devreye alınacak. Görevliler, üçüncü ülke vatandaşlarının Schengen bölgesine kabul koşullarını karşılayıp karşılamadıklarını ve Ada'ya hangi sınır noktasından giriş yaptıklarını uçuş veya sefer öncesinde tek tek kontrol edecek. Turistlerin, Avrupa Birliği standartlarındaki Schengen Giriş/Çıkış Sistemi (EES) kapsamında gerekli kayıt ve biyometrik işlemlerini tamamlamış olmaları şartı aranacak. AB vatandaşları ile İsviçre, Norveç, İzlanda ve Lihtenştayn vatandaşları ise bu ek prosedürlerden muaf tutulacak.",
+    "Yeşil Hat'a ilişkin hukuki düzenleme 14 Aralık 2026 tarihinde ilk kez AB üyesi ülkelere sunuldu. Yetkililer, Yeşil Hat üzerindeki mevcut geçiş noktalarında uygulanan kontrollerin değişmeyeceğini ve yeni bir fiziki altyapı kurulmayacağını ifade etti. Güney Kıbrıs vatandaşlarının aile üyelerine sağlanan geçiş kolaylıkları ile çalışma amaçlı geçişlere yönelik özel düzenlemeler ise korunmaya devam edecek. Ayrıca, Güney Kıbrıs ile Birleşik Krallık arasında Dikelya İngiliz Üssü bölgesindeki geçiş noktalarında iki yönlü sistematik kontroller yapılması ve polis teşkilatları arasında daha güçlü iş birliği kurulması konusunda uzlaşı sağlandı.",
+    "Brüksel'deki müzakerelerde Almanya, Yeşil Hat ile bağlantılı iki ayrı başlığın hâlâ çözüme kavuşturulması gerektiği yönündeki tutumunu koruyor. Estonya ise Avrupa Komisyonu'nun Kıbrıs'ın Schengen üyeliğine teknik olarak hazır olduğuna dair açıklamasını memnuniyetle karşıladı. Güney Kıbrıs'ın Schengen alanına tam katılımı için bölgedeki 25 AB üyesi ülkenin oybirliğiyle onay vermesi gerekiyor. AB Adalet ve İçişleri Konseyi'nin konuyu ele alacağı bir sonraki toplantı mart ayında yapılacak olup, mevcut düzenlemeler diplomatik görüşmeler sonucunda değişikliğe uğrayabilir."
+   ],
+   "n": [
+    "Kuzey Kıbrıs üzerinden Avrupa'ya seyahat etmeyi planlayan Türkiye Cumhuriyeti vatandaşları ve üçüncü ülke vatandaşları için seyahat rotası ve vize statüsü önem kazandı.",
+    "Schengen bölgesine giriş kriterlerinin sıkılaşması, Ada üzerinden yapılacak seyahatlerde oturma izni ve vize türü gibi belgelerin belirleyici olacağını gösteriyor.",
+    "AB üyelik süreci ve Yeşil Hat üzerindeki yeni denetim mekanizmaları, bölgedeki sınır geçiş prosedürlerini kalıcı olarak değiştirebilir."
+   ],
+   "t": "2026-12-15T16:57:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.ruOddZDQJ4MLqam7FzC3Zg&pid=News",
+   "gk": "Fotoğraf: KARAR",
+   "u": [
+    "wjh7sh"
    ]
   },
   {
@@ -5163,55 +5210,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1wlt25y"
-   ]
-  },
-  {
-   "id": "gn-1ypzxge",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs bankacılık sektöründe faiz oranları: Mevduat ve kredide son durum",
-   "s": "Güney Kıbrıs Merkez Bankası'nın Ekim 2026 verileri, ülkede mevduat faizlerinin Avrupa ortalamasının altında, konut kredisi maliyetlerinin ise Avrupa ortalamasından daha düşük olduğunu ortaya koyuyor.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası tarafından yayımlanan Ekim 2026 verileri, ülkedeki bankacılık sektöründe iki farklı hızda ilerleyen bir piyasa yapısını ve Euro Bölgesi'nin geri kalanına kıyasla dikkat çekici bir yapısal çelişkiyi gözler önüne seriyor. Güney Kıbrıslı mevduat sahipleri Avrupa ortalamasının oldukça altında getiriler elde ederken, konut kredisi arayanlar Avrupa vatandaşlarına kıyasla daha düşük borçlanma maliyetlerinden yararlanıyor. Bu durum, yerel piyasadaki temel özellik olan aşırı likiditeyi de vurguluyor.",
-    "Hanehalkı mevduatlarında (1 yıla kadar) Güney Kıbrıs'taki ortalama yüzde 1,58 seviyesinde kalarak, yüzde 2,47 olan Euro Bölgesi ortalamasının yaklaşık bir puan altında seyrediyor. Yeni konut kredilerinde ise tablo tamamen tersine dönüyor; Güney Kıbrıs'ta ortalama faiz oranı yüzde 3,36 iken, Euro Bölgesi'nde bu oran yüzde 3,72 seviyesinde bulunuyor. Bu durum, ülkede konut kredisini Avrupa ortalamasına göre belirgin şekilde daha ucuz hale getiriyor.",
-    "Mevduat tarafında, 1 yıla kadar vadeli hesaplarda en yüksek getiriyi yüzde 2,00 ile Etniki Trapeza sunarken, onu yüzde 1,90 ile Alpha Bank Cyprus, yüzde 1,72 ile Ancoria Bank ve yüzde 1,61 ile Eurobank Ltd takip ediyor. Güçlü bir mevduat tabanına sahip olan Kıbrıs Bankası (Trapeza Kyprou) yüzde 1,27 ve Konut Finansman Kurumu (OXS) yüzde 1,28 ile çok daha düşük getiriler sunuyor. 100 bin Euro'luk bir mevduat için piyasadaki en yüksek ve en düşük faiz oranı arasındaki fark, yıllık 730 Euro ek getiri anlamına geliyor.",
-    "Konut kredilerinde en rekabetçi teklifi yüzde 3,00 faiz oranıyla Alpha Bank Cyprus sunarken, onu yüzde 3,20 ile Ancoria Bank ve yüzde 3,27 ile Eurobank Limited izliyor. Konut Finansman Kurumu (OXS) yüzde 3,39 ve Kıbrıs Bankası yüzde 3,51 ile daha yüksek oranlarda seyrediyor. 20 yıl vadeli 200 bin Euro'luk bir konut kredisinde, en düşük faiz oranını (yüzde 3,00) seçmek, en yüksek olana (yüzde 3,51) kıyasla borçluya aylık yaklaşık 52 Euro veya ödeme süresi boyunca 12 bin 400 Euro'dan fazla tasarruf sağlıyor.",
-    "Küçük işletme kredilerinde (1 milyon Euro'ya kadar) piyasa ortalaması yüzde 4,83 iken, en ucuz finansmanı yüzde 4,36 ile Eurobank ve yüzde 4,42 ile Etniki Trapeza sağlıyor. Bu kategoride Kıbrıs Bankası yüzde 4,97, Alpha Bank yüzde 5,18 ve Societe Generale yüzde 5,33 oranlarını uygularken, uzmanlaşmış bir kurum olan Banque SBA yüzde 7,43 ile piyasanın üzerinde kalıyor. İşletme mevduatlarında ise ortalama yüzde 1,86 seviyesine yükselirken, Etniki Trapeza yüzde 2,45 ile Avrupa seviyelerine yaklaşıyor.",
-    "Bankaların stratejileri incelendiğinde, Kıbrıs Bankası'nın düşük mevduat maliyetinden yararlanarak perakende bankacılıkta en yüksek faiz marjını koruduğu görülüyor. Buna karşılık Alpha Bank ve Etniki Trapeza, pazar payı kazanmak adına marjlarından fedakarlık ediyor. Eurobank ise tüm kategorilerde dengeli bir fiyatlandırma politikası izleyerek, kredi faizlerinde piyasa ortalamasının altında kalmaya devam ediyor."
-   ],
-   "n": [
-    "Mevduat sahipleri için banka seçimi, yıllık bazda yüzlerce Euro'luk getiri farkı yaratabiliyor.",
-    "Konut kredisi kullanacaklar için bankalar arasındaki faiz farkları, toplam geri ödemede 12 bin Euro'yu aşan tasarruf imkanı sunuyor.",
-    "Piyasadaki aşırı likidite, bankaların kredi ve mevduat faizlerini belirlerken farklı ticari stratejiler izlemesine neden oluyor."
-   ],
-   "t": "2026-12-15T07:35:57.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/trapezes.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1ypzxge"
-   ]
-  },
-  {
-   "id": "gn-450y5k",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta organ nakli yasasında önemli değişiklikler yolda",
-   "s": "Rum Sağlık Bakanlığı, organ nakli bekleyen hastalar için yeni fırsatlar sunan ve canlı vericilerden isimsiz bağışa olanak tanıyan yeni bir yasa tasarısını görüşmeye açtı.",
-   "p": [
-    "Rum Sağlık Bakanlığı, organ nakli bekleyen hastaların yaşadığı sorunlara çözüm üretmek ve nakil süreçlerini genişletmek amacıyla yeni bir yasa tasarısını kamuoyu görüşüne sundu. 15 Aralık 2026 tarihinde paylaşılan tasarı, 2012 yılından bu yana yürürlükte olan mevcut mevzuatta köklü değişiklikler öngörüyor. Tasarının kamuoyu görüşüne sunulma süreci 15 Ocak 2027 tarihinde sona erecek.",
-    "Yeni düzenlemenin en dikkat çekici maddelerinden biri, 'yönlendirilmemiş fedakârca bağış' olarak tanımlanan sistemin hayata geçirilmesi. Bu sistem sayesinde, herhangi bir aile üyesi veya arkadaşı organ nakline ihtiyaç duymayan bir kişi, tanımadığı bir hastaya organını bağışlayabilecek. Bu süreçte bağışçının onayı, anonimliğinin korunması ve gerekli değerlendirme süreçlerinin titizlikle yürütülmesi yasal güvence altına alınıyor.",
-    "Tasarı ayrıca, çapraz nakillerde özel bir öncelik tanınmasını ve nakil zincirlerinin kurulmasını hedefliyor. Bunun yanı sıra, belirli koşullar altında kalp durması sonrası organ bağışı yapılmasına da yasal zemin hazırlanıyor. Bu adımların, organ nakli bekleyen hastalar için yeni tedavi yolları açması ve nakil bekleyenlerin şansını artırması bekleniyor.",
-    "Yasal düzenleme, nakil merkezlerinin lisanslama kurallarını da yeniden yapılandırıyor. Kararların uygulanması ve organ nakli kayıtlarının tutulması amacıyla üç üyeden oluşan özel bir 'Organ Nakli Birimi' kurulması öngörülüyor. Bu birim, organ dağıtım kurallarının güncellenmesi ve denetim süreçlerinin yönetilmesinden sorumlu olacak.",
-    "Rum Sağlık Bakanlığı, bu reformlarla birlikte organ bağışı süreçlerini daha şeffaf ve erişilebilir kılmayı amaçlıyor. Tasarı, hem canlı vericilerden hem de kadavradan bağış süreçlerini modern standartlara taşımayı hedefleyen kapsamlı bir revizyon niteliği taşıyor."
-   ],
-   "n": [
-    "Organ nakli bekleyen hastalar için bekleme sürelerinin kısalması ve tedaviye erişimin kolaylaşması hedefleniyor.",
-    "Yönlendirilmemiş bağış sistemiyle, organ nakli bekleyen hastalar için yeni ve etik bir kaynak havuzu oluşturulması amaçlanıyor.",
-    "Yeni kurulacak Organ Nakli Birimi ile nakil süreçlerinde daha merkezi ve denetlenebilir bir yapı kurulması planlanıyor."
-   ],
-   "t": "2026-12-15T07:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575337/dorea_organon.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-450y5k"
    ]
   }
  ]
