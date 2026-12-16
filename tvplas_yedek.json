@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-16T08:12:05.920Z",
+ "guncel": "2026-12-16T08:28:31.321Z",
  "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-1ndrd2g",
+   "kat": "Güney",
+   "b": "CTP Ankara ile protokollerde anlaştı: Hükümet için TDP ile görüşmeler başlıyor",
+   "s": "Ankara temaslarını tamamlayan CTP Genel Başkanı Sıla Usar İncirli, Türkiye ile üç yıllık mali iş birliği protokollerine dönüş konusunda mutabakata varıldığını ve TDP ile hükümet kurma görüşmelerine başlanacağını açıkladı.",
+   "p": [
+    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, Ankara ziyareti sonrasında yaptığı açıklamada, Türkiye ile üç yıllık ekonomik ve mali iş birliği protokollerinin yeniden devreye sokulması konusunda mutabakata varıldığını duyurdu. Ankara'daki temaslarının ardından Ercan Havalimanı’nda konuşan İncirli, Türkiye tarafı ile bir dizi önemli başlıkta tam bir uzlaşı ve anlayış birliğine ulaştıklarını belirtti.",
+    "Ziyaret kapsamında Türkiye Cumhurbaşkanı Yardımcısı Cevdet Yılmaz ile bir araya geldiğini kaydeden İncirli, görüşmede ekonomik ve mali konuların kapsamlı bir şekilde ele alındığını aktardı. Varılan uzlaşı doğrultusunda 2027 yılı protokolüne yönelik istişarelerin hızlandırılacağını ifade eden İncirli, bir sonraki protokolün ise 2028-2030 dönemini kapsayan üç yıllık bir süreç için hazırlanacağını bildirdi. İncirli, bu adımın kurumsal kapasiteyi güçlendireceğini ve yapısal dönüşümlerin hayata geçirilmesine katkı sağlayacağını vurguladı.",
+    "Hayat pahalılığıyla mücadeleye dair atılacak adımlara değinen CTP lideri; üretimin desteklenmesi, kamudaki gereksiz harcamaların kısılması, kamu yönetiminin dijitalleştirilmesi ve kayıt dışı ekonomiyle mücadele odaklı önlemler alacaklarını kaydetti. Mali tablodaki sıkıntılara dikkat çeken İncirli, yatırıma ya da üretime dönük olmayan harcamaların borçlanılarak karşılanmasından mevcut yönetimi sorumlu tuttu. İlk yıl içinde mali kanamayı durdurmayı hedeflediklerini belirten İncirli, üçüncü yılın sonunda ise denk bütçeye ulaşılmasının amaçlandığını ifade etti.",
+    "Kamudaki ödemeler konusunda da açıklamada bulunan İncirli, 13. maaşların aralık ayı içerisinde ödeneceğinin güvencesini verdi. Yeni hükümetin kurulmasına yönelik sürece de değinen İncirli, Toplumcu Demokrasi Partisi (TDP) ile ön görüşmelerin bugün itibarıyla başlayacağını duyurdu. İncirli, koalisyon ortağı seçiminde bakanlıkların paylaşımının değil, politika düzeyindeki ilkelerin ve uyumun belirleyici kriter olacağının altını çizdi.",
+    "Türkiye ile ilişkilerin iç siyasi çekişmelere alet edilmemesi gerektiğine vurgu yapan İncirli, bu bağın sağlıklı bir zeminde yürütülmesinin önemine dikkat çekti. Yeni dönemde atılacak adımların temel amacının yapısal reformları tamamlamak ve sürdürülebilir bir ekonomik yapı kurmak olduğu belirtildi."
+   ],
+   "n": [
+    "CTP'nin Ankara ile 2028-2030 yıllarını kapsayacak üç yıllık ekonomik protokoller üzerinde anlaşması, uzun vadeli mali planlamaya dönüşü işaret ediyor.",
+    "TDP ile başlayacak hükümet kurma görüşmelerinin bakanlık pazarlığından ziyade ilkesel politika uyumu temelinde yürütüleceği açıklandı.",
+    "Aralık ayında 13. maaşların ödeneceğinin duyurulması ve üç yıl içinde denk bütçe hedefi konulması mali yol haritasını netleştirdi."
+   ],
+   "t": "2026-12-16T08:16:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575919/intsirili_gilmaz.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ndrd2g"
+   ]
+  },
   {
    "id": "gn-15ip4p4",
    "kat": "Güney",
@@ -93,6 +117,55 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-nlhb11"
+   ]
+  },
+  {
+   "id": "gn-1i25rb2",
+   "kat": "Güney",
+   "b": "OAY yetkilisi Anastasiu: Rehabilitasyon hastalarına yatak bulmak kurumun sorumluluğu değil",
+   "s": "Sağlık Sigortası Kurumu (OAY) yetkilisi Anna Anastasiu, rehabilitasyon merkezlerinde boş yatak bulma yükümlülüğünün hastalara ve yakınlarına ait olduğunu açıkladı. Kurum bünyesinde yerinde denetim yapılmadığı da itiraf edildi.",
+   "p": [
+    "Güney Kıbrıs'taki genel sağlık sistemi (GeSY) kapsamında rehabilitasyon hizmeti alması gereken hastalar için merkezlerde boş yatak bulma yükü, felç geçirmiş, ağır hareket kısıtlılığı ve konuşma güçlüğü yaşayan vakalarda dahi hastaların ve ailelerinin omuzlarında kalmaya devam ediyor. Sağlık Sigortası Kurumu (OAY) Sağlık Hizmetleri Müdürlüğü Birinci Derece Görevlisi Anna Anastasiu, Denetim Dairesi'nin GeSY aracılığıyla sunulan kurumsal rehabilitasyon hizmetlerine dair yayımladığı bulguların ardından katıldığı radyo programında konuya ilişkin değerlendirmelerde bulundu.",
+    "Anastasiu, boş yatak bulmanın veya merkez tercihinin OAY'ın sorumluluğunda olmadığını belirterek, \"Yatağı tespit etmek ya da merkezi seçmek Sağlık Sigortası Kurumu'nun görevi değildir\" dedi. Mevcut uygulamanın değişip değişmediği ve kendi ihtiyacını karşılayamayacak durumdaki bir hasta için yatak arama işini kimin üstleneceği yönündeki ısrarlı sorular üzerine Anastasiu, \"Bu endişe ve sorumluluk hasta yakınına aittir\" yanıtını verdi.",
+    "Kurumun, hasta yatışları, taburculukları ve nakillerini gerçek zamanlı takip edecek bir mekanizmanın geliştirilmesi için harekete geçtiğini belirten Anastasiu, bu sistem sayesinde hak sahiplerinin boş yatak durumundan haberdar edilebileceğini kaydetti. Yetkili, rehabilitasyon alanındaki temel sorunun bekleme listelerinden ve yeterli sayıda yatak bulunmamasından kaynaklandığını dile getirdi.",
+    "Rehabilitasyon ve nekahat merkezlerinin kuruluşu ile işleyişini düzenleyen yasal düzenlemenin Şubat 2026'da yürürlüğe girmesinin ardından yeni merkezlere ruhsat verildiğini aktaran Anastasiu, bu merkezlerin GeSY'ye katılım başvurusunda bulunmasının beklendiğini ve önümüzdeki aylarda kapasite yetersizliğinin hafifleyeceğini ifade etti.",
+    "Rehabilitasyon merkezlerinin fiziki koşullarının denetlenip denetlenmediği sorusuna yanıt veren Anastasiu, \"Gerçek şu ki yerinde denetimler yapılmadı\" itirafında bulundu; ancak merkezlerin hastane işletme ruhsatına sahip olup olmadığının kontrol edildiğini savundu. Bu tür hizmetlerin, henüz ilgili yasal çerçeve bulunmadığı dönemde, Ocak 2023'ten itibaren GeSY'ye kademeli olarak dahil edilmeye başlandığını anlattı.",
+    "Denetim Dairesi'nin, doktorların kendi hastalarına ait rehabilitasyon taleplerini bizzat değerlendirmesine yönelik eleştirilerine de değinen Anastasiu, bu uygulamanın tamamen sonlandırıldığını ve bağımsız uzmanlar listesinin genişletildiğini duyurdu. Anastasiu son olarak, denetim raporunun 2023 ve 2024 verilerine dayandığını, OAY'ın sorunları daha önce saptayarak ön onay süreçlerini yeniden düzenlediğini ve vaka takip sistemini güncellediğini kaydetti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta GeSY kapsamındaki rehabilitasyon ihtiyacı bulunan ağır hastalar, boş yatak bulma yükünü şahsen ve yakınları vasıtasıyla üstlenmek zorunda kalıyor.",
+    "OAY'ın rehabilitasyon merkezlerine yerinde denetim yapmadığı ve doktorların geçmişte kendi hastalarının başvurularını onayladığı kurumsal itirafla belgelendi.",
+    "Şubat 2026'da yürürlüğe giren yasa sonrası yeni merkezlerin sisteme katılmasıyla yatak kapasitesinin artırılması ve dijital takip sisteminin devreye sokulması hedefleniyor."
+   ],
+   "t": "2026-12-16T07:50:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/575917/oay.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1i25rb2"
+   ]
+  },
+  {
+   "id": "gn-vtf39h",
+   "kat": "Güney",
+   "b": "Hristodulidis: Rum işletmeleri uluslararası alanda daha fazla yer almalı",
+   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, yalnızca yabancı yatırım çekmekle yetinilmeyip yerel işletmelerin uluslararası alanda başarı göstermesi gerektiğini vurguladı. Hristodulidis, ekonomik başarının daha iyi işlere, yüksek maaşlara ve yaşam standartlarına yansıması çağrısında bulundu.",
+   "p": [
+    "Lefkoşa'nın güneyinde düzenlenen Rum Ticaret ve Sanayi Odası'nın (Keve) 13. İş Lideri Ödülleri töreninde konuşan Rum Yönetimi Başkanı Nikos Hristodulidis, Güney Kıbrıs'ın yabancı yatırımların ötesine geçmesi gerektiğini belirtti. Hristodulidis; bilgiye, inovasyona, üretkenliğe ve uzmanlaşmış sektörlere daha fazla yatırım yapılmasının önemine işaret etti. Ülkenin üretim tabanının çeşitlendirilip genişletilmesi gerektiğini belirten Rum lider, yüksek katma değerli ekonomik faaliyetlerle uluslararası rekabet gücünün artırılmasını istedi.",
+    "Belirsiz uluslararası ortama rağmen Güney Kıbrıs ekonomisinin 2025 yılında yüzde 4,8 büyüyerek Avrupa'daki en yüksek büyüme oranlarından birini yakaladığını söyleyen Hristodulidis, işsizliğin ise yüzde 3,6 düzeyine gerilediğini aktardı. Bu işsizlik oranının 2008'den bu yana ilk kez tam istihdam koşullarına işaret ettiğini vurgulayan Hristodulidis, kamu borcunun Gayri Safi Yurt İçi Hasıla'nın (GSYH) yüzde 50'sinin altına indiğini ve 2011'den sonra ilk kez 'A' yatırım yapılabilir kredi notuna geri dönüldüğünü dile getirdi. Hristodulidis, bu gelişmelerin sorumlu maliye politikaları, hükümet reformları, çalışanlar ve iş dünyasının güveni sayesinde elde edildiğini ancak asıl hedefin bu kazanımları artırmak olduğunu vurguladı.",
+    "Kısa süre önce gerçekleştirdiği New York ve Boston ziyaretlerine değinen Hristodulidis, büyük uluslararası yatırımcıların yanı sıra girişimcilik, teknoloji ve araştırma alanlarında başarı yakalayan isimlerle görüştüğünü aktardı. Boston'da Endeavor Greece ve Microsoft iş birliğiyle 'Cyprus Next Accelerator' girişiminin duyurulduğunu hatırlatan Hristodulidis, \"Hedefimiz yalnızca kaliteli yabancı yatırım çekmek değil; stratejik ortaklıklar ve bilgi aktarımı yoluyla daha fazla işletmemizin uluslararası alanda öne çıkmasını sağlamaktır\" dedi ve ülkenin coğrafi büyüklüğünün hedeflerini sınırlamaması gerektiğini söyledi.",
+    "Girişimciliği destekleyen bürokrasiden uzak ve ruhsatlandırma süreçlerini hızlandıran modern bir devlet yapısının önemini vurgulayan Hristodulidis, vergi reformu ve finansman imkanlarını genişletecek olan İşletme Geliştirme Örgütü'nün kurulmasına işaret etti. Küçük ve orta ölçekli işletmelerin modernizasyonu, yeni teknolojileri benimsemesi ve operasyonel maliyetlerini düşürmesi için Avrupa fonlarından yararlanıldığını belirten Hristodulidis, dış politikanın da ekonomik hedeflerle uyumlu yürütüldüğünü kaydetti. Hristodulidis ayrıca, Avrupa Komisyonu'nun olumlu tavsiyesi sonrasında Schengen bölgesine katılım konusunda AB üyesi ülkelerle son aşama görüşmelere gelindiğini açıkladı.",
+    "Kıbrıs sorununa da değinen Hristodulidis, adadaki bölünmüşlüğün sonlandırılması ve yeniden birleşmenin en temel hedef olmayı sürdürdüğünü, bu durumun tüm yasal sakinler ve işletmeler için büyük ekonomik fırsatlar yaratacağını ifade etti. Küçük ve açık bir ekonomi için güvenilirliğin sadece ekonomik verilerle değil, şirketlerin dürüstlüğü ve sundukları ürün ile hizmetlerin kalitesiyle ölçüldüğünü söyleyen Hristodulidis, başarılı bir iş insanının yalnızca mali performansıyla değil, topluma sağladığı katkılar ve yarattığı fırsatlarla değerlendirilmesi gerektiğini sözlerine ekledi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın 2025'te yüzde 4,8 büyümesi ve işsizliğin 2008 sonrası en düşük seviye olan yüzde 3,6'ya inmesi ekonomideki toparlanmayı gösteriyor.",
+    "Yerel şirketlerin dünya pazarlarına açılması ve teknoloji transferiyle rekabet gücünün yükseltilmesi yeni ekonomi vizyonunun temeline oturtuluyor.",
+    "Schengen bölgesine katılım sürecinde son aşamaya gelinmesi, Rum Yönetimi'nin ticaret ve serbest dolaşım alanındaki uluslararası entegrasyon hedeflerini hızlandırıyor."
+   ],
+   "t": "2026-12-16T07:48:48.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/PtD_20250312_diakanalikh_hero-1920x823-1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-vtf39h"
    ]
   },
   {
@@ -191,6 +264,30 @@
    ]
   },
   {
+   "id": "gn-wdl4gc",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 2027 Bütçesinde Başkanlık Ödeneklerine Meclis Kancası",
+   "s": "Rum Temsilciler Meclisindeki siyasi partiler, 2027 bütçesinde Rum Yönetimi Başkanlığına ait kalemler dahil olmak üzere birçok ödeneği dondurmaya hazırlanıyor.",
+   "p": [
+    "Siyasi partilerin sunduğu değişiklik önergeleri genel bütçede büyük tasarruflar oluşturmasa da muhalefet ve meclis çoğunluğu, Başkanlık harcamalarını denetim altına alarak Rum hükümeti üzerindeki baskıyı artırmayı hedefliyor. AKEL ile Doğrudan Demokrasi hareketinin sunduğu, DİSİ ve ALMA'nın da destekleyeceği önerge doğrultusunda, Rum Yönetimi Başkanlığının konferans, seminer ve yurt dışı temasları için ayrılan ödeneğin yüzde 50'si dondurulacak. ALMA ayrıca diğer kamu kurumlarından görevlendirilen personelin tazminat kaleminden 255 bin avro kesilerek bu tutarın 560 bin avroya çekilmesini teklif ederken, kulislerde ödeneğin doğrudan kesilmesi yerine meclis iznine bağlanarak dondurulması formülü öne çıkıyor.",
+    "Rum Temsilciler Meclisine bütçe tasarısıyla ilgili birçoğu birbiriyle örtüşen yaklaşık 110 değişiklik önergesi sunuldu. Bütçenin genelinin DİSİ, ELAM, DİKO ve ALMA hareketinin lehte oylarıyla onaylanması beklenirken, önergelerden 33 tanesinin kesinleştiği ve bunların yarısının oy birliğiyle kabul edileceği ifade ediliyor. Bu düzenlemeler kapsamında devletin genel işletme giderlerinde yüzde 5 oranında kesintiye gidilmesi de öngörülüyor.",
+    "Meclis onayı şartına bağlanarak dondurulması hedeflenen kalemler arasında önemli altyapı, çevre ve güvenlik harcamaları dikkat çekiyor. Eğlence'den Engomi'deki Uluslararası Fuar alanına giden yolun inşası, Akadimias Caddesi'nin güney uzantısı ve sabit radar listesi dahil trafik kamera sisteminin yeni uygulamalarına ayrılan ödenekler donduruluyor. Bunun yanı sıra söz konusu yol ve fuar projelerine ilişkin uzman ve danışmanlık hizmetleri alımı, New York Büyükelçiliği binasındaki iyileştirme çalışmaları, Mazoto Arıtma Tesisi, su alımları, Akama Ulusal Parkı ve hükümet politikalarının tanıtımına ayrılan kaynaklar da inceleme şartına bağlanıyor. Ayrıca Rum Milli Muhafız Ordusunda bir tümgeneral ile üç tuğgeneral kadrosunun açılabilmesi için Meclis Savunma Komitesinin yazılı onayı zorunlu hale getiriliyor.",
+    "Görüşmelerin en çekişmeli maddelerinden birini ise Güney Kıbrıs ile Yunanistan arasındaki Great Sea Interconnector (GSI) elektrik bağlantı projesi oluşturuyor. DİSİ ve ELAM, projeye ayrılan 25 milyon avroluk harcama hakkında meclise düzenli bilgi verilmesini talep ederken; AKEL, ALMA ve Doğrudan Demokrasi bu kaynağın tamamen dondurulmasını istiyor. İki hükümet arasındaki anlaşma gereği 2025-2029 döneminde azami 125 milyon avroya kadar yıllık 25 milyon avro olarak ödenmesi kararlaştırılan ve Rum Yönetimi Başkanının ödeneceğini taahhüt ettiği bu katkı payından henüz tek bir sent dahi aktarılmadı. Mecliste ayrıca Sağlık Bakanlığının gönüllü derneklere yapacağı yardımlar, hemşirelik öğrencilerini teşvik hibeleri ve Limasol Limanı için Limanlar İdaresi ile yapılan kiralama sözleşmesi de bilgilendirme şartına bağlanmak isteniyor.",
+    "Öte yandan bütçede öngörülen kadro iptalleri kamu çalışanlarının sert tepkisine neden oldu. Rum Kamu Çalışanları Sendikası (PASİDİ) Genel İdari Personel Kolu, 2027 bütçesinde yer alan iptalleri protesto etmek amacıyla Rum Maliye Bakanlığı önünde iki saatlik iş bırakma eylemi yaptı. Hazırlanan taslakta 9 terfi kadrosu ile 52 başlangıç kadrosunun yanı sıra 7 Birinci İdare Memuru ve 2 Kıdemli İdare Memuru kadrosunun tasfiyesi öngörülüyor. PASİDİ temsilcisi Savas Yoannu, son üç yıllık süreçte 16 terfi kadrosunun zaten lağvedildiğini, 2027 bütçesiyle birlikte 18 kadronun daha aşamalı olarak kaldırılmak istendiğini belirterek uygulamaya tepki gösterdi."
+   ],
+   "n": [
+    "Rum Meclisi, bütçe ödeneklerini dondurarak Rum Yönetimi Başkanlığının harcamaları ve diplomatik temasları üzerindeki denetimini artırıyor.",
+    "Güney Kıbrıs ile Yunanistan arasındaki stratejik elektrik bağlantı hattı projesinin 25 milyon avroluk yıllık taksiti mecliste siyasi hesaplaşma konusuna dönüştü.",
+    "Kamudaki tasarruf tedbirleri çerçevesinde onlarca idari kadronun iptal edilmesi, kamu sendikalarının grev ve sokak eylemleriyle karşılık vermesine yol açtı."
+   ],
+   "t": "2026-12-16T07:37:20.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/apergia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-wdl4gc"
+   ]
+  },
+  {
    "id": "gn-mohwog",
    "kat": "Güney",
    "b": "Lefkoşa'da Makarios Caddesi'nin trafiğe açılması için dört siyasi gruptan baskı",
@@ -210,6 +307,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-mohwog"
+   ]
+  },
+  {
+   "id": "gn-8nacgl",
+   "kat": "Güney",
+   "b": "Larnaka'daki kundaklama davasında 45 yaşındaki sanığa 3,5 yıl hapis cezası verildi",
+   "s": "Larnaka Kaza Mahkemesi, mülk ve araç kundaklama suçlarından suçlu bulduğu 45 yaşındaki kişiyi üç buçuk yıl hapis cezasına çarptırdı.",
+   "p": [
+    "Güney Kıbrıs'ta Larnaka Kaza Mahkemesi, kundaklama suçlarıyla bağlantılı olarak yargılanan 45 yaşındaki bir erkek şahıs hakkında kararını açıkladı. Mahkeme heyeti, sanığı yöneltilen kundaklama suçlamalarından suçlu bularak üç buçuk yıl hapis cezasına mahkûm etti.",
+    "Hakkında hapis kararı verilen 45 yaşındaki sanık, kundaklama olaylarına yönelik yürütülen geniş çaplı adli tahkikat kapsamında Eylül 2025'te polis ekipleri tarafından yakalanarak tutuklanmıştı.",
+    "Dava konusu olaylar arasında, Dikelya bölgesinde yer alan bir binanın kundaklanması yer alıyordu. Polis ekipleri söz konusu yangına dair kapsamlı bir inceleme başlatmıştı.",
+    "Bunun yanı sıra soruşturma, Larnaka sınırları içerisinde bulunan bir oto tamirhanesinin önünde park edilmiş ve hareketsiz duran araçların ateşe verilmesi vakasını da kapsıyordu. Mahkeme, sanığın tüm bu kundaklama eylemlerinden ötürü cezasını dün yüzüne okudu."
+   ],
+   "n": [
+    "Larnaka ve Dikelya'da meydana gelen mülk ve araç kundaklama olaylarının faili hapis cezasına çarptırıldı.",
+    "Bölgede can ve mal güvenliğini tehdit eden kundaklama suçlarına karşı yargının verdiği ceza netleşti."
+   ],
+   "t": "2026-12-16T07:21:53.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/dikastirio-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-8nacgl"
    ]
   },
   {
@@ -5124,124 +5243,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-10cbxcw"
-   ]
-  },
-  {
-   "id": "gn-s54m63",
-   "kat": "Güney",
-   "b": "Troodos bölgesindeki doğa yürüyüş yolları güvenlik gerekçesiyle kapatıldı",
-   "s": "Rum Yönetimi Orman Dairesi, yoğun kar yağışı, heyelan ve buzlanma riski nedeniyle Troodos'taki tüm doğa yürüyüş yollarının ikinci bir duyuruya kadar kapatıldığını açıkladı.",
-   "p": [
-    "Rum Yönetimi Orman Dairesi tarafından yapılan resmi açıklamada, Troodos bölgesinde yer alan doğa yürüyüş yollarının bugün itibarıyla kullanıma kapatıldığı duyuruldu. Söz konusu kararın, bölgedeki yoğun erozyon, heyelan tehlikesi, kar yağışı ve buzlanma nedeniyle alındığı belirtildi.",
-    "Yetkililer, bu olumsuz hava koşullarının yolları vatandaşların güvenliği açısından tehlikeli hale getirdiğini ifade etti. Ayrıca, mevcut şartların yürüyüş yapan kişilerin yönlerini kaybetme riskini de önemli ölçüde artırdığına dikkat çekildi.",
-    "Kapatılan yollar arasında tekerlekli sandalye kullanımına uygun olan Livadi (dairesel) yolu ile Artemis (dairesel), Atalanti (dairesel) ve Persefoni (doğrusal) yolları yer alıyor. Ayrıca Kaledonya (doğrusal), Psilo Dendro – Puziari (dairesel) ve Kato Amiantos – Lumata ton Aeton (doğrusal) yolları da listede bulunuyor.",
-    "Kısıtlama kapsamına alınan diğer güzergahlar ise şunlardır: Kampos tu Livadiu (dairesel), Mnimata Piskopon (doğrusal), Kannures – Ayios Nikolaos tis Stegis (Kakopetria) (doğrusal), Prodromos Barajı – Stavrulia (doğrusal) ve Prodromos – Zumi (doğrusal) yolları.",
-    "Son olarak, Troodos bölgesindeki E4 yürüyüş yolu ile Madari – Doxa soi o Teos (doğrusal) ve Teisia tis Madaris (dairesel) yollarının da güvenlik gerekçesiyle kapatıldığı bildirildi. Yolların tekrar ne zaman açılacağına dair bilginin daha sonra paylaşılacağı kaydedildi."
-   ],
-   "n": [
-    "Troodos bölgesinde doğa yürüyüşü planlayan vatandaşların hayati risk yaşamamaları için güncel duyuruları takip etmeleri gerekmektedir.",
-    "Bölgedeki olumsuz hava koşullarının yarattığı heyelan ve buzlanma riski, bölgeye seyahat edecek herkes için ciddi bir güvenlik uyarısı niteliği taşımaktadır."
-   ],
-   "t": "2026-12-15T12:19:43.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/05/troodos-xionia-040526.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-s54m63"
-   ]
-  },
-  {
-   "id": "gn-11m9gi3",
-   "kat": "Güney",
-   "b": "Tip 1 diyabetin kökenindeki bağışıklık sistemi mekanizması araştırılıyor",
-   "s": "Bilim insanları, bağışıklık sisteminin pankreasa saldırmasına neden olan moleküler bir mekanizmayı keşfederek tip 1 diyabet tedavisinde yeni bir yol açıyor.",
-   "p": [
-    "Bilim insanları, tip 1 diyabetin gelişiminde kritik bir rol oynayabilecek moleküler bir mekanizmayı inceleyerek, bu otoimmün hastalığın tedavisine yönelik araştırmalarda yeni bir dönem başlatıyor. 14 Aralık tarihinde Nature Communications dergisinde yayımlanan yeni bilimsel çalışma, SMAD7 proteininin bağışıklık sisteminin işleyişi üzerindeki etkisine odaklanıyor.",
-    "Tip 1 diyabet sürecinde bağışıklık sistemi, vücutta insülin üretiminden sorumlu olan pankreastaki beta hücrelerine saldırıyor. Bu hücrelerin kademeli olarak yok edilmesi, organizmanın ihtiyaç duyduğu miktarda insülin hormonunu üretememesine yol açıyor. Uzmanlar, uzun yıllardır bağışıklık sistemi hücrelerinin normal kontrol süreçlerini nasıl devre dışı bıraktığını anlamaya çalışıyor.",
-    "Gerçekleştirilen yeni araştırmada, belirli T-lenfositlerinin önemli bağışıklık düzenleme mekanizmalarına karşı azalmış bir yanıt sergilediği tespit edildi. Hayvan modelleri üzerinde yapılan deneysel SMAD7 proteini inhibisyonu çalışmaları ise oldukça dikkat çekici sonuçlar ortaya koydu. Bu müdahale sayesinde pankreas adacıklarındaki inflamasyonun ve diyabet gelişiminin sınırlandığı gözlemlendi.",
-    "Bu araştırma yaklaşımı, diyabet ortaya çıktıktan sonra kan şekeri seviyelerini düzenlemeyi amaçlayan mevcut tedavilerden farklı bir noktada duruyor. Çalışmanın temel hedefi, pankreas hücrelerinin yıkımına neden olan otoimmün süreci daha iyi anlamak ve gelecekte bu süreci modifiye edebilmektir. İnsülin üretmeye devam eden hücrelerin korunması, modern tip 1 diyabet araştırmalarının en önemli alanlarından birini oluşturuyor.",
-    "Elde edilen yeni bulgular henüz klinik öncesi aşamada bulunuyor. Araştırmanın laboratuvar aşamasında insan örneklerinden de yararlanılmış olmasına rağmen, söz konusu terapötik müdahalenin insanlar üzerindeki etkinliği henüz kanıtlanmış değil. Bağışıklık sisteminin diğer fonksiyonlarını olumsuz etkilemeden bu spesifik mekanizmaya hedeflenmiş bir müdahalenin güvenliğini ve uygulanabilirliğini değerlendirmek için ek çalışmalar yapılması gerekiyor."
-   ],
-   "n": [
-    "Tip 1 diyabetin altında yatan otoimmün sürecin durdurulması için yeni bir moleküler hedef sunuyor.",
-    "Hastalığın semptomlarını yönetmek yerine, doğrudan pankreas hücrelerinin korunmasına odaklanan bir tedavi potansiyeli taşıyor."
-   ],
-   "t": "2026-12-15T12:14:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/pagkreas.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-11m9gi3"
-   ]
-  },
-  {
-   "id": "gn-1sbtpeb",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta internet kullanımı ve yapay zeka tercihleri açıklandı",
-   "s": "Güney Kıbrıs'ta 16-74 yaş arası bireylerin internet kullanım oranı yüzde 94,7'ye ulaşırken, internet kullanıcılarının büyük bir kısmının üretken yapay zeka araçlarını kişisel amaçlarla kullandığı belirlendi.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi (Cystat) tarafından yayımlanan 2026 yılı Bilgi ve İletişim Teknolojileri (BİT) kullanım araştırması, dijitalleşmenin ülkede hızla yaygınlaştığını ortaya koydu. Araştırmaya göre, 16-74 yaş arasındaki bireylerin yüzde 94,7'si haftada en az bir kez internete erişim sağlıyor. Hanehalkı düzeyinde internet erişimi ise 2023'te yüzde 92,3, 2024'te yüzde 94,9 ve 2025'te yüzde 95,6 iken, 2026 yılında yüzde 96,6 seviyesine yükseldi.",
-    "İnternet kullanımı yaş ve eğitim düzeyine göre farklılık gösteriyor. 25-54 yaş grubunda kullanım oranı yüzde 98,5 ile en yüksek seviyede seyrederken, 16-24 yaş grubunda bu oran yüzde 96,8 olarak kaydedildi. Eğitim düzeyi yüksek olan bireylerde internet kullanımı yüzde 99,3'e ulaşırken, düşük eğitim seviyesine sahip olanlarda bu oran yüzde 76,6'da kaldı.",
-    "Yapay zeka kullanımı konusunda ise internet kullanıcılarının yüzde 67,4'ü üretken yapay zeka araçlarını kişisel amaçlarla kullandığını belirtti. Bu araçların profesyonel amaçlarla kullanım oranı yüzde 32,2, resmi eğitim amaçlı kullanımı ise yüzde 20,7 olarak gerçekleşti. Yapay zeka kullanmayanların yüzde 18,1'i buna ihtiyaç duymadığını, yüzde 8,2'si nasıl kullanılacağını bilmediğini, yüzde 6,7'si ise veri koruma ve güvenlik endişeleri taşıdığını ifade etti.",
-    "Dijital hizmetlerin kullanımı da istikrarlı bir artış gösterdi. İnternet bankacılığı kullanımı 2023'te yüzde 77,7 iken, 2026 yılında yüzde 87,3'e çıktı. Çevrimiçi alışveriş yapanların oranı ise 2004 yılında yaklaşık yüzde 8 seviyesindeyken, 2026'nın ilk çeyreğinde yüzde 69,9'a yükseldi. Ayrıca, internet üzerinden kamu hizmetlerine erişim sağlayanların oranı da önemli bir yer tuttu.",
-    "Çevrimiçi eğitim faaliyetlerine katılımda da dikkat çekici bir artış yaşandı. 2026'nın ilk çeyreğinde internet kullanıcılarının yüzde 22,9'u çevrimiçi bir kursa katıldı; bu oran 2024 yılında yüzde 10 seviyesindeydi. Bunun yanı sıra, kullanıcıların yüzde 20,7'si çevrimiçi öğrenme materyallerinden yararlanırken, yüzde 16,6'sı eğitimcilerle veya diğer öğrencilerle sesli veya görüntülü araçlar üzerinden iletişim kurdu.",
-    "Cystat tarafından Nisan-Haziran 2026 tarihleri arasında gerçekleştirilen araştırma, 1.437 hane ve 16-74 yaş arası 2.654 bireyi kapsadı. Çalışma; internet kullanımı, e-devlet hizmetleri, e-ticaret, yapay zeka, dijital beceriler ve veri güvenliği gibi geniş bir yelpazede veri topladı."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki dijital dönüşümün ve internete bağımlılığın güncel boyutlarını verilerle ortaya koymaktadır.",
-    "Yapay zeka araçlarının günlük yaşamdaki kullanım oranları ve toplumun bu teknolojiye bakış açısı hakkında önemli ipuçları sunmaktadır.",
-    "E-ticaret ve e-devlet hizmetlerine olan ilginin yıllar içindeki artışını göstererek dijital okuryazarlık seviyesindeki değişimi belgelemektedir."
-   ],
-   "t": "2026-12-15T12:13:21.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/05/remote-worker.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1sbtpeb"
-   ]
-  },
-  {
-   "id": "gn-5gaucu",
-   "kat": "Güney",
-   "b": "Larnaka'da feci kaza: Bisikletli hayatını kaybetti",
-   "s": "Larnaka'da meydana gelen trafik kazasında, tüm güvenlik önlemlerini almış olan 65 yaşındaki bisiklet sürücüsü hayatını kaybetti.",
-   "p": [
-    "Larnaka'da Salı sabahı meydana gelen trajik trafik kazasında 65 yaşındaki Argiros Argiros yaşamını yitirdi. Kazanın, Trulli'den Kellia'ya giden yolda, Oroklini yol ayrımından sonra gerçekleştiği bildirildi.",
-    "Polis tarafından yapılan açıklamaya göre, olay sabah saat 06:25 sularında meydana geldi. Bisikletiyle seyir halinde olan 65 yaşındaki Argiros, aynı istikamette ilerleyen 49 yaşındaki bir sürücünün kullandığı otomobilin çarpması sonucu ağır yaralandı.",
-    "Kaza anında Argiros'un koruyucu kask taktığı ve üzerinde fosforlu yelek bulunduğu belirtildi. Tüm güvenlik önlemlerine rağmen çarpışmanın şiddetiyle ağır yaralanan talihsiz adam, ambulansla Larnaka Genel Hastanesi'ne kaldırıldı.",
-    "Hastanede yapılan tüm müdahalelere rağmen Argiros'un saat 07:42'de hayatını kaybettiği tespit edildi. Kazanın ardından olay yerine intikal eden ekipler, soruşturma başlattı.",
-    "Otomobili kullanan 49 yaşındaki sürücüye olay yerinde alkol ve uyuşturucu testleri yapıldı. Yapılan ön kontrollerin sonuçlarının negatif çıktığı açıklandı.",
-    "Larnaka Trafik Şube Müdürlüğü, kazanın meydana geliş nedenlerini ve koşullarını belirlemek amacıyla detaylı bir soruşturma yürütüyor."
-   ],
-   "n": [
-    "Trafikte bisiklet sürücülerinin güvenliği ve alınması gereken önlemlerin hayati önemi bir kez daha ortaya çıktı.",
-    "Güvenlik ekipmanlarının kullanımına rağmen meydana gelen bu kaza, sürücülerin bisikletlilere karşı daha dikkatli olması gerektiğini hatırlatıyor."
-   ],
-   "t": "2026-12-15T12:11:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575590/astinomia_resized.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-5gaucu"
-   ]
-  },
-  {
-   "id": "gn-1a75cfs",
-   "kat": "Güney",
-   "b": "Avrupa'da elektronik ödemeler için yeni dönem: Dolandırıcılığa karşı koruma kalkanı",
-   "s": "Avrupa Parlamentosu, elektronik ödemelerde güvenliği ve şeffaflığı artıran yeni düzenlemeleri ve PSD3 direktifini onayladı.",
-   "p": [
-    "Avrupa Parlamentosu Genel Kurulu, elektronik ödemelere ilişkin yeni düzenlemeyi (Payment Services Regulation) ve ilgili PSD3 direktifini onaylayarak Avrupa Birliği genelinde dijital finansal işlemler için yeni bir çerçeve oluşturdu. Bu adımla birlikte tüketicilerin dolandırıcılığa karşı korunması ve ödeme süreçlerindeki şeffaflığın artırılması hedefleniyor.",
-    "Yeni düzenleme, Ocak 2027'nin sonu itibarıyla yürürlüğe girecek. Bankacılık kuruluşlarının yeni kurallara uyum sağlaması için 21 aylık kademeli bir geçiş süreci öngörülüyor. Bu düzenleme, üye devletlerde ulusal bir entegrasyona gerek kalmaksızın doğrudan uygulanma özelliğine sahip bulunuyor.",
-    "Düzenlemenin en dikkat çekici maddelerinden biri, kimlik taklidi yoluyla yapılan dolandırıcılık mağdurlarının korunması oldu. Ödeme hizmeti sağlayıcıları, tüketicinin ağır ihmali veya dolandırıcılık kastı kanıtlanmadığı sürece, mağduriyetleri 15 iş günü içerisinde tazmin etmekle yükümlü olacak.",
-    "Yeni kurallar kapsamında bankalar, IBAN numaralarının alıcı ile eşleşip eşleşmediğini doğrulamak zorunda olacak. Ayrıca, ödeme ücretleri ve döviz çevrim işlemlerinde tam şeffaflık sağlanması, dolandırıcılık verilerinin gerçek zamanlı olarak paylaşılması ve uyuşmazlıkların çözümü için insan destekli bir sisteme erişim imkanı getirilmesi planlanıyor."
-   ],
-   "n": [
-    "Elektronik ödemelerde dolandırıcılık mağdurları için 15 iş günü içinde tazminat hakkı tanınıyor.",
-    "IBAN ve alıcı eşleşmesi zorunluluğu ile hatalı veya kötü niyetli transferlerin önüne geçilmesi hedefleniyor.",
-    "Ödeme ücretleri ve döviz çevrimlerinde şeffaflık artırılarak tüketicilerin mali kayıpları minimize ediliyor."
-   ],
-   "t": "2026-12-15T12:02:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575587/shutterstock_2702543357.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1a75cfs"
    ]
   }
  ]
