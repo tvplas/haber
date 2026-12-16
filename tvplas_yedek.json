@@ -1,7 +1,79 @@
 {
- "guncel": "2026-12-16T14:51:51.251Z",
+ "guncel": "2026-12-16T15:06:51.404Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-7nowgz",
+   "kat": "Güney",
+   "b": "iDNA Genomics tahvil sahipleri için dönüşüm süreci başladı",
+   "s": "iDNA Genomics Public Ltd, tahvil sahiplerine hisse senedine dönüşüm için 28 Şubat 2027 tarihini işaret etti.",
+   "p": [
+    "iDNA Genomics Public Ltd, dönüştürülebilir tahvil sahiplerine ellerindeki tahvilleri şirket hisseleriyle değiştirebilecekleri bir sonraki fırsatın 28 Şubat 2027 tarihinde gerçekleşeceğini duyurdu. Şirket, bu işlemden yararlanmak isteyen yatırımcıların yazılı dönüşüm bildirimlerini 28 Ocak 2027 tarihinden önce teslim etmeleri gerektiğini belirtti.",
+    "Söz konusu duyuru, CY0240422119 ISIN kodlu ve iDNAB28 işlem koduyla borsada yer alan tahvilleri kapsıyor. Şirket yönetimi, bu bilgilendirmenin sadece tahvil sahiplerine değil, genel yatırımcı kitlesine de yönelik olduğunu vurguladı.",
+    "18 Ocak 2023 tarihli Güven Senedi (Trust Deed) şartlarına göre, her tahvil sahibi elindeki tahvillerin tamamını veya bir kısmını iDNA Genomics hisselerine dönüştürme hakkına sahip bulunuyor. Dönüşüm fiyatı hisse başına 24 Euro olarak belirlenmiş olup, bu işlem tahvillerin ihraç tarihinin üçüncü, dördüncü ve beşinci yıl dönümlerinde gerçekleştirilebiliyor.",
+    "Dönüşüm oranı, her bir tahvilin 1.000 Euro nominal değerinin 24 Euro olan dönüşüm fiyatına bölünmesiyle hesaplanıyor. Bu hesaplama sonucunda tahvil başına yaklaşık 41,67 hisse düşüyor ve küsuratlı paylar en yakın tam sayıya yuvarlanıyor. 0,5 ve üzerindeki kesirler yukarı, 0,5'in altındaki kesirler ise aşağıya doğru yuvarlanarak işlem görüyor.",
+    "Dönüşüm hakkını kullanmak isteyen yatırımcıların, ilgili tarihten en az 21 iş günü önce yazılı bildirimde bulunmaları gerekiyor. 28 Şubat 2027 tarihindeki dönüşüm için imzalı ve eksiksiz belgelerin 28 Ocak 2027 tarihinden önce şirkete ulaşması şart koşuluyor.",
+    "Şirket, zamanında teslim edilen bildirimlerin ardından tahvilleri yeni ihraç edilecek hisselere dönüştüreceğini açıkladı. Yönetim kurulu, yeni hisselerin ihracı ve Kıbrıs Menkul Kıymetler Borsası'nın Gelişen Şirketler Pazarı'nda (ECM) listelenmesi için gerekli adımları atacak.",
+    "Yeni hisseler, mevcut şirket hisseleriyle eşit haklara sahip olacak ve 'pari passu' ilkesi çerçevesinde işlem görecek. Ayrıca şirket üyelerinin, yeni hisselerin ihracıyla ilgili rüçhan haklarından feragat ettikleri de bildirildi."
+   ],
+   "n": [
+    "Tahvil sahiplerinin hisse senedine dönüşüm için 28 Ocak 2027 tarihine kadar yazılı bildirim yapmaları zorunludur.",
+    "Dönüşüm oranı tahvil başına yaklaşık 41,67 hisse olarak belirlenmiş olup, hisseler Kıbrıs Menkul Kıymetler Borsası'nda listelenecektir."
+   ],
+   "t": "2026-12-16T15:02:16.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/audit-taxes-tax-taxation-financial-results-2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-7nowgz"
+   ]
+  },
+  {
+   "id": "gn-1qv998k",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava durumu: Dağlık bölgelerde sıcaklık sıfırın altına düşüyor",
+   "s": "Bölgeyi etkisi altına alan alçak basınç sistemi yerini yüksek basınca bırakırken, dağlık kesimlerde don olayı bekleniyor.",
+   "p": [
+    "Güney Kıbrıs genelinde etkili olan alçak basınç sistemi zayıflayarak yerini yüksek basınç etkisine bırakıyor. Yarından itibaren hava koşullarında kademeli bir değişim yaşanması öngörülüyor.",
+    "Bu gece saatlerinde yer yer artan bulutluluk gözlemlenecek. Başlangıçta özellikle doğu bölgelerinde münferit yağışlar görülebilir. Rüzgarlar kuzeybatıdan kuzeydoğuya doğru, 3 ila 4 Beaufort şiddetinde esecek; doğu kesimlerde ise rüzgarın zaman zaman 4 ila 5 Beaufort şiddetine ulaşması bekleniyor. Rüzgardan korunan bölgelerde ise hız 3 Beaufort civarında seyredecek.",
+    "Deniz durumu kuzey ve doğu kıyılarında hafif çalkantılı ile çalkantılı arasında olacak, diğer kıyılarda ise hafif çalkantılı seyredecek. Gece sıcaklıkları iç kesimlerde 7, kıyı şeridinde 8, yüksek dağlık bölgelerde ise eksi 1 dereceye kadar düşecek; dağlık kesimlerde don olayı meydana gelecek.",
+    "Yarın hava genel olarak açık, zaman zaman parçalı bulutlu ve mevsim normallerine göre nispeten soğuk olacak. Rüzgarlar yine kuzeybatı ve kuzeydoğu yönlerinden 3-4 Beaufort, yerel olarak 4-5 Beaufort şiddetinde esecek. Rüzgardan korunan bölgelerde değişken ve hafif rüzgarlar etkili olacak.",
+    "Yarın gündüz sıcaklıkları iç kesimlerde 13, batı kıyılarında 18, diğer kıyılarda 17 ve yüksek dağlık bölgelerde 4 derece civarında seyredecek. Yarın gece ise hava genel olarak açık olacak ve rüzgarların hafiflemesiyle deniz durumu sakinleşecek.",
+    "Cuma, Cumartesi ve Pazar günleri hava genel olarak açık geçecek. Cumartesi ve Pazar gününün ilk saatlerinde zaman zaman yüksek bulutluluk gözlemlenebilir. Sıcaklıkların Pazar gününe kadar kademeli olarak hissedilir derecede artması ve mevsimsel iklim ortalamalarına dönmesi bekleniyor."
+   ],
+   "n": [
+    "Dağlık bölgelerde beklenen don olayı nedeniyle ulaşımda yaşanabilecek aksamalara karşı dikkatli olunması gerekiyor.",
+    "Sıcaklıkların mevsim normallerinin altına düşmesi, özellikle kronik rahatsızlığı olanlar ve dışarıda vakit geçirecekler için önem arz ediyor."
+   ],
+   "t": "2026-12-16T14:58:59.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/02/AP5137968799-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1qv998k"
+   ]
+  },
+  {
+   "id": "gn-125a1kl",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta bazı yollar trafiğe kapatılacak",
+   "s": "Troditissa bölgesinde gerçekleştirilecek çalışmalar nedeniyle 17 Aralık Perşembe günü bazı güzergahlarda trafik akışı durdurulacak.",
+   "p": [
+    "Güney Kıbrıs'ta polis ekipleri, 17 Aralık 2026 Perşembe günü gerçekleştirilecek bir çalışma nedeniyle bazı yolların trafiğe kapatılacağını duyurdu. Söz konusu kısıtlama, sabah saat 08:00 ile öğleden sonra 14:00 saatleri arasında uygulanacak.",
+    "Trafik kesintisinin temel nedeni, Troditissa bölgesinde bulunan bir tırmanma platformunun söküm işlemlerinin yapılacak olmasıdır. Bu çalışmaların güvenli bir şekilde yürütülmesi amacıyla bölgedeki ulaşım güzergahlarında düzenlemeye gidileceği belirtildi.",
+    "Polis tarafından yapılan açıklamaya göre, B8 numaralı Platres-Troodos yolu üzerinde, Troditissa Manastırı'na giden kavşak noktası trafiğe kapatılacak. Sürücülerin bu bölgeyi kullanırken alternatif güzergahları değerlendirmeleri önem arz ediyor.",
+    "Ayrıca, Prodromos çemberi ile Troditissa Manastırı'na bağlanan E804 numaralı yol da çalışma süresince araç trafiğine kapalı tutulacak. Belirtilen saatler içerisinde bu yolları kullanacak olan vatandaşların dikkatli olmaları istendi.",
+    "Yetkililer, bölgede görev yapacak olan polis memurlarının yönlendirmelerine ve trafik işaretlerine harfiyen uyulması gerektiğini vurguladı. Sürücülerin herhangi bir aksaklık yaşamaması adına trafik kurallarına riayet etmeleri önemle hatırlatıldı."
+   ],
+   "n": [
+    "Troditissa bölgesini kullanacak sürücülerin planlanan yol kapatmaları nedeniyle mağduriyet yaşamaması.",
+    "Çalışma alanında görevli polis ekiplerinin yönlendirmelerine uyularak trafik güvenliğinin sağlanması."
+   ],
+   "t": "2026-12-16T14:45:41.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/03/astinomia-dromoi-troxaia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-125a1kl"
+   ]
+  },
   {
    "id": "gn-7jahd6",
    "kat": "Güney",
@@ -74,6 +146,28 @@
    ]
   },
   {
+   "id": "gn-1w5byvm",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın dağlık kesiminde yarın bazı yollar trafiğe kapatılacak",
+   "s": "Trooditissa bölgesinde gerçekleştirilecek çalışmalar nedeniyle bazı yollar 17 Aralık Perşembe günü belirli saatlerde araç trafiğine kapalı olacak.",
+   "p": [
+    "Güney Kıbrıs'ta dağlık bölgede yer alan Trooditissa civarında yapılacak olan tırmanma platformunun söküm çalışmaları nedeniyle trafik düzenlemesine gidiliyor. Polis ekipleri, 17 Aralık 2026 Perşembe günü sabah saat 08:00 ile 14:00 saatleri arasında bölgedeki bazı yolların trafiğe kapatılacağını duyurdu.",
+    "Yapılacak çalışmalar kapsamında B8 numaralı Platres'ten Trodos'a giden yolun, Trooditissa Manastırı'na ayrılan kavşak noktası trafiğe kapatılacak. Sürücülerin bu güzergahı kullanırken alternatif yollara yönelmeleri gerekecek.",
+    "Trafik kısıtlamasının uygulanacağı bir diğer nokta ise Prodromos çemberi olacak. E804 numaralı yolun Trooditissa Manastırı'na bağlanan kısmı da belirtilen saatler aralığında araç geçişine kapalı tutulacak.",
+    "Polis yetkilileri, bölgeyi kullanacak olan sürücüleri dikkatli olmaları konusunda uyardı. Çalışmaların sürdüğü noktalarda görevli polis memurlarının yönlendirmelerine ve trafik işaretlerine uyulması gerektiği vurgulandı."
+   ],
+   "n": [
+    "Dağlık bölgeyi kullanacak sürücülerin planlanan yol kapatmaları nedeniyle yaşanabilecek aksaklıklara karşı önlem alması önem taşıyor.",
+    "Trafik güvenliğinin sağlanması adına bölgedeki polis ekiplerinin talimatlarına uyulması kaza riskini azaltacaktır."
+   ],
+   "t": "2026-12-16T14:38:03.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/dromos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1w5byvm"
+   ]
+  },
+  {
    "id": "gn-1rqtbvq",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta devlet arazisi konut projesine yoğun ilgi",
@@ -121,6 +215,29 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1cesol5"
+   ]
+  },
+  {
+   "id": "gn-cinnn6",
+   "kat": "Güney",
+   "b": "Rum Yönetimi Başkanı Hristodulidis'ten bütçe onayına ilişkin değerlendirme",
+   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, 2027 yılı bütçesinin geniş bir parlamento çoğunluğuyla kabul edilmesinden duyduğu memnuniyeti dile getirerek, bütçenin kalkınma ve sosyal politika odaklı olduğunu vurguladı.",
+   "p": [
+    "Rum Yönetimi Başkanı Nikos Hristodulidis, 2027 yılı devlet bütçesinin Rum Temsilciler Meclisi'nde geniş bir çoğunlukla kabul edilmesinin ardından yazılı bir açıklama yaptı. Hristodulidis, hükümet bütçelerinin dört yıldır üst üste geniş bir parlamento desteği almasının özel bir siyasi öneme sahip olduğunu belirterek, bu durumun uzlaşı ve iş birliğinin değerini ortaya koyduğunu ifade etti.",
+    "Hükümetin, karşılaşılan zorlukları etkili bir şekilde aşmak ve vatandaşların beklentilerine yanıt vermek adına sürekli olarak iş birliği ve mutabakat arayışında olduğunu kaydeden Hristodulidis, 2027 bütçesini 'kalkınmacı, fazla veren ve güçlü bir sosyal yönü olan' bir bütçe olarak tanımladı. Bu bütçenin, ekonomik büyüme ile sosyal ilerlemeyi birleştiren 'Sosyal Liberalizm' yaklaşımını pratikte yansıttığını belirtti.",
+    "Hristodulidis, mali sorumluluk bilinciyle hareket ederek cesur reformları sürdürdüklerini ve bu sayede ekonominin rekabet gücünü ile uluslararası güvenilirliğini artırdıklarını vurguladı. Nitelikli yatırımları çekerek ülkenin kalkınma modelini genişlettiklerini ve yeni iş imkanları yarattıklarını ifade eden Hristodulidis, bütçenin devletin orta sınıfı destekleme, sağlık, eğitim, sosyal devlet ve konut alanlarına yatırım yapma kapasitesini genişlettiğini dile getirdi.",
+    "Bütçeye destek veren siyasi güçlere sorumluluk bilinciyle hareket ettikleri için teşekkür eden Rum Yönetimi Başkanı, bütçenin zamanında onaylanmasının devletin işleyişi, hizmetlerin kesintisiz sunumu ve kalkınma projelerinin hayata geçirilmesi açısından kritik olduğunu belirtti. Farklı siyasi yaklaşımlar olsa dahi, ülkenin kalkınma perspektifini korumanın herkesin sorumluluğu olduğunu hatırlattı.",
+    "Hükümetin, yönetim programını kararlılıkla ve net bir plan dahilinde uygulamaya devam edeceğini belirten Hristodulidis, her vatandaşın günlük yaşamında bu ilerlemeyi hissetmesini ve geleceğe umutla bakmasını hedeflediklerini sözlerine ekledi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın 2027 yılı mali yol haritasını ve önceliklerini belirleyen bütçenin kabul edilmesi, devletin işleyişi ve kamu yatırımlarının devamlılığı açısından büyük önem taşıyor.",
+    "Hristodulidis hükümetinin sosyal devlet, sağlık ve eğitim alanlarındaki yatırım hedefleri, bölgedeki ekonomik politikaların yönünü göstermesi bakımından dikkat çekiyor."
+   ],
+   "t": "2026-12-16T14:35:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576186/nikos_xristodulidhs.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-cinnn6"
    ]
   },
   {
@@ -5136,134 +5253,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-wcfuok"
-   ]
-  },
-  {
-   "id": "gn-jogehg",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Öğrenci Gezileri İçin Yeni Yasa Teklifi: Sorumluluk Velilere Geçiyor",
-   "s": "Kakopetria'da bir öğrencinin ölümü sonrası Rum Temsilciler Meclisi'ne sunulan yasa teklifiyle, okul dışı öğrenci gezilerinin organizasyon ve denetim sorumluluğunun veli derneklerine verilmesi öngörülüyor.",
-   "p": [
-    "Kakopetria'da düzenlenen bir öğrenci gezisi sırasında 17 yaşındaki bir kız öğrencinin hayatını kaybetmesi ve ardından bu tür gezilerin organizasyon sorumluluklarına dair yürütülen yoğun tartışmalar sonucunda yeni bir yasa teklifi sunuldu. Söz konusu tartışmaların temelinde, bu gezilerin yürütülmesine dair kurumsallaşmış bir yasal çerçevenin bulunmaması yer alıyor.",
-    "Sunulan teklif ile öğrenci gezilerinin organizasyon ve denetim sorumluluğunun veli derneklerine verilmesi amaçlanıyor. Son yıllarda bu gezilerin okullar tarafından kurumsal olarak düzenlenmediği, bunun yerine her okulun öğrenci konseylerinin kendi girişimleriyle gerçekleştirildiği belirtiliyor.",
-    "Milletvekilleri Hrisanthos Savvides, Panikos Leonidou, Zaharias Kulias ve Odiseas Mihailidis tarafından imzalanan yasa teklifi, Veli Dernekleri Yasası'nda değişiklik yapılmasını hedefliyor. Bu düzenleme ile okullar tarafından organize edilmeyen ve eğitim amaçlı olmayan öğrenci gezilerinin güvenli bir şekilde yürütülmesi, denetlenmesi ve organize edilmesi için net bir yasal çerçeve oluşturulması planlanıyor.",
-    "Teklifin gerekçeli raporunda, bu tür gezilerin organizasyon ve denetim sorumluluğunun münhasıran ilgili veli derneklerine atanacağı ifade ediliyor. Veli derneklerinin merkezi öğrenci konseyleriyle iş birliği yapacağı ve okul yönetimini organizasyon hakkında bilgilendireceği, ancak bu bilgilendirmenin okul yönetiminin herhangi bir sorumluluk üstlendiği anlamına gelmeyeceği vurgulanıyor.",
-    "Düzenleme kapsamında organizasyon, güvenlik ve denetim için belirli şartlar belirlenirken, yasaya aykırı şekilde üçüncü şahısların bu tür gezileri organize etmesi veya ticari olarak pazarlaması kesinlikle yasaklanıyor.",
-    "Yasa teklifindeki hükümlere göre veli dernekleri, geziyi gerçekleştirmeden önce bir organizasyon ve güvenlik planı hazırlamak zorunda. Bu planın; gezinin yeri, süresi ve detaylı programını, katılımcı öğrencilerin sayısı ve bilgilerini, bir gezi sorumlusunun atanmasını ve yeterli sayıda veli refakatçisinin belirlenmesini içermesi gerekiyor. Ayrıca gece konaklamaları da dahil olmak üzere reşit olmayan öğrencilerin sürekli ve etkili bir şekilde denetlenmesi zorunlu tutuluyor.",
-    "Güvenlik planında ayrıca her katılımcı reşit olmayan öğrenci için veli veya vasisinin yazılı onayı, ulaşım araçlarının, konaklama yerlerinin ve eğlence alanlarının uygunluğu ile yasal işleyişinin sağlanması maddeleri yer alıyor. Buna ek olarak, reşit olmayanların alkol ve yasadışı madde kullanımını önleyecek tedbirlerin alınması, risk değerlendirmesinin yapılması ve ilk yardım ile tıbbi bakıma erişimi içeren bir acil durum planının hazırlanması şart koşuluyor."
-   ],
-   "n": [
-    "Öğrenci gezilerinde yaşanan ölümlü kaza sonrası ortaya çıkan güvenlik ve sorumluluk boşluklarının giderilmesi hedefleniyor.",
-    "Okul yönetimlerinin hukuki sorumluluğu netleştirilerek, organizasyon yetkisi ve sorumluluğu resmi olarak veli derneklerine devrediliyor.",
-    "Geziler için zorunlu kılınan detaylı güvenlik planları ve denetim mekanizmalarıyla öğrenci güvenliğinin artırılması amaçlanıyor."
-   ],
-   "t": "2026-12-16T04:16:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2024/07/sxolikes-ekdromes-den-prolavenoun-na-gevmatisoun-oi-mathites.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-jogehg"
-   ]
-  },
-  {
-   "id": "gn-s0ok2c",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ve Birleşik Krallık Arasında Yeni Dönem: 2+2 Formatı Başlıyor",
-   "s": "Güney Kıbrıs ile Birleşik Krallık, dış politika ve savunma alanındaki iş birliğini yeni bir seviyeye taşıyarak \"2+2\" formatındaki ilk bakanlar düzeyindeki görüşmeyi Londra'da gerçekleştiriyor.",
-   "p": [
-    "Rum Dışişleri Bakanı Konstantinos Kompos ve Rum Savunma Bakanı Vasilis Palmas, Londra'da Birleşik Krallık'taki mevkidaşlarıyla bir araya geliyor. İki ülke arasındaki dördüncü Stratejik Diyalog kapsamında düzenlenen bu görüşme, dışişleri ve savunma bakanlarının ortak katılımıyla gerçekleştirilen \"2+2\" formatının ilk toplantısı olma özelliğini taşıyor.",
-    "Yeni formatın ilk bakanlar düzeyindeki toplantısında, Rum bakanların karşısında Birleşik Krallık Avrupa Bakanı Lord Wood of Anfield ve Silahlı Kuvvetler Bakanı Louise Tharder-Jones yer alacak. Rum Dışişleri Bakanlığı tarafından paylaşılan bilgilere göre, görüşmelerin gündeminde dış ve savunma politikası meseleleri ile ikili iş birliğinin daha da derinleştirilmesi yer alıyor.",
-    "Toplantıların ana başlıkları arasında ayrıca Ukrayna'daki gelişmeler ve Orta Doğu'daki durum da bulunuyor. Rum Savunma Bakanlığı ise görüşmeler sırasında iki ülke arasındaki mevcut iş birliğinin daha da güçlendirilmesine odaklanılacağını belirtti.",
-    "Rum Dışişleri Bakanı Konstantinos Kompos, bakanlar düzeyindeki görüşmenin ardından dördüncü Stratejik Diyalog'un genişletilmiş heyetlerin katılımıyla yapılacak üst düzey açılış toplantısına katılacak. Bu kapsamda, Rum Dışişleri Bakanlığı ve Birleşik Krallık Dışişleri Bakanlığı'ndan geniş katılımlı delegasyonlar bir araya gelecek.",
-    "Çalışmalar sırasında 2026 yılı boyunca kaydedilen ilerlemelere ilişkin bir değerlendirme yapılacak. Ayrıca, iki ülke arasındaki ikili iş birliğinin 2027 yılına yönelik stratejik öncelikleri belirlenecek.",
-    "Londra ziyareti sırasında Rum Dışişleri Bakanı Kompos, Lord Wood of Anfield ve Birleşik Krallık Dışişleri, Milletler Topluluğu ve Kalkınma Bakanı Stephen Doughty ile ayrıca ikili görüşmeler gerçekleştirecek. Rum Savunma Bakanı Vasilis Palmas ise çalışmalara katılmak üzere dün Londra'ya gitti.",
-    "Diploması ve savunmayı aynı masada buluşturan \"2+2\" formatının tesisi, Lefkoşa'nın güneyi ile Londra arasındaki ilişkilere daha kurumsal bir nitelik kazandırıyor. Bu adımın, Ukrayna ve Orta Doğu'daki gelişmelerin bölge güvenliğini doğrudan etkilediği bir dönemde atılması önem taşıyor."
-   ],
-   "n": [
-    "Güney Kıbrıs ve Birleşik Krallık arasındaki savunma ve dış politika ilişkilerinin kurumsallaşması.",
-    "Ukrayna ve Orta Doğu'daki krizlerin bölge güvenliği üzerindeki etkilerinin değerlendirilmesi.",
-    "2027 yılına yönelik yeni stratejik önceliklerin belirlenmesi."
-   ],
-   "t": "2026-12-16T04:15:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Four-officials-one-diplomatic-portrait.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-s0ok2c"
-   ]
-  },
-  {
-   "id": "gn-4ujgls",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Başkanı Hristodulidis'in Üçüncü Ülke Vatandaşlarının İstihdamı Kararı Tartışma Yarattı",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis'in üçüncü ülke vatandaşlarının istihdam çerçevesinde değişiklik yapma planı, işverenler ve sendikalar arasında sert tartışmalara yol açtı.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, üçüncü ülke vatandaşlarının istihdamına ilişkin mevcut çerçevede değişiklikler yapılacağını duyurdu. Bu açıklama, Güney Kıbrıs'taki çalışma hayatında yeni bir karşı karşıya gelme sürecini tetikledi.",
-    "2026 yılının sonuna yaklaşırken emeklilik sistemiyle ilgili sorunların hala çözülmediği bir dönemde, istihdam düzenlemeleri yeni bir gerginliğe neden oldu. Rum Yönetimi Başkanı'nın bu konuda istişareler başlatma kararı, işveren organizasyonları ile sendikalar arasında tamamen zıt pozisyonların alınmasına yol açtı.",
-    "Güney Kıbrıs'ta birçok farklı sektörde personel eksikliğinin ciddi bir sorun haline geldiği belirtiliyor. Özellikle inşaat, turizm, yeme-içme ve taşımacılık sektörlerinde yaşanan bu iş gücü yetersizliğinin, ekonomik büyüme dinamiklerini kısıtladığı ifade ediliyor.",
-    "İşletmeler, üçüncü ülke vatandaşlarının istihdamı konusunda mevcut engellerin kaldırılmasını talep ediyor. Bu kapsamda işverenler, mevcut kota uygulamalarının tamamen sonlandırılmasını, bürokratik süreçlerin basitleştirilmesini ve işe alımlarda daha fazla esneklik sağlanmasını istiyor.",
-    "Sendikalar ise sürecin sosyal diyalog yoluyla yönetilmesi gerektiğini savunuyor. İşçi haklarının daha güçlü şekilde korunmasını isteyen sendikalar, toplu iş sözleşmelerinin eksiksiz bir şekilde uygulanması gerektiğini vurguluyor.",
-    "Güney Kıbrıs'ta halihazırda yürürlükte olan yasal çerçeve, üçüncü ülke vatandaşlarının istihdamı için %30 veya %50 oranında kotalar öngörüyor. İşverenlerin kota karşıtlığı ile sendikaların korumacı yaklaşımı, düzenleme sürecindeki temel çatışma noktasını oluşturuyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta iş gücü açığı yaşayan kritik sektörlerin büyüme kapasitesinin etkilenmesi.",
-    "İşverenlerin esneklik talebi ile sendikaların işçi hakları savunması arasındaki derin görüş ayrılığı.",
-    "Rum Yönetimi'nin istihdam politikalarında yapacağı değişikliklerin çalışma hayatındaki dengeleri değiştirecek olması."
-   ],
-   "t": "2026-12-16T04:15:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575778/ergates_ikodomh_kypros.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-4ujgls"
-   ]
-  },
-  {
-   "id": "gn-1u3vgwt",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Hava Durumu: Troodos Dağları'na Kar Yağışı Bekleniyor",
-   "s": "Güney Kıbrıs'ta sıcaklıkların mevsim normallerinin altında seyrettiği bugün, Troodos Dağları'nın yüksek kesimlerinde kar veya sulu kar yağışı bekleniyor.",
-   "p": [
-    "Güney Kıbrıs genelinde bugün yerel yağmurlar ve münferit gök gürültülü sağanakların görülmesi öngörülüyor. Troodos Dağları'nın en yüksek zirvelerinde ise kar veya sulu kar yağışının gerçekleşmesi bekleniyor. Hava sıcaklıkları iç kesimlerde yaklaşık 15, kıyı bölgelerinde 17 ve yüksek dağlık alanlarda 5 derece civarında seyrederek iklimsel ortalamaların altında kalacak.",
-    "Gün başlangıcında kıyı şeridinde yer yer yağmurlar eşliğinde parçalı bulutlu bir hava hakim olacak. Günün ilerleyen saatlerinde ise gökyüzünün çoğunlukla bulutlu olmasıyla birlikte yerel yağışlar ve münferit gök gürültülü sağanaklar etkili olacak. Rüzgarlar ağırlıklı olarak kuzey ve kuzeydoğu yönlerinden hafif ile orta şiddette, 3 ila 4 bofor hızında esecek; yer yer ise 4 ila 5 bofor ile kuvvetlenecek.",
-    "Deniz durumu başlangıçta hafif çalkantılı olacakken, ilerleyen saatlerde rüzgar altı bölgelerde çalkantılı bir hale gelecek. Sıcaklık değerleri iç bölgelerde 15 derece, kıyı kesimlerinde 17 derece ve yüksek dağlık bölgelerde 5 derece seviyelerinde gerçekleşecek. Bölge şu an düşük basınç etkisindeyken, Perşembe gününden itibaren zayıf bir yüksek basınç etkisinin başlaması bekleniyor.",
-    "Gece saatlerinde yer yer bulutluluğun artması bekleniyor. Rüzgarlar kuzey ve kuzeydoğu yönlerinden orta ve yer yer kuvvetli şekilde, 4 ila 5 bofor hızında esmeye devam edecek. Deniz ise hafif çalkantılıdan çalkantılıya kadar farklılık gösterecek.",
-    "Gece sıcaklıklarının iç kesimlerde 7 dereceye, batı ve kuzey kıyılarında 12 dereceye, güney ve doğu kıyılarında ise 10 dereceye düşeceği tahmin ediliyor. Yüksek dağlık bölgelerde sıcaklığın 2 dereceye kadar gerilemesiyle birlikte yerel olarak don olaylarının meydana gelmesi bekleniyor.",
-    "Perşembe ve Cuma günleri hava durumunun çoğunlukla açık ve güneşli olması öngörülüyor. Perşembe günü sıcaklıklarda belirgin bir değişim beklenmezken, değerlerin ortalama iklimsel seviyelerin altında seyretmeye devam edeceği tahmin ediliyor.",
-    "Cumartesi günü gökyüzünde yüksek bulutluluğun artması bekleniyor. Sıcaklıkların ise Cuma gününden itibaren kademeli olarak yükselişe geçeceği öngörülüyor."
-   ],
-   "n": [
-    "Troodos Dağları'ndaki kar yağışı ve don riski ulaşımı ve günlük yaşamı etkileyebilir.",
-    "Sıcaklıkların mevsim normallerinin altında seyretmesi enerji tüketimini artırabilir.",
-    "Denizdeki çalkantılı durum deniz ulaşımı ve balıkçılık faaliyetleri için risk oluşturabilir."
-   ],
-   "t": "2026-12-16T04:13:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575776/platania_kataskhnosh_troodos_xioni.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1u3vgwt"
-   ]
-  },
-  {
-   "id": "gn-17gpieq",
-   "kat": "Güney",
-   "b": "Erhurman'dan doğrudan ticaret talebi: Maraş konusunu dışarıda tutuyor",
-   "s": "Tufan Erhurman, doğrudan ticaret talebini Maraş ve Gazimağusa Limanı konularından ayırarak, karşılığında Türkiye'de bir limanın açılmasını önerdi.",
-   "p": [
-    "Tufan Erhurman, doğrudan ticaret talebini somut bir karşılık vermeden hayata geçirmeyi hedefliyor. Erhurman, önerisinde Türkiye'deki bir limanın kullanıma açılmasını teklif ederken, bu önerisini Maraş ve Gazimağusa Limanı konularından kesin bir dille ayırdığını belirtti.",
-    "Erhurman'ın önerisi, Rum Yönetimi Başkanı Nikos Hristodulidis'in Gazimağusa Limanı'nın Avrupa Birliği denetimine girmesi ve bu sayede ticaretin başlaması yönündeki planını devre dışı bırakmayı amaçlıyor. Erhurman, doğrudan ticaretin 2004 yılı öncesinde Kıbrıslı Türklere verilen bir söz olduğunu hatırlatarak, önerisinin kabul edilmesi halinde Avrupa ile doğrudan ticaretin başlayabileceğini savundu.",
-    "Öneride spesifik bir liman ismi geçmediğini, sadece 'Türkiye'de bir liman' ifadesinin kullanıldığını belirten Erhurman, taraflardan birinin taahhüdünü yerine getirmemesi durumunda limanın kapatılabileceğini ve düzenlemenin askıya alınabileceğini ifade etti. Erhurman, 'Burada karşılıklılık var, mütekabiliyet var ve her iki adım da geri çevrilebilir' değerlendirmesinde bulundu.",
-    "Maraş konusunun öneriyle hiçbir bağlantısı olmadığını vurgulayan Erhurman, Birleşmiş Milletler Genel Sekreteri'ne Maraş ile ilgili taleplerin kendileri için geçersiz olduğunu ilettiğini belirtti. Erhurman, Türkiye'deki bir limanın açılması karşılığında doğrudan ticaretin başlamasını 'oyun değiştirici' olarak nitelendirdi.",
-    "Erhurman, önerinin Ankara ile tam bir istişare içerisinde hazırlandığını ve Türkiye'nin onayı olmadan böyle bir adım atamayacaklarını ifade etti. Kıbrıs müzakerelerinin Türkiye ile tam bir koordinasyon içinde yürütüldüğünü belirten Erhurman, Rum tarafının güç ve zenginliği paylaşmak istemediğini iddia ederek, dört maddelik metodoloji kabul edilmeden müzakerelere başlamayacaklarını yineledi.",
-    "Birleşmiş Milletler Genel Sekreteri'nin görev değişimi sürecine değinen Erhurman, yeni Genel Sekreter ile tarafların buluşmasına kadar geçecek üç aylık ara dönemde güven artırıcı önlemler üzerinde ilerleme beklediklerini kaydetti. Erhurman, Rum tarafının tutumunu değiştirmesi veya yeni güven artırıcı önlemler üzerinde uzlaşılması durumunda sürecin ilerleyebileceğini belirtti."
-   ],
-   "n": [
-    "Doğrudan ticaret talebinin Maraş gibi kritik konulardan ayrıştırılması, müzakere masasındaki dengeleri değiştirebilecek bir yaklaşım olarak öne çıkıyor.",
-    "Erhurman'ın dört maddelik metodoloji şartı, Kıbrıs müzakerelerinin geleceği ve tarafların masaya oturma koşulları açısından belirleyici bir rol oynuyor.",
-    "Türkiye ile tam koordinasyon vurgusu, Kıbrıs Türk tarafının çözüm sürecindeki stratejik duruşunu ve Ankara'nın sürece dahil olma biçimini netleştiriyor."
-   ],
-   "t": "2026-12-16T04:10:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/erhurman-ny.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-17gpieq"
    ]
   }
  ]
