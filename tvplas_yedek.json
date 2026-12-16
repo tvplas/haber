@@ -1,7 +1,99 @@
 {
- "guncel": "2026-12-16T05:55:28.353Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-16T06:05:23.754Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1mn0f5j",
+   "kat": "Güney",
+   "b": "Lefkoşa'da 36 yaşındaki şahsa uyuşturucu operasyonu",
+   "s": "Lefkoşa'da gerçekleştirilen operasyonda 420 gram kokain olduğu değerlendirilen madde ve 15 adet mermi ele geçirildi.",
+   "p": [
+    "Lefkoşa bölgesinde uyuşturucu madde tasarrufuyla ilgili yürütülen bir soruşturma kapsamında, 36 yaşındaki bir şahıs Salı günü öğleden sonra polis tarafından tutuklandı. Yapılan iki ayrı aramada toplam 420 gram ağırlığında kokain olduğu tahmin edilen madde ele geçirilirken, şahsın kullandığı depoda 15 adet mermi bulundu.",
+    "Narkotik ve Kaçakçılığı Önleme Müdürlüğü (YKAN) ekipleri, 36 yaşındaki şahsı açık bir alanda park halindeki bir araç içerisinde tespit etti. Şahsın üzerinde yapılan kontrolde, içerisinde 165 gram ağırlığında beyaz katı madde bulunan iki paket ele geçirildi. Suçüstü yakalanan şahsın üzerinde ayrıca bir cep telefonu ve bir miktar nakit para bulundu.",
+    "Şahsın deposunda gerçekleştirilen aramalarda ise 255 gram ağırlığında beyaz toz madde, 9 milimetre çapında 15 adet mermi ve üzerinde beyaz toz kalıntıları bulunan hassas bir terazi ele geçirildi. Şahsın aracında yapılan incelemelerde ayrıca dört karton gümrüksüz tütün ürünü bulunarak emare olarak alındı. Ekiplerin şahsın evinde gerçekleştirdiği aramada ise herhangi bir bulguya rastlanmadı.",
+    "Gözaltına alınan 36 yaşındaki şahıs, emniyet birimleri tarafından yapılan açıklamanın ardından tutukluluk talebiyle Çarşamba sabahı Lefkoşa Kaza Mahkemesi'ne sevk edilecek."
+   ],
+   "n": [
+    "Bölgedeki uyuşturucu ticaretine yönelik emniyet güçlerinin yürüttüğü mücadelenin kapsamını göstermektedir.",
+    "Ele geçirilen mühimmat ve uyuşturucu miktarı, olayın ciddiyetini ve güvenlik risklerini ortaya koymaktadır."
+   ],
+   "t": "2026-12-16T06:03:55.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/146210774_xl-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1mn0f5j"
+   ]
+  },
+  {
+   "id": "gn-1mdzmze",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta işletmelere tatil dönemi için siber dolandırıcılık uyarısı",
+   "s": "Visa, Noel alışveriş sezonunda artan online işlemler nedeniyle Güney Kıbrıs'taki işletmeleri siber güvenlik önlemlerini artırmaları konusunda uyardı.",
+   "p": [
+    "Güney Kıbrıs'ta işletmeler, Noel alışveriş döneminin yoğunluğu nedeniyle siber güvenlik önlemlerini güçlendirmeye çağrıldı. Visa tarafından yapılan açıklamada, çevrimiçi işlemlerin ve tüketici faaliyetlerinin artmasıyla birlikte dolandırıcılık girişimlerinin de yükselişe geçtiği vurgulandı. Şirket, işletmeler için güçlü parolalardan çalışan eğitimine, yapay zeka destekli dolandırıcılık tespit sistemlerinden güvenli dijital ödeme yöntemlerine kadar 10 pratik güvenlik önerisi sundu.",
+    "Söz konusu uyarı, işletmelerin özellikle yüksek işlem hacimlerinin dolandırıcılar için fırsat yarattığı dönemlerde siber tehditlere karşı daha savunmasız kalması nedeniyle önem taşıyor. Visa, Temmuz ve Aralık 2025 tarihleri arasında dünya genelinde yaklaşık 1 milyar dolarlık dolandırıcılık faaliyeti tespit ettiğini açıkladı. Bu durum, dolandırıcılık tekniklerinin ne kadar hızlı geliştiğini ve sorunun ölçeğini gözler önüne seriyor.",
+    "Avrupa Komisyonu'nun 2025 KOBİ Ülke Bilgi Notu'na göre, Güney Kıbrıs'taki işletmelerin yüzde 99,8'ini küçük ve orta ölçekli işletmeler (KOBİ) oluşturuyor. Bu işletmeler, ülkedeki iş gücünün yüzde 81,8'ini istihdam ederken, finans dışı iş ekonomisindeki katma değerin yüzde 78,8'ini sağlıyor. Dijital operasyonlarını genişleten Kıbrıslı şirketler, finansal kayıpların yanı sıra satış kesintileri ve müşteri güveninin zedelenmesi gibi risklerle de karşı karşıya kalıyor.",
+    "Visa Kıbrıs Ülke Müdürü Mihail İoannidis, güvenliğin iş büyümesi için temel olduğunu belirterek, 'Dolandırıcılık taktikleri daha sofistike hale geldikçe, işletmelerin çalışan farkındalığını, güçlü operasyonel uygulamaları ve gelişmiş dolandırıcılık önleme teknolojilerini birleştiren katmanlı bir yaklaşıma ihtiyacı var' dedi. Visa, son beş yılda güvenliğe 13 milyar dolar yatırım yaptığını ve bunun Avrupa genelinde dolandırıcılık vakalarında yüzde 24'lük bir azalma sağladığını belirtti.",
+    "Şirketin önerileri arasında finansal hesapların korunması, müşteri bilgilerinin güvenliği ve tedarikçilerin güvenlik prosedürlerine uyumunun sağlanması yer alıyor. İşletmelere, en az 16 karakterli benzersiz parolalar kullanmaları, çok faktörlü kimlik doğrulama (MFA) sistemlerini devreye almaları ve banka hesaplarına erişimi yetkili personelle sınırlandırmaları tavsiye ediliyor. Ayrıca, 3-D Secure gibi sistemlerin aktif edilmesi ve çalışanlara oltalama e-postaları ile sahte web sitelerini tanıma eğitimi verilmesi kritik önem taşıyor.",
+    "Visa ayrıca, işletmelerin yapay zeka destekli dolandırıcılık önleme araçlarını ve tokenizasyon teknolojisini kullanmalarını öneriyor. Tokenizasyon, gerçek kart numaralarını güvenli dijital tanımlayıcılarla değiştirerek hassas verilerin doğrudan açığa çıkmasını engelliyor. Şirket, işletmelerin ödeme sağlayıcılarıyla görüşerek gerçek zamanlı dolandırıcılık tespit hizmetleri ve müşteri verilerini korumaya yönelik kimlik doğrulama teknolojileri hakkında bilgi almalarını tavsiye ediyor."
+   ],
+   "n": [
+    "Güney Kıbrıs ekonomisinin omurgasını oluşturan KOBİ'lerin siber saldırılara karşı korunması, ülke ekonomisinin sürekliliği için kritiktir.",
+    "Artan dijitalleşme ile birlikte işletmelerin finansal varlıklarını ve müşteri verilerini korumak, marka güvenilirliğini sürdürmek adına zorunluluk haline gelmiştir.",
+    "Visa'nın sunduğu teknik önlemler, işletmelerin dolandırıcılık girişimlerine karşı proaktif bir savunma hattı oluşturmasına yardımcı olmaktadır."
+   ],
+   "t": "2026-12-16T06:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/cybersecurity-cyber-security-Cyprus-digital-safety-3.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1mdzmze"
+   ]
+  },
+  {
+   "id": "gn-jzw1f3",
+   "kat": "Güney",
+   "b": "Limasol'da park halindeki araç kundaklama şüphesiyle yandı",
+   "s": "Limasol'un Yermasoyia bölgesinde gece saatlerinde park halindeki bir araçta çıkan yangın büyük çapta hasara yol açtı. Polis ekipleri olayın kundaklama olup olmadığını belirlemek için soruşturma başlattı.",
+   "p": [
+    "Güney Kıbrıs'ın Limasol şehrine bağlı Yermasoyia bölgesinde, 16 Aralık Çarşamba günü sabahın erken saatlerinde bir araçta yangın meydana geldi. Yol kenarında park halinde bulunan araç, henüz belirlenemeyen bir nedenle alevler içinde kaldı.",
+    "Olayın bildirilmesi üzerine bölgeye sevk edilen itfaiye ekipleri, yangın ihbarını saat 00.41'de aldı. İtfaiye görevlileri, müdahale ettikleri yangını yaklaşık 14 dakika içerisinde kontrol altına alarak söndürdü.",
+    "Yangın sonucunda araçta büyük çapta maddi hasar meydana geldiği bildirildi. Olay yerinde yapılan ilk incelemelerin ardından polis ekipleri, yangının çıkış nedenine ilişkin geniş çaplı bir soruşturma başlattı.",
+    "Güvenlik güçleri, aracın kasıtlı olarak ateşe verilmiş olma ihtimali üzerinde duruyor. Olayla ilgili araştırmalar ve kundaklama şüphesine yönelik incelemeler halen devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki güvenlik zafiyeti ve kundaklama olaylarının artış eğilimi hakkında kamuoyunu bilgilendirir.",
+    "Araç sahiplerinin park ettikleri yerlerin güvenliği konusunda dikkatli olmaları gerektiğini hatırlatır."
+   ],
+   "t": "2026-12-16T05:58:41.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/04/car-fire.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-jzw1f3"
+   ]
+  },
+  {
+   "id": "gn-ciiau8",
+   "kat": "Güney",
+   "b": "Limasol'da araç yangını: Kundaklama şüphesi üzerinde duruluyor",
+   "s": "Limasol'un Yermasoya bölgesinde park halindeki bir araçta çıkan yangın itfaiye ekiplerini harekete geçirdi. Olayla ilgili soruşturma başlatıldı.",
+   "p": [
+    "Limasol'da Çarşamba günü sabaha karşı park halindeki bir araçta çıkan yangın, bölgede kısa süreli paniğe neden oldu. İtfaiye ekipleri, gelen ihbar üzerine olay yerine sevk edilerek yangına müdahale etti.",
+    "İtfaiye Teşkilatı'ndan yapılan açıklamaya göre, yangın ihbarı saat 00:41 sularında alındı. Aracın Limasol kazasına bağlı Yermasoya bölgesinde, yol kenarında park halinde olduğu belirtildi.",
+    "Olay yerine ulaşan Ayios Nikolaos İtfaiye İstasyonu ekipleri, yangını kontrol altına almak için çalışma başlattı. Ekiplerin müdahalesi sonucunda yangın saat 00:55 itibarıyla tamamen söndürüldü.",
+    "Çıkan yangın ve oluşan yoğun ısı nedeniyle araçta ciddi ölçüde maddi hasar meydana geldi. Aracın kullanılamaz hale geldiği kaydedildi.",
+    "Yangının çıkış nedeninin belirlenmesi amacıyla ilgili makamlarla iş birliği içinde detaylı bir soruşturma yürütüleceği açıklandı. Yetkililer, olayın kundaklama sonucu meydana gelmiş olma ihtimalini dışlamıyor."
+   ],
+   "n": [
+    "Bölgedeki araç güvenliği ve kundaklama olaylarına karşı halkın bilgilendirilmesi.",
+    "Yermasoya bölgesindeki güvenlik önlemlerinin ve emniyet birimlerinin müdahale hızının değerlendirilmesi."
+   ],
+   "t": "2026-12-16T05:54:06.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/05/fotia-oxima.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-ciiau8"
+   ]
+  },
   {
    "id": "gn-1ciql5w",
    "kat": "Güney",
@@ -173,6 +265,28 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1xj054z"
+   ]
+  },
+  {
+   "id": "gn-1vx1hzt",
+   "kat": "Güney",
+   "b": "Joker oyununda büyük ikramiye devretti",
+   "s": "Salı günü yapılan çekilişte kazanan çıkmaması üzerine Joker oyununda büyük ikramiye 4.600.000 Euro'ya yükseldi.",
+   "p": [
+    "Güney Kıbrıs'ta düzenlenen Joker şans oyununun 15 Aralık 2026 Salı günü gerçekleştirilen çekilişinde, birinci kategoride kazanan çıkmaması nedeniyle büyük ikramiye devretti. Bu gelişmenin ardından, bir sonraki çekilişin 17 Aralık 2026 Perşembe günü yapılacağı duyuruldu.",
+    "Yapılan resmi açıklamaya göre, Perşembe günü gerçekleştirilecek olan çekilişte talihlilere dağıtılacak olan toplam ikramiye tutarı en az 4.600.000 Euro olarak belirlendi. Oyunseverler, büyük ödülü kazanabilmek için şanslı numaralarını beklemeye başladı.",
+    "Salı günü yapılan çekilişte belirlenen şanslı numaralar 13, 10, 32, 36 ve 27 olarak açıklandı. Joker numarası ise 19 olarak kayıtlara geçti.",
+    "Joker oyunundaki ikramiye miktarı, geçtiğimiz günlerde yapılan çekilişlerde de dikkat çekmişti. 15 Aralık tarihinde 4.300.000 Euro, 13 Aralık tarihinde ise 4.000.000 Euro'luk büyük ikramiyeler için çekilişler düzenlenmişti."
+   ],
+   "n": [
+    "Joker oyununda biriken büyük ikramiye tutarının güncel takibini sağlar.",
+    "Bir sonraki çekiliş tarihi ve ödül miktarı hakkında bilgilendirme yapar."
+   ],
+   "t": "2026-12-16T05:05:53.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/11/tzoker.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1vx1hzt"
    ]
   },
   {
@@ -5127,124 +5241,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1mthnlm"
-   ]
-  },
-  {
-   "id": "gn-1jwxg9t",
-   "kat": "Güney",
-   "b": "Yolsuzlukla Mücadele Kurumu'ndan AKEL ve Rus iş insanı haberine ilişkin karar",
-   "s": "Yolsuzlukla Mücadele Kurumu, 2016 yılındaki bir meclis kararı ile AKEL'e yapılan bağış arasında bağlantı olduğu iddialarını inceledi ve yolsuzluk bulgusuna rastlamadı.",
-   "p": [
-    "Güney Kıbrıs'ta Yolsuzlukla Mücadele Kurumu, 3 Şubat 2023 tarihinde Organize Suç ve Yolsuzluk Raporlama Projesi (OCCRP) tarafından yayımlanan ve AKEL'i bir Rus lobisiyle ilişkilendiren haberle ilgili soruşturmasını tamamladı. Söz konusu haberde, AKEL'in Rusya'ya yönelik Avrupa Birliği yaptırımlarının kaldırılmasına ilişkin bir kararı Rum Temsilciler Meclisi'ne taşıması karşılığında, bir Rus iş insanından 15 bin Euro bağış aldığı iddia edilmişti. Demokratik Seferberlik Partisi (DİSİ) Lefkoşa Milletvekili Dimitris Dimitriu, bu iddialar üzerine konuyu incelemesi için kuruma taşımıştı.",
-    "Kurum tarafından yapılan açıklamada, 7 Temmuz 2016 tarihinde Rum Temsilciler Meclisi'ne sunulan ve Rusya'ya yönelik yaptırımların kaldırılmasını öngören karar tasarısının AKEL ve Vatandaşlar İttifakı tarafından önerildiği belirtildi. Meclis tutanaklarına göre tasarı, 17 çekimser oya karşılık 33 oyla kabul edildi. DİSİ milletvekilleri oylamada çekimser kalırken, diğer tüm partiler tasarıya destek verdi; EDEK'in önerdiği küçük bir değişiklik ise tasarıyı sunanlar tarafından kabul edildi.",
-    "Soruşturma kapsamında AKEL'in 2016 yılına ait bağış listeleri incelendiğinde, haberde adı geçen Rus iş insanının babasının partiye 15 bin Euro bağış yaptığı doğrulandı. Ancak Yolsuzlukla Mücadele Kurumu, bu bağış ile meclise sunulan karar tasarısı arasında herhangi bir bağlantı olduğuna dair hiçbir kanıt bulunamadığını vurguladı. Ayrıca, Rus lobisinin AKEL'e veya başka aracılara karar tasarısı taslağı gönderdiğine veya yönlendirme yaptığına dair bir bulguya da rastlanmadı.",
-    "Kurum, soruşturma sürecinde Rum Temsilciler Meclisi'nden belgeler talep etti ve bu belgeler kuruma iletildi. OCCRP ile de iletişime geçilmesine rağmen, kurumun talebine karşılık olarak haberde yer alanların dışında herhangi bir ek kanıt veya belge sunulmadı. OCCRP'nin elindeki diğer verilere erişim sağlanamadığı için inceleme, mevcut belgelerle sınırlı tutuldu.",
-    "Tüm verileri değerlendiren Yolsuzlukla Mücadele Kurumu, herhangi bir yolsuzluk eylemi işlendiğine dair bir olasılık bulunmadığına karar verdi. Kurum, kamu yararı ve halkın bilgi edinme hakkı çerçevesinde bu soruşturma sonuçlarını kamuoyuyla paylaşmayı uygun gördüğünü belirtti."
-   ],
-   "n": [
-    "Siyasi partilerin dış kaynaklı bağışlarının şeffaflığı ve meclis kararları üzerindeki olası etkileri konusundaki tartışmaları aydınlatmaktadır.",
-    "Yolsuzlukla Mücadele Kurumu'nun, uluslararası basında çıkan iddiaları resmi belgelerle denetleme ve sonuçlandırma sürecini göstermektedir."
-   ],
-   "t": "2026-12-15T10:09:11.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2023/11/occrp-2.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1jwxg9t"
-   ]
-  },
-  {
-   "id": "gn-d5ltwm",
-   "kat": "Güney",
-   "b": "Mazot'taki tuzdan arındırma projesi Avrupa Komisyonu'na taşındı",
-   "s": "AKEL Avrupa Parlamentosu Milletvekili Yorgos Yeorgiu, 92 milyon Euro'luk Mazot tuzdan arındırma projesinin ihale sürecinin ve çevresel etkilerinin incelenmesini talep etti.",
-   "p": [
-    "AKEL Avrupa Parlamentosu Milletvekili Yorgos Yeorgiu, Güney Kıbrıs'ta Mazot bölgesinde yapılması planlanan tuzdan arındırma projesini Avrupa Komisyonu'nun gündemine getirdi. Yeorgiu, 92 milyon Euro maliyeti olan projenin ihale sürecinin, aciliyet gerekçesinin ve deniz çevresi üzerindeki olası etkilerinin detaylı bir şekilde incelenmesini istedi.",
-    "Yeorgiu, özellikle tuzlu su deşarjı, kümülatif çevresel etkiler ve Posidonia çayırları gibi hassas deniz ekosistemlerinin korunması konularında yeterli değerlendirme yapılıp yapılmadığının açıklığa kavuşturulmasını talep etti. Avrupa Komisyonu'na sunulan sorularda, projenin deniz yaşamına verebileceği zararların kapsamlı bir şekilde ele alınması gerektiği vurgulandı.",
-    "Avrupa Parlamentosu Milletvekili, Avrupa Komisyonu'nun (AB) 2025/1179 sayılı tavsiye kararında yer alan 'Önce Su Verimliliği' ilkesine özel bir vurgu yaptı. Bu ilke, su arzını artıran çözümlere yönelmeden önce su kaynaklarının tasarrufu, verimli kullanımı ve rasyonel yönetimine öncelik verilmesini zorunlu kılıyor.",
-    "Yeorgiu ayrıca, projenin ihale sürecinin ve aciliyet iddiasının Avrupa Birliği kamu ihale kurallarıyla uyumlu olup olmadığının denetlenmesini istedi. Bu talep, Güney Kıbrıs Genel Muhasebe Dairesi'nin konuyla ilgili daha önce yaptığı uyarılar göz önünde bulundurularak dile getirildi.",
-    "Konuyla ilgili açıklamalarda bulunan Yeorgiu, 'Kıbrıs'ın su yeterliliğine olan ihtiyacı tartışılmazdır. Ancak bu durum, herhangi bir projenin tam bir çevresel denetim, şeffaflık ve Avrupa kurallarına saygı olmaksızın ilerleyebileceği anlamına gelmez' ifadelerini kullandı. Su kıtlığıyla mücadelenin, doğal zenginliklerin zararına veya kurumsal hesap verebilirlikten ödün verilerek yapılamayacağını belirtti.",
-    "Yeorgiu, 92 milyon Euro'luk kamu kaynağının harcandığı bir projede vatandaşların net cevaplar alma hakkı olduğunu ifade etti. Su sorununun çözümü için şeffaflık, hesap verebilirlik ve çevrenin korunması adına somut garantilerin şart olduğunu vurgulayan Yeorgiu, suyun bir kamu malı olarak kalması ve ulusal bir mesele olarak sorumlulukla ele alınması gerektiğini sözlerine ekledi."
-   ],
-   "n": [
-    "92 milyon Euro'luk kamu kaynağının kullanıldığı projenin ihale sürecindeki şeffaflık tartışmaları.",
-    "Tuzdan arındırma tesislerinin deniz ekosistemi ve hassas habitatlar üzerindeki çevresel riskleri.",
-    "AB'nin 'Önce Su Verimliliği' ilkesi çerçevesinde su yönetimi politikalarının sorgulanması."
-   ],
-   "t": "2026-12-15T10:04:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mazotos-afalatosi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-d5ltwm"
-   ]
-  },
-  {
-   "id": "gn-18pu83j",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Başkanı Hristodulidis Ulusal Konsey'i topluyor",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, Kıbrıs sorunundaki son gelişmeleri ve New York temaslarını değerlendirmek üzere Ulusal Konsey'i toplantıya çağırdı.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Kıbrıs sorunundaki güncel gelişmeleri ele almak amacıyla Ulusal Konsey'i toplantıya çağırma kararı aldı. Söz konusu toplantının 18 Aralık Cuma günü saat 09.00'da gerçekleştirileceği duyuruldu.",
-    "Toplantıya ilişkin açıklama, Rum Hükümet Sözcüsü Konstantinos Letimbiotis tarafından sosyal medya platformu X üzerinden yapıldı. Letimbiotis, Başkan Hristodulidis'in siyasi liderliği bilgilendireceğini belirtti.",
-    "Hristodulidis'in, Birleşmiş Milletler Genel Sekreteri ile New York'ta gerçekleştirdiği temasların sonuçlarını siyasi liderlerle paylaşacağı ifade edildi. Bu görüşmelerin detayları, toplantının ana gündem maddelerinden birini oluşturacak.",
-    "Toplantının bir diğer önemli başlığı ise Kıbrıs sorununda izlenecek yol haritası olacak. Görüşmelerde, müzakerelerin Crans-Montana'da kesintiye uğradığı noktadan itibaren yeniden başlatılmasına yönelik atılacak adımlar üzerinde fikir alışverişinde bulunulacak.",
-    "Siyasi liderlerin katılımıyla gerçekleşecek olan bu oturumda, kapsamlı müzakerelerin yeniden başlaması için gerekli olan stratejik hamleler detaylı bir şekilde değerlendirilecek."
-   ],
-   "n": [
-    "Kıbrıs müzakere sürecinin geleceği açısından kritik bir dönemeçte atılacak adımları belirler.",
-    "Rum Yönetimi'nin Kıbrıs sorununa ilişkin güncel dış politika stratejisi ve New York temaslarının yansımaları hakkında bilgi sağlar."
-   ],
-   "t": "2026-12-15T10:03:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575528/xristodulidhs.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-18pu83j"
-   ]
-  },
-  {
-   "id": "gn-qh68ye",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs merkezli kripto para dolandırıcılığı: 48 milyon euro vurgun",
-   "s": "Güney Kıbrıs ve Fransa makamlarının ortak operasyonuyla, Avrupa genelinde 2.600 kişiyi mağdur eden devasa bir kripto para dolandırıcılık şebekesi çökertildi.",
-   "p": [
-    "Güney Kıbrıs ve Fransız makamlarının, Europol ve Eurojust'ın desteğiyle yürüttüğü ortak operasyon sonucunda, Avrupa genelinde 2.600 kişiyi hedef alan uluslararası bir kripto para yatırım dolandırıcılığı ortaya çıkarıldı. Söz konusu dolandırıcılık faaliyetlerinin toplam ekonomik zararının 48 milyon euro seviyesinde olduğu tespit edildi.",
-    "Fransa'nın Troyes Savcılığı tarafından paylaşılan bilgilere göre, mağdurların yaklaşık 600'ü Fransa'da bulunuyor ve bu kişilerin toplam maddi kaybı 11 milyon euroya ulaşıyor. Olayla ilgili soruşturma süreci, 2025 yaz aylarında Fransa'da yapılan yaklaşık 12 şikayet başvurusu üzerine başlatılmıştı.",
-    "Lefkoşa ve Limasol'da 3 ile 8 Aralık tarihleri arasında gerçekleştirilen operasyonlarda, yetkililer tarafından çeşitli mal varlıklarına ve banka hesaplarına el konuldu. Ele geçirilen varlıkların değerinin 5,6 ile 6,8 milyon euro arasında olduğu tahmin edilirken, operasyon kapsamında çok sayıda lüks eşyaya da el konulduğu bildirildi.",
-    "Araştırmacıların bulgularına göre, dolandırıcılık sistemi sanal yatırım platformları ve Polonya merkezli paravan şirketler üzerinden yürütülüyordu. Şebekenin yöneticilerinin ise büyük oranda Güney Kıbrıs vatandaşlarından oluştuğu belirlendi.",
-    "Troyes Savcısı Isabelle Verissimo, Fransız Haber Ajansı'na (AFP) yaptığı açıklamada, dava kapsamında yaklaşık 15 kişinin sorgulandığını belirtti. Savcı, yürütülen soruşturma sürecinde şu ana kadar herhangi bir tutuklama işleminin gerçekleşmediğini ifade etti."
-   ],
-   "n": [
-    "Avrupa genelinde binlerce kişiyi etkileyen büyük çaplı bir finansal dolandırıcılık şebekesinin yöntemlerini gözler önüne seriyor.",
-    "Güney Kıbrıs'ın uluslararası suç örgütleri tarafından bir merkez olarak kullanılmasına dair önemli bir güvenlik verisi sunuyor.",
-    "Kripto para yatırımlarında kullanılan sahte platformlara karşı kamuoyunu dikkatli olmaya davet ediyor."
-   ],
-   "t": "2026-12-15T10:02:53.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/06/ilektroniki-apati.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-qh68ye"
-   ]
-  },
-  {
-   "id": "gn-dvi33u",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta konut ve tüketici kredilerine olan talep artış gösterdi",
-   "s": "Güney Kıbrıs Merkez Bankası'nın verilerine göre, 2026'nın üçüncü çeyreğinde hanehalklarının kredi talebi yükselirken, bankalar yaşam maliyetindeki artış nedeniyle bireysel kredilerde kriterleri sıkılaştırdı.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası tarafından açıklanan Banka Kredileri Araştırması sonuçlarına göre, 2026 yılının üçüncü çeyreğinde hanehalklarının konut, tüketici ve diğer kredi türlerine olan net talebinde artış kaydedildi. Bu gelişmenin, konutlara yönelik güçlü talebin yanı sıra, elverişli ekonomik koşullar ve istihdam piyasasındaki olumlu seyirle desteklenen özel tüketim eğilimini yansıttığı belirtildi.",
-    "İşletmelerin kredi talebi ise bir önceki çeyreğe kıyasla değişiklik göstermeyerek sabit kaldı. Ancak hem işletmelerin hem de hanehalklarının kredi taleplerinin 2026 yılının dördüncü çeyreğinde artış göstermesi bekleniyor.",
-    "Banka Kredileri Araştırması'nda kredi verme kriterlerine ilişkin veriler de paylaşıldı. İşletmelere yönelik kredi verme kriterleri üçüncü çeyrekte değişmezken, hanehalklarına verilen konut, tüketici ve diğer kredilerde kriterlerin daha katı hale getirildiği gözlemlendi.",
-    "Kredi kriterlerindeki bu sıkılaşmanın, bankaların ihtiyatlı yaklaşımından kaynaklandığı ifade edildi. Raporda, \"Bu durum, bankaların artan yaşam maliyetleri ve enflasyonist gelişmelerin hanehalkı üzerindeki risklerini kredi kriterlerine yansıtma ihtiyacını yansıtıyor olabilir\" değerlendirmesine yer verildi.",
-    "Yeni kredilerin verilmesine ilişkin genel şartlar ve koşullar, hem işletmeler hem de hanehalkları için bir önceki çeyreğe göre sabit kaldı. 2026 yılının dördüncü çeyreğinde ise işletmelere ve hanehalklarına yönelik kredi verme kriterlerinin değişmeden kalması öngörülüyor."
-   ],
-   "n": [
-    "Hanehalklarının artan kredi talebi, ekonomik hareketliliğin ve tüketim eğiliminin bir göstergesi olarak öne çıkıyor.",
-    "Bankaların bireysel kredilerde kriterleri sıkılaştırması, enflasyon ve yaşam maliyeti artışının finansal sistem üzerindeki risk algısını doğrudan etkilediğini ortaya koyuyor."
-   ],
-   "t": "2026-12-15T10:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/575526/daneia_katoikia_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-dvi33u"
    ]
   }
  ]
