@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-17T16:21:37.688Z",
+ "guncel": "2026-12-17T16:37:44.529Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1kmmb4x",
+   "kat": "Güney",
+   "b": "Yüksek Mahkeme'den iş kazası tazminatında iptal kararı",
+   "s": "Güney Kıbrıs'ta bir işveren, 380 bin Euro'luk tazminat kararından mal varlığına haciz geldiğinde haberdar oldu. Yüksek Mahkeme, usulsüz tebligat nedeniyle kararı iptal ederek davanın yeniden görülmesine hükmetti.",
+   "p": [
+    "Güney Kıbrıs'ta yaşanan bir iş kazası davasında, Yüksek Mahkeme 16 Aralık 2026 tarihinde dikkat çekici bir karara imza attı. Bir iş kazası sonucu ağır yaralanan çalışanın açtığı davada, işverene verilen 380.170 Euro'luk tazminat kararı, işverenin süreçten haberdar edilmediği gerekçesiyle iptal edildi. İşveren, aleyhine verilen hükmü ancak bir icra memurunun mal varlığına el koymak için kapısına gelmesiyle öğrendiğini belirtti.",
+    "Larnaka Bölge Mahkemesi, ilk aşamada işverene %15 oranında sorumluluk yükleyerek 57.025,50 Euro tazminat ödemesine karar vermişti. Ancak çalışanın istinaf başvurusu üzerine 7 Şubat 2025 tarihinde toplanan Yüksek Mahkeme, işvereni kazadan %100 sorumlu tutarak tazminat miktarını 380.170 Euro'ya yükseltti. Bu karar, işverenin sigorta poliçesindeki limitlerin çok üzerinde bir ödeme yükümlülüğüyle karşı karşıya kalmasına neden oldu.",
+    "İşveren, istinaf sürecinden haberdar edilmediğini ve o dönemde ağır hasta olan kızının tedavisiyle ilgilendiğini ifade etti. Yapılan incelemelerde, istinaf bildiriminin işverenin ilk derece mahkemesindeki avukatına yapıldığı iddia edilse de, dosyada işverenin bu avukata istinaf süreci için verdiği resmi bir vekaletname bulunmadığı tespit edildi. Avukatlık bürosu vekaletname olduğunu savunduysa da, mahkeme bu belgenin dosyaya sunulmadığını ve usulüne uygun bir temsilin gerçekleşmediğini vurguladı.",
+    "Yüksek Mahkeme, doğal adalet ilkeleri gereği istinaf bildiriminin ilgili tarafa bizzat yapılması gerektiğini hatırlattı. Mahkeme, usulüne uygun tebligat yapılmaması ve geçerli bir vekaletname bulunmaması nedeniyle 7 Şubat 2025 tarihli kararı geçersiz saydı. Karar uyarınca, dava dosyası farklı bir heyet tarafından yeniden ele alınmak üzere alt mahkemeye gönderildi.",
+    "Mahkeme ayrıca, istinaf bildiriminin işverene mevcut avukatı aracılığıyla yeniden tebliğ edilmesine karar verdi. Dava sürecindeki mahkeme masraflarının ise işveren lehine, çalışan aleyhine olacak şekilde sonuçlandırılmasına hükmedildi. Bu kararla birlikte, işverenin mal varlığı üzerindeki haciz işlemleri de hukuki dayanağını yitirmiş oldu."
+   ],
+   "n": [
+    "Hukuki süreçlerde tebligatın usulüne uygun yapılmasının, adil yargılanma hakkı açısından hayati önem taşıdığını gösteriyor.",
+    "Sigorta kapsamı dışındaki tazminat yükümlülüklerinde, işverenlerin dava süreçlerini yakından takip etmesinin mali riskleri önlemedeki rolünü vurguluyor.",
+    "Mahkeme kararlarının kesinleşmesi aşamasında, vekaletname ve temsil yetkisinin eksiksiz belgelenmesinin hukuki güvenliği nasıl koruduğunu ortaya koyuyor."
+   ],
+   "t": "2026-12-17T16:30:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/02/neo-ergatiko-atixima.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1kmmb4x"
+   ]
+  },
+  {
+   "id": "gn-sn8nwl",
+   "kat": "Güney",
+   "b": "Kıbrıs Haber Ajansı çalışanlarından grev uyarısı",
+   "s": "Kıbrıs Haber Ajansı personeli, kötüleşen çalışma koşulları ve personel eksikliği nedeniyle iş bırakma eylemi sinyali verdi.",
+   "p": [
+    "Güney Kıbrıs'ta devlet bünyesinde faaliyet gösteren Kıbrıs Haber Ajansı (KHA) çalışanları, çalışma koşullarının iyileştirilmemesi durumunda endüstriyel eyleme gitme kararı aldı. 1976 yılında kurulan ve kamu sektörünün bir parçası olan ajansın personeli, mevcut şartların sürdürülemez olduğunu vurguluyor.",
+    "Çalışanlar, kurumdaki ciddi personel eksikliğinden şikayetçi. Bu durumun kendilerini sekreterlik gibi görev tanımları dışında kalan ek işleri yapmaya zorladığını belirten personel, ajanstaki birçok kadronun uzun süredir boş tutulduğuna dikkat çekiyor.",
+    "Personel, yönetim tarafından kendilerine yönelik tutumdan da rahatsızlık duyuyor. Konuyla ilgili yaşanan anlaşmazlıkların ve yönetimle olan sorunların Kamu Denetçisi'ne (Ombudsman) taşındığı bildirildi.",
+    "Çalışanların bir diğer önemli iddiası ise ajans binasının fiziksel koşullarıyla ilgili. Personel, binadaki elektrik tesisatının standartların altında olduğunu ve ciddi yangın güvenliği sorunları bulunduğunu öne sürüyor.",
+    "Yönetimin taleplerine karşı duyarsız kaldığını savunan çalışanlar, bu hafta başında sendikalarıyla bir araya geldi. Yapılan toplantı sonucunda, çalışanların hizmet şemalarında veya toplu iş sözleşmelerinde belirtilenler dışında hiçbir ek görevi yerine getirmeme kararı alındığı açıklandı."
+   ],
+   "n": [
+    "Devlet destekli bir haber ajansında yaşanan personel krizi, kamu yayıncılığının sürekliliği açısından risk oluşturuyor.",
+    "Çalışanların öne sürdüğü yangın güvenliği ve elektrik tesisatı eksiklikleri, kurum binasındaki iş güvenliği standartlarını tartışmaya açıyor.",
+    "Sendikal kararla alınan 'görev tanımı dışına çıkmama' eylemi, ajansın günlük haber akışında aksamalara yol açabilir."
+   ],
+   "t": "2026-12-17T16:27:45.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/09/microphone-1562354_1280.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-sn8nwl"
+   ]
+  },
+  {
+   "id": "gn-boikm7",
+   "kat": "Güney",
+   "b": "İşitme Engelliler Okulu'ndan televizyon yayınlarında erişilebilirlik çağrısı",
+   "s": "İşitme Engelliler Okulu Başkanı Marilena Evangelu, televizyon kanallarının erişilebilirlik konusundaki yasal yükümlülüklerini yerine getirmesini talep etti.",
+   "p": [
+    "İşitme Engelliler Okulu Yönetim Kurulu Başkanı Marilena Evangelu, hem bilgilendirici hem de eğlence içerikli televizyon programlarında erişilebilirliğin artırılması çağrısında bulundu. Evangelu, işitme engelli vatandaşların bilgiye ve kamusal tartışmalara eşit erişiminin bir demokrasi ve insan hakları meselesi olduğunu vurguladı.",
+    "Evangelu, Rum Radyo Televizyon Kurumu'nun (RİK) Rum Temsilciler Meclisi'ndeki devlet bütçesi görüşmelerini Kıbrıs İşaret Dili tercümesiyle yayınlamasını olumlu bir adım olarak nitelendirdi. Bu gelişme, işitme engelli bireylerin toplumsal süreçlere katılımı açısından memnuniyetle karşılandı.",
+    "Erişilebilirliği güçlendirme çalışmaları kapsamında RİK Yönetim Kurulu Başkanı Pavlos Pavlu ile bir araya gelen Evangelu, Pavlu'nun taleplere olumlu yanıt verdiğini ve kamu yayıncılığında erişilebilirlik seviyesini iyileştirme niyetini ifade ettiğini belirtti. İşitme Engelliler Okulu, televizyon içeriğinin erişilebilir kılınmasının özel kanallar da dahil olmak üzere tüm yayıncılar için yasal bir zorunluluk olduğunu hatırlattı.",
+    "Evangelu, yasal düzenlemelerin gecikmeksizin uygulanmasının işitme engelli toplumunun haklı bir talebi olduğunu ifade etti. Yayın kuruluşlarının sadece yasalara uymakla kalmayıp, sosyal sorumluluk bilinciyle hareket ederek işitme engelli vatandaşların günlük hayatta karşılaştığı dışlanmışlıkları ortadan kaldırmaya katkıda bulunmaları gerektiğini vurguladı.",
+    "İşitme Engelliler Okulu yönetimi, konuyla ilgili olarak Kıbrıs Radyo Televizyon Kurumu'nun yanı sıra İçişleri Bakanlığı Genel Müdürü ve Araştırma, İnovasyon ve Dijital Politika Müsteşarı ile de görüşmeler gerçekleştirdi. Bu temasların tüm televizyon kanallarını kapsayacak şekilde devam edeceği ve yapıcı bir iş birliği geliştirilmesinin hedeflendiği açıklandı.",
+    "Teknolojik imkanların hızla geliştiği bir dönemde, toplumun bir kesiminin bilgiye, kültüre ve eğlenceye erişiminin kısıtlı kalmasının kabul edilemez olduğunu belirten Evangelu, bu alandaki eksikliklerin giderilmesi için kararlılıkla çalışmaya devam edeceklerini kaydetti."
+   ],
+   "n": [
+    "İşitme engelli bireylerin haber ve eğlence programlarına erişiminin temel bir hak olduğu vurgulanıyor.",
+    "Televizyon kanallarının erişilebilirlik konusunda yasal yükümlülükleri olduğu hatırlatılıyor.",
+    "Kamu ve özel yayıncılıkta işaret dili kullanımının yaygınlaştırılması hedefleniyor."
+   ],
+   "t": "2026-12-17T16:21:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576789/kofos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-boikm7"
+   ]
+  },
   {
    "id": "gn-110fkn4",
    "kat": "Güney",
@@ -5113,78 +5186,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-k8j5ae"
-   ]
-  },
-  {
-   "id": "gn-178clrj",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Başkanı Hristodulidis'ten AB'nin Türkiye kararına ilişkin açıklama",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, Avrupa Birliği Genel İşler Konseyi'nin Türkiye'nin üyelik sürecine dair sonuç bildirgesinin Ankara'ya güçlü bir mesaj verdiğini belirtti.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Avrupa Birliği Genel İşler Konseyi tarafından Türkiye'nin olası üyelik süreci hakkında alınan kararların Ankara'ya yönelik net bir mesaj niteliği taşıdığını ifade etti. Hristodulidis, Avrupa Birliği liderlerinin bu sonuçları akşam saatlerinde gerçekleştirilecek Avrupa Konseyi zirvesinde onaylamaya hazırlandığını belirtti.",
-    "Salı günü ulaşılan sonuçlar ışığında Avrupalı liderlerin, Avrupa Birliği ile Türkiye arasındaki ilişkiler ile Kıbrıs sorunu arasındaki bağlantıyı en kesin ifadelerle yeniden teyit edeceklerini vurgulayan Hristodulidis, bu durumun önemine dikkat çekti. Hristodulidis, Kıbrıs sorununun çözüm biçimine yapılan açık atfın, Türkiye'nin Avrupa Birliği ile ilişkilerinde ilerleme kaydetmek istemesi durumunda Kıbrıs konusunda somut adımlar atması gerektiğini gösterdiğini savundu.",
-    "Avrupa Birliği ile Türkiye arasındaki ilişkilerde ilerleme kaydedilmesini arzuladıklarını belirten Hristodulidis, bu sürecin Türkiye'nin atacağı adımlara bağlı olduğunu yineledi. Salı günü yayınlanan konsey sonuçları, Türkiye ile ilgili bölümde oldukça kısa ifadeler içerdi ve Birleşmiş Milletler'in Kıbrıs'ta müzakerelerin yeniden başlamasına yönelik devam eden çabalarının memnuniyetle karşılandığını belirtti.",
-    "Konsey sonuçlarında, Kıbrıs sorununun çözümünün Birleşmiş Milletler tarafından kabul edilen çerçeve içerisinde gerçekleşmesi gerektiği vurgulandı. Ayrıca bu çözümün, ilgili tüm Birleşmiş Milletler Güvenlik Konseyi kararlarıyla uyumlu olması gerektiği ifade edildi.",
-    "Bildirgede, çözümün Avrupa Birliği'nin üzerine kurulduğu ilkeler ve müktesebat ile uyumlu olması gerektiğinin altı çizildi. Konsey, Türkiye'nin bu konudaki yapıcı katılımının çözüm süreci için temel teşkil etmeye devam ettiğini yineledi."
-   ],
-   "n": [
-    "Avrupa Birliği'nin Türkiye ile ilişkileri Kıbrıs sorunundaki gelişmelere bağlayan tutumunu netleştirmesi.",
-    "Kıbrıs sorununun çözümünde Birleşmiş Milletler parametrelerine ve Avrupa Birliği müktesebatına yapılan vurgunun önemi."
-   ],
-   "t": "2026-12-16T21:13:57.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/2026-11-26T081842Z_1873077919_RC2KVOAXOAGR_RTRMADP_3_EU-SUMMIT.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-178clrj"
-   ]
-  },
-  {
-   "id": "gn-1o6pm2z",
-   "kat": "Güney",
-   "b": "Dimitris Baros, Doğrudan Demokrasi hareketinden ayrıldığını duyurdu",
-   "s": "Rum Temsilciler Meclisi'nde yaşanan gerginlik ve 2027 bütçe oylamasının ardından milletvekili Dimitris Baros, Doğrudan Demokrasi partisinden istifa ettiğini açıkladı.",
-   "p": [
-    "Rum Temsilciler Meclisi milletvekili Dimitris Baros, sosyal medya üzerinden paylaştığı bir video ile Doğrudan Demokrasi hareketinden ayrıldığını resmen duyurdu. Bu karar, 16 Aralık 2026 Çarşamba günü meclis koridorlarında meslektaşı Yannis Lauris ile yaşadığı sert tartışmanın hemen ardından geldi.",
-    "Yaşanan gerginlik, 2027 yılı devlet bütçesinin oylanmasının hemen sonrasında gerçekleşti. Tartışmanın büyümesi üzerine meclis güvenliği müdahale etmek zorunda kaldı. Olayın ardından Baros'un partiden ayrılma kararı, meclisteki siyasi dengeler açısından yeni bir dönemi başlattı.",
-    "Parti içindeki huzursuzluk aslında Salı günü başlayan bütçe görüşmeleri sırasında gün yüzüne çıkmıştı. Baros, genel kurul kürsüsünde yaptığı konuşma sırasında hazırladığı metni yırtmış ve ardından üzerinde İsa Mesih figürü bulunan bir sancak açmıştı. Bu eylem, parti içerisinde büyük bir rahatsızlığa neden olmuştu.",
-    "Edinilen bilgilere göre, Baros'un meclis kürsüsündeki bu tavrı ve ardından televizyona verdiği demeçler, Doğrudan Demokrasi yönetimi tarafından hoş karşılanmadı. Baros'un aslında Çarşamba günkü oturuma katılmayı planlamadığı, ancak bütçe oylaması öncesinde meclise gelmeyi tercih ettiği belirtildi.",
-    "Oylama sonrasında Yannis Lauris ile yaşadığı sözlü tartışma zirve noktasına ulaştı. Tartışma esnasında Baros'un Doğrudan Demokrasi'nin meclisteki ofisinin dışında kilitli kalması, tepkilerin daha da büyümesine ve güvenlik görevlilerinin devreye girmesine yol açtı.",
-    "Dimitris Baros'un istifası, Doğrudan Demokrasi hareketinin meclisteki varlığı ve gelecekteki siyasi duruşu açısından belirsizlik yarattı. Şimdi gözler, parti liderliğinin bu gelişme karşısında nasıl bir tavır alacağına çevrilmiş durumda."
-   ],
-   "n": [
-    "Rum meclisindeki siyasi gruplar arasındaki iç çatışmaların yasama sürecine etkisini göstermesi açısından önemlidir.",
-    "Bir milletvekilinin meclis kürsüsündeki sembolik eylemlerinin parti içi disiplini nasıl bozduğunu gözler önüne sermektedir.",
-    "2027 bütçesi gibi kritik bir oylama sonrası yaşanan güvenlik müdahalesi, meclis içi huzurun ne kadar kırılgan olduğunu kanıtlamaktadır."
-   ],
-   "t": "2026-12-16T21:08:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576303/mparos_xristos.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1o6pm2z"
-   ]
-  },
-  {
-   "id": "gh-z77qvq",
-   "kat": "Kıbrıs",
-   "b": "KIB-TEK Başkanı Gürsel Uzun'dan elektrik tedariki açıklaması",
-   "s": "Kıbrıs Türk Elektrik Kurumu Yönetim Kurulu Başkanı Gürsel Uzun, yakıt stoklarının yeterli seviyede olduğunu ve enerji kesintisi beklenmediğini açıkladı.",
-   "p": [
-    "Kıbrıs Türk Elektrik Kurumu (KIB-TEK) Yönetim Kurulu Başkanı Gürsel Uzun, Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) yakıt stoklarının azaldığına dair kamuoyunda yer alan tartışmalara açıklık getirdi. Uzun, mevcut kaynakların enerji üretiminin kesintisiz devam etmesi için yeterli olduğunu vurguladı.",
-    "Türkiye ile KKTC arasında yürütülen iş birliği kapsamında, enerji üretimi için gerekli olan yakıtın nakliye masraflarının Türkiye tarafından üstlenildiğini belirten Uzun, bu desteğin kurum için büyük önem taşıdığını ifade etti. Bu destek sayesinde ülkede herhangi bir enerji sıkıntısı yaşanmasının beklenmediğini dile getirdi.",
-    "Bir televizyon programına canlı bağlantı ile katılan Gürsel Uzun, elektrik üretiminde kullanılan yakıtın devletler arası yapılan özel bir anlaşma çerçevesinde temin edildiğini hatırlattı. Taşımacılık ücretlerinin Türkiye tarafından KIB-TEK'e destek amacıyla karşılandığını yineleyen Uzun, tedarik zincirindeki güncel durumu paylaştı.",
-    "Bu hafta içerisinde KKTC'ye ulaşması planlanan yakıt sevkiyatının, bölgedeki olumsuz hava koşulları nedeniyle gecikmeli olarak gerçekleşeceğini belirten Uzun, yaşanan bu aksaklığın giderilmesi için gerekli tüm önlemlerin alındığını kaydetti.",
-    "Dizel yakıt miktarında bir miktar azalma olduğunu kabul eden Uzun, buna rağmen depolardaki mevcut stok seviyesinin enerji ihtiyacını karşılamak için yeterli olduğunu belirtti. Uzun, vatandaşların endişe etmemesi gerektiğini ve sürecin yakından takip edildiğini ifade etti."
-   ],
-   "n": [
-    "KKTC'deki enerji arz güvenliğinin mevcut durumu hakkında resmi bir bilgilendirme sunmaktadır.",
-    "Türkiye'nin KIB-TEK'e sağladığı lojistik ve finansal desteğin enerji sürekliliğindeki rolünü ortaya koymaktadır.",
-    "Hava muhalefeti nedeniyle yaşanan yakıt tedariki gecikmesinin enerji üretimine etkisini netleştirmektedir."
-   ],
-   "t": "2026-12-16T20:56:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.EeuEEXdQZ2cZNcVQF0EbXA&pid=News",
-   "gk": "Fotoğraf: dikGAZETE.com",
-   "u": [
-    "z77qvq"
    ]
   }
  ]
