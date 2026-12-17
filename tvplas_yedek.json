@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-17T21:23:05.249Z",
+ "guncel": "2026-12-17T21:51:36.568Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -97,6 +97,28 @@
    ]
   },
   {
+   "id": "gh-gdcgzr",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs'ta Konferans Ligi heyecanı",
+   "s": "Kıbrıs'ta düzenlenen Konferans Ligi futbol müsabakaları futbolseverlerin dikkatini çekiyor.",
+   "p": [
+    "17 Aralık 2026 tarihinde Kıbrıs'ta Konferans Ligi kapsamında futbol karşılaşmaları gerçekleştirildi. Bölgedeki futbol atmosferi, turnuvanın getirdiği rekabetle birlikte hareketlendi.",
+    "Müsabakalar, Kıbrıs'taki futbolseverler tarafından yakından takip edildi. Turnuva, yerel futbol takımlarının uluslararası arenadaki performanslarını sergilemeleri için önemli bir platform oluşturdu.",
+    "Konferans Ligi'nin Kıbrıs ayağındaki maçlar, spor dünyasında günün öne çıkan gelişmeleri arasında yer aldı. Organizasyonun düzenlenmesi, bölgedeki spor altyapısının ve futbol tutkusunun bir yansıması olarak değerlendirildi.",
+    "Turnuva süreci, katılımcı takımların stratejik hamleleri ve oyuncuların saha içindeki performanslarıyla dikkat çekti. Futbolseverler, maçların sonuçlarını ve turnuvanın ilerleyen aşamalarını büyük bir merakla bekliyor."
+   ],
+   "n": [
+    "Kıbrıs'ın uluslararası futbol turnuvalarına ev sahipliği yapma kapasitesini gösterir.",
+    "Bölgedeki futbol kültürünün gelişimi ve spor turizmi açısından önem taşır."
+   ],
+   "t": "2026-12-17T20:38:43.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.B0TUmAE_1LbjH-ZoFXzk1Q&pid=News",
+   "gk": "Fotoğraf: Idaho Press",
+   "u": [
+    "gdcgzr"
+   ]
+  },
+  {
    "id": "gh-1uof8fi",
    "kat": "Kıbrıs",
    "b": "Mevlana Celaleddin Rumi'nin 753. vuslat yıl dönümü KKTC'de anıldı",
@@ -139,6 +161,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1xqpn47"
+   ]
+  },
+  {
+   "id": "gh-1kd1wxj",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs Gazisi Emekli Deniz Yüzbaşı Cafer Yıldız son yolculuğuna uğurlandı",
+   "s": "Ordu'nun Fatsa ilçesinde yaşayan ve Samsun'da tedavi gördüğü hastanede hayatını kaybeden Kıbrıs Gazisi emekli Deniz Yüzbaşı Cafer Yıldız, düzenlenen törenle toprağa verildi.",
+   "p": [
+    "Ordu'nun Fatsa ilçesinde ikamet eden 78 yaşındaki Kıbrıs Gazisi emekli Deniz Yüzbaşı Cafer Yıldız, bir süredir tedavi gördüğü Samsun'daki hastanede yaşamını yitirdi. Vefatıyla sevenlerini yasa boğan Yıldız için Fatsa ilçesinde resmi bir cenaze töreni tertip edildi.",
+    "Merhum gazi için Fatsa Orta Büyük Camii'nde öğle namazına müteakip cenaze namazı kılındı. Törene Ordu Valisi Muammer Erol, Fatsa Kaymakamı Mustafa Ünver Böke ve Fatsa Belediye Başkanı İbrahim Etem Kibar katılım sağladı.",
+    "Cenaze merasiminde devlet erkanının yanı sıra Aile ve Sosyal Hizmetler İl Müdürü Harun Tan da hazır bulundu. Çok sayıda vatandaşın da katıldığı törende, gazi Cafer Yıldız'a son görev yerine getirildi.",
+    "Kılınan cenaze namazının ardından Yıldız'ın naaşı, Fatsa ilçesine bağlı Bolaman Mahallesi'ndeki Kömürlük mevkisine götürüldü. Emekli Deniz Yüzbaşı Cafer Yıldız, buradaki aile kabristanlığında dualar eşliğinde defnedildi."
+   ],
+   "n": [
+    "Kıbrıs Barış Harekâtı'nda görev almış bir gazinin vefatı, bölgedeki vatanseverlik bilincinin ve tarihsel hafızanın korunması açısından önem taşıyor.",
+    "Düzenlenen resmi tören, devletin kahraman gazilerine gösterdiği vefa ve saygının bir yansıması olarak öne çıkıyor."
+   ],
+   "t": "2026-12-17T20:26:32.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.WDPhrv-q1eUjxmnYfpH_IQ&pid=News",
+   "gk": "Fotoğraf: Fatsa Gazetesi",
+   "u": [
+    "1kd1wxj"
    ]
   },
   {
@@ -5130,54 +5174,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-a7tec3"
-   ]
-  },
-  {
-   "id": "gn-q5u2wf",
-   "kat": "Güney",
-   "b": "Baf'ta trafik kazası: Araç devrildi, 24 yaşındaki sürücü hastaneye kaldırıldı",
-   "s": "Baf'ta gece saatlerinde meydana gelen trafik kazasında bir araç devrildi, 24 yaşındaki sürücü hastanede tedavi altına alındı.",
-   "p": [
-    "Baf bölgesinde 17 Aralık 2026 tarihinde gece yarısından kısa bir süre sonra ciddi bir trafik kazası yaşandı. Baf Mezarlığı yakınlarında meydana gelen kazada, 24 yaşındaki Kıbrıslı Rum bir sürücü yaralandı.",
-    "Baf Trafik Şubesi tarafından yürütülen ilk incelemelere göre, 24 yaşındaki sürücü henüz belirlenemeyen bir nedenle aracının direksiyon hakimiyetini kaybetti. Kontrolden çıkan araç, önce Kıbrıs Elektrik Kurumu'na (AHK) ait bir destek direğine çarptı, ardından takla atarak devrildi.",
-    "Kazanın ardından olay yerine intikal eden ekipler tarafından Baf Genel Hastanesi'ne kaldırılan sürücünün hafif yaralandığı ve tedbir amaçlı olarak hastanede müşahede altına alındığı bildirildi. Araçta yolcu olarak bulunan 28 yaşındaki yabancı uyruklu kadın ise ilk müdahalesinin ardından taburcu edildi.",
-    "Kazanın ardından polis ekipleri tarafından sürücüye alkol ve uyuşturucu testleri uygulandı. Yapılan her iki testin de sonucunun sıfır olduğu ve sürücünün alkollü veya uyuşturucu etkisi altında olmadığı tespit edildi.",
-    "Baf Trafik Şubesi, kazanın meydana geliş nedenlerini ve koşullarını aydınlatmak amacıyla başlattığı soruşturmayı sürdürüyor. Olayla ilgili detaylı incelemeler devam ediyor."
-   ],
-   "n": [
-    "Bölgedeki trafik güvenliği ve gece saatlerinde yaşanan kazaların önlenmesi açısından önem taşımaktadır.",
-    "Sürücülerin dikkat dağınıklığı ve direksiyon hakimiyeti kaybı gibi risk faktörlerine karşı farkındalık oluşturmaktadır."
-   ],
-   "t": "2026-12-17T06:57:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576402/nosokomio.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-q5u2wf"
-   ]
-  },
-  {
-   "id": "gn-w7rxc4",
-   "kat": "Güney",
-   "b": "Lefkoşa'nın ara bölgesinde planetaryum: Under One Sky festivali",
-   "s": "Lefkoşa'nın ara bölgesindeki Ledra Palace'ta düzenlenecek olan Under One Sky festivali, astronomi ve çevre temalarıyla iki toplumu bir araya getiriyor.",
-   "p": [
-    "Kıbrıs'ın iki toplumu arasındaki iş birliğini, astronomi ve çevre bilinciyle birleştirmeyi hedefleyen 'Under One Sky' adlı iki toplumlu festival, 19 Aralık 2026 Cumartesi günü gerçekleştirilecek. Etkinlik, Lefkoşa'nın ara bölgesinde bulunan Goethe Enstitüsü ve Ledra Palace'ta düzenlenecek.",
-    "Saat 17.00 ile 21.00 arasında sürecek olan festivalde, Kıbrıs'ın dört bir yanından gelen yedi genç, bölünmüş başkentin kalbine bir planetaryum kuracak. Etkinliğe giriş ücretsiz olacak, ancak her ziyaretçinin underonesky.space internet sitesi üzerinden bireysel olarak kayıt yaptırması gerekecek.",
-    "Program, saat 17.00'de Goethe Enstitüsü'nde ışık kirliliği ve yapay aydınlatmanın gece gökyüzüne etkileri üzerine yapılacak bir tartışma ile başlayacak. Dimitra Hasiku, Sedat İzcan ve Hristos Haralambus'un sunum yapacağı bu oturumun ardından, Çevre Teknik Komitesi temsilcileri bir konuşma gerçekleştirecek. Saat 17.45'ten itibaren ise katılımcılar, çevre örgütlerinin temsilcileriyle yapay ışıklandırmanın Kıbrıs'taki yaban hayatına etkileri üzerine görüşme fırsatı bulacak.",
-    "Festivalin en dikkat çekici bölümü saat 18.00'de Ledra Palace'ta başlayacak olan özel şişme planetaryum gösterileri olacak. Toplamda 20'şer dakikalık altı seans düzenlenecek; bu gösterilerin ikisi Yunanca, ikisi Türkçe ve ikisi İngilizce dillerinde yapılacak. Ziyaretçiler, üç dilde sunulan bu özel gösterimlerle Kıbrıs'ta nesilden nesile aktarılan yıldız hikayelerini keşfedecek.",
-    "Aynı alanda astronomi grupları ve sivil toplum kuruluşları için stantlar kurulacak. Hava koşullarının uygun olması durumunda, saat 18.00'den itibaren Goethe Enstitüsü'nün bahçesinde teleskoplarla gece gökyüzü gözlemleri yapılacak. Kapalı alanlardaki etkinlikler ise hava durumundan bağımsız olarak planlandığı şekilde devam edecek.",
-    "Under One Sky festivali, UNFICYP'in British Council iş birliğiyle yürüttüğü '2026 BM Gençlik Çevre ve Barış Şampiyonları' programı kapsamında düzenleniyor. Etkinlik, gençlerin katılımını, çevre duyarlılığını ve barış içinde bir arada yaşamayı teşvik etmeyi amaçlıyor."
-   ],
-   "n": [
-    "İki toplum arasındaki iletişimi bilimsel ve çevresel bir temelde güçlendirmeyi amaçlıyor.",
-    "Gençlerin barış ve çevre konularındaki inisiyatiflerini destekleyen uluslararası bir projeye dayanıyor.",
-    "Lefkoşa'nın ara bölgesinde nadir görülen kültürel ve bilimsel bir etkileşim alanı yaratıyor."
-   ],
-   "t": "2026-12-17T06:46:46.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Under_One_Sky_Festival.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-w7rxc4"
    ]
   }
  ]
