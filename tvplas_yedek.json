@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-17T08:29:08.518Z",
+ "guncel": "2026-12-17T08:40:01.989Z",
  "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-3e6p4v",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik kesintilerinin son çare olduğu açıklandı",
+   "s": "Kıbrıs İletim Sistemi İşletmecisi, 8 Aralık 2026'da uygulanan dönüşümlü elektrik kesintilerinin şebeke güvenliğini sağlamak adına son çare olarak devreye sokulduğunu bildirdi.",
+   "p": [
+    "Kıbrıs İletim Sistemi İşletmecisi (DSMK), 8 Aralık 2026 tarihinde yürürlüğe koyduğu dönüşümlü elektrik kesintilerinin şebekenin güvenli işleyişini korumak adına zorunlu bir son çare önlemi olduğunu duyurdu. Yapılan açıklamada; santral bakımları, eski geleneksel üretim ünitelerinde meydana gelen beklenmedik arızalar ve aşırı hava sıcaklıklarının yarattığı yüksek tüketim talebinin bir araya gelerek mevcut tüm operasyonel marjları tükettiği kaydedildi.",
+    "Elektrik iletim sisteminin üretim ile tüketim arasında kesintisiz bir dengeye ihtiyaç duyduğunu belirten yetkililer, yenilenebilir enerji kaynaklarının hava koşullarına bağımlı olması ve istendiği an kontrol edilememesi nedeniyle gece talebinin termik santrallerle karşılandığını hatırlattı. Güneş enerjisi santrallerinin gece elektrik üretememesi nedeniyle konvansiyonel santrallere bağımlılığın sürdüğü ifade edilirken, gelecekte bu ihtiyacın bir kısmının depolama sistemleri aracılığıyla sağlanabileceği aktarıldı.",
+    "Güney Kıbrıs'taki mevcut konvansiyonel üretim ünitelerinin 1981 ile 2010 yılları arasında kurulduğuna dikkat çekilen açıklamada, bu santrallerin yüksek arıza riski barındırdığı kaydedildi. Yenilenebilir enerjinin şebekeye daha fazla dahil olması sebebiyle konvansiyonel ünitelerin sık sık devreye alınıp devreden çıkarılmasının teknik riskleri artırdığı, arızaların büyüklüğünün, eş zamanlı gerçekleşme ihtimalinin ve onarım sürelerinin önceden kesin olarak tahmin edilmesinin imkânsız olduğu bildirildi.",
+    "Santral bakımlarının güvenlik gereksinimleri, üretici firma garantileri ve arızaların önüne geçilmesi adına zorunlu olduğu, bu işlemlerin genellikle birkaç haftadan bir veya iki aya kadar uzayabildiği belirtildi. İletim Kuralları (T4) uyarınca yıllık bakım programının her yıl 20 Aralık tarihine kadar DSMK tarafından onaylandığı, çalışmaların sadece ilkbahar ve sonbahar aylarıyla sınırlandırılamayacağı gibi başladıktan sonra aniden kesintiye uğratılmasının da mümkün olmadığı vurgulandı.",
+    "DSMK, üretim planlamasının en büyük ünitenin devreden çıkması ihtimaline karşı yeterli rezerv bulundurma hedefiyle hazırlandığını ve Avrupa'daki tüm iletim operatörlerinin uyguladığı ortak metodolojiye dayandığını belirtti. Değerlendirmelerde geçmiş yıllara ait en az 3 ila 5 farklı iklim senaryosunun kullanıldığı aktarılırken; planlı bakımlar, öngörülemeyen teknik arızalar ve aşırı hava koşullarının aynı anda yaşanmasının şebeke esnekliğini ortadan kaldırdığı kaydedildi. Kurum, tüketicilerin yaşadığı mağduriyeti anladıklarını ve kesintilerin sistemin çökmesini engellemek için kaçınılmaz bir tedbir olarak uygulandığını yineledi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta şebeke güvenliğini korumak için uygulanan dönüşümlü kesintilerin teknik gerekçeleri kamuoyuyla paylaşıldı.",
+    "1981-2010 yıllarından kalma eski termik santrallerin yarattığı kırılganlık ve kış şartlarındaki aşırı talep baskısı gözler önüne serildi.",
+    "Yenilenebilir enerjinin gece saatlerindeki yetersizliği ve depolama altyapısının eksikliğinin enerji arzında oluşturduğu riskler netleşti."
+   ],
+   "t": "2026-12-17T08:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576445/reuma_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-3e6p4v"
+   ]
+  },
+  {
+   "id": "gn-1ewn0xu",
+   "kat": "Güney",
+   "b": "Mitsero'daki asfalt tesisi için Avrupa İnsan Hakları Mahkemesi süreci",
+   "s": "Mitsero bölgesindeki asfalt tesisi inşaatına karşı çıkan köyler, çalışmaların kapsamının aşılması durumunda Avrupa İnsan Hakları Mahkemesi'ne (AİHM) yeniden başvurmaya hazırlanıyor.",
+   "p": [
+    "Mitsero bölgesinde kurulması planlanan asfalt tesisiyle ilgili tartışmalar devam ederken, bölgedeki köylerden oluşan topluluk, inşaat çalışmalarının sadece hafriyat ve kazı işlemleriyle sınırlı kalması gerektiğini vurguladı. Köyler, çalışmaların bu kapsamı aşması durumunda Avrupa İnsan Hakları Mahkemesi'ne (AİHM) yeni bir geçici tedbir talebiyle başvuracaklarını açıkladı.",
+    "AİHM, 2 Aralık tarihinde aldığı kararla, Güney Kıbrıs hükümetinden ve Başsavcılıktan gelen güvenceleri dikkate alarak geçici tedbir uygulamama kararı vermişti. Hükümet yetkilileri, bölgedeki çalışmaların sadece zemin düzenlemesi amacıyla yapılan hafriyat ve kazı işlerinden ibaret olduğunu ve geri dönülemez bir müdahale içermediğini mahkemeye bildirmişti.",
+    "Başsavcılık, AİHM'e gönderdiği yazıda, köylerin İdari İstinaf Mahkemesi'ndeki itirazlarının haklı bulunması halinde, ilgili idari işlemin iptal edileceğini ve yönetimin mahkeme kararına uyacağını taahhüt etti. Ayrıca, İdari İstinaf Mahkemesi'nin kararının 2 Kasım tarihinden itibaren iki ila iki buçuk ay içerisinde, yani Ocak 2027 içerisinde açıklanmasının beklendiği belirtildi.",
+    "Köyler, daha önce yerel mahkemelerde geçici koruma taleplerinden sonuç alamayınca 17 Kasım'da AİHM'in 39. Kuralı kapsamında acil süreçle geçici tedbir talebinde bulunmuştu. Bölge sakinleri, tesisin çevre ve insan sağlığı üzerindeki risklerini gerekçe göstererek, Avrupa'nın önleme ve ihtiyat ilkelerine atıfta bulunmuştu.",
+    "AİHM, 19 Kasım'da talebi incelemeye almış ve hükümetten inşaatın durumu ile olası bir iptal kararının sonuçları hakkında bilgi istemişti. Köy temsilcileri, bu sürecin çevresel hakların savunulması açısından emsal teşkil edebilecek önemli bir adım olduğunu ifade etti."
+   ],
+   "n": [
+    "Bölge halkının çevre ve sağlık üzerindeki endişelerini uluslararası yargı düzeyine taşıması açısından kritik bir gelişmedir.",
+    "Hükümetin AİHM'e verdiği taahhütlerin, yerel mahkeme süreci üzerindeki bağlayıcılığı ve denetimi açısından önem arz etmektedir."
+   ],
+   "t": "2026-12-17T08:28:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576443/diamartyria_anotato_mitsero_kype.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ewn0xu"
+   ]
+  },
   {
    "id": "gn-13kh5mj",
    "kat": "Güney",
@@ -47,6 +94,28 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-senqgy"
+   ]
+  },
+  {
+   "id": "gn-1bfik3m",
+   "kat": "Güney",
+   "b": "Hristodulidis önerdi, Meloni AB liderleri ve Modi ile selfie çekti",
+   "s": "Brüksel'deki AB-Hindistan zirvesinde Rum Yönetimi Başkanı Nikos Hristodulidis'in önerisiyle İtalya Başbakanı Giorgia Meloni, aralarında Narendra Modi ve Emmanuel Macron'un da bulunduğu liderlerle grup özçekimi yaptı.",
+   "p": [
+    "Avrupa Birliği ile Hindistan arasında serbest ticaret anlaşmasının imzalanması vesilesiyle Brüksel'de bir araya gelen liderler arasında samimi anlar yaşandı. Çarşamba akşamı düzenlenen etkinlikte, Rum Yönetimi Başkanı Nikos Hristodulidis'in teşviki üzerine İtalya Başbakanı Giorgia Meloni, Avrupalı mevkidaşları ve Hindistan Başbakanı Narendra Modi ile birlikte bir grup özçekimi gerçekleştirdi.",
+    "Nikos Hristodulidis'in anı ölümsüzleştirme çağrısının ardından İtalya Başbakanı Giorgia Meloni cep telefonunu çıkardı. Çevrelerindeki diğer liderler de çağrıya katılarak gülümseyerek objektife poz verdi.",
+    "Meloni'nin çektiği fotoğrafta Fransa Cumhurbaşkanı Emmanuel Macron, Avrupa Komisyonu Başkanı Ursula von der Leyen ve Hindistan Başbakanı Narendra Modi de yer aldı. Diplomatik protokolün resmi havasından uzak bu rahat anlar, geleneksel aile fotoğrafı çekiminin hemen ardından ve AB liderlerinin Modi ile yiyeceği akşam yemeği öncesinde gerçekleşti.",
+    "Liderlerin bir araya geldiği bu anlar salondaki foto muhabirleri ve televizyon kameraları tarafından kaydedildi. Ortaya çıkan görüntüler kısa sürede uluslararası basında ve sosyal medyada geniş yankı uyandırdı."
+   ],
+   "n": [
+    "AB ve Hindistan arasındaki tarihi serbest ticaret anlaşması zirvesinde diplomatik protokolün dışına çıkan samimi bir an yaşandı.",
+    "Rum Yönetimi Başkanı Nikos Hristodulidis'in girişimiyle liderler bir araya gelerek birlik pozu verdi."
+   ],
+   "t": "2026-12-17T08:02:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576442/selfi_meloni_xristodulidhs2.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1bfik3m"
    ]
   },
   {
@@ -403,31 +472,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-w7rxc4"
-   ]
-  },
-  {
-   "id": "gh-1sprqbs",
-   "kat": "Kıbrıs",
-   "b": "Cumhurbaşkanı Erhürman: Yeni dönemde önümüzde yapacak çok iş var",
-   "s": "Genel ve yerel seçimlerin ardından yeni bir dönemin başladığını belirten Cumhurbaşkanı Tufan Erhürman, toplumsal sorunların çözümü için kapsayıcı bir zihniyet değişimi ve dayanışma çağrısında bulundu.",
-   "p": [
-    "Cumhurbaşkanı Tufan Erhürman, genel ve yerel seçimlerin tamamlanmasıyla birlikte başlayan yeni siyasi sürece dair yazılı bir açıklama yayımladı. Seçimlerde mazbatalarını alan tüm seçilmişleri tebrik eden Erhürman, Kıbrıs Türk halkının sergilediği demokratik olgunluğun gurur verici olduğunu ifade etti.",
-    "Seçim sürecinde görev alan Yüksek Seçim Kurulu başta olmak üzere tüm siyasi partilere ve emeği geçen herkese teşekkürlerini ileten Erhürman, kurumların güçlendirilmesi için azami gayret gösterilmesi gerektiğini vurguladı. Ülkenin çözüm bekleyen pek çok sorunu olduğunu hatırlatan Erhürman, \"Hiç de kolay bir dönem değil. Önümüzde yapacak çok iş var\" değerlendirmesinde bulundu.",
-    "Halkın yorgun olduğunu ve değişim beklentisi taşıdığını belirten Cumhurbaşkanı, bu değişimin ancak sabır, soğukkanlılık ve kararlılıkla mümkün olabileceğini kaydetti. Umutsuzluk aşılayan yaklaşımları eleştiren Erhürman, değişimin sadece siyasetle sınırlı kalmaması gerektiğini, her kademede liyakat ve eğitimin ön plana çıkarılmasının şart olduğunu belirtti.",
-    "Toplumun farklı kesimlerinin kendi içine kapanmasının ilerlemeyi engellediğini ifade eden Erhürman, kapsayıcı bir zihniyet değişimine ihtiyaç duyulduğunu dile getirdi. Siyasi ve ideolojik farklılıkların korunması gerektiğini savunan Erhürman, eleştiri ve özeleştirinin demokrasinin vazgeçilmez unsurları olduğunu hatırlattı.",
-    "Kişisel meselelerin yerine toplumsal çıkarların önceliklendirilmesi gerektiğini belirten Erhürman, farklılıklara rağmen dayanışmanın mümkün olduğunu vurguladı. Cumhurbaşkanlığının yeni dönemde de hükümet, muhalefet, belediyeler, muhtarlıklar ve sivil toplum örgütleriyle iş birliği içinde çalışmaya hazır olduğunu ifade etti.",
-    "Erhürman, \"Cumhurbaşkanlığı, bugüne kadar olduğu gibi bundan sonra da, hiç kimsenin siyasi görüşüne bakmadan, hükümetiyle, muhalefetiyle, belediyeleriyle, muhtarlıklarıyla, kurumlarıyla, sivil toplum örgütleriyle dayanışma içinde, birlikte çalışmaya hazır\" ifadelerini kullandı. Görev üstlenen herkesin toplumun bütününü gözetmesi gerektiğini belirten Erhürman, tüm çalışmaların çocukların ve gençlerin daha iyi koşullarda yaşaması, dünyayla buluşması ve rekabet edebilmesi için yapılması gerektiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Seçim sonrası yeni siyasi dönemin yol haritası ve Cumhurbaşkanlığı'nın iş birliği vizyonunu ortaya koyması açısından önem taşıyor.",
-    "Toplumsal kutuplaşmanın aşılması ve liyakat odaklı bir yönetim anlayışının benimsenmesi yönündeki çağrıları içeriyor.",
-    "Gençlerin geleceği ve ülkenin rekabet gücünün artırılması adına atılacak adımların önceliklendirilmesi gerektiğini vurguluyor."
-   ],
-   "t": "2026-12-17T06:45:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/11/erhurman-turkiye-ile-askeri-guc-dengesi-kuramazsiniz.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1sprqbs"
    ]
   },
   {
