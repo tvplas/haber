@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-17T08:06:16.774Z",
+ "guncel": "2026-12-17T08:29:08.518Z",
  "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-13kh5mj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik kesintilerinin perde arkası: Üç kritik etken rezervleri tüketti",
+   "s": "Güney Kıbrıs İletim Sistemi Operatörü, 8 Aralık'ta yaşanan dönüşümlü elektrik kesintilerinin planlı bakımlar, beklenmeyen santral arızaları ve aşırı hava koşullarına bağlı yüksek tüketimin birleşmesiyle meydana geldiğini duyurdu.",
+   "p": [
+    "Güney Kıbrıs İletim Sistemi Operatörü (DSMK), 8 Aralık 2026 tarihinde ada genelinde uygulanan dönüşümlü elektrik kesintilerinin gerekçelerine ilişkin kapsamlı bir açıklama yayımladı. Açıklamada, kesintiler nedeniyle tüketicilerin yaşadığı mağduriyet kabul edilirken, elektrik kesintisi uygulamasının sistemin kararlılığını ve güvenli işleyişini korumak adına başvurulan bir son çare olduğu vurgulandı. Şebekenin güvenle ayakta kalabilmesi için elektrik üretimi ile tüketimi arasında her an kesintisiz bir denge sağlanmasının zorunlu olduğu hatırlatıldı.",
+    "Yenilenebilir enerji kaynaklarından sağlanan üretimin doğrudan hava şartlarına bağlı olduğunu belirten iletim operatörü, bu üretimin sistem ihtiyaçlarına göre anlık olarak artırılıp azaltılamadığına dikkat çekti. Güneş enerjisi üretiminin gece saatlerinde tamamen sıfıra inmesi sebebiyle akşam ve gece saatlerindeki tüketimin neredeyse bütünüyle geleneksel termik santraller tarafından karşılanmak zorunda kaldığı aktarıldı. Gelecekte bu açığın, kurulacak kapasiteye bağlı olarak enerji depolama sistemleri yardımıyla kısmen dengelenebileceği kaydedildi.",
+    "Üretim yeterliliği önündeki bir diğer büyük engelin ise Güney Kıbrıs'taki mevcut termik santrallerin yaşlılığı olduğu ifade edildi. 1981 ile 2010 yılları arasında kurulan bu ünitelerin beklenmeyen arıza risklerinin oldukça yüksek olduğu, yenilenebilir enerjinin sisteme dahil olmasıyla bu santrallerin sık sık devreye alınıp devreden çıkarılmasının arıza ihtimalini daha da tetiklediği bildirildi. Oluşabilecek arızaların zamanlamasının, ciddiyet derecesinin, aynı anda gerçekleşme ihtimalinin ve tamir sürelerinin önceden kesin bir şekilde kestirilmesinin imkânsız olduğu vurgulandı.",
+    "Santrallerdeki bakım faaliyetlerinin güvenlik gerekçeleri, üretici garanti koşulları ve arıza riskini asgariye indirmek amacıyla zorunlu olduğuna işaret edildi. Genellikle bir ile iki ay süren, kimi durumlarda ise birkaç haftadan birkaç aya kadar yayılabilen bakım süreçlerinin yalnızca ilkbahar ve sonbahar aylarıyla sınırlandırılamayacağı, başlamış olan bakımların da derhal durdurulamayacağı kaydedildi. İletim Kuralları çerçevesinde yıllık bakım programının her yıl 20 Aralık tarihine kadar onaylandığı, acil işlerin incelendiği ve üretici ile imalatçının onay vermesi durumunda çalışmaların ertelenme olanaklarının da değerlendirildiği belirtildi.",
+    "DSMK, üretim planlaması ile bakım onaylarının en büyük ünitenin devreden çıkması durumunda dahi sistemi ayakta tutacak rezervi korumayı hedeflediğini ve tüm Avrupa operatörlerinin uyguladığı ortak metodolojiye göre şekillendirildiğini aktardı. Operatör açıklamasında, 'Planlı bakımların, beklenmeyen arızaların ve aşırı sıcaklıklar sebebiyle fırlayan talebin aynı anda bir araya gelmesi mevcut marjları tüketmiş, 8 Aralık 2026 tarihinde geçici ve dönüşümlü yük kesintisine gidilmesini kaçınılmaz kılmıştır' değerlendirmesinde bulundu."
+   ],
+   "n": [
+    "Yenilenebilir enerjinin arttığı şebekelerde, depolama sistemleri olmadan gece saatlerinde geleneksel santrallere olan bağımlılığın sürdüğünü gösteriyor.",
+    "Eski termik santrallerin sık sık devreye girip çıkmasının teknik arıza riskini ve şebeke kırılganlığını artırdığını ortaya koyuyor."
+   ],
+   "t": "2026-12-17T08:21:33.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/09/DSMK.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-13kh5mj"
+   ]
+  },
+  {
+   "id": "gn-senqgy",
+   "kat": "Güney",
+   "b": "Mitsero sakinleri asfalt tesisini AİHM'ye taşıdı: İnsan hayatı riski gerekçesi",
+   "s": "Güney Kıbrıs'taki Mitsero sakinleri, bölgelerine kurulması planlanan asfalt tesisinin insan hayatını tehdit ettiği gerekçesiyle Avrupa İnsan Hakları Mahkemesi'ne başvurdu. AİHM, çalışmaların sadece hafriyatla sınırlı olduğu gerekçesiyle şimdilik acil tedbir kararı almadı.",
+   "p": [
+    "Mitsero toplulukları eylem grubu, Mitsero bölgesinde inşa edilmesi planlanan asfalt tesisine karşı insan hayatına yönelik risk gerekçesiyle Avrupa İnsan Hakları Mahkemesi'ne (AİHM) başvurdu. Eylem grubu, fabrikanın yıkıcı ve bozucu niteliğinden kaynaklanan tehlikeleri öne sürerek iç hukuk mahkemelerindeki geçici koruma yollarını tükettikten sonra bu adımı atmak zorunda kaldıklarını ifade etti.",
+    "Bölge sakinleri, Rum Yönetimi'ne karşı geçici tedbir kararı verilebilmesi amacıyla AİHM İçtüzüğü'nün 39. kuralı kapsamındaki acil prosedür çerçevesinde talepte bulundu. Grup, Kasım ayında AİHM'den geçici tedbir uygulanmasını talep ederken, bu acil ve istisnai prosedürün yalnızca doğrudan insan hayatına yönelik risk içeren durumlarda uygulandığına dikkat çekti.",
+    "İlgili sürecin işletilmesini \"çevre haklarının korunması yolunda çok önemli bir adım\" olarak nitelendiren grup, bildikleri kadarıyla benzer nitelikteki bir davada bu prosedürün harekete geçirilmesinin herhangi bir emsali bulunmadığını savundu. AİHM ise Kasım ayında talebin incelenmesini askıya alarak, Rum Yönetimi'nden inşaatın başlayıp başlamadığı ve davanın bölge sakinleri lehine sonuçlanması halinde doğabilecek olası neticeler hakkında 2 Aralık'a kadar yanıt sunmasını istemişti.",
+    "Rum Başsavcılığı'nın sahada devam eden çalışmaların yalnızca toprak ve kazı işlerinden ibaret olduğunu bildirmesinin ardından AİHM, şu aşamada geçici tedbir kararı vermemeyi kararlaştırdı. Rum Başsavcısı yaptığı açıklamada, süren kazıların geri dönülemez bir müdahale oluşturmadığını ve arazinin önceki haline getirilmesinin mümkün olduğunu öne sürdü.",
+    "Bölge sakinleri, sahadaki çalışmaların hafriyat işlerinin ötesine geçmeyeceği taahhüdü altında olduğunu belirterek, aksi bir durum yaşanması halinde derhal AİHM'yi bilgilendireceklerini ve yeni bir geçici tedbir talebinde bulunacaklarını aktardı. Mitsero'da yapılması planlanan asfalt tesisi, sağlık endişeleri nedeniyle geçmişte de yerel halkın sert tepkilerine ve kitlesel eylemlerine neden olmuştu."
+   ],
+   "n": [
+    "Çevre ve insan sağlığı gerekçesiyle AİHM'nin acil koruma prosedürünün devreye sokulması açısından emsal teşkil edebilecek bir hukuki adım atıldı.",
+    "Rum Başsavcılığı, mahkemeye yaptığı bildirimle bölgedeki çalışmaların yalnızca geri döndürülebilir hafriyat işleri olduğunu taahhüt etmiş oldu.",
+    "Bölge halkı, çalışmaların hafriyat aşamasını geçmesi durumunda derhal yeniden AİHM'ye başvurarak süreci uluslararası yargı denetiminde tutmayı sürdürecek."
+   ],
+   "t": "2026-12-17T08:15:45.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/mitsero.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-senqgy"
+   ]
+  },
   {
    "id": "gn-7trtkp",
    "kat": "Güney",
@@ -311,29 +358,6 @@
    ]
   },
   {
-   "id": "gh-2bjmrt",
-   "kat": "Kıbrıs",
-   "b": "Sibel Siber'den ekonomik protokoller için anayasal süreç uyarısı",
-   "s": "Eski Başbakan ve Cumhuriyet Meclisi Başkanı Sibel Siber, Türkiye ile KKTC arasında imzalanacak üç yıllık ekonomik protokollerin Meclis onayından geçmesi gerektiğini belirtti.",
-   "p": [
-    "Eski Başbakan ve Cumhuriyet Meclisi Başkanı Sibel Siber, sosyal medya hesabı üzerinden Türkiye ile KKTC arasında imzalanması planlanan ekonomik ve mali iş birliği protokollerine dair anayasal süreci değerlendirdi. Siber, geçmişten günümüze uygulanan anlaşma modellerinin hukuki boyutlarına dikkat çekti.",
-    "Siber, Türkiye ile KKTC arasındaki ekonomik ve mali iş birliğinin 2001 ile 2019 yılları arasında üç yıllık programlar çerçevesinde yürütüldüğünü anımsattı. 2019 yılından itibaren ise bu modelin yerini bir yıllık anlaşmalara bıraktığını ifade etti.",
-    "Anayasa'nın 90'ıncı maddesine vurgu yapan Siber, süresi bir yılı aşan uluslararası anlaşmaların Cumhuriyet Meclisi'nin onayını gerektirdiğini belirtti. Bir yıllık anlaşmalarda ise sadece Meclis'in bilgilendirilmesinin yeterli olduğunu kaydetti.",
-    "Kendi Cumhuriyet Meclisi Başkanlığı döneminde bu maddeyi gündeme taşıdığını ifade eden Siber, bu girişim sonucunda 2016-2018 yıllarını kapsayan üç yıllık İktisadi ve Mali İşbirliği Anlaşması'nın ilk kez Meclis Genel Kurulu'nda görüşülerek onaylandığını hatırlattı.",
-    "2019 yılından sonra anlaşmaların bir yıllık düzenlenmesi nedeniyle Meclis onayına gerek duyulmadığını belirten Siber, üç yıllık protokollere geri dönülmesi durumunda Anayasa'nın 90'ıncı maddesinin yeniden kritik bir önem kazanacağını vurguladı."
-   ],
-   "n": [
-    "Ekonomik protokollerin yasama denetiminden geçip geçmeyeceği konusundaki anayasal zorunluluğu netleştiriyor.",
-    "Üç yıllık anlaşmaların Meclis onayına tabi olması, şeffaflık ve demokratik denetim açısından önem taşıyor."
-   ],
-   "t": "2026-12-17T06:59:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/04/gorsel-2026-04-14-095603254.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "2bjmrt"
-   ]
-  },
-  {
    "id": "gn-q5u2wf",
    "kat": "Güney",
    "b": "Baf'ta trafik kazası: Araç devrildi, 24 yaşındaki sürücü hastaneye kaldırıldı",
@@ -354,28 +378,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-q5u2wf"
-   ]
-  },
-  {
-   "id": "gh-2mwnpa",
-   "kat": "Kıbrıs",
-   "b": "Geçitkale, Çamlıca ve İskele bölgelerinde planlı elektrik kesintisi",
-   "s": "Kıbrıs Türk Elektrik Kurumu, bakım ve onarım çalışmaları nedeniyle bugün üç bölgede elektrik kesintisi uygulanacağını duyurdu.",
-   "p": [
-    "Kıbrıs Türk Elektrik Kurumu (Kıb-Tek), 17 Aralık 2026 tarihinde Geçitkale, Çamlıca ve İskele bölgelerinde planlı elektrik kesintileri yapılacağını kamuoyuna duyurdu. Söz konusu kesintilerin, bölgedeki şebeke çalışmaları ve altyapı ihtiyaçları doğrultusunda gerçekleştirileceği belirtildi.",
-    "Geçitkale ve Çamlıca köylerini kapsayan kesintinin gerekçesi, hasar gören bir elektrik direğinin yenilenmesi olarak açıklandı. Bu çalışma nedeniyle bugün 10.00 ile 14.00 saatleri arasında Geçitkale köyü, Geçitkale Ağıllar bölgesi ve Çamlıca köyüne elektrik enerjisi verilemeyecek.",
-    "İskele bölgesinde ise elektrik şebekesi üzerinde yürütülecek proje çalışmaları nedeniyle kesintiye gidilecek. Çalışmaların 09.00-12.00 saatleri arasında süreceği ve bu süre zarfında belirli yerleşim yerlerinin etkileneceği bildirildi.",
-    "Kesintiden etkilenecek İskele bölgeleri arasında Noyanlar Site 1, Site 3, Site 5 ve Site 25 yer alıyor. Ayrıca Petek Pastanesi civarı, Çin Evleri, İş Bankası çevresi, Northernland Sitesi civarı, Levent Sitesi civarı ve Arkın Hotel karşısındaki bölgelerde de elektrik kesintisi yaşanacak."
-   ],
-   "n": [
-    "Planlı kesintiler nedeniyle bölge sakinlerinin ve işletmelerin elektrikli cihazlarını korumak adına gerekli önlemleri almaları önem arz etmektedir.",
-    "Kesinti saatleri içerisinde enerji akışı sağlanamayacağı için ilgili bölgelerdeki günlük faaliyetlerin ve iş süreçlerinin bu programa göre planlanması gerekmektedir."
-   ],
-   "t": "2026-12-17T06:51:07.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797490259-4308-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "2mwnpa"
    ]
   },
   {
@@ -525,28 +527,6 @@
    ]
   },
   {
-   "id": "gh-9dulma",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Türk Ticaret Odası'nın yeni başkanı Ali Başman seçildi",
-   "s": "Kıbrıs Türk Ticaret Odası 63. Dönem Oda Meclisi, gerçekleştirdiği ilk toplantıda yeni yönetim kadrosunu belirledi.",
-   "p": [
-    "Kıbrıs Türk Ticaret Odası (KTTO) bünyesinde gerçekleştirilen seçimler sonucunda yeni dönem başkanlığına Ali Başman getirildi. Oda meclisi, 63. dönem çalışmalarına başlamak üzere dün ilk toplantısını gerçekleştirdi.",
-    "Yapılan toplantı neticesinde oda yönetimi için görev dağılımı netleşti. Oda Başkanlığı görevine Ali Başman seçilirken, başkan vekilliği görevlerini Aziz Limasollu ve Ramazan Gündoğdu üstlendi.",
-    "Yönetim Kurulu üyeleri de aynı toplantıda belirlendi. Kurulda görev alacak isimler Ertuğ Şevket, Güliz Kaner, Mustafa Hançerli, Necat Yüksel, Salahi Serakıncı ve Şevsev Ertan olarak açıklandı.",
-    "KTTO tarafından paylaşılan resmi bilgilere göre, 63. Dönem Oda Meclisi'nin ilk toplantısı ile birlikte yeni yönetim kadrosu göreve resmen başlamış oldu."
-   ],
-   "n": [
-    "Kıbrıs Türk iş dünyasının çatı kuruluşu olan KTTO'nun yeni yönetim kadrosunu belirlemesi, ekonomik kararların yönü açısından kritik önem taşıyor.",
-    "Seçilen yeni yönetim, önümüzdeki dönemde ticaret politikalarının ve oda faaliyetlerinin yürütülmesinde belirleyici rol oynayacak."
-   ],
-   "t": "2026-12-17T06:38:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155380.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "9dulma"
-   ]
-  },
-  {
    "id": "gn-xnpztr",
    "kat": "Güney",
    "b": "Polisten Trodos yollarında buzlanma uyarısı",
@@ -566,28 +546,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-xnpztr"
-   ]
-  },
-  {
-   "id": "gh-khpjkn",
-   "kat": "Kıbrıs",
-   "b": "Kuzey Kıbrıs'ta serin hava etkisini sürdürüyor",
-   "s": "KKTC genelinde haftanın dördüncü gününde hava sıcaklıkları 10 ile 12 derece arasında ölçülüyor.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti genelinde haftanın dördüncü gününde serin hava koşulları etkisini göstermeye devam ediyor. Sabah saatlerinde yapılan ölçümlere göre hava sıcaklıkları bölgelere bağlı olarak 10 ile 12 derece arasında değişiklik gösteriyor.",
-    "Bölgesel verilere bakıldığında Lefkoşa ve Lefke'de termometreler 10 dereceyi gösteriyor. Girne'de hava sıcaklığı 11 derece olarak kaydedilirken; Gazimağusa, İskele ve Güzelyurt bölgelerinde ise sıcaklık 12 derece seviyesinde seyrediyor.",
-    "Gün içerisindeki hava durumu tahminlerine göre Lefkoşa ve Gazimağusa'da sıcaklıkların en fazla 13 dereceye kadar yükselmesi bekleniyor. Meteorolojik veriler, günün geri kalanında serin havanın etkisini koruyacağını işaret ediyor.",
-    "Haftanın ilerleyen günlerine dair beklentiler ise hava durumunun değişeceği yönünde. Cuma günü itibarıyla gökyüzünün daha açık olması ve hava koşullarının farklılık göstermesi öngörülüyor."
-   ],
-   "n": [
-    "Bölge sakinlerinin gün boyu devam edecek serin havaya karşı tedbirli olmaları önem taşıyor.",
-    "Hava sıcaklıklarındaki değişimler, günlük planlamalar ve dış mekan aktiviteleri üzerinde etkili olabilir."
-   ],
-   "t": "2026-12-17T06:30:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/kktcde-renkli-hava-durumu-bulteni.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "khpjkn"
    ]
   },
   {
@@ -707,29 +665,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-tmsqif"
-   ]
-  },
-  {
-   "id": "gh-1gdzyd8",
-   "kat": "Kıbrıs",
-   "b": "Üstel hükümetinin yakıt tedariki hamlesi ülkede enerji krizi endişesini artırdı",
-   "s": "Seçim sonrası 13'üncü maaşları ödememe kararı alan Ünal Üstel hükümetinin, Kıb-Tek'in yakıt tedarik sözleşmesini yenilememesi enerji arz güvenliğini tehlikeye attı.",
-   "p": [
-    "Ünal Üstel hükümetinin, 6 Aralık'ta gerçekleşen genel seçimleri kaybetmesinin ardından aldığı kararlar tartışma yaratmaya devam ediyor. Hükümetin, 13'üncü maaşları ödememe kararının ardından şimdi de Kıbrıs Türk Elektrik Kurumu'nun (Kıb-Tek) yakıt tedarik sözleşmesini bilerek uzatmadığı iddia ediliyor. Başbakan Ünal Üstel ve atadığı Kıb-Tek Yönetim Kurulu'nun sorumluluğundaki süreçte, yılın bitimine iki hafta kala yeni bir anlaşma yapılmaması memleketi karanlık tehlikesiyle karşı karşıya bıraktı.",
-    "Geçmişte Kamu İhale Yasası'na uygunluğu tartışılan ihalesiz yakıt alımlarıyla gündeme gelen hükümet, Türkiye'deki Turkish Petroleum International Company (TPIC) ile yapılan sözleşmeler üzerinden ihtiyacı karşılıyordu. Ancak mevcut sözleşmenin 31 Aralık'ta sona erecek olması ve yeni sevkiyatın belirsizliğini koruması endişeleri artırdı. Kıb-Tek Yönetim Kurulu Başkanı Gürsel Uzun, sözleşmenin hazırlandığını ve imzalanacağını iddia etse de, detaylı bilgi taleplerine yanıt vermedi. Uzun, katıldığı bir programda ise devletler arası anlaşma çerçevesinde yakıtın temin edileceğini ve navlun ücretlerinin Türkiye Cumhuriyeti tarafından karşılandığını belirterek vatandaşlara rahat olmaları çağrısında bulundu.",
-    "Elektrik Kurumu Çalışanları Sendikası (EL-SEN) Başkanı Ahmet Tuğcu, sürecin bilinçli olarak geciktirildiğini ve hükümetin enerji sorununu yeni kurulacak yönetime bırakmak istediğini savundu. Tuğcu'nun verdiği bilgilere göre, Teknecik Elektrik Santrali'nde tam kapasite üretimde günlük yaklaşık bin metrik ton fuel oil tüketiliyor. Mevcut stokların fuel oil için 14 gün, gaz türbinleri için ise 2,5 gün seviyesine gerilediğini belirten Tuğcu, yakıt tasarrufu gerekçesiyle makinelerin dönüşümlü çalıştırılmasının halihazırda elektrik kesintilerine yol açtığını vurguladı.",
-    "Tuğcu, hükümete seslenerek, \"Görev ve sorumluluklarınız devam ediyor. Ülkeyi giderayak karanlıkta ve bir enerji kaosunun ortasında bırakmaya hakkınız yoktur!\" ifadelerini kullandı. CTP Milletvekili Erkut Şahali de sosyal medya üzerinden yaptığı açıklamada, 13'üncü maaşların ardından enerji arz güvenliğinin de tehlikeye atılmasına tepki gösterdi. Hükümete \"Şimdi de memleketi elektriksiz bırakarak kaosa mı sürükleyeceksiniz?\" diye soran Şahali, mevcut stoklar ve yeni alım süreci hakkında derhal şeffaf bir açıklama yapılmasını talep etti."
-   ],
-   "n": [
-    "Ülkenin enerji arz güvenliğinin kritik seviyeye düşmesi, elektrik kesintilerinin artma riskini beraberinde getiriyor.",
-    "Siyasi belirsizlik döneminde kamu hizmetlerinin aksaması, halkın temel ihtiyaçlarına erişimini doğrudan etkiliyor.",
-    "Yakıt tedarikindeki gecikmeler, hem ekonomik hem de toplumsal bir kaos riski oluşturuyor."
-   ],
-   "t": "2026-12-17T06:00:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155379.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1gdzyd8"
    ]
   },
   {
@@ -2102,28 +2037,6 @@
    ]
   },
   {
-   "id": "gh-1x81mlt",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Türk Ticaret Odası'nın yeni başkanı Ali Başman oldu",
-   "s": "Kıbrıs Türk Ticaret Odası 63’üncü Dönem Oda Meclisi, gerçekleştirdiği ilk toplantıda yeni yönetim kadrosunu belirledi.",
-   "p": [
-    "Kıbrıs Türk Ticaret Odası (KTTO), 63’üncü Dönem Oda Meclisi'nin ilk toplantısını 16 Aralık 2026 tarihinde gerçekleştirdi. Söz konusu toplantıda odanın yeni dönemdeki yönetim kadrosu yapılan seçimlerle netlik kazandı.",
-    "Yapılan seçimler sonucunda Kıbrıs Türk Ticaret Odası başkanlığı görevine Ali Başman getirildi. Oda başkan vekilliği görevlerini ise Aziz Limasollu ve Ramazan Gündoğdu üstlendi.",
-    "Oda meclisinin gerçekleştirdiği toplantıda yönetim kurulu üyelikleri için de isimler belirlendi. Yeni yönetim kurulu üyeleri Ertuğ Şevket, Güliz Kaner, Mustafa Hançerli, Necat Yüksel, Salahi Serakıncı ve Şevsev Ertan olarak açıklandı.",
-    "Yeni yönetim kadrosu, 63’üncü dönem faaliyetlerini yürütmek üzere görevine başladı. Oda meclisi, alınan kararların ardından yeni çalışma dönemine ilişkin ilk adımlarını atmış oldu."
-   ],
-   "n": [
-    "Kıbrıs Türk iş dünyasının çatı kuruluşu olan KTTO'nun yeni yönetiminin belirlenmesi, bölgedeki ticari politikaların geleceği açısından önem taşıyor.",
-    "Seçilen yeni yönetim kadrosu, önümüzdeki dönemde odanın ekonomik stratejilerini ve iş dünyasına yönelik projelerini şekillendirecek."
-   ],
-   "t": "2026-12-16T20:11:13.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797451869-2994-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1x81mlt"
-   ]
-  },
-  {
    "id": "gn-1j4iuaz",
    "kat": "Güney",
    "b": "Simon Aykut'tan Güney Kıbrıs'a devasa tazminat davası",
@@ -2362,29 +2275,6 @@
    ]
   },
   {
-   "id": "gh-1ad7zib",
-   "kat": "Kıbrıs",
-   "b": "Hasan Tosunoğlu'ndan DP yönetimine tepki: Görüşüme başvurulmadı",
-   "s": "Demokrat Parti Lefkoşa Milletvekili Hasan Tosunoğlu, parti yönetiminin kendisiyle istişare etmeden kararlar aldığını ve CTP ziyaretine dahil edilmediğini açıkladı.",
-   "p": [
-    "Demokrat Parti’nin (DP) 6 Aralık seçimlerinin ardından Cumhuriyet Meclisi’ndeki tek temsilcisi olan Lefkoşa Milletvekili Hasan Tosunoğlu, parti yönetiminin yeni döneme ilişkin kendisiyle hiçbir görüş alışverişinde bulunmadığını duyurdu. Tosunoğlu, yaptığı yazılı açıklamada, seçim sonrası süreçte izlenecek yolun ve üstlenilecek sorumlulukların partinin yetkili kurullarında katılımcı bir istişare süreciyle belirlenmesi gerektiğini vurguladı.",
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli’nin DP’ye gerçekleştirdiği ziyarete değinen Tosunoğlu, bu kritik görüşmenin öncesinde ve sonrasında kendisiyle herhangi bir temas kurulmadığını belirtti. Tosunoğlu, \"Söz konusu görüşmede yer almamamın kendi tercihim olmadığını da bu vesileyle ifade etmek isterim\" diyerek durumun kendi iradesi dışında geliştiğini kaydetti.",
-    "Parti yönetimiyle arasındaki diyalog eksikliğine tepki gösteren Tosunoğlu, 6 Aralık seçimlerinde alınan sonuçların parti içi demokrasiye ve ortak akla olan ihtiyacı gözler önüne serdiğini ifade etti. Milletvekili, \"Hükümetin oluşumundan Meclis’te izlenecek siyasi çizgiye kadar, doğrudan parlamentodaki temsiliyetimizi ilgilendiren konularda görüşüme dahi başvurulmadan bir tutum belirlenmesinin ne ölçüde sağlıklı olacağını parti kamuoyumuzun değerlendirmesine bırakıyorum\" ifadelerini kullandı.",
-    "Tosunoğlu, DP’nin yaşadığı oy ve temsil kaybının temel nedenlerinden birinin istişareye ve ortak akla kapalı liderlik anlayışı olduğunu savundu. Gerekli derslerin çıkarılması gereken bir dönemde bu tutumun devam etmesinin üzücü olduğunu belirten Tosunoğlu, kararların daha demokratik ve kurumsal bir anlayışla alınması çağrısını yineledi.",
-    "Açıklamasının sonunda halka ve parti tabanına karşı sorumluluk taşıdığını hatırlatan Tosunoğlu, Cumhuriyet Meclisi’nde toplumsal uzlaşıyı gözeten, diyaloğa açık ve yapıcı bir siyaset anlayışıyla görev yapacağını belirtti. Tosunoğlu, parlamentodaki temsiliyet sorumluluğunu bizzat üstleneceğinin altını çizdi."
-   ],
-   "n": [
-    "Demokrat Parti'nin Meclis'teki tek temsilcisi ile parti yönetimi arasındaki kopukluk, partinin gelecekteki siyasi kararlarının meşruiyeti açısından kritik bir öneme sahip.",
-    "Seçim sonrası süreçte parti içi demokrasi ve istişare eksikliği, DP'nin parlamentodaki etkinliğini ve muhalefet çizgisini doğrudan etkileyebilecek bir faktör olarak öne çıkıyor."
-   ],
-   "t": "2026-12-16T18:16:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155376.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1ad7zib"
-   ]
-  },
-  {
    "id": "gn-1i7lfhr",
    "kat": "Güney",
    "b": "Lefkoşa'da Makarios Caddesi trafiğe açılıyor: AB fonları risk altında değil",
@@ -2616,28 +2506,6 @@
    "gk": "Fotoğraf: Habertürk",
    "u": [
     "1h4rvr4"
-   ]
-  },
-  {
-   "id": "gh-1lm1w9q",
-   "kat": "Kıbrıs",
-   "b": "Kıb-Tek Başkanı Uzun: Enerji arzında sıkıntı yaşanmayacak",
-   "s": "Kıb-Tek Yönetim Kurulu Başkanı, yakıt tedarikindeki gecikmelere rağmen mevcut stokların yeterli olduğunu ve ülkede enerji sorunu yaşanmayacağını açıkladı.",
-   "p": [
-    "Kıb-Tek Yönetim Kurulu Başkanı Uzun, katıldığı bir televizyon programında kamuoyunda yer alan yakıt krizi iddialarına yönelik açıklamalarda bulundu. Uzun, yakıtın devletler arası anlaşmalar çerçevesinde temin edildiğini belirterek, süreçle ilgili detayları paylaştı.",
-    "Yakıtın nakliyesiyle ilgili navlun ücretlerinin Türkiye Cumhuriyeti tarafından kuruma sağlanan destek kapsamında karşılandığını ifade eden Uzun, bu iş birliğinin önemine dikkat çekti. Kurumun korunması adına devletler arası anlaşmaların sürdürülmesinin hem Kıb-Tek hem de ülke genelindeki enerji güvenliği açısından kritik olduğunu vurguladı.",
-    "Tedarik programında yaşanan aksaklıklara değinen Uzun, yakıtın bu hafta içerisinde gelmesinin beklendiğini ancak hava muhalefeti nedeniyle bir gecikme yaşandığını belirtti. Bu durumun operasyonel bir aksama olduğunu ifade eden Uzun, gerekli tüm tedbirlerin alındığını kaydetti.",
-    "Dizel yakıt stoklarında bir miktar eksiklik bulunduğunu kabul eden Uzun, buna rağmen mevcut stokların yeterli seviyede olduğunu belirtti. Uzun, bu stok durumu sayesinde ülkede enerji arzı konusunda herhangi bir sıkıntı yaşanmayacağının altını çizdi."
-   ],
-   "n": [
-    "Ülkenin enerji arz güvenliğinin mevcut stoklarla korunduğunun teyit edilmesi.",
-    "Yakıt tedarik sürecindeki lojistik desteklerin ve devletler arası iş birliğinin öneminin vurgulanması."
-   ],
-   "t": "2026-12-16T17:02:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2025/12/gurseluzun.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1lm1w9q"
    ]
   },
   {
@@ -2897,29 +2765,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "9ha87"
-   ]
-  },
-  {
-   "id": "gh-18eqcxm",
-   "kat": "Kıbrıs",
-   "b": "Demokrat Parti'den yeni hükümet kurma çalışmalarına destek mesajı",
-   "s": "Cumhuriyetçi Türk Partisi'nin hükümet kurma çalışmaları kapsamında ziyaret ettiği Demokrat Parti, ülke yararına olan projelerde iş birliğine hazır olduklarını açıkladı.",
-   "p": [
-    "6 Aralık'ta gerçekleştirilen genel seçimlerin ardından hükümet kurma çalışmalarını sürdüren Cumhuriyetçi Türk Partisi (CTP), siyasi parti ziyaretleri kapsamında Demokrat Parti'yi (DP) ziyaret etti. CTP Genel Başkanı Sıla Usar İncirli ve CTP Genel Sekreteri Mehmet Kale Kişi'nin katıldığı görüşmede, DP Genel Başkanı Fikri Ataoğlu ve DP Genel Sekreteri hazır bulundu.",
-    "Görüşme sonrası açıklama yapan DP Genel Başkanı Fikri Ataoğlu, CTP heyetine başarılar dileyerek, DP'nin bugüne kadar yürüttüğü çalışmalar ve projeler konusunda yeni hükümete katkı koymaya hazır olduklarını belirtti. Ataoğlu, CTP ile gerçekleştirdikleri samimi sohbette, mevcut projelerin yeni hükümette hangi bakanlığa bağlı olursa olsun ülke yararına paylaşılabileceğini ifade etti.",
-    "CTP Genel Başkanı Sıla Usar İncirli ise DP'nin Kıbrıs Türk siyasi tarihindeki köklü yerine ve siyasi geleneğine duydukları saygıyı dile getirdi. Hükümet kurma sürecinde siyasi nezaket ve demokratik temsiliyetin önemine vurgu yapan İncirli, seçim ile hükümetin kurulması arasındaki süreyi mümkün olduğunca kısaltma kararlılığında olduklarını söyledi.",
-    "İncirli, cumartesi günü gerçekleştirilecek yemin töreninin ardından Cumhurbaşkanı'nın takdiriyle hükümet kurma görevinin kendilerine verilmesini beklediklerini belirtti. Toplumsal uzlaşının işlerin daha hızlı yürümesini sağlayacağını ifade eden İncirli, DP'nin yapıcı tutumundan duyduğu memnuniyeti dile getirdi.",
-    "Hükümet kurma görevinin zamanlamasına ilişkin değerlendirmelerde bulunan İncirli, görevin pazartesiden sonraya kalmasını beklemediklerini ifade etti. En geç pazartesi günü görevin kendilerine verilmesini beklediklerini kaydeden İncirli, Cumhurbaşkanı'nın da sürecin hızlı sonuçlanmasını arzuladığına inandığını belirtti."
-   ],
-   "n": [
-    "Seçim sonrası hükümet kurma sürecinin hızlanması adına siyasi partiler arası diyalog kanallarının açık tutulması büyük önem taşıyor.",
-    "DP'nin mevcut projelerini yeni hükümete sunma taahhüdü, ülke sorunlarının çözümünde toplumsal uzlaşı arayışının bir göstergesi olarak öne çıkıyor."
-   ],
-   "t": "2026-12-16T16:06:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/v2normalhaberboyutuablonsuzkopyas-2026-12-16t175056945-1797436278.webp",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "18eqcxm"
    ]
   },
   {
