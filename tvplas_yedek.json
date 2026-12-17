@@ -1,7 +1,78 @@
 {
- "guncel": "2026-12-17T07:23:04.773Z",
+ "guncel": "2026-12-17T07:36:56.398Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1o2hndc",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta bankaların acil durum sermaye tamponu yüzde 1,5'te sabit kaldı",
+   "s": "Merkez Bankası, uluslararası ekonomik belirsizliklere karşı bankaların sermaye yeterliliğini korumak amacıyla 'karşı döngüsel sermaye tamponu' oranını yüzde 1,5 seviyesinde tutma kararı aldı.",
+   "p": [
+    "Güney Kıbrıs Merkez Bankası, bankaların tutmakla yükümlü olduğu özel sermaye tamponu oranını yüzde 1,5 seviyesinde sabit tutarak bankaların savunma mekanizmalarını güçlü tutmaya devam ediyor. 16 Aralık 2026 tarihinde gerçekleştirilen üç aylık düzenli değerlendirme toplantısında, denetleyici otorite 'karşı döngüsel sermaye tamponu' (CCyB) oranında herhangi bir artış veya azalışa gidilmemesine karar verdi. Bu oran, Ocak 2025'te belirlenmiş ve 14 Ocak 2026 tarihinden itibaren uygulanmaya başlanmıştı.",
+    "Karşı döngüsel sermaye tamponu, bankalar için zorunlu bir acil durum kumbarası işlevi görüyor. Ekonomi büyüdüğünde ve bankalar kâr elde ettiğinde, Merkez Bankası bankalardan bu kârın bir kısmını dağıtmak yerine Güney Kıbrıs'taki kredilerinin yüzde 1,5'ine denk gelecek şekilde kenara ayırmalarını talep ediyor. Bu uygulamanın temel amacı, ekonomik refah dönemlerinde kontrolsüz kredi verilmesini engellemek ve olası bir kriz anında bankaların elinde hazır rezerv bulundurarak hanehalkı ile işletmelere sağlanan finansman akışının kesilmemesini sağlamaktır.",
+    "Merkez Bankası bu kararı almadan önce Güney Kıbrıs ekonomisindeki verileri analiz ederek yeni kredi verme hızının ülkenin büyüme oranlarıyla uyumlu olup olmadığını inceledi. Yapılan değerlendirmeler sonucunda piyasanın dengeli bir seviyede hareket ettiği ve herhangi bir kredi balonu belirtisi bulunmadığı sonucuna varıldı. Bankaların son yıllardaki yüksek kârlılıkları sayesinde, mevcut sermaye fazlalarının belirlenen gereklilikleri rahatlıkla karşıladığı belirtildi.",
+    "Bu düzenleme, mevduat sahipleri veya kredi kullananlar için herhangi bir yeni banka masrafı, vergi veya faiz artışı anlamına gelmemektedir; tamamen bankaların iç sermaye güvenliğiyle ilgilidir. Güney Kıbrıs'ın uyguladığı yüzde 1,5'lik oran, ülkenin küçük ölçekli yapısı ve dış şoklara karşı hassasiyeti nedeniyle Euro Bölgesi ortalamasının üzerinde, daha muhafazakâr bir koruma çizgisi olarak öne çıkıyor.",
+    "Avrupa genelindeki diğer bankacılık sistemlerine bakıldığında, Danimarka, Norveç ve İzlanda gibi İskandinav ülkeleri yüzde 2,5 ile en yüksek koruma oranına sahipken; Hollanda, İsveç, Bulgaristan ve Polonya yüzde 2,0 seviyesinde bulunuyor. Güney Kıbrıs ile aynı seviyede olan ülkeler arasında İrlanda, Estonya, Hırvatistan ve Slovakya yer alıyor. Fransa ve İspanya yüzde 1,0, Almanya yüzde 0,75 oranını uygularken, İtalya'da bu oran yüzde 0 seviyesinde tutuluyor.",
+    "Yunanistan Merkez Bankası ise Ekim 2026'da iki katına çıkardığı yüzde 0,5'lik oranı uygulamaya devam ediyor. Genel tabloya bakıldığında, Euro Bölgesi'ndeki bankaların CET1 sermaye yeterlilik rasyosunun yüzde 16 civarında seyretmesi, denetleyici otoritelerin piyasayı baskı altına almadan sistemleri güçlendirmesine olanak tanıyor."
+   ],
+   "n": [
+    "Bankaların olası ekonomik krizlere karşı dayanıklılığını artırarak finansal istikrarı güvence altına alıyor.",
+    "Kredi piyasasının aşırı ısınmasını engelleyerek hanehalkı ve işletmeler için daha sürdürülebilir bir finansal ortam sağlıyor."
+   ],
+   "t": "2026-12-17T07:30:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/trapezes.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1o2hndc"
+   ]
+  },
+  {
+   "id": "gn-pvbkju",
+   "kat": "Güney",
+   "b": "Doğrudan Demokrasi üyesi Baros hakkında tehdit ve gözdağı suçlaması",
+   "s": "Doğrudan Demokrasi partisi lideri Fidias Panayiotou, eski parti üyesi Demetris Baros'un parti çalışanlarını tehdit ettiğini ve korkuttuğunu açıkladı.",
+   "p": [
+    "Doğrudan Demokrasi partisinin birkaç üyesi, parti lideri Fidias Panayiotou'nun eski parti üyesi Demetris Baros tarafından gerçekleştirildiğini iddia ettiği tehdit ve gözdağı girişimleri üzerine polise ifade verdi. Rum Temsilciler Meclisi'ne intikal eden olaylar sonrasında güvenlik güçleri müdahalede bulundu.",
+    "Panayiotou, Baros'un parti üyelerine bağırarak gözdağı vermeye çalıştığını ve bu durumun iki kadın çalışanın işe gelmekten korkacak kadar ürkmesine neden olduğunu öne sürdü. Panayiotou, \"Sonunda güvenlik eşliğinde geldiler ve meclis korumalarından Baros meclise geldiğinde bizi bilgilendirmelerini istedik\" ifadelerini kullandı.",
+    "Çarşamba günü devlet bütçesinin onaylanmasının ardından parti üyelerinin kadınları korumak amacıyla kendilerini ofise kilitlediklerini belirten Panayiotou, Baros'un kapılara vurmaya başladığını anlattı. Panayiotou, \"Baros kapılara vurmaya devam etti ve uzun bir süre sonra kapıları açtıklarında, neden onu dışarıda bıraktıklarını bağırarak soruyordu. Masalara vuruyordu, sesi tüm binadan duyulabiliyordu ve düzeni sağlamak için meclis polisinin gelmesi gerekti\" dedi.",
+    "Baros'a davranışlarını değiştirmesi için birçok kez fırsat verildiğini belirten Panayiotou, yaşanan olaylara karşı \"sıfır tolerans\" gösterdiklerini vurguladı. Panayiotou, \"Çalışanları işe gelmekten korkar hale getiremezsiniz\" şeklinde konuştu. Parti liderliği, Baros'u partiden ihraç etmek için prosedür başlatma kararı alsa da, Baros'un yayınladığı bir video ile istifasını açıklaması üzerine bu süreç gereksiz hale geldi.",
+    "Baros, Çarşamba gecesi Doğrudan Demokrasi partisinden ayrıldığını duyurdu. Bir gün önce meclisteki bütçe görüşmeleri sırasında üzerinde İsa'nın yüzünün bulunduğu bir bayrak açan Baros, istifa açıklamasında \"Hanımlar ve beyler, ben Demetris Baros ve Doğrudan Demokrasi'den ayrıldığımı duyuruyorum. Gözlerim çok şey gördü, daha fazlasını da duydu. İkiyüzlülükle arkadaş olmadım ve olmayacağım. Daha iyisi gelecek ve unutmayın, Tanrı büyüktür\" ifadelerini kullandı.",
+    "Salı akşamı CyBC televizyonuna katılan Baros, program sunucusuna \"Bomba mı patladı?\" diye sormuş ve ardından \"Bomba sevdiğimi bilirsin\" demişti. Sunucunun, \"Tanrı'yı satıp milletvekili olmayacağım\" şeklindeki eski sözlerini hatırlatması üzerine Baros, milletvekili olduğu gerçeğine karşılık sadece \"Tanrı'ya şükür\" yanıtını vermişti."
+   ],
+   "n": [
+    "Siyasi bir partide yaşanan disiplin ve güvenlik sorunlarının meclis çatısı altında yarattığı gerilimi gözler önüne sermektedir.",
+    "Milletvekillerinin meclis içerisindeki davranışlarının ve söylemlerinin etik sınırları ile kamu düzeni üzerindeki etkilerini tartışmaya açmaktadır."
+   ],
+   "t": "2026-12-17T07:25:12.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/baros.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-pvbkju"
+   ]
+  },
+  {
+   "id": "gn-148ynvo",
+   "kat": "Güney",
+   "b": "Mitsero'daki asfalt tesisi krizi Avrupa İnsan Hakları Mahkemesi'ne taşındı",
+   "s": "Mitsero bölgesindeki asfalt tesisi kurulumuna karşı çıkan yerel topluluklar, iç hukuk yollarının tükenmesi üzerine Avrupa İnsan Hakları Mahkemesi'ne başvurdu.",
+   "p": [
+    "Mitsero bölgesinde kurulması planlanan asfalt tesisiyle ilgili tartışmalar, bölge sakinlerini temsil eden 'Koinotites en Drasi' (Eylemdeki Topluluklar) grubunun Avrupa İnsan Hakları Mahkemesi'ne (AİHM) başvurmasıyla yeni bir boyut kazandı. Bölge halkı, tesisin yaratacağı çevresel riskler ve bölgedeki kümülatif kirlilik yükü nedeniyle iç hukukta istedikleri geçici koruma tedbirlerini alamadıklarını belirterek, AİHM nezdinde hem dava açtı hem de 39. Kural kapsamında acil prosedür talebinde bulundu.",
+    "17 Kasım tarihinde AİHM'den geçici tedbir talep eden topluluklar, başvurularında insan hayatına yönelik riskleri ve Avrupa İnsan Hakları Sözleşmesi'nin sağladığı koruma çerçevesini temel aldı. Başvuruda, çevresel risklerin geri dönülemez nitelikte olduğu vurgulanarak, AİHM'in güncel ihtiyaçlara göre uyarlanan yaşayan bir mekanizma olarak bu sürece müdahil olması istendi. Topluluklar, benzer bir çevresel davada bu acil prosedürün işletilmesinin, çevresel hakların korunması adına uluslararası düzeyde önemli bir adım olduğunu ifade etti.",
+    "AİHM, 19 Kasım 2026 tarihinde incelemeyi askıya alarak Rum Yönetimi'nden 2 Aralık tarihine kadar yanıt vermesini talep etti. Mahkeme, hükümetten inşaatın başlayıp başlamadığını ve olası bir lehte kararda yaşanacak sonuçların neler olacağını açıklamasını istedi. Rum Başsavcılığı, mahkemeye sunduğu yanıtta, devam eden çalışmaların yalnızca arazi düzenlemesi ve hafriyat işlerinden ibaret olduğunu, bu işlemlerin geri döndürülebilir nitelikte olduğunu savundu.",
+    "Başsavcılık, olası bir yargı iptali durumunda Anayasa'nın 146.5 ve 146.5A maddeleri uyarınca idarenin karara uyacağını belirtti. İdari İstinaf Mahkemesi'nin kararının 2 Kasım 2026 tarihinden itibaren 2 ila 2,5 ay içinde açıklanması bekleniyor. Başsavcılığın bu taahhütleri üzerine AİHM, 2 Aralık'ta geçici tedbir kararı almamaya hükmetti.",
+    "Yerel topluluklar, Başsavcılığın uluslararası bir mahkeme önünde verdiği bu beyanları dikkate alarak, çalışmaların beyan edilen hafriyat sınırlarını aşmayacağını varsaydıklarını açıkladı. Topluluklar, aksi bir durumun yaşanması halinde durumu derhal AİHM'e bildireceklerini ve yeni bir geçici tedbir talebinde bulunacaklarını duyurdu."
+   ],
+   "n": [
+    "Bölge halkının yaşam kalitesini ve sağlığını doğrudan etkileyen çevresel bir projenin uluslararası yargıya taşınması, çevresel hakların korunması açısından emsal teşkil ediyor.",
+    "Rum Yönetimi'nin uluslararası bir mahkemeye verdiği taahhütler, yerel projelerin denetimi ve hukuki süreçlerin şeffaflığı açısından kritik bir öneme sahip."
+   ],
+   "t": "2026-12-17T07:18:22.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/10/diamartiria-mitsero-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-148ynvo"
+   ]
+  },
   {
    "id": "gn-oxbd7o",
    "kat": "Güney",
@@ -22,6 +93,30 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-oxbd7o"
+   ]
+  },
+  {
+   "id": "gn-1rq93es",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta kurumsal bakım hizmetlerinde 11 yıldır sözleşme yok",
+   "s": "Rum Sayıştay Başkanlığı, kurumsal bakım hizmetlerinde şeffaflık eksikliği, eşitsiz uygulamalar ve 2015'ten bu yana süregelen sözleşmesiz işleyişi raporladı.",
+   "p": [
+    "Güney Kıbrıs'ta kurumsal bakıma ihtiyaç duyan hastalar ve aileleri, belirsiz bir süreçle karşı karşıya kalıyor. Rum Sayıştay Başkanlığı tarafından hazırlanan özel bir raporda, Rum Sağlık Bakanlığı'nın kurumsal bakımı sübvanse etmeye başlamasından on yıl sonra dahi, hasta hakları ve maliyetlerin karşılanmasına ilişkin temel soruların hala net ve kamuya açık yanıtlarının bulunmadığı belirtildi.",
+    "Sayıştay, mevcut kriterlerin ve finansman yönteminin yeniden değerlendirilmesi gerektiğini vurguladı. Raporda, \"Kurumsal bakım için yetkili kurumu belirleyen, eşit erişimi şeffaf ve yayınlanmış kriterlerle güvence altına alan bir kurumsal çerçeve gereklidir\" ifadeleri yer aldı. Hizmetin Genel Sağlık Sistemi (GeSY) dışında sunulması nedeniyle, bakanlığın sübvansiyonları hastanın gerçek bakım ihtiyaçlarına göre düzenlemesi gerektiği kaydedildi.",
+    "Finansman yöntemine ilişkin eleştirilerde bulunan Sayıştay, bakanlığın hastanın bakım merkezlerine ne kadar ödeme yaptığını bilmeden sadece bir ödenek vermesinin koruyucu bir uygulama olmadığını belirtti. Karar alma süreçlerinde şeffaflığın şart olduğu vurgulanırken, yetkilerin tek bir kişide toplanmasının ayrımcılık, kayırmacılık ve müşteri ilişkileri riskini artırdığına dikkat çekildi. Taleplerin değerlendirilmesinde görev dağılımı yapılması, komitelerin kurulması ve kararların yazılı gerekçelere dayandırılması gerektiği ifade edildi.",
+    "Kurumsal bakımın Güney Kıbrıs'ta en ihmal edilen hizmetlerden biri olduğu belirtilen raporda, ailelerin uzman desteği gerektiren durumlarda bile yükü tek başlarına üstlenmek zorunda kaldıkları aktarıldı. Rum Sağlık Bakanlığı'nın ne toplam maliyeti ne de sübvanse edilen gerçek vaka sayısını tam olarak bilmediği, bazı vakaların kronik hasta olarak kaydedildiği tespit edildi. Ayrıca, ekonomik zorluklar veya aile desteğinin yokluğu gibi gerekçelerle bazı hastalara tam sübvansiyon verilirken, benzer durumdaki diğer hastalara farklı muamele yapıldığı ve bu durumun gerekçelendirilmediği saptandı.",
+    "Sayıştay, incelenen 10 ret başvurusundan 7'sinde gerekçelerin genel ifadelerle sınırlı kaldığını ve kriterlerin belirtilmediğini kaydetti. Raporda, \"Hasta, başvurusunun neden reddedildiğini bilmediği için karara esaslı bir şekilde itiraz edemiyor\" denildi. Ayrıca, Rum Sağlık Bakanlığı'nın 2015 yılından bu yana bu hizmetler için herhangi bir sözleşme imzalamadığı, 2018, 2021 ve 2023 yıllarında açılan ihalelerin sonuçsuz kalması nedeniyle bakanlığın vaka bazlı teklif usulüyle ilerlediği vurgulandı."
+   ],
+   "n": [
+    "Kurumsal bakım hizmetlerinde şeffaf kriterlerin olmaması, hastaların sağlık haklarına erişiminde ciddi eşitsizliklere yol açıyor.",
+    "11 yıldır sözleşmesiz yürütülen hizmetler, kamu kaynaklarının denetimini zorlaştırıyor ve hastaların mağduriyetine neden oluyor.",
+    "Karar alma süreçlerindeki kişisel inisiyatifler, yolsuzluk ve kayırmacılık riskini artırarak kamu hizmetine olan güveni zedeliyor."
+   ],
+   "t": "2026-12-17T07:11:40.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/01/nosokomeio.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1rq93es"
    ]
   },
   {
@@ -119,6 +214,30 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1ohtozz"
+   ]
+  },
+  {
+   "id": "gn-o1qm66",
+   "kat": "Güney",
+   "b": "Rum Sağlık Bakanlığı'nda bakım merkezleri ödemelerinde usulsüzlük iddiaları",
+   "s": "Rum Denetleme Dairesi, Sağlık Bakanlığı'nın uzun süreli bakım hastaları için yürüttüğü süreci eleştirerek, keyfi uygulamalar ve sözleşmesiz milyonlarca euroluk ödemelere dikkat çekti.",
+   "p": [
+    "Rum Denetleme Dairesi Başkanı Andreas Papakonstantinu tarafından hazırlanan yeni raporda, Rum Sağlık Bakanlığı'nın uzun süreli bakıma ihtiyaç duyan hastaların yönetimi konusunda ciddi eksiklikler olduğu ortaya kondu. Raporda, hastane tedavisine ihtiyaç duymayan ancak kendi kendine yetemeyen bireylerin bakım merkezlerine yönlendirilmesinde ayrımcılık, kayırmacılık ve müşteri ilişkileri geliştirme riski bulunduğu vurgulandı. Denetleme Dairesi, Bakanlığın aktif sözleşmesi bulunmayan merkezlere milyonlarca euro ödeme yaptığını tespit etti.",
+    "Raporda, ciddi sağlık sorunları olan hastaların gerekçesiz bir şekilde reddedildiği belirtildi. Bunlar arasında yemek ve ilaç almayı reddeden demans hastası, Parkinson ve yetersiz beslenme sorunu yaşayan bir hasta ve ameliyat sonrası tekerlekli sandalyeye bağımlı kalan bir hasta yer alıyor. Ayrıca, benzer ihtiyaçlara sahip trakeostomili hastaların farklı oranlarda sübvansiyon aldığı, bazı hastaların ise aile ortamı olmamasına rağmen reddedildiği kaydedildi. Şizofreni hastası iki kişinin ise merkezlerdeki kalış sürelerinin, uygunluk değerlendirmesi yapılmadan 38,5 ve 32,5 ay uzatıldığı belirlendi.",
+    "2024-2025 yılları arasında 54 merkeze toplam 4.675.839 euro ödeme yapıldığı, 2025 yılındaki ödemelerin %78'inin sadece beş merkezde yoğunlaştığı açıklandı. 'Sokratio Melathron' merkezine yapılan ödemelerin 2024'te 471.919 euro iken 2025'te 915.299 euroya yükselerek neredeyse iki katına çıktığı ifade edildi. Denetleme Dairesi, bu artışların bazı durumlarda eski faturaların ödenmesiyle bağlantılı olabileceğini belirtse de, sürecin şeffaflığına dair endişelerini korudu.",
+    "Süreçteki en dikkat çekici bulgulardan biri, tek bir memurun hangi merkezlerden teklif isteneceği, son başvuru tarihleri ve seçim konusunda tam yetkili olmasıdır. 2015 yılından beri aktif bir sözleşme bulunmayan Bakanlıkta, teklif sürelerinin bazen birkaç saate, bir vakada ise sadece 56 dakikaya indirildiği saptandı. 23 Aralık 2025 tarihinde saat 10:04'te istenen teklifler için son saatin 11:00 olarak belirlendiği ve tek teklifin 10:59'da kabul edildiği raporda yer aldı.",
+    "2016 yılında kamu hastanelerindeki yoğunluğu azaltmak amacıyla başlatılan sübvansiyon programı, aradan geçen on yıla rağmen hala kurumsal bir çerçeveye oturtulamadı. Günümüzde sübvansiyon alabilmek için hastanın başvuru anında Genel Sağlık Sistemi (GeSY) kapsamında bir hastanede yatıyor olması şartı aranıyor. Bu durum, taburcu olan veya GeSY dışındaki hastanelerde tedavi gören hastaların mağduriyetine yol açıyor. Bakanlık ise yapısal eksiklikleri ve iş yükünü gerekçe göstererek, Sosyal Refah Müsteşarlığı ile iş birliği yapılması gerektiğini savunuyor."
+   ],
+   "n": [
+    "Sağlık hizmetlerinde kamu kaynaklarının şeffaf olmayan yöntemlerle dağıtılması, hastaların tedaviye erişim hakkını doğrudan kısıtlamaktadır.",
+    "Kurumsal bir çerçevenin eksikliği, savunmasız durumdaki hastaların ve ailelerinin mali ve sosyal mağduriyet yaşamasına neden olmaktadır.",
+    "Denetleme Dairesi'nin raporu, kamu yönetiminde keyfi karar mekanizmalarının yol açtığı ayrımcılık risklerini gözler önüne sermektedir."
+   ],
+   "t": "2026-12-17T07:00:30.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/11/astheneis1-1024x576-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-o1qm66"
    ]
   },
   {
@@ -5095,117 +5214,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-m5a2u8"
-   ]
-  },
-  {
-   "id": "gn-u0m9o6",
-   "kat": "Güney",
-   "b": "Limasol'un İpsona bölgesinde su kesintisi",
-   "s": "Limasol'un İpsona belediye bölgesinde meydana gelen bir şebeke arızası nedeniyle 12 sokakta su kesintisi yaşanıyor.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol şehrine bağlı İpsona belediye bölgesinde, su şebekesinde meydana gelen bir arıza nedeniyle su akışı durduruldu. Bölgedeki vatandaşların su ihtiyacını karşılayan altyapıda yaşanan sorun, yerel yönetimi harekete geçirdi.",
-    "Yaşanan arızadan toplamda 12 farklı sokak etkilenmiş durumda. EOA ekipleri, sorunun kaynağını tespit etmek ve onarım çalışmalarını başlatmak amacıyla olay yerine intikal ederek bölgede görev yapmaya başladı.",
-    "Kesintiden etkilenen sokaklar arasında Rizokarpasu, Mikinon, Martiu 25, Nikitara, Kuriu, İasonos, Patriarhiu İerosolimon, Kantaras, Kosti Palama, Maratonos, Evagora Pallikaridi ve Priamu yer alıyor. Ekipler, bu sokaklardaki su arzını yeniden sağlamak için yoğun bir çalışma yürütüyor.",
-    "Yapılan resmi bilgilendirmeye göre, arızanın giderilmesi ve suyun yeniden verilmesi planlanıyor. Çalışmaların 16 Aralık 2026 Çarşamba günü, yani bugün akşam saat 20.00 civarında tamamlanması öngörülüyor."
-   ],
-   "n": [
-    "Limasol'un İpsona bölgesinde yaşayan vatandaşların su kesintisinden etkilenen sokakları öğrenerek önlem alması önem taşıyor.",
-    "Arızanın giderilmesi için belirlenen 20.00 saatine kadar bölge sakinlerinin su kullanımında tasarruflu olması bekleniyor."
-   ],
-   "t": "2026-12-16T13:00:56.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/10/diakopi-nerou-1068x641-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-u0m9o6"
-   ]
-  },
-  {
-   "id": "gn-61kz10",
-   "kat": "Güney",
-   "b": "Noel sofralarınızı Güney Kıbrıs şaraplarıyla taçlandırın",
-   "s": "Noel dönemi yemekleri için en uygun şarabı seçerken menüye, hava durumuna ve damak tadına dikkat etmek, mükemmel eşleşmeyi yakalamanıza yardımcı olur.",
-   "p": [
-    "Noel yemeği veya akşamı için hazırlık yaparken, hem yemekle uyumlu hem de farklı damak tatlarına hitap eden bir şarap seçmek zorlu bir görev gibi görünebilir. Ancak Güney Kıbrıs'ta üretilen geniş şarap yelpazesi, bu süreci oldukça kolaylaştırıyor. Mükemmel bir seçim yapmak için menüyü incelemek, yemekleri hazırlayan kişiye danışmak ve şarabın hangi aşamada (başlangıç, ana yemek veya tatlı) sunulacağını belirlemek en doğru yoldur.",
-    "Beyaz şarap tercih edenler için 2025 Kalamos Şarapçılık Ilios Xynisteri (12 Euro) taze aromalarıyla öne çıkarken, 2025 Vlassides Şarapçılık Xynisteri (12.50 Euro) deniz ürünleri ve kızarmış balıklarla mükemmel uyum sağlar. Aperitif olarak ise 2025 Ezousa Eros Rosé (10 Euro), nar ve çilek notalarıyla sofralara renk katar. Bu şaraplar, özellikle hafif başlangıçlar ve deniz ürünleri için ideal seçeneklerdir.",
-    "Kırmızı şarap tutkunları için oldukça zengin seçenekler mevcuttur. 2022 Tsiakkas Şarapçılık Anagennisis (58 Euro) hindi ve rosto dana etiyle, 2022 Vlassides Şarapçılık Oroma (17 Euro) ise kuzu çevirme veya souvla ile harika bir uyum yakalar. 2021 Vinea Ardua Bağları Aepys (11.50 Euro) ise 120 yıllık asmalardan elde edilen yapısıyla ızgara kuzu veya fırında oğlak eti için tavsiye edilmektedir.",
-    "Daha gövdeli ve baharatlı tatlar arayanlar için 2023 Marathasa Şarapçılık Marathos Syrah (24 Euro) kuzu yahnisiyle, 2022 Oenou Yi Giannoudi (22 Euro) ise dana yahniyle önerilir. 2022 Fikardos Şarapçılık Giannoudi (23.50 Euro) antrikot veya av etiyle servis edilebilir. Son olarak, 2021 Anama Meşe Fıçıda Olgunlaştırılmış Maratheftiko (53 Euro) ise hindi, rosto dana veya kuzu souvla gibi ağır yemekler için oldukça sağlam bir tercihtir."
-   ],
-   "n": [
-    "Yerel şarapların yemekle doğru eşleştirilmesi, Noel sofralarının lezzet kalitesini artırır.",
-    "Güney Kıbrıs'ın iklimine uygun şarap seçimleri, misafirlerin damak tadına hitap eden dengeli bir deneyim sunar.",
-    "Yerel üreticilerin sunduğu geniş çeşitlilik, her bütçeye ve her ana yemeğe uygun bir seçenek bulmayı kolaylaştırır."
-   ],
-   "t": "2026-12-16T13:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/ALL-WINES.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-61kz10"
-   ]
-  },
-  {
-   "id": "gn-80juyy",
-   "kat": "Güney",
-   "b": "BM: Teknik Komitelerin çalışmaları Kıbrıslıların günlük yaşamına dokunuyor",
-   "s": "Birleşmiş Milletler İyi Niyet Misyonu Şefi Sergey İlarionov, 13 iki toplumlu Teknik Komite üyesini yıl sonu etkinliğinde bir araya getirerek, komitelerin Kıbrıslı Türkler ve Kıbrıslı Rumlar üzerindeki somut etkisine vurgu yaptı.",
-   "p": [
-    "Birleşmiş Milletler (BM) İyi Niyet Misyonu Şefi Sergey İlarionov, Teknik Komitelerin yürüttüğü faaliyetlerin hem Kıbrıslı Türklerin hem de Kıbrıslı Rumların günlük yaşamları üzerinde somut ve gözle görülür bir etkisi olduğunu ifade etti. İlarionov, bu değerlendirmeyi BM tarafından Lefkoşa'daki Ledra Palace otelinde düzenlenen yıl sonu etkinliği sırasında dile getirdi.",
-    "Etkinlik kapsamında, adadaki 13 iki toplumlu Teknik Komite'nin tüm üyeleri bir araya getirildi. BM'nin Kıbrıs'taki ofisi tarafından sosyal medya platformu X üzerinden yapılan paylaşıma göre, bu buluşma yılın sona ermesi vesilesiyle gerçekleştirilen bir kutlama niteliği taşıdı.",
-    "Sergey İlarionov, komite üyelerine hitaben yaptığı konuşmada, gösterdikleri \"sarsılmaz bağlılık ve azim\" nedeniyle teşekkürlerini sundu. İlarionov, üyelerin genellikle kamuoyunun gözünden uzak bir şekilde yürüttükleri diyalog odaklı çalışmaların, her iki toplumun günlük hayatına doğrudan yansıdığını belirtti.",
-    "BM İyi Niyet Misyonu Şefi, komite üyelerinin bu özverili tutumunun önemine dikkat çekerek, diyalog sürecindeki kararlılıklarının takdire şayan olduğunu vurguladı. İlarionov, konuşmasının sonunda tüm ada genelinde iş birliği, diyalog ve güven inşasının hakim olacağı yeni bir yıl temennisinde bulundu."
-   ],
-   "n": [
-    "Teknik Komitelerin iki toplum arasındaki günlük sorunların çözümündeki rolünü ve BM'nin bu sürece verdiği önemi ortaya koymaktadır.",
-    "Ada genelinde güven inşası ve diyalog süreçlerinin devamlılığı açısından Teknik Komitelerin yürüttüğü çalışmaların güncel durumunu yansıtmaktadır."
-   ],
-   "t": "2026-12-16T12:58:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576156/hnomena_ethnh_texnikes_epitropes_deksiosh.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-80juyy"
-   ]
-  },
-  {
-   "id": "gn-1s4hwt2",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta saatlik işgücü maliyetlerinde yüzde 3,7 artış",
-   "s": "Güney Kıbrıs'ta 2026 yılının üçüncü çeyreğinde saatlik işgücü maliyetleri, hem maaşlardaki hem de işveren yükümlülüklerindeki yükselişle birlikte yıllık bazda yüzde 3,7 oranında arttı.",
-   "p": [
-    "Güney Kıbrıs'ta 2026 yılının üçüncü çeyreğinde saatlik işgücü maliyetlerinde yıllık yüzde 3,7 oranında bir artış kaydedildi. Bu artışın, hem maaş ödemelerindeki hem de maaş dışı işgücü maliyetlerindeki yükselişten kaynaklandığı belirtildi.",
-    "Rum İstatistik Dairesi tarafından paylaşılan ön verilere göre, işgücü maliyetini oluşturan iki temel bileşen de 2025 yılının aynı dönemine kıyasla artış gösterdi. Söz konusu veriler, iş piyasasındaki maliyet baskılarının sürdüğünü ortaya koyuyor.",
-    "Mevsimsel etkilerden arındırılmış veriler baz alındığında, toplam saatlik işgücü maliyeti bir önceki çeyreğe, yani 2026 yılının ikinci çeyreğine göre yüzde 1,1 oranında artış kaydetti.",
-    "Aynı dönem içerisinde saatlik bazdaki maaş ve ücretlerde de yüzde 1,1 oranında bir artış gözlemlendi. Mevsimsel etkilerden arındırılmış saatlik maaş dışı işgücü maliyetlerinde ise yüzde 1,2'lik bir yükseliş yaşandı."
-   ],
-   "n": [
-    "İşgücü maliyetlerindeki artış, Güney Kıbrıs ekonomisindeki enflasyonist baskıların ve işletmelerin personel giderlerinin seyrini anlamak açısından kritik bir göstergedir.",
-    "Maaş ve maaş dışı maliyetlerdeki yükseliş, hem çalışanların gelir düzeyini hem de işverenlerin operasyonel maliyetlerini doğrudan etkileyerek piyasa dengelerini şekillendirmektedir."
-   ],
-   "t": "2026-12-16T12:56:59.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/10/paragwgikotita-ergasia-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1s4hwt2"
-   ]
-  },
-  {
-   "id": "gn-cxk4u6",
-   "kat": "Güney",
-   "b": "Sahte trafik kazası şüphelisi 50 yaşındaki şahıs için yedi gün tutukluluk kararı",
-   "s": "Sigorta şirketlerinden tazminat almak amacıyla kurgusal trafik kazaları düzenlediği iddia edilen 50 yaşındaki şüpheli, Lefkoşa Bölge Mahkemesi kararıyla yedi gün süreyle cezaevine gönderildi.",
-   "p": [
-    "Lefkoşa Bölge Mahkemesi, sigorta şirketlerini dolandırmak amacıyla sahte trafik kazaları düzenlediği şüphesiyle gözaltına alınan 50 yaşındaki bir şahıs hakkında yedi günlük tutukluluk emri verdi. Söz konusu şüpheli, yürütülen soruşturma kapsamında aranan şahıslar listesinde yer alıyordu.",
-    "Olayla ilgili soruşturma, Rum Polisi bünyesindeki Suçla Mücadele Birimi (TAE) tarafından yürütülüyor. Ekipler, şüphelinin sigorta şirketlerinden haksız yere tazminat elde etmek için kurgusal kazalar organize ettiği iddiası üzerinde duruyor.",
-    "Rum Polisi, şüphelinin yakalanmasına yardımcı olabilecek bilgilerin toplanması amacıyla 14 Aralık tarihinde 50 yaşındaki şahsın fotoğrafını ve kimlik bilgilerini kamuoyuyla paylaşmıştı. Yapılan bu çağrı ve yürütülen çalışmalar neticesinde aranan şahsa ulaşıldı.",
-    "Polis teşkilatı tarafından yapılan açıklamada, şüphelinin 15 Aralık Salı günü tespit edilerek gözaltına alındığı duyuruldu. Bugün, 16 Aralık Çarşamba günü mahkemeye çıkarılan şahıs hakkında yedi günlük tutukluluk süresi belirlendi."
-   ],
-   "n": [
-    "Sigorta dolandırıcılığı suçlarının kamu maliyesine ve sigorta sistemine verdiği zararların önlenmesi açısından önem arz etmektedir.",
-    "Polis birimlerinin yürüttüğü soruşturmaların şeffaflığı ve aranan şahısların yakalanması sürecindeki kamuoyu desteğinin etkisini göstermektedir."
-   ],
-   "t": "2026-12-16T12:51:23.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2024/10/xeiropedes.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-cxk4u6"
    ]
   }
  ]
