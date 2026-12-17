@@ -1,7 +1,75 @@
 {
- "guncel": "2026-12-17T18:51:28.841Z",
+ "guncel": "2026-12-17T19:06:54.364Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-r8e94f",
+   "kat": "Güney",
+   "b": "Katikas yakınlarında şiddetli trafik kazası: Elektrik direği devrildi, yol trafiğe kapandı",
+   "s": "Güney Kıbrıs'ın Katikas bölgesi yakınlarında iki aracın karıştığı şiddetli kazada bir elektrik direği devrildi ve yol trafiğe kapatıldı.",
+   "p": [
+    "Peyia ile Poli Hrisohus arasındaki yol, Katikas yakınlarında meydana gelen bir kaza nedeniyle uzun süredir trafiğe kapalı durumda bulunuyor. Kazanın ardından yola devrilen bir elektrik direği, ulaşımın aksamasına yol açtı.",
+    "Kıbrıs Elektrik Kurumu'na (AHK) ait olan direk, iki aracın karıştığı şiddetli çarpışmanın ardından yerinden koptu. Kazanın meydana geliş koşullarıyla ilgili olarak polis ekipleri tarafından başlatılan soruşturma devam ediyor.",
+    "Çarpışmanın şiddetiyle araçlardan biri devrilerek ters döndü. Kazaya karışan her iki sürücünün de ciddi bir şekilde yaralanmadığı bildirildi.",
+    "Kaza sonucunda elektrik direğinin yola devrilmesiyle trafik akışı tamamen durdu. Olay yerine intikal eden Peyia Polis İstasyonu ve Trafik Şubesi ekipleri, bölgedeki trafiği alternatif güzergahlara yönlendirerek düzenleme çalışmalarını sürdürüyor.",
+    "Polis tarafından yapılan açıklamada, sürücülere bölgeden geçerken son derece dikkatli olmaları çağrısında bulunuldu. Yetkililer, yolun yeniden trafiğe açılmasına kadar sürücülerin bu güzergahı kullanmaktan kaçınmalarını tavsiye ediyor."
+   ],
+   "n": [
+    "Bölgedeki trafik akışının aksamaması için sürücülerin alternatif yolları kullanması önem arz etmektedir.",
+    "Kazanın meydana geldiği güzergahta yol güvenliği çalışmaları devam ettiğinden, bölgeden geçecek sürücülerin trafik işaret ve işaretçilerine uyması gerekmektedir."
+   ],
+   "t": "2026-12-17T18:54:37.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/astynomia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-r8e94f"
+   ]
+  },
+  {
+   "id": "gn-wilvwf",
+   "kat": "Güney",
+   "b": "Limasol ve Baf'taki mülteci yerleşim yerleri için 2,275 milyon euroluk bakım sözleşmesi",
+   "s": "Limasol ve Baf bölgelerindeki mülteci konutlarının genel bakımı için 2,275 milyon avro değerinde bir sözleşme imzalandı.",
+   "p": [
+    "Rum Yönetimi Şehir Planlama ve İskan Dairesi ile 'Hristodulos Pashali Ltd' şirketi arasında, Limasol ve Baf bölgelerindeki mülteci yerleşim yerlerinin genel bakımını kapsayan bir sözleşme imzalandı. 'Limasol ve Baf Bölgeleri Hükümet Yerleşim Yerleri Genel Bakımı 2027-2029' başlıklı projenin imza töreni, Dairenin merkez ofisinde gerçekleştirildi.",
+    "Şehir Planlama ve İskan Dairesi tarafından yapılan açıklamaya göre, proje kapsamında söz konusu bölgelerdeki konut birimlerinde kapsamlı bakım çalışmaları yürütülecek. Bu çalışmaların temel amacı, bu konutlarda yaşayan mültecilerin güvenlik ve sağlık koşullarının korunması olarak belirlendi.",
+    "İmzalanan sözleşmenin toplam bedeli, Katma Değer Vergisi (KDV) hariç 2.275.000 avro olarak açıklandı. Projenin tamamlanması için öngörülen süre ise 24 ay olarak belirlendi.",
+    "Daireden yapılan açıklamada, benzer nitelikteki bakım sözleşmelerinin Güney Kıbrıs genelindeki tüm bölgelerde yürütülmeye devam ettiği bilgisi paylaşıldı."
+   ],
+   "n": [
+    "Limasol ve Baf'ta yaşayan mültecilerin yaşam standartlarını doğrudan etkileyen konut güvenliği ve sağlığı iyileştiriliyor.",
+    "2,275 milyon avroluk bütçeyle, bölgedeki altyapı sorunlarının giderilmesi ve konutların sürdürülebilirliğinin sağlanması hedefleniyor."
+   ],
+   "t": "2026-12-17T18:52:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576823/sinoikismoi_kipros.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-wilvwf"
+   ]
+  },
+  {
+   "id": "gn-2du2j9",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yeni elektrik kesintileri yaşanabilir",
+   "s": "İletim Sistemi Operatörü, kuzeydeki teknik arıza nedeniyle Güney Kıbrıs genelinde kısa süreli elektrik kesintilerinin tekrarlanabileceğini duyurdu.",
+   "p": [
+    "İletim Sistemi Operatörü (TSO), Perşembe günü yaptığı açıklamada, adanın kuzeyinde meydana gelen teknik bir arıza nedeniyle Güney Kıbrıs'ın çeşitli bölgelerinde kısa süreli elektrik kesintilerinin yaşanabileceğini belirtti. TSO Sözcüsü Hara Kousiappa, kuzeydeki elektrik sisteminde oluşan arıza yüzünden belirli bölgelerde yük atma (load-shedding) uygulamasına gitmek zorunda kaldıklarını ifade etti.",
+    "Güney Kıbrıs makamlarının kuzeydeki sistem üzerinde herhangi bir kontrolü bulunmaması nedeniyle, TSO yetkilileri şebekeyi korumak adına yeni kesintilerin yaşanabileceği ihtimalini göz ardı etmiyor. İletim Sistemi Operatörü, kuzeydeki yetkililerle temasa geçildiğini ve arızanın en kısa sürede giderileceği yönünde güvence aldıklarını açıkladı.",
+    "Kousiappa, olası elektrik kesintilerinin gerçekleşmesi durumunda bunların yalnızca birkaç dakika süreceğini vurguladı. Güney Kıbrıs'ta ilk elektrik kesintisi saat 15.45'te meydana geldi ve etkilenen bölgelere elektrik saat 16.00 itibarıyla yeniden verildi. Şebekeyi korumak amacıyla yaklaşık 30 megavatlık bir gücün sistemden çekilmesi gerektiği belirtildi.",
+    "İkinci kesinti ise saat 17.40'ta yaşandı ve elektrik akışı beş dakika sonra tekrar sağlandı. Yük atma uygulaması, elektrik şebekesini dengelemek ve daha büyük bir çöküşü önlemek amacıyla, talep arzı aştığında başvurulan kasıtlı ve geçici bir elektrik kesintisi yöntemi olarak tanımlanıyor."
+   ],
+   "n": [
+    "Elektrik şebekesindeki istikrarsızlık, günlük yaşamı ve ticari faaliyetleri kısa süreli de olsa olumsuz etkileyebilir.",
+    "Kuzeydeki teknik sorunların Güney Kıbrıs'ın enerji arz güvenliği üzerindeki doğrudan etkisini ortaya koymaktadır.",
+    "Şebeke güvenliğini korumak adına uygulanan yük atma yöntemi, ani kesintilerin teknik bir zorunluluk olduğunu göstermektedir."
+   ],
+   "t": "2026-12-17T18:51:46.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/09/comment-ellinas-A-fully-implemented-hybrid-model-could-potentially-reduce-electricity-prices-by-as-much-as-10-15-per-cent-compared-with-todays-levels-Depositphotos.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-2du2j9"
+   ]
+  },
   {
    "id": "gn-9h1eqz",
    "kat": "Güney",
@@ -5121,77 +5189,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1ymahdp"
-   ]
-  },
-  {
-   "id": "gn-17zfms3",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs enerji tüketiminde Avrupa'nın gerisinde kaldı",
-   "s": "Eurostat verilerine göre Güney Kıbrıs, son on yılda enerji tüketimini en çok artıran ikinci Avrupa Birliği ülkesi oldu.",
-   "p": [
-    "Güney Kıbrıs, enerji verimliliği alanında son on yılda Avrupa Birliği genelindeki eğilimin aksine bir seyir izledi. Aralık 2026 tarihli Eurostat enerji verimliliği istatistiklerine göre, 2015-2025 döneminde Avrupa genelinde elektrik talebi düşüş gösterirken, Güney Kıbrıs hem birincil hem de nihai enerji tüketimini önemli ölçüde artırdı.",
-    "Avrupa Birliği genelinde birincil enerji tüketimi yüzde 10,4 oranında azalırken, Güney Kıbrıs'ta bu oran yaklaşık yüzde 19 artış gösterdi. Bu sonuçla Güney Kıbrıs, yüzde 27 artış kaydeden Malta'nın ardından Avrupa genelinde en kötü ikinci performans sergileyen ülke oldu. Litvanya ise yüzde 13'lük artışla çift haneli yükseliş kaydeden üçüncü ülke olarak öne çıktı.",
-    "Nihai enerji tüketimi verilerinde de benzer bir tablo ortaya çıktı. Avrupa Birliği genelinde son on yılda yüzde 4,5'lik bir düşüş yaşanırken, Güney Kıbrıs'ta tüketim yaklaşık yüzde 20 oranında yükseldi. Bu verilerle Güney Kıbrıs, yüzde 36 artış yaşayan Malta'nın ardından yine listenin son sıralarında yer aldı.",
-    "Eurostat, birincil ve nihai tüketim arasındaki farkın ülkelerin enerji üretim yöntemlerinden kaynaklandığını belirtiyor. Fosil yakıtlardan rüzgar ve güneş gibi yenilenebilir enerji kaynaklarına geçiş yapan ülkeler, üretim sırasındaki kayıpları azalttığı için toplam birincil enerji ihtiyaçlarını düşürebiliyor. Güney Kıbrıs'ın bu alandaki performansı, enerji dönüşümündeki eksiklikleri gözler önüne seriyor.",
-    "2025 yılı verileri sadece Güney Kıbrıs için değil, tüm Avrupa Birliği için uyarı niteliği taşıyor. AB genelinde birincil enerji tüketimi 2025 yılında bir önceki yıla göre yüzde 0,9 artarak 2030 hedeflerinden uzaklaştı. Avrupa'nın enerji tüketimindeki bu artış, 2023 yılında güncellenen Enerji Verimliliği Direktifi ve Avrupa Yeşil Mutabakatı kapsamında belirlenen hedeflere ulaşma konusunda zorluklar yaşandığını gösteriyor.",
-    "Enerji tasarrufunun emisyonları azaltmak, enerji güvenliğini sağlamak ve hane halkı maliyetlerini düşürmek için en ekonomik yol olduğunu vurgulayan Eurostat, Güney Kıbrıs'ın bu alanda kaybetmiş olduğu zamanı telafi etmesi gerektiğini belirtiyor. 2023/1791 sayılı AB direktifi, 'önce enerji verimliliği' ilkesini büyük yatırımlar ve kamu politikaları için yasal olarak bağlayıcı hale getirmişti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın enerji tüketimindeki artış, Avrupa Birliği'nin 2030 iklim ve enerji hedeflerine uyum sürecini zorlaştırıyor.",
-    "Yüksek enerji tüketimi, hane halkı ve işletmeler üzerindeki maliyet baskısının artmasına neden oluyor.",
-    "Yenilenebilir enerjiye geçişin yavaşlığı, ülkenin enerji güvenliği ve sürdürülebilirlik hedefleri açısından risk oluşturuyor."
-   ],
-   "t": "2026-12-17T05:27:15.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/revma-kypros-e1797485186465.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-17zfms3"
-   ]
-  },
-  {
-   "id": "gn-cbl1oa",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs limanlarında grev alarmı: Noel öncesi piyasada tedarik endişesi",
-   "s": "Güney Kıbrıs'taki liman işçilerinin 18 Aralık Cuma günü gerçekleştireceği 24 saatlik grev, Noel dönemi öncesinde perakende sektöründe tedarik zinciri ve ürün eksikliği korkusuna yol açtı.",
-   "p": [
-    "Güney Kıbrıs'taki limanlarda yarın gerçekleştirilmesi planlanan 24 saatlik uyarı grevi, perakende sektörü temsilcilerini endişelendiriyor. Noel dönemi için gereken malların büyük bir kısmı teslim alınmış olsa da, önümüzdeki günlerde beklenen yeni siparişlerin grev nedeniyle gecikmesi, hem dükkan sahiplerini hem de tüketicileri zor durumda bırakabilir.",
-    "Pankipriyo Perakende Ticaret Derneği Genel Sekreteri Marios Antoniu, limanların bu dönemde felç olma ihtimalinin oldukça kaygı verici olduğunu belirtti. Antoniu, Rum Çalışma Bakanı'nın arabuluculuk önerisine rağmen bir çözüm bulunamadığını ve grevin uzaması halinde ciddi sorunlar yaşanacağını ifade etti. Özellikle taze ve bozulabilir ürünlerin tedarikinde, grevin 24 saati aşması durumunda büyük sıkıntılar yaşanabileceği vurgulandı.",
-    "Aralık ayının yılın en yoğun ticari dönemi olduğunu hatırlatan Antoniu, Noel arifesinin en çok satış yapılan gün olduğunu belirtti. Ticaretin bu dönemde darbe almasının ekonomi üzerinde zincirleme etkiler yaratacağını söyleyen Antoniu, hem ekonomi hem de liman çalışanlarının yararına ortak bir paydada buluşulmasını umut ettiklerini dile getirdi. Sektör temsilcisi, 13. maaşların ödenmesiyle birlikte hafta sonundan itibaren alışveriş merkezlerindeki hareketliliğin artmasını beklediklerini de ekledi.",
-    "İşverenler ve Sanayiciler Federasyonu (OEB) ise greve sert tepki göstererek, sendikaların Rum Çalışma Bakanı tarafından sunulan üç farklı arabuluculuk önerisini reddettiğini açıkladı. OEB, limanların ve ekonominin küçük bir grup çalışanın talepleri uğruna rehin tutulamayacağını belirterek, grevin gemilerin Güney Kıbrıs'a uğramaktan vazgeçmesine ve hammadde maliyetlerinin artarak tüketiciye yansımasına neden olabileceği uyarısında bulundu.",
-    "Liman işçilerini temsil eden SEGDAMELIN-PEO ve OMEPEGE-SEK sendikaları ise ortak bir açıklama yaparak, 18 Aralık Cuma günü tüm limanlarda greve gideceklerini duyurdu. Sendikalar, 31 Aralık 2025 tarihinde sona eren toplu iş sözleşmesinin yenilenmesi konusundaki müzakerelerde ilerleme kaydedilemediğini ve Bakan'ın sunduğu önerinin çalışanların temel taleplerini karşılamadığını savundu."
-   ],
-   "n": [
-    "Noel alışverişi döneminde temel tüketim maddeleri ve taze ürünlerin tedarikinde yaşanabilecek olası aksamalar.",
-    "Limanlardaki grevin lojistik maliyetleri artırarak nihai tüketiciye fiyat artışı olarak yansıma riski.",
-    "Toplu iş sözleşmesi uyuşmazlığının ülke ekonomisi ve tedarik zinciri üzerindeki doğrudan etkisi."
-   ],
-   "t": "2026-12-17T05:20:03.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/containers-apergia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-cbl1oa"
-   ]
-  },
-  {
-   "id": "gn-zc985s",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta trafik denetimleri: 185 sürücüye ceza kesildi",
-   "s": "Güney Kıbrıs genelinde gerçekleştirilen kapsamlı trafik ve asayiş denetimlerinde 185 sürücü hakkında işlem yapıldı, bir kişi tutuklandı.",
-   "p": [
-    "Güney Kıbrıs genelinde polis ekipleri, ciddi suçların önlenmesi, kamu düzeninin korunması ve halkın güvenlik duygusunun artırılması amacıyla gece boyunca kritik noktalarda yoğun denetimler gerçekleştirdi. Bu kapsamlı operasyonlar sırasında 366 araç durdurularak kontrol edildi ve araçlarda bulunan 443 kişinin kimlik denetimi yapıldı. Ayrıca, suç unsurlarıyla mücadele etmek amacıyla 25 farklı iş yerinde de denetimler yürütüldü.",
-    "Yapılan trafik kontrolleri sonucunda çeşitli kural ihlalleri nedeniyle 185 sürücüye ceza kesildi. Trafik ihlalleriyle ilgili sekiz ayrı soruşturma başlatılırken, kurallara aykırı bulunan beş araca el konuldu. Polis ekipleri, trafik suçlarıyla bağlantılı olduğu belirlenen bir kişiyi de gözaltına aldı.",
-    "Denetimlerin detaylarına bakıldığında, 81 sürücünün hız sınırını aştığı tespit edildi. Alkol etkisi altında araç kullandığı belirlenen 6 sürücü hakkında yasal işlem başlatılırken, toplamda 113 alkol testi gerçekleştirildi. Uyuşturucu etkisi altında araç kullanma şüphesiyle yapılan kontrollerde ise 4 testten 3'ü pozitif sonuç verdi ve bu sürücüler hakkında soruşturma açıldı.",
-    "Polis yetkilileri, suçun önlenmesi ve bastırılmasına yönelik bu tür operasyonların günlük olarak devam edeceğini belirtti. Güçlendirilmiş polis varlığı, hedeflenmiş kontroller ve hızlı operasyonel müdahalelerle vatandaşların korunması ve kamu düzeninin sağlanması hedefleniyor."
-   ],
-   "n": [
-    "Trafik kurallarına uyulmaması ve alkol/uyuşturucu etkisiyle araç kullanımı, yollardaki can güvenliğini doğrudan tehdit ediyor.",
-    "Polisin artan denetimleri, sürücülerin trafik kurallarına uyumunu zorunlu kılarak kazaların önlenmesini amaçlıyor."
-   ],
-   "t": "2026-12-17T05:08:11.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/09/peripolika-astinomia-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-zc985s"
    ]
   }
  ]
