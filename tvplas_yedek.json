@@ -1,7 +1,127 @@
 {
- "guncel": "2026-12-17T10:12:47.112Z",
+ "guncel": "2026-12-17T11:23:41.624Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1ru11bb",
+   "kat": "Güney",
+   "b": "Yannis Lauris'ten Dimitris Baros açıklaması: ChatGPT tartışması Meclis'i karıştırdı",
+   "s": "Dimitris Baros'un Doğrudan Demokrasi partisinden ayrılmasına yol açan tartışmanın perde arkasını Yannis Lauris anlattı. Tartışmanın merkezinde ChatGPT kullanımı ve çalışanlara yönelik tutum yer alıyor.",
+   "p": [
+    "Doğrudan Demokrasi milletvekili Yannis Lauris, partiden ayrılan Dimitris Baros ile aralarında yaşanan gerginliğin detaylarını açıkladı. Lauris, Meclis Muhafızları'nın müdahalesine neden olan tartışmanın, milletvekillerinin konuşmalarını hazırlarken ChatGPT kullanıp kullanmamaları üzerine çıktığını belirtti.",
+    "Lauris, partinin parlamenter grubunun, Dimitris Baros'un çalışanlara yönelik davranışlarıyla ilgili şikayetler aldığını ifade etti. Radyo programına konuşan Lauris, \"İki, hatta üç çalışanımız işe gelmekten korktuklarını itiraf etti\" diyerek, bu korkunun sebebinin Baros'un kendilerine yönelik tavırları ve gözdağı verme çabası olduğunu savundu. Bir çalışanın işvereninden korkması durumunun kabul edilemez olduğunu vurgulayan Lauris, konunun incelenmesi gerektiğini belirtti.",
+    "Meclis'teki parti ofislerinde yaşananları aktaran Lauris, milletvekillerinin yapay zekanın ötesinde konuşmalarına saatlerce emek harcadıklarını vurguladığını söyledi. Lauris, Baros'a kendisinin de üç danışmanının hazırladığı konuşma üzerinde tüm hafta sonu çalıştığını anlattığını ifade etti. Tartışma o kadar şiddetlendi ki sesler yan ofislerden duyuldu ve Meclis Muhafızları çağrılarak tutanak tutuldu; ancak Lauris fiziksel bir şiddet yaşanmadığını belirtti.",
+    "Lauris, eski çalışma arkadaşı Baros'un henüz siyasi duruşunu bulamadığını ve \"karakteri ve yaşı için çok erken bir şekilde derin sulara daldığını\" ifade etti. Baros'un Meclis'te hakim olan ikiyüzlülüğü yönetmekte zorlandığını öne süren Lauris, Baros'un daha önce yaptığı konuşma metnini yırtması veya İsa figürlü kumaşı Meclis Genel Kurulu'na asması gibi eylemlerinin parti içi eleştiri konusu olmadığını açıkladı.",
+    "Partiden ihraç edilme ihtimaline ilişkin ise Lauris, Baros'un süreç tamamlanmadan yaptığı açıklamayla \"kendisini zaten partinin dışına ittiğini\" belirtti. Baros'un partinin kapanmasına yol açabilecek ifşaatlarda bulunacağı yönündeki tehditlerini öfkeye bağlayan Lauris, Doğrudan Demokrasi'nin konuyu daha fazla kamuoyuna taşımadan öngörülen prosedürleri izleyeceğini sözlerine ekledi."
+   ],
+   "n": [
+    "Siyasi bir partide milletvekili ve çalışanlar arasındaki çalışma ortamının ve etik standartların sorgulanması.",
+    "Yapay zeka araçlarının siyasi faaliyetlerde kullanımına dair tartışmaların yasal ve etik boyutları.",
+    "Güney Kıbrıs parlamentosunda yaşanan disiplin süreçleri ve siyasi krizlerin yönetimi."
+   ],
+   "t": "2026-12-17T11:13:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576581/laouris.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ru11bb"
+   ]
+  },
+  {
+   "id": "gn-do290z",
+   "kat": "Güney",
+   "b": "Paralimni-Deryneia Belediyesi tek kullanımlık plastikleri azaltmak için harekete geçti",
+   "s": "Paralimni-Deryneia Belediyesi, Güney Kıbrıs'ta sürdürülebilir uygulamaları teşvik eden bir girişime katılan ilk belediye oldu.",
+   "p": [
+    "Paralimni-Deryneia Belediyesi, tesislerindeki tek kullanımlık plastik kullanımını azaltmak amacıyla önemli bir adım attı. Bu hamleyle belediye, sürdürülebilir uygulamaları destekleyen bir girişime katılan Güney Kıbrıs'taki ilk yerel yönetim olma unvanını kazandı.",
+    "Söz konusu girişim, TUI Care Foundation ve Kıbrıs Sürdürülebilir Turizm Girişimi (CSTI) tarafından yürütülen 'Kumumuzu ve Denizimizi Plastiksiz Tutalım: Sıfır Atık Destinasyonu Kıbrıs ve Yunanistan' projesinin bir parçası olarak hayata geçirildi. CSTI, belediye ile imzalanan iş birliği mutabakat zaptının ardından bu girişimi, plastik atıkların azaltılması yönünde atılmış önemli bir adım olarak nitelendirdi.",
+    "Belediye tarafından başlatılan ilk önlemler arasında, tüm belediye personeline yeniden kullanılabilir su şişelerinin dağıtılması yer alıyor. Ayrıca, belediyenin merkez binası ile Deryneia, Frenaros ve Acherito'daki kilit noktalara toplam altı adet su istasyonu kuruldu. Bu istasyonların, tek kullanımlık plastik şişe kullanımını azaltması ve personelin ücretsiz içme suyuna daha kolay erişim sağlaması hedefleniyor.",
+    "Paralimni-Deryneia Belediye Başkanı Yorgos Nikolettos, Güney Kıbrıs'ta bu girişime katılan ilk belediye olmaktan gurur duyduklarını ve tek kullanımlık plastikleri ortadan kaldırmak için somut adımlar attıklarını belirtti. Nikolettos, CSTI ile yapılan ortaklığın bölge sakinlerini ve genel kamuoyunu daha sorumlu alışkanlıklar edinmeye teşvik edeceğini, bu çabaların belediye tesislerine ve etkinliklerine de yansıtılacağını ifade etti.",
+    "Çevreyi korumanın halk sağlığı ve yaşam kalitesiyle doğrudan bağlantılı olduğunu vurgulayan Nikolettos, Protaras sahili de dahil olmak üzere bölgenin kıyı şeridini ve doğal çevresini gelecek nesiller için korumanın gerekliliğine dikkat çekti. CSTI İcra Başkanı Filippos Drousiotis ise bu ortaklığın bölgede daha sorumlu ve sürdürülebilir bir kalkınmaya doğru atılmış önemli bir adım olduğunu belirtti.",
+    "Drousiotis, koordineli eylem ve ortak bir vizyonun çevresel taahhütleri pratik bir değişime dönüştürebileceğini söyledi. Bu sayede turizmin, çevresel koruma ve yerel toplulukların refahı ile birlikte büyümesinin mümkün olabileceği kaydedildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta yerel yönetimler düzeyinde plastik atıkla mücadele konusunda bir ilk olma özelliği taşıyor.",
+    "Turizm bölgelerindeki doğal kaynakların korunması ve sürdürülebilir bir çevre bilincinin oluşturulması açısından örnek teşkil ediyor."
+   ],
+   "t": "2026-12-17T11:08:11.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2019/10/plastic-bottle-606881_1920.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-do290z"
+   ]
+  },
+  {
+   "id": "gn-lj1760",
+   "kat": "Güney",
+   "b": "Terra Cypria'dan Limnati Vadisi'ndeki yüksek gerilim hattına itiraz",
+   "s": "Terra Cypria, Limnati Vadisi'nde planlanan yüksek gerilim hattı projesinin çevresel değerlendirmelerden yoksun olduğunu belirterek inşaatın durdurulmasını istedi.",
+   "p": [
+    "Terra Cypria, Güney Kıbrıs Elektrik Kurumu'nun (AHK) Ipsonas-Trimiklini trafo merkezleri arasında yapmayı planladığı yeni yüksek gerilim hattı projesine karşı harekete geçti. Çevre örgütü, projenin özel bir ekolojik değerlendirmeye tabi tutulması ve alternatif güzergahların incelenmesi talebiyle resmi başvuruda bulundu.",
+    "Söz konusu proje, 2026-2035 On Yıllık İletim Sistemi Geliştirme Programı içerisinde yer alıyor. Terra Cypria, bu programın Stratejik Çevresel Değerlendirme ve Özel Ekolojik Değerlendirme süreçlerinden geçirilmediğini vurguluyor.",
+    "Örgüt, yüksek gerilim hattının Limnati Vadisi Özel Koruma Bölgesi'nin bütünlüğüne ve koruma hedeflerine ciddi zararlar verebileceği uyarısında bulunuyor. Bu kapsamda, hattın yeraltına alınması veya Limasol-Saittas otoyolu güzergahı boyunca inşa edilmesi gibi alternatif seçeneklerin değerlendirilmesi gerektiği savunuluyor.",
+    "Terra Cypria, 23 Şubat 2026 tarihinde Kıbrıs İletim Sistemi Operatörü'ne (DSMK) bir mektup göndererek konuyu Çevre Dairesi, Orman Dairesi ve Av ve Yaban Hayatı Servisi'nin dikkatine sundu. Mevcut yasalara göre, enerji sektörünü ilgilendiren ve gelecekteki projelerin çerçevesini çizen bu programın, Stratejik Çevresel Etki Değerlendirmesi ve Özel Ekolojik Değerlendirme Raporu ile onaylanması gerektiği hatırlatıldı.",
+    "Ancak aradan geçen süre zarfında Terra Cypria'ya, 2026-2035 programı için gerekli çevresel çalışmaların yapılıp yapılmayacağına dair herhangi bir bilgi verilmedi. Örgüt, 16 Aralık 2026 tarihinde ilgili makamlara yeni bir yazı göndererek yasal süreçlerin işletilmesini ve çevresel incelemelerin ivedilikle tamamlanmasını talep etti."
+   ],
+   "n": [
+    "Projenin ekolojik değerlendirme yapılmadan ilerlemesi, Limnati Vadisi'ndeki hassas doğal yaşamın geri dönülemez şekilde zarar görmesine neden olabilir.",
+    "Yasal süreçlerin atlanması, enerji projelerinin çevresel standartlara uygunluğu konusunda şeffaflık ve denetim eksikliği tartışmalarını beraberinde getiriyor."
+   ],
+   "t": "2026-12-17T11:03:01.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/gipes-gia-klovo.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-lj1760"
+   ]
+  },
+  {
+   "id": "gn-1m55bcl",
+   "kat": "Güney",
+   "b": "Yaşlı kadını dilenmeye zorlayıp dövdüler: Şok eden istismar iddiası",
+   "s": "Güney Kıbrıs'ta 70 yaşındaki bir kadının üç yıl boyunca istismar edildiği, iki yıl boyunca ise kilise ve kafelerde dilenmeye zorlandığı ortaya çıktı.",
+   "p": [
+    "Güney Kıbrıs'ta 70 yaşındaki bir kadının, yaklaşık üç yıl boyunca fiziksel ve psikolojik istismara maruz kaldığına dair şok edici bir şikayet gündeme geldi. İddiaya göre, yaşlı kadın son iki yıldır Limasol ve Lefkoşa bölgelerindeki kiliselerde, kafelerde, otoparklarda ve köylerde dilenmeye zorlanıyordu. Kadın, topladığı paraların kendisini istismar eden iki kişinin eline geçtiğini, belirlenen miktarı toplayamadığında ise bu kişiler tarafından dövülerek cezalandırıldığını ifade etti.",
+    "Kıbrıs Üçüncü Yaş Gözlemevi, olayı yakından takip ettiklerini belirterek, Sosyal Refah Hizmetleri ve polisin hızlı müdahalesini memnuniyetle karşıladıklarını ancak savunmasız yaşlıların korunması sisteminde ciddi boşluklar olduğunu vurguladı. Gözlemevi, gözaltındaki çiftin masumiyet karinesine saygı duyduklarını belirtirken, yaşlı bir kadının bu kadar uzun süre kamuya açık alanlarda dilenmesine rağmen nasıl fark edilmediğini sorguladı. Yetkililer, mağdurun tespit edilmesinden tutuklamaların gerçekleşmesine kadar geçen sürenin sadece dört gün olduğunu kaydetti.",
+    "Gözlemevi İcra Başkanı Dimos Antoniu, Sosyal Refah Hizmetleri çalışanlarını ve İnsan Ticaretiyle Mücadele Bürosu üyelerini, dilenen yaşlı bir kadının arkasındaki insan ticareti şüphesini fark ettikleri için tebrik etti. Antoniu, \"Bu refleksin artık bir kurum haline gelmesi ve sadece bir memurun duyarlılığına bağlı kalmayıp tüm sistemin bir yükümlülüğü olması gerekiyor\" ifadelerini kullandı. Ayrıca, kadının Haziran 2026'da bir huzurevine yerleştirildiği sırada şüphelinin kendisini 'yeğeni' olarak tanıttığı, ancak çiftin kadını sürekli huzurevinden alarak dilendirmeye devam ettiği belirtildi.",
+    "İstismar iddiaları arasında, yaşlı kadının banka kartı ve şifresinin, devletten aldığı paralarla birlikte başkalarının elinde olduğu yer alıyor. Kimliğine el konulan ve yaklaşık iki yıldır cep telefonu olmadan çevresiyle bağı koparılan kadının, dilenirken ayak bileğini kırdığı ancak buna rağmen tedavi edilmediği öne sürüldü. Ameliyat sonrası tam iyileşmeden tekrar dilenmeye zorlanan kadının durumu, yaşlılara yönelik koruma mekanizmalarının yetersizliğini bir kez daha gözler önüne serdi.",
+    "Gözlemevi, hükümeti ve Rum Temsilciler Meclisi'ni, yaşlıların korunması için somut adımlar atmaya ve 1991 tarihli Huzurevleri Yasası'nı modernleştirmeye çağırdı. Vatandaşlara da çağrıda bulunan Gözlemevi, dilendirilen, korkmuş görünen veya vücudunda yara izleri olan yaşlıların görülmesi durumunda polise veya ilgili birimlere haber verilmesini istedi. Dimos Antoniu, \"Bir insan değil, yaşlıları korumak için tasarlanmamış bir sistem başarısız oldu\" diyerek, acil yasal düzenlemelerin şart olduğunu belirtti."
+   ],
+   "n": [
+    "Yaşlı bireylerin istismar edilmesine karşı toplumsal farkındalığın artırılması gerekliliği.",
+    "Huzurevleri ve sosyal hizmetler sistemindeki denetim boşluklarının yaşlı güvenliğini nasıl tehlikeye attığı.",
+    "İnsan ticareti ve dilendirme suçlarına karşı devletin koruma mekanizmalarının güçlendirilmesi ihtiyacı."
+   ],
+   "t": "2026-12-17T10:56:16.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2019/06/elder-abuse-1-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1m55bcl"
+   ]
+  },
+  {
+   "id": "gn-9elo3",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta enflasyon kasım ayında yavaşladı",
+   "s": "Güney Kıbrıs'ta kasım ayı enflasyonu yüzde 4,6'ya gerilerken, enerji, ulaşım ve gıda fiyatlarındaki yıllık artış hane halkını zorlamaya devam ediyor.",
+   "p": [
+    "Güney Kıbrıs İstatistik Servisi (Cystat) tarafından perşembe günü açıklanan verilere göre, ülkede enflasyon ekim ayındaki yüzde 5,4 seviyesinden kasım ayında yüzde 4,6'ya geriledi. Uyumlaştırılmış Tüketici Fiyat Endeksi (HICP), ekim ayına kıyasla yüzde 1,8'lik bir düşüşle 106,60 puandan 104,67 puana indi. Aylık bazdaki bu düşüşe rağmen enflasyon, Kasım 2025'te kaydedilen yüzde 0,1'lik oranın oldukça üzerinde seyretmeye devam etti.",
+    "Güney Kıbrıs'taki enflasyon oranı, Eurostat'ın kasım ayı için öngördüğü yüzde 3,7'lik Euro bölgesi ortalamasının üzerinde kalmayı sürdürdü. Yıllık bazda en büyük artış yüzde 14,7 ile ulaşım sektöründe yaşanırken, bunu yüzde 13,5 ile konut, su, elektrik, doğal gaz ve diğer yakıtlar takip etti. Gıda ve alkolsüz içecekler yüzde 7,6, eğlence, spor ve kültür hizmetleri ise yüzde 3,5 oranında zamlandı.",
+    "Restoran ve konaklama hizmetlerinde fiyatlar geçen yılın kasım ayına göre yüzde 2,9 artış gösterdi; bu oran ekim ayındaki yüzde 9,1'lik artışa kıyasla önemli bir yavaşlamaya işaret etti. Eğitim hizmetleri yüzde 1,7, sağlık hizmetleri ile alkollü içecekler ve tütün ürünleri ise yüzde 1,4 oranında pahalılaştı. Kişisel bakım ve sosyal koruma hizmetlerinde yüzde 0,6, sigorta ve finansal hizmetlerde ise yüzde 0,5 oranında daha küçük artışlar kaydedildi.",
+    "Yıllık bazda fiyatı en çok düşen kalem yüzde 11,7 ile giyim ve ayakkabı oldu. Ev eşyaları, ekipman ve bakım giderleri yüzde 1,1, bilgi ve iletişim maliyetleri ise yüzde 0,4 oranında ucuzladı. Aylık bazda bakıldığında ise restoran ve konaklama hizmetleri yüzde 8,3 ile en büyük düşüşü yaşarken, giyim ve ayakkabı yüzde 2,1, ev eşyaları ise yaklaşık yüzde 1 oranında değer kaybetti.",
+    "Enerji fiyatları yıllık bazda yüzde 24,6 artarak Kasım 2025'teki yüzde 4,7'lik düşüşün tersine keskin bir yükseliş sergiledi. Ocak-Kasım 2026 döneminde uyumlaştırılmış tüketici fiyatları, geçen yılın aynı dönemine göre yüzde 3,6 artış gösterdi. Bu 11 aylık süreçte restoran ve konaklama hizmetleri yüzde 7,6, ulaşım yüzde 7,4 ve eğlence, spor ve kültür hizmetleri yüzde 5,7 oranında zamlandı.",
+    "Cystat, uyumlaştırılmış endeksin hesaplanmasında kullanılan mal ve hizmet sepetinin 2023 hane halkı bütçe anketi bulgularına dayanarak Ocak 2026'da revize edildiğini ve 2025 yılının yeni baz yılı olarak kabul edildiğini belirtti. Endeks içerisinde hizmetler yüzde 48,3 ile en büyük ağırlığa sahipken, onu yüzde 22,4 ile enerji dışı sanayi malları, yüzde 20,5 ile gıda, alkollü içecekler ve tütün, yüzde 8,8 ile enerji takip ediyor."
+   ],
+   "n": [
+    "Enflasyonun Euro bölgesi ortalamasının üzerinde seyretmesi, Güney Kıbrıs ekonomisindeki hayat pahalılığının Avrupa genelinden daha sert hissedildiğini gösteriyor.",
+    "Enerji ve ulaşım gibi temel kalemlerdeki yüksek yıllık artışlar, hane halkı bütçeleri üzerindeki baskının devam ettiğini ortaya koyuyor.",
+    "Giyim ve restoran hizmetlerindeki aylık düşüşler, tüketicilerin harcama alışkanlıklarını ve piyasadaki fiyat hareketliliğini anlamak açısından kritik veriler sunuyor."
+   ],
+   "t": "2026-12-17T10:53:19.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/06/inflation-supermarket-uk.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-9elo3"
+   ]
+  },
   {
    "id": "gn-1pis0iu",
    "kat": "Güney",
@@ -5092,122 +5212,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-bna2h6"
-   ]
-  },
-  {
-   "id": "gh-14350mw",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da alkollü şahsın bıçaklı saldırısı mahkemeye taşındı",
-   "s": "Lefkoşa'da 210 miligram alkollü olduğu belirlenen U.K., tartıştığı komşusunun kapısına bıçakla 30 bin TL değerinde zarar verdi.",
-   "p": [
-    "Lefkoşa'da meydana gelen kasti hasar, kanunsuz bıçak taşıma, sarhoşluk, rahatsızlık, uygunsuz tavr-ı hareket ve itale-i lisan suçlamalarıyla gözaltına alınan U.K. isimli şahıs, yeniden hakim karşısına çıkarıldı. Olayın detaylarını mahkemeye aktaran polis memuru Derviş Sadeli, hadisenin 12 Aralık 2026 tarihinde, saat 23.45 sularında Küçük Kaymaklı bölgesindeki Hüseyin Kaptan Sokak'ta bulunan bir apartmanda yaşandığını belirtti.",
-    "Polis memuru Sadeli, zanlının olay anında 210 miligram alkollü içki tesiri altında olduğunu ifade etti. Zanlının, aynı apartmanda ikamet eden bir şahsın kendisine baktığı iddiasıyla bağırıp çağırdığı, hakaret ettiği ve uygunsuz tavr-ı harekette bulunduğu mahkeme kayıtlarına geçti.",
-    "Zanlının tasarrufunda kanunsuz olarak bulundurduğu, toplam uzunluğu 27 santimetre ve kesici kısmı 15 santimetre olan bıçakla müştekinin evinin ahşap giriş kapısına defalarca vurduğu tespit edildi. Bu saldırı sonucunda kapıda 30 bin TL değerinde maddi hasar meydana geldiği polis tarafından açıklandı.",
-    "Suçüstü yakalanan zanlının üzerindeki bıçağın emare olarak alındığını belirten polis, U.K.'nin 10 yıldır KKTC'de çalışma izniyle ikamet ettiğini ve herhangi bir sabıkasının bulunmadığını vurguladı. Polis memuru, zanlının yargılama sürecinde teminata bağlanmasını talep etti.",
-    "Huzurundaki şahadeti değerlendiren Yargıç Gizem Erciyas, zanlının yurt dışına çıkışının yasaklanmasına ve haftada bir gün polise giderek ispat-ı vücut yapmasına karar verdi. Ayrıca zanlının 30 bin TL nakit teminat yatırmasına ve bir kefilin 800 bin TL değerinde şahsi kefalet senedi imzalaması şartıyla tutuksuz yargılanmasına hükmedildi."
-   ],
-   "n": [
-    "Alkolün etkisiyle işlenen suçların toplumsal huzuru nasıl bozduğunu ve maddi hasara yol açtığını göstermesi açısından önemlidir.",
-    "KKTC'de yabancı uyruklu çalışanların karıştığı adli olaylarda uygulanan teminat prosedürlerinin işleyişini yansıtmaktadır."
-   ],
-   "t": "2026-12-16T13:37:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/darp-mahkeme-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "14350mw"
-   ]
-  },
-  {
-   "id": "gn-l6ulzh",
-   "kat": "Güney",
-   "b": "Limasol Sosyal Marketinden ihtiyaç sahiplerine 400 Noel paketi",
-   "s": "Limasol Belediyesi bünyesindeki sosyal market, Noel dönemi kapsamında ihtiyaç sahibi ailelere ve çeşitli kurumlara 400 adet yardım paketi ulaştırdı.",
-   "p": [
-    "Limasol Sosyal Marketi, çarşamba günü gerçekleştirdiği çalışma ile içerisinde gıda ürünleri, bayram ikramları, oyuncaklar ve çeşitli temel ihtiyaç malzemelerinin bulunduğu 400 adet 'Noel sevgi paketi' dağıttı. Söz konusu yardımların 200 adedi doğrudan ihtiyaç sahibi vatandaşlara teslim edilirken, diğer 200 paket ise okullara, çeşitli kuruluşlara ve yerel topluluklara ulaştırıldı.",
-    "Limasol Belediye Başkanı Yannis Armeftis, dağıtım etkinliği sırasında yaptığı açıklamada, temel hedeflerinin Noel'in sıcaklığını ve mutluluğunu şehrin her evine taşımak olduğunu belirtti. Armeftis, sosyal marketin gerçek bir ihtiyaca yanıt verdiğini vurgulayarak, günlük yaşamın en temel gereksinimlerini karşılamakta dahi zorlanan birçok ailenin bulunduğuna dikkat çekti.",
-    "Belediye Başkanı Armeftis, yardımların toplanmasına katkıda bulunan tüm bağışçılara teşekkürlerini ileterek, herkese mutlu bir Noel ve yeni yıl temennisinde bulundu. Sosyal marketin yürüttüğü bu çalışmaların, şehirdeki dayanışma ruhunu canlı tutmak adına büyük önem taşıdığı ifade edildi.",
-    "Sosyal Refah Komitesi Başkanı ve Belediye Meclis Üyesi Athina Spirou ise sosyal marketin 2011 yılında hizmete açıldığı dönemi hatırlattı. Spirou, o dönemde yaşanan sosyo-ekonomik koşulların, birçok aile ve savunmasız birey için destek ihtiyacını artırdığını belirtti.",
-    "Kuruluşundan bu yana temel amaçlarının mali zorluk yaşayan vatandaşlara gıda ve diğer temel ihtiyaçlar aracılığıyla pratik destek sağlamak olduğunu söyleyen Spirou, marketin belediyenin önemli bir sosyal yapısı olduğunu vurguladı. Spirou, marketin faaliyetlerinin belediye katkıları ve bağışçıların desteğiyle sürdürüldüğünü, özellikle Noel ve Paskalya gibi dönemlerde ihtiyaç sahibi ailelere yönelik özel paketler hazırladıklarını sözlerine ekledi."
-   ],
-   "n": [
-    "Limasol'da ekonomik zorluk yaşayan ailelere yönelik sosyal destek mekanizmalarının işleyişini gösterir.",
-    "Belediye ve bağışçı iş birliğiyle yürütülen sosyal yardım projelerinin toplumsal dayanışmadaki rolünü ortaya koyar."
-   ],
-   "t": "2026-12-16T13:36:14.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/social-grocery-limassol.gif",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-l6ulzh"
-   ]
-  },
-  {
-   "id": "gh-h6st1r",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da polis olduğunu söyleyerek eve zorla girdi",
-   "s": "Lefkoşa'da kendisini polis olarak tanıtıp bir eve zorla giren şahıs, ev sahibini ölümle tehdit ederek eşyalara zarar verdi.",
-   "p": [
-    "Lefkoşa'da 13 Aralık tarihinde saat 04.45 sıralarında meydana gelen olayla ilgili yürütülen soruşturma kapsamında bir zanlı tutuklandı. Mahkemede olaya ilişkin şahadet veren polis memuru Ahmet Sinanoğlu, zanlının kendisini polis olarak tanıttığını belirtti.",
-    "Zanlının, M.İ.G. isimli şahsın ikametgâhına gittiği ve ahşap giriş kapısını tekme atarak kırdığı ifade edildi. İçeriye zorla giren zanlının, evdeki televizyonu ve yatak odasının kapısını da kırdığı polis tarafından mahkemeye aktarıldı.",
-    "Polis memuru Ahmet Sinanoğlu, zanlının ev sahibi M.İ.G.'yi “Balkondan atmazsan seni öldürürüm” sözleriyle tehdit ettiğini kaydetti. Zanlının, olayın hemen ardından iki kişi tarafından darp edildiğine dair iddialarda bulunduğu da belirtildi.",
-    "Olay yerinde detaylı inceleme yapan ekipler, çok sayıda emare topladı. Soruşturma kapsamında alınması gereken ifadeler ve incelenmesi beklenen kamera görüntüleri olduğu açıklandı.",
-    "Zanlıdan alkol ve uyuşturucu testi yapılması amacıyla kan örneği alındığı ve analiz sonuçlarının beklendiği bildirildi. Soruşturmanın devam ettiğini vurgulayan polis, zanlı için 7 gün ek tutukluluk süresi talep etti.",
-    "Huzurundaki şahadeti değerlendiren Yargıç Gizem Erciyas, zanlının 7 gün süreyle tutuklu kalmasına emir verdi."
-   ],
-   "n": [
-    "Konut dokunulmazlığının ihlali ve ölümle tehdit gibi ciddi suçların yargı sürecindeki işleyişini göstermesi açısından önemlidir.",
-    "Kişilerin kendilerini kamu görevlisi olarak tanıtarak gerçekleştirdiği suçların toplumsal güvenlik üzerindeki etkisini vurgulamaktadır."
-   ],
-   "t": "2026-12-16T13:34:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/g-u-n-d-e-m-p-r-o-j-e-1026.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "h6st1r"
-   ]
-  },
-  {
-   "id": "gn-1ghp4re",
-   "kat": "Güney",
-   "b": "Sigorta dolandırıcılığı şüphesiyle 50 yaşındaki şahsa 7 gün tutukluluk",
-   "s": "Güney Kıbrıs'ta sigorta şirketlerinden haksız kazanç sağlamak amacıyla kurgusal trafik kazaları düzenlediği iddia edilen 50 yaşındaki bir kişi tutuklandı.",
-   "p": [
-    "Lefkoşa Kaza Mahkemesi, sigorta şirketlerinden tazminat almak amacıyla sahte trafik kazaları düzenlediği şüphesiyle gözaltına alınan 50 yaşındaki bir şahıs hakkında yedi günlük tutukluluk emri verdi. Söz konusu şahsın, yürütülen soruşturmanın selameti açısından bir hafta boyunca cezaevinde tutulmasına karar verildi.",
-    "Olayla ilgili soruşturma, Rum Polisi bünyesindeki Suçla Mücadele Birimi tarafından titizlikle yürütülüyor. Yetkililer, şüphelinin kurgusal kazalar yoluyla sigorta şirketlerini zarara uğratarak haksız menfaat temin etmeye çalıştığını belirtiyor.",
-    "Rum Polisi, şahsın yakalanması için 14 Aralık tarihinde kamuoyuna çağrıda bulunmuş ve şüphelinin fotoğrafı ile kimlik bilgilerini paylaşarak vatandaşlardan yardım istemişti. Yapılan bu duyurunun ardından yürütülen çalışmalar sonuç verdi.",
-    "Polis ekipleri, 16 Aralık tarihinde yaptıkları açıklamada, aranan şahsın tespit edilerek yakalandığını duyurdu. Şüpheli, emniyetteki işlemlerinin ardından mahkeme huzuruna çıkarılarak hakkında yedi günlük tutukluluk kararı alındı."
-   ],
-   "n": [
-    "Sigorta dolandırıcılığı suçlamalarının, sektördeki prim maliyetlerini doğrudan etkileyerek vatandaşlara ek yük getirmesi.",
-    "Kurgusal kazaların trafik güvenliğini tehlikeye atması ve yargı sistemini gereksiz yere meşgul etmesi."
-   ],
-   "t": "2026-12-16T13:34:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576166/fylakh_syllhpsh_keli.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1ghp4re"
-   ]
-  },
-  {
-   "id": "gh-vy9vpo",
-   "kat": "Kıbrıs",
-   "b": "Devrim Barçın'dan yasa dışı istihdam uyarısı",
-   "s": "CTP Milletvekili Devrim Barçın, seçim yasakları sürerken geçici işçi kadroları için yapılan istihdam girişimlerinin hukuka aykırı olduğunu belirterek yetkilileri uyardı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Milletvekili Devrim Barçın, seçim yasaklarının yürürlükte olduğu mevcut süreçte, geçici işçi kadroları için sağlık kurulu kontrolleri gerçekleştirilerek yasa dışı istihdam yapılmaya çalışıldığına dair ciddi duyumlar aldıklarını duyurdu.",
-    "Barçın, Çalışma ve Sosyal Güvenlik Bakanı Oğuzhan Hasipoğlu ile bakanlıktaki üst kademe yöneticilerine yönelik önemli uyarılarda bulundu. Seçim yasaklarının yeni kabine resmen göreve başlayana kadar devam ettiğini hatırlatan Barçın, bu hukuki süreç içerisinde söz konusu istihdamların yapılmasının mümkün olmadığını vurguladı.",
-    "Seçim yasaklarına rağmen atılacak her türlü adımın, vatandaşların umutlarıyla oynamaktan ve onları boş yere beklentiye sokmaktan başka bir anlam taşımadığını ifade eden Barçın, bu tür hukuka aykırı istihdamların ileride iptal edilmesiyle birlikte insanların mağdur edileceğine dikkat çekti.",
-    "Yasa dışı istihdam süreçlerine imza atan yetkililerin, hukuk önünde bunun bedelini ödeyeceğini belirten Barçın, konunun takipçisi olacaklarını net bir dille ifade etti.",
-    "Barçın, “Kimsenin vatandaşın geleceğiyle oynamasına izin vermeyeceğiz” diyerek, herhangi bir hukuksuzluğun tespit edilmesi durumunda gerekli tüm yasal girişimlerde bulunacaklarını kaydetti."
-   ],
-   "n": [
-    "Seçim yasakları döneminde yapılan işlemlerin hukuki geçerliliği ve olası iptal süreçleri hakkında kamuoyunu bilgilendirir.",
-    "İstihdam süreçlerinde şeffaflık ve yasallık ilkelerinin korunması adına siyasi denetimin önemini vurgular.",
-    "Vatandaşların yasa dışı vaatlerle mağdur edilmesinin önüne geçilmesi için atılan uyarıcı adımları içerir."
-   ],
-   "t": "2026-12-16T13:32:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155363.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "vy9vpo"
    ]
   }
  ]
