@@ -1,7 +1,79 @@
 {
- "guncel": "2026-12-17T09:06:23.496Z",
+ "guncel": "2026-12-17T09:23:19.714Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1b2drk3",
+   "kat": "Güney",
+   "b": "Dirençli bakterilere karşı yeni adım: Antibiyotik bebekler ve çocuklar için önerildi",
+   "s": "Avrupa İlaç Ajansı, tedavi seçeneği kısıtlı olan ağır enfeksiyonlarda kullanılan sefiderokol adlı antibiyotiğin yeni doğanlar dahil çocuklarda da kullanılması yönünde tavsiye kararı aldı.",
+   "p": [
+    "Avrupa İlaç Ajansı'nın (EMA) bilimsel komitesi, tedavi seçenekleri sınırlı olan hastalarda ortaya çıkan ciddi enfeksiyonların tedavisinde başvurulan bir antibiyotiğin kullanım alanının genişletilmesini tavsiye etti. Bahse konu ilacın, Gram-negatif bakterilerin yol açtığı enfeksiyonlara karşı geliştirilen ve mikroorganizmaların mevcut tedavilere karşı geliştirdiği direncin artması sebebiyle kritik öneme sahip olan sefiderokol (cefiderocol) olduğu bildirildi.",
+    "İlacın Avrupa genelinde geçerli olan mevcut onaylı kullanım alanı bugüne kadar yalnızca yetişkin hastalarla sınırlı bulunuyordu. Beşeri Tıbbi Ürünler Komitesi'nin (CHMP) benimsediği yeni olumlu görüş doğrultusunda, ilacın kullanım sahasının yeni doğan bebekler de dahil olmak üzere çocuk nüfusu kapsayacak biçimde genişletilmesi teklif edildi.",
+    "Sefalosporin sınıfına mensup bir antibiyotik olan sefiderokol, bakteri hücresine giriş yapabilmek için kendine has özel bir yöntem kullanıyor. İlaç, bakterilerin demir alım mekanizmalarından faydalanarak hücre zarına daha kolay nüfuz ediyor ve bu sayede hedeflenen antibakteriyel tesiri gösteriyor.",
+    "Pediatrik hasta grubunda ek tedavi imkanlarının devreye girmesi, özellikle çocuk yoğun bakım servisleri, yenidoğan yoğun bakım üniteleri ve genel anlamda hastane kaynaklı ciddi enfeksiyonların kontrol altına alınması bakımından büyük önem taşıyor. Birden fazla antibiyotik grubuna karşı direnç gelişen durumlarda hekimlerin tedavi alternatifleri belirgin şekilde daralırken, bu tür özel antimikrobiyal ilaçların varlığı hayati hale geliyor.",
+    "EMA bünyesindeki bilim heyetinin bildirdiği olumlu tavsiye görüşü, kullanım alanının genişletilmesine ilişkin nihai Avrupa onayı niteliği taşımıyor. Avrupa Komisyonu'nun konuya ilişkin nihai kararının ardından, ilacın çocuk hastalardaki ayrıntılı kullanım talimatlarını içeren güncellenmiş tıbbi bilgilerin kamuoyuna açıklanması bekleniyor."
+   ],
+   "n": [
+    "Çoklu ilaç direnci bulunan Gram-negatif bakterilere karşı yeni doğanlar ve çocuklar için yeni bir tedavi alternatifi gündeme geldi.",
+    "Bakterilerin demir alma mekanizmasını kullanan antibiyotik, çocuk yoğun bakım ünitelerindeki tehlikeli hastane enfeksiyonlarıyla mücadelede hekimlerin elini güçlendirecek.",
+    "EMA'nın olumlu görüşünün ardından ilacın çocuklarda resmi olarak kullanılabilmesi için Avrupa Komisyonu'nun nihai onayı beklenecek."
+   ],
+   "t": "2026-12-17T09:20:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Microbiology-.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1b2drk3"
+   ]
+  },
+  {
+   "id": "gn-1dgw5uw",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik kesintilerinin son çare olduğu açıklandı",
+   "s": "Rum İletim Sistemi Operatörü, 8 Aralık'ta yaşanan dönüşümlü elektrik kesintilerinin eskiyen santraller, planlı bakımlar, arızalar ve aşırı talep nedeniyle rezervlerin tükenmesi sonucu zorunlu hale geldiğini duyurdu.",
+   "p": [
+    "Rum İletim Sistemi Operatörü (TSO), yaşlanan elektrik üretim üniteleri, planlı bakım çalışmaları, öngörülemeyen arızalar ve aşırı hava koşullarına bağlı artan talebin bir araya gelerek Güney Kıbrıs'ın mevcut enerji rezervlerini tükettiğini ve 8 Aralık 2026'da dönüşümlü elektrik kesintilerine yol açtığını açıkladı. Yapılan duyuruda, uygulanan elektrik kesintilerinin adadaki elektrik sisteminin istikrarını ve güvenli çalışmasını korumak amacıyla başvurulan son çare bir önlem olduğu vurgulandı.",
+    "Operatör, elektrik şebekesinde üretim ile tüketim arasında daimi bir dengenin şart olduğunu belirtti. Hava koşullarına bağımlı olan yenilenebilir enerji kaynaklarının istenildiği gibi kontrol edilemediğine ve fotovoltaik sistemlerin gece saatlerinde elektrik üretimini durdurduğuna dikkat çekildi. Bu sebeple gece saatlerindeki tüketimin karşılanmasında öncelikle geleneksel termik santrallere dayanıldığı, gelecekte ise mevcut kapasiteye bağlı olarak enerji depolama sistemlerinden kısmen yararlanılacağı kaydedildi.",
+    "Mevcut sorunu derinleştiren en önemli unsurlardan birinin konvansiyonel elektrik santrallerinin yaşı olduğu ifade edildi. 1981 ile 2010 yılları arasında kurulan bu ünitelerin beklenmedik arızalara karşı giderek daha savunmasız hale geldiği bildirildi. Yenilenebilir enerjinin üretimdeki payı yükseldikçe söz konusu ünitelerin şebekeye sık sık bağlanıp devreden çıkarılmasının da arıza riskini daha da tırmandırdığı, arızaların zamanlamasının, ciddiyetinin ve onarım sürelerinin önceden kesin olarak kestirilemediği aktarıldı.",
+    "Güvenliğin sağlanması, üretici garantilerinin korunması ve arıza risklerinin asgari düzeye indirilmesi için zorunlu olan bakım çalışmalarının genellikle bir ila iki ay arasında sürdüğü ifade edildi. Bu çalışmaların sadece ilkbahar ve sonbahar aylarıyla sınırlandırılamayacağını ve başladıktan sonra hemen durdurulamayacağını belirten TSO, iletim kuralları çerçevesinde yıllık bakım takvimini bir önceki yılın 20 Aralık tarihine kadar onayladığını hatırlattı. Herhangi bir ertelemenin ise işin niteliğine, arıza riskine ve hem üreticinin hem de imalatçının onayına bağlı olduğu kaydedildi.",
+    "Üretim planlaması ve bakım onaylarının en büyük üretim ünitesinin devre dışı kalması durumunu karşılayacak yeterli rezervi korumayı amaçladığı, bunun da Avrupa genelinde uygulanan ortak metodolojiye göre en az üç ila beş farklı iklim senaryosu dikkate alınarak yapıldığı bildirildi. Ancak bu güvenlik paylarının sınırsız olmadığını vurgulayan TSO, 8 Aralık 2026'da aşırı sıcaklıkların getirdiği talep artışı, planlı bakımlar ve eşzamanlı arızaların birleşmesiyle rezervlerin tamamen tükendiğini, tüketicilere yaşatılan aksaklığa rağmen sistemin çökmesini engellemek için kesintilerin kaçınılmaz olduğunu açıkladı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki termik santrallerin 1981-2010 döneminden kalması, enerji altyapısını arızalara ve kesintilere karşı kırılgan kılıyor.",
+    "Güneş enerjisinin gece devre dışı kalması ve depolama yetersizliği, aşırı sıcak veya soğuk hava dalgalarında arz açığı riskini artırıyor.",
+    "Sistemin çökmesini engellemek amacıyla uygulanan dönüşümlü kesintiler, şebekenin dengelenmesi için son çare olarak devrede tutuluyor."
+   ],
+   "t": "2026-12-17T09:16:54.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/12/Electricity-pylons.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1dgw5uw"
+   ]
+  },
+  {
+   "id": "gn-bbcrps",
+   "kat": "Güney",
+   "b": "ExxonMobil'den Kıbrıs gazını Mısır üzerinden dünyaya taşıyacak anlaşma için hazırlık",
+   "s": "ExxonMobil, Güney Kıbrıs açıklarında keşfettiği doğal gazın Mısır tesislerinde işlenerek uluslararası pazarlara sunulması için anlaşma taslağı hazırlıyor.",
+   "p": [
+    "Güney Kıbrıs'ın tek taraflı ilan ettiği Münhasır Ekonomik Bölge'deki (MEB) ExxonMobil yataklarından çıkarılacak doğal gazın Mısır'a taşınması için çalışmalar hız kazandı. Proje kapsamında, Mısır'ın mevcut altyapısının kullanılarak gazın işlenmesi, sıvılaştırılması (LNG) ve uluslararası piyasalara yeniden ihraç edilmesi hedefleniyor.",
+    "Mısır Petrol ve Maden Kaynakları Bakanı Kerim Bandavi ile ExxonMobil'in Doğu Akdeniz Bölge LNG Direktörü Matthew Chandler, Kahire'de bir araya geldi. Görüşmede, projenin ilerleyişi ve taraflar arasındaki müzakerelerin hızlandırılması konuları ele alındı. Chandler, ExxonMobil'in süreci tamamlama konusundaki kararlılığını yineleyerek, taraflar arasındaki temel ilkeleri belirleyecek olan 'Ev Sahibi Hükümet Anlaşması' taslağının hazırlık aşamasında olduğunu belirtti.",
+    "Söz konusu yataklar, ExxonMobil'in QatarEnergy ile iş birliği içerisinde Güney Kıbrıs açıklarında keşfettiği kaynakları kapsıyor. 20 Mayıs 2026 tarihinde Mısır Petrol ve Maden Kaynakları Bakanlığı ile ExxonMobil ve QatarEnergy arasında imzalanan Mutabakat Zaptı (MoU), bu iş birliğinin hukuki temelini oluşturuyor. Bakan Bandavi, ExxonMobil'i Mısır'ın stratejik ortağı olarak tanımlayarak, Akdeniz'deki hidrokarbon arama ve üretim faaliyetlerini genişletmek istediklerini vurguladı.",
+    "Bakan Bandavi, projenin hayata geçmesinin Güney Kıbrıs'a doğal gazını ihraç ederek ekonomik kazanç sağlama imkanı sunacağını, Mısır'ın ise mevcut sıvılaştırma tesislerini maksimum kapasiteyle kullanabileceğini ifade etti. Ayrıca, çıkarılan gazın bir kısmının Mısır'ın iç enerji ihtiyacını karşılamak için kullanılması ihtimali de masada bulunuyor. Bandavi, bu gelişmenin Doğu Akdeniz'deki enerji bağlantılarını güçlendireceğini ve Mısır'ın bölgesel bir enerji merkezi olma konumunu pekiştireceğini belirtti.",
+    "Görüşmeye Mısır tarafını temsilen EGAS İcra Direktörü Sayed Selim ve Bakanlık Hukuk İşleri Merkez Müdürü Muhammed El-Baguri katılırken, ExxonMobil Egypt Yönetim Kurulu Üyesi Yusuf Hafız da hazır bulundu. Taraflar, ortak çalışma grubu bünyesinde koordinasyonun devam etmesi konusunda mutabık kaldı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın enerji kaynaklarını uluslararası pazarlara ulaştırma stratejisi açısından kritik bir adım.",
+    "Doğu Akdeniz'deki enerji jeopolitiğinde Mısır'ın bölgesel bir merkez olarak konumunu güçlendiren bir gelişme.",
+    "ExxonMobil ve QatarEnergy gibi küresel devlerin bölgedeki faaliyetlerinin somut bir iş planına dönüşmesi."
+   ],
+   "t": "2026-12-17T09:16:40.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/05/fisiko.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-bbcrps"
+   ]
+  },
   {
    "id": "gn-zmhmdk",
    "kat": "Güney",
@@ -5144,76 +5216,6 @@
    "gk": "Fotoğraf: Kıbrıs Manşet",
    "u": [
     "1dwcbsy"
-   ]
-  },
-  {
-   "id": "gn-19frzzh",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ve İngiltere arasında stratejik diyalog: 2+2 formatı kalıcı hale getiriliyor",
-   "s": "Londra'da gerçekleştirilen dördüncü Stratejik Diyalog toplantısında, Güney Kıbrıs ve İngiltere arasındaki 2+2 formatındaki iş birliğinin kurumsallaştırılması kararlaştırıldı.",
-   "p": [
-    "Güney Kıbrıs ve İngiltere arasındaki dördüncü Stratejik Diyalog toplantısı, savunma bakanlıklarının da ilk kez katılımıyla Londra'da gerçekleştirildi. Rum Dışişleri Bakanı Konstantinos Kombos ve Rum Savunma Bakanı Vasilis Palmas, İngiltere Avrupa'dan Sorumlu Devlet Bakanı Lord Wood of Anfield ve İngiltere Silahlı Kuvvetlerden Sorumlu Devlet Bakanı Louise Haigh-Jones tarafından karşılandı. Görüşmelerin ardından açıklama yapan Kombos, güvenlik odaklı konuların temel alınması nedeniyle 2+2 formatındaki diyalog yapısının kalıcı hale getirileceğini duyurdu.",
-    "Toplantıda, geçen yıl Lefkoşa'da yapılan görüşmelerin ardından kaydedilen ilerleme değerlendirildi; ticaret, turizm, eğitim ve savunma alanlarındaki gelecek adımlar ele alındı. Orta Doğu'daki gelişmeler ve Ukrayna'daki savaşın gözden geçirildiği görüşmede, tarafların dış politika pozisyonlarını koordinasyon içinde belirleme konusunda mutabık kaldıkları belirtildi. Ayrıca Rum Dışişleri Bakanı Kombos, İngiliz muhataplarına geçtiğimiz Perşembe günü New York'ta gerçekleştirilen üçlü görüşme ve Kıbrıs sorununun çözüm sürecine dair bilgilendirmelerde bulundu.",
-    "İngiliz Bakan Lord Wood, Güney Kıbrıs'ın özellikle Orta Doğu'daki gerilimler karşısında bölgesel istikrarın sağlanmasındaki \"belirleyici rolü\" nedeniyle teşekkürlerini iletti. Gündemlerinde savunma, güvenlik, uluslararası hukuka uyum ve seyrüsefer serbestisi gibi konuların yanı sıra eğitim, ticaret ve kültür alanındaki köklü ilişkilerin yer aldığını vurgulayan Wood, iki ülke arasında yaşayan binlerce vatandaşa dikkat çekti.",
-    "Görüşmede İngiliz Üsleri konusu da gündeme geldi. Bakan Kombos, bu konunun Stratejik Diyalog'un resmi gündeminde olmamasına rağmen ele alındığını belirtti. Lefkoşa'da 20 Ekim'de ilk oturumu yapılan ve paralel işleyen yapılandırılmış bir diyalog süreci bulunduğunu hatırlatan Kombos, özellikle Mart ayında Ağrotur Üssü'ne düzenlenen drone saldırısının ardından konunun güvenlik boyutuyla kritik olduğunu ifade etti.",
-    "Güney Kıbrıs tarafı, üslerle ilgili sorunların çözüm hızı ve etkinliği konusundaki \"ciddi endişelerini\" dile getirdi. Kombos, daha kolay ve hızlı çözülebilecek sorunların sürüncemede kalmasından duyulan rahatsızlığı belirterek, Lefkoşa'nın bu konuda baskı yapmaya devam edeceğini kaydetti. Bakan, bazı üs meselelerinin doğrudan İngiltere Savunma Bakanlığı'nın yetki alanına girdiğini hatırlattı.",
-    "Toplantıda ayrıca İngiltere üniversitelerindeki öğrenim ücretleri de masaya yatırıldı. Kasım ayındaki AB-İngiltere zirvesinde ayrı bir müzakere sürecine havale edilen konunun altı ay içinde sonuçlandırılması hedefleniyor. Brexit sonrası İngiltere'deki Rum öğrenci sayısının yaklaşık yüzde 65 oranında azaldığını belirten Kombos, önümüzdeki aylarda yapılacak müzakerelerden olumlu bir sonuç çıkması konusunda iyimser olduğunu ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs ve İngiltere arasındaki savunma ve güvenlik iş birliğinin kurumsallaşması, bölgedeki jeopolitik dengeler açısından önem taşıyor.",
-    "İngiliz Üsleri'ndeki sorunların çözümü ve Rum öğrencilerin İngiltere'deki eğitim maliyetlerine ilişkin müzakereler, iki ülke arasındaki ikili ilişkilerin geleceğini doğrudan etkiliyor."
-   ],
-   "t": "2026-12-16T13:18:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576165/kompos_lordos_goynt.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-19frzzh"
-   ]
-  },
-  {
-   "id": "gn-1pw4zs3",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs akıllı ulaşım sistemleri mevzuatı nedeniyle AB Adalet Divanı'na sevk edildi",
-   "s": "Avrupa Komisyonu, akıllı ulaşım sistemlerine ilişkin güncellenmiş AB direktifini ulusal hukuka aktarmayan Güney Kıbrıs'ı AB Adalet Divanı'na taşıdı.",
-   "p": [
-    "Avrupa Komisyonu, Çarşamba günü Güney Kıbrıs'ı akıllı ulaşım sistemlerinin geliştirilmesine yönelik revize edilmiş mevzuatı ulusal hukuka aktarmadığı gerekçesiyle Avrupa Birliği Adalet Divanı'na sevk etti. Komisyon, bu uyumsuzluk nedeniyle Güney Kıbrıs'a yönelik mali yaptırımlar uygulanmasını talep ediyor.",
-    "Söz konusu sevk işlemi, 2023/2661 sayılı AB direktifi ile ilgili süreçleri kapsıyor. Bu adım, Ocak 2026'da gönderilen resmi bildirim ve Temmuz 2026'da iletilen gerekçeli görüşlerin ardından geldi.",
-    "İlgili mevzuatın aslında 21 Aralık 2025 tarihine kadar ulusal hukuka aktarılmış olması gerekiyordu. Güney Kıbrıs, yasal çerçeveyi kabul etmeyen ve Avrupa Komisyonu'na gerekli aktarım önlemleri hakkında bilgi vermeyen Hırvatistan, Yunanistan, Polonya ve Slovenya ile birlikte beş üye devlet arasında yer alıyor.",
-    "Direktif, akıllı ulaşım sistemlerinin ve akıllı hareketliliğin koordineli ve tutarlı bir şekilde geliştirilmesini teşvik etmeyi amaçlıyor. Bu kapsamda sektörün dijital dönüşümü için verilerin kullanılabilirliğinin hızlandırılması ve teknolojik gelişmelerin yanı sıra isteğe bağlı uygulamalar ile sürdürülebilir ve çok modlu taşımacılığın dikkate alınarak birlikte çalışabilirliğin artırılması hedefleniyor.",
-    "Düzenleme, karayolu taşımacılığı sektöründeki akıllı ulaşım çözümleri ve hizmetleri için geçerli olup, bunların diğer ulaşım araçlarıyla nasıl iletişim kuracağını tanımlıyor. 2023/2661 sayılı değişiklik direktifi ile belirlenen öncelikli alanlar arasında; ulaşım ve trafik yönetimi, düşük görüş mesafesi uyarıları veya yolda insan, hayvan ve nesne varlığı gibi yol güvenliği uygulamaları ile işbirlikçi, bağlantılı ve otonom hareketlilik için akıllı ulaşım hizmetleri yer alıyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın AB hukukuna uyum sağlamaması nedeniyle ciddi mali yaptırımlarla karşı karşıya kalması.",
-    "Akıllı ulaşım sistemlerinin entegrasyonunda yaşanan gecikmenin, ülkenin dijital dönüşüm ve yol güvenliği standartlarını olumsuz etkilemesi."
-   ],
-   "t": "2026-12-16T13:16:35.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/11/traffic-light-876050_1280.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1pw4zs3"
-   ]
-  },
-  {
-   "id": "gn-1c3ztdq",
-   "kat": "Güney",
-   "b": "Avrupa Komisyonu'ndan Güney Kıbrıs'a ücret şeffaflığı uyarısı",
-   "s": "Avrupa Komisyonu, ücret şeffaflığına ilişkin direktifi ulusal mevzuatına aktarmayan Güney Kıbrıs hakkında ihlal süreci başlattı.",
-   "p": [
-    "Avrupa Komisyonu, ücret şeffaflığı direktifinin tam olarak uygulanmasına yönelik gerekli önlemleri bildirmemesi nedeniyle Güney Kıbrıs hakkında yeni bir ihlal süreci başlattı. Sürecin ilk adımı olarak Güney Kıbrıs'a resmi bir uyarı mektubu gönderildi. Benzer uyarı mektupları Danimarka, Hırvatistan, Lüksemburg, Macaristan, Hollanda ve Portekiz'e de iletildi.",
-    "Üye devletlerin, söz konusu direktifi ulusal hukuklarına aktarmaları için 7 Haziran 2026 tarihine kadar üç yıllık bir süreleri bulunuyordu. Bugüne kadar, Güney Kıbrıs'ın da aralarında bulunduğu yedi üye devlet, gerekli aktarım önlemlerini Avrupa Komisyonu'na bildirmedi. Bu ülkelerin eksiklikleri gidermek ve yanıt vermek için iki aylık süreleri bulunuyor.",
-    "Avrupa Komisyonu, gelen yanıtların tatmin edici bulunmaması durumunda gerekçeli görüş bildirme aşamasına geçebilecek. Direktif, kadın ve erkekler arasında aynı iş veya eşit değerdeki iş için eşit ücret ilkesini, daha fazla şeffaflık ve etkili uygulama yöntemleriyle hayata geçirmeyi hedefliyor. Bu düzenleme, iş piyasasında cinsiyetler arası ücret farkını ortadan kaldırmayı amaçlayan temel bir adım olarak görülüyor.",
-    "Düzenleme kapsamında adayların, başvurdukları pozisyonun başlangıç ücreti veya ücret aralığı hakkında bilgilendirilme hakkı bulunuyor. Ayrıca çalışanlar, kendi bireysel ücret seviyeleri ve aynı işi yapan veya eşit değerde iş yapan meslektaşlarının cinsiyete göre ortalama ücret seviyeleri hakkında bilgi talep etme hakkına sahip oluyor.",
-    "Direktif, işverenlerin ücret belirleme kriterlerinin tarafsız olmasını sağlamalarını zorunlu kılıyor. Bunun yanı sıra, ücret ayrımcılığına maruz kalan mağdurların adalete erişimini iyileştiren mekanizmalar da getiriliyor. Güney Kıbrıs'ın bu yasal gereklilikleri yerine getirmemesi, Avrupa Birliği nezdinde hukuki yaptırımlarla karşı karşıya kalmasına neden olabilir."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Avrupa Birliği direktiflerini uygulamaması nedeniyle karşı karşıya kaldığı hukuki yaptırımları ve ihlal sürecinin işleyişini gösterir.",
-    "Çalışanların ücret şeffaflığı konusundaki haklarını ve işverenlerin uyması gereken yeni standartları özetler."
-   ],
-   "t": "2026-12-16T13:14:42.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/istockphoto-1395706343-612x612-1.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1c3ztdq"
    ]
   }
  ]
