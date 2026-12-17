@@ -2739,8 +2739,11 @@ async function yukle(sessiz) {
       // 2026-12-14 kullanıcı: yönetim kartında her içerikte Sil -> silinen (gizlenen) içeriklerin kimlikleri (muzik_liste.py yazar)
       fetch(CANLI_SUNUCU + "/gizli/gizli.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : []).catch(() => [])]);
     ekSoz.catch(() => {});
-    const r = await fetch(API + "?ziyaret=" + (sayilacakMi() ? "1" : "0"));
-    const veri = await r.json();
+    // 2026-12-17: Google (Apps Script) yanıt vermezse (yetki isteği, kota…) haberler yine sunucudan yüklensin;
+    // yalnızca sayaç / döviz / panel ekleri o açılışta eksik kalır
+    let veri = {};
+    try { veri = await (await fetch(API + "?ziyaret=" + (sayilacakMi() ? "1" : "0"))).json(); }
+    catch (x) { console.warn("TVPLAS API yanıt vermedi:", x); }
     sayacGoster(veri.sayac);
     kurGoster(veri.kur);
     havaGoster(veri.hava);
@@ -2888,9 +2891,9 @@ async function yukle(sessiz) {
     // CANLI YAYIN açıkken otomatik yenileme oynatıcıyı yeniden çizmez (yayın kesilmesin)
     if ((bolum !== "Canlı" && bolum !== "İletişim") || ara.value.trim()) ciz();   // İletişim'deki form da yeniden yüklenmesin (2026-12-04)
     document.getElementById("zaman").textContent =
-      haberler.length + " haber · son güncelleme " + kac(veri.guncelleme);
+      haberler.length + " haber · son güncelleme " + kac(veri.guncelleme || new Date().toISOString());
     sonYukleme = Date.now();
-    onbellekYaz({ haberler, reklamlar, guncelleme: veri.guncelleme, kur: veri.kur, hava: veri.hava, tiklar });
+    if (veri.haberler) onbellekYaz({ haberler, reklamlar, guncelleme: veri.guncelleme, kur: veri.kur, hava: veri.hava, tiklar });
     if (!sessiz) hedefAc(reklamlar);
   } catch (e) {
     if (sessiz) return;   // otomatik yenilemede hata olursa eldeki haberler kalır
