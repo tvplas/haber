@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-17T20:22:51.921Z",
+ "guncel": "2026-12-17T20:36:11.699Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1xqpn47",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta akaryakıt fiyatları Avrupa ortalamasının altında seyrediyor",
+   "s": "Avrupa Komisyonu verilerine göre, Güney Kıbrıs'ta 95 oktan kurşunsuz benzin ve motorin fiyatları Avrupa Birliği ortalamasının altında kaldı.",
+   "p": [
+    "Avrupa Komisyonu tarafından perşembe günü yayımlanan verilere göre, 14 Aralık tarihi itibarıyla Güney Kıbrıs, Avrupa Birliği üyesi 27 ülke arasında 95 oktan kurşunsuz benzinde en ucuz altıncı, motorinde ise en ucuz on ikinci fiyat seviyesine sahip oldu.",
+    "Komisyonun 'Haftalık Petrol Bülteni' (Weekly Oil Bulletin) verilerine göre, Güney Kıbrıs'ta motorinin litre fiyatı ortalama 1,866 Euro olarak kaydedildi. Aynı tarihte Avrupa Birliği genelindeki ortalama motorin fiyatı ise 1,901 Euro seviyesinde gerçekleşti.",
+    "Kurşunsuz 95 oktan benzinde ise Güney Kıbrıs'taki ortalama fiyat litre başına 1,475 Euro olarak belirlendi. Avrupa Birliği genelinde 95 oktan benzinin ortalama litre fiyatı ise 1,737 Euro seviyesinde ölçüldü.",
+    "14 Aralık verilerine göre, Avrupa Birliği ülkeleri arasında motorin fiyatlarının en düşük olduğu ülkeler sırasıyla 1,21 Euro ile Malta, 1,515 Euro ile Polonya ve 1,659 Euro ile İspanya oldu.",
+    "Kurşunsuz 95 oktan benzinde ise en düşük fiyat 1,303 Euro ile Polonya'da görüldü. Polonya'yı 1,34 Euro ile Malta ve 1,411 Euro ile Bulgaristan takip etti."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki akaryakıt fiyatlarının Avrupa Birliği genelindeki maliyetlerle kıyaslanmasını sağlar.",
+    "Tüketicilere ve piyasa takipçilerine, Güney Kıbrıs'ın enerji maliyetleri açısından Avrupa'daki konumunu güncel verilerle sunar."
+   ],
+   "t": "2026-12-17T20:33:57.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/04/kausima_ID_926610.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1xqpn47"
+   ]
+  },
   {
    "id": "gn-dstb2p",
    "kat": "Güney",
@@ -5158,29 +5181,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1p0nzk0"
-   ]
-  },
-  {
-   "id": "gn-1gzten2",
-   "kat": "Güney",
-   "b": "İyiliğin bilimi: Küçük jestler ruh halimizi nasıl iyileştiriyor?",
-   "s": "Bilimsel araştırmalar, başkalarına yapılan küçük iyiliklerin ve gösterilen ilginin, kişinin kendi psikolojisi ve sosyal bağları üzerinde olumlu etkiler yarattığını ortaya koyuyor.",
-   "p": [
-    "Bir komşuya bir tabak yemek götürmek, uzun süredir konuşulmayan birine telefon açmak veya ihtiyaç duyan birine küçük bir yardımda bulunmak, büyük maddi harcamalar gerektirmeyen ancak etkisi büyük olan davranışlardır. İyilik yapmak için her zaman pahalı hediyelere veya gösterişli jestlere ihtiyaç duyulmadığı, bilimsel çalışmalarla da desteklenmektedir. Başkalarına karşı gösterilen nezaket ve yardımseverlik, aslında kişinin kendi ruh halini ve psikolojik durumunu da doğrudan iyileştirmektedir.",
-    "İyiliğin yalnızlığa karşı bir panzehir olup olmadığını incelemek amacıyla ABD, Birleşik Krallık ve Avustralya'dan 18 ile 90 yaşları arasında 4 bin 284 kişinin katıldığı uluslararası bir araştırma gerçekleştirildi. Katılımcılardan dört hafta boyunca her hafta en az bir iyilik yapmaları istendi. Araştırmanın sonuçları, ABD ve Birleşik Krallık'taki katılımcılarda yalnızlık hissinde istatistiksel olarak anlamlı bir azalma olduğunu gösterdi.",
-    "Avustralya'daki katılımcılarda ise yalnızlık hissinden ziyade stres seviyelerinde düşüş kaydedildi. Ayrıca bazı gruplarda, aynı mahallede yaşayan insanlar arasındaki ilişkilerin iyileştiği gözlemlendi. 2024 yılında Social Psychiatry and Psychiatric Epidemiology dergisinde çevrimiçi olarak yayımlanan bu çalışma, küçük iyiliklerin sosyal bağları güçlendirme potansiyelini gözler önüne serdi.",
-    "Özellikle yalnızlığın daha yoğun hissedilebildiği tatil dönemlerinde, ilgi göstermenin pek çok basit yolu bulunmaktadır. İyilik yapmanın bir zorunluluk haline gelmemesi ve kişiyi tüketmemesi gerektiği vurgulanırken, spontane gelişen küçük ilgi gösterilerinin iletişim fırsatları yarattığı belirtiliyor. Günümüzde birine sadece 'seni düşündüm' demek, çoğu zaman pahalı bir hediyeden çok daha fazla değer taşımaktadır."
-   ],
-   "n": [
-    "Küçük iyiliklerin yalnızlık ve stres üzerindeki bilimsel etkilerini açıklar.",
-    "Günlük hayatta uygulanabilecek basit sosyal etkileşimlerin önemini vurgular.",
-    "Maddi beklenti olmaksızın kurulan bağların ruh sağlığına katkısını hatırlatır."
-   ],
-   "t": "2026-12-17T06:30:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Neighborly-kindness-.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1gzten2"
    ]
   }
  ]
