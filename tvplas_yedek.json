@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-17T18:36:28.537Z",
+ "guncel": "2026-12-17T18:51:28.841Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-9h1eqz",
+   "kat": "Güney",
+   "b": "Kimon Sanat Merkezi atölye ve sergi alanlarını Lemba Kültür Köyü'ne taşıyor",
+   "s": "Baf'ta on yıllık bir geçmişe sahip olan Kimon Sanat Merkezi, faaliyetlerinin bir kısmını Lemba Kültür Köyü'ndeki yenilenmiş tesislere taşıyarak yeni bir döneme adım atıyor.",
+   "p": [
+    "Kimon Sanat Merkezi, on yıl boyunca Baf'ın kalbinde sürdürdüğü faaliyetlerinin ardından önemli bir değişikliğe gidiyor. Merkez tarafından yapılan açıklamaya göre, atölyelerin bir kısmı ve ana sergi alanları, Lemba Kültür Köyü'ndeki yenilenmiş tesislere taşınıyor.",
+    "Baf'ın merkezinde bulunduğu on yıl boyunca sanatçılar, öğrenciler ve sanatseverler için bir referans noktası haline gelen merkez, bu taşınma süreciyle birlikte kültürel faaliyetlerini genişletmeyi hedefliyor. Bu gelişme, \"Tehnuryo\" Organizasyonu ve Lemba Kültür Köyü'nün yeni yönetimi ile yapılacak iş birliği sayesinde gerçekleşiyor.",
+    "Yeni planlama doğrultusunda, Kimon Sanat Merkezi'nin mevcut tesisleri faaliyetlerine devam edecek. Bu alanlar, dernek üyeleri için özel atölye ve çalışma mekanları olarak kullanılmaya devam ederken, kültürel etkinliklerin düzenlendiği bir merkez olma rolünü de koruyacak.",
+    "Merkezin halka açık etkinlikleri ise artık Lemba Kültür Köyü'nde gerçekleştirilecek. Modern çalışma tesislerine, sanatçı konuk evlerine ve sergi altyapılarına sahip olan bu yeni ortamın, yenilikçi fikirleri ve sanatsal projeleri ağırlayabilecek dinamik bir yaratım alanı olması amaçlanıyor.",
+    "Kimon Sanat Merkezi, on yıllık süreçte kendisini destekleyen tüm dostlarına ve iş ortaklarına teşekkürlerini iletti. Merkez, kamuoyunu Lemba Kültür Köyü'nde başlayacak olan bu yeni dönemde kendilerini takip etmeye davet etti."
+   ],
+   "n": [
+    "Baf bölgesindeki sanat ekosisteminin yeni bir merkeze taşınarak genişlemesi.",
+    "Kültürel kurumlar arası iş birliğinin sanat üretimine olan katkısı.",
+    "Sanatseverler için yeni sergi ve çalışma alanlarının kullanıma sunulması."
+   ],
+   "t": "2026-12-17T18:45:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576822/3eb372ab_719d_4ceb_b165_5449bbbfec1b.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-9h1eqz"
+   ]
+  },
   {
    "id": "gn-1fl32ha",
    "kat": "Güney",
@@ -5168,28 +5192,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-zc985s"
-   ]
-  },
-  {
-   "id": "gh-1hni3xz",
-   "kat": "Kıbrıs",
-   "b": "17 Aralık 2026 Kuzey Kıbrıs hava durumu raporu",
-   "s": "17 Aralık 2026 tarihinde Kuzey Kıbrıs genelinde beklenen hava koşulları kamuoyu ile paylaşıldı.",
-   "p": [
-    "17 Aralık 2026 tarihi itibarıyla Kuzey Kıbrıs genelindeki hava durumu verileri açıklandı. Bölge genelinde gün boyu etkili olması beklenen meteorolojik koşullar, vatandaşların günlük planlarını yapabilmeleri adına duyuruldu.",
-    "Hava durumu raporu, Kuzey Kıbrıs'ın tüm bölgelerini kapsayacak şekilde hazırlandı. Özellikle Gazimağusa, Girne, Güzelyurt, İskele ve Lefkoşa gibi ana merkezlerdeki hava hareketliliği takip ediliyor.",
-    "Meteorolojik tahminler, 17 Aralık 2026 sabah saat 07:00 itibarıyla yayınlanarak erişime açıldı. Bölge sakinlerinin hava değişimlerine karşı dikkatli olmaları öneriliyor.",
-    "Güncel hava durumu bilgileri, Kuzey Kıbrıs genelinde yaşayan vatandaşların günlük yaşamlarını planlamalarına yardımcı olmayı amaçlıyor. İlgili veriler, bölgedeki hava sıcaklıkları ve genel atmosferik durumu yansıtıyor."
-   ],
-   "n": [
-    "Günlük hava durumu bilgisi, bölge sakinlerinin dış mekan planlarını güvenli bir şekilde yapmalarını sağlar.",
-    "Meteorolojik veriler, tarım ve ulaşım gibi sektörlerde faaliyet gösteren vatandaşlar için kritik önem taşır."
-   ],
-   "t": "2026-12-17T05:00:26.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/08/kg-hava-durumu.webp",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1hni3xz"
    ]
   }
  ]
