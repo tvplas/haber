@@ -1,7 +1,79 @@
 {
- "guncel": "2026-12-17T06:51:33.644Z",
+ "guncel": "2026-12-17T07:06:10.448Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1ohtozz",
+   "kat": "Güney",
+   "b": "Rum Sayıştay raporu: Kurumsal bakımda on yıllık keyfi uygulamalar ve milyonluk usulsüzlükler",
+   "s": "Rum Sayıştaylığı, Sağlık Bakanlığı'nın 2024-2025 yıllarında kurumsal bakım hizmetleri için milyonlarca avro ödediğini ancak hiçbir geçerli sözleşme bulunmadığını ortaya koydu.",
+   "p": [
+    "Rum Sayıştaylığı tarafından yayımlanan özel raporda, 2024-2025 döneminde kurumsal bakım hizmetlerinde ciddi yönetim zafiyetleri tespit edildi. Sağlık Bakanlığı'nın bu iki yıl içinde sözleşmesiz olarak 4,68 milyon avro ödeme yaptığı, 2025 yılındaki ödemelerin yüzde 78'inin ise sadece beş merkeze gittiği belirlendi. Sayıştay, bu durumun ayrımcılık, kayırmacılık ve müşteri ilişkileri geliştirme riskleri taşıdığı konusunda uyarıda bulundu.",
+    "Bakanlığın kurumsal bakım ödemeleri 2024'te 2,21 milyon avrodan 2025'te 2,47 milyon avroya yükseldi. Özellikle Sokrateio Melathron merkezine yapılan ödemeler yüzde 94 artışla 915.299 avroya ulaştı. Diğer yüksek ödeme alan merkezler arasında Ekali, Ayios İoannis Lampadistis, 'İ Hara' rehabilitasyon merkezi ve Eden Resort yer aldı. Sayıştay, mekanik destek alan hastalar için aylık 5.500 ile 6.900 avro arasında değişen ödemelerin yeterli gerekçelendirilmediğini ve bazı durumlarda çift finansman şüphesi bulunduğunu kaydetti.",
+    "2015 yılından bu yana kurumsal bakım alımı için aktif bir sözleşme bulunmuyor ve üç ayrı ihale süreci sonuçsuz kaldı. İncelemelerde, tek bir yetkilinin başvuruları aldığı, merkezleri seçtiği ve süreleri belirlediği, hiçbir ikinci denetim mekanizmasının işlemediği görüldü. 23 Aralık 2025 tarihinde bir ihale için sadece 56 dakikalık süre tanındığı ve teklifin sürenin bitimine bir dakika kala onaylandığı, başka bir vakada ise Eden Resort'un teklifinin süresi dolduktan iki saat sonra kabul edildiği tespit edildi.",
+    "2016 yılından beri süregelen bakım yardımlarında, hak sahiplerini ve kriterleri belirleyen kurumsal bir çerçeve bulunmuyor. Demans hastası bir bireyin başvurusu 'tıbbi gerekçe yok' denilerek reddedilirken, benzer durumdaki hastalar arasında farklı ekonomik muameleler yapıldığı gözlendi. Ayrıca, yabancı uyruklu iki hastadan birine tam destek verilirken diğerinin reddedildiği, trakeostomili hastalar arasında da gerekçesiz fiyat farkları uygulandığı rapor edildi.",
+    "İncelenen 42 onaylı başvurudan 16'sında eksik belge bulunduğu, 11 başvuruda doktor imzasının olmadığı ve dokuz vakada tıbbi raporun eksik olduğu belirlendi. İki üyeli doktor komisyonunun kararlarının bazen tek kişi tarafından imzalandığı ve tam destek onaylarının hastalar merkezlere yerleştirildikten 142 gün sonrasına kadar geciktiği saptandı. Bakanlığın, kurumsal rehabilitasyon için toplam maliyeti veya gerçek vaka sayısını dahi bilmediği vurgulandı.",
+    "Sayıştay, devletin karşıladığı kurumsal rehabilitasyon hizmetlerinin Genel Sağlık Sistemi (GeSY) kapsamına alınmasını ve kronik hastaların bakımı için ayrı bir yasal çerçeve oluşturulmasını önerdi. Bakanlığın, hastaların ihtiyaçlarını karşılayıp karşılamadığını denetleyecek bir mekanizmaya sahip olmadığı ve bilgilendirme broşürlerinde ödeme yapılan 54 merkezden sadece 15'ine yer verdiği belirtildi."
+   ],
+   "n": [
+    "Kamu kaynaklarının şeffaf olmayan ve keyfi yöntemlerle harcanması, sağlık hizmetlerine erişimde adaletsizliklere yol açmaktadır.",
+    "Sözleşmesiz yapılan milyonlarca avroluk ödemeler, denetim eksikliği nedeniyle hastaların mağduriyetine ve kamu zararının oluşmasına neden olmaktadır.",
+    "Kurumsal bakımda standart bir kriterin olmaması, hastaların tedaviye erişimini doktorların inisiyatifine ve bilgi düzeyine bırakmaktadır."
+   ],
+   "t": "2026-12-17T07:01:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576403/asthenis.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ohtozz"
+   ]
+  },
+  {
+   "id": "gn-a7tec3",
+   "kat": "Güney",
+   "b": "Rum Yönetimi Sağlık Bakanlığı'nda bakım hizmetleri için usulsüzlük iddiaları",
+   "s": "Rum Denetleme Dairesi, Sağlık Bakanlığı'nın uzun süreli bakım hastalarına yönelik uygulamalarında ayrımcılık, kayırmacılık ve sözleşmesiz ödemeler yapıldığını raporladı.",
+   "p": [
+    "Rum Denetleme Dairesi Başkanı Andreas Papakonstantinu tarafından hazırlanan yeni özel raporda, Rum Yönetimi Sağlık Bakanlığı'nın uzun süreli bakıma ihtiyaç duyan hastaların yönetimi konusunda ciddi eksiklikler olduğu vurgulandı. Hastanede tedaviye ihtiyacı kalmayan ancak kendi kendine yetemeyen bireylerin bakım merkezlerine yönlendirilmesinde yaşanan süreçte, ayrımcılık ve kayırmacılık risklerinin yüksek olduğu belirtildi.",
+    "Raporda, ciddi sağlık sorunları olan hastaların gerekçesiz şekilde reddedildiği kaydedildi. Bunlar arasında yemek ve ilaç almayı reddeden demans hastası, Parkinson ve yetersiz beslenme sorunu yaşayan bir hasta ile tekerlekli sandalyeye bağımlı bir hasta yer alıyor. Ayrıca benzer ihtiyaçlara sahip trakeostomi hastalarına farklı oranlarda sübvansiyon verilmesi, uygulamadaki tutarsızlıkları gözler önüne serdi.",
+    "Denetleme Dairesi, Sağlık Bakanlığı'nın aktif sözleşmesi bulunmayan bakım merkezlerine milyonlarca Euro ödediğini tespit etti. 2024-2025 yıllarında 54 merkeze toplam 4.675.839 Euro ödeme yapıldığı, 2025 yılındaki ödemelerin %78'inin sadece beş merkezde toplandığı belirtildi. Özellikle 'Sokratio Melathron' merkezine yapılan ödemelerin bir yılda 471.919 Euro'dan 915.299 Euro'ya yükselmesi dikkat çekti.",
+    "İhale süreçlerindeki usulsüzlükler de raporun ana gündem maddelerinden biri oldu. Tek bir memurun hangi merkezlerden teklif alınacağına karar verdiği, teklif sürelerinin bazen birkaç saate, bir vakada ise sadece 56 dakikaya indirildiği saptandı. 23 Aralık 2025 tarihinde saat 10:04'te istenen tekliflerin 11:00'de sonlandırıldığı ve 10:59'da tek teklifin kabul edildiği örnek olarak sunuldu.",
+    "2016 yılında kamu hastanelerindeki yoğunluğu azaltmak amacıyla başlatılan sübvansiyon programının üzerinden on yıl geçmesine rağmen, devletin hala kapsamlı bir yasal çerçeve oluşturamadığı eleştirildi. Sağlık Bakanlığı ise yapısal eksiklikleri ve iş yükünü gerekçe göstererek, destek planları dışında kalan hastalar için Sosyal Refah Müsteşarlığı ile iş birliği yapılması gerektiğini savundu."
+   ],
+   "n": [
+    "Sağlık hizmetlerinde şeffaflık ve liyakat ilkelerinin ihlal edildiğine dair ciddi bulgular içermektedir.",
+    "Kamu kaynaklarının sözleşmesiz ve denetimsiz şekilde belirli merkezlere aktarılması, kamu maliyesi açısından risk oluşturmaktadır.",
+    "Hassas durumdaki hastaların tedaviye erişiminde yaşanan ayrımcılık, insan hakları ve sosyal devlet ilkeleri açısından endişe yaratmaktadır."
+   ],
+   "t": "2026-12-17T07:00:30.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/11/astheneis1-1024x576-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-a7tec3"
+   ]
+  },
+  {
+   "id": "gn-q5u2wf",
+   "kat": "Güney",
+   "b": "Baf'ta trafik kazası: Araç devrildi, 24 yaşındaki sürücü hastaneye kaldırıldı",
+   "s": "Baf'ta gece saatlerinde meydana gelen trafik kazasında bir araç devrildi, 24 yaşındaki sürücü hastanede tedavi altına alındı.",
+   "p": [
+    "Baf bölgesinde 17 Aralık 2026 tarihinde gece yarısından kısa bir süre sonra ciddi bir trafik kazası yaşandı. Baf Mezarlığı yakınlarında meydana gelen kazada, 24 yaşındaki Kıbrıslı Rum bir sürücü yaralandı.",
+    "Baf Trafik Şubesi tarafından yürütülen ilk incelemelere göre, 24 yaşındaki sürücü henüz belirlenemeyen bir nedenle aracının direksiyon hakimiyetini kaybetti. Kontrolden çıkan araç, önce Kıbrıs Elektrik Kurumu'na (AHK) ait bir destek direğine çarptı, ardından takla atarak devrildi.",
+    "Kazanın ardından olay yerine intikal eden ekipler tarafından Baf Genel Hastanesi'ne kaldırılan sürücünün hafif yaralandığı ve tedbir amaçlı olarak hastanede müşahede altına alındığı bildirildi. Araçta yolcu olarak bulunan 28 yaşındaki yabancı uyruklu kadın ise ilk müdahalesinin ardından taburcu edildi.",
+    "Kazanın ardından polis ekipleri tarafından sürücüye alkol ve uyuşturucu testleri uygulandı. Yapılan her iki testin de sonucunun sıfır olduğu ve sürücünün alkollü veya uyuşturucu etkisi altında olmadığı tespit edildi.",
+    "Baf Trafik Şubesi, kazanın meydana geliş nedenlerini ve koşullarını aydınlatmak amacıyla başlattığı soruşturmayı sürdürüyor. Olayla ilgili detaylı incelemeler devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki trafik güvenliği ve gece saatlerinde yaşanan kazaların önlenmesi açısından önem taşımaktadır.",
+    "Sürücülerin dikkat dağınıklığı ve direksiyon hakimiyeti kaybı gibi risk faktörlerine karşı farkındalık oluşturmaktadır."
+   ],
+   "t": "2026-12-17T06:57:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576402/nosokomio.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-q5u2wf"
+   ]
+  },
   {
    "id": "gn-w7rxc4",
    "kat": "Güney",
@@ -49,6 +121,31 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-z48fi8"
+   ]
+  },
+  {
+   "id": "gn-1umznxj",
+   "kat": "Güney",
+   "b": "Mitsero asfalt tesisi davasında AİHM'den geçici tedbir kararı çıkmadı",
+   "s": "Avrupa İnsan Hakları Mahkemesi, Mitsero'da kurulması planlanan asfalt tesisiyle ilgili bölge halkının yaptığı geçici tedbir başvurusunu, Rum Yönetimi'nin verdiği güvenceler üzerine reddetti.",
+   "p": [
+    "Mitsero bölgesinde kurulması planlanan asfalt tesisiyle ilgili hukuki süreçte yeni bir gelişme yaşandı. Avrupa İnsan Hakları Mahkemesi (AİHM), Rum Yönetimi'nin sunduğu yanıtları değerlendirdikten sonra 2 Aralık 2026 tarihinde geçici tedbir uygulanmamasına karar verdi.",
+    "Bölgedeki etkilenen köylerin oluşturduğu birlik, Güney Kıbrıs'taki tüm iç hukuk yollarının tüketilmesine rağmen istedikleri ara korumayı alamadıklarını belirterek AİHM'e başvurmuştu. Köyler, tesisin yaratacağı kirlilik, tehlike ve bölgedeki mevcut çevresel yüklerin yanı sıra Avrupa çevre hukukunun önleyici tedbir ilkelerini gerekçe göstermişti.",
+    "17 Kasım 2026 tarihinde Avrupa İnsan Hakları Sözleşmesi'nin 39. maddesi uyarınca acil ve istisnai bir prosedür olan geçici tedbir talebinde bulunulmuştu. AİHM, 19 Kasım'da incelemeyi askıya alarak Rum Yönetimi'nden inşaat çalışmalarının başlayıp başlamadığı ve köylerin itirazının kabul edilmesi durumunda sonuçların ne olacağı konusunda bilgi istemişti.",
+    "Rum Başsavcı, AİHM'e verdiği yanıtta devam eden çalışmaların sadece toprak düzenleme ve kazı faaliyetlerinden ibaret olduğunu savundu. Bu işlemlerin geri döndürülemez bir müdahale teşkil etmediğini belirten Başsavcı, itirazın kabul edilmesi halinde Anayasa'nın 146.5 ve 146.5A maddeleri uyarınca idarenin karara uyacağını taahhüt etti.",
+    "Başsavcı ayrıca, İdari İstinaf Mahkemesi'nin kararının 2 Kasım 2026 tarihinden itibaren iki ile iki buçuk ay içerisinde beklendiğini bildirdi. Bu güvenceler ışığında AİHM, geçici tedbir kararı almamayı uygun gördü.",
+    "Etkilenen köyler, Başsavcı'nın beyanları doğrultusunda çalışmaların sadece belirtilen kazı ve toprak düzenleme aşamasında kalacağını anladıklarını ifade etti. Ancak köyler, bu kapsamın dışına çıkılması durumunda AİHM'i derhal bilgilendireceklerini ve yeni bir geçici tedbir talebinde bulunacaklarını vurguladı.",
+    "Köyler, çevre odaklı bir davada 39. madde prosedürünün işletilmesinin bir ilk olduğunu belirterek, bu gelişmenin çevresel hakların korunması adına önemli bir adım olduğunu kaydetti. Bu durumun, çevre ile bağlantılı insan hakları risklerine yönelik uluslararası ilginin arttığını gösterdiği ifade edildi."
+   ],
+   "n": [
+    "AİHM'in çevre odaklı bir davada 39. madde kapsamında sürece dahil olması, çevresel hakların korunması açısından emsal teşkil edebilecek bir gelişmedir.",
+    "Rum Yönetimi'nin uluslararası bir mahkemeye verdiği taahhütler, yerel mahkeme süreci sonuçlanana kadar inşaat faaliyetlerinin sınırlandırılması açısından bağlayıcı bir rol oynamaktadır."
+   ],
+   "t": "2026-12-17T06:42:04.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/cache_1500x3000_Analog_medium_11.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1umznxj"
    ]
   },
   {
@@ -5113,103 +5210,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-tlg8k2"
-   ]
-  },
-  {
-   "id": "gn-1mxg3bu",
-   "kat": "Güney",
-   "b": "Cinayet planı davasında avukat ve polis serbest bırakıldı",
-   "s": "Yorgos Yeoryiu Ksiuruppas'a yönelik planlı cinayet girişimiyle ilgili davada, 36 yaşındaki bir tutukluyu etkilemeye çalıştıkları iddiasıyla yargılanan dört kişi mahkemeye sevk edildi.",
-   "p": [
-    "Yorgos Yeoryiu Ksiuruppas'a yönelik planlı cinayet girişimi davasında, polis nezarethanesinde cep telefonu bulundurulması ve 36 yaşındaki bir tutuklunun ifadesini değiştirmesi için etkilenmeye çalışılmasıyla ilgili süreç yargıya taşındı. Limasol Bölge Mahkemesi'nde görülecek olan dava için duruşma tarihi 2 Şubat 2027 olarak belirlendi.",
-    "Çarşamba öğleden sonra mahkemeye çıkarılan sanıklardan 41 ve 37 yaşlarındaki iki tutuklu ile 39 yaşındaki avukat hazır bulundu. 49 yaşındaki bir polis memuru ise Limasol Genel Hastanesi'nin kardiyoloji bölümünde tedavi görmeye devam ettiği için duruşmaya katılamadı.",
-    "Mahkeme, 39 yaşındaki avukatın 20 bin Euro şahsi kefaletle serbest bırakılmasına karar verdi. Hastanede tedavisi süren 49 yaşındaki polis memurunun ise taburcu olduktan sonra yine 20 bin Euro şahsi kefaletle serbest bırakılmasına hükmedildi.",
-    "Diğer iki sanık için de 20 bin Euro şahsi kefalet, seyahat belgelerinin teslimi ve polis tarafından uygulanan 'stop list' (yurt dışı çıkış yasağı) listesine isimlerinin eklenmesi şartıyla serbest bırakılmalarına karar verildi. İddia makamı üç sanığa iddianameyi tebliğ ederken, hastanede yatan dördüncü sanığa tebligatın davanın başlayacağı 2 Şubat tarihinde yapılması kararlaştırıldı.",
-    "Savunma avukatları, müvekkillerinin toplam 17 suçlamaya karşı henüz yanıt vermeye hazır olmadıklarını belirttiler. Suçlamalar arasında; suç işlemek için komplo kurma, yargı sürecine müdahale, adaletin tecellisini engelleme, tanıkları etkileme, tanıkları kışkırtma, tehdit, nezarethaneye cep telefonu sokma, kamu görevlisinin görevi kötüye kullanması, görevi ihmal ve rüşvet alma gibi ciddi başlıklar yer alıyor.",
-    "Söz konusu dava, 36 yaşındaki bir tutuklunun, Limasol Polis Müdürlüğü'nde tutuklu bulunduğu sırada ilk üç sanığın kendisine 30 bin Euro teklif ederek Ksiuruppas cinayeti planıyla ilgili verdiği ifadeyi yazılı olarak geri çekmesini istedikleri yönündeki şikayeti üzerine başlatılmıştı."
-   ],
-   "n": [
-    "Dava, bir cinayet planı soruşturmasında yargı sürecine müdahale ve rüşvet iddialarını içermesi nedeniyle hukuk sisteminin güvenilirliği açısından kritik önem taşıyor.",
-    "Kamu görevlisi olan bir polisin ve bir avukatın, bir tutukluyu ifadesini değiştirmeye zorlamakla suçlanması, Güney Kıbrıs'taki adli süreçlerdeki güvenlik zafiyetlerini gözler önüne seriyor."
-   ],
-   "t": "2026-12-16T12:21:16.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/08/dikastirio-lemesou.jpeg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1mxg3bu"
-   ]
-  },
-  {
-   "id": "gn-96a1ax",
-   "kat": "Güney",
-   "b": "Aykut ailesinden Güney Kıbrıs'a 394,6 milyon euroluk tazminat davası",
-   "s": "İsrailli gayrimenkul geliştiricisi Simon Aykut ve ailesi, Güney Kıbrıs yönetiminin mülk işlerini hedef aldığı gerekçesiyle uluslararası tahkimde 394,6 milyon euroluk tazminat talebinde bulundu.",
-   "p": [
-    "İsrailli gayrimenkul geliştiricisi Simon Aykut'un ailesi, Güney Kıbrıs yönetiminin kuzeydeki mülk işlerini hukuka aykırı şekilde hedef aldığı ve haklarını ihlal ettiği iddiasıyla uluslararası tahkim yoluyla en az 394,6 milyon euro tazminat talep ediyor. Yaacov Afik, babası Simon Aykut ve kardeşi Michael Aykut, yabancı yatırımcılar ile devletler arasındaki uyuşmazlıkları ele alan Dünya Bankası bünyesindeki Uluslararası Yatırım Uyuşmazlıklarının Çözümü Merkezi'ne (ICSID) başvuruda bulundu.",
-    "Aile, davanın tüm detaylarını 30 Kasım tarihinde sunduklarını ve talep edilen miktarın geçen ayki değerlemeler üzerinden hesaplandığını belirtti. Güney Kıbrıs ile İsrail arasında 1998 yılında imzalanan yatırım koruma anlaşması kapsamında açılan dava, Afik Group'un uğradığı iddia edilen 394,6 milyon euroluk zararın yanı sıra faiz ve yasal masrafları da kapsıyor. Davacılar, Güney Kıbrıs'ın kendilerine karşı cezai işlemleri siyasi amaçlarla kullandığını ve yatırımlarına ayrımcı ve mantıksız bir muamele uyguladığını öne sürüyor.",
-    "Davacılar ayrıca, Güney Kıbrıs yönetiminin Rum mülk sahiplerinin kuzeydeki mülklerine ilişkin tazminat mekanizması olan Taşınmaz Mal Komisyonu'nun (TMK) işleyişini zayıflattığını iddia ediyor. Afik Group bünyesinde faaliyet gösteren aile şirketi, 2006 yılından bu yana kuzeyde tatil daireleri, villalar ve sahil mülkleri dahil olmak üzere 10'dan fazla konut projesi inşa etti. Afik, şirketin yasalara uygun hareket ettiğini ve kuzeydeki mülk sahiplerinin talepleriyle ilgilenen Taşınmaz Mal Komisyonu'na saygı duyduğunu belirterek, \"Davamızın gücüne güveniyoruz\" açıklamasında bulundu.",
-    "Söz konusu tahkim süreci, Simon Aykut'un Ekim 2025'te Lefkoşa Ceza Mahkemesi tarafından mahkum edilmesinin ardından geldi. 75 yaşındaki Aykut, kuzeydeki Rum mülklerinin yasadışı geliştirilmesi ve satışı ile ilgili 40 suçlamayı kabul ettikten sonra beş yıl hapis cezasına çarptırılmıştı. Suçlamalar, 38,9 milyon euro değerindeki 394 bin 969 metrekarelik 40 arazi parselini kapsıyordu.",
-    "Aykut'a ait şirketler; Esentepe, İskele, Gastria ve Tatlısu bölgelerinde beş farklı konut kompleksi inşa etmişti. Nisan ayında cezasının geri kalanını çekmek üzere İsrail'e nakledilen Aykut, toplam 29 ay hapis yattıktan sonra Kasım ayında serbest bırakıldı. İsrail Büyükelçiliği, tahliyenin tamamen insani ve tıbbi gerekçelerle yapıldığını ve mahkumiyetin geçerliliğini koruduğunu vurgularken, Güney Kıbrıs Adalet Bakanlığı ise Aykut'un Güney Kıbrıs'ta kalsaydı dahi 2026 yılı içinde tahliye hakkı kazanacağını belirtti."
-   ],
-   "n": [
-    "Uluslararası yatırım hukuku ile mülkiyet hakları arasındaki çatışmanın yeni bir örneğini oluşturuyor.",
-    "Güney Kıbrıs'ın kuzeydeki inşaat faaliyetlerine yönelik cezai yaptırımlarının uluslararası tahkimdeki yansımalarını gösteriyor.",
-    "Taşınmaz Mal Komisyonu'nun statüsü ve işleyişine dair hukuki tartışmaları yeniden gündeme taşıyor."
-   ],
-   "t": "2026-12-16T12:18:42.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/10/aykut.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-96a1ax"
-   ]
-  },
-  {
-   "id": "gn-1l9opxx",
-   "kat": "Güney",
-   "b": "Limasol'da konut fiyatları son on yılda yüzde 90 arttı",
-   "s": "Güney Kıbrıs İstatistik Servisi'nin verilerine göre, 2025 yılında konut piyasasında yabancı alıcılar ağırlığını korurken, Limasol fiyat artışında zirvede yer aldı.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi (Cystat) tarafından yayımlanan yeni veriler, 2015 yılından bu yana konut fiyatlarındaki sürekli yükselişi gözler önüne seriyor. 2025 yılında gerçekleştirilen konut alımlarının büyük çoğunluğunu yabancı uyruklu kişiler oluşturdu. Bölgesel bazda bakıldığında ise Lefkoşa, yerel halkın alımlarının yüzde 83 ile çoğunlukta olduğu tek bölge olarak dikkat çekiyor.",
-    "Diğer bölgelerde yabancı alıcılar piyasaya hakim durumda. Baf yüzde 79 ile yabancı alıcı oranının en yüksek olduğu bölge olurken, onu yüzde 65 ile Larnaka, yüzde 59 ile Limasol ve yüzde 52 ile Gazimağusa takip ediyor. Konut fiyatlarındaki genel artış eğilimi ise özellikle 2022 yılından itibaren daha belirgin bir ivme kazandı.",
-    "2015-2025 yılları arasında konutların metrekare başına düşen ortalama fiyatındaki en yüksek artış yüzde 89 ile Limasol'da kaydedildi. Bu artışı yüzde 71 ile Larnaka, yüzde 52 ile Baf, yüzde 30 ile Gazimağusa ve yüzde 24 ile Lefkoşa izledi. 2025 yılında toplam 13 bin 196 konut satışı gerçekleşirken, bu satışların yaklaşık yüzde 78'ini daireler oluşturdu.",
-    "2025 yılında toplam emlak satışları bir önceki yıla göre yüzde 2,8 oranında geriledi; daire satışlarında yüzde 2,2, müstakil ev satışlarında ise yüzde 4,8 düşüş yaşandı. 2020-2025 yılları arasında en çok daire satışı 14 bin 767 adetle Limasol'da, en çok müstakil ev satışı ise 7 bin 195 adetle Baf'ta gerçekleşti. Daire fiyatlarındaki artış, özellikle Limasol, Larnaka ve Baf'ta müstakil ev fiyatlarına kıyasla çok daha güçlü seyretti.",
-    "Limasol'da dairelerin metrekare başına düşen ortalama fiyatı 2015-2025 yılları arasında yüzde 102 artarak iki katından fazlasına çıktı. Aynı dönemde Larnaka'da yüzde 79, Baf'ta yüzde 70, Gazimağusa'da yüzde 30 ve Lefkoşa'da yüzde 25 artış gözlendi. 2025 yılı itibarıyla Limasol, 3 bin 466 Euro ile dairelerde metrekare başına en yüksek ortalama fiyata sahip bölge olmaya devam ediyor.",
-    "Müstakil ev fiyatlarındaki değişimler ise daha sınırlı kaldı. 2015-2025 yılları arasında müstakil evlerde en büyük fiyat artışı yüzde 37 ile Larnaka'da yaşanırken, 2026 yılının ilk 11 ayında 18 bin 669 satış sözleşmesi imzalandı. Bu rakam, 2025 yılındaki 18 bin 114 toplam sözleşmeyi geride bırakarak, yerel emlak piyasasının 2007'den bu yana en yoğun dönemini yaşadığını gösterdi."
-   ],
-   "n": [
-    "Limasol'daki konut fiyatlarının on yılda yüzde 90 oranında artması, bölgedeki barınma maliyetlerinin ciddi şekilde yükseldiğini ve yatırımcılar için piyasanın pahalılaştığını gösteriyor.",
-    "Yabancı alıcıların piyasadaki baskınlığı, yerel halkın konut erişimini zorlaştırarak sosyo-ekonomik dengeleri etkiliyor.",
-    "2026 yılındaki rekor satış hacmi, emlak piyasasındaki hareketliliğin devam ettiğini ve konut talebinin arzı zorlamaya devam edeceğini işaret ediyor."
-   ],
-   "t": "2026-12-16T12:10:20.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/02/feature-rebekah-main-Venturing-down-the-dark-alley-of-purchasing-property-in-Cyprus-can-be-a-living-nightmare-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1l9opxx"
-   ]
-  },
-  {
-   "id": "gh-53maw5",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa ve İskele'de eş zamanlı uyuşturucu operasyonu: 4 gözaltı",
-   "s": "Polis ekiplerinin 15 Aralık tarihinde gerçekleştirdiği operasyonlarda, Lefkoşa ve İskele bölgelerinde toplam dört şüpheli yakalandı.",
-   "p": [
-    "Polis ekipleri, 15 Aralık 2026 tarihinde Lefkoşa ve İskele bölgelerinde düzenledikleri operasyonlarla yasaklı madde ticaretine darbe vurdu. Gerçekleştirilen denetimler sonucunda toplam dört kişi tutuklanarak haklarında yasal işlem başlatıldı.",
-    "Lefkoşa Polis Müdürlüğü'ne bağlı Cürümleri Önleme Şube Amirliği ekipleri, saat 20.30 sularında Ercan Havalimanı Eski Yolu üzerinde bir operasyon düzenledi. Operasyonda Y.E.M. (E-29) ve M.E.D. (E-19) isimli şahısların üzerinde ve araçlarında arama yapıldı.",
-    "Yapılan aramalarda, 650 gram Hint keneviri ile 140 gram kokain türü olduğu değerlendirilen yasaklı maddeler ele geçirildi. Söz konusu maddeler polis tarafından emare olarak alınırken, iki şüpheli gözaltına alındı.",
-    "Aynı günün ilerleyen saatlerinde, saat 23.30 sıralarında İskele'de trafik ekipleri tarafından rutin bir denetim gerçekleştirildi. Denetim sırasında durdurulan bir araçta yolcu olarak bulunan M.S.H. (E-25) isimli şahsın hareketleri şüpheli bulundu.",
-    "M.S.H.'nin üzerinde yapılan aramada, yaklaşık 15 gram ağırlığında yasaklı madde olduğuna inanılan bir madde tespit edildi. Bu gelişme üzerine başlatılan ileri soruşturma kapsamında, olayla bağlantısı olduğu tespit edilen M.M.R. (E-44) isimli şahsın ikametgâhına baskın düzenlendi.",
-    "M.M.R.'nin evinde yapılan aramalarda ise yaklaşık 5 gram ağırlığında yasaklı madde olduğuna inanılan madde daha ele geçirilerek emareler arasına eklendi. M.S.H. ve M.M.R. tutuklanırken, polisin her iki olayla ilgili başlattığı soruşturma süreci çok yönlü olarak devam ediyor."
-   ],
-   "n": [
-    "Bölgedeki uyuşturucu trafiğinin engellenmesi adına yapılan operasyonların kapsamı hakkında bilgi verir.",
-    "Emniyet birimlerinin suçla mücadeledeki kararlılığını ve denetimlerin sıklığını gözler önüne serer."
-   ],
-   "t": "2026-12-16T12:02:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2025/12/polis-goruntu-arsiv/gorsel-2025-12-24-104326832.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "53maw5"
    ]
   }
  ]
