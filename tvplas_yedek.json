@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-17T17:21:47.894Z",
+ "guncel": "2026-12-17T17:36:16.812Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-15n1bt8",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik kesintisi belirsizliği: Kuzeydeki arıza sistemi etkiliyor",
+   "s": "Kıbrıs İletim Sistemi Operatörü, kuzeydeki bir arıza nedeniyle Güney Kıbrıs'ta yaşanan elektrik kesintilerinin devam edebileceği uyarısında bulundu.",
+   "p": [
+    "Kıbrıs İletim Sistemi Operatörü (DSMK) Sözcüsü Hara Kusiappa, Perşembe günü öğleden sonra yaptığı açıklamada, elektrik iletim sistemindeki istikrarın tam olarak sağlandığını garanti edemediklerini belirtti. Kusiappa, yaşanan kısa süreli elektrik kesintilerinin, kuzeydeki elektrik sisteminde meydana gelen bir arıza nedeniyle yük atılmasından kaynaklandığını ifade etti.",
+    "Sözcü, arızanın kuzey bölgelerinde bulunması nedeniyle onarım süreci hakkında kendilerine doğrudan bir bilgi akışı sağlanamadığını vurguladı. Bu belirsizlik nedeniyle, sistemin tekrar yük atma durumuna geçmeyeceğinin veya yeni kesintilerin yaşanmayacağının öngörülemediğini dile getirdi. Kusiappa, yük atılması kaynaklı kesintilerin genellikle birkaç dakika sürdüğünü kaydetti.",
+    "Kıbrıs İletim Sistemi Operatörü'nün, kuzeydeki yetkililer nezdinde gerekli girişimlerde bulunduğunu belirten Kusiappa, arızanın en kısa sürede giderileceğine dair güvenceler aldıklarını aktardı. Ancak sistemin mevcut durumu, Güney Kıbrıs genelinde enerji arzında dalgalanmalara yol açmaya devam ediyor.",
+    "Yaşanan ilk kesinti saat 15:44'te meydana geldi ve 16:01'de sona erdi. Bu kesintinin, Güney Kıbrıs'taki bölgelerde 30 megavatlık (MW) bir yükün kesilmesinin sonucu olduğu açıklandı.",
+    "Gün içerisinde yaşanan aksaklıklar bununla sınırlı kalmadı. Saat 17:41'de, Güney Kıbrıs genelindeki çeşitli bölgelerde yeni bir yük atılması daha gerçekleşti. Söz konusu kesinti, saat 17:45 itibarıyla tamamen giderilerek elektrik akışı yeniden sağlandı."
+   ],
+   "n": [
+    "Elektrik iletim sistemindeki arızaların Güney Kıbrıs genelinde kısa süreli de olsa kesintilere yol açması, günlük yaşamı ve ticari faaliyetleri olumsuz etkiliyor.",
+    "Kuzey ve Güney arasındaki elektrik sistemi koordinasyonunun eksikliği, enerji arz güvenliği konusunda belirsizlik yaratıyor.",
+    "Vatandaşların, sistemdeki istikrarsızlık nedeniyle olası yeni kesintilere karşı hazırlıklı olması önem taşıyor."
+   ],
+   "t": "2026-12-17T17:14:50.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/08/revma-katexomena.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-15n1bt8"
+   ]
+  },
   {
    "id": "gn-nq78ro",
    "kat": "Güney",
@@ -5170,29 +5194,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-ggnvy3"
-   ]
-  },
-  {
-   "id": "gn-3e89db",
-   "kat": "Güney",
-   "b": "Kanser taramasında yeni dönem: Çoklu kanser türünü tespit eden kan testine onay",
-   "s": "ABD Gıda ve İlaç Dairesi (FDA), birden fazla kanser türünün belirtilerini tespit edebilen ilk kan testine onay verdi.",
-   "p": [
-    "ABD Gıda ve İlaç Dairesi (FDA), kanser tarama süreçlerinde yeni bir dönemi başlatan önemli bir karara imza attı. Kurum, vücuttaki kanser belirtilerini tespit edebilen bir kan testini ilk kez onayladı. Galleri adı verilen bu test, günümüzde standart tarama yöntemleri bulunmayan birçok kanser türünün erken evrede saptanmasına olanak tanıyor.",
-    "15 Aralık 2026 tarihinde onaylanan bu yeni teknoloji, 50 yaş ve üzerindeki, halihazırda kanser teşhisi konulmamış bireyleri kapsıyor. Test, hücrelerden kan dolaşımına salınan DNA parçacıklarını analiz etme prensibine dayanıyor. Şüpheli bir sinyal tespit edildiğinde, test süreci kanserin hangi organdan veya dokudan kaynaklanmış olabileceğini belirlemeye çalışıyor.",
-    "Onay süreci, ABD ve Kanada'da yaklaşık 35 bin, Birleşik Krallık'ta ise 140 binden fazla kişinin katıldığı iki büyük klinik çalışmanın sonuçlarına dayandırıldı. İlk çalışmada test, bir yıl içinde teşhis edilen kanserlerin yüzde 35'ini tespit etmeyi başardı. İkinci çalışmada ise bu oran yüzde 31,6 olarak kaydedildi; testin başarısı kanserin türüne ve evresine göre farklılık gösterdi.",
-    "FDA, bu yeni yöntemin mevcut tarama araçlarının yerini almadığını önemle vurguluyor. Testten negatif sonuç alınması, kişinin kanser olmadığı anlamına gelmiyor. Bu nedenle mamografi, kolonoskopi ve diğer standart tarama yöntemlerinin uygulanmaya devam edilmesi gerektiği belirtiliyor. Ayrıca, yapılan resmi açıklamada, testin kansere bağlı ölümleri azalttığına dair henüz kesin bir veri bulunmadığı ifade ediliyor."
-   ],
-   "n": [
-    "Standart tarama yöntemi bulunmayan kanser türleri için erken teşhis imkanı sunuyor.",
-    "Kanser tarama süreçlerinde kan bazlı analizlerin güvenilirliğini ve kullanım alanlarını genişletiyor.",
-    "Mevcut tarama protokollerinin yerini almasa da, tamamlayıcı bir tanı aracı olarak tıp dünyasında yeni bir seçenek oluşturuyor."
-   ],
-   "t": "2026-12-17T04:07:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/exetasi-karkinos.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-3e89db"
    ]
   }
  ]
