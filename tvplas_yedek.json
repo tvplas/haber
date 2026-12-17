@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-17T06:06:20.202Z",
+ "guncel": "2026-12-17T06:22:09.948Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-12q2ghn",
+   "kat": "Güney",
+   "b": "Baf'ta trafik kazası: Elektrik direğine çarpan araç devrildi",
+   "s": "Baf'ta gece saatlerinde meydana gelen trafik kazasında bir araç elektrik direğine çarparak devrildi, kazada iki kişi yaralandı.",
+   "p": [
+    "Baf'ta gece yarısından hemen sonra meydana gelen trafik kazası sonucunda iki genç yaralanarak hastaneye kaldırıldı. Polis ekiplerinin yaptığı ilk incelemelere göre, henüz belirlenemeyen bir nedenle direksiyon hakimiyetini kaybeden sürücü, yol kenarındaki bir Rum Elektrik Kurumu (AHK) direğine çarptı.",
+    "Çarpmanın etkisiyle savrulan araç, yolun ortasında devrilerek durabildi. Kaza, Apostolu Pavlu ve Agapinoros caddelerinin kesiştiği noktada gerçekleşti.",
+    "Kazada 24 yaşındaki sürücü ile araçta yolcu olarak bulunan 27 yaşındaki kadın yaralandı. Olay yerine ulaşan ekipler tarafından hastaneye sevk edilen yaralılardan 27 yaşındaki kadın, yapılan tedavinin ardından kısa süre sonra taburcu edildi.",
+    "Hastanede müşahede altında tutulan 24 yaşındaki Kıbrıslı Rum sürücünün sağlık durumunun iyi olduğu ve hayati tehlikesinin bulunmadığı açıklandı. Polis ekipleri tarafından sürücüye yapılan alkol ve uyuşturucu testlerinin sonuçları ise negatif çıktı.",
+    "Kazanın meydana geldiği bölgede güvenlik önlemleri alınırken, olayla ilgili soruşturma devam ediyor. Aracın devrilmesi sonucu bölgedeki trafik akışı bir süre kontrollü olarak sağlandı."
+   ],
+   "n": [
+    "Bölgedeki trafik güvenliği ve sürücülerin dikkat seviyesi hakkında önemli bir uyarı niteliği taşıyor.",
+    "Baf şehir merkezindeki ana arterlerde meydana gelen kazaların yerel ulaşım üzerindeki etkilerini gösteriyor."
+   ],
+   "t": "2026-12-17T06:18:07.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/asthenoforo4_0-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-12q2ghn"
+   ]
+  },
   {
    "id": "gn-tmsqif",
    "kat": "Güney",
@@ -166,6 +189,30 @@
    ]
   },
   {
+   "id": "gh-wdej1h",
+   "kat": "Kıbrıs",
+   "b": "Sarıgöl Kaymakamı Halil Dalak'tan Kıbrıs gazilerine vefa ziyareti",
+   "s": "Sarıgöl Kaymakamı Halil Dalak, ilçede ikamet eden Kıbrıs gazileri Mehmet Çetin ve Mestan Uslu'yu evlerinde ziyaret ederek onlarla bir araya geldi.",
+   "p": [
+    "Sarıgöl Kaymakamı Halil Dalak, ilçede yaşayan Kıbrıs gazisi Mehmet Çetin ve gazi Mestan Uslu'yu hanelerinde ziyaret etti. Gerçekleştirilen ziyaretlerde gazilerin aileleri de hazır bulundu.",
+    "Kaymakam Dalak, gazilerin vatan uğruna ortaya koydukları fedakarlıkların ve gösterdikleri kahramanlıkların toplum nezdinde daima minnetle hatırlanacağını ifade etti. Dalak, gazilere ve ailelerine sağlıklı, huzurlu ve hayırlı bir ömür temennisinde bulundu.",
+    "Ziyaretler sırasında devletin gazilere duyduğu vefa ve minnet duyguları dile getirildi. Ayrıca toplumun birlik ve beraberliğinin korunmasının önemi üzerinde duruldu.",
+    "Gazi Mestan Uslu, Kaymakam Dalak'ın kendisini ziyaret etmesinden duyduğu memnuniyeti paylaştı. Uslu, \"Bizleri ziyaret eden Kaymakam Bey'e çok teşekkür ederim. Her zaman bizlerin yanında olması ve yardımcı olmasından dolayı kendisine teşekkür ediyorum\" ifadelerini kullandı.",
+    "Kaymakam Halil Dalak'ın gazi Mestan Uslu'ya gerçekleştirdiği ziyarete Sarıgöl Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürü Ruhsar Açıkgöz de eşlik etti."
+   ],
+   "n": [
+    "Gazilere gösterilen devlet desteğinin ve vefa duygusunun pekiştirilmesini sağlar.",
+    "Yerel yöneticiler ile gazi aileleri arasındaki iletişimi güçlendirir.",
+    "Toplumsal birlik ve beraberlik bilincinin önemine dikkat çeker."
+   ],
+   "t": "2026-12-17T05:39:42.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.wSe9IYKhXgHMLzqe1Slftw&pid=News",
+   "gk": "Fotoğraf: Son Dakika",
+   "u": [
+    "wdej1h"
+   ]
+  },
+  {
    "id": "gn-1sa31bo",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta 2027 bütçesi kabul edildi: Rum Meclisi'nden hükümete bütçe kısıtlaması",
@@ -211,6 +258,30 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-q6s7gg"
+   ]
+  },
+  {
+   "id": "gh-112emis",
+   "kat": "Kıbrıs",
+   "b": "Sibel Siber'den ekonomik protokoller için anayasal hatırlatma",
+   "s": "Eski Cumhuriyet Meclisi Başkanı Sibel Siber, Türkiye ile KKTC arasında imzalanacak üç yıllık ekonomik protokollerin Anayasa gereği Meclis onayından geçmesi gerektiğini vurguladı.",
+   "p": [
+    "Eski Cumhuriyet Meclisi Başkanı Sibel Siber, Türkiye ile KKTC arasında imzalanması planlanan ekonomik ve mali iş birliği protokollerinin üç yıllık dönemleri kapsaması durumunda izlenmesi gereken anayasal sürece dikkat çekti. Siber, CTP Genel Başkanı Sıla Usar İncirli’nin Ankara temaslarının ardından gündeme gelen üç yıllık protokol modelinin, Cumhuriyet Meclisi Genel Kurulu’nda görüşülerek onaylanmasını zorunlu kıldığını belirtti.",
+    "Siber, Türkiye ile KKTC arasındaki ekonomik iş birliği sürecinin tarihsel gelişimine değinerek, 2001 ile 2019 yılları arasında bu anlaşmaların üç yıllık programlar şeklinde yürütüldüğünü hatırlattı. 2019 yılından itibaren ise tarafların bir yıllık anlaşma modeline geçiş yaptığını ifade etti.",
+    "Anayasa’nın 90’ıncı maddesine atıfta bulunan Siber, süresi bir yılı aşan tüm uluslararası anlaşmaların yürürlüğe girebilmesi için Cumhuriyet Meclisi’nin onayının şart olduğunu vurguladı. 2019 yılından bu yana uygulanan bir yıllık anlaşmaların, süresi bir yılı aşmadığı için Meclis onayına tabi tutulmadığını ve yalnızca Meclis’in bilgisine sunulmasının yeterli görüldüğünü açıkladı.",
+    "Kendi Meclis Başkanlığı döneminde de aynı anayasal hassasiyeti gündeme getirdiğini belirten Siber, 2016-2018 yıllarını kapsayan üç yıllık İktisadi ve Mali İşbirliği Anlaşması’nın bu girişimler sonucunda ilk kez Meclis Genel Kurulu’nda görüşülüp oylanarak onaylandığını anımsattı.",
+    "Yeni dönemde tekrar üç yıllık protokol modeline dönülmesinin anayasal açıdan kritik bir öneme sahip olduğunu belirten Siber, “Bundan sonraki protokollerin yeniden üç yıllık dönemleri kapsaması durumunda, Anayasa gereğince Meclis Genel Kurulu’nda görüşülerek, onayı yeniden önem kazanacaktır” şeklinde konuştu."
+   ],
+   "n": [
+    "Ekonomik protokollerin yasama organı denetimine girmesinin demokratik şeffaflık açısından önemi.",
+    "Anayasal kuralların uluslararası anlaşmaların onay sürecindeki bağlayıcı rolü.",
+    "Üç yıllık planlamaların Meclis onayına tabi tutulmasının hukuki zorunluluğu."
+   ],
+   "t": "2026-12-17T05:35:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.N_zKp6o4rPuiojcrHfoWwA&pid=News",
+   "gk": "Fotoğraf: Kıbrıs Postası",
+   "u": [
+    "112emis"
    ]
   },
   {
@@ -2075,31 +2146,6 @@
    "gk": "Fotoğraf: Giynik Gazetesi",
    "u": [
     "xic1xg"
-   ]
-  },
-  {
-   "id": "gh-lhvh5j",
-   "kat": "Kıbrıs",
-   "b": "CTP hükümet kurma çalışmaları kapsamında üç partiyle ön görüşme gerçekleştirdi",
-   "s": "Cumhuriyetçi Türk Partisi, hükümet kurma görevi öncesinde TDP, YDP ve DP ile bir araya gelerek ekonomik ve mali sorunları masaya yatırdı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli ve Genel Sekreter Mehmet Kale Kişi, hükümet kurma görevinin resmen verilmesi öncesinde siyasi partilerle temaslarına başladı. TDP, YDP ve DP ile gerçekleştirilen ön görüşmelerde ülkenin ekonomik ve mali durumu, acil çözüm bekleyen sorunlar, yeni hükümetin çalışma ilkeleri ve iş birliği olanakları değerlendirildi.",
-    "CTP heyeti, ilk koalisyon ön görüşmesini Toplumcu Demokrasi Partisi (TDP) Genel Başkanı Zeki Çeler ve Genel Sekreter Redif Ekinci ile gerçekleştirdi. Yaklaşık 45 dakika süren görüşmenin ardından açıklama yapan İncirli, CTP’nin Ortak Gelecek Programı ile TDP’nin İyi Gelecek Sözleşmesi’nde örtüşen politikaların ele alındığını belirtti. “Farklılıklarımızı konuşmayı da daha sonraki bir zamana bıraktık” diyen İncirli, görev paylaşımının görüşmede gündeme gelmediğini ifade etti. Görüşmede Çeler, İncirli’ye “Sayın Başbakanım” diye hitap ederek, “Sayın Başbakanım; söylediklerinin altına imzamı atıyorum” ifadelerini kullandı.",
-    "CTP’nin ikinci durağı Yeniden Doğuş Partisi (YDP) oldu. YDP Genel Başkanı Erhan Arıklı, 2027 yılının ekonomik açıdan zor geçeceğini belirterek, ihtiyaç duyulması halinde üç milletvekiliyle CTP’nin kuracağı hükümete katkı koyabileceklerini açıkladı. İncirli ise YDP’nin destek açıklamasından memnuniyet duyduklarını belirterek, geçmiş dönemde başlatılan toplu taşıma projesi ve Hal Yasası’nın en kısa sürede hayata geçirilmesini hedeflediklerini vurguladı.",
-    "Yeni hükümetin mali politikalarına ilişkin açıklamalarda bulunan İncirli, tasarrufun öncelikle kamu tarafından yapılması gerektiğini belirterek, devlet gelirlerinin artırılmasının öncelikleri arasında olduğunu kaydetti. Ekonomik tedbirler alınırken toplumun en fazla ihtiyaç duyan kesimlerinin korunacağını ifade eden İncirli, vatandaşların temel hizmetlerden yararlanmaya devam edeceğini belirtti.",
-    "CTP’nin üçüncü durağı Demokrat Parti (DP) oldu. DP Genel Başkanı Fikri Ataoğlu, ülkenin sorunlarının çözülmesine yönelik çalışmalarda ihtiyaç duyulması halinde kapılarının açık olduğunu ifade ederek CTP heyetine başarılar diledi. İncirli ise DP’nin yapıcı bir tutum sergileyeceği ve iş birliğine hazır olduğu yönünde izlenim edindiğini belirtti.",
-    "Siyasi parti ziyaretlerinin 17 Aralık Perşembe günü tamamlanacağını belirten İncirli, seçimlerle hükümetin kurulması arasında geçen süreyi kısaltmayı hedeflediklerini söyledi. Yeni dönemde görev yapacak milletvekilleri 19 Aralık Cumartesi günü saat 10.00’da Cumhuriyet Meclisi’nde ant içecek. Hükümet kurma görevinin en geç 21 Aralık Pazartesi günü verilmesini beklediklerini açıklayan İncirli, görevlendirmenin ardından resmi koalisyon görüşmelerinin başlayacağını ifade etti."
-   ],
-   "n": [
-    "Ülkenin ekonomik ve mali geleceğini belirleyecek yeni hükümetin kurulma sürecindeki ilk resmi adımlar atıldı.",
-    "Partilerin iş birliği olanakları ve reform hedefleri, önümüzdeki dönemde uygulanacak politikaların temelini oluşturuyor.",
-    "Hükümet kurma takvimi, siyasi istikrarın sağlanması açısından kritik bir öneme sahip."
-   ],
-   "t": "2026-12-16T16:23:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/gorsel-2026-12-15-200057698.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "lhvh5j"
    ]
   },
   {
@@ -5167,51 +5213,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-9wuhpv"
-   ]
-  },
-  {
-   "id": "gn-hy3ugp",
-   "kat": "Güney",
-   "b": "İsrailli SK Group, Limasol merkezli drone üreticisi Swarmly'nin yüzde 51 hissesini satın aldı",
-   "s": "İsrailli savunma devi SK Group, bünyesindeki IWI aracılığıyla Güney Kıbrıs merkezli Swarmly şirketinin çoğunluk hissesini devraldı. Üretim faaliyetlerinin adada devam edeceği açıklandı.",
-   "p": [
-    "İsrailli iş grubu SK Group, bağlı kuruluşu Israel Weapon Industries (IWI) aracılığıyla Güney Kıbrıs merkezli insansız hava aracı üreticisi Swarmly'nin yüzde 51 hissesini satın aldı. 2018 yılında kurulan ve Limasol'da faaliyet gösteren Swarmly, savunma teknolojileri alanındaki yatırımlarıyla dikkat çekiyor.",
-    "Şirketin ürün yelpazesinde dikey iniş-kalkış yapabilen insansız hava araçları, insansız deniz araçları, saldırı dronları ve dron savar sistemleri yer alıyor. Kurulduğu günden bu yana yüzlerce sistemi piyasaya süren Swarmly, ondan fazla ülkede geniş bir müşteri portföyüne sahip bulunuyor.",
-    "Yapılan resmi açıklamaya göre, hisse devri sonrasında Swarmly'nin geliştirme ve üretim süreçleri Güney Kıbrıs'ta kalmaya devam edecek. Şirket, faaliyetlerini Güney Kıbrıs ve Avrupa Birliği'nin yasal düzenlemelerine uygun şekilde sürdüreceğini taahhüt etti.",
-    "SK Group Başkanı Sami Kaçav, bu yatırımın grubun teknolojik inovasyonu güçlendirme ve gelişmiş savunma sistemleri portföyünü genişletme stratejisinin bir parçası olduğunu belirtti. Swarmly CEO'su Gari Rafalovski ise IWI'nin sahip olduğu teknik bilgi, üretim tecrübesi ve uluslararası ağın, şirketin küresel pazarlardaki varlığını önemli ölçüde artıracağını ifade etti.",
-    "Savunma sanayii, güvenlik, gemi inşası ve ileri teknoloji alanlarında faaliyet gösteren SK Group, bünyesinde Israel Weapon Industries, Israel Shipyards, Meprolight ve Camero-Tech gibi önemli şirketleri barındırıyor. Grup ayrıca Yunan savunma sanayii kuruluşu ELVO'nun da sahibi konumunda bulunuyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın savunma sanayii kapasitesinin İsrailli bir devle ortaklık kurarak genişlemesi bölgedeki teknolojik iş birliğini artırıyor.",
-    "Swarmly'nin üretimini adada tutması, yerel savunma teknolojileri sektörünün istihdam ve ekonomik büyüme üzerindeki etkisinin süreceğini gösteriyor."
-   ],
-   "t": "2026-12-16T11:44:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576106/swarmly.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-hy3ugp"
-   ]
-  },
-  {
-   "id": "gn-1pf7x3o",
-   "kat": "Güney",
-   "b": "Baf Belediyesi'nden sahil şeridinde yenileme çalışması",
-   "s": "Baf Belediyesi, Almyra Oteli yakınındaki sahil yürüyüş yolunu onarıyor ve bölgedeki aydınlatma sistemini modernize ediyor.",
-   "p": [
-    "Baf Belediyesi, şehrin sahil şeridindeki güvenliği ve işlevselliği artırmak amacıyla kapsamlı bir çalışma başlattı. Bu kapsamda, Almyra Oteli'nin hemen yanında bulunan sahil yürüyüş yolunda onarım çalışmaları yürütülüyor.",
-    "Baf Belediye Başkan Vekili Angelos Onisiforu tarafından yapılan açıklamaya göre, söz konusu çalışmalar üç gün önce başlatıldı ve halen devam ediyor. Yürüyüş yolunun fiziksel onarımına ek olarak, bölgedeki aydınlatma sisteminin de yükseltilmesi planlanıyor.",
-    "Belediye Başkan Vekili Onisiforu, bu müdahalenin temel amacının yayaların güvenliğini güçlendirmek olduğunu belirtti. Ayrıca, yapılan düzenlemelerle bölgenin estetik görünümünün de iyileştirilmesi hedefleniyor.",
-    "Konuyla ilgili açıklamasında kararlılık mesajı veren Angelos Onisiforu, \"Şehrimizde daha güzel, güvenli ve işlevsel bir sahil şeridi oluşturmak için somut müdahalelerimize devam ediyoruz\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Baf'ın turistik sahil bölgesindeki altyapı eksikliklerinin giderilmesi, bölgeyi kullanan yerli ve yabancı ziyaretçilerin güvenliğini doğrudan etkiliyor.",
-    "Yapılan aydınlatma iyileştirmeleri, sahil şeridinin gece saatlerinde daha güvenli ve erişilebilir hale gelmesini sağlayacak."
-   ],
-   "t": "2026-12-16T11:41:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576100/fb_img_1797420939810.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1pf7x3o"
    ]
   }
  ]
