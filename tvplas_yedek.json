@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-18T01:53:32.719Z",
+ "guncel": "2026-12-18T02:21:06.987Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -1353,6 +1353,28 @@
    ]
   },
   {
+   "id": "gh-144eht1",
+   "kat": "Kıbrıs",
+   "b": "KTSO Başkanı Kamacıoğlu'ndan yerli üretim vurgusu",
+   "s": "Kıbrıs Türk Sanayi Odası Başkanı Ali Kamacıoğlu, yerli üretimin ekonomik bağımsızlık ve toplumsal refah için kritik bir öneme sahip olduğunu belirtti.",
+   "p": [
+    "Kıbrıs Türk Sanayi Odası (KTSO) Başkanı Ali Kamacıoğlu, yerli üretimin ekonomik bağımsızlık, istihdam ve toplumsal refah açısından taşıdığı hayati öneme dikkat çekti. Kamacıoğlu, yerli üretime sahip çıkmanın aslında ülkenin geleceğine sahip çıkmak anlamına geldiğini vurguladı.",
+    "Üretim kültürünün korunması ve geliştirilmesi gerektiğinin altını çizen Kamacıoğlu, \"Ürettiğimizi tüketmek, üreticimizi desteklemek ve üretim kültürünü gelecek nesillere aktarmak zorundayız\" ifadelerini kullandı. Yerli üretimin desteklenmesinin bir tercih değil, bir zorunluluk olduğunu belirtti.",
+    "Üretime ve üretene sahip çıkmanın ekonomik sürdürülebilirlik açısından temel taş olduğunu ifade eden KTSO Başkanı, yerli sanayinin güçlenmesiyle birlikte ülkenin dışa bağımlılığının azalacağını savundu. Bu sürecin istihdam olanaklarını artırarak toplumsal refahı doğrudan etkileyeceğini dile getirdi.",
+    "Kamacıoğlu, yerli üretimin teşvik edilmesi ve yerli ürünlerin tüketiminin yaygınlaştırılması için toplumun her kesimine sorumluluk düştüğünü hatırlattı. Üretim odaklı bir ekonomi modelinin ülkenin geleceği için en güvenli yol olduğunu kaydetti."
+   ],
+   "n": [
+    "Yerli üretimin ekonomik bağımsızlık ve istihdam üzerindeki doğrudan etkisini ortaya koymaktadır.",
+    "Üretim kültürünün gelecek nesillere aktarılmasının toplumsal refah için taşıdığı önemi vurgulamaktadır."
+   ],
+   "t": "2026-12-17T16:13:39.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.NEfUcOhWrLUCJC5bRbSK3Q&pid=News",
+   "gk": "Fotoğraf: BRT",
+   "u": [
+    "144eht1"
+   ]
+  },
+  {
    "id": "gn-1bzg9fx",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta öğretmen atama sistemi için sendikalar bir araya geliyor",
@@ -1397,6 +1419,30 @@
    "gk": "Fotoğraf: Gündem Kıbrıs",
    "u": [
     "ik2xh5"
+   ]
+  },
+  {
+   "id": "gh-1y87rfl",
+   "kat": "Kıbrıs",
+   "b": "Lefkoşa için 15 günlük hava durumu tahmini",
+   "s": "Lefkoşa'da önümüzdeki 15 gün boyunca hava sıcaklıkları ve meteorolojik değişimler belli oldu. Şehirde güneşli günlerin ardından ay sonunda yağışlı bir hava bekleniyor.",
+   "p": [
+    "Lefkoşa'da güncel hava durumu az bulutlu seyrederken, sıcaklıkların en yüksek 12, en düşük 7 derece olması öngörülüyor. Rüzgarın batı-güneybatı yönünden 11 km/sa hızla esmesi, nem oranının yüzde 75 ve bulutluluk oranının yüzde 20 civarında olması bekleniyor.",
+    "18 Aralık Cuma günü hava açık olacak ve sıcaklıklar 16 dereceye kadar çıkacak. 19 Aralık Cumartesi günü ise kapalı bir hava hakimken sıcaklık 4 dereceye kadar düşecek, bulutluluk oranı ise yüzde 99 seviyelerine ulaşacak. 20 Aralık Pazar ve 21 Aralık Pazartesi günleri ise hava tekrar açık olacak ve sıcaklıklar 16 derece civarında seyredecek.",
+    "22 Aralık Salı gününden itibaren sıcaklıklar kademeli olarak artış gösterecek. 22 Aralık'ta 17, 23 Aralık'ta 16, 24 Aralık'ta 18 ve 25 Aralık Cuma günü 19 derece sıcaklık bekleniyor. Bu süreçte rüzgar genellikle doğu yönlerinden esecek ve gökyüzü çoğunlukla açık kalacak.",
+    "26 Aralık Cumartesi günü parçalı az bulutlu bir hava beklenirken, 27 Aralık Pazar günü parçalı bulutlu bir gökyüzü görülecek. 28 Aralık Pazartesi, 29 Aralık Salı ve 30 Aralık Çarşamba günleri ise Lefkoşa'da hafif yağışlı bir hava etkili olacak. Özellikle 30 Aralık'ta rüzgarın kuzey yönünden 28 km/sa hızla esmesi ve bulutluluk oranının yüzde 100'e çıkması tahmin ediliyor.",
+    "Yılın son günü olan 31 Aralık Perşembe günü hava kapalı ve 13 derece olacak. Yeni yılın ilk günü olan 1 Ocak Cuma ise havanın tekrar açması ve sıcaklığın 13 derece civarında seyretmesi bekleniyor. Meteorolojik veriler, Lefkoşa'nın coğrafi konumu göz önünde bulundurularak uzmanlar tarafından hazırlanan uzun süreli gözlemlere dayanmaktadır."
+   ],
+   "n": [
+    "Günlük ve haftalık planların hava koşullarına göre optimize edilmesine olanak tanır.",
+    "İş, okul ve sosyal aktivitelerin hava durumuna göre önceden organize edilmesini sağlar.",
+    "Ay sonundaki yağışlı hava beklentisi, dış mekan planları için uyarı niteliği taşır."
+   ],
+   "t": "2026-12-17T16:00:00.000Z",
+   "g": "https://img3.mynet.com.tr/myhm/mynet-fc.gif",
+   "gk": "Fotoğraf: Mynet",
+   "u": [
+    "1y87rfl"
    ]
   },
   {
@@ -5121,52 +5167,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-148ynvo"
-   ]
-  },
-  {
-   "id": "gn-oxbd7o",
-   "kat": "Güney",
-   "b": "Baf'ta trafik kazası: Elektrik direğine çarpan araç devrildi",
-   "s": "Baf'ta gece saatlerinde meydana gelen trafik kazasında, bir elektrik direğine çarparak devrilen araçtaki iki kişi yaralandı.",
-   "p": [
-    "Güney Kıbrıs'ın Baf bölgesinde Çarşamba gecesi meydana gelen trafik kazasında iki kişi yaralandı. Bir elektrik direğine çarptıktan sonra yola devrilen araçta bulunan şahıslar hastaneye kaldırıldı.",
-    "Polis tarafından yapılan açıklamaya göre olay, gece saat 00.20 sularında gerçekleşti. 24 yaşındaki sürücünün yönetimindeki araç, henüz belirlenemeyen bir nedenle önce kaldırıma çarptı, ardından Kıbrıs Elektrik Kurumu'na (EAC) ait bir elektrik direğine çarptı.",
-    "Çarpmanın şiddetiyle devrilen araçta bulunan 24 yaşındaki sürücü ve 28 yaşındaki yolcu yaralandı. Olay yerine gelen ekipler tarafından ilk müdahaleleri yapılan yaralılar, tedavi edilmek üzere hastaneye sevk edildi.",
-    "Kazanın ardından polis ekipleri olay yerinde incelemelerde bulundu. Sürücünün alkol ve uyuşturucu testlerinden geçirildiği ve her iki testin de negatif sonuçlandığı bildirildi. Kazaya ilişkin soruşturma devam ediyor."
-   ],
-   "n": [
-    "Trafik güvenliği açısından sürücülerin dikkatli olması gerektiğini hatırlatan bir kaza.",
-    "Bölgedeki altyapı tesislerinin zarar gördüğü kazaların kamu hizmetlerini aksatma riski taşıması."
-   ],
-   "t": "2026-12-17T07:12:28.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2020/04/paphos-hospt.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-oxbd7o"
-   ]
-  },
-  {
-   "id": "gn-1rq93es",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kurumsal bakım hizmetlerinde 11 yıldır sözleşme yok",
-   "s": "Rum Sayıştay Başkanlığı, kurumsal bakım hizmetlerinde şeffaflık eksikliği, eşitsiz uygulamalar ve 2015'ten bu yana süregelen sözleşmesiz işleyişi raporladı.",
-   "p": [
-    "Güney Kıbrıs'ta kurumsal bakıma ihtiyaç duyan hastalar ve aileleri, belirsiz bir süreçle karşı karşıya kalıyor. Rum Sayıştay Başkanlığı tarafından hazırlanan özel bir raporda, Rum Sağlık Bakanlığı'nın kurumsal bakımı sübvanse etmeye başlamasından on yıl sonra dahi, hasta hakları ve maliyetlerin karşılanmasına ilişkin temel soruların hala net ve kamuya açık yanıtlarının bulunmadığı belirtildi.",
-    "Sayıştay, mevcut kriterlerin ve finansman yönteminin yeniden değerlendirilmesi gerektiğini vurguladı. Raporda, \"Kurumsal bakım için yetkili kurumu belirleyen, eşit erişimi şeffaf ve yayınlanmış kriterlerle güvence altına alan bir kurumsal çerçeve gereklidir\" ifadeleri yer aldı. Hizmetin Genel Sağlık Sistemi (GeSY) dışında sunulması nedeniyle, bakanlığın sübvansiyonları hastanın gerçek bakım ihtiyaçlarına göre düzenlemesi gerektiği kaydedildi.",
-    "Finansman yöntemine ilişkin eleştirilerde bulunan Sayıştay, bakanlığın hastanın bakım merkezlerine ne kadar ödeme yaptığını bilmeden sadece bir ödenek vermesinin koruyucu bir uygulama olmadığını belirtti. Karar alma süreçlerinde şeffaflığın şart olduğu vurgulanırken, yetkilerin tek bir kişide toplanmasının ayrımcılık, kayırmacılık ve müşteri ilişkileri riskini artırdığına dikkat çekildi. Taleplerin değerlendirilmesinde görev dağılımı yapılması, komitelerin kurulması ve kararların yazılı gerekçelere dayandırılması gerektiği ifade edildi.",
-    "Kurumsal bakımın Güney Kıbrıs'ta en ihmal edilen hizmetlerden biri olduğu belirtilen raporda, ailelerin uzman desteği gerektiren durumlarda bile yükü tek başlarına üstlenmek zorunda kaldıkları aktarıldı. Rum Sağlık Bakanlığı'nın ne toplam maliyeti ne de sübvanse edilen gerçek vaka sayısını tam olarak bilmediği, bazı vakaların kronik hasta olarak kaydedildiği tespit edildi. Ayrıca, ekonomik zorluklar veya aile desteğinin yokluğu gibi gerekçelerle bazı hastalara tam sübvansiyon verilirken, benzer durumdaki diğer hastalara farklı muamele yapıldığı ve bu durumun gerekçelendirilmediği saptandı.",
-    "Sayıştay, incelenen 10 ret başvurusundan 7'sinde gerekçelerin genel ifadelerle sınırlı kaldığını ve kriterlerin belirtilmediğini kaydetti. Raporda, \"Hasta, başvurusunun neden reddedildiğini bilmediği için karara esaslı bir şekilde itiraz edemiyor\" denildi. Ayrıca, Rum Sağlık Bakanlığı'nın 2015 yılından bu yana bu hizmetler için herhangi bir sözleşme imzalamadığı, 2018, 2021 ve 2023 yıllarında açılan ihalelerin sonuçsuz kalması nedeniyle bakanlığın vaka bazlı teklif usulüyle ilerlediği vurgulandı."
-   ],
-   "n": [
-    "Kurumsal bakım hizmetlerinde şeffaf kriterlerin olmaması, hastaların sağlık haklarına erişiminde ciddi eşitsizliklere yol açıyor.",
-    "11 yıldır sözleşmesiz yürütülen hizmetler, kamu kaynaklarının denetimini zorlaştırıyor ve hastaların mağduriyetine neden oluyor.",
-    "Karar alma süreçlerindeki kişisel inisiyatifler, yolsuzluk ve kayırmacılık riskini artırarak kamu hizmetine olan güveni zedeliyor."
-   ],
-   "t": "2026-12-17T07:11:40.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/01/nosokomeio.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1rq93es"
    ]
   }
  ]
