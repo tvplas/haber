@@ -1,7 +1,129 @@
 {
- "guncel": "2026-12-18T03:51:46.865Z",
+ "guncel": "2026-12-18T04:06:50.688Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-bmgaii",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta tarım ürünlerinde pestisit denetimleri: Rakamlar ne söylüyor?",
+   "s": "Lefkoşa'da düzenlenen bir etkinlikte, Güney Kıbrıs'taki tarım ürünlerinde pestisit kalıntıları ve gıda güvenliği denetimlerinin sonuçları masaya yatırıldı.",
+   "p": [
+    "Lefkoşa'da Tarım Dairesi, Devlet Genel Kimya Laboratuvarı ve Sağlık Bakanlığı Sağlık Hizmetleri tarafından, Avrupa Gıda Güvenliği Otoritesi'nin (EFSA) desteğiyle 'Bitki Koruma Ürünleri: Rasyonel Kullanım ve Gıda Güvenliği' başlıklı bir seminer düzenlendi. Etkinlikte, gıda güvenliğini sağlamak ve halk sağlığını korumak amacıyla uygulanan yasal çerçeve, denetim süreçleri ve ilgili kurumlar arasındaki iş birliğinin önemi vurgulandı.",
+    "Devlet Genel Kimya Laboratuvarı'ndan Başkimyager Despo Luka-Hristodulu, 2025 yılında bitkisel kökenli 473 numunenin analiz edildiğini açıkladı. Bu numunelerin 243'ü (%51,4) Güney Kıbrıs menşeli, 85'i (%18) AB ülkelerinden, 139'u (%29,4) üçüncü ülkelerden ithal edilmiş olup 6'sının (%1,3) kaynağı bilinmiyor. Analizler sonucunda numunelerin %66,6'sında pestisit kalıntısı tespit edilirken, bu oran meyvelerde %78,1, sebzelerde ise %68,4 olarak kaydedildi.",
+    "2025 yılındaki uyumsuzluk oranı toplam numunelerde %7,2, piyasa numunelerinde ise %5,4 olarak gerçekleşti; bu oran 2024'teki %8,2'lik seviyeye göre düşüş gösterdi. Toplam 34 ihlal kaydedilirken, bunların 23'ü Güney Kıbrıs ürünlerinde, 9'u üçüncü ülke ürünlerinde, 2'si ise AB ürünlerinde görüldü. Sebzeler %9,8 ile en yüksek ihlal oranına sahip olurken, meyveler %6 ve tahıllar %1,9 ile takip etti; toplamda 125 farklı pestisit türü saptandı.",
+    "Tek bir üründe birden fazla aktif maddenin bulunması anlamına gelen 'çoklu ilaç kullanımı' endişe verici bir seviyede seyretmeye devam ediyor. 2021 yılından bu yana %40'ın üzerinde kalan bu oran, 2025 yılında %48'e ulaştı. Rekor seviyede farklı pestisit içeren ürünler arasında kereviz kökü (15 madde), domates (13 madde), şeftali (12 madde), elma, çilek ve kırmızı şarap (11'er madde) ile ıspanak (8 madde) öne çıktı.",
+    "Tarım Dairesi Kıdemli Yetkilisi Panayota Sofokleu, rasyonel kullanımın ürün ambalajı açılmadan başladığını belirterek, yasa dışı kullanım için 10.000 Euro, ruhsatsız ürün ticareti için ise 30.000 Euro'ya varan idari para cezaları uygulandığını vurguladı. Sağlık Bakanlığı Kıdemli Sağlık Yetkilisi Maria Andreu ise Limasol Limanı, Larnaka Havalimanı ve Yeşil Hat geçişlerinde yapılan denetimlerde, zararlı bulunan ithal ürünlerin imha edildiğini ve RASFF sistemi üzerinden AB'nin bilgilendirildiğini ifade etti.",
+    "Tarım, Kırsal Kalkınma ve Çevre Bakanı Hristos Senekis, gıda güvenliğinin tarlada başladığını belirterek, birincil sektörün desteklenmesi ile halk sağlığının korunmasının ayrılmaz hedefler olduğunu söyledi. Lidl Kıbrıs temsilcisi Marios Misiaris ise şirketin AB yasal sınırlarının üçte birini aşmayan ve en fazla 5 aktif madde içeren özel standartlar uyguladığını, 2016-2025 yılları arasında laboratuvar analizlerine 2,1 milyon Euro'dan fazla yatırım yaptıklarını açıkladı."
+   ],
+   "n": [
+    "Tüketilen gıdalardaki pestisit kalıntılarının sağlık üzerindeki potansiyel etkileri hakkında farkındalık sağlar.",
+    "Güney Kıbrıs'taki gıda denetim mekanizmalarının işleyişi ve yasal yaptırımlar hakkında güncel veriler sunar.",
+    "Tarım ürünlerinde 'çoklu ilaç kullanımı' riskine karşı tüketicileri bilgilendirir."
+   ],
+   "t": "2026-12-18T04:05:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmaka.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-bmgaii"
+   ]
+  },
+  {
+   "id": "gn-kecbxs",
+   "kat": "Güney",
+   "b": "GeSY kapsamında 58 yeni ilaç ve 144 tedavi seçeneği sisteme dahil edildi",
+   "s": "Güney Kıbrıs'ta 2026 yılında GeSY ilaç listesine 58 yenilikçi ilaç eklenirken, toplam tedavi seçenekleri 144'e ulaştı.",
+   "p": [
+    "Güney Kıbrıs'ta uygulanan Genel Sağlık Sistemi (GeSY) bünyesindeki İlaç Ürünleri Listesi, 2026 yılı içerisinde 58 yeni yenilikçi ilacın eklenmesiyle genişletildi. Bu yeni eklemelerle birlikte hastalara sunulan toplam tedavi seçeneklerinin sayısı 144'e yükseldi. Söz konusu ilaçlar; kanser türleri, diyabet, obezite, migren, talasemi, hemofili, inflamatuar bağırsak hastalıkları ve çeşitli dermatolojik rahatsızlıkları olan hastaların tedavisi için kullanıma sunuldu.",
+    "Sağlık Sigortası Kurumu (OAY) yetkili müdürü Athos Tsinontidis, yeni bir ilacın sisteme dahil edilmesinin ortalama 12 ila 18 ay sürdüğünü belirtti. Bu süreç, İlaç Danışma Komitesi (SEF) tarafından yapılan değerlendirmelerin yanı sıra, ilaç ruhsat sahipleriyle yürütülen müzakereleri veya ihale süreçlerini kapsıyor. Mevcut ilaçlara yönelik tedavi protokollerinin güncellenmesi ise ortalama altı ay gibi daha kısa bir sürede tamamlanıyor.",
+    "Tsinontidis, 2026 yılında tedavi seçeneklerinin artırılmasının, sisteme yapılan 'isim bazlı' ilaç taleplerinde 2025 yılına kıyasla yüzde 20 oranında bir azalma sağladığını ifade etti. Yeni tedavilerin listeye girmesi ve protokollerin güncellenmesi sayesinde, kriterleri karşılayan hastalar için artık özel başvuru süreçlerine gerek kalmadı. Bu durum, hem hastaların tedaviye erişimini kolaylaştırdı hem de bürokratik işlemleri azalttı.",
+    "Genişletilen tedavi yelpazesi özellikle onkoloji ve hematoloji alanlarında yoğunlaşıyor. Çoklu miyelom, lösemi, meme, endometriyum, rahim ağzı ve prostat kanserleri, küçük hücreli olmayan akciğer kanseri ve nöroendokrin tümörler gibi birçok hastalık için yeni seçenekler sağlandı. Ayrıca talasemi, hemofili, amiloid kardiyomiyopati ve dirençli hastane enfeksiyonları için de yeni tedavi imkanları oluşturuldu.",
+    "Sistemdeki diğer tedavi alanları arasında diyabet, obezite, migren, Crohn hastalığı, ülseratif kolit, atopik dermatit, alopesi areata, plak psöriyazis, psöriyatik artrit, sinüzit ve kuru göz ile seyreden keratit yer alıyor. Tsinontidis, ilaçların klinik değerinin fiyatlarından ziyade etkinlikleri ve sağladıkları genel fayda üzerinden değerlendirildiğini vurguladı.",
+    "Sağlık Sigortası Kurumu'nun temel hedefi, doğru ilacın doğru hastaya ulaşmasını sağlayan protokolleri belirlemek ve müzakere süreçlerinde sürdürülebilir fiyatlar elde etmektir. Tsinontidis, Güney Kıbrıs gibi rekabetçi olmayan bir pazarda, elde edilen fiyatların hem hastaların tedaviye erişimini engellememesi hem de GeSY fonunun sürdürülebilirliğini tehdit etmemesi gerektiğini sözlerine ekledi."
+   ],
+   "n": [
+    "GeSY kapsamındaki ilaç listesinin genişlemesi, kronik ve ciddi hastalıkları olan hastaların tedaviye erişimini doğrudan kolaylaştırıyor.",
+    "İsim bazlı başvurulardaki yüzde 20'lik düşüş, sağlık sistemindeki bürokratik yükün azaldığını ve tedavi süreçlerinin hızlandığını gösteriyor.",
+    "Yenilikçi ilaçların sisteme dahil edilmesi, Güney Kıbrıs'taki sağlık hizmetlerinin modern standartlara uyumunu artırıyor."
+   ],
+   "t": "2026-12-18T04:04:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/farmaka.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-kecbxs"
+   ]
+  },
+  {
+   "id": "gn-m101wl",
+   "kat": "Güney",
+   "b": "Organize Suçlarla Mücadele Müdürlüğü binası için anlaşma sağlandı",
+   "s": "Rum Adalet Bakanı, Organize Suçlarla Mücadele Müdürlüğü'nün yeni binasının satın alınması için 5 milyon euroluk bütçe teklifini bugün Bakanlar Kurulu'na sunuyor.",
+   "p": [
+    "Rum Adalet ve Kamu Düzeni Bakanı, Organize Suçlarla Mücadele Müdürlüğü'nün (DAOE) faaliyet göstereceği yeni binanın satın alınmasına ilişkin teklifi bugün Bakanlar Kurulu'na sunacak. Devlet ile binanın sahibi olan ticari banka arasında, Tapu Dairesi tarafından yapılan değerleme çalışmalarının ardından anlaşmaya varıldı. İmzaların atılabilmesi için gerekli olan 5 milyon euroluk bütçenin onaylanması bekleniyor.",
+    "Söz konusu bina, Lefkoşa'nın Akropolis bölgesinde, Ermenistan Caddesi üzerinde ve Niki Bulvarı'na yakın bir konumda bulunuyor. Bu yapı, kurulduğu günden bu yana Organize Suçlarla Mücadele Müdürlüğü'nün merkezi olarak planlanmıştı. Adalet Bakanlığı'nın 2027 bütçesinde bu birimin yerleşimi için 4,8 milyon euroluk bir ödenek ayrılmış durumda; ancak bu tutarın sadece bina alımını mı yoksa tadilat masraflarını da kapsayıp kapsamadığı henüz netlik kazanmadı.",
+    "Yeni müdürlük, kritik operasyonel yetenekleri tek bir çatı altında toplayarak istihbarat, analiz ve saha eylemleri arasındaki bağı güçlendirmeyi hedefliyor. Emniyet Genel Müdürü'nün yakın zamanda yaptığı açıklamaya göre; bilgi toplama, operasyonel soruşturma, veri analizi, mali araştırmalar, teknoloji kullanımı ve uluslararası iş birliği artık ortak bir strateji ve öncelik çerçevesinde yürütülüyor.",
+    "Üst düzey yetkili Hristos Andreu'nun liderliğindeki müdürlüğün ilk faaliyet yılına ait veriler, operasyonel başarının arttığını gösteriyor. 2026 yılı içerisinde 1,1 tonun üzerinde uyuşturucu madde ele geçirilirken, dondurulan mal varlıklarının değerinde 2025 yılına kıyasla yüzde 122 oranında bir artış kaydedildi. Bu yıl dondurulan varlıkların toplam değeri 1,7 milyon euroyu, müsadere edilen tutarlar ise 330 bin euroyu aştı.",
+    "2020 yılından bu yana dondurulan toplam mal varlığı değerinin yaklaşık yüzde 43'ü sadece 2026 yılına ait. Bu yıl gerçekleştirilen önemli operasyonlar arasında, 26 kişinin tutuklandığı ve yaklaşık 500 bin euro değerinde varlığın dondurulduğu 'Plegma' operasyonu öne çıkıyor. Ayrıca, ciddi bir suç eyleminin önlendiği 'Aigis' operasyonu ve Limasol'da kara para aklama suçlamasıyla biri polis memuru olmak üzere üç kişinin tutuklandığı, 420 bin eurodan fazla varlığın dondurulduğu iki ayrı koordineli operasyon dikkat çekiyor."
+   ],
+   "n": [
+    "Organize suçlarla mücadelede operasyonel kapasitenin artırılması ve merkezi bir yönetim yapısının kurulması hedefleniyor.",
+    "Bütçe onayıyla birlikte, emniyet birimlerinin modern ve kalıcı bir altyapıya kavuşması sağlanacak.",
+    "Müdürlüğün ilk yıl verileri, uyuşturucu ve kara para aklama gibi suçlarla mücadelede etkinliğin yükseldiğini ortaya koyuyor."
+   ],
+   "t": "2026-12-18T04:04:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/astinomia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-m101wl"
+   ]
+  },
+  {
+   "id": "gn-jpkkhy",
+   "kat": "Güney",
+   "b": "Lefkoşa'da Makarios Caddesi için yeni dönem: Esnafa destek ve ulaşım düzenlemesi",
+   "s": "Lefkoşa'da Makarios Caddesi'nin hafta içi belirli saatlerde araç trafiğine açılması esnafı memnun ederken, belediye bölgeyi canlandırmak için yeni teşvik paketlerini devreye alıyor.",
+   "p": [
+    "Lefkoşa'da Makarios Caddesi'nin bir şeridinin hafta içi 09.00-17.00 saatleri arasında tüm araçların kullanımına açılması, bölgedeki esnaf tarafından memnuniyetle karşılandı. Bazı vatandaşlar ise çocuklarıyla bölgeyi ziyaret ederken araç trafiğinin olmamasını daha güvenli bulduklarını belirterek karara temkinli yaklaştı. Lefkoşa Belediye Meclisi tarafından alınan bu karar altı ay boyunca deneme süreci olarak uygulanacak.",
+    "Belediye Meclisi'nin aldığı bu karar, Lykavitos Polis Karakolu'ndan Evagoru Caddesi'ne kadar olan bölümü kapsıyor. Kararın uygulanabilmesi için Trafik Etütleri Kurumu'nun onayı ve ardından Polis Genel Müdürü'nün mutabakatı gerekiyor. Hafta sonları ise cadde özel araç trafiğine kapalı kalmaya devam edecek.",
+    "Belediye, bölgedeki ticari faaliyetleri desteklemek amacıyla çeşitli kentsel ve vergi teşvikleri sunuyor. Bu kapsamda, bir işletmenin faaliyet gösterebilmesi için gereken otopark alanı için ödenen ücretin 8.500 Euro'dan 1.000 Euro'ya düşürülmesi planlanıyor. Bu düzenleme, Makarios Caddesi ve çevresindeki zemin katlarda faaliyet gösterecek işletmeleri kapsayacak.",
+    "Lefkoşa Belediye Mühendisi Koula Ioannou, önerilen teşvik ve caydırıcı önlemlerin esnafı destekleyeceğini ve tarihi merkezin canlanmasına katkı sağlayacağını belirtti. Ayrıca, boş veya atıl durumdaki mülklerin değerlendirilmesi için vergilendirme gibi caydırıcı mekanizmaların da gündemde olduğu ifade edildi. Belediye, bu süreçte Vergi Dairesi ve İçişleri Bakanlığı ile istişarelerini sürdürecek.",
+    "Belediye yönetimi, tarihi merkezde ekonomik ve sosyal bir canlanma sağlamak amacıyla Kıbrıs Türk mallarının değerlendirilmesi için de özel bir öneri hazırlıyor. Ayrıca, 'Tek Durak Ofis' (One Stop Shop) mekanizması kurularak ruhsatlandırma süreçlerinin hızlandırılması ve girişimcilik destek planlarının genişletilmesi hedefleniyor.",
+    "Lefkoşa Belediyesi'nin temel hedefleri arasında yeni işletmelerin kurulmasını kolaylaştırmak, boş binaların yeniden kullanımını sağlamak ve merkeze yönelik ziyaretçi trafiğini artırmak yer alıyor. Bu adımlarla, bölgeye yapılan kamu yatırımlarının ekonomik ve sosyal getirisinin maksimize edilmesi amaçlanıyor."
+   ],
+   "n": [
+    "Makarios Caddesi'ndeki yeni trafik düzenlemesi, başkent Lefkoşa'nın ticari merkezindeki erişilebilirlik dinamiklerini doğrudan etkiliyor.",
+    "Belediye tarafından sunulan vergi ve kentsel teşvikler, bölgede yatırım yapmayı planlayan işletmeler için maliyetleri önemli ölçüde düşürüyor.",
+    "Tarihi merkezdeki atıl mülklerin değerlendirilmesi ve Kıbrıs Türk mallarının kullanımına yönelik planlar, şehir merkezinin sosyal ve ekonomik yapısını yeniden şekillendirebilir."
+   ],
+   "t": "2026-12-18T04:02:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/01/makariou.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-jpkkhy"
+   ]
+  },
+  {
+   "id": "gn-1djd96z",
+   "kat": "Güney",
+   "b": "AB ile Hindistan arasındaki serbest ticaret anlaşması Güney Kıbrıs için fırsat yaratıyor",
+   "s": "Avrupa Birliği ve Hindistan arasında imzalanan serbest ticaret anlaşması, Güney Kıbrıs'ın uluslararası bir iş merkezi olarak konumunu güçlendirmeyi hedefliyor.",
+   "p": [
+    "Avrupa Birliği ile Hindistan arasında uzun süredir beklenen serbest ticaret anlaşması, Brüksel'de düzenlenen törenle resmen imzalandı. Yaklaşık 20 yıl süren müzakerelerin ardından hayata geçirilen bu mutabakat, taraflar arasındaki ticari ilişkilerde yeni bir dönemin kapılarını aralıyor.",
+    "Güney Kıbrıs ekonomisi için bu anlaşmanın büyük bir potansiyel taşıdığı değerlendiriliyor. Anlaşma, Güney Kıbrıs'ın uluslararası bir iş merkezi olarak sunduğu avantajları kullanarak, Avrupa pazarına giriş yapmak isteyen Hint şirketleri için stratejik bir üs haline gelmesine olanak tanıyor.",
+    "Yeni iş birliği çerçevesi, Güney Kıbrıs'ın Hindistan ile olan ticari ve ekonomik bağlarını derinleştirmesi için somut bir zemin oluşturuyor. Uzmanlar, bu gelişmenin Güney Kıbrıs'ın hizmet sektörü ve yatırım ortamı üzerinde olumlu etkiler yaratabileceğine dikkat çekiyor.",
+    "Anlaşmanın sağladığı hukuki ve ticari altyapı, Hintli yatırımcıların Avrupa Birliği pazarına erişimini kolaylaştırırken, Güney Kıbrıs'ın bu süreçte bir köprü görevi görmesi bekleniyor. Taraflar, bu yeni iş birliği modelinin her iki tarafın ekonomik çıkarlarına hizmet edeceğini vurguluyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın Avrupa Birliği pazarındaki stratejik konumunu Hintli yatırımcılar için cazip hale getiriyor.",
+    "İki bölge arasındaki ticaret hacminin artmasıyla Güney Kıbrıs'ın uluslararası iş merkezi olma hedefi destekleniyor.",
+    "Uzun süredir devam eden müzakerelerin sonuçlanması, bölgedeki ekonomik istikrar ve iş birliği beklentilerini güçlendiriyor."
+   ],
+   "t": "2026-12-18T04:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/576929/ee_india_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1djd96z"
+   ]
+  },
   {
    "id": "gh-109rpmd",
    "kat": "Kıbrıs",
@@ -5048,123 +5170,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-13kh5mj"
-   ]
-  },
-  {
-   "id": "gn-senqgy",
-   "kat": "Güney",
-   "b": "Mitsero sakinleri asfalt tesisini AİHM'ye taşıdı: İnsan hayatı riski gerekçesi",
-   "s": "Güney Kıbrıs'taki Mitsero sakinleri, bölgelerine kurulması planlanan asfalt tesisinin insan hayatını tehdit ettiği gerekçesiyle Avrupa İnsan Hakları Mahkemesi'ne başvurdu. AİHM, çalışmaların sadece hafriyatla sınırlı olduğu gerekçesiyle şimdilik acil tedbir kararı almadı.",
-   "p": [
-    "Mitsero toplulukları eylem grubu, Mitsero bölgesinde inşa edilmesi planlanan asfalt tesisine karşı insan hayatına yönelik risk gerekçesiyle Avrupa İnsan Hakları Mahkemesi'ne (AİHM) başvurdu. Eylem grubu, fabrikanın yıkıcı ve bozucu niteliğinden kaynaklanan tehlikeleri öne sürerek iç hukuk mahkemelerindeki geçici koruma yollarını tükettikten sonra bu adımı atmak zorunda kaldıklarını ifade etti.",
-    "Bölge sakinleri, Rum Yönetimi'ne karşı geçici tedbir kararı verilebilmesi amacıyla AİHM İçtüzüğü'nün 39. kuralı kapsamındaki acil prosedür çerçevesinde talepte bulundu. Grup, Kasım ayında AİHM'den geçici tedbir uygulanmasını talep ederken, bu acil ve istisnai prosedürün yalnızca doğrudan insan hayatına yönelik risk içeren durumlarda uygulandığına dikkat çekti.",
-    "İlgili sürecin işletilmesini \"çevre haklarının korunması yolunda çok önemli bir adım\" olarak nitelendiren grup, bildikleri kadarıyla benzer nitelikteki bir davada bu prosedürün harekete geçirilmesinin herhangi bir emsali bulunmadığını savundu. AİHM ise Kasım ayında talebin incelenmesini askıya alarak, Rum Yönetimi'nden inşaatın başlayıp başlamadığı ve davanın bölge sakinleri lehine sonuçlanması halinde doğabilecek olası neticeler hakkında 2 Aralık'a kadar yanıt sunmasını istemişti.",
-    "Rum Başsavcılığı'nın sahada devam eden çalışmaların yalnızca toprak ve kazı işlerinden ibaret olduğunu bildirmesinin ardından AİHM, şu aşamada geçici tedbir kararı vermemeyi kararlaştırdı. Rum Başsavcısı yaptığı açıklamada, süren kazıların geri dönülemez bir müdahale oluşturmadığını ve arazinin önceki haline getirilmesinin mümkün olduğunu öne sürdü.",
-    "Bölge sakinleri, sahadaki çalışmaların hafriyat işlerinin ötesine geçmeyeceği taahhüdü altında olduğunu belirterek, aksi bir durum yaşanması halinde derhal AİHM'yi bilgilendireceklerini ve yeni bir geçici tedbir talebinde bulunacaklarını aktardı. Mitsero'da yapılması planlanan asfalt tesisi, sağlık endişeleri nedeniyle geçmişte de yerel halkın sert tepkilerine ve kitlesel eylemlerine neden olmuştu."
-   ],
-   "n": [
-    "Çevre ve insan sağlığı gerekçesiyle AİHM'nin acil koruma prosedürünün devreye sokulması açısından emsal teşkil edebilecek bir hukuki adım atıldı.",
-    "Rum Başsavcılığı, mahkemeye yaptığı bildirimle bölgedeki çalışmaların yalnızca geri döndürülebilir hafriyat işleri olduğunu taahhüt etmiş oldu.",
-    "Bölge halkı, çalışmaların hafriyat aşamasını geçmesi durumunda derhal yeniden AİHM'ye başvurarak süreci uluslararası yargı denetiminde tutmayı sürdürecek."
-   ],
-   "t": "2026-12-17T08:15:45.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/mitsero.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-senqgy"
-   ]
-  },
-  {
-   "id": "gn-176vieu",
-   "kat": "Güney",
-   "b": "Lefkoşa'da Makarios Caddesi özel araç trafiğine yeniden açılıyor",
-   "s": "Lefkoşa Belediye Meclisi, başkent merkezindeki ticari hayatı canlandırmak amacıyla Makarios Caddesi'ni hafta içi belirli saatlerde özel araç trafiğine açma kararı aldı.",
-   "p": [
-    "Lefkoşa Belediye Meclisi, başkentin merkezindeki ticari faaliyetleri artırmak ve vatandaşların bölgeye erişimini kolaylaştırmak amacıyla Makarios Caddesi'nin özel araçlara yeniden açılmasına karar verdi. 26 kabul ve 4 ret oyuyla onaylanan düzenlemeye göre, özel araçlar pazartesi ile cuma günleri arasında, 09:00 ile 17:00 saatleri arasında Lykavitos Polis Karakolu yönünden gelerek Evagoru Caddesi kavşağına kadar giriş yapabilecek. Caddeden çıkış yönü ise otobüs şeridi olarak kullanılmaya devam edecek; cuma akşamından pazartesi sabah 09:00'a kadar ise mevcut trafik düzeni korunacak.",
-    "Lefkoşa Belediye Başkanı Haralambos Pruncos, bu kararın başkent merkezini canlandırmaya yönelik daha geniş kapsamlı bir müdahale paketinin parçası olduğunu belirtti. Paket, trafik düzenlemelerinin yanı sıra bölgeye özel şehircilik ve vergi teşviklerini de içeriyor. Belediye Meclisi tarafından oybirliğiyle onaylanan vergi teşvikleri, belediye harçları, vergiler ve otopark satın alma ücretlerini kapsarken, hükümete de ek teşvikler için öneriler sunulmasını öngörüyor.",
-    "Projenin en kritik noktalarından biri, Makarios Caddesi'nin yeniden düzenlenmesi için sağlanan 21 milyon Euro tutarındaki Avrupa Birliği fonunun korunması oldu. Pruncos, Ulaştırma Bakanlığı ile iş birliği yaparak, AB'nin dört finansman kriterini de karşılayan ve fonun geri alınması riskini ortadan kaldıran tek çözümün bu olduğunu ifade etti. Belediye Başkanı, bu süreçteki iş birliği için Ulaştırma Bakanlığı'na teşekkürlerini iletti.",
-    "Kararın uygulamaya konulması için Trafik Konuları Kurumu'nun onayı bekleniyor. Onay sürecinin ardından trafik ışıklarının ayarlanması, işaretlemeler ve sınırlı inşaat işleri yapılacak. Pruncos, kapsamlı bir inşaat gerektirmeyen bu senaryonun maliyeti ve uygulama süresini sınırlı tutacağını vurgularken, düzenlemenin etkilerinin altı ay sonra değerlendirileceğini belirtti. Başkan, bu kararın sürdürülebilir hareketlilik politikasından vazgeçildiği anlamına gelmediğini, ancak Lefkoşa'nın henüz özel araca bağımlılığı bitirecek etkin bir toplu taşıma sistemine sahip olmadığını kabul etti.",
-    "Bölgedeki iş insanlarından Marinos Konstantinidis ise kararı olumlu ancak endişe verici bulduğunu ifade etti. Konstantinidis, yan yolların kapalı kalması nedeniyle araçların tek bir noktadan giriş yapmasının 8.000 ila 10.000 aracı bölgeye yığabileceğini ve bunun trafik sıkışıklığına yol açabileceğini savundu. Ayrıca, hafta sonu ziyaretçilerinin göz ardı edilmesini ve elektrikli scooter gibi araçların yarattığı güvenlik risklerini eleştiren Konstantinidis, tüm çekincelerine rağmen kararın caddeye fayda sağlamasını temenni etti."
-   ],
-   "n": [
-    "Başkent Lefkoşa'nın ticari merkezindeki trafik akışının ve erişilebilirliğin yeniden düzenlenmesi, bölgedeki esnaf ve vatandaşlar için doğrudan ekonomik etkiler taşıyor.",
-    "21 milyon Euro'luk Avrupa Birliği fonunun korunması, belediyenin bütçe yönetimi ve gelecekteki projelerin finansmanı açısından kritik bir öneme sahip.",
-    "Sürdürülebilir ulaşım politikaları ile şehir merkezinin ekonomik canlılığı arasındaki dengenin nasıl kurulacağı, Lefkoşa'nın kentsel dönüşüm stratejisi için bir test niteliği taşıyor."
-   ],
-   "t": "2026-12-17T08:11:22.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/LIVE-U-2-FANARI-MAKARIOU08.21.54-AM12-17-2026_frame_33131.jpeg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-176vieu"
-   ]
-  },
-  {
-   "id": "gn-1bfik3m",
-   "kat": "Güney",
-   "b": "Hristodulidis önerdi, Meloni AB liderleri ve Modi ile selfie çekti",
-   "s": "Brüksel'deki AB-Hindistan zirvesinde Rum Yönetimi Başkanı Nikos Hristodulidis'in önerisiyle İtalya Başbakanı Giorgia Meloni, aralarında Narendra Modi ve Emmanuel Macron'un da bulunduğu liderlerle grup özçekimi yaptı.",
-   "p": [
-    "Avrupa Birliği ile Hindistan arasında serbest ticaret anlaşmasının imzalanması vesilesiyle Brüksel'de bir araya gelen liderler arasında samimi anlar yaşandı. Çarşamba akşamı düzenlenen etkinlikte, Rum Yönetimi Başkanı Nikos Hristodulidis'in teşviki üzerine İtalya Başbakanı Giorgia Meloni, Avrupalı mevkidaşları ve Hindistan Başbakanı Narendra Modi ile birlikte bir grup özçekimi gerçekleştirdi.",
-    "Nikos Hristodulidis'in anı ölümsüzleştirme çağrısının ardından İtalya Başbakanı Giorgia Meloni cep telefonunu çıkardı. Çevrelerindeki diğer liderler de çağrıya katılarak gülümseyerek objektife poz verdi.",
-    "Meloni'nin çektiği fotoğrafta Fransa Cumhurbaşkanı Emmanuel Macron, Avrupa Komisyonu Başkanı Ursula von der Leyen ve Hindistan Başbakanı Narendra Modi de yer aldı. Diplomatik protokolün resmi havasından uzak bu rahat anlar, geleneksel aile fotoğrafı çekiminin hemen ardından ve AB liderlerinin Modi ile yiyeceği akşam yemeği öncesinde gerçekleşti.",
-    "Liderlerin bir araya geldiği bu anlar salondaki foto muhabirleri ve televizyon kameraları tarafından kaydedildi. Ortaya çıkan görüntüler kısa sürede uluslararası basında ve sosyal medyada geniş yankı uyandırdı."
-   ],
-   "n": [
-    "AB ve Hindistan arasındaki tarihi serbest ticaret anlaşması zirvesinde diplomatik protokolün dışına çıkan samimi bir an yaşandı.",
-    "Rum Yönetimi Başkanı Nikos Hristodulidis'in girişimiyle liderler bir araya gelerek birlik pozu verdi."
-   ],
-   "t": "2026-12-17T08:02:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576442/selfi_meloni_xristodulidhs2.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1bfik3m"
-   ]
-  },
-  {
-   "id": "gn-7trtkp",
-   "kat": "Güney",
-   "b": "Mazoto tuzlu su arıtma projesinde mevcut müzakereler iptal edildi, açık ihaleye gidiliyor",
-   "s": "Güney Kıbrıs'ta Mazoto bölgesine kurulması planlanan seyyar tuzlu su arıtma tesisi için yürütülen mevcut doğrudan müzakere süreci iptal edilerek açık ihale açılması kararlaştırıldı. Rum Hukuk Dairesi'nde gerçekleştirilen üst düzey toplantıda projenin yasal güvence altına alınması hedefiyle bu yönde adım atıldı.",
-   "p": [
-    "Rum Yönetimi, Mazoto'da kurulması hedeflenen seyyar tuzlu su arıtma ünitesinin hayata geçirilmesi yönündeki kararlılığını sürdürüyor. Rum Tarım Bakanı Hristos Senekis'in inisiyatifiyle Hukuk Dairesi'nde düzenlenen toplantıda, sürecin yasallığını, iyi yönetim ilkelerini ve devletin hukuki açıdan korunmasını sağlamak amacıyla projenin yol haritası masaya yatırıldı.",
-    "Söz konusu kritik toplantıya Başsavcı, Başsavcı Yardımcısı ve Genel Muhasebeci'nin yanı sıra Tarım ve Kırsal Kalkınma Genel Müdürü, Çevre Genel Müdürü ve ilgili dairelerin üst düzey bürokratları katıldı. Toplantı, Mazoto'daki arıtma tesisi sözleşmesinin imzalanma yöntemine dair yoğun soru işaretlerinin ve tartışmaların yaşandığı bir süreçte gerçekleştirildi.",
-    "Genel Muhasebe bünyesinde yer alan Kamu İhaleleri Yetkili Makamı, Su Geliştirme Dairesi'ne mevcut doğrudan müzakere yöntemiyle sözleşme imzalamamasını ve bu süreci derhal sonlandırmasını tavsiye etmişti. Kurum, projenin şeffaf biçimde yürütülmesi adına bir an önce açık ihaleye çıkılması gerektiği yönündeki görüşünü dün gerçekleştirilen toplantıda da yineledi.",
-    "Hukuk Dairesi'nde alınan kararlar ve Genel Muhasebe Dairesi'nin telkinleri doğrultusunda, Su Geliştirme Dairesi mevcut müzakere sürecini iptal ederek bir sonraki aşamaya geçecek. Dairenin, tesisin kurulumu için gecikmeksizin açık bir ihale süreci başlatması gerekiyor.",
-    "Gelişmeler üzerine açıklama yapan Rum Tarım Bakanlığı, yetkili mercilerden alınan yönlendirmeler çerçevesinde Mazoto'daki seyyar arıtma ünitesi projesinin uygulanmasına devam edileceğini duyurdu. Bakanlık, kamu yararı gözetilerek ve tamamen yasalara uygun bir çerçevede hareket edileceğini, bu adımın ülkenin su yeterliliğine yönelik genel stratejik planlamayı sekteye uğratmayacağını kaydetti. Sürecin ilerleyen aşamalarına ilişkin ayrıntılı bilgilendirmenin ise uygun zamanda Su Geliştirme Dairesi tarafından yapılacağı ifade edildi."
-   ],
-   "n": [
-    "Mazoto'daki tuzlu su arıtma tesisinde doğrudan müzakere yönteminden vazgeçilerek kamu ihale kurallarına uygun açık ihaleye geçilmesi sağlandı.",
-    "Su kıtlığı riskiyle karşı karşıya olan Güney Kıbrıs'ta acil arıtma yatırımlarının hukuki ve şeffaf temellere dayandırılması amaçlanıyor.",
-    "Karar, devlet organları ile ihale denetim mercilerinin su temini projelerindeki yasal hassasiyetini ve denetim mekanizmalarını yansıtıyor."
-   ],
-   "t": "2026-12-17T07:54:17.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/diamartiria-mazotos.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-7trtkp"
-   ]
-  },
-  {
-   "id": "gn-ihd44n",
-   "kat": "Güney",
-   "b": "Melios Hayvanat Bahçesi'ndeki kafesleri kesen saldırganlar aranıyor: Hiçbir hayvan kaçmadı",
-   "s": "Melios Hayvanat Bahçesi'nde hayvanları serbest bırakmak amacıyla kafes tellerini kesen faillerin yakalanması için polis soruşturması sürerken, olayda hiçbir hayvanın kaçmadığı açıklandı.",
-   "p": [
-    "Melios Hayvanat Bahçesi'nde kafeslerin tellerinde delikler açarak hayvanları serbest bırakmaya çalışan faillerin tespit edilmesi amacıyla polis ekipleri tarafından başlatılan incelemeler kapsamlı şekilde devam ediyor. Olayın ardından harekete geçen güvenlik güçleri, faillerin yakalanması için yürütülen araştırmaların sürdüğünü kaydetti.",
-    "Konuya ilişkin bilgi veren Polis Basın Sözcüsü Vironas Vironos, eylemi gerçekleştiren şahısların kuş kafeslerinin tel örgülerinde kasti hasara yol açtığını açıkladı. Vironos, meydana gelen zarara rağmen kafeslerden herhangi bir kuşun kaçmadığını ve tüm hayvanların güvende olduğunu belirtti.",
-    "Kafeslerin tel örgülerinde oluşan tahribatın kısa sürede onarılarak eski haline getirildiği bildirildi. Yetkililer, olayla ilgili başlatılan adli ve teknik soruşturmanın derinleştirilerek devam ettiğini duyurdu.",
-    "Söz konusu olayın 10 Aralık gecesi meydana geldiği hatırlatıldı. Hayvan özgürlüğü yanlısı 'ALF cy' isimli grup eylemin sorumluluğunu üstlenirken, failler saldırıya ait video kayıtlarını Athens Indymedia platformu üzerinden paylaştı."
-   ],
-   "n": [
-    "Melios Hayvanat Bahçesi'nde tel örgülerin kesilmesine rağmen hiçbir hayvanın kaçmadığı polis tarafından teyit edildi.",
-    "Olayın sorumluluğunu hayvan özgürlüğü yanlısı 'ALF cy' grubu üstlenirken, internette eylem videosu paylaşıldı.",
-    "Polis ekipleri kafeslere kasti hasar veren faillerin yakalanması için soruşturmayı sürdürüyor."
-   ],
-   "t": "2026-12-17T07:44:06.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/melios-zoo-epithesi-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-ihd44n"
    ]
   }
  ]
