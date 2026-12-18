@@ -1,7 +1,103 @@
 {
- "guncel": "2026-12-18T18:37:08.347Z",
+ "guncel": "2026-12-18T19:22:49.039Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1a9c934",
+   "kat": "Güney",
+   "b": "Rum Ulaştırma Bakanlığı'ndan öğrenci otobüsünde çıkan yangınla ilgili açıklama",
+   "s": "Güney Kıbrıs'ta bir öğrenci otobüsünde meydana gelen yangın sonrası Rum Ulaştırma Bakanlığı, aracın teknik kontrollerden başarıyla geçtiğini ve olayla ilgili soruşturma başlatıldığını duyurdu.",
+   "p": [
+    "Rum Ulaştırma, İletişim ve Bayındırlık Bakanlığı, Cuma günü Kallithea bölgesinde bir öğrenci otobüsünde meydana gelen yangın olayını büyük bir ciddiyetle ele aldığını açıkladı. Bakanlık, olayla ilgili olarak hizmet sağlayıcıdan yazılı bir rapor talep edildiğini ve soruşturma bulgularının değerlendirilerek gerekli ek önlemlerin alınacağını belirtti.",
+    "Bakanlığın verdiği bilgilere göre, yangını zamanında fark eden otobüs şoförü, aracı güvenli bir noktada durdurarak tüm öğrencilerin tahliyesini sağladı. Olayda herhangi bir yaralanma yaşanmadığı bildirilirken, saat 13:55'te başlayan yangına müdahale eden İtfaiye Teşkilatı, alevleri saat 14:15 itibarıyla kontrol altına aldı.",
+    "Yangının çıkış nedenlerini araştırmak üzere Elektromekanik Hizmetler Dairesi ve Karayolu Taşımacılığı Dairesi yetkilileri olay yerine intikal etti. Bakanlık, hizmet sağlayıcıdan konuyla ilgili detaylı bir yazılı rapor sunmasını istedi.",
+    "Bakanlık, mevcut eğitim yılı başlamadan önce öğrenci taşımacılığında kullanılan araçların teknik kontrollerinin, yasal ve sözleşmesel gerekliliklerin ötesinde yoğunlaştırıldığını vurguladı. Hem yanan otobüsün hem de öğrenci taşımacılığında kullanılan tüm araçların teknik kontrollerden başarıyla geçtiği ve yıl boyunca denetimlerin sürdüğü ifade edildi.",
+    "Rum Ulaştırma Bakanlığı, İtfaiye Teşkilatı'na hızlı müdahaleleri nedeniyle teşekkür ederken, öğrencilerin güvenliğini sağlayan şoförün soğukkanlılığını takdirle karşıladıklarını belirtti. Bakanlık açıklamasında, \"Çocuklarımızın güvenliği tartışmaya kapalıdır\" ifadesine yer verildi.",
+    "Soruşturmanın tamamlanmasının ardından elde edilen bulguların titizlikle değerlendirileceği ve öğrencilerin güvenliğini temin etmek adına gereken tüm ek önlemlerin ivedilikle uygulamaya konulacağı kaydedildi."
+   ],
+   "n": [
+    "Öğrenci taşımacılığında kullanılan araçların teknik yeterliliği ve güvenlik standartları hakkında kamuoyunu bilgilendirmektedir.",
+    "Olayın ardından yürütülecek soruşturma sürecinin ve alınacak ek güvenlik önlemlerinin takibi açısından önem arz etmektedir."
+   ],
+   "t": "2026-12-18T19:05:33.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/leoforio_kallithe.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1a9c934"
+   ]
+  },
+  {
+   "id": "gh-i1nvzi",
+   "kat": "Kıbrıs",
+   "b": "Milli Mücadele ve Şehitler Haftası 21-25 Aralık tarihlerinde anılacak",
+   "s": "Milli Günleri Kutlama Merkez Komitesi tarafından hazırlanan program kapsamında, şehitler ülke genelinde düzenlenecek törenlerle anılacak.",
+   "p": [
+    "Milli Günleri Kutlama Merkez Komitesi, 21-25 Aralık tarihlerini kapsayan Milli Mücadele ve Şehitler Haftası anma etkinliklerinin detaylarını paylaştı. Etkinlikler, 21 Aralık Pazartesi günü saat 08.00’de Güvenlik Kuvvetleri Komutanlığı’ndan bir subayın Bayrak Radyo Televizyon Kurumu’nda yapacağı konuşma ile başlayacak. Söz konusu konuşma, aynı gün saat 18.00’de tekrar ekranlara gelecek.",
+    "Anma programının ilk gününde, saat 11.49’da ülke genelindeki merkezi camilerde şehitler için mevlit okutulacak. Başkent Lefkoşa’daki ilk resmi tören ise saat 09.30’da Şehitler Abidesi önünde gerçekleştirilecek. Çelenk sunumu, saygı duruşu ve saygı atışının ardından İstiklal Marşı okunacak; Cumhurbaşkanı Tufan Erhürman ile Kıbrıs Türk Barış Kuvvetleri Komutanı Korgeneral Ertan İnaltekin Anıt Özel Defteri’ni imzalayacak.",
+    "Lefkoşa’daki ikinci etkinlik, saat 09.50’de Atatürk Kültür Merkezi’nde düzenlenecek olan Şehitleri Anma Programı olacak. Programda Kıbrıs TMT Mücahitler Derneği Başkanı Celal Bayar, Şehit Aileleri ve Malul Gaziler Derneği Başkanı Gürsel Benan ve Cumhurbaşkanı Tufan Erhürman birer konuşma yapacak. Etkinlik, Osman Örek Meslek Lisesi öğrencilerinin hazırladığı oratoryo gösterisiyle sona erecek.",
+    "İlçe merkezlerinde de eş zamanlı anma törenleri düzenlenecek. Gazimağusa’da saat 09.00’da Suriçi Şehitler Anıtı’nda, Girne’de saat 09.55’te Girne Deniz Şehitliği’nde, Lefke’de saat 09.00’da Kemal Özalper Şehitliği’nde ve İskele’de saat 10.00’da Larnaka Şehitler Anıtı’nda törenler gerçekleştirilecek. Bu törenlerde çelenk sunumlarının yanı sıra günün anlam ve önemine dair konuşmalar yapılacak ve şiirler okunacak.",
+    "Anma etkinlikleri 25 Aralık tarihine kadar devam edecek. 22 Aralık Salı günü saat 10.00’da Lefkoşa Tekke Bahçesi’nde Türkeli (Ayvasıl) Şehitleri, 23 Aralık Çarşamba günü saat 10.00’da İskele’de Larnaka Şehitleri anılacak. 24 Aralık Perşembe günü saat 10.00’da Barbarlık Müzesi’nde Kumsal Şehitleri için tören düzenlenirken, 25 Aralık Cuma günü saat 09.30’da Küçükkaymaklı Şehitleri ve Şehit Hüseyin Ruso anılacak.",
+    "Beş gün sürecek olan bu kapsamlı etkinlikler dizisi, Kıbrıs Türk halkının varoluş mücadelesi sırasında hayatını kaybeden şehitlerin hatıralarını yaşatmayı amaçlıyor. Ülke genelindeki tüm anma programları, şehitlerin fedakarlıklarını gelecek nesillere aktarmak adına büyük bir titizlikle gerçekleştirilecek."
+   ],
+   "n": [
+    "Kıbrıs Türk halkının varoluş mücadelesinde canlarını feda eden şehitlerin anılması toplumsal hafızanın korunması açısından önem taşıyor.",
+    "Düzenlenen törenler, milli birlik ve beraberlik duygularının pekiştirilmesine katkı sağlıyor.",
+    "Resmi anma programı, şehit ailelerinin ve toplumun ortak değerler etrafında bir araya gelmesine olanak tanıyor."
+   ],
+   "t": "2026-12-18T19:02:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/arsiv-kolajiyla-sehitler-haftasi.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "i1nvzi"
+   ]
+  },
+  {
+   "id": "gh-1irt49f",
+   "kat": "Kıbrıs",
+   "b": "Gazimağusa'nın Gazi unvanı 26 Aralık'ta törenle kutlanacak",
+   "s": "Gazimağusa'nın 'Gazi' unvanını alışının yıl dönümü, 26 Aralık tarihinde Zafer Anıtı'nda düzenlenecek resmi bir törenle kutlanacak.",
+   "p": [
+    "Gazimağusa Kaymakamı ve Milli Günleri Kutlama İlçe Komitesi Başkanı Mustafa Yaver, kentin 'Gazi' unvanını almasının yıl dönümü dolayısıyla düzenlenecek etkinliklere ilişkin açıklamalarda bulundu. Yaver, kutlamaların 26 Aralık tarihinde Zafer Anıtı'nda gerçekleştirileceğini duyurdu.",
+    "Tören programı, saat 10.00'da protokol tarafından anıta çelenklerin sunulmasıyla başlayacak. Çelenk sunma merasiminin ardından, günün anlam ve önemine binaen saygı duruşunda bulunulacak.",
+    "Saygı duruşunun ardından İstiklâl Marşı eşliğinde bayraklar göndere çekilecek. Bu bölümün ardından Çanakkale Ortaokulu öğretmeni Nazmiye Burçin Binici, günün anlamını belirten bir konuşma gerçekleştirecek.",
+    "Kutlama programı kapsamında Çanakkale Ortaokulu öğrencisi Birkan Daşkın da bir şiir okuyacak. Tören, Gazimağusa Belediye Başkanı Süleyman Uluçay'ın yapacağı konuşma ile sona erecek."
+   ],
+   "n": [
+    "Gazimağusa'nın tarihi kimliği ve 'Gazi' unvanının öneminin hatırlatılması amaçlanmaktadır.",
+    "Yerel halkın katılımıyla kentin milli günlerine olan bağlılığının pekiştirilmesi hedeflenmektedir."
+   ],
+   "t": "2026-12-18T18:52:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/gazimagusa-zafer-anitinda-toren.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "1irt49f"
+   ]
+  },
+  {
+   "id": "gh-1jmuo0j",
+   "kat": "Kıbrıs",
+   "b": "AB Araştırmacı Gazetecilik Yarışması'nda ödüller sahiplerini buldu",
+   "s": "Avrupa Birliği desteğiyle düzenlenen yarışmada, araştırmacı gazetecilik alanında başarılı olan isimler ödüllendirildi.",
+   "p": [
+    "Avrupa Birliği desteğiyle, AB Bilgi Merkezi ve Kıbrıs Türk Gazeteciler Birliği iş birliğinde organize edilen AB Araştırmacı Gazetecilik Yarışması'nın üçüncüsü gerçekleştirildi. Lefkoşa’daki AB Bilgi Merkezi’nde düzenlenen törende, araştırmacı gazetecilik alanında öne çıkan isimlere ödülleri takdim edildi.",
+    "Yarışmada birincilik ödülünü, Kuzey Kıbrıs’ta yaşanan bir siber saldırı sonucu 300 bini aşkın kişinin kişisel verilerinin hacker forumlarında paylaşılmasını konu alan haber dizisiyle Tümay Tuğyan kazandı. İkincilik ödülü Girne açıklarındaki Filo jet faciasını araştıran Serap Şahin’e, üçüncülük ödülü ise göçmen işçilerin emek sömürüsü ve kayıt dışına itilme süreçlerini ele alan Cemre Cemali’ye verildi.",
+    "Genç yeteneklerin desteklenmesi amacıyla verilen gazetecilik öğrencileri teşvik ödülünün sahibi ise “İstanbul’da bir pakta yaşam mücadelesi” başlıklı çalışmasıyla Berivan Babahan oldu. Ödül töreni, AB Bilgi Merkezi Takım Lideri Birol Urcan’ın açılış konuşmasıyla başladı ve ardından Avrupa Komisyonu Kıbrıs Çözüm Destek Birimi İş Birliği Müdürü Stefan Simosas ile Kıbrıs Türk Gazeteciler Birliği Başkanı Ayşemden Akın’ın konuşmalarıyla devam etti.",
+    "Avrupa Komisyonu yetkilisi Stefan Simosas, ifade özgürlüğünün AB’nin temel değerlerinden biri olduğunu vurgulayarak, bağımsız gazeteciliğin şeffaflık ve hesap verebilirlik için kritik olduğunu belirtti. Simosas, Kıbrıs Türk Toplumu’na yönelik AB Yardım Programı kapsamında, ifade özgürlüğünü ve mesleki standartları güçlendirmek amacıyla 300 bin euro değerinde bir projeye finansman sağlandığını açıkladı.",
+    "Kıbrıs Türk Gazeteciler Birliği Başkanı Ayşemden Akın ise gazeteciliğin bir cesaret gösterisi olmaktan çıkması gerektiğini belirterek, “Hakikati söylemek, hiçbir gazeteci için bedel ödemeyi gerektirmemeli” ifadelerini kullandı. Akın, araştırmacı gazeteciliğin toplumun bilgi edinme hakkını savunmak ve hesap verebilirliği sağlamak adına hayati bir görev olduğunu vurguladı.",
+    "Tören, ödüllerin verilmesinin ardından tüm davetlilerin katılımıyla düzenlenen kokteyl ile sona erdi. Konuşmacılar, basın özgürlüğünün demokrasinin vazgeçilmez bir unsuru olduğu konusunda birleşerek, bağımsız gazeteciliğin desteklenmeye devam edileceği mesajını verdi."
+   ],
+   "n": [
+    "Araştırmacı gazeteciliğin toplumsal şeffaflık ve hesap verebilirlik üzerindeki kritik rolünü vurgular.",
+    "AB'nin basın özgürlüğüne yönelik sağladığı finansal destek ve projeler hakkında güncel bilgi sunar.",
+    "Gazetecilik mesleğinin karşılaştığı zorluklara ve bu alandaki dayanışmanın önemine dikkat çeker."
+   ],
+   "t": "2026-12-18T18:49:03.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1797617247521AB-Arast-rmac-Gazeteci-Yar-smas-odul-toreni-7-so.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1jmuo0j"
+   ]
+  },
   {
    "id": "gn-noyasj",
    "kat": "Güney",
@@ -117,6 +213,55 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1w4eja1"
+   ]
+  },
+  {
+   "id": "gh-1d5nodw",
+   "kat": "Kıbrıs",
+   "b": "Bellapais Yeni Yıl Pazarı'nda ilk gün geride kaldı",
+   "s": "Bellapais Yeni Yıl Pazarı ilk gününü yoğun bir katılımla tamamlarken, etkinlikler 19 Aralık Cumartesi günü de devam edecek.",
+   "p": [
+    "Bellapais Yeni Yıl Pazarı, kapılarını ziyaretçilerine açarak ilk günkü programını başarıyla tamamladı. Sabah saat 10:00'da stantların kurulmasıyla başlayan etkinlikler, gün boyu süren müzik performanslarıyla renkli görüntülere sahne oldu.",
+    "Etkinlik kapsamında 11:00 ile 15:00 saatleri arasında Kıbrıs DJ Academy sahne alarak katılımcılara müzik ziyafeti sundu. Ardından saat 15:00'te başlayan Yağmur Özerem konseri 17:00'ye kadar devam etti. Günün son bölümünde ise 17:00-20:00 saatleri arasında Kıbrıs DJ Academy yeniden performans sergiledi.",
+    "Pazarın ikinci günü olan 19 Aralık Cumartesi için de kapsamlı bir program hazırlandı. Stantların yine saat 10:00'da açılacağı günde, 11:00-14:00 saatleri arasında Kıbrıs DJ Academy müzik yayını yapacak. Ayrıca 12:00-14:00 saatleri arasında Noel Baba, ziyaretçilere hediyeler dağıtacak.",
+    "Cumartesi günkü etkinlikler, 14:30-15:00 saatleri arasında gerçekleşecek YDÜ Dans Grubu gösterisiyle hareketlenecek. Günün devamında 15:30-17:30 saatleri arasında Al&Koko konseri yer alırken, 17:30-20:00 saatleri arasında Kıbrıs DJ Academy kapanış performansını gerçekleştirecek. Stantlar saat 20:00'de kapanacak.",
+    "Girne Belediyesi, ziyaretçilerin ulaşımını kolaylaştırmak adına ücretsiz toplu taşıma hizmeti sunuyor. Girne Baldöken Otoparkı ile Bellapais Festival Alanı arasında karşılıklı otobüs seferleri düzenlenirken, Girne'den kalkışlar 10:00, 11:30, 13:00, 14:30, 16:00 ve 17:30 saatlerinde yapılacak. Bellapais'ten dönüşler ise 10:45, 12:15, 13:45, 15:00, 16:45 ve 18:15 saatlerinde gerçekleşecek.",
+    "Bölgeye ulaşım için otobüslerin yanı sıra alternatif bir seçenek de sunuluyor. Bellapais Çemberi'nden, yani Ozanköy Sahası önünden festival alanına düzenli minibüs servisleri de ziyaretçilerin hizmetinde olacak."
+   ],
+   "n": [
+    "Etkinlik programı ve saatleri hakkında bilgi sahibi olarak ziyaret planınızı oluşturabilirsiniz.",
+    "Ücretsiz ulaşım imkanlarını kullanarak trafik ve park sorunu yaşamadan festivale ulaşabilirsiniz."
+   ],
+   "t": "2026-12-18T18:12:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/935938069-1625677816250542-6738995881793063618-n.jpg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "1d5nodw"
+   ]
+  },
+  {
+   "id": "gh-p03f1r",
+   "kat": "Kıbrıs",
+   "b": "Berhan Ongan hakkındaki iddialar ve geçmişteki tartışmalı dosyalar yeniden gündemde",
+   "s": "Berhan Ongan'ın görev süresindeki icraatları ve kamu kaynaklarının kullanımıyla ilgili iddialar, geçmişteki tartışmalı dosyaların yeniden incelenmesi talebini beraberinde getirdi.",
+   "p": [
+    "Berhan Ongan'ın tutuklandığına dair henüz resmi bir açıklama bulunmasa da, kamuoyunda görev yaptığı dönemdeki kararları ve kimlerin talimatıyla hareket ettiği soruları gündemdeki yerini koruyor. Ongan'ın kamu kaynaklarının kullanımındaki rolü ve olası çıkar ilişkileri, geçmişte kamuoyuna yansıyan tartışmalı dosyaların yeniden araştırılması gerekliliğini ortaya koyuyor.",
+    "Yeniboğaziçi ve Ötüken bölgelerinde 17-18 Ocak 2024 tarihlerinde gündeme gelen ormanlık alanların tahribatı ve sahillerdeki betonlaşma iddiaları, aradan geçen üç yıla rağmen yanıt bekliyor. Üç dönümlük özel arazi çevresinde geniş bir ormanlık alanın zarar gördüğü, yol ve otopark düzenlemelerinde usulsüzlük yapıldığı iddiaları üzerine başlatılan soruşturmaların akıbeti ve sorumluların hesap verip vermediği merak ediliyor.",
+    "CTP İskele Milletvekili Fide Kürşat'ın 3 Şubat 2026'da yaptığı açıklamaya göre, Ötüken yakınlarındaki 21 dönümlük orman arazisi özel bir şirkete 10 yıllığına, yıllık toplam 840 dolar gibi düşük bir bedelle kiralandı. Bölgede 10 dönümlük ormanlık alanın tamamen söküldüğünü belirten Kürşat, bu tahsislerin gerekçelerini sorgularken, Berhan Ongan'ın bu süreçteki dahli ve olası yasa dışı menfaat iddiaları da tartışma konusu oldu.",
+    "Kamu kaynaklarının belirli işletmelere aktarıldığına dair iddialar da dikkat çekiyor. 6 Ocak 2026'da Eziç Restaurant ve çevresindeki bazı işletmelere yol, su ve elektrik hizmetlerinde ayrıcalık tanındığı, buna karşılık bölge sakinlerinin karavanlarının kaldırıldığı öne sürülmüştü. Devlet imkânlarının şahsi veya ticari çıkarlar için kullanılıp kullanılmadığı ve altyapı masraflarının kim tarafından karşılandığı soruları yanıt bekliyor.",
+    "Ocak 2025'te Gümrük ve Rüsumat Dairesi tarafından İngiltere'den getirilen 61 aracın çalıntı olduğunun tespiti ve bunlardan 27'sinin devlet bünyesine devredilmesi süreci, dönemin Maliye Bakanı Özdemir Berova ile Halkın Partisi Genel Başkanı Kudret Özersay arasında tartışmalara yol açmıştı. 14 Kasım 2026'da tekrar gündeme gelen bu dosyada, araçların ithalat ve tahsis süreçlerinde imzası bulunanların kimler olduğu ve rüşvet iddialarıyla bağlantısı olup olmadığı araştırılıyor.",
+    "Berhan Ongan'ın geçmişte görev yaptığı kurumlardaki tartışmalı işlemler, avukatının çalışma izni usulsüzlüğü davasında müvekkilinin tanık olduğunu belirtmesine rağmen, somut belgelerle yeniden değerlendirilmelidir. Siyasi müdahalelerin olup olmadığı, soruşturmaların üzerinin örtülüp örtülmediği ve yasa dışı menfaat ilişkilerinin varlığı, kamuoyunun beklediği gerçek bir hesaplaşma için aydınlatılmalıdır."
+   ],
+   "n": [
+    "Kamu kaynaklarının ve doğal alanların korunması adına şeffaf bir denetim sürecinin işletilmesi.",
+    "Geçmişteki usulsüzlük iddialarının somut belgelerle aydınlatılarak kamu vicdanının rahatlatılması.",
+    "Devlet ihaleleri ve arazi tahsislerinde olası rant ilişkilerinin ortaya çıkarılması."
+   ],
+   "t": "2026-12-18T18:11:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/sumeyye/10-9.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "p03f1r"
    ]
   },
   {
@@ -5065,148 +5210,6 @@
    "gk": "Fotoğraf: Evrensel",
    "u": [
     "1g0gd0r"
-   ]
-  },
-  {
-   "id": "gn-1kf8ru7",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs semalarında görülen ışık hüzmesinin sırrı çözüldü",
-   "s": "Güney Kıbrıs üzerinde sabah saatlerinde gözlemlenen parlak ışık izinin, İsrail Savunma Bakanlığı tarafından gerçekleştirilen bir füze itki sistemi denemesinden kaynaklandığı doğrulandı.",
-   "p": [
-    "18 Aralık 2026 Cuma sabahı Güney Kıbrıs semalarında beliren sıra dışı parlak bir ışık izi, bölge halkı arasında merak ve endişeye yol açtı. Yerel saatle 06:28 sularında gökyüzünde fark edilen bu yoğun ışık hüzmesi, sosyal medya platformlarında kısa sürede geniş yankı uyandırdı.",
-    "Konuyla ilgili açıklama yapan İsrail Savunma Bakanlığı, söz konusu görüntünün kendi ülkelerinde gerçekleştirilen bir askeri testten kaynaklandığını teyit etti. Bakanlık, İsrail'in merkezindeki bir üsten füze itki sistemi deneme atışı yapıldığını duyurdu.",
-    "İsrail Savunma Bakanlığı tarafından X platformu üzerinden yapılan resmi açıklamada, \"Kısa bir süre önce İsrail Devleti, merkezdeki bir üsten füze itki sistemi deneme atışı gerçekleştirdi. Test, savunma yetkilileri tarafından önceden planlanmış olup planlandığı şekilde icra edilmiştir\" ifadelerine yer verildi.",
-    "Meteoroloji sitesi Kitasweather da olayla ilgili bir değerlendirme yaparak, sabah saatlerinde gökyüzünde gözlemlenen fenomenin İsrail'deki bu füze denemesiyle bağlantılı olduğunu belirtti. Uzmanlar, ışık izinin füze motorunun ateşlenmesi sonucu oluşan atık gazların atmosferdeki yansıması olduğunu işaret etti.",
-    "Sosyal medyada paylaşılan çok sayıda fotoğraf ve video kaydı, ışık izinin Güney Kıbrıs'ın birçok noktasından net bir şekilde görülebildiğini kanıtladı. Olayın ardından İsrail makamlarının yaptığı hızlı bilgilendirme, bölgedeki belirsizliği ve endişe dolu bekleyişi sona erdirdi."
-   ],
-   "n": [
-    "Bölgedeki askeri hareketliliklerin sivil havacılık ve halk üzerindeki etkilerinin anlaşılması açısından önem taşımaktadır.",
-    "İsrail'in gerçekleştirdiği füze denemelerinin Güney Kıbrıs semalarında gözlemlenebilir olması, bölgesel güvenlik ve savunma faaliyetlerinin şeffaflığı konusunu gündeme getirmektedir."
-   ],
-   "t": "2026-12-18T07:02:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577024/israhl_pyraulos.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1kf8ru7"
-   ]
-  },
-  {
-   "id": "gn-8y2dps",
-   "kat": "Güney",
-   "b": "Hipertansiyon tedavisinde ilaç kutusu ve düzenli takip yöntemi",
-   "s": "15 Aralık 2026'da yayımlanan bir klinik çalışma, ilaç kutusu kullanımı ve düzenli iletişimin hipertansiyon hastalarının tedaviye uyumunu artırdığını ortaya koydu.",
-   "p": [
-    "İlaç alımının unutulması, birden fazla ilacın yönetilmesindeki zorluklar ve tedavinin günlük yaşama entegre edilememesi, arteriyel hipertansiyonun kontrol altına alınmasını güçleştiren temel sorunlar arasında yer alıyor. İlaç düzenleme kutularının kullanımı, hasta eğitimi ve hastalarla sistematik iletişim kurulması gibi basit müdahalelerin, tedaviye uyumu önemli ölçüde iyileştirebileceği belirtiliyor.",
-    "Journal of Human Hypertension dergisinde 15 Aralık 2026 tarihinde yayımlanan randomize klinik çalışma kapsamında, yetersiz kontrol edilen hipertansiyonu olan ve en az üç antihipertansif ilaç kullanan 100 hasta takip edildi. Hastalar iki gruba ayrılarak, ilk gruba standart bakım uygulanırken, ikinci gruba ilaç yönetimi programı dahilinde iki haftada bir ilaç yenileme, bilgilendirme ve mesajlaşma uygulamaları üzerinden iletişim desteği sağlandı.",
-    "Altı aylık sürecin sonunda, birinci gruptaki hastaların ortalama sistolik kan basıncı 150,2 mmHg'den 140,8 mmHg'ye, ikinci gruptaki hastaların ise 151,6 mmHg'den 145,1 mmHg'ye geriledi. Müdahale grubundaki ek sistolik basınç düşüşünün istatistiksel olarak anlamlı olmadığı kaydedilse de, kan basıncı kategorisinde iyileşme müdahale grubunda yüzde 46,9, kontrol grubunda ise yüzde 23,5 oranında görüldü.",
-    "Bilim insanları bu çalışmada yeni bir ilaç denemek yerine, mevcut tedavinin yönetimi için hastalara farklı bir destek yöntemi sunmaya odaklandı. Bu yaklaşım, kronik hastalıkların tedavisinde reçete edilen ilaçlar ile hastanın günlük yaşamındaki gerçek uygulama süreci arasındaki boşluğu kapatmayı hedefliyor.",
-    "Çalışmanın küçük ölçekli olması nedeniyle elde edilen sonuçların sadece ilaç kutusu kullanımına bağlanamayacağı, müdahalenin eğitim ve düzenli iletişimi de kapsadığı vurgulandı. Yine de araştırma, günlük olarak çok sayıda ilaç kullanması gereken hastaların desteklenmesinde basit organizasyonel yöntemlerin potansiyelini ortaya koyuyor."
-   ],
-   "n": [
-    "Hipertansiyon hastalarının ilaçlarını düzenli kullanmalarını sağlayacak pratik yöntemlerin tedavi başarısı üzerindeki etkisini gösterir.",
-    "Kronik hastalık yönetiminde hasta eğitimi ve düzenli takibin, ilaç tedavisinin etkinliğini artırmada kritik bir rol oynadığını vurgular."
-   ],
-   "t": "2026-12-18T07:02:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/organosi-farmakon.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-8y2dps"
-   ]
-  },
-  {
-   "id": "gn-1a5vmcl",
-   "kat": "Güney",
-   "b": "Güney Kıbrıslı girişimlere 50 milyon euroluk AB iklim teknolojisi fonu",
-   "s": "Avrupa Birliği, şehirlerde karbon emisyonunu azaltacak teknolojiler geliştiren girişimlere 50 milyon euroluk bir destek paketi açıkladı.",
-   "p": [
-    "Avrupa Komisyonu Araştırma ve İnovasyon Genel Müdürlüğü, şehirlerin karbon emisyonlarını düşürmesine yardımcı olacak teknolojileri desteklemek amacıyla 50 milyon euroluk yeni bir fon başlattı. Kasım 2026'da başlatılan bu girişim, Avrupa İnovasyon Konseyi (EIC) ile AB İklim Nötr ve Akıllı Şehirler Misyonu'nun iş birliğiyle hayata geçirildi. Güney Kıbrıs'taki teknoloji girişimleri, üniversite spin-off şirketleri ve küçük ve orta ölçekli işletmeler (KOBİ'ler) de bu destekten yararlanabilecek.",
-    "EIC Hızlandırıcı programı kapsamında sunulan destekler, 2,5 milyon euroya kadar hibe, 10 milyon euroya kadar öz sermaye yatırımı ve çeşitli iş destek hizmetlerini içeriyor. Toplam 50 milyon euroluk bütçenin 25 milyon eurosu doğrudan AB Şehirler Misyonu tarafından sağlanıyor. Program, özellikle temiz enerji, bina verimliliği, sürdürülebilir ulaşım ve kaynak yönetimi alanlarında geliştirilen ileri teknolojilerin ticari ölçeğe taşınmasını hedefliyor.",
-    "Başvuru sahiplerinden, AB Şehirler Misyonu'na katılan en az bir şehirle ortaklık kurmaları ve bu şehirden bir niyet mektubu sunmaları bekleniyor. Bu uygulama, şirketlerin geliştirdikleri çözümleri gerçek kentsel ortamlarda test etmelerini ve belediyelerin önceliklerine uygun teknolojiler üretmelerini amaçlıyor. Program, 499'dan az çalışanı olan küçük ölçekli orta sermayeli şirketlere de kapılarını açıyor.",
-    "Finansal desteğin yanı sıra başarılı olan girişimlere, yatırımcılarla bağlantı kurma, mentorluk ve ticari gelişim eğitimleri gibi İş Hızlandırma Hizmetleri de sunulacak. Yeni malzemeler, ileri teknoloji çözümleri ve doğa temelli yaklaşımlar destek kapsamına alınıyor. Başvurular, AB Fon ve İhale Portalı üzerinden gerçekleştirilirken, süreçle ilgili detaylı bilgilere EIC Hızlandırıcı web sitesinden ulaşılabiliyor.",
-    "AB Şehirler Misyonu platformu, NetZeroCities aracılığıyla şirketlerin belediyelerle bağlantı kurmasına ve teknolojilerini yerel ihtiyaçlara göre uyarlamasına yardımcı olacak. Şu anda 112 şehrin dahil olduğu bu misyon, 2030 yılına kadar iklim nötrlüğüne ulaşmayı hedefliyor. Güney Kıbrıs merkezli şirketler için bu ortaklıklar, teknolojilerini Avrupa pazarlarına taşıma ve uluslararası ticari iş birlikleri geliştirme noktasında kritik bir fırsat sunuyor."
-   ],
-   "n": [
-    "Güney Kıbrıslı teknoloji şirketleri için Avrupa pazarına açılma ve sermaye desteği sağlama imkanı sunuyor.",
-    "Şehirlerdeki karbon emisyonlarını azaltacak yenilikçi çözümlerin ticarileşmesini hızlandırıyor.",
-    "Yerel girişimlerin AB şehirleriyle iş birliği yaparak teknolojilerini gerçek kentsel ortamlarda test etmelerine olanak tanıyor."
-   ],
-   "t": "2026-12-18T07:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/10/cyprus-business-now-office-company-results-meeting-SMEs-SME-people-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1a5vmcl"
-   ]
-  },
-  {
-   "id": "gn-njyy6u",
-   "kat": "Güney",
-   "b": "Dijital çağda siber güvenlik ve operasyonel dayanıklılık zorunluluğu",
-   "s": "Dijital dönüşümle birlikte artan siber saldırılar, Güney Kıbrıs'taki işletmelerin yarısından fazlasını olumsuz etkiliyor. Uzmanlar, teknolojik yatırımların yanı sıra sürekli eğitim ve önleyici kültürün hayati önem taşıdığını vurguluyor.",
-   "p": [
-    "2026 yılı, teknoloji ve yapay zekanın işletmelerin dijital dönüşümünü hızlandırdığı bir dönem oldu. Otomasyon ve dijital hizmetler verimliliği artırırken, ekonomik faaliyetlerin dijital sistemlere olan bağımlılığını da aynı oranda yükseltti. Bu durum, işletmeleri olası bir dijital kesintinin sonuçlarına karşı daha savunmasız hale getiriyor.",
-    "Siber saldırılar artık sadece teknik bir sorun olmaktan çıkıp, üretimi, satışları, müşteri hizmetlerini ve tedarik zincirini aksatan bir kriz yönetimi meselesine dönüştü. Otomotivden perakendeye, tıbbi teknolojiden batarya üretimine kadar pek çok sektörde yaşanan küresel vakalar, dijital sistemlerdeki bir aksaklığın zincirleme etkiler yaratarak işletmelerin sürdürülebilirliğini tehdit ettiğini kanıtlıyor. Bu saldırıların maliyeti; gelir kaybı, operasyonel giderler ve müşteri güveninin sarsılması gibi çok boyutlu zararları beraberinde getiriyor.",
-    "Güney Kıbrıs'taki durum da bu küresel tablodan farklı değil. Şubat 2026'da yayımlanan Dijital Güvenlik Kurumu araştırmasına göre, işletmelerin %53'ü son on iki ay içinde bir siber saldırı veya ihlal ile karşılaştı; bu oran 2024 yılında %47 seviyesindeydi. Saldırıya uğrayan işletmelerin %51'i ortalama 12.000 Euro tutarında ekonomik kayıp yaşadığını bildirdi.",
-    "Araştırma, önleme konusundaki eksiklikleri de gözler önüne seriyor. İşletmelerin neredeyse dörtte biri siber güvenlik politikalarını bir yıldan uzun süredir güncellemezken, %43'ü mevcut eğitim seminerlerinden haberdar olmadığını belirtti. Ayrıca, saldırıya uğramayan işletmelerin yarısı, kendilerinin hedef olmadığını düşünerek bir yanılgıya düşüyor; ancak uzmanlar, her ölçekten işletmenin risk altında olduğunu ve küçük şirketlerin bile büyük ağlara giriş noktası olarak kullanılabileceğini hatırlatıyor.",
-    "Siber güvenlik, sadece bilgi işlem departmanlarının sorumluluğunda değil, yönetimin ve tüm çalışanların dahil olduğu bir kurum kültürü haline gelmelidir. Yapay zeka, tehditleri tespit etmek için önemli bir araç olsa da, kötü niyetli kişiler tarafından daha sofistike oltalama saldırıları için de kullanılabiliyor. Bu nedenle, sürekli güncellenen bir önleme stratejisi ve eğitim, dijital çağın en büyük zorunluluğu olarak öne çıkıyor."
-   ],
-   "n": [
-    "İşletmelerin siber saldırılar karşısında sadece teknik değil, operasyonel dayanıklılık planlarına sahip olmasının hayati önemi.",
-    "Güney Kıbrıs'taki işletmelerin yarısından fazlasının saldırı riski altında olması ve ekonomik kayıpların ciddiyeti.",
-    "Siber güvenliğin bir teknoloji yatırımı olmanın ötesinde, sürekli eğitim ve önleyici bir kurum kültürü gerektirdiği gerçeği."
-   ],
-   "t": "2026-12-18T07:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576810/digital_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-njyy6u"
-   ]
-  },
-  {
-   "id": "gn-16f4l6q",
-   "kat": "Güney",
-   "b": "Kripto para yatırımcılarına MiCA uyarısı: Yetkisiz platformlara dikkat",
-   "s": "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), Avrupa Birliği'nin yeni kripto varlık düzenlemelerine uyum sağlamayan platformları kullanan yatırımcıların ciddi risklerle karşı karşıya olduğunu duyurdu.",
-   "p": [
-    "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), Avrupa Menkul Kıymetler ve Piyasalar Otoritesi'nin (ESMA) kripto para yatırımcılarına yönelik yaptığı kritik uyarıyı kamuoyuyla paylaştı. Yatırımcıların, kullandıkları hizmet sağlayıcıların Avrupa Birliği'nin Kripto Varlık Piyasaları Düzenlemesi (MiCA) kapsamında yetkilendirilip yetkilendirilmediğini kontrol etmeleri gerektiği vurgulandı. Lisanssız platformları tercih eden kullanıcıların, olası bir kriz durumunda paralarını geri almada büyük zorluklar yaşayabileceği belirtildi.",
-    "Yeni düzenleyici çerçevenin geçiş döneminin sona ermesinin ardından, 1 Temmuz 2026 itibarıyla yalnızca MiCA kapsamında yetki alan kripto varlık hizmet sağlayıcıları Avrupa Birliği'nde faaliyet gösterebiliyor. ESMA, yetkisiz sağlayıcıları kullanan müşterilerin MiCA'nın sunduğu yasal korumalardan yararlanamayacağı konusunda uyardı. Bu durum, platformun çökmesi, siber saldırıya uğraması, para çekme işlemlerini dondurması veya varlıkları kötü yönetmesi halinde yatırımcıların haklarının oldukça sınırlı kalmasına yol açıyor.",
-    "Güney Kıbrıs'taki yatırımcılar için bir platformun ticari isminin bilindik olması, o şirketin AB bünyesinde yetkili olduğu anlamına gelmiyor. ESMA, yatırımcıların şirketin tam yasal adını ve kayıtlı olduğu ülkeyi tespit ederek, bu bilgileri ESMA'nın yetkili kripto varlık hizmet sağlayıcıları sicili ile karşılaştırmalarını tavsiye ediyor. Aynı ticari marka, AB dışında faaliyet gösteren farklı şirketler tarafından da kullanılabildiği için, koruma kalkanı yalnızca AB'de yetkilendirilmiş spesifik tüzel kişilik için geçerli oluyor.",
-    "Yetkisiz platformlarda hesabı bulunan yatırımcıların, hesap dökümlerini ve işlem geçmişlerini vakit kaybetmeden indirmeleri öneriliyor. Kullanıcılar, varlıklarını MiCA onaylı bir sağlayıcıya aktarabilir veya kendi cüzdanlarına taşıyabilirler; ancak kendi cüzdanlarını kullanmanın da erişim bilgilerini kaybetme gibi ek riskler taşıdığı hatırlatılıyor. Ayrıca, platformların hesapları başka bir şirkete devretmesi durumunda, kimlik doğrulama süreçleri nedeniyle geçici erişim sorunları yaşanabileceği belirtiliyor.",
-    "ESMA, özellikle yetkisiz platformlarda sorun yaşayan yatırımcıları hedef alan dolandırıcılık girişimlerine karşı da dikkatli olunması çağrısında bulundu. Beklenmedik hesap taşıma veya varlık kurtarma tekliflerine karşı temkinli olunması, şifre veya özel anahtarların asla üçüncü taraflarla paylaşılmaması gerektiği vurgulandı. Bir sorun yaşanması durumunda öncelikle sağlayıcının resmi şikayet prosedürünün izlenmesi ve ilgili ulusal makamların bilgilendirilmesi tavsiye ediliyor.",
-    "Son olarak, MiCA düzenlemesine rağmen kripto varlıkların yüksek riskli yatırımlar olmaya devam ettiği ve geleneksel finansal yatırımlardan farklı olarak, sağlayıcının varlıkları iade edemediği durumlarda zararları karşılayacak bir yatırımcı tazminat planının bulunmadığı hatırlatıldı."
-   ],
-   "n": [
-    "1 Temmuz 2026 itibarıyla yürürlüğe giren MiCA kuralları, AB genelinde kripto yatırımcıları için yasal koruma standartlarını belirlemektedir.",
-    "Yetkisiz platformların kullanılması, platform kaynaklı bir iflas veya siber saldırı durumunda yatırımcıların varlıklarını tamamen kaybetme riskini doğurmaktadır.",
-    "Ticari marka benzerlikleri yanıltıcı olabileceğinden, yatırımcıların yasal şirket bilgilerini resmi siciller üzerinden doğrulaması hayati önem taşımaktadır."
-   ],
-   "t": "2026-12-18T07:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/11/crypto-bitcoin-btc-cryptocurrency.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-16f4l6q"
-   ]
-  },
-  {
-   "id": "gh-1a80uny",
-   "kat": "Kıbrıs",
-   "b": "Maliye Bakanı Berova'nın 13. maaş açıklaması tepki çekti",
-   "s": "Başbakan Ünal Üstel'in 16 Aralık'ta ödeneceğini duyurduğu 13. maaşlar, Maliye Bakanı Özdemir Berova tarafından seçim sonuçları ve etik gerekçelerle ertelendi.",
-   "p": [
-    "Başbakan Ünal Üstel, 1 Aralık tarihinde yaptığı açıklamada, seçim gündemine rağmen devletin işleyişinde aksama olmayacağını belirterek 13. maaşların yasal ödeme süresinin ilk günü olan 16 Aralık'ta hesaplara yatırılacağını duyurmuştu. Başbakan, 6 Aralık'taki seçim öncesinde bu vaadini yineleyerek kamuoyuna güvence vermişti.",
-    "Seçimlerin ardından 15 Aralık'ta açıklama yapan Maliye Bakanı Özdemir Berova, 13. maaşların 16 Aralık'ta ödenmeyeceğini duyurdu. Berova, CTP'nin hükümeti kurma ihtimalini gerekçe göstererek, ödemenin yeni hükümet tarafından yapılması gerektiğini savundu. Ayrıca, seçim sürecinde CTP'nin eleştirdiği finansman yöntemleriyle erken ödeme yapmayı 'siyasi etik açısından doğru bulmadığını' ifade etti.",
-    "Bakan Berova'nın açıklamaları sendikalar ve kamuoyunda sert tepkilere yol açtı. KTAMS kararı 'içi boş bir seçim vaadi' olarak nitelerken, TEL-SEN Başkanı Ömer Gedik etiğin çalışan hakkını zamanında teslim etmek olduğunu vurguladı. Hava Trafik Kontrolörleri Sendikası ve BİR-SEN gibi kuruluşlar kararı 'keyfi' olarak değerlendirirken, hükümet ortağı DP de maaşların söz verildiği tarihte ödenmesi gerektiğini belirtti.",
-    "Tepkilerin ardından 17 Aralık'ta televizyona çıkan Bakan Berova, hikayeyi değiştirerek 16 Aralık'ta ödeme yapabilmek için ek borçlanma gerektiğini, aksi takdirde ödemenin 20 Aralık sonrasına kalacağını açıkladı. Vergi affı ve Merkez Bankası kar payı ile pazartesi veya salı günü ödeme yapılabileceğini belirten Berova, daha önce 'yeni hükümet ödesin' dediği maaşları kendi dönemlerinde ödeyeceklerini ifade etti.",
-    "Sendikalar, Maliye'nin beş gün önce yaklaşık 5 milyar TL borçlandığını hatırlatarak bu kaynağın akıbetini sorguladı. Yasal olarak 13. maaşların Aralık ayı içerisinde ödenmesi zorunluluğu devam ederken, yaşanan süreç devlet ciddiyeti ve verilen sözlerin tutulması bağlamında eleştirilmeye devam ediyor."
-   ],
-   "n": [
-    "Hükümetin maaş ödeme takvimindeki belirsizlik, binlerce memur, işçi ve emeklinin ekonomik planlamasını doğrudan etkiliyor.",
-    "Siyasi etik söylemi ile mali imkansızlıklar arasındaki çelişki, kamu yönetiminde şeffaflık tartışmalarını yeniden gündeme taşıyor."
-   ],
-   "t": "2026-12-18T06:59:04.000Z",
-   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/ozgur_gazete_kibris_evrim_benzetsel_1_3_maas_2.jpg",
-   "gk": "Fotoğraf: Özgür Gazete",
-   "u": [
-    "1a80uny"
    ]
   }
  ]
