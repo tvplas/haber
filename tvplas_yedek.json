@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-18T23:12:56.512Z",
+ "guncel": "2026-12-18T23:49:14.710Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-1areee9",
+   "kat": "Kıbrıs",
+   "b": "21-25 Aralık Milli Mücadele ve Şehitler Haftası kapsamında anma törenleri düzenlenecek",
+   "s": "Kıbrıs Türk halkının varoluş mücadelesinde şehit düşenler, 21-25 Aralık tarihleri arasında ülke genelinde gerçekleştirilecek çeşitli törenlerle anılacak.",
+   "p": [
+    "Kıbrıs Türk halkının özgürlük ve varoluş mücadelesinde hayatını kaybeden şehitler, 21-25 Aralık Milli Mücadele ve Şehitler Haftası dolayısıyla düzenlenecek etkinliklerle yad edilecek. Milli Günleri Kutlama Merkez Komitesi tarafından yapılan duyuruya göre, anma programı pazartesi günü saat 08.00’de Güvenlik Kuvvetleri Komutanlığı’ndan bir subayın Bayrak Radyo Televizyon Kurumu’nda yapacağı konuşma ile başlayacak. Bu konuşma, aynı gün saat 18.00’de tekrar ekranlara gelecek.",
+    "Pazartesi günü gerçekleştirilecek anma etkinlikleri kapsamında, saat 11.49’da KKTC genelindeki tüm merkezi camilerde şehitler için mevlit okutulacak. Başkent Lefkoşa’da ise iki ayrı tören düzenlenecek. İlk tören saat 09.30’da Lefkoşa Şehitler Abidesi önünde protokolün katılımıyla başlayacak; saygı duruşu, saygı atışı ve İstiklal Marşı eşliğinde bayrakların göndere çekilmesinin ardından Cumhurbaşkanı Tufan Erhürman ile Kıbrıs Türk Barış Kuvvetleri Komutanı Korgeneral Ertan İnaltekin Anıt Özel Defteri’ni imzalayacak.",
+    "Lefkoşa’daki ikinci etkinlik, saat 09.50’de Atatürk Kültür Merkezi’nde yapılacak Şehitleri Anma Programı olacak. Programda Kıbrıs TMT Mücahitler Derneği Başkanı Celal Bayar, Şehit Aileleri ve Malul Gaziler Derneği Başkanı Gürsel Benan ve Cumhurbaşkanı Tufan Erhürman birer konuşma yapacak. Etkinlik, Osman Örek Meslek Lisesi öğrencilerinin hazırladığı oratoryo gösterisiyle sona erecek.",
+    "Ülke genelindeki diğer merkezlerde de eş zamanlı anma törenleri planlandı. Gazimağusa’daki tören saat 09.00’da Şehitler Anıtı’nda, Girne Deniz Şehitliği’ndeki tören saat 09.55’te, Güzelyurt’taki tören saat 10.00’da Atatürk Anıtı önünde, Lefke’deki tören saat 09.00’da Kemal Özalper Şehitliği’nde ve İskele’deki tören saat 10.00’da Larnaka Şehitler Anıtı önünde gerçekleştirilecek. Bu törenlerde çelenk sunumları, saygı duruşları, saygı atışları, İstiklal Marşı’nın okunması, günün anlam ve önemine dair konuşmalar ve şiir dinletileri yer alacak.",
+    "Hafta boyunca sürecek anma etkinlikleri kapsamında 22 Aralık Salı günü saat 10.00’da Lefkoşa Tekke Bahçesi’nde Türkeli Şehitleri anılacak; törende Gürsel Benan ve Cumhurbaşkanı Tufan Erhürman konuşma yapacak. 23 Aralık Çarşamba günü saat 10.00’da İskele’de Larnaka Şehitleri, 24 Aralık Perşembe günü saat 10.00’da Barbarlık Müzesi’nde Kumsal Şehitleri anılacak. Anma programı, 25 Aralık Cuma günü saat 09.30’da Küçükkaymaklı Şehitleri ile Şehit Hüseyin Ruso için düzenlenecek törenle tamamlanacak."
+   ],
+   "n": [
+    "Kıbrıs Türk halkının tarihsel varoluş mücadelesinin ve bu uğurda verilen kayıpların hatırlanmasını sağlar.",
+    "Şehit aileleri ve gazilerle dayanışma içerisinde toplumsal hafızanın canlı tutulmasına katkıda bulunur.",
+    "Ülke genelinde düzenlenen törenlerle milli birlik ve beraberlik duygusunun pekiştirilmesi hedeflenir."
+   ],
+   "t": "2026-12-18T23:19:02.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/179759612459021-aralik1.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1areee9"
+   ]
+  },
   {
    "id": "gh-1x20kca",
    "kat": "Kıbrıs",
@@ -5193,30 +5217,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-vt0buw"
-   ]
-  },
-  {
-   "id": "gn-14joadb",
-   "kat": "Güney",
-   "b": "Microsoft'un siber saldırı uyarısı ve Güney Kıbrıs'ın güvenlik durumu",
-   "s": "Microsoft Başkanı Brad Smith'in kritik altyapılara yönelik siber saldırı uyarısı uzmanlarca ciddiye alınırken, 60 günlük süre sınırlaması tartışma yarattı.",
-   "p": [
-    "Neapolis Baf Üniversitesi Araştırma ve İnovasyon Rektör Yardımcısı ve Yapay Zeka Profesörü Savvas A. Hacıhristofis, Microsoft Başkanı Brad Smith'in kritik altyapılara yönelik siber saldırı uyarısının dikkate alınması gerektiğini belirtti. Hacıhristofis, Smith'in dile getirdiği 60 günlük süre sınırlamasına ise katılmadığını ifade etti. Profesör, Güney Kıbrıs'taki kritik altyapı kurumlarına yönelik olarak, sistemlerin bağımsız hareket kabiliyeti, insan onayı gerektiren kararlar ve manuel kontrol testlerinin sıklığı üzerine üç temel soru sorulması gerektiğini vurguladı.",
-    "Hacıhristofis, Microsoft Başkanı'nın uyarısını ciddiye aldığını ancak 60 günlük bir geri sayım başlatmanın doğru olmadığını savundu. Smith'in sunduğu verilerin, bu süre zarfında bir saldırının gerçekleşme olasılığını net bir şekilde ortaya koymadığını belirten Hacıhristofis, siber risklerin her an yaşanabileceğine dikkat çekti. Bir su şebekesinin yapay zeka saldırısı sonucu devre dışı kalabileceği gibi, otomatik bir sistemin hatalı komutu nedeniyle de su kesintisi yaşanabileceğini örnek gösterdi.",
-    "Yapay zeka ajanlarının artan özerkliğinin yarattığı risklere değinen Hacıhristofis, bu sistemlerin insan müdahalesi olmaksızın birbirleriyle koordinasyon kurabilme yeteneğine dikkat çekti. Smith'in 'Neuralese' olarak adlandırdığı, yapay zeka ajanlarının kendi aralarında geliştirdikleri ve insanların anlamakta zorlandığı iletişim diline vurgu yapan Profesör, 2016 ve 2017 yıllarında yapılan araştırmaların bu mesajların insan diline çevrilmesi üzerine yoğunlaştığını hatırlattı.",
-    "Hacıhristofis, yapay zeka ajanlarının iletişimini, farklı vardiyalarda çalışan iki ustanın taş bir köprü inşa etmesine benzetti. Ustaların birbirlerine bıraktığı işaretlerin dışarıdan bakanlar için anlamsız görünmesinin, bir gizlilikten ziyade teknik bir iletişim yöntemi olduğunu belirten Hacıhristofis, 'Peki, bu iki ustaya köprüyü mühendisin onayı olmadan trafiğe açma yetkisini kim verdi?' sorusuyla sistem üzerindeki denetim eksikliğine işaret etti.",
-    "Profesör, bu tür uyarıların arkasında düzenleyici baskı ve jeopolitik boyutlar da olabileceğini ifade etti. Büyük teknoloji şirketlerinin, kendi faaliyetlerini yönetecek kuralların yazılmasında söz sahibi olmaya çalıştığını belirten Hacıhristofis, daha güçlü modellerin piyasaya sürülmesinde yaşanacak bir duraklamanın, mevcut pazar liderlerinin konumunu pekiştirebileceğini söyledi. Ayrıca, Çin'in de aynı kuralları benimsemesi yönündeki baskıların konuya jeopolitik bir boyut kattığını sözlerine ekledi."
-   ],
-   "n": [
-    "Kritik altyapıların yapay zeka destekli sistemlere bağımlılığının yarattığı güvenlik açıklarını ortaya koymaktadır.",
-    "Siber güvenlikte insan denetiminin ve manuel müdahale yeteneğinin hayati önemini vurgulamaktadır.",
-    "Teknoloji devlerinin küresel düzenlemeler üzerindeki etkisi ve jeopolitik rekabetin siber güvenliğe yansımalarını analiz etmektedir."
-   ],
-   "t": "2026-12-18T08:26:23.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kivernoepithesi-andras-ipologist.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-14joadb"
    ]
   }
  ]
