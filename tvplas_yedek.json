@@ -1,7 +1,79 @@
 {
- "guncel": "2026-12-18T09:24:44.773Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-18T09:53:34.328Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-1jltuzc",
+   "kat": "Güney",
+   "b": "Vasiliko Enerji Merkezi'ndeki sanayi imar izinleri Larnaka Bölge Yönetimi'nde kaldı",
+   "s": "Rum İçişleri Bakanlığı, Vasiliko Enerji Merkezi'ndeki Kategori A sanayi projelerine yönelik imar izni yetkilerinin Şehircilik Dairesi'ne devredilmesi talebini geri çevirdi. Alınan kararla birlikte bölgedeki ruhsat yetkisi Larnaka Bölgesel Yönetim Örgütü bünyesinde kalmayı sürdürdü.",
+   "p": [
+    "Vasiliko Enerji Merkezi sınırları içerisindeki projelerin imar izinlerine ilişkin yetki dağılımı mevcut haliyle korundu. Larnaka Bölgesel Yönetim Örgütü (EOA), söz konusu alandaki tüm yetkilerin Şehircilik ve Konut Dairesi'ne devredilmesini teklif etmesine rağmen, Kategori A kapsamındaki sanayi projelerine yönelik imar yetkisini elinde tutmaya devam ediyor.",
+    "Larnaka Bölgesel Yönetim Örgütü tarafından yapılan açıklamada, Rum İçişleri Bakanlığı'nın öneriyi ayrıntılı biçimde değerlendirdiği ve mevcut kurumsal çerçevenin Şehircilik ve Konut Dairesi Müdürünü bu tür sanayi yatırımları için yetkili imar otoritesi yapmadığı sonucuna vardığı bildirildi. Bakanlık, yürürlükteki yasal mevzuatın yetki aktarımına olanak tanımadığını kaydetti.",
+    "Larnaka Bölge Yönetimi, Vasiliko Enerji Merkezi'nin taşıdığı stratejik niteliği, karmaşık yapısını ve kesintisiz gelişimini göz önünde bulundurarak Yetki Devri Kararnamesi'nde (K.D.P. 350/2026) değişikliğe gidilmesini gündeme getirmişti. Bu girişimle, bölgedeki tüm şehircilik başvurularını inceleme ve karara bağlama yetkisinin tamamen Şehircilik ve Konut Dairesi Müdürlüğü bünyesine aktarılması hedefleniyordu.",
+    "Kurumdan yapılan bilgilendirmede, Şehircilik ve Konut Dairesi Müdürünün kamu daireleri tarafından yürütülen ve hem ulusal güvenlik hem de ekonomi açısından stratejik önem arz eden projelerde zaten yetkili imar makamı olduğuna dikkat çekildi. Larnaka Bölge Yönetimi, bölgede hayata geçirilen projelerin karmaşıklığı sebebiyle başvuruların değerlendirilmesinde tek tip ve bütüncül bir yaklaşımın sağlanmasını amaçladıklarını vurguladı. Benzer bir sürecin, münhasır yetkisi Larnaka EOA'da bulunan tüm inşaat ruhsatı başvurularında uygulandığı da hatırlatıldı.",
+    "Rum İçişleri Bakanlığı, mevcut mevzuat hükümleri uyarınca Şehircilik ve Konut Dairesi Müdürünün, Kategori A Sanayi Bölgelerinde yer alan ve yüksek rahatsızlık veya olumsuz çevresel etki derecesine sahip Kategori A sanayi yatırımları için imar makamı sayılamayacağını netleştirdi. Bu kararın ardından Larnaka Bölgesel Yönetim Örgütü, Enerji Merkezi içinde kendi görev alanına giren bu tür projelerde yetkili imar makamı olarak kalmayı sürdüreceğini teyit etti.",
+    "Larnaka Bölgesel Yönetim Örgütü, ruhsatlandırma süreçlerinin basitleştirilmesi, hızlandırılması ve kurumsal çerçevenin iyileştirilmesi adına girişimlerini sürdüreceğini duyurdu. Yapılan açıklamada, Larnaka bölgesinin kalkınma perspektifi ve kamu yararı doğrultusunda ilgili bakanlıklar ile yetkili makamlara gerekçeli öneriler sunulmaya ve sorumlulukların daha etkin biçimde yerine getirilmesi için adımlar atılmaya devam edileceği kaydedildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın kritik enerji altyapısına ev sahipliği yapan Vasiliko Enerji Merkezi'ndeki yüksek etkili sanayi yatırımlarının izin mercii netleşti.",
+    "Yetki devrinin reddedilmesiyle birlikte bölgedeki sanayi projelerinin imar ve inşaat süreçleri Larnaka Bölgesel Yönetim Örgütü'nün denetiminde kaldı.",
+    "Mevcut mevzuat sınırları nedeniyle merkezi daireler ile yerel yönetim birimleri arasındaki bürokratik iş bölümü korunmuş oldu."
+   ],
+   "t": "2026-12-18T09:42:07.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/limani-vasilikou-1-768x682-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1jltuzc"
+   ]
+  },
+  {
+   "id": "gn-1rilkx4",
+   "kat": "Güney",
+   "b": "Avrupa Merkez Bankası: Toplu sözleşmeli ücretlerde artış 2027'de yüzde 2,7'ye çıkacak",
+   "s": "Avrupa Merkez Bankası'nın güncellenen ücret takip göstergesine göre, Avro Bölgesi'nde toplu sözleşmelerle belirlenen ücret artışının 2027 yılında yüzde 2,7 seviyesine ulaşması bekleniyor.",
+   "p": [
+    "Avrupa Merkez Bankası (ECB), Avro Bölgesi genelindeki maaş dinamiklerine ilişkin güncel ücret takip göstergesi sonuçlarını açıkladı. Paylaşılan verilere göre, toplu iş sözleşmeleri yoluyla belirlenen ücretlerde 2027 yılı için yüzde 2,7 oranında bir artış kaydedildi. Bu oran, 2026 yılı için kayıtlara geçen yüzde 2,3'lük artış oranının üzerinde gerçekleşti.",
+    "Banka tarafından cuma günü yayımlanan resmi verilerde, söz konusu artışın arka planındaki temel unsurlara da yer verildi. Açıklamada, 2027 yılı için gözlenen bu yükseliş eğiliminin, büyük ölçüde 2024 yılı içerisinde çalışanlara yapılmış olan tek seferlik ve olağanüstü ödemelerin yarattığı baz etkisinin zamanla zayıflamasıyla bağlantılı olduğu ifade edildi.",
+    "Yayımlanan gösterge, Avro Bölgesi üyesi dokuz ülkede hâlihazırda imzalanmış ve yürürlüğe girmiş olan toplu iş sözleşmelerinden elde edilen veriler ışığında hazırlandı. Söz konusu dokuz ülkeden derlenen mevcut verilerin, 2027 yılı özelinde incelendiğinde bu ülkelerdeki toplam çalışan nüfusunun yüzde 30,6'sını kapsadığı bildirildi.",
+    "Bununla birlikte Avrupa Merkez Bankası, elde edilen verilerin temkinli bir şekilde değerlendirilmesi gerektiği yönünde önemli uyarılarda bulundu. Kapsam oranının özellikle 2027 yılının ikinci yarısı için oldukça sınırlı bir düzeyde kaldığına dikkat çeken banka yetkilileri, bu göstergenin doğrudan gelecekteki ücret hareketlerini ortaya koyan kesin bir tahmin olarak kabul edilmemesi gerektiğini vurguladı."
+   ],
+   "n": [
+    "Avro Bölgesi'nde toplu sözleşmeli maaş artışlarının 2026 yılındaki yüzde 2,3 seviyesinden 2027'de yüzde 2,7'ye yükseleceğine işaret ediyor.",
+    "Artışın temelinde 2024 yılında yapılan tek seferlik olağanüstü ödemelerin etkisini yitirmesi yer alıyor.",
+    "Banka, verilerin dokuz ülkedeki çalışanların yalnızca yüzde 30,6'sını kapsaması nedeniyle rakamların kesin bir tahmin olarak görülmemesi gerektiğini belirtiyor."
+   ],
+   "t": "2026-12-18T09:42:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577094/salary_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1rilkx4"
+   ]
+  },
+  {
+   "id": "gn-1r880su",
+   "kat": "Güney",
+   "b": "Antoniu: Alzheimer hastalarının mal varlıkları banka ve tapularda başkalarına devrediliyor",
+   "s": "Güney Kıbrıs'ta 70 yaşındaki bir kadının üç yıl boyunca dilenmeye zorlanmasının ardından açıklamalarda bulunan Üçüncü Yaş Gözlemevi Başkanı Dimos Antoniu, yaşlıların korunmasındaki kurumsal açıkları ve mülk istismarlarını eleştirdi.",
+   "p": [
+    "Güney Kıbrıs'ta Limasol ve Lefkoşa'nın güneyindeki köylerde, kiliselerde, kafelerde ve otoparklarda üç yıl boyunca dilencilik yapmaya zorlanan 70 yaşındaki bir kadının kurtarılması toplumda infial yarattı. Olay, Rum Sosyal Refah Hizmetleri görevlisinin polise yaşlı bir kadının zorla dilendirildiğine dair şüphelerini aktarmasıyla gün yüzüne çıktı. Polis ekiplerince tespit edilen yaşlı kadın, insan ticareti mağdurlarına yönelik devlet koruma sığınağına yerleştirildi.",
+    "Sığınma evinde maruz kaldığı süreci anlatan mağdur kadın, tesadüfen tanıştığı ve kendisini evlerinde kalmaya ikna eden Kıbrıslı Rum bir çift tarafından üç yıl boyunca alıkonulduğunu aktardı. Aile desteği bulunmayan kadının tüm kimlik ve kişisel evraklarına el konulduğu, fiziksel şiddet ve tehditlerle sokaklarda dilendirildiği ve elde ettiği tüm paranın elinden alındığı belirlendi. Olayın ardından tutuklanan 46 yaşındaki erkek ile 66 yaşındaki kadın zanlı; suç işlemek için komplo kurma, insan ticareti, kişisel belgeleri alıkoyma, tehdit, darp ve suç gelirlerinin aklanması suçlamalarıyla adliyeye sevk edildi.",
+    "Yaşanan ağır istismar vakasının ardından açıklamalarda bulunan Üçüncü Yaş Gözlemevi Başkanı Dimos Antoniu, polisin bu olaydaki hızlı müdahalesini överken genel tablodaki aksaklıklara dikkat çekti. Sosyal hizmetlerin yalnızca şikâyet geldiğinde değil, kimsesiz, tecrit edilmiş ve korkutulmuş durumdaki tüm yaşlıları belirlemek üzere sahaya inmesi gerektiğini kaydeden Antoniu, merkezi idare veya yerel yönetimler tarafından kırılgan gruplara yönelik kapsamlı bir nüfus sayımı yapılması gerektiğini söyledi. Antoniu, mağdur kadının daha önce vücudundaki darp izleriyle hastaneye kaldırılmış olmasına rağmen hiçbir sağlık görevlisinin veya yetkilinin şüphelenip ihbarda bulunmamasını da sert bir dille eleştirdi.",
+    "Gözlemevi tarafından yapılan araştırmaların endişe verici sonuçlar ortaya koyduğunu hatırlatan Antoniu, yaşlı nüfusun büyük bölümünün haklarından habersiz olduğunu, maruz kaldıkları yaş ayrımcılığı veya istismarı nereye bildireceklerini ve şikâyet durumunda nerede barınacaklarını bilmediklerini kaydetti. Daha önce Rum Çalışma ve Sosyal Sigortalar Bakanlığına mahalle bazlı eğitimli gönüllü destek ağı kurulması yönünde öneri sunduklarını belirten Antoniu, yetkililerin bu görevi mahalle sosyal hizmet personeline devrettiğini ancak mevcut kısıtlı personelle yüzlerce yaşlıya sağlıklı hizmet verilmesinin imkânsız olduğunu ifade etti.",
+    "Yaşlı kadının emekli maaşına, cep telefonuna ve banka kartına el konularak hesabında olağandışı işlemler yapılmasına rağmen bankaların hiçbir uyarı mekanizmasını devreye sokmadığını vurgulayan Antoniu, mali istismarı engelleyecek yasal çerçevenin bulunmadığını söyledi. Bu boşluğun suistimallere yol açtığını belirten Antoniu, \"Alzheimer hastası yaşlıları zorla bankalara ve tapu dairelerine götürüyorlar. Bu kişinin hukuki veya tıbbi olarak işlem yapamayacağına dair bir rapor olmadan, başkaları onların adına işlem yaparak koca mal varlıklarını üzerlerine geçiriyor\" uyarısında bulundu."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta kimsesiz ve bakıma muhtaç yaşlıların korunmasındaki kurumsal ve denetimsel zafiyetleri gözler önüne seriyor.",
+    "Banka ve tapu dairelerinde zihinsel engeli veya Alzheimer rahatsızlığı bulunan bireylerin mülk gaspına karşı yasal koruma mekanizmalarının yetersizliğini ortaya koyuyor.",
+    "Sosyal hizmetlerin koruyucu tedbirler alabilmesi için kırılgan yaşlı nüfusun kayıt altına alınması ihtiyacını gündeme getiriyor."
+   ],
+   "t": "2026-12-18T09:40:45.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/triti-ilikia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1r880su"
+   ]
+  },
   {
    "id": "gn-dysonm",
    "kat": "Güney",
@@ -5092,75 +5164,6 @@
    "gk": "Fotoğraf: Kıbrıs Gerçek",
    "u": [
     "1iafuf5"
-   ]
-  },
-  {
-   "id": "gh-c60acx",
-   "kat": "Kıbrıs",
-   "b": "Ünal Üstel duyurdu: UBP olağan kurultayı eylül ayında yapılacak",
-   "s": "Ulusal Birlik Partisi Genel Başkanı ve Başbakan Ünal Üstel, partinin kurultay takvimini netleştirdi. Olağan kurultayın eylül ayında gerçekleştirileceği açıklandı.",
-   "p": [
-    "Ulusal Birlik Partisi (UBP) Genel Başkanı ve Başbakan Ünal Üstel, partinin önümüzdeki dönemde izleyeceği kurultay takvimi hakkında önemli açıklamalarda bulundu. Üstel, parti içi süreçlerin planlanan takvim doğrultusunda ilerleyeceğini belirtti.",
-    "Parti tüzüğünün üç yılda bir kurultay yapılmasını zorunlu kıldığını hatırlatan Üstel, bu kurala uygun olarak olağan kurultayın eylül ayında gerçekleştirileceğini duyurdu. Söz konusu takvim, partinin gelecek dönem stratejileri açısından önem taşıyor.",
-    "Üstel, Merkez Yönetim Kurulu tarafından daha önce alınan kararların geçerli olduğunu vurguladı. Bu kapsamda, olağan kurultay süreci başlamadan önce bir tüzük kurultayı düzenleneceği bilgisi paylaşıldı.",
-    "Kurultay hazırlıkları çerçevesinde parti teşkilatlarının da yenileneceğini ifade eden Üstel, bu yapısal değişikliklerin sürecin bir parçası olduğunu belirtti. Hazırlıkların tamamlanmasının ardından olağan kurultay aşamasına geçileceği açıklandı."
-   ],
-   "n": [
-    "Ülkenin en büyük siyasi partilerinden biri olan UBP'nin yönetim kadrosunun belirleneceği takvimi ortaya koyuyor.",
-    "Parti içi tüzük değişikliği ve teşkilat yenilenmesi süreçlerinin zamanlaması hakkında kamuoyunu bilgilendiriyor."
-   ],
-   "t": "2026-12-17T14:06:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/ustel-u-b-p-kurultayi-web-1280x720.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "c60acx"
-   ]
-  },
-  {
-   "id": "gh-1aso7xq",
-   "kat": "Kıbrıs",
-   "b": "Kuzey Kıbrıs Darts Birinci Lig'de zirve düğümü: Dört takım 12 puanda",
-   "s": "Tuborg Birinci Lig'de 5. hafta geride kalırken, Alsancak Yeşilova averajla liderliğe yükseldi. Ligin zirvesinde puanlar eşitlendi.",
-   "p": [
-    "Kuzey Kıbrıs Darts Federasyonu Tuborg Birinci Lig'de 5. hafta heyecanı, 15 Aralık Salı akşamı saat 20.00'de oynanan altı karşılaşma ile tamamlandı. Ertelenen maçın yaşanmadığı haftada, Alsancak Yeşilova Spor Kulübü, lider Gazimağusa Darts Birliği'ni 11-5 mağlup ederek averajla zirvenin yeni sahibi oldu. Bu sonuçla Gazimağusa sezonun ilk yenilgisini alırken, Alsancak Yeşilova dörtte dört yaparak çıkışını sürdürdü.",
-    "Haftanın en farklı galibiyetine 13-3'lük skorla Mağusa Kültür Derneği'ni yenen Ozanköy Spor Kulübü imza attı. Akçay Spor Kulübü ise deplasmanda Fota Darts Derneği'ni 12-4 mağlup ederek yenilgisizliğini korudu. Vadili Dostları Darts Derneği de deplasmanda Gençlik Spor Derneği'ni 12-4'lük skorla geçerek puanını 9'a yükseltti.",
-    "Mesarya Darts Birliği, Mustafa Ağa Atış Poligonu'nda ağırladığı Düzova Gençlik ve Spor Kulübü'nü 10-6 yenerek puanını 7'ye çıkardı. Düzova Darts Derneği ise kendi evinde SBUNT Darts Derneği'ni 9-7 mağlup ederek hanesine 6 puan yazdırdı. Düzova Gençlik ve SBUNT ekipleri ise henüz puanla tanışamadı.",
-    "Zirve yarışında Alsancak Yeşilova, Ozanköy, Akçay ve Gazimağusa 12'şer puanla ilk sırada yer alıyor. +28 averaja sahip Alsancak Yeşilova liderlik koltuğunda otururken, onları 9 puanla Vadili Dostları ve Fota takip ediyor. Pergama 4 puanla haftayı tamamlarken, Mağusa Kültür ve Gençlik Spor 3'er puanda kaldı.",
-    "Gecenin istatistiklerine bakıldığında toplam 2 kez 180 atıldığı görüldü; bu başarıyı Alkan Caner ve Halil Gecekuşu paylaştı. Gürkan Zehirok 61.98'lik 3 ok ortalamasıyla gecenin en yüksek performansını sergiledi. En yüksek finiş ise 123 ile Alkan Caner'den gelirken, en hızlı leg 15 dart ile yine Alkan Caner tarafından kaydedildi."
-   ],
-   "n": [
-    "Ligde dört takımın aynı puanda buluşması, şampiyonluk yarışının sezon sonuna kadar büyük bir çekişmeye sahne olacağını gösteriyor.",
-    "Averaj farkının liderliği belirlediği bu aşamada, takımların her maçta sergilediği performans ve finiş başarıları kritik önem taşıyor."
-   ],
-   "t": "2026-12-17T14:05:20.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.I5E0lwz_gKNYlXyeH-FVXw&pid=News",
-   "gk": "Fotoğraf: Haber Kıbrıs",
-   "u": [
-    "1aso7xq"
-   ]
-  },
-  {
-   "id": "gn-18uq1y4",
-   "kat": "Güney",
-   "b": "Limasol'da İno Hatzipavlu'ya sosyal hizmetleri nedeniyle ödül verildi",
-   "s": "Limasol Belediyesi, toplumun çeşitli kesimlerine yönelik uzun yıllara dayanan özverili çalışmaları nedeniyle İno Hatzipavlu'yu 'Hristodulos Sozos' Hizmet Ödülü ile onurlandırdı.",
-   "p": [
-    "Limasol Belediyesi, İno Hatzipavlu'ya sosyal hizmet, eğitim ve toplumun savunmasız gruplarına verdiği destek alanındaki uzun yıllara dayanan karşılıksız çalışmaları nedeniyle üçüncü 'Hristodulos Sozos' Hizmet Ödülü'nü takdim etti. Ödül töreni, 16 Aralık Çarşamba günü Limasol Belediye Binası'nda çok sayıda vatandaşın katılımıyla gerçekleştirildi.",
-    "Etkinliğe gösterilen yoğun katılım, yerel halkın İno Hatzipavlu'ya duyduğu derin saygıyı gözler önüne serdi. Hatzipavlu, ismi yıllardır önemli sosyal girişimler ve toplumsal projelerle özdeşleşmiş bir isim olarak öne çıkıyor.",
-    "Limasol Belediye Başkanı Yannis Armeftis, ödülün gerekçesini açıklarken Hatzipavlu'nun çok yönlü katkılarına vurgu yaptı. Armeftis, özellikle çocuklara, gençlere ve engelli bireylere yönelik desteklerinin yanı sıra çeşitli vakıf ve kuruluşlara yaptığı katkıların altını çizdi. Belediye Başkanı ayrıca, Hatzipavlu'nun 'Antonis ve İno Hatzipavlu' Anaokulu ve Kreşi'nin kurulması ve inşa edilmesindeki öncü rolüne özel bir parantez açtı.",
-    "Etkinlikte Mona Savvidu Teodulu, ödül sahibinin hayatından ve çok yönlü çalışmalarından kesitler sundu. Hatzipavlu'nun kızı Olvia Hatzipavlu ise annesiyle ilgili kişisel anılarını paylaşarak duygusal anların yaşanmasına neden oldu.",
-    "Limasol Belediyesi tarafından hazırlanan ve Hatzipavlu'nun kişiliği ile sosyal faaliyetlerini konu alan bir video gösterimi yapıldı. Videoda Limasol Metropoliti Atanasios ve Dr. Nikolaos Zamboglu'nun tanıklıkları ve değerlendirmeleri de yer aldı.",
-    "Törenin sonunda ödülünü alan İno Hatzipavlu, yaptığı konuşmada kendi hayat yolculuğuna ve kişiliğinin şekillenmesine katkıda bulunan insanlara değindi. Hatzipavlu, 'Elimden geldiğince faydalı olmanın verdiği içsel tatmin, devam etmem için en büyük motivasyonum oldu' ifadelerini kullanarak, yıllar boyunca kendisine gösterilen destek, güven ve sevgi için minnettarlığını dile getirdi."
-   ],
-   "n": [
-    "Limasol'un sosyal yaşamına ve eğitimine katkı sağlayan önemli bir ismin onurlandırılması, yerel toplumsal dayanışmanın önemini vurguluyor.",
-    "Ödül, dezavantajlı gruplara yönelik gönüllü çalışmaların toplum nezdindeki değerini ve teşvik edici etkisini gözler önüne seriyor."
-   ],
-   "t": "2026-12-17T14:04:57.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-238.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-18uq1y4"
    ]
   }
  ]
