@@ -1,7 +1,56 @@
 {
- "guncel": "2026-12-18T09:53:34.328Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-18T10:08:17.080Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1b98tcg",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta öğretmen sendikalarından 13 Ocak'ta iş bırakma kararı",
+   "s": "POED ve OELMEK, öğretmen atama sistemindeki değişikliklere tepki göstermek amacıyla 13 Ocak'ta 07.30 ile 09.00 saatleri arasında iş bırakacaklarını açıkladı.",
+   "p": [
+    "Güney Kıbrıs'ta ilköğretim öğretmenleri sendikası POED ile ortaöğretim öğretmenleri sendikası OELMEK, öğretmen atama sisteminde planlanan değişikliklere karşı somut adımlar atma kararı aldı. İki sendika, 13 Ocak 2027 Çarşamba günü sabah 07.30 ile 09.00 saatleri arasında iş bırakma eylemi gerçekleştirecek. Tartışmalı konuda uzlaşı sağlanamaması halinde eylemlerin daha da tırmandırılabileceği belirtildi.",
+    "Alınan bu karar, sendikaların önceki uyarılarının ardından doğrudan grev tedbirlerine geçtiğini gösteriyor. Teknik eğitim öğretmenleri sendikası OLTEK ise eyleme katılıp katılmayacağını henüz netleştirmedi; sendikanın yetkili organlarının toplantılarını sürdürdüğü ve karar sürecinin devam ettiği kaydedildi.",
+    "Taraflar arasındaki gerginliğin merkezinde, Rum Yönetimi'nin yeni atama sistemine ilişkin yasa tasarısını ivedi usulle Rum Temsilciler Meclisi'ne sevk etmesi yer alıyor. Eğitim örgütleri, kendi hukuk danışmanlarının taslak üzerindeki değerlendirmeleri dahi tamamlanmadan yasa tasarısının meclise gönderilmesine karşı çıkıyor.",
+    "Sendikalar, hükümetin bu adımla fiili durum yarattığını öne sürerek getirilen düzenlemelerin mevcut görevdeki öğretmenlerin iş güvencesini yeterince korumadığını savunuyor. Anlaşmazlığın en temel noktasını, halen kamu okullarında görev yapan sözleşmeli öğretmenlerin yeni bir sınava tabi tutulmaksızın kadroya geçirilmesi talebi oluşturuyor.",
+    "Rum Eğitim Bakanı Athina Mihailidu ise hükümetin hazırladığı tasarının adil ve dengeli bir temele oturduğunu ifade etti. Mihailidu, Başsavcılık Hukuk Dairesi'nin görüşüne dayanarak, herhangi bir sınava girilmeden kadro verilmesinin mevcut yasal çerçeveye aykırı olduğunu savundu. Kamuoyunun dikkati şimdi OLTEK'in vereceği karara ve üç örgütün 13 Ocak'ta ortak bir cephe oluşturup oluşturmayacağına çevrildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki devlet okullarında eğitim-öğretim 13 Ocak sabahı bir buçuk saatliğine duracak.",
+    "Mevcut sözleşmeli öğretmenlerin sınavsız kadroya alınması talebiyle hükümetin yasal çerçeve savunusu krize dönüştü.",
+    "Sendikaların uzlaşı sağlanamaması halinde grev ve eylemleri tırmandırma ihtimali bulunuyor."
+   ],
+   "t": "2026-12-18T10:02:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577102/ekpaideftikes_organosis_myria_basiliu_poed.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1b98tcg"
+   ]
+  },
+  {
+   "id": "gn-bo7ljr",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Ulusal Konseyi'nde Kıbrıs sorunu ve BM'deki değişim gündemi",
+   "s": "Rum Yönetimi Başkanı Hristodulidis, New York'taki üçlü görüşmenin sonuçları hakkında siyasi parti liderlerini bilgilendirdi; taraflar Kıbrıs sorunundaki tıkanıklık ve BM Genel Sekreteri'nin değişecek olması nedeniyle endişelerini dile getirdi.",
+   "p": [
+    "Rum Yönetimi Başkanı Nikos Hristodulidis, New York'ta gerçekleştirilen üçlü görüşmenin ardından Güney Kıbrıs Ulusal Konseyi'ni toplayarak siyasi parti liderlerine süreçle ilgili bilgi verdi. Toplantıda, BM Genel Sekreteri Antonio Guterres'in görev süresinin sona ermesi ve Kıbrıs sorununda anlamlı müzakerelerin yeniden başlamaması nedeniyle yaşanan tıkanıklık ele alındı.",
+    "DİSİ Başkanı Annita Dimitriu, güven artırıcı önlemlerin önemli olduğunu ancak bunların müzakerelerin yerini tutamayacağını belirtti. Türkiye'nin uzlaşmaz tutumunu eleştiren Dimitriu, müzakerelerin kaldığı yerden ve varılan mutabakatlar temelinde devam etmesi gerektiğini vurguladı.",
+    "AKEL Genel Sekreteri Stefanos Stefanu, BM'deki liderlik değişiminin durumu zorlaştırdığını ifade ederek, 2008 sonrası varılan mutabakatlar, Guterres Çerçevesi ve BM kararlarıyla belirlenen iki bölgeli, iki toplumlu federasyon zeminine dayalı müzakere müktesebatının korunması gerektiğini savundu. Stefanu, Avrupa-Türkiye ilişkilerinin kullanılması ve enerji konularının teşvik olarak değerlendirilmesi dahil bir yol haritası önerdi.",
+    "ELAM adına konuşan Sotiris İoannu, iki bölgeli federasyon ve güven artırıcı önlemlere karşı olduklarını yineleyerek, Türkiye'nin iki devletli çözüm ısrarı karşısında tek devletli çözüm modelinin değerlendirilmesi gerektiğini öne sürdü. DİKO Başkanı Nikolas Papadopulos ise BM'nin Güvenlik Konseyi kararlarına bağlı kalmasını olumlu bulsa da, genişletilmiş bir konferansın toplanamamasını negatif bir gelişme olarak değerlendirdi.",
+    "ALMA Başkanı Odisseas Mihailidis, Türkiye'nin iki devletli çözüm ısrarı sürerken Avrupa'nın Türkiye'ye yönelik 'havuç' politikasının artık geçerliliğini yitirdiğini savundu. Avrupa Birliği'nden daha net bir duruş beklediklerini belirten Mihailidis, AB-Türkiye ilişkilerinin ilerlemesinin Türkiye'nin iki devletli çözüm tezinden vazgeçmesine bağlanması gerektiğini ifade etti.",
+    "Doğrudan Demokrasi (Amesi Dimokratia) Başkanı Feidias Panayotu ise Rum Yönetimi Başkanı'nı eleştirerek, değişen uluslararası dengeler ışığında Güney Kıbrıs'ın dış politikasının Batı eksenli yapısının yeniden gözden geçirilmesi gerektiğini ve Çin, Rusya ile Hindistan gibi güçlerin dikkate alınması gerektiğini önerdi."
+   ],
+   "n": [
+    "BM Genel Sekreteri'nin değişecek olması, Kıbrıs müzakerelerinde yeni bir belirsizlik dönemine girildiğini gösteriyor.",
+    "Siyasi partilerin sunduğu farklı çözüm modelleri ve dış politika önerileri, Rum tarafındaki iç siyasi görüş ayrılıklarının derinleştiğini ortaya koyuyor.",
+    "Müzakere müktesebatının korunması ile yeni bir yol haritası oluşturulması arasındaki tartışmalar, çözüm sürecinin geleceği açısından kritik öneme sahip."
+   ],
+   "t": "2026-12-18T09:54:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577101/ethniko_simvoylio_09_26_1.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-bo7ljr"
+   ]
+  },
   {
    "id": "gn-1jltuzc",
    "kat": "Güney",
@@ -5118,52 +5167,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1s1q592"
-   ]
-  },
-  {
-   "id": "gn-1lht56",
-   "kat": "Güney",
-   "b": "Kontakt lens kullananların kaçınması gereken hatalar",
-   "s": "ABD Hastalık Kontrol ve Önleme Merkezleri (CDC), kontakt lenslerin yanlış kullanımı ve saklanmasının göz enfeksiyonu riskini artırdığı konusunda uyarıyor.",
-   "p": [
-    "ABD Hastalık Kontrol ve Önleme Merkezleri (CDC), kontakt lenslerin hatalı kullanımı ve uygunsuz koşullarda saklanmasının ciddi göz enfeksiyonlarına yol açabileceğini vurguluyor. Günlük yaşamda farkında olmadan yapılan bazı alışkanlıklar, göz sağlığını doğrudan tehdit edebiliyor.",
-    "Özellikle gece geç saatlere kadar lenslerle vakit geçirmek, lensleri çıkarmadan uyumak veya lensleri takmadan önce kozmetik ürünler kullanmak, uzmanların dikkat çektiği riskli davranışlar arasında yer alıyor. Bu tür alışkanlıkların, gözlerde enfeksiyon oluşumuna zemin hazırladığı belirtiliyor.",
-    "Renkli kontakt lensler konusunda da önemli uyarılarda bulunuluyor. ABD Gıda ve İlaç Dairesi (FDA), yalnızca estetik amaçlarla kullanılan renkli lenslerin de aslında birer tıbbi cihaz olduğunu hatırlatıyor. Bu ürünlerin kullanımı için mutlaka bir uzmandan rehberlik alınması ve uygun uygulama yapılması gerekiyor.",
-    "Göz sağlığını korumak adına bazı belirtilerin asla göz ardı edilmemesi gerektiği ifade ediliyor. Gözde ağrı, kızarıklık, aşırı sulanma veya görme yetisinde herhangi bir değişiklik fark edildiğinde, lenslerin derhal çıkarılması ve vakit kaybetmeden bir göz doktoruna başvurulması hayati önem taşıyor.",
-    "Seyahat ederken veya ev dışında konaklanacak durumlarda, lens kullanıcılarının yanlarında mutlaka gözlüklerini de bulundurmaları tavsiye ediliyor. Bu basit önlem, olası bir rahatsızlık durumunda gözlerin dinlendirilmesine ve lens kullanımına ara verilmesine olanak sağlıyor."
-   ],
-   "n": [
-    "Yanlış lens kullanımı kalıcı görme bozukluklarına yol açabilecek enfeksiyon riskini artırır.",
-    "Renkli lenslerin tıbbi cihaz olduğu gerçeği, bilinçsiz kullanımın önüne geçmek için kritiktir.",
-    "Erken belirtileri tanımak ve bir uzmana danışmak, göz sağlığını korumak için en temel adımdır."
-   ],
-   "t": "2026-12-17T14:10:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/fakoi-epafis.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1lht56"
-   ]
-  },
-  {
-   "id": "gh-1iafuf5",
-   "kat": "Kıbrıs",
-   "b": "Gazimağusa Devlet Hastanesi'nde acil A Rh negatif kan ihtiyacı",
-   "s": "Rıza Çetil isimli hasta için 2 ünite A Rh negatif kana ihtiyaç duyuluyor. Kan bağışında bulunmak isteyenlerin Gazimağusa Devlet Hastanesi'ne başvurmaları bekleniyor.",
-   "p": [
-    "Gazimağusa'da tedavi gören Rıza Çetil için acil kan desteğine ihtiyaç duyulduğu açıklandı. Hastanın sağlığına kavuşabilmesi adına 2 ünite A Rh negatif kanın temin edilmesi gerekiyor.",
-    "Kan bağışında bulunabilecek duyarlı vatandaşların, süreçle ilgili gerekli işlemleri gerçekleştirmek üzere Gazimağusa Devlet Hastanesi'ne gitmeleri çağrısında bulunuldu. İhtiyacın aciliyeti nedeniyle bağışçıların en kısa sürede hastaneye başvurmaları önem arz ediyor.",
-    "Tıbbi müdahale süreci için kritik öneme sahip olan bu kan ihtiyacının karşılanması, hastanın tedavi sürecinin aksamaması açısından büyük önem taşıyor. Sağlık ekipleri, uygun kan grubuna sahip kişilerin desteğini bekliyor.",
-    "Kan bağışı yapmak isteyen gönüllülerin, hastane bünyesindeki ilgili birimlerle iletişime geçerek süreci başlatmaları rica ediliyor. Vatandaşların göstereceği hassasiyet, hastanın tedavi sürecinde hayati bir rol oynayacak."
-   ],
-   "n": [
-    "Acil kan ihtiyacı olan bir hastanın tedavi sürecine doğrudan katkı sağlar.",
-    "Toplumsal dayanışma ile sağlık hizmetlerinin aksamadan devam etmesine yardımcı olur."
-   ],
-   "t": "2026-12-17T14:07:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/aygun-yorulmaz-icin-acil-5-unite-a-rh-pozitif-kan-araniyor-1.jpeg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1iafuf5"
    ]
   }
  ]
