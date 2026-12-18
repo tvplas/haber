@@ -1,7 +1,127 @@
 {
- "guncel": "2026-12-18T08:26:12.753Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-18T08:39:38.449Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-vt0buw",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'taki limanlarda 24 saatlik grev",
+   "s": "Limasol, Larnaka ve Vasiliko limanlarında çalışan işçiler ve kayıt görevlileri, toplu iş sözleşmesi anlaşmazlığı nedeniyle 24 saatlik iş bırakma eylemi başlattı.",
+   "p": [
+    "Güney Kıbrıs'ta bulunan Limasol, Larnaka ve Vasiliko limanlarında görev yapan liman işçileri ve kayıt görevlileri, bugün 24 saatlik greve giderek liman operasyonlarını durdurdu. Tatil dönemine denk gelen bu eylem, toplu iş sözleşmesinin yenilenmesi sürecinde tarafların uzlaşmaya varamaması nedeniyle gerçekleştiriliyor. Yapılan tüm arabuluculuk girişimlerine rağmen taraflar arasında bir anlaşma sağlanamadı.",
+    "Grevdeki temel anlaşmazlık konusu, vardiya sonrasındaki fazla mesai uygulamaları olarak öne çıkıyor. İşçi tarafı, çalışanların sağlık ve güvenlik koşullarının korunması ve yeterli dinlenme sürelerine sahip olmaları gerekçesiyle bu fazla mesai uygulamasının kaldırılmasını talep ediyor. Sendikalar, mevcut çalışma düzeninin işçilerin sağlığını riske attığını savunuyor.",
+    "SEK Genel Sekreteri Haralambos Avgusti, toplu iş sözleşmesinin Aralık 2025'te sona erdiğini ve müzakerelerin yaklaşık bir yıldır sürdüğünü belirtti. İşveren şirketlere iletilen taleplerin karşılanmadığını ve Rum Çalışma Bakanlığı'nın arabuluculuk çabalarının da işçi tarafını tatmin etmediğini ifade etti. Avgusti, bazı çalışanların gece yarısından sabaha kadar çalıştıktan sonra tekrar vardiyaya çağrıldığını, hatta bazen Limasol'dan Larnaka'ya gitmek zorunda bırakıldıklarını vurguladı.",
+    "EGDA-MELİN PEO Genel Sekreteri Nadia Kiritsi ise grevin amacının limanların 7/24 süren operasyonlarını tamamen durdurmak olmadığını, asıl hedefin işçilerin güvenli bir şekilde evlerine dönmelerini sağlamak olduğunu belirtti. Kiritsi, \"Çalışanların tükenmesini istemiyoruz. Evlerine güvenli bir şekilde gidip gelmelerini istiyoruz\" ifadelerini kullandı. Ayrıca, yeterince dinlenmiş başka işçilerin görevlendirilmesiyle gemi hizmetlerinin aksatılmadan sürdürülebileceğini savundu.",
+    "Kiritsi, bugüne kadar sunulan hiçbir arabuluculuk önerisinin fazla mesai sorununu çözmediğini belirterek, Rum Çalışma Bakanlığı'nı çözüm için kurumsal rolünü üstlenmeye çağırdı. Sendikal örgütler, ekonomiye zarar verme veya başkalarını mağdur etme niyetinde olmadıklarını, bu grevin uzun süredir devam eden belirsizliğe karşı bir hak arama yöntemi olduğunu vurguladı."
+   ],
+   "n": [
+    "Liman operasyonlarının durması, Güney Kıbrıs'ın dış ticaret ve lojistik faaliyetlerinde aksamalara yol açarak tedarik zincirini etkileyebilir.",
+    "İşçi sağlığı ve güvenliği ile çalışma saatleri arasındaki denge, sektördeki sendikal haklar açısından kritik bir emsal teşkil ediyor."
+   ],
+   "t": "2026-12-18T08:37:41.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/11/limania-ellada.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-vt0buw"
+   ]
+  },
+  {
+   "id": "gn-14joadb",
+   "kat": "Güney",
+   "b": "Microsoft'un siber saldırı uyarısı ve Güney Kıbrıs'ın güvenlik durumu",
+   "s": "Microsoft Başkanı Brad Smith'in kritik altyapılara yönelik siber saldırı uyarısı uzmanlarca ciddiye alınırken, 60 günlük süre sınırlaması tartışma yarattı.",
+   "p": [
+    "Neapolis Baf Üniversitesi Araştırma ve İnovasyon Rektör Yardımcısı ve Yapay Zeka Profesörü Savvas A. Hacıhristofis, Microsoft Başkanı Brad Smith'in kritik altyapılara yönelik siber saldırı uyarısının dikkate alınması gerektiğini belirtti. Hacıhristofis, Smith'in dile getirdiği 60 günlük süre sınırlamasına ise katılmadığını ifade etti. Profesör, Güney Kıbrıs'taki kritik altyapı kurumlarına yönelik olarak, sistemlerin bağımsız hareket kabiliyeti, insan onayı gerektiren kararlar ve manuel kontrol testlerinin sıklığı üzerine üç temel soru sorulması gerektiğini vurguladı.",
+    "Hacıhristofis, Microsoft Başkanı'nın uyarısını ciddiye aldığını ancak 60 günlük bir geri sayım başlatmanın doğru olmadığını savundu. Smith'in sunduğu verilerin, bu süre zarfında bir saldırının gerçekleşme olasılığını net bir şekilde ortaya koymadığını belirten Hacıhristofis, siber risklerin her an yaşanabileceğine dikkat çekti. Bir su şebekesinin yapay zeka saldırısı sonucu devre dışı kalabileceği gibi, otomatik bir sistemin hatalı komutu nedeniyle de su kesintisi yaşanabileceğini örnek gösterdi.",
+    "Yapay zeka ajanlarının artan özerkliğinin yarattığı risklere değinen Hacıhristofis, bu sistemlerin insan müdahalesi olmaksızın birbirleriyle koordinasyon kurabilme yeteneğine dikkat çekti. Smith'in 'Neuralese' olarak adlandırdığı, yapay zeka ajanlarının kendi aralarında geliştirdikleri ve insanların anlamakta zorlandığı iletişim diline vurgu yapan Profesör, 2016 ve 2017 yıllarında yapılan araştırmaların bu mesajların insan diline çevrilmesi üzerine yoğunlaştığını hatırlattı.",
+    "Hacıhristofis, yapay zeka ajanlarının iletişimini, farklı vardiyalarda çalışan iki ustanın taş bir köprü inşa etmesine benzetti. Ustaların birbirlerine bıraktığı işaretlerin dışarıdan bakanlar için anlamsız görünmesinin, bir gizlilikten ziyade teknik bir iletişim yöntemi olduğunu belirten Hacıhristofis, 'Peki, bu iki ustaya köprüyü mühendisin onayı olmadan trafiğe açma yetkisini kim verdi?' sorusuyla sistem üzerindeki denetim eksikliğine işaret etti.",
+    "Profesör, bu tür uyarıların arkasında düzenleyici baskı ve jeopolitik boyutlar da olabileceğini ifade etti. Büyük teknoloji şirketlerinin, kendi faaliyetlerini yönetecek kuralların yazılmasında söz sahibi olmaya çalıştığını belirten Hacıhristofis, daha güçlü modellerin piyasaya sürülmesinde yaşanacak bir duraklamanın, mevcut pazar liderlerinin konumunu pekiştirebileceğini söyledi. Ayrıca, Çin'in de aynı kuralları benimsemesi yönündeki baskıların konuya jeopolitik bir boyut kattığını sözlerine ekledi."
+   ],
+   "n": [
+    "Kritik altyapıların yapay zeka destekli sistemlere bağımlılığının yarattığı güvenlik açıklarını ortaya koymaktadır.",
+    "Siber güvenlikte insan denetiminin ve manuel müdahale yeteneğinin hayati önemini vurgulamaktadır.",
+    "Teknoloji devlerinin küresel düzenlemeler üzerindeki etkisi ve jeopolitik rekabetin siber güvenliğe yansımalarını analiz etmektedir."
+   ],
+   "t": "2026-12-18T08:26:23.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kivernoepithesi-andras-ipologist.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-14joadb"
+   ]
+  },
+  {
+   "id": "gn-lagjwu",
+   "kat": "Güney",
+   "b": "Prematüre bebeklerin sağlık ihtiyaçları hastane çıkışından sonra da devam ediyor",
+   "s": "15 Aralık 2026'da yayımlanan kapsamlı bir araştırma, prematüre doğan çocukların yaşamlarının ilk beş yılında daha yoğun tıbbi bakıma ihtiyaç duyduğunu ortaya koydu.",
+   "p": [
+    "Prematüre olarak dünyaya gelen çocukların tıbbi bakım gereksinimleri, yalnızca yaşamlarının ilk aylarını kapsayan bir süreçle sınırlı kalmıyor. Yapılan araştırmalar, bu çocukların yaşamlarının ilk beş yılı boyunca daha sık hastaneye yatış, düzenli doktor kontrolleri ve çeşitli sağlık sorunlarıyla karşılaşma riskinin daha yüksek olduğunu gösteriyor. Erken doğum süresi ne kadar kısa olursa, bu risklerin de o oranda arttığı belirtiliyor.",
+    "Söz konusu bulgular, 15 Aralık 2026 tarihinde JAMA Network Open adlı bilimsel dergide yayımlanan geniş kapsamlı bir nüfus araştırmasına dayanıyor. Bilim insanları, 2004 ile 2024 yılları arasında Kanada'nın Alberta eyaletinde doğan 716 bin 128 çocuğun verilerini analiz etti. Bu çocukların 59 bin 218'ini, yani toplam sayının yüzde 8,3'ünü prematüre bebekler oluşturdu.",
+    "Araştırma, çocukların altı aylık dönemden beş yaşına kadar olan sağlık durumlarını ve sağlık hizmetlerine duydukları ihtiyacın sıklığını inceledi. Elde edilen veriler, doğum haftası ile sağlık hizmeti ihtiyacı arasında doğrudan bir ilişki olduğunu kanıtladı. Örneğin, 39 ile 41. haftalar arasında doğan çocukların bu dönemde hastaneye yatış gerektirmeme olasılığı yüzde 92,2 iken, 22 ile 24. haftalar arasında doğanlarda bu oran yüzde 44,5'e kadar düşüyor.",
+    "Benzer bir tablo, poliklinik ziyaretleri için de geçerli oldu. Araştırmacılar, prematüre doğan çocuklarda solunum, kardiyovasküler, sinir ve sindirim sistemleri ile ilgili sorunların daha sık görüldüğünü, ayrıca enfeksiyon riskinin de belirgin şekilde arttığını tespit etti. Bu durum, prematüre bebeklerin hastane ortamından taburcu edildikten sonra da yakından takip edilmesinin hayati önem taşıdığını vurguluyor.",
+    "Uzmanlar, bir prematüre bebeğin hayatta kalmasının ilk büyük başarı olduğunu, ancak sonraki yıllarda sağlığın korunması için gelişim sürecinde ortaya çıkabilecek sorunların erken teşhis ve tedavisinin şart olduğunu belirtiyor. Bununla birlikte çalışma, her prematüre çocuğun mutlaka komplikasyon yaşayacağı anlamına gelmiyor; veriler sadece nüfus grupları arasındaki genel farkları yansıtıyor ve bireysel tahminler için kullanılamıyor.",
+    "Araştırmanın kısıtlamaları arasında, verilerin sağlık hizmetlerine ait idari kayıtlara dayanması yer alıyor. Bu durum, her bir sağlık sorununun ciddiyet derecesinin tam olarak değerlendirilmesine engel teşkil ediyor. Yine de çalışma, prematüre doğan çocukların uzun vadeli sağlık takibinin ne kadar kritik olduğunu bir kez daha gözler önüne seriyor."
+   ],
+   "n": [
+    "Prematüre bebeklerin taburcu olduktan sonra da özel tıbbi takibe ihtiyaç duyduklarını hatırlatır.",
+    "Erken doğumun çocuk sağlığı üzerindeki uzun vadeli etkileri konusunda farkındalık sağlar.",
+    "Sağlık sistemlerinin prematüre çocukların gelişimsel takibine yönelik planlama yapmasının önemini vurgular."
+   ],
+   "t": "2026-12-18T08:25:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/paidi-paidiatros.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-lagjwu"
+   ]
+  },
+  {
+   "id": "gn-19sldwf",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece operasyonlarında yedi kişi gözaltına alındı",
+   "s": "Polis ekiplerinin gerçekleştirdiği rutin gece denetimlerinde çok sayıda araç ve kişi kontrol edildi, çeşitli suçlardan işlem yapıldı.",
+   "p": [
+    "Güney Kıbrıs genelinde gerçekleştirilen rutin gece operasyonları kapsamında yedi kişi gözaltına alındı. Polis teşkilatı tarafından Cuma günü yapılan açıklamada, operasyonların Perşembe gecesi yürütüldüğü belirtildi.",
+    "Denetimler sırasında polis ekipleri toplamda 572 aracı durdurarak inceledi. Yapılan kontrollerde 740 kişinin kimlik ve yasal durum sorgulaması gerçekleştirildi.",
+    "Trafik denetimleri sonucunda çeşitli suçlardan dolayı 270 sürücüye ceza kesildi. Bunun yanı sıra 10 ayrı vaka ile ilgili soruşturma süreci başlatıldı.",
+    "Operasyonlar kapsamında yedi araca el konuldu. Trafik güvenliğini sağlamaya yönelik yapılan denetimlerde araçların yasal durumu detaylıca incelendi.",
+    "Ekipler tarafından 76 alkol testi yapıldı. Yapılan testler sonucunda beş sürücünün yasal sınırın üzerinde alkollü olduğu tespit edildi.",
+    "Alkol denetimlerinin yanı sıra uyuşturucu kontrolleri de gerçekleştirildi. Yapılan beş uyuşturucu testinden ikisi pozitif sonuç verdi."
+   ],
+   "n": [
+    "Trafik güvenliğini tehdit eden alkollü ve uyuşturucu etkisindeki sürücülerin tespiti, kazaların önlenmesi açısından kritik önem taşıyor.",
+    "Gerçekleştirilen geniş çaplı denetimler, yasalara uyumun artırılması ve kamu düzeninin korunması adına yürütülen rutin polis faaliyetlerini yansıtıyor."
+   ],
+   "t": "2026-12-18T08:22:15.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/police2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-19sldwf"
+   ]
+  },
+  {
+   "id": "gn-npy0u7",
+   "kat": "Güney",
+   "b": "Larnaka'da yangınlar ve Limasol'da trafik kazası: İtfaiye ekipleri alarma geçti",
+   "s": "Güney Kıbrıs genelinde son 24 saatte 43 acil durum çağrısına müdahale eden İtfaiye Teşkilatı, Larnaka'daki yangınları kontrol altına alırken, Limasol'da kaza yapan bir sürücüyü kurtardı.",
+   "p": [
+    "Güney Kıbrıs İtfaiye Teşkilatı, 17 Aralık Perşembe sabahı saat 06:00 ile 18 Aralık Cuma sabahı saat 06:00 arasında toplam 43 acil durum çağrısına yanıt verdi. Bu çağrıların 22'si yangın, 20'si özel yardım talebi ve biri ise asılsız ihbar olarak kayıtlara geçti.",
+    "Latsia bölgesinde bir tarlada bulunan konteynerde Perşembe sabahı çıkan yangın, büyük çaplı hasara yol açtı. Akropolis İtfaiye İstasyonu'ndan iki araçla müdahale edilen yangın, saat 06:56'da alınan ihbar üzerine söndürme çalışmalarına başlanarak 07:51'de kontrol altına alındı. Konteynerin içindeki ev eşyaları ve kağıt ürünleri yangın ve ısı nedeniyle ciddi şekilde zarar görürken, olayın çıkış nedenine ilişkin soruşturma başlatıldı.",
+    "Öğle saatlerinde, Larnaka'da birbirine yakın iki konutta çıkan yangınlar için ekipler harekete geçti. İlk yangın terk edilmiş bir evdeki eşyalar ve atık malzemeler üzerinde, ikincisi ise başka bir evin bahçesindeki atıklar üzerinde meydana geldi. Ayrıca yakın bir bölgedeki açık alanda da üçüncü bir yangın odağı tespit edildi.",
+    "Larnaka ve Oroklin İtfaiye İstasyonlarından dört araçla müdahale edilen bu üç yangın, saat 13:11 itibarıyla kontrol altına alındı. Yangınların çıkış nedenleri, Rum Polisi ile iş birliği içerisinde araştırılmaya devam ediyor.",
+    "Limasol'un Kato Polemidia bölgesinde ise Perşembe günü öğleden sonra bir trafik kazası yaşandı. Kontrolünü kaybeden bir kadın sürücünün aracı yoldan çıkarak bir hendeğe düştü. İtfaiye ekipleri, kurtarma ekipmanları kullanarak sürücüyü araçtan çıkardı.",
+    "Olay yerinde ilk müdahalesi yapılan kadın sürücü, ambulans ekibine teslim edilerek Limasol Genel Hastanesi'nin Kaza ve Acil Servis Bölümü'ne sevk edildi. Kazanın meydana geliş koşullarına ilişkin soruşturma sürüyor."
+   ],
+   "n": [
+    "Bölgedeki yangın olaylarının artış göstermesi, atık yönetimi ve güvenlik önlemleri konusunda halkın daha dikkatli olması gerektiğini ortaya koyuyor.",
+    "İtfaiye ekiplerinin yoğun çalışma temposu, acil durumlara müdahale kapasitesinin önemini ve trafik güvenliğinin hayati değerini bir kez daha hatırlatıyor."
+   ],
+   "t": "2026-12-18T08:08:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577062/pyrosbestikh.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-npy0u7"
+   ]
+  },
   {
    "id": "gn-11gx5i7",
    "kat": "Güney",
@@ -310,30 +430,6 @@
    ]
   },
   {
-   "id": "gh-xn09t1",
-   "kat": "Kıbrıs",
-   "b": "Milli takım seçmeleri için Antalya'da kulaç atıyorlar",
-   "s": "KKTC'den beş yüzücü, 17-20 Aralık tarihleri arasında Antalya'da düzenlenen Türkiye Yıldız-Genç ve Açık Yaş Uzun Kulvar Milli Takım Seçmesi'nde mücadele ediyor.",
-   "p": [
-    "Ülkemizden seçmelere katılma hakkı kazanan beş yüzücü, 17-20 Aralık 2026 tarihleri arasında Antalya'da gerçekleştirilen Türkiye Yıldız-Genç ve Açık Yaş Uzun Kulvar Milli Takım Seçmesi'nde yer alıyor. Toplamda beş sporcu ve üç antrenörden oluşan KKTC kafilesi, dört gün sürecek olan bu önemli organizasyonda boy gösteriyor.",
-    "Milli takım seçmelerinde kulaç atan sporcu kadrosunda Barkan Cem Aykut, Direnç Eğitmen, Derin Mavi Turan, Sarp Sarıca ve Demren Halil isimleri yer alıyor. Sporculara yarışlar boyunca antrenörler Mehmet Gürcenk, Barış Cambulat ve Buğra Buba eşlik ederek destek veriyor.",
-    "Milli takım seçmelerine katılmaya hak kazanan yüzücüler, bireysel derecelerini daha ileriye taşıyarak Türk Milli Takımı’na girmeyi hedefliyor. Organizasyon, sporculara farklı mesafe ve stillerde performanslarını sergileme şansı tanırken, Türkiye'den gelen diğer yüzücülerle aynı kulvarda yarışarak tecrübe kazanmalarına olanak sağlıyor.",
-    "Antrenörler, yarış süreci boyunca sporcuların hazırlık aşamalarını ve performanslarını yakından takip ediyor. 17 Aralık'ta başlayan seçmeler, 20 Aralık Pazar günü yapılacak yarışların ardından sona erecek.",
-    "Antalya'daki yüzme heyecanı, seçmelerin ardından düzenlenecek yeni bir şampiyona ile devam edecek. 22-26 Aralık 2026 tarihlerinde gerçekleştirilecek Türkiye Sportive Kulüpler Arası Kısa Kulvar Yıldız, Genç ve Açık Yaş Yüzme Şampiyonası'na katılacak olan KKTC kafilesi, 21 Aralık Pazartesi günü Antalya'ya hareket edecek."
-   ],
-   "n": [
-    "Sporcuların Türk Milli Takımı'na seçilme hedefleri doğrultusunda uluslararası standartlarda deneyim kazanmalarını sağlıyor.",
-    "KKTC'li yüzücülerin Türkiye'deki rekabetçi ortamda performanslarını test etmelerine olanak tanıyor.",
-    "Yüzme branşındaki sporcuların gelişim süreçlerini ve gelecek şampiyonalara hazırlıklarını doğrudan etkiliyor."
-   ],
-   "t": "2026-12-18T07:21:06.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797578464-5274-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "xn09t1"
-   ]
-  },
-  {
    "id": "gn-v4lpd4",
    "kat": "Güney",
    "b": "Hermes Airports'tan Yeroşibu'daki kurumlara bilgisayar desteği",
@@ -443,29 +539,6 @@
    "gk": "Fotoğraf: Evrensel",
    "u": [
     "1g0gd0r"
-   ]
-  },
-  {
-   "id": "gh-1s81xq1",
-   "kat": "Kıbrıs",
-   "b": "Maliye Bakanı Berova'dan 13'üncü maaş ödeme takvimi açıklaması",
-   "s": "Maliye Bakanı Özdemir Berova, kamu çalışanlarının merakla beklediği 13'üncü maaşların 21 veya 22 Aralık tarihlerinde ödenebileceğini duyurdu.",
-   "p": [
-    "Maliye Bakanı Özdemir Berova, kamu çalışanlarının beklediği 13'üncü maaş ödemeleriyle ilgili takvimi kamuoyuyla paylaştı. Berova, mevcut mali kaynakların durumu göz önüne alındığında, ödemelerin 21 Aralık Pazartesi veya 22 Aralık Salı günü yapılabileceğini ifade etti.",
-    "Bakan Berova, daha önce gündeme gelen 16 Aralık tarihinde ödeme yapılabilmesi için ek bir borçlanmaya gidilmesi gerektiğini hatırlattı. Ancak 15 Aralık tarihinde sona eren vergi affından elde edilen gelirler, beklenen KDV tahsilatları ve Merkez Bankası kâr payının sisteme dahil edilmesiyle, yeni bir borçlanmaya gerek kalmadan ödemelerin gerçekleştirilebileceğini belirtti.",
-    "Ekonomi kurmaylarıyla 18 Aralık tarihinde bir araya gelerek mali tabloyu yeniden değerlendireceklerini kaydeden Berova, bu görüşmenin ardından ödeme imkânlarının tamamen netleşeceğini söyledi. Ayrıca, yeni hükümetin kurulma sürecinin gecikmesi durumunda, mevcut hükümetin ödemeleri yapma sorumluluğunu üstleneceğini vurguladı.",
-    "Hükümet değişikliği sürecine de değinen Berova, CTP ile daha kapsamlı görüşmelerin yapılabileceğini ancak bu yönde bir tercih kullanılmadığını savundu. CTP Genel Başkanı Sıla Usar İncirli'nin Ankara'daki temaslarını olumlu bulduğunu belirten Bakan, hükümet değişikliği öncesinde ek borçlanmaya gidilmesini etik açıdan doğru bulmadığını ifade etti.",
-    "Şahsına yönelik bazı eleştirilerin hakaret boyutuna ulaştığını ve ailesini olumsuz etkilediğini dile getiren Berova, devletin iç borçlanma senetleri dahil olmak üzere toplamda yaklaşık 30 milyar TL borcu bulunduğunu açıkladı. 2027 yılının ekonomik açıdan daha zorlu geçebileceği uyarısında bulunan Berova, yeni hükümetin gelir ve gider dengesini gözeterek borçlanma konusunda dikkatli bir mali planlama yapması gerektiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Kamu çalışanlarının maaş ödeme takviminin netleşmesi, ekonomik planlama açısından önem taşıyor.",
-    "Devletin güncel borç yükü ve 2027 yılına dair ekonomik beklentiler, ülkenin mali geleceği hakkında kritik veriler sunuyor."
-   ],
-   "t": "2026-12-18T07:02:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/topuz-r-e-d-berova-web-1280x720.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "1s81xq1"
    ]
   },
   {
@@ -634,28 +707,6 @@
    ]
   },
   {
-   "id": "gh-kgrlam",
-   "kat": "Kıbrıs",
-   "b": "Cumhurbaşkanı Erhürman bugün siyasi parti temsilcileriyle görüşecek",
-   "s": "Cumhurbaşkanı Tufan Erhürman, bugün gerçekleştireceği temaslar kapsamında beş farklı siyasi partinin temsilcilerini Cumhurbaşkanlığı'nda kabul edecek.",
-   "p": [
-    "Cumhurbaşkanı Tufan Erhürman, yoğun bir diplomasi trafiğine hazırlanıyor. Erhürman, bugün gerçekleştireceği görüşmeler çerçevesinde beş siyasi partinin temsilcileriyle bir araya gelerek çeşitli konuları ele alacak.",
-    "Söz konusu toplantılar Cumhurbaşkanlığı binasında yapılacak. Görüşme takvimi, siyasi partilerin temsilcilerinin katılımıyla gün boyu devam edecek.",
-    "Cumhurbaşkanı Erhürman'ın bu temasları, ülkedeki siyasi gündemin değerlendirilmesi açısından önem taşıyor. Görüşmelerde hangi konuların masaya yatırılacağı ise merak konusu oldu.",
-    "Siyasi parti temsilcileriyle yapılacak bu görüşmeler, Cumhurbaşkanlığı'nın resmi çalışma programı içerisinde yer alıyor. Toplantıların ardından herhangi bir açıklama yapılıp yapılmayacağı ise henüz netleşmedi."
-   ],
-   "n": [
-    "Ülke siyasetindeki güncel gelişmelerin ve parti görüşlerinin Cumhurbaşkanlığı düzeyinde ele alınmasını sağlar.",
-    "Siyasi partiler ile Cumhurbaşkanlığı arasındaki diyalog sürecinin işleyişini gösterir."
-   ],
-   "t": "2026-12-18T06:48:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/09/tufan-erhurman-2.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "kgrlam"
-   ]
-  },
-  {
    "id": "gn-1t9v7gg",
    "kat": "Güney",
    "b": "Güney Kıbrıs semalarında görülen gizemli çizgi heyecan yarattı",
@@ -699,30 +750,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-333v86"
-   ]
-  },
-  {
-   "id": "gh-471kyt",
-   "kat": "Kıbrıs",
-   "b": "KTFAD Süleyman Göktaş Kupası 23 Aralık'ta oynanacak",
-   "s": "Yaşanan elim gemi faciası nedeniyle ertelenen KTFAD Süleyman Göktaş Kupası, 23 Aralık Çarşamba akşamı Lefkoşa Atatürk Stadı'nda gerçekleştirilecek.",
-   "p": [
-    "Kıbrıs Türk Futbol Antrenörleri Derneği (KTFAD) tarafından organize edilen ve yaşanan elim gemi faciası sebebiyle daha önce ertelenen Süleyman Göktaş Kupası için yeni tarih belirlendi. Kupa mücadelesi, 23 Aralık Çarşamba akşamı saat 17.30'da Lefkoşa Atatürk Stadı'nda oynanacak.",
-    "Kupa mücadelesi öncesinde, 21 Aralık Pazartesi günü saat 12.30'da Kıbrıs Türk Futbol Antrenörleri Derneği binasında bir basın toplantısı düzenlenecek. Toplantıya, kupada karşı karşıya gelecek takımların teknik direktörleri ve takım kaptanları katılım sağlayacak.",
-    "Kıbrıs Türk Futbol Antrenörleri Derneği Başkanı Hasan Topaloğlu ve Yönetim Kurulu'nun kararıyla 2023 yılında başlatılan geleneksel kupa, bu yıl dördüncü kez düzenleniyor. Kupa, 2024 yılında hayatını kaybeden ve dernekte 24 yıl ile en uzun süreli başkanlık görevini yürüten Onursal Başkan Süleyman Göktaş'ın anısını yaşatmak amacıyla onun adıyla oynatılıyor.",
-    "Bu yılki kupa mücadelesinde, başkent ekiplerinden Göçmenköy ile geçtiğimiz 2025-2026 sezonunda 1. Lig'e düşen Gönyeli takımları karşı karşıya gelecek. Dernek yönetimi tarafından 1. Lig'de mücadele eden takımlar arasında organize edilen bu özel karşılaşma, yeni sezon öncesi hazırlıkların önemli bir parçası olarak görülüyor.",
-    "Kupa serüveni ilk olarak 2023-2024 sezonunda Değirmenlik ile Çanakkale arasındaki maçla başlamıştı. 2024-2025 sezonunda Türk Ocağı ile Küçük Kaymaklı karşı karşıya gelmiş ve normal süresi 1-1 biten maçı Türk Ocağı penaltılarla 5-4 kazanmıştı. 2025-2026 sezonunda ise üçüncü kez düzenlenen kupada Baf Ülkü Yurdu ile Aslanköy takımları mücadele etmişti."
-   ],
-   "n": [
-    "Kıbrıs Türk futbolunda antrenörlerin birliğini ve dayanışmasını temsil eden geleneksel bir organizasyondur.",
-    "Derneğin en uzun süreli başkanı olan Süleyman Göktaş'ın anısını yaşatarak spor camiasındaki vefa duygusunu pekiştirmektedir.",
-    "1. Lig takımlarının sezon öncesi hazırlık süreçlerine katkı sağlayan rekabetçi bir platform sunmaktadır."
-   ],
-   "t": "2026-12-18T06:44:25.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797576262-8498-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "471kyt"
    ]
   },
   {
@@ -914,29 +941,6 @@
    ]
   },
   {
-   "id": "gh-jl92mc",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de hava durumu: Sıcaklıklar düşüyor, don uyarısı geldi",
-   "s": "Meteoroloji Dairesi, 18 Aralık Cuma günü için hava tahminlerini açıkladı. Bölge genelinde soğuk ve nemli hava etkili olurken, sabah saatlerinde don riski bulunuyor.",
-   "p": [
-    "Meteoroloji Dairesi tarafından yayımlanan 17-23 Aralık haftalık hava tahmin raporuna göre, Kuzey Kıbrıs Türk Cumhuriyeti genelinde yüksek basınç sistemi etkisini sürdürüyor. Bölge, bu sistemle birlikte soğuk ve nispeten nemli bir hava kütlesinin etkisi altında kalmaya devam edecek.",
-    "18 Aralık Cuma günü için yapılan tahminlere göre, gökyüzünün az bulutlu bir seyir izlemesi bekleniyor. Sabahın erken saatlerinde ise hava sıcaklıklarının düşmesiyle birlikte yer yer hafif don olaylarının yaşanabileceği öngörülüyor.",
-    "Gün içerisindeki en yüksek hava sıcaklıkları iç kesimlerde 15 ile 18 derece, sahillerde 17 ile 20 derece ve dağlık kesimlerde 9 ile 12 derece arasında seyredecek. Sıcaklık değerleri bölgelere göre farklılık göstererek mevsim normallerinde kalacak.",
-    "Gece saatlerinde beklenen en düşük sıcaklıklar ise iç kesimlerde 1 ile 4 derece, sahillerde 8 ile 11 derece seviyelerinde olacak. Dağlık kesimlerde ise sıcaklıkların 0 ile 3 dereceye kadar düşmesi bekleniyor.",
-    "Hava tahmin raporunda rüzgarın durumuyla ilgili de bilgiler paylaşıldı. Rüzgarın genellikle kuzey ve doğu yönlerden orta kuvvette esmesi, ancak zaman zaman kuvvetli rüzgarların etkili olması tahmin ediliyor."
-   ],
-   "n": [
-    "Sabah saatlerinde görülebilecek don olayı nedeniyle sürücülerin ve vatandaşların tedbirli olması önem taşıyor.",
-    "Sıcaklık düşüşleri ve kuvvetli rüzgar beklentisi, dış mekan faaliyetleri planlayanlar için kritik bir uyarı niteliği taşıyor."
-   ],
-   "t": "2026-12-18T06:25:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/03/hava-durumu-kktc-lefkosa-girne-gazimagusa.webp",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "jl92mc"
-   ]
-  },
-  {
    "id": "gh-168eahn",
    "kat": "Kıbrıs",
    "b": "Cumhurbaşkanı Erhürman seçim sonrası siyasi parti heyetlerini kabul ediyor",
@@ -1029,31 +1033,6 @@
    ]
   },
   {
-   "id": "gh-7mrhje",
-   "kat": "Kıbrıs",
-   "b": "Katar'dan Gazze'ye 2,7 milyon litre yakıt desteği",
-   "s": "Katar, Gazze Şeridi'ndeki insani krizin hafifletilmesi ve sağlık hizmetlerinin devamlılığı için 2,7 milyon litre yakıt hibesinde bulundu.",
-   "p": [
-    "Katar, Gazze Şeridi'ndeki insani ihtiyaçların karşılanması ve sağlık hizmetlerinin sürdürülebilmesi amacıyla 2,7 milyon litre yakıt hibe ettiğini açıkladı. Katar Dışişleri Bakanlığı tarafından yapılan duyuruda, bu desteğin Katar Gazze'yi Yeniden İmar Komitesi aracılığıyla ve Birleşmiş Milletler Proje Hizmetleri Ofisi iş birliğiyle gerçekleştirileceği belirtildi.",
-    "Söz konusu yakıt desteğinin, bölgedeki insani krizin etkilerini azaltmak, temel ihtiyaçları karşılamak ve hayati önem taşıyan hizmetlerin kesintisiz devam etmesini sağlamak amacıyla yapıldığı kaydedildi. Bu hibe, özellikle sağlık sektörünün ayakta kalması için kritik bir rol oynuyor.",
-    "Yakıt desteği, hastanelerin ve sağlık merkezlerinin faaliyetlerini sürdürmesine doğrudan katkı sağlayacak. Bu sayede aralarında çocukların, kadınların, yaşlıların ve engellilerin de bulunduğu yaklaşık 2,1 milyon Filistinli, sağlık hizmetlerinden yararlanmaya devam edebilecek. Ayrıca hibe, yakıta bağımlı diğer hayati sektörlerin ve insani yardım kuruluşlarının çalışmalarına da destek olacak.",
-    "Katar'ın 7 Ekim 2023 tarihinden Kasım 2026'ya kadar Gazze'ye sağladığı toplam yakıt desteği yaklaşık 31,3 milyon litreye ulaştı. İsrail'in saldırıları nedeniyle elektrik altyapısının büyük ölçüde tahrip olduğu bölgede, hastaneler elektrik ihtiyaçlarını yakıtla çalışan jeneratörler üzerinden karşılıyor.",
-    "İsrail'in yakıt ve tıbbi malzeme girişine uyguladığı kısıtlamalar, yoğun bakım ve yaşam destek ünitelerinde tedavi gören hastaların hayatını ciddi şekilde tehdit ediyor. Gazze'deki 2,3 milyon Filistinliyi etkileyen insani kriz, uluslararası kuruluşların yakıt desteğini kesmesiyle daha da ağırlaşmış durumda.",
-    "Gazze Sağlık Bakanlığı, daha önce yaptığı açıklamada, Dünya Sağlık Örgütü (DSÖ) ve Birleşmiş Milletler İnsani İşler Koordinasyon Ofisi'nin (OCHA) sağlık kuruluşlarına yakıt tedarikini 2 Aralık itibarıyla keseceğini duyurmuştu. Bakanlık, bu tarihten sonraki süreç için herhangi bir yeni finansman kaynağı bulunamadığını da belirtmişti."
-   ],
-   "n": [
-    "Gazze'deki hastanelerin elektrik ihtiyacını karşılayan jeneratörlerin çalışması için hayati önem taşıyor.",
-    "Bölgedeki 2,1 milyon Filistinlinin sağlık hizmetlerine erişiminin devamlılığını sağlıyor.",
-    "Uluslararası kuruluşların yakıt desteğini kestiği bir dönemde, temel hizmetlerin durmasını engelleyen kritik bir kaynak oluşturuyor."
-   ],
-   "t": "2026-12-18T06:04:03.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1797522546451yak-t-deste-i.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "7mrhje"
-   ]
-  },
-  {
    "id": "gn-1ayjgqb",
    "kat": "Güney",
    "b": "Aegean Airlines'tan tahvil faiz ödemesi ve hisse geri alım kararı",
@@ -1099,29 +1078,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-fsabd6"
-   ]
-  },
-  {
-   "id": "gh-slwqi9",
-   "kat": "Kıbrıs",
-   "b": "KTAMS Başkanı Yiğit: İşe gitmeden maaş alanların listesini yeni hükümete de sunacağız",
-   "s": "KTAMS Başkanı Serman Yiğit, 6 Aralık seçim sonuçlarının halkın yolsuzluk ve rüşvete karşı bir tepkisi olduğunu belirterek, kamudaki usulsüzlüklerin ve emeklilik sistemindeki eşitsizliklerin takipçisi olacaklarını vurguladı.",
-   "p": [
-    "Kıbrıs Türk Amme Memurları Sendikası (KTAMS) Başkanı Serman Yiğit, 6 Aralık 2026 seçimlerinde halkın UBP-DP-YDP hükümetine net bir mesaj verdiğini ifade etti. Yiğit, son beş yılda yaşanan yolsuzluk, rüşvet ve sahte diploma olaylarının sandıkta cezalandırıldığını belirterek, “Bu toplum ne seçim rüşvetine ne de maddi çıkarlara kanar” değerlendirmesinde bulundu. Seçim öncesinde 48 bin emekliye sağlanan maddi destek ve bedelli askerlik gibi vaatlerin seçmenin kararını değiştiremediğini vurgulayan Yiğit, değişimin 2025 Ekim ayındaki Cumhurbaşkanlığı seçimleriyle başladığını dile getirdi.",
-    "Kamuda ciddi bir otorite boşluğu olduğunu savunan Yiğit, ödül-ceza sisteminin uzun süredir uygulanmadığını ve “yapanın yanına kâr kaldığı” bir düzenin hakim olduğunu belirtti. İşe gitmeden maaş alan kişilerin, işini layıkıyla yapan çalışanların motivasyonunu bozduğunu ifade eden Yiğit, bu konuda geçmiş hükümete sundukları listeyi yeni hükümete de ileteceklerini açıkladı. Yiğit, “Yeni gelecek hükümete de aynı listeyi vereceğiz. Bunun takipçisi olacağız” diyerek, yanlış yapanların bedel ödemesi gerektiğini vurguladı.",
-    "Dijitalleşme konusunda sendika olarak destekleyici olduklarını ancak altyapı eksikliklerinin mağduriyet yarattığını belirten Yiğit, Tapu Dairesi’ndeki yeni sistem örneğini verdi. 3 Aralık itibarıyla geçilen sistemde eksik kayıt ve devirler yaşandığını hatırlatan Yiğit, sistemin şeffaf, işlevsel ve tüm dairelerle koordineli olması gerektiğini söyledi. Sağlam temellere oturmayan dijitalleşme adımlarının yanlış olduğunu belirten Yiğit, altyapı tamamlanmadan geçiş yapılmaması gerektiğini ifade etti.",
-    "Emeklilik sistemindeki eşitsizliklere de değinen Yiğit, ülkedeki 170 bin sigortalı çalışanın 130 bininin 2008 sonrası Sosyal Güvenlik Yasası kapsamında olduğunu belirtti. Mevcut maaş hesaplama formülünün gelecekte “sefalet ücretleri” yaratacağını savunan Yiğit, primleri asgari ücret üzerinden yatanların emeklilikte asgari ücretin ancak yüzde 60’ını alabileceğine dikkat çekti. 2008 sonrası yatırımları başlayan emekçiler için formülün yeniden ele alınması gerektiğini belirten Yiğit, bu konunun takipçisi olacaklarını yineledi."
-   ],
-   "n": [
-    "Kamudaki verimliliği doğrudan etkileyen 'işe gitmeden maaş alma' sorununun yeni hükümet döneminde nasıl ele alınacağına dair sendikal beklentiyi ortaya koymaktadır.",
-    "Dijitalleşme süreçlerinde yaşanan teknik aksaklıkların vatandaşın tapu ve mülkiyet hakları üzerindeki olası risklerine dikkat çekmektedir.",
-    "2008 sonrası sigorta girişi olan geniş bir kesimi ilgilendiren emeklilik maaşı hesaplama formülündeki mağduriyet riskini gündeme taşımaktadır."
-   ],
-   "t": "2026-12-18T06:00:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155412.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "slwqi9"
    ]
   },
   {
@@ -2405,29 +2361,6 @@
    ]
   },
   {
-   "id": "gh-nzi47a",
-   "kat": "Kıbrıs",
-   "b": "Yeniden Doğuş Partisi'nde olağan kurultay tarihi belli oldu",
-   "s": "Yeniden Doğuş Partisi Merkez Yönetim Kurulu, yaptığı toplantıda seçim sonuçlarını ve kurultay takvimini netleştirdi.",
-   "p": [
-    "Yeniden Doğuş Partisi (YDP) Merkez Yönetim Kurulu (MYK), bugün bir araya gelerek son seçim sonuçlarını ve partinin önümüzdeki dönemde izleyeceği kurultay sürecini masaya yatırdı. Toplantı neticesinde alınan kararlar, YDP Genel Sekreteri Erşah Sabit Yılmaz tarafından kamuoyuyla paylaşıldı.",
-    "Genel Sekreter Yılmaz, Genel Başkan’ın seçimlerin hemen ardından dile getirdiği 45 gün içerisinde kurultaya gidilmesi yönündeki açıklamanın, parti tüzüğünün ilgili hükümleri ışığında detaylıca değerlendirildiğini belirtti. Yapılan incelemeler sonucunda, tüzük kurallarının kurultay süreci üzerindeki belirleyiciliği vurgulandı.",
-    "Parti tüzüğünün 17’nci maddesi, istisnai durumlar oluşmadığı sürece olağanüstü kurultaylarda seçim yapılamayacağını hükme bağlıyor. Ayrıca, olağanüstü kurultay düzenlenmesinin, partinin olağan kurultay yapma zorunluluğunu ortadan kaldırmadığı da kararda özellikle kaydedildi.",
-    "MYK toplantısında ayrıca, tüzüğün 14/2 ve 95/9’uncu maddeleri de gündeme alındı. Bu maddeler gereğince, kendi olağan kongrelerini henüz tamamlamamış olan teşkilatların, partinin üst kademe kongrelerine katılım sağlayamayacağı hususu bir kez daha teyit edildi.",
-    "Yapılan değerlendirmeler ve tüzük hükümleri doğrultusunda, Yeniden Doğuş Partisi'nin olağan kurultayının 28 Şubat 2027 tarihinde gerçekleştirilmesine karar verildi."
-   ],
-   "n": [
-    "Parti içi demokrasi ve tüzük işleyişinin nasıl yönetildiğini göstermesi açısından önem taşıyor.",
-    "YDP'nin önümüzdeki dönemdeki siyasi yol haritasını ve kurultay takvimini belirlemesi bakımından kritik bir gelişme."
-   ],
-   "t": "2026-12-17T20:59:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/v2ydp-1713608347-1.webp",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "nzi47a"
-   ]
-  },
-  {
    "id": "gn-1gdtzee",
    "kat": "Güney",
    "b": "Güney Kıbrıs ile Çin arasındaki diplomatik ilişkilerin 55. yılı kutlandı",
@@ -2775,28 +2708,6 @@
    ]
   },
   {
-   "id": "gh-1g3ponh",
-   "kat": "Kıbrıs",
-   "b": "Girne Belediye Başkanı Şenkul'dan elektrik kesintilerine sert tepki",
-   "s": "Girne Belediye Başkanı Murat Şenkul, ülke genelindeki elektrik kesintileri nedeniyle Ünal Üstel hükümetini eleştirerek, faiz giderlerine ayrılan bütçenin altyapı yatırımlarına yönlendirilmesi gerektiğini savundu.",
-   "p": [
-    "Girne Belediye Başkanı Murat Şenkul, ülke genelinde meydana gelen elektrik kesintileri üzerine sosyal medya hesabı üzerinden Ünal Üstel hükümetine yönelik sert eleştirilerde bulundu. Şenkul, yaşanan kesintilerin halkı mağdur ettiğini belirterek hükümetin sorumluluklarını yerine getirmediğini ifade etti.",
-    "Hükümetin maliye yönetimini eleştiren Şenkul, 2025 ve 2026 yılları için faiz giderlerine 10 milyar TL'den fazla kaynak ayrıldığını öne sürdü. Bu mali tablonun yanlış olduğunu savunan Şenkul, söz konusu kaynağın borç faizleri yerine elektrik altyapı yatırımlarına aktarılması gerektiğini belirtti.",
-    "Şenkul, ayrılan bu bütçenin elektrik yatırımlarında kullanılması durumunda, mevcut jeneratörlerde yaşanan arızaların önüne geçilebileceğini ve vatandaşların mağduriyet yaşamayacağını savundu. Soğuk hava koşullarının etkili olduğu bu dönemde yaşanan kesintilerin kabul edilemez olduğunu vurguladı.",
-    "Açıklamasının sonunda hükümete hesap sorulması gerektiğini belirten Şenkul, \"Bu yaşananların bedelini hep birlikte soracağız ki bundan sonra hiç kimse halkını bunlar gibi perişan etmeyi göze alamasın\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Elektrik altyapısındaki yetersizliklerin ve yaşanan kesintilerin kamu hizmetleri üzerindeki etkisini gözler önüne seriyor.",
-    "Devlet bütçesinin kullanım öncelikleri ve faiz giderleri ile temel hizmet yatırımları arasındaki denge tartışmasını gündeme taşıyor."
-   ],
-   "t": "2026-12-17T19:03:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2025/05/arsiv-stok-gorseller/murat-senkul-5.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1g3ponh"
-   ]
-  },
-  {
    "id": "gn-r8e94f",
    "kat": "Güney",
    "b": "Katikas yakınlarında şiddetli trafik kazası: Elektrik direği devrildi, yol trafiğe kapandı",
@@ -2886,30 +2797,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-9h1eqz"
-   ]
-  },
-  {
-   "id": "gh-a8f6pg",
-   "kat": "Kıbrıs",
-   "b": "Ercan Havalimanı işletmecisi Emrullah Turanlı ile hükümet arasında gerilim tırmanıyor",
-   "s": "T&T Havalimanı İşletmeciliği Yönetim Kurulu Başkanı Emrullah Turanlı, Başbakan Ünal Üstel ve Maliye Bakanı Özdemir Berova’yı devlet hazinesini zarara uğratmakla suçlarken, hükümet kanadından haciz uyarısı geldi.",
-   "p": [
-    "Ercan Havalimanı işletmecisi ve Taşyapı Yönetim Kurulu Başkanı Emrullah Turanlı, katıldığı bir YouTube programında Başbakan Ünal Üstel ve Maliye Bakanı Özdemir Berova’ya yönelik ağır ithamlarda bulundu. Turanlı, taksicilerden 15 yıldır kira bedeli alamadıklarını ve bu durumun siyasi müdahalelerden kaynaklandığını iddia etti. Taksicilerden alınacak gelirin yüzde 54’ünün devlete ödenmesi gerektiğini belirten Turanlı, seçimlerde oy kaygısıyla bu tahsilatın engellendiğini savundu.",
-    "Turanlı, söz konusu engellemeler nedeniyle devlet hazinesinin zarara uğratıldığını öne sürerek, “Aslında şimdi mahkemeler bu başbakanla maliye bakanını yargılaması lazım. Bak ikisini de yargılaması lazım. Çünkü devlet hazinesine zarar verdiler” ifadelerini kullandı. Başbakan Ünal Üstel’i sert bir dille eleştiren Turanlı, herhangi bir vergi borcu bulunmadığını vurguladı. Turanlı, Üstel’e yönelik “Yargıda hesaplaşacağız” mesajını iletti.",
-    "Turanlı’nın suçlamalarına yanıt veren Maliye Bakanı Özdemir Berova, denetimlerin ve bildirimlerin düzenli yapıldığını belirtti. Berova, “Gerek vergi gerek geçmiş borçlar alanında her türlü çalışmayı yaptık. Bu onların canını sıkmış olabilir” şeklinde konuştu. Başbakan Ünal Üstel ise T&T şirketinin borçlarını ödememesi durumunda yasal süreç olan haciz işlemlerinin başlatılacağını açıkladı.",
-    "Programda 2012 yılındaki Ercan Havalimanı ihale sürecine de değinen Turanlı, şirketi adına cironun yüzde 47,8’ini devlete ödeme taahhüdüyle ihaleyi kazandıklarını anlattı. İhale sürecinde rakip firmanın avukatlarının kendisinden çekilmesi karşılığında teminat mektubu bedelini ödemeyi teklif ettiğini iddia eden Turanlı, bu teklifi reddettiğini belirtti. Ayrıca havalimanının aradan geçen yıllara rağmen kendisine hâlâ tam olarak teslim edilmediğini öne sürdü.",
-    "Turanlı, havalimanının elektrik bağlantısı konusunda da geçmişte büyük sorunlar yaşadıklarını ve dönemin Türkiye Ulaştırma ve Altyapı Bakanı Adil Karaismailoğlu’nun müdahalesiyle sorunun çözüldüğünü ifade etti. Kendisinden birtakım taleplerde bulunulduğunu ve bu talepleri karşılamadığı için yaptırımlarla karşılaştığını iddia eden Turanlı, “Ya istediklerini vereceksin bunların ya da böyle yapıyorlar” dedi. Turanlı, havalimanının sadece yolcu taşımacılığı yapılan bir yer olmadığını belirterek konuya ilişkin detay vermekten kaçındı."
-   ],
-   "n": [
-    "Ercan Havalimanı’nın işletme süreçleri ve devletle olan mali ilişkilerindeki şeffaflık tartışmalarını gün yüzüne çıkarıyor.",
-    "Hükümet ile büyük bir yatırımcı arasındaki hukuki ve siyasi gerilimin, havalimanı operasyonlarına yansıma riskini ortaya koyuyor.",
-    "İhale süreçleri ve kamu kaynaklarının yönetimi konusundaki iddialar, kamuoyu nezdinde denetim mekanizmalarının önemini vurguluyor."
-   ],
-   "t": "2026-12-17T18:42:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155411.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "a8f6pg"
    ]
   },
   {
@@ -3005,30 +2892,6 @@
    ]
   },
   {
-   "id": "gh-nf9mw4",
-   "kat": "Kıbrıs",
-   "b": "Devrim Barçın'dan Çalışma Bakanı Hasipoğlu'na istihdam iddiaları",
-   "s": "CTP Milletvekili Devrim Barçın, Sosyal Hizmetler Dairesi'ndeki bir görevlendirmeyle ilgili usulsüzlük iddialarını belgeleriyle kamuoyuna duyurdu.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Milletvekili Devrim Barçın, sosyal medya üzerinden yaptığı bir açıklamayla Çalışma ve Sosyal Güvenlik Bakanı Oğuzhan Hasipoğlu’nu hedef alan iddialarda bulundu. Barçın, Bakanlık bünyesindeki istihdam süreçlerinde usulsüzlük yapıldığını öne sürerek konuyu gündeme taşıdı.",
-    "Barçın’ın iddialarına göre, 6 Ekim 2026 tarihinde geçici işçi statüsüyle Sosyal Hizmetler Dairesi Müdürlüğü’nde görevlendirilen G.M. isimli şahıs, 7 Aralık 2026 tarihine kadar devletten ihale alan özel bir şirkette çalışmaya ve maaş almaya devam etti. Milletvekili, elindeki belgelerin bu durumu kanıtladığını savundu.",
-    "Bakan Oğuzhan Hasipoğlu’nun imzasını taşıyan belgenin bir istihdam yazısı değil, görevlendirme yazısı olduğunu vurgulayan Barçın, ilgili kişinin 6 Ekim itibarıyla fiilen Bakanlık bünyesinde istihdam edilmiş durumda olduğunu ifade etti. Barçın, bu durumun yasal dayanaklarını sorguladı.",
-    "İddialarını derinleştiren Barçın, G.M.’nin istihdamı için zorunlu olan sağlık kurulu raporunun ancak 15 Aralık 2026 tarihinde alındığını belirtti. Söz konusu raporun görevlendirme tarihinden tam 70 gün sonra düzenlenmiş olması, Barçın tarafından dikkat çekici bir usulsüzlük olarak nitelendirildi.",
-    "Özel bir şirkette maaşlı çalışmaya devam eden ve sağlık kurulu raporu bulunmayan bir kişinin hangi hukuki gerekçeyle Sosyal Hizmetler Dairesi’nde görevlendirildiğini soran Barçın, elinde bu iddiaları destekleyen somut belgelerin bulunduğunu yineledi.",
-    "Yeni hükümet döneminde tüm istihdam süreçlerini mercek altına alacaklarını belirten Barçın, açıklamasını şu ifadelerle noktaladı: “Az kaldı! Hükümetimiz döneminde tüm bu istihdam süreçlerini inceleyecek, tespit edilen usulsüzlüklerin hesabını tek tek soracağız.”"
-   ],
-   "n": [
-    "Kamu kaynaklarının ve istihdam süreçlerinin şeffaflığı konusundaki denetim mekanizmalarının işleyişini sorgulatması.",
-    "Devlet kurumlarındaki görevlendirmelerde yasal prosedürlere uyulup uyulmadığına dair kamuoyu hassasiyeti yaratması."
-   ],
-   "t": "2026-12-17T18:28:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/01/gorsel-2026-01-05-140301758.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "nf9mw4"
-   ]
-  },
-  {
    "id": "gn-8i90ff",
    "kat": "Güney",
    "b": "Vasiliko terminali davası: İoannis Kontonis 16 milyon euroyu kötüye kullanmakla suçlanıyor",
@@ -3094,30 +2957,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-10q52uz"
-   ]
-  },
-  {
-   "id": "gh-hotn8w",
-   "kat": "Kıbrıs",
-   "b": "Gönyeli-Alayköy Belediyesi uluslararası bilimsel konferanslara ev sahipliği yaptı",
-   "s": "Gönyeli-Alayköy Belediyesi, 53 ülkeden 700'ü aşkın katılımcıyı ağırlayan iki büyük uluslararası çevre ve su yönetimi konferansına kapılarını açtı.",
-   "p": [
-    "Gönyeli-Alayköy Belediyesi, 6. Uluslararası Akdeniz Ülkelerinde Su Sorunları Konferansı ile 9. Uluslararası Doğal Kaynaklar ve Sürdürülebilir Çevre Yönetimi Konferansı’nın açılış programına ev sahipliği yaptı. Yenilenen konferans salonunda gerçekleştirilen bu organizasyon, 53 farklı ülkeden, 98 üniversiteden ve 40’ın üzerinde kurumdan 700’ü aşkın katılımcıyı bir araya getirdi.",
-    "Belediye Başkanı Hüseyin Amcaoğlu, konferansın uluslararası iş birliklerinin geliştirilmesi ve ortak sorunlara çözüm üretilmesi noktasında kritik bir rol oynadığını vurguladı. Göreve geldikleri ilk günden itibaren bilimin ve bilim insanlarının rehberliğini esas aldıklarını belirten Amcaoğlu, ikinci görev dönemine böyle anlamlı bir bilimsel buluşmayla başlamaktan duyduğu gururu ifade etti.",
-    "Konferans kapsamında yaptığı konuşmada kentin gelecek 30 yılına ışık tutacak su, yağmur suyu ve kanalizasyon master planı çalışmalarını detaylandıran Amcaoğlu, taşkın risklerine karşı yürütülen altyapı yatırımlarını ve doğal kaynakların korunmasına yönelik uygulamaları katılımcılarla paylaştı. Ülkenin su güvenliğinin önemine dikkat çeken Belediye Başkanı, olası olağanüstü durumlara karşı mutlaka alternatif bir su planının hazır olması gerektiğini belirtti.",
-    "Belediyecilik anlayışlarının uzun vadeli ve bilimsel temellere dayandığını kaydeden Amcaoğlu, \"Bizim için belediyecilik yalnızca bugün yapılan yatırımlardan ibaret değil. Bilimsel çalışmalarla geleceği planlamak, kaynaklarımızı doğru kullanmak ve gelecek nesillere daha yaşanabilir bir kent bırakmak da en önemli sorumluluklarımız arasında\" ifadelerini kullandı.",
-    "Amcaoğlu, organizasyonun gerçekleşmesine katkı sağlayan Yakın Doğu Üniversitesi İnşaat ve Çevre Mühendisliği Fakültesi Dekanı Prof. Dr. Hüseyin Gökçekuş ve Türk Dünyası Mühendisler ve Mimarlar Birliği Genel Başkanı Dr. İlyas Demirci başta olmak üzere, tüm bilim insanlarına ve belediye personeline teşekkürlerini iletti. Açıklamasını \"Bilimin rehberliğinde, kentimiz ve ülkemiz için üretmeye, çalışmaya kararlılıkla devam edeceğiz\" sözleriyle noktaladı."
-   ],
-   "n": [
-    "Kentin önümüzdeki 30 yıllık su ve altyapı geleceği için hazırlanan master planlarının kamuoyuyla paylaşılması.",
-    "Su güvenliği konusunda alternatif planların oluşturulmasının hayati öneminin bilimsel bir platformda vurgulanması.",
-    "Uluslararası iş birlikleriyle yerel yönetimlerin bilimsel veriler ışığında strateji geliştirmesinin teşvik edilmesi."
-   ],
-   "t": "2026-12-17T18:02:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/932508304-1485199350385686-6190076294817863395-n.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "hotn8w"
    ]
   },
   {
@@ -3774,31 +3613,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1bzg9fx"
-   ]
-  },
-  {
-   "id": "gh-ik2xh5",
-   "kat": "Kıbrıs",
-   "b": "Başbakan Üstel'den T&T Havalimanı İşletmeciliği'ne haciz uyarısı",
-   "s": "Başbakan Ünal Üstel, devletin alacaklarını tahsil etmek ve sözleşme yükümlülüklerini yerine getirtmek amacıyla T&T Havalimanı İşletmeciliği'ne karşı yasal süreçlerin başlatıldığını duyurdu.",
-   "p": [
-    "Ulusal Birlik Partisi (UBP) Genel Başkanı ve Başbakan Ünal Üstel, Ercan Havalimanı işletmecisi T&T Havalimanı İşletmeciliği ortağı Emrullah Turanlı’nın hükümete yönelik eleştirilerine yanıt verdi. Üstel, ülkeye yatırım yapmanın devlete karşı yükümlülükleri yerine getirmeme veya makamlara hakaret etme hakkı vermediğini belirterek, devletin hak ve menfaatlerini korumakta kararlı olduklarını vurguladı.",
-    "Sayıştay Başkanlığı talebiyle Eylül 2023’te başlatılan 2018-2024 dönemi denetimlerinde, şirketin taksit ödemelerine 16 ay geç başladığı ve ciro tutarlarının zamanında tahakkuk ettirilmediği tespit edildi. 19 Aralık 2025’te eksik yatırımlar kamu alacağına dönüştürülürken, 23 Kasım 2026 tarihinde şirkete borçların ödenmemesi durumunda haciz işlemlerinin başlatılacağı tebliğ edildi. Vergi Dairesinin şirket hesapları üzerindeki incelemeleri ise halen devam ediyor.",
-    "23 Ekim 2025 tarihinde Taşyapı ve T&T Havalimanı İşletmeciliği adına ayrı ayrı borç tahakkuk ettirildi. Euro cinsinden hesaplanan bu borçların yanı sıra, pandemi döneminde ödemesi alınmadan teslim edilen ithal mallara ilişkin evrakların da işleme alınmadığı belirlendi. Devletin ciro paylaşımındaki haklarını korumak adına yasal tahsilat süreci başlatıldı.",
-    "Denetleme Kurulu tarafından yapılan incelemelerde, otopark gelirlerinin yüzde 47,8’inin devlete beyan edilmediği ortaya çıktı. Şirketin alt yükleniciden aldığı payın sadece bir kısmını bildirdiği ve bu durumun devleti gelir kaybına uğrattığı tespit edildi. 22 Temmuz 2026’da yapılan uyarıya rağmen hesaplarda düzeltme yapılmaması üzerine geriye dönük hesaplamalar başlatıldı.",
-    "Ticari alanların kiralanmasında metrekare başına 15 Euro ile 500 Euro arasında değişen ciddi tutarsızlıklar saptandı. Bazı alanların piyasa değerinin çok altında kiralandığı ve sözleşmelerin Bakanlığa usulüne uygun iletilmediği belirlendi. Bu durum, havalimanının gerçek cirosunun gizlenmiş olabileceği şüphesini güçlendirdi.",
-    "Ünal Üstel, devletin alacaklarını takip etmenin hükümetin temel sorumluluğu olduğunu belirterek, “Bizim veremeyeceğimiz hiçbir hesap yoktur. Aynı şeffaflığı Sayın Turanlı’dan da bekliyoruz” ifadesini kullandı. Üstel, hakaretlere rağmen kamu kaynaklarını koruma görevinden geri adım atmayacaklarını yineledi."
-   ],
-   "n": [
-    "Ercan Havalimanı işletmecisi ile devlet arasındaki mali anlaşmazlıkların kamu alacakları üzerindeki etkisi netleşti.",
-    "Hükümetin, şirketlere yönelik denetim ve haciz gibi yasal yaptırımları uygulama konusundaki kararlılığı ortaya konuldu.",
-    "Havalimanı ticari alanlarındaki kira ve ciro beyanlarındaki usulsüzlük iddiaları, kamu kaynaklarının yönetimi açısından önem taşıyor."
-   ],
-   "t": "2026-12-17T16:05:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/v2normalhaberboyutu-ablonsuzkopyas-2026-12-17t164822753-1797518934.webp",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "ik2xh5"
    ]
   },
   {
