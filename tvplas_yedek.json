@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-18T03:22:10.065Z",
+ "guncel": "2026-12-18T03:51:46.865Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-109rpmd",
+   "kat": "Kıbrıs",
+   "b": "Dışişleri Bakanı Fidan, Kuzey Makedonya Başbakan Yardımcısı Sali ile bir araya geldi",
+   "s": "Dışişleri Bakanı Hakan Fidan, Kuzey Makedonya Başbakan Yardımcısı Sali ile resmi bir görüşme gerçekleştirdi.",
+   "p": [
+    "Dışişleri Bakanı Hakan Fidan, Kuzey Makedonya Başbakan Yardımcısı Sali ile bir araya geldi. Görüşme, iki ülke arasındaki diplomatik ilişkilerin güçlendirilmesi amacıyla gerçekleştirildi.",
+    "Toplantıda Türkiye ve Kuzey Makedonya arasındaki ikili ilişkilerin mevcut durumu ele alındı. Taraflar, bölgesel ve uluslararası konularda görüş alışverişinde bulundu.",
+    "Görüşmede ayrıca ekonomik ve siyasi iş birliği alanları değerlendirildi. İki ülke arasındaki stratejik ortaklığın önemi vurgulandı.",
+    "Diplomatik kaynaklardan edinilen bilgilere göre, taraflar karşılıklı ilişkilerin geliştirilmesi konusundaki kararlılıklarını yineledi. Görüşme, iki ülke arasındaki dostane ilişkilerin bir göstergesi olarak değerlendirildi."
+   ],
+   "n": [
+    "Türkiye ile Kuzey Makedonya arasındaki ikili ilişkilerin güncel durumunu yansıtır.",
+    "Bölgesel iş birliği ve diplomatik temasların seyrini anlamak açısından önem taşır."
+   ],
+   "t": "2026-12-18T03:34:02.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/hakan-fidan-sali-aa-2511642.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "109rpmd"
+   ]
+  },
   {
    "id": "gn-9ytghv",
    "kat": "Güney",
@@ -5143,29 +5165,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-ihd44n"
-   ]
-  },
-  {
-   "id": "gn-1u5yo02",
-   "kat": "Güney",
-   "b": "Dimitris Suglis'ten Dimitris Baros'a yönelik ağır iddialar",
-   "s": "Doğrudan Demokrasi Partisi milletvekili Dimitris Suglis, partisinden ayrıldığını açıklayan Dimitris Baros'un aslında daha önce ihraç edildiğini belirterek, Baros'un meclis ofisinde tehditkar davranışlarda bulunduğunu ve milletvekili Yannis Lauris'e saldırmaya çalıştığını öne sürdü.",
-   "p": [
-    "Doğrudan Demokrasi Partisi milletvekili Dimitris Suglis, partiden ayrıldığını duyuran Dimitris Baros hakkında ciddi iddialarda bulundu. Suglis, Baros'un ayrılık kararını açıklamadan önce parti yönetimi ve hukuk danışmanlarıyla yapılan görüşmeler neticesinde partiden ihraç edildiğini belirtti.",
-    "Suglis, Rum Temsilciler Meclisi'ndeki genel kurul toplantısının ardından Baros'un ofis katına gelerek kapıları yumrukladığını ve bağırdığını ifade etti. Suglis'in iddialarına göre, Baros o esnada milletvekili Yannis Lauris'e fiziksel saldırıda bulunmaya kalkıştı. Olayın büyümesi üzerine meclis güvenliğine haber verildiği ve iki polisin müdahalesiyle durumun kontrol altına alındığı aktarıldı.",
-    "Milletvekili Suglis, Baros'un ofisinde çalışan bir kadın parlamenter danışmanı oldukça korkmuş bir halde bulduğunu dile getirdi. Suglis, danışmanın kendisine Baros tarafından tehdit mesajları gönderildiğini ve kendisine karşı saldırgan bir tutum sergilendiğini anlattığını belirtti. Suglis, bu davranışların sadece söz konusu danışmana değil, diğer kadın meslektaşlara da yöneltildiğini ve taciz sınırlarını zorladığını iddia etti.",
-    "Suglis, Baros'un yaklaşık bir ay önce başka bir siyasi partiye geçme isteğini dile getirdiğini de açıkladı. Ayrıca Baros'un bütçe oylamalarına katılmadığını, yalnızca belirli bir partinin önergeleri söz konusu olduğunda meclis oturumlarına katıldığını savundu.",
-    "Suglis, Baros'un meclis güvenliği geldikten sonra sakinleştiğini ve durumu önemsizmiş gibi göstermeye çalıştığını ifade etti. Suglis, Baros'un davranışlarını eleştirerek, partinin kendisine altı ay boyunca destek olduğunu ancak bu süreçte yaşananların kabul edilemez olduğunu vurguladı."
-   ],
-   "n": [
-    "Siyasi bir partide yaşanan disiplin süreci ve ihraç tartışmalarının perde arkasını ortaya koymaktadır.",
-    "Meclis çatısı altında bir milletvekilinin diğerine ve personele yönelik şiddet ve taciz iddialarını içermesi açısından kamuoyu güvenliğini ilgilendirmektedir."
-   ],
-   "t": "2026-12-17T07:42:04.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/SOUGLIS_0.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1u5yo02"
    ]
   }
  ]
