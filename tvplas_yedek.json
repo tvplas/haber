@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-18T17:37:08.848Z",
+ "guncel": "2026-12-18T18:07:29.703Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-uv3wv1",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta çiftçilere mazot ve gübre desteği iki katına çıkarıldı",
+   "s": "Rum Yönetimi, tarımsal üretim maliyetlerini düşürmek amacıyla çiftçilere yönelik mazot ve gübre destek bütçesini 1,5 milyon Euro artırarak iki katına çıkardı.",
+   "p": [
+    "Rum Yönetimi, tarım sektöründeki üreticileri desteklemek amacıyla mevcut mazot ve gübre teşvik planlarına 1,5 milyon Euro tutarında ek kaynak ayırma kararı aldı. Karar, Rum Tarım, Kırsal Kalkınma ve Çevre Bakanı Hristos Senekis tarafından Bakanlar Kurulu toplantısının ardından kamuoyuna duyuruldu.",
+    "Bakan Senekis, Bakanlar Kurulu'nun bugün aldığı iki ayrı kararla, söz konusu iki destek planı için ayrılan fonların fiilen iki katına çıkarıldığını belirtti. Bu adımın, çiftçilerin karşı karşıya kaldığı yüksek üretim maliyetleri karşısında ekonomik desteklerini güçlendirmeyi hedeflediği ifade edildi.",
+    "Bakanlar Kurulu ayrıca, tanınmış Üretici Grupları ve Organizasyonlarının desteklenmesi için 150 bin Euro tutarında ek bir ödenek tahsis edilmesini onayladı. Bu yardım, tarımsal ürünlerin taşınması ve pazarlanması süreçlerinde kullanılan araçların yakıt maliyetlerinin bir kısmının karşılanmasını amaçlıyor.",
+    "Hristos Senekis, alınan bu kararların temel amacının üretimden ürünlerin pazara sunulmasına kadar tüm tedarik zincirindeki maliyetleri sınırlamak olduğunu vurguladı. Bakan, bu uygulamanın hem üreticilerin hem de tüketicilerin yararına olacağını kaydetti.",
+    "Bakan Senekis, Rum Yönetimi'nin uyguladığı sorumlu maliye politikasının, tarımsal gelirin sürekli olarak desteklenmesine ve özellikle ekonomik ve üretimsel zorlukların yaşandığı bu dönemde birincil sektörün sürdürülebilirliğinin sağlanmasına olanak tanıdığını belirtti."
+   ],
+   "n": [
+    "Tarımsal üretim maliyetlerindeki artışın gıda fiyatlarına yansımasının önüne geçilmesi hedefleniyor.",
+    "Üreticilerin ekonomik sürdürülebilirliği korunarak yerel tarım sektörünün desteklenmesi amaçlanıyor.",
+    "Tedarik zincirindeki maliyetlerin düşürülmesiyle hem üreticinin hem de tüketicinin korunması planlanıyor."
+   ],
+   "t": "2026-12-18T17:53:45.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/06/gewrgoii.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-uv3wv1"
+   ]
+  },
+  {
+   "id": "gn-r1xlz7",
+   "kat": "Güney",
+   "b": "Ünal Üstel'in müsteşarı hakkında rüşvet soruşturması kapsamında tutuklama kararı",
+   "s": "KKTC Başbakanı Ünal Üstel'in müsteşarı Berhan Ongan hakkında, yürütülen bir rüşvet soruşturması nedeniyle tutuklama emri çıkarıldı.",
+   "p": [
+    "Kuzey Kıbrıs'ta rüşvet iddialarıyla ilgili başlatılan bir soruşturma kapsamında, Başbakan Ünal Üstel'in müsteşarı Berhan Ongan hakkında tutuklama kararı alındı.",
+    "Bağımsız adlı haber kaynağının aktardığı bilgilere göre, polis ekipleri Ongan'ı ifade vermesi için emniyete çağırdı. Yapılan çağrının ardından Ongan hakkında tutuklama emri düzenlendi.",
+    "Berhan Ongan'ın Cumartesi günü mahkeme huzuruna çıkarılması bekleniyor. Yargı süreci, hakkındaki iddiaların netleşmesi açısından önem taşıyor.",
+    "Ongan, 6 Aralık tarihinde gerçekleştirilen erken genel seçimlerde Ulusal Birlik Partisi'nden milletvekili adayı olarak seçimlere katılmıştı."
+   ],
+   "n": [
+    "Üst düzey bir bürokratın rüşvet soruşturmasına dahil olması, kamu yönetimi ve şeffaflık açısından kritik bir gelişmedir.",
+    "Soruşturmanın siyasi bir figür olan Ongan'ın geçmiş seçim adaylığıyla da bağlantılı olması, kamuoyunda yakından takip edilmektedir."
+   ],
+   "t": "2026-12-18T17:51:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/930083488_41563459709911462_2068296506721599026_n.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-r1xlz7"
+   ]
+  },
   {
    "id": "gn-1qv3igf",
    "kat": "Güney",
@@ -5162,54 +5208,6 @@
    "gk": "Fotoğraf: Odatv",
    "u": [
     "1o6uxlq"
-   ]
-  },
-  {
-   "id": "gn-1ueznr9",
-   "kat": "Güney",
-   "b": "Pankıbrıs Kooperatif Holding hisse satış süresini Temmuz 2027'ye uzattı",
-   "s": "Pankıbrıs Kooperatif Holding ve Kooperatif Teşvik Şirketi, 42 milyon euroluk hisse arzı süresini, yatırımcı ilgisinin sınırlı kalması nedeniyle Temmuz 2027'ye kadar uzattı.",
-   "p": [
-    "Pankıbrıs Kooperatif Holding ve Kooperatif Teşvik Şirketi, hisse satış süresini Temmuz 2027'ye kadar uzatma kararı aldı. Şirket, bugüne kadar toplanan fonların sınırlı kaldığını belirterek, özel sektör yatırımını çekebilmek için kooperatif mevzuatında değişiklik yapılması gerekebileceği konusunda yatırımcıları uyardı. Söz konusu riskler ve revize edilen takvim, Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC) tarafından bu hafta onaylanan, 8 Temmuz 2026 tarihli izahnamenin ekinde açıklandı.",
-    "Bu girişim, yeni bir Pankıbrıs Kooperatif Şirketi (PSE) kurmayı ve Güney Kıbrıs'ta yeni bir kooperatif yapısı geliştirme çabalarının bir parçası olarak bunu bir kooperatif kredi kurumuna dönüştürmeyi hedefliyor. Halka arz, nakit abonelikler yoluyla sermaye artırmak amacıyla, her biri 1 euro nominal değer ve ihraç fiyatına sahip 42 milyon adede kadar yeni hissenin ihracını kapsıyor. Bu arz, 1 Aralık 2025 tarihinde yapılan şirket genel kurul toplantısında onaylanmıştı. Talep 42 milyon hisseyi aşarsa, ihraççı yönetim kurulu, şirketin onaylanmış sermayesini temsil eden 100 milyon hisseye kadar artış yapma hakkını saklı tutuyor.",
-    "Orijinal abonelik dönemi 22 Temmuz ile 16 Kasım 2026 tarihleri arasında gerçekleşmiş, ardından iki ulusal gazetede ve şirketin web sitesi ile aracı kurum Global Capital Securities and Financial Services'in sayfalarında yapılan duyurularla 16 Aralık'a kadar uzatılmıştı. Yeni izahname eki, 7 Temmuz 2027 tarihini yeni hisse başvuruları için son tarih olarak belirledi. İhraççı yönetim kurulunun 22 Temmuz 2027'ye kadar hisse ihracına karar vermesi beklenirken, tahsis mektuplarının 1 Ağustos'a kadar gönderilmesi planlanıyor. Hali hazırda başvuru yapmış olan yatırımcılar için 17 Aralık ile 21 Aralık 2026 tarihleri arasında, ödedikleri parayı geri talep edebilecekleri bir çekilme süresi tanındı.",
-    "İzahname eki, bugüne kadar sınırlı kalan yatırımcı ilgisini proje için önemli bir risk olarak tanımlıyor. Şirket, bugüne kadar alınan başvuruların genel fon toplama hedeflerine kıyasla sınırlı olduğunu ve bu durumun planlanan takvim içerisinde gerekli sermayenin toplanamamasına yol açabileceğini vurguluyor. Ayrıca, çekilme süreci sırasında önemli miktarda para iadesi yapılması durumunda, gerekli finansmanı sağlama yeteneğinin daha da zayıflayabileceği uyarısında bulunuluyor. Şirket, sürenin uzatılmasının yeterli talebi garanti etmediğini ve hedeflere ulaşılamamasının stratejik amaçları engelleyebileceğini belirtiyor.",
-    "Bir diğer zorluk ise kooperatif şirketlerini yöneten kurallardan kaynaklanıyor; mevcut yasalar, önerilen PSE'nin özel işletmelerden yatırım çekmesini kısıtlıyor. Mevcut Kooperatif Toplulukları Yasası uyarınca, kooperatif dışı kuruluşlara hisse ihracı yapılamıyor. PSE'nin özel düzenlemeleri, kooperatif dışı kuruluşların toplam hisse sahipliğini yüzde 49 ile sınırlandırırken, hiçbir kuruluşun yüzde 20'den fazla pay sahibi olamayacağını belirtiyor. Şirket, özel şirketlerin katılımına izin verilmesi için yasal değişikliklerin şart olduğunu ifade ediyor.",
-    "Yönetim kurulu, PSE'nin özel düzenlemelerinde değişiklik yaparak özel işletmelerin daha fazla katılımına olanak sağlamayı amaçlıyor, ancak bu değişiklikler Kooperatif Toplulukları Sicil Memuru'nun onayına tabi. Şirket, bu değişikliklerin zamanlaması ve uygulanmasının kendi kontrolü dışındaki faktörlere bağlı olduğu konusunda uyarıyor. Değişikliklerin onaylanmaması veya gecikmesi durumunda PSE, özel sermaye çekmekte zorlanabilir ve bu da ihraççının ihtiyaç duyduğu finansman miktarını artırabilir. CySEC, izahname ekini düzenleyici standartlara uygunluğu nedeniyle onayladığını ancak bunun ihraççıya veya hisselerin kalitesine bir onay anlamına gelmediğini belirtti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta kooperatif yapısının yeniden inşası sürecindeki finansal zorlukları ve yasal engelleri ortaya koymaktadır.",
-    "Yatırımcılar için hisse arzı sürecindeki riskleri ve geri çekilme haklarını içeren güncel bir bilgilendirme sunmaktadır."
-   ],
-   "t": "2026-12-18T06:30:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/02/coop-bank-synergatiki-synergatiko-sinergatiki-sinergatiko-co-op.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1ueznr9"
-   ]
-  },
-  {
-   "id": "gn-k4z1go",
-   "kat": "Güney",
-   "b": "Haralambos Theopemptu'dan Makarios Caddesi kararına tepki",
-   "s": "Eski milletvekili Haralambos Theopemptu, Lefkoşa'daki Makarios Caddesi'nin özel araç trafiğine kısmen açılması kararını eleştirerek, sürdürülebilir ulaşım planlarının parçalı bir şekilde uygulandığını savundu.",
-   "p": [
-    "Eski milletvekili ve Çevreciler Hareketi eski başkanı Haralambos Theopemptu, Lefkoşa Belediye Meclisi'nin Makarios Caddesi'nden belirli saatlerde ve tek yönlü olarak özel araçların geçişine izin verme kararını sert bir dille eleştirdi. Theopemptu, bu kararın sürdürülebilir ulaşım planlamasıyla bağdaşmadığını ve şehrin merkezini canlandırmak için otomobillere bel bağlamanın yanlış bir yaklaşım olduğunu ifade etti.",
-    "Theopemptu, geçmiş yıllarda sürdürülebilir ulaşım için milyonlarca avro harcandığını ancak bu çalışmaların bütüncül bir plan yerine \"parça parça\" uygulandığını belirtti. Büyük planın bisiklet kullanımı, yaya trafiği ve otobüs güzergahlarını kapsadığını hatırlatan Theopemptu, yapılan münferit müdahalelerin yeni sorunlar doğurduğuna dikkat çekti. Caddenin sadece araç trafiğine açılmasının ticari faaliyetleri artırmayacağını, sürücülerin yine de park yeri aramak zorunda kalacağını vurguladı.",
-    "Caddenin canlandırılması için yurt dışındaki örnekleri işaret eden Theopemptu; çiçek pazarları, el sanatları sergileri, sanatsal gösteriler ve müzik etkinlikleri gibi halkı bölgeye çekecek faaliyetlerin düzenlenmesi gerektiğini önerdi. Araç trafiğinin geri dönmesinin, kamusal alanın bu tür sosyal aktiviteler için kullanılma potansiyelini kısıtladığını savundu. Ayrıca, Makarios Caddesi'nin yeniden düzenlenmesi sırasında kesilen büyük ağaçların yerine dikilen genç fidanların yeterli gölge sağlamasının yıllar alacağını belirterek, tasarımın mevcut bitki örtüsüne göre yapılması gerektiğini ifade etti.",
-    "Avrupa Komisyonu'nun projeye sağlanan fonların geri istenebileceği yönündeki uyarısını hatırlatan Theopemptu, bu durumun ciddi bir risk teşkil ettiğini dile getirdi. Belediye Meclisi'nin aldığı kararın trafiğin tamamen açılması anlamına gelmediğini ancak yine de Avrupa Birliği kaynaklarının kullanımı açısından soru işaretleri yarattığını belirtti.",
-    "Lefkoşa merkezinin yaşadığı gerilemenin temel nedeninin Makarios Caddesi'nin araçlara kapatılması olmadığını savunan Theopemptu, şehir dışındaki büyük alışveriş merkezlerinin (mall) kurulmasının asıl etken olduğunu vurguladı. \"Burası önce mall yapıldığı için öldü, bunu kimse söylemiyor\" diyen Theopemptu, benzer şekilde Strovolos, Niki ve Akropolis caddelerinde araç trafiğini kolaylaştırmak adına yapılan müdahalelerin de ticari faaliyetlere zarar verdiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Lefkoşa'nın en işlek caddelerinden biri olan Makarios'taki trafik düzenlemesinin şehir ekonomisi ve sosyal yaşam üzerindeki etkilerini ortaya koymaktadır.",
-    "Avrupa Birliği fonlarıyla finanse edilen kentsel dönüşüm projelerinde, planlamaya uyulmaması durumunda yaşanabilecek mali yaptırım risklerine dikkat çekmektedir.",
-    "Şehir merkezlerinin alışveriş merkezleri karşısında yaşadığı dönüşüm ve bu süreçte uygulanan ulaşım politikalarının başarısı üzerine önemli bir tartışma sunmaktadır."
-   ],
-   "t": "2026-12-18T06:29:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577014/b_btheopemptou.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-k4z1go"
    ]
   }
  ]
