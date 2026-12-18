@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-18T06:35:57.649Z",
+ "guncel": "2026-12-18T06:52:39.503Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-333v86",
+   "kat": "Güney",
+   "b": "Limasol'da trafik kazası: Hendek içine düşen sürücüyü itfaiye kurtardı",
+   "s": "Limasol'un Aşağı Polemidya bölgesinde kontrolden çıkan bir araç hendek içine düştü. İtfaiye ekipleri tarafından araçtan çıkarılan kadın sürücü hastaneye kaldırıldı.",
+   "p": [
+    "Limasol bölgesindeki Aşağı Polemidya'da dün öğleden sonra meydana gelen trafik kazasında bir kadın sürücü zor anlar yaşadı. Kontrolünü kaybettiği aracıyla yoldan çıkan sürücü, aracın bir hendek içine düşmesi sonucu içeride mahsur kaldı.",
+    "İtfaiye ekiplerine saat 17.08'de ulaşan ihbar üzerine olay yerine derhal ekipler sevk edildi. İtfaiye birimleri, aracın hendek içinde hareketsiz kaldığı noktaya ulaşarak kurtarma operasyonunu başlattı.",
+    "Kurtarma çalışmalarına Limasol'daki Aziz Yuhanna 'Çavuş Vasilis Krokos' ve Monovolikos İtfaiye İstasyonlarından ekipler katıldı. İtfaiye ekipleri, özel kurtarma ekipmanları kullanarak araçta sıkışan kadın sürücüyü başarılı bir şekilde dışarı çıkardı.",
+    "Olay yerinde hazır bekleyen Ambulans Servisi ekiplerine teslim edilen sürücü, ilk müdahalenin ardından Limasol Genel Hastanesi Acil Servisi'ne kaldırıldı. Kazanın meydana geliş nedenlerine ilişkin soruşturma devam ediyor."
+   ],
+   "n": [
+    "Trafik güvenliği açısından sürücülerin dikkatli olması gereken bölgeler hakkında bilgilendirme sağlar.",
+    "Acil durum müdahale ekiplerinin kaza anındaki koordinasyonunu ve kurtarma süreçlerini gösterir."
+   ],
+   "t": "2026-12-18T06:44:38.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/05/pirosvestiki1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-333v86"
+   ]
+  },
+  {
+   "id": "gn-927c3z",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs semalarında görülen ışık hüzmesi heyecan yarattı",
+   "s": "Cuma sabahı Güney Kıbrıs semalarında görülen sıra dışı ışık hüzmesi, sosyal medyada büyük yankı uyandırdı. Olayın İsrail tarafından gerçekleştirilen bir füze tahrik sistemi denemesinden kaynaklandığı açıklandı.",
+   "p": [
+    "Cuma sabahı Güney Kıbrıs semalarında beliren sıra dışı ışık hüzmesi, vatandaşlar arasında merak ve endişeye yol açtı. Gökyüzünde ufuktan yüksek irtifalara doğru uzanan parlak bir iz, adanın birçok farklı bölgesinden net bir şekilde gözlemlendi.",
+    "Sosyal medya platformlarında paylaşılan görüntülerde, bir füze egzoz bulutunu andıran bu parlak oluşumun, vatandaşlar tarafından yoğun bir şekilde tartışıldığı görüldü. Işık hüzmesinin sadece Güney Kıbrıs'ta değil, Lübnan semalarında da fark edildiği bildirildi.",
+    "İsrail Savunma Bakanlığı, söz konusu görüntünün İsrail tarafından gerçekleştirilen planlı bir füze tahrik sistemi denemesinden kaynaklandığını doğruladı. Bakanlık, denemenin ilgili savunma makamlarının planlaması doğrultusunda yapıldığını belirtti ancak hangi spesifik sistemin test edildiğine dair detay vermedi.",
+    "İsrail merkezli Ynet haber sitesine göre, bu durum sadece Kıbrıs ve Lübnan'da değil, İsrail'in merkezindeki sakinler arasında da kısa süreli bir endişe yarattı. Bölge halkı, görüntünün bir güvenlik olayıyla bağlantılı olabileceğinden şüphelenerek korku yaşadı.",
+    "Gerçekleşen bu deneme, İsrail Savunma Bakanlığı ve İsrail Havacılık ve Uzay Sanayii'nin (Israel Aerospace Industries) gelişmiş Arrow 4 füze savunma sisteminin ilk uçuş testini başarıyla tamamladığını duyurmasından sadece birkaç hafta sonra gerçekleşti. Füze tahrik teknolojisinin hem askeri hem de sivil amaçlarla, özellikle uydu fırlatma ve füze sistemi geliştirme süreçlerinde kullanıldığı biliniyor.",
+    "İsrail makamları, Cuma günü gerçekleştirilen testin tam olarak hangi sisteme ait olduğu konusunda resmi bir açıklama yapmaktan kaçındı. Olayın ardından sosyal medyada paylaşılan çok sayıda görsel ve video, bölgedeki vatandaşların konuya olan yoğun ilgisini gözler önüne serdi."
+   ],
+   "n": [
+    "Bölgedeki askeri hareketliliğin sivil halk üzerindeki etkilerini ve güvenlik algısını göstermesi açısından önem taşımaktadır.",
+    "İsrail'in füze teknolojisi denemelerinin coğrafi olarak geniş bir alanda (Kıbrıs, Lübnan, İsrail) gözlemlenebilir olması, bölgesel güvenlik dinamiklerinin şeffaflığı açısından dikkat çekicidir."
+   ],
+   "t": "2026-12-18T06:36:35.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/periergo-ston-ourano.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-927c3z"
+   ]
+  },
   {
    "id": "gn-z3tfxm",
    "kat": "Güney",
@@ -25,6 +71,29 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-z3tfxm"
+   ]
+  },
+  {
+   "id": "gh-1o6uxlq",
+   "kat": "Kıbrıs",
+   "b": "52 yıl sonra gelen acı haber: 12 Kıbrıslı Türk'ün kimlikleri tespit edildi",
+   "s": "1974 yılındaki olaylarda kaybolan 12 Kıbrıslı Türk'ün kimlikleri, yürütülen çalışmalar sonucunda 52 yıl sonra belirlendi.",
+   "p": [
+    "Kıbrıs'ta 1974 yılında yaşanan olaylar sırasında kaybolan ve uzun süredir haber alınamayan 12 Kıbrıslı Türk'ün kimlik bilgileri netleşti. Aradan geçen 52 yılın ardından yapılan bilimsel çalışmalar ve yürütülen süreçler sonucunda, kayıp şahısların kimlikleri kesin olarak tespit edildi.",
+    "Kimlik tespiti çalışmaları, bölgedeki kayıp şahısların akıbetini aydınlatmak amacıyla yürütülen kapsamlı bir sürecin parçası olarak gerçekleştirildi. Yıllardır yakınlarından haber bekleyen aileler için bu gelişme, uzun süren belirsizliğin ardından gelen acı bir veda niteliği taşıyor.",
+    "Tespit edilen 12 kişinin kimlik bilgileri, ailelerine ve ilgili makamlara resmen bildirildi. Bu süreç, bölgedeki kayıp şahıslar dosyası kapsamında atılan önemli adımlardan biri olarak kaydedildi.",
+    "52 yıllık bekleyişin ardından gelen bu sonuç, Kıbrıs'taki kayıp şahıslar meselesinin insani boyutunu bir kez daha gözler önüne serdi. Kimlikleri belirlenen şahıslar için önümüzdeki günlerde gerekli defin işlemlerinin yapılması bekleniyor."
+   ],
+   "n": [
+    "1974 yılından bu yana süregelen kayıp şahıslar meselesinde önemli bir belirsizliğin daha sonuna gelindi.",
+    "Ailelerin yıllardır süren bekleyişi, kimlik tespitiyle birlikte yerini hüzünlü bir kabullenişe bıraktı.",
+    "Bölgedeki toplumsal hafıza ve geçmişle yüzleşme süreçleri açısından kritik bir gelişme yaşandı."
+   ],
+   "t": "2026-12-18T06:30:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.4-kutrE7XPKqlQzxYRDKoQ&pid=News",
+   "gk": "Fotoğraf: Odatv",
+   "u": [
+    "1o6uxlq"
    ]
   },
   {
@@ -52,6 +121,30 @@
    ]
   },
   {
+   "id": "gn-k4z1go",
+   "kat": "Güney",
+   "b": "Haralambos Theopemptu'dan Makarios Caddesi kararına tepki",
+   "s": "Eski milletvekili Haralambos Theopemptu, Lefkoşa'daki Makarios Caddesi'nin özel araç trafiğine kısmen açılması kararını eleştirerek, sürdürülebilir ulaşım planlarının parçalı bir şekilde uygulandığını savundu.",
+   "p": [
+    "Eski milletvekili ve Çevreciler Hareketi eski başkanı Haralambos Theopemptu, Lefkoşa Belediye Meclisi'nin Makarios Caddesi'nden belirli saatlerde ve tek yönlü olarak özel araçların geçişine izin verme kararını sert bir dille eleştirdi. Theopemptu, bu kararın sürdürülebilir ulaşım planlamasıyla bağdaşmadığını ve şehrin merkezini canlandırmak için otomobillere bel bağlamanın yanlış bir yaklaşım olduğunu ifade etti.",
+    "Theopemptu, geçmiş yıllarda sürdürülebilir ulaşım için milyonlarca avro harcandığını ancak bu çalışmaların bütüncül bir plan yerine \"parça parça\" uygulandığını belirtti. Büyük planın bisiklet kullanımı, yaya trafiği ve otobüs güzergahlarını kapsadığını hatırlatan Theopemptu, yapılan münferit müdahalelerin yeni sorunlar doğurduğuna dikkat çekti. Caddenin sadece araç trafiğine açılmasının ticari faaliyetleri artırmayacağını, sürücülerin yine de park yeri aramak zorunda kalacağını vurguladı.",
+    "Caddenin canlandırılması için yurt dışındaki örnekleri işaret eden Theopemptu; çiçek pazarları, el sanatları sergileri, sanatsal gösteriler ve müzik etkinlikleri gibi halkı bölgeye çekecek faaliyetlerin düzenlenmesi gerektiğini önerdi. Araç trafiğinin geri dönmesinin, kamusal alanın bu tür sosyal aktiviteler için kullanılma potansiyelini kısıtladığını savundu. Ayrıca, Makarios Caddesi'nin yeniden düzenlenmesi sırasında kesilen büyük ağaçların yerine dikilen genç fidanların yeterli gölge sağlamasının yıllar alacağını belirterek, tasarımın mevcut bitki örtüsüne göre yapılması gerektiğini ifade etti.",
+    "Avrupa Komisyonu'nun projeye sağlanan fonların geri istenebileceği yönündeki uyarısını hatırlatan Theopemptu, bu durumun ciddi bir risk teşkil ettiğini dile getirdi. Belediye Meclisi'nin aldığı kararın trafiğin tamamen açılması anlamına gelmediğini ancak yine de Avrupa Birliği kaynaklarının kullanımı açısından soru işaretleri yarattığını belirtti.",
+    "Lefkoşa merkezinin yaşadığı gerilemenin temel nedeninin Makarios Caddesi'nin araçlara kapatılması olmadığını savunan Theopemptu, şehir dışındaki büyük alışveriş merkezlerinin (mall) kurulmasının asıl etken olduğunu vurguladı. \"Burası önce mall yapıldığı için öldü, bunu kimse söylemiyor\" diyen Theopemptu, benzer şekilde Strovolos, Niki ve Akropolis caddelerinde araç trafiğini kolaylaştırmak adına yapılan müdahalelerin de ticari faaliyetlere zarar verdiğini sözlerine ekledi."
+   ],
+   "n": [
+    "Lefkoşa'nın en işlek caddelerinden biri olan Makarios'taki trafik düzenlemesinin şehir ekonomisi ve sosyal yaşam üzerindeki etkilerini ortaya koymaktadır.",
+    "Avrupa Birliği fonlarıyla finanse edilen kentsel dönüşüm projelerinde, planlamaya uyulmaması durumunda yaşanabilecek mali yaptırım risklerine dikkat çekmektedir.",
+    "Şehir merkezlerinin alışveriş merkezleri karşısında yaşadığı dönüşüm ve bu süreçte uygulanan ulaşım politikalarının başarısı üzerine önemli bir tartışma sunmaktadır."
+   ],
+   "t": "2026-12-18T06:29:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577014/b_btheopemptou.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-k4z1go"
+   ]
+  },
+  {
    "id": "gn-wv2ewl",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta Joker oyununda büyük ikramiye devretti",
@@ -71,6 +164,51 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-wv2ewl"
+   ]
+  },
+  {
+   "id": "gh-jl92mc",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de hava durumu: Sıcaklıklar düşüyor, don uyarısı geldi",
+   "s": "Meteoroloji Dairesi, 18 Aralık Cuma günü için hava tahminlerini açıkladı. Bölge genelinde soğuk ve nemli hava etkili olurken, sabah saatlerinde don riski bulunuyor.",
+   "p": [
+    "Meteoroloji Dairesi tarafından yayımlanan 17-23 Aralık haftalık hava tahmin raporuna göre, Kuzey Kıbrıs Türk Cumhuriyeti genelinde yüksek basınç sistemi etkisini sürdürüyor. Bölge, bu sistemle birlikte soğuk ve nispeten nemli bir hava kütlesinin etkisi altında kalmaya devam edecek.",
+    "18 Aralık Cuma günü için yapılan tahminlere göre, gökyüzünün az bulutlu bir seyir izlemesi bekleniyor. Sabahın erken saatlerinde ise hava sıcaklıklarının düşmesiyle birlikte yer yer hafif don olaylarının yaşanabileceği öngörülüyor.",
+    "Gün içerisindeki en yüksek hava sıcaklıkları iç kesimlerde 15 ile 18 derece, sahillerde 17 ile 20 derece ve dağlık kesimlerde 9 ile 12 derece arasında seyredecek. Sıcaklık değerleri bölgelere göre farklılık göstererek mevsim normallerinde kalacak.",
+    "Gece saatlerinde beklenen en düşük sıcaklıklar ise iç kesimlerde 1 ile 4 derece, sahillerde 8 ile 11 derece seviyelerinde olacak. Dağlık kesimlerde ise sıcaklıkların 0 ile 3 dereceye kadar düşmesi bekleniyor.",
+    "Hava tahmin raporunda rüzgarın durumuyla ilgili de bilgiler paylaşıldı. Rüzgarın genellikle kuzey ve doğu yönlerden orta kuvvette esmesi, ancak zaman zaman kuvvetli rüzgarların etkili olması tahmin ediliyor."
+   ],
+   "n": [
+    "Sabah saatlerinde görülebilecek don olayı nedeniyle sürücülerin ve vatandaşların tedbirli olması önem taşıyor.",
+    "Sıcaklık düşüşleri ve kuvvetli rüzgar beklentisi, dış mekan faaliyetleri planlayanlar için kritik bir uyarı niteliği taşıyor."
+   ],
+   "t": "2026-12-18T06:25:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/03/hava-durumu-kktc-lefkosa-girne-gazimagusa.webp",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "jl92mc"
+   ]
+  },
+  {
+   "id": "gh-168eahn",
+   "kat": "Kıbrıs",
+   "b": "Cumhurbaşkanı Erhürman seçim sonrası siyasi parti heyetlerini kabul ediyor",
+   "s": "Cumhurbaşkanı Tufan Erhürman, 18 Aralık Cuma günü Cumhuriyet Meclisi'nde yer alan beş siyasi partinin heyetleriyle bir araya gelerek seçim sonrası süreci değerlendirecek.",
+   "p": [
+    "Cumhurbaşkanı Tufan Erhürman, 18 Aralık Cuma günü yoğun bir diplomasi trafiğine hazırlanıyor. Erhürman, Cumhuriyet Meclisi’nde temsil hakkı kazanan beş farklı siyasi partinin heyetlerini kabul ederek görüşmeler gerçekleştirecek.",
+    "Seçimlerin tamamlanmasının ardından başlatılan bu temaslar kapsamında, Cumhurbaşkanı Erhürman siyasi parti temsilcileriyle ayrı ayrı bir araya gelecek. Görüşmelerin temel gündem maddesini seçim sonrası süreç oluşturacak.",
+    "Söz konusu görüşmeler dizisi saat 10.00 itibarıyla başlayacak. Programın detaylarına göre, saat 11.00’de Toplumcu Demokrasi Partisi (TDP) heyeti kabul edilecek.",
+    "Cumhurbaşkanı Erhürman, bu toplantılar aracılığıyla seçim sonuçlarının ardından oluşan yeni siyasi tabloyu ve önümüzdeki döneme dair izlenecek yol haritasını parti temsilcileriyle masaya yatıracak."
+   ],
+   "n": [
+    "Seçim sonrası hükümet kurma veya meclis işleyişi süreçlerine dair ilk resmi temasları temsil eder.",
+    "Siyasi partilerin yeni dönemdeki tutumlarını ve beklentilerini doğrudan Cumhurbaşkanlığı makamına iletmelerine olanak tanır."
+   ],
+   "t": "2026-12-18T06:22:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/erhurmandan-bes-parti-heyeti-toplantisi-1.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "168eahn"
    ]
   },
   {
@@ -95,6 +233,28 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-693wfy"
+   ]
+  },
+  {
+   "id": "gn-1j4egee",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs semalarında gizemli ışık: Sosyal medyada gündem oldu",
+   "s": "Cuma sabahı Güney Kıbrıs semalarında görülen alışılmadık ışık izi, vatandaşlar arasında merak uyandırdı.",
+   "p": [
+    "Güney Kıbrıs genelinde 18 Aralık 2026 Cuma sabahı saat 06:28 sularında gökyüzünde beliren parlak bir ışık izi, sosyal medya platformlarında geniş yankı uyandırdı. Vatandaşlar tarafından paylaşılan çok sayıda fotoğraf ve video, gökyüzünde ufuktan başlayarak yüksek irtifalara doğru uzanan belirgin bir ışık formasyonunu gözler önüne serdi.",
+    "Görüntülerin yayılmasıyla birlikte olayın kaynağına dair çeşitli sorular gündeme geldi. Özellikle Latsia ve Geri bölgelerinin güneydoğusunda yüksek hızla ilerleyen ve ardından kaybolan bu ışık izi, bölge sakinleri arasında kısa süreli bir şaşkınlığa neden oldu. Benzer görüntüler Limasol gibi farklı yerleşim birimlerinden de kaydedildi.",
+    "Meteoroloji sitesi Kitasweather, söz konusu fenomenin nedenine ilişkin bir açıklama yaptı. Yapılan değerlendirmede, gökyüzündeki bu alışılmadık görüntünün İsrail tarafından gerçekleştirilen planlı bir füze itki sistemi test fırlatmasından kaynaklandığı belirtildi.",
+    "Konuyla ilgili olarak Güney Kıbrıs Polisi de bir açıklama yapma gereği duydu. Emniyet birimleri, şu ana kadar söz konusu olayla ilgili kendilerine ulaşan herhangi bir resmi bilgi veya bulgu bulunmadığını ifade etti."
+   ],
+   "n": [
+    "Bölge semalarında görülen sıra dışı hava olaylarının kaynağının belirlenmesi.",
+    "Komşu ülkelerdeki askeri faaliyetlerin Güney Kıbrıs üzerindeki yansımalarının anlaşılması."
+   ],
+   "t": "2026-12-18T06:16:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577005/uranos_mysthrio.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1j4egee"
    ]
   },
   {
@@ -5004,172 +5164,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-14c81zj"
-   ]
-  },
-  {
-   "id": "gn-3vvgh6",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta hane halkı yaşam standartları AB ortalamasına yaklaştı",
-   "s": "Eurostat verilerine göre Güney Kıbrıs, 2025 yılında kişi başına düşen gerçek bireysel tüketimde AB ortalamasının yüzde 99'una ulaşarak Avrupa standartlarına oldukça yaklaştı.",
-   "p": [
-    "Eurostat tarafından yayımlanan 2025 yılı verileri, Güney Kıbrıs'taki hane halkı maddi refahının Avrupa Birliği (AB) ortalamasıyla neredeyse aynı seviyeye geldiğini ortaya koydu. Kişi başına düşen gerçek bireysel tüketim (AIC) oranı, AB ortalamasının yüzde 99'u olarak kaydedildi. Bu sonuç, Güney Kıbrıs'ın hane halkı tüketim seviyeleri açısından Avrupa genelindeki referans noktasına oldukça yakın bir konumda olduğunu gösteriyor.",
-    "Gerçek bireysel tüketim, sadece hane halkı harcamalarını değil, aynı zamanda devlet veya kâr amacı gütmeyen kuruluşlar tarafından sağlanan mal ve hizmetleri de kapsayan geniş bir refah göstergesidir. Satın alma gücü standartları (PPS) kullanılarak hesaplanan bu veriler, ülkeler arasındaki fiyat düzeyi farklılıklarını da hesaba katıyor. AB genelinde bu oran yüzde 72 ile yüzde 138 arasında değişirken, Güney Kıbrıs'ın yüzde 99'luk performansı dikkat çekici bir dengeye işaret ediyor.",
-    "Komşu ülke Yunanistan ise bu alanda AB ortalamasının yüzde 17 altında kalarak yüzde 83'lük bir seviyede yer aldı. Bu durum, aynı coğrafi bölgede yer alan iki ülke arasında hane halkı tüketim düzeyleri açısından belirgin bir fark olduğunu gözler önüne seriyor. AB genelinde 9 ülke, 2025 yılında kişi başına düşen gerçek bireysel tüketimde AB ortalamasını yakaladı veya üzerine çıktı.",
-    "Lüksemburg, AB ortalamasının yüzde 38 üzerinde kalarak listenin başında yer alırken, onu yüzde 23 ile Almanya ve yüzde 18 ile Hollanda takip etti. Listenin en alt sıralarında ise yüzde 28 ile Macaristan, yüzde 27 ile Letonya ve yüzde 25 ile Bulgaristan ile Estonya yer aldı. Eurostat, ekonomik faaliyetleri ölçen kişi başına düşen gayrisafi yurt içi hasıla (GSYH) verilerini de inceleyerek, ekonomik çıktının her zaman doğrudan hane halkı refahına yansımadığını vurguladı.",
-    "Satın alma gücü pariteleri (PPP) verileri, 2019-2025 yılları arasında Güney Kıbrıs ve Yunanistan'ın AB referans değeri olan 1.00'in altında kaldığını gösterdi. Güney Kıbrıs, 2025 yılında 0.90'lık bir PPP değerine ulaşarak önceki yıllara göre bir toparlanma sergiledi. Yunanistan ise aynı dönemde 0.80'lik bir değerle, Güney Kıbrıs'ın da gerisinde kalarak düşüş eğilimini sürdürdü."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın hane halkı tüketiminin AB ortalamasına yaklaşması, bölgedeki yaşam standartlarının Avrupa genelindeki ekonomik dengelerle uyumlu hale geldiğini gösteriyor.",
-    "Ekonomik çıktı (GSYH) ile hane halkı refahı (AIC) arasındaki farkın anlaşılması, vatandaşların gerçek alım gücünü değerlendirmek açısından kritik bir ayrım sunuyor.",
-    "Satın alma gücü paritesi verileri, Güney Kıbrıs'ın fiyat düzeyi ve ekonomik kapasitesinin AB ortalamasına göre konumunu netleştiriyor."
-   ],
-   "t": "2026-12-17T12:38:51.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/03/euro-cash-money-note-salary-wage-inflation-wallet.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-3vvgh6"
-   ]
-  },
-  {
-   "id": "gn-1e7y2oh",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ın Schengen süreci: Teknik değerlendirme olumlu sonuçlandı",
-   "s": "Güney Kıbrıs'ın Schengen bölgesine katılımı için teknik değerlendirme süreci başarıyla tamamlandı; gözler üye devletlerin nihai kararına çevrildi.",
-   "p": [
-    "Rum Dışişleri Bakanlığı Schengen ve Konsolosluk İşleri Direktörü Filippa Karsera Hristodulidi, Rum Temsilciler Meclisi Dışişleri Komitesi'nde yaptığı açıklamada, Güney Kıbrıs'ın Schengen bölgesine katılım süreciyle ilgili güncel bilgileri paylaştı. Hristodulidi, teknik değerlendirmenin olumlu sonuçlandığını ve şu an itibarıyla hiçbir Avrupa Birliği üye devletinin siyasi bir itirazının bulunmadığını belirtti. \"Tüm ülkeler Güney Kıbrıs'ın girmesini istiyor\" diyen Hristodulidi, teknokratların önerilen modelin işleyişine ikna olmaları gerektiğini vurguladı.",
-    "Güney Kıbrıs hükümetinin katılımı bir öncelik olarak belirlediğini ifade eden Hristodulidi, çalışmaların 2027 yılında da devam edeceğini ancak nihai kararın 29 üye devletin süreciyle bağlantılı olması nedeniyle kesin bir takvim verilemeyeceğini kaydetti. Güney Kıbrıs, Schengen Bilgi Sistemi'ne Temmuz 2023'te erişim sağlamış, Aralık 2025'te ise kapsamlı uzman ziyaretlerinin ardından nihai değerlendirme süreci tamamlanmıştı. Avrupa Komisyonu, Aralık ayı başında Güney Kıbrıs'ın tüm şartları karşıladığını duyururken, Yeşil Hat ve İngiliz Üsleri ile ilgili iki konunun düzenlenmesi gerektiğini belirtmişti.",
-    "Yeşil Hat, Güney Kıbrıs'ın iç bölgesi olarak değerlendirilmekte ve dış sınır olarak kabul edilmemektedir. Avrupa Komisyonu, Yeşil Hat Tüzüğü ile uyumlu olacak ek bir yasal araç önerisinde bulunarak, mevcut kontrollerin yasal güvence altına alınmasını talep etti. Hristodulidi, bu yeni aracın Yeşil Hat'tın statüsünü değiştirmeyeceğini ve ateşkes hattını dış sınıra dönüştürmeyeceğini belirterek, Kıbrıslı Türklerin birinci derece yakınları için sağlanan insani kolaylıkların devam edeceğini ifade etti.",
-    "İngiliz Üsleri bölgesindeki Pergamos ve Strovilya geçiş noktalarında ise Birleşik Krallık ile operasyonel düzenlemeler üzerinde uzlaşıya varıldı. Daha önce sadece serbest bölgelere girişte yapılan kontroller, artık diğer geçiş noktalarıyla uyumlu hale getirilerek çıkışlarda da uygulanacak. İngiliz Üsleri Schengen bölgesine dahil edilmeyecek; ancak bölgede çalışan İngiliz personeli ve aileleri için özel istisnalar öngörülecek. Hristodulidi, bu düzenlemelerin iç güvenliği önemli ölçüde güçlendireceğini belirtti.",
-    "AKEL milletvekili Yorgos Lukaidis'in, Güney Kıbrıs'ın 'yarım Schengen' uygulayıp uygulamayacağına dair sorusuna yanıt veren Hristodulidi, bu tanımlamayı reddederek katılımın tam olacağını vurguladı. Kıbrıslıların ve diğer Avrupalı vatandaşların Schengen haklarından tam olarak yararlanacağını belirten yetkili, ek kontrollerin sadece yolcu kimlik doğrulaması ve Yeşil Hat'tın özel durumu nedeniyle gerekli olan esnekliğin korunması amacıyla yapıldığını açıkladı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Schengen bölgesine dahil olması, AB içinde serbest dolaşım haklarının tam olarak kullanılmasını sağlayacak.",
-    "Yeşil Hat ve İngiliz Üsleri'ndeki yeni denetim mekanizmaları, bölgedeki güvenlik protokollerinin güncellenmesi açısından kritik önem taşıyor."
-   ],
-   "t": "2026-12-17T12:34:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576624/shengen_senghken.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1e7y2oh"
-   ]
-  },
-  {
-   "id": "gn-1gr0767",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ın Schengen bölgesine katılım süreci ilerliyor",
-   "s": "Rum Dışişleri Bakanlığı yetkilisi Filippa Karsera Hristodulidi, Güney Kıbrıs'ın Schengen bölgesine katılımı konusunda AB üyesi ülkelerden siyasi bir itiraz gelmediğini açıkladı.",
-   "p": [
-    "Rum Dışişleri Bakanlığı Schengen ve Konsolosluk İşleri Müdürü Filippa Karsera Hristodulidi, Rum Temsilciler Meclisi Dışişleri Komitesi'ne yaptığı bilgilendirmede, Güney Kıbrıs'ın Schengen bölgesine katılım sürecinin olumlu ilerlediğini belirtti. Hristodulidi, teknik değerlendirme aşamasının başarıyla tamamlandığını ve sürecin şu anda üye ülkelerin nihai karar aşamasında olduğunu ifade etti.",
-    "Hristodulidi, \"Hiçbir ülkeden siyasi bir itiraz yok, tüm ülkeler Kıbrıs'ın girmesini istiyor\" diyerek, sürecin teknik detaylarının netleştirilmesi için çalışmaların sürdüğünü vurguladı. Avrupa Komisyonu'nun olumlu değerlendirmesinin ardından Rum Dışişleri Bakanlığı, Göç Müsteşarlığı ve Polis teşkilatının üye ülkelerle temaslarını yoğunlaştırdığı belirtildi.",
-    "Güney Kıbrıs'ın Schengen Bilgi Sistemi'ne Temmuz 2023'te erişim sağladığını hatırlatan Hristodulidi, nihai değerlendirmenin Aralık 2025'te tamamlandığını kaydetti. Avrupa Komisyonu, Aralık ayı başında Güney Kıbrıs'ın tüm şartları karşıladığını duyurmuş, ancak Yeşil Hat ve İngiliz Üsleri ile ilgili iki konunun açıklığa kavuşturulması gerektiğini belirtmişti.",
-    "Yeşil Hat ile ilgili olarak Hristodulidi, hattın AB dış sınırı olarak değil, Güney Kıbrıs'ın iç bölgesi olarak değerlendirildiğini açıkladı. Yeşil Hat Tüzüğü ile uyumlu ek bir hukuki araç üzerinde çalışıldığını belirten yetkili, bu düzenlemenin hattın statüsünü değiştirmeyeceğini ve Kıbrıs sorunu çözülene kadar mevcut kontrollerin yasal güvence altına alınacağını ifade etti. Ayrıca, Kıbrıslı Türklerin birinci derece yakınlarının insani gerekçelerle geçiş yapmaya devam edebileceği, ancak bu durumun Schengen bölgesine seyahat hakkı sağlamayacağı vurgulandı.",
-    "İngiliz Üsleri bölgesindeki Pergamos ve Strovilya geçiş noktaları için Birleşik Krallık ile yeni operasyonel düzenlemeler üzerinde anlaşıldı. Bu düzenlemelerle, diğer geçiş noktalarındakine benzer şekilde, geçiş yapanların kimlik bilgilerinin Rum Polisi sistemine iletilmesi sağlanacak. Hristodulidi, bu adımların iç güvenliği güçlendireceğini ve İngiliz Üsleri'nin Schengen bölgesine dahil olmayacağını belirtti.",
-    "AKEL Milletvekili Yorgos Lukaidis'in \"yarım Schengen\" iddialarına yanıt veren Hristodulidi, katılımın tam olacağını ve AB vatandaşlarının tüm Schengen haklarından yararlanacağını söyledi. Hristodulidi, 2027 yılında da çabaların süreceğini, ancak nihai kararın 29 üye ülkenin süreciyle bağlantılı olduğunu sözlerine ekledi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Schengen bölgesine katılımı, AB içinde serbest dolaşım ve sınır güvenliği standartlarının değişmesi anlamına geliyor.",
-    "Yeşil Hat ve İngiliz Üsleri'ne yönelik yeni düzenlemeler, adadaki geçiş prosedürlerinin gelecekte nasıl işleyeceğine dair kritik bilgiler içeriyor.",
-    "Sürecin 2027 yılına sarkması, Güney Kıbrıs'ın AB entegrasyonu takvimindeki güncel durumu yansıtıyor."
-   ],
-   "t": "2026-12-17T12:31:18.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/schengen_entaksi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1gr0767"
-   ]
-  },
-  {
-   "id": "gn-12lyw3l",
-   "kat": "Güney",
-   "b": "Baf'ta ihtiyaç sahibi erlere Noel öncesi maddi destek",
-   "s": "Kıbrıs Ulusal Muhafız Ordusu erlerinin anneleri ve yakınlarından oluşan komite, Baf'taki ihtiyaç sahibi askerlere Noel öncesinde maddi yardımda bulundu.",
-   "p": [
-    "Kıbrıs Ulusal Muhafız Ordusu Erlerinin Anneleri ve Yakınları Komitesi (PEMSE), sosyal sorumluluk çalışmaları kapsamında ihtiyaç sahibi erlere ve onların temel gereksinimlerine yönelik maddi destek sağlamaya devam ediyor. Bu kapsamda, PEMSE Baf Başkanı Eleni Evripidu, komite üyeleri Meri Lambru ve Hriso Pitokopiti ile birlikte Kissonerga Askeri Kampı'nı ziyaret etti.",
-    "Ziyaret sırasında heyet, Albay Mihalis İgnatiu ve birlik komutanlarıyla bir araya geldi. Görüşmede, PEMSE Baf İlçe Komitesi tarafından Noel tatili öncesinde ihtiyaç sahibi erlerin desteklenmesi amacıyla hazırlanan çekler Albay İgnatiu'ya teslim edildi.",
-    "PEMSE'nin yardımları sadece görevdeki erlerle sınırlı kalmıyor. Komite, ihtiyaç sahibi ailelerden gelen ve askerlik hizmetini tamamlayıp terhis olan gençlere de eğitim hayatlarına başlarken destek vererek, üniversite masraflarının bir kısmını karşılıyor.",
-    "Bu girişim, PEMSE'nin erlere ve ailelerine yönelik uzun süredir devam eden dayanışma ve sosyal duyarlılık anlayışının bir parçası olarak öne çıkıyor. Özellikle ekonomik ihtiyaçların arttığı dönemlerde bu tür yardımların, askerlerin ve ailelerinin üzerindeki yükü hafifletmesi hedefleniyor.",
-    "Komitenin yürüttüğü bu sosyal yardım faaliyetleri için gerekli olan finansman, Baf Subaylar Kulübü'nde düzenlenen tombala etkinlikleri, akşam yemekleri ve benzeri organizasyonlardan elde edilen gelirlerle sağlanıyor."
-   ],
-   "n": [
-    "İhtiyaç sahibi erlerin Noel döneminde yaşadığı ekonomik zorlukların hafifletilmesi amaçlanıyor.",
-    "Askerlik hizmetini tamamlayan gençlerin eğitim hayatına geçiş süreçlerine katkı sağlanıyor.",
-    "Toplumsal dayanışma ve sosyal sorumluluk bilincinin ordu mensupları nezdinde güçlendirilmesi hedefleniyor."
-   ],
-   "t": "2026-12-17T12:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/576623/messenger_creation_b46af4cf_af0d_4f28_a461_5405e84d2783.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-12lyw3l"
-   ]
-  },
-  {
-   "id": "gn-1p8cjbp",
-   "kat": "Güney",
-   "b": "Rum Yönetimi'nden 250 çocuk için Noel kutlaması",
-   "s": "Rum Sosyal Refah Bakanlığı, Kızılhaç ve Omonoia Vakfı iş birliğiyle Larnaka, Lefkoşa ve Limasol'da 250 çocuk için Noel etkinlikleri düzenliyor.",
-   "p": [
-    "Rum Sosyal Refah Bakanlığı'na bağlı Sosyal Yardım Ödenekleri Yönetim Servisi (YDEP), Kıbrıs Kızılhaç ve Omonoia Vakfı ile iş birliği yaparak 'Akıllı Sosyal Ekonomi' eylemi kapsamında Noel kutlamaları gerçekleştiriyor. Etkinlikler, Larnaka, Lefkoşa ve Limasol'daki üç farklı oyun alanında düzenleniyor.",
-    "Kutlamalara, YDEP'ten ödenek alan tek ebeveynli ve çok çocuklu ailelerden 3 ile 12 yaş arasındaki toplam 250 çocuk ve aileleri katılıyor. Çocuklar oyun alanlarında vakit geçirip yemek ve meyve suyu ikramlarından yararlanırken, Noel Baba'dan hediyelerini alma fırsatı buluyor. İlk etkinlik 16 Aralık 2026 Çarşamba günü Larnaka'daki Fun Factory oyun alanında yapıldı.",
-    "Ailelerin seçimi, Aktif Hak Sahipleri Kayıt Sistemi'ndeki veriler doğrultusunda gerçekleştirildi. Özellikle tek ebeveynli aileler ile dört veya daha fazla çocuğu olan ve özel sosyoekonomik ihtiyaçları bulunan ailelere öncelik verildi. Sıralama, Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) ölçeğine göre hane halkı eşdeğer gelirine göre yapıldı ve en düşük gelire sahip olanlara öncelik tanındı.",
-    "Her aile, ikamet ettiği bölgedeki oyun alanına davet ediliyor ve 3-12 yaş arasındaki tüm kardeşlerin birlikte katılımı sağlanıyor. Daha fazla çocuğun faydalanabilmesi adına her aile sadece bir etkinliğe davet ediliyor. YDEP'in 1450 numaralı çağrı merkezi üzerinden yürütülen iletişim sürecinde, daveti kabul eden ailelere onay mektubu gönderiliyor; katılamayan ailelerin yerine ise sıralamadaki bir sonraki aile davet ediliyor.",
-    "YDEP'in 'Akıllı Sosyal Ekonomi' eylemi, işletmelerin ve kuruluşların sunduğu katkıları kayıtlı sosyal ihtiyaçlarla buluşturmayı hedefliyor. Etkinlikler, devlet bütçesine ek bir yük getirmeden tamamen Kıbrıs Kızılhaç ve Omonoia Vakfı'nın katkılarıyla hayata geçiriliyor. Katılımın ücretsiz ve isteğe bağlı olduğu bu etkinlikler, ailelerin aldığı ödenekleri hiçbir şekilde etkilemiyor.",
-    "2025 yılında İşverenler ve Sanayiciler Federasyonu (OEB) tarafından Kıbrıs İnovasyon Ödülü'ne layık görülen 'Akıllı Sosyal Ekonomi' eylemi, gelecekteki müdahalelerin planlanması için sonuçları kayıt altına alıyor. Bu girişime destek vermek isteyen kurum ve kuruluşlar, sse@wbas.dmsw.gov.cy adresi üzerinden YDEP ile iletişime geçebiliyor."
-   ],
-   "n": [
-    "Sosyal yardım alan ailelerin çocukları için düzenlenen bu etkinlikler, toplumsal dayanışmanın önemini vurguluyor.",
-    "Devlet bütçesine yük getirmeden özel sektör ve sivil toplum iş birliğiyle gerçekleştirilen sosyal sorumluluk modelini örnekliyor."
-   ],
-   "t": "2026-12-17T12:25:36.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/12/vroxera-xristougenna.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1p8cjbp"
-   ]
-  },
-  {
-   "id": "gn-v7ba4o",
-   "kat": "Güney",
-   "b": "Rum Yönetimi'nden İtfaiye Teşkilatı'na modernizasyon ve destek sözü",
-   "s": "Rum Adalet ve Kamu Düzeni Bakanı Kostas Fitiris, İtfaiye Teşkilatı'nın güçlendirilmesinin hükümetin öncelikleri arasında olduğunu vurguladı.",
-   "p": [
-    "Rum Adalet ve Kamu Düzeni Bakanı Kostas Fitiris, İtfaiye Teşkilatı'nın koruyucu azizleri olan 'Üç Genç'in (Agion Trion Paidon) anma töreninde yaptığı konuşmada, teşkilatın güçlendirilmesi ve modernizasyonunun hükümetin temel önceliklerinden biri olduğunu belirtti. Fitiris, iklim krizi, şehirleşme ve teknolojik gelişmelerin itfaiye teşkilatının görevini her geçen gün daha zorlu hale getirdiğini ifade ederek, devletin itfaiyecilerin kendi güvenliklerini sağlayacak tüm imkanlara sahip olmalarını temin etme yükümlülüğü bulunduğunu vurguladı.",
-    "Nikos Hristodulidis hükümeti olarak İtfaiye Teşkilatı'na büyük önem verdiklerini belirten Bakan Fitiris, Adalet ve Kamu Düzeni Bakanlığı'nın teşkilat yönetimiyle iş birliği içinde insan kaynağını artırmak, altyapıyı yenilemek, ekipmanları modernize etmek ve personelin sürekli eğitimini sağlamak için çalıştıklarını kaydetti. Ayrıca, önleme, operasyonel hazırlık ve koordinasyonun hayati önem taşıdığını belirten Fitiris, insan hayatını korumanın bir olay gerçekleşmeden çok önce başladığını ifade etti.",
-    "Bakan Fitiris, itfaiye teşkilatının gerçek gücünün insan kaynağı olduğunu belirterek, personelin çalışma koşullarının iyileştirilmesinin ve mesleki zorlukların ele alınmasının görevlerinin bir parçası olduğunu söyledi. İtfaiyecilerin fedakarlıklarının sadece kutlama günlerinde hatırlanmaması gerektiğini, bunun günlük kararlara ve devletin icraatlarına yansıması gerektiğini belirten Fitiris, görev başında hayatını kaybeden itfaiyecileri de saygı ve minnetle andıklarını dile getirdi.",
-    "İtfaiye Müdürü Nikos Longinos ise konuşmasında, İtfaiye Teşkilatı'nın sadece bir devlet kurumu değil, dayanışma ve güven üzerine kurulu bir yapı olduğunu vurguladı. İtfaiyecilerin fiziksel ve zihinsel sınırlarını zorlayan tehlikeli durumlarda görev yaptıklarını belirten Longinos, her başarılı operasyonun arkasında sadece ön saflarda mücadele edenlerin değil, tüm destek personelinin emeği olduğunu ifade etti. Longinos, teşkilatın hedeflerine ulaşmasında Adalet ve Kamu Düzeni Bakanlığı'nın desteğinin kritik olduğunu belirterek, emekli itfaiyecilere ve gönüllülere de katkılarından dolayı teşekkür etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki itfaiye teşkilatının operasyonel kapasitesinin artırılmasına yönelik hükümet planlarını ortaya koymaktadır.",
-    "İtfaiye personelinin çalışma koşulları ve güvenlik standartlarına ilişkin güncel devlet politikalarını yansıtmaktadır."
-   ],
-   "t": "2026-12-17T12:20:28.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/fitiris.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-v7ba4o"
-   ]
-  },
-  {
-   "id": "gn-1a3imqj",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta enflasyon Avrupa ortalamasının üzerinde seyrediyor",
-   "s": "Eurostat verilerine göre, Güney Kıbrıs'ta yıllık enflasyon Kasım 2026'da yüzde 4,6 seviyesine gerilese de Avrupa Birliği ve Euro Bölgesi ortalamalarının yaklaşık bir puan üzerinde kaldı.",
-   "p": [
-    "Eurostat tarafından yayımlanan verilere göre, Güney Kıbrıs'ta yıllık enflasyon Kasım 2026 itibarıyla yüzde 4,6 olarak kaydedildi. Bu oran, yüzde 3,7 olan Euro Bölgesi ve Avrupa Birliği ortalamalarının belirgin bir şekilde üzerinde yer aldı. Ülkede tüketici fiyatlarında aylık bazda keskin bir düşüş yaşanmasına rağmen, yıllık enflasyonun Avrupa genelindeki göstergelerin yaklaşık bir puan üzerinde kalması dikkat çekti.",
-    "Güney Kıbrıs'taki fiyat hareketleri, 2026 yılının ikinci yarısında Avrupa ortalamasından ayrışan bir seyir izledi. Kasım 2025'te yıllık enflasyon oranı sadece yüzde 0,1 seviyesindeyken, 2026 yılı boyunca bu tablo önemli ölçüde değişti. Kasım 2026'da tüketici fiyatları bir önceki aya göre yüzde 1,8 oranında geriledi; bu düşüş, Euro Bölgesi'ndeki yüzde 0,6 ve Avrupa Birliği genelindeki yüzde 0,5'lik azalışlardan çok daha yüksek oldu.",
-    "2026 yılının Haziran ayından itibaren Güney Kıbrıs'ta enflasyon, Avrupa ortalamalarının üzerinde seyretmeye başladı. Haziran ayında yüzde 4,1 olan yıllık enflasyon, Temmuz'da yüzde 4,4'e, Ağustos'ta ise yüzde 5,2'ye yükseldi. Eylül ayında yüzde 5,2 seviyesinde sabit kalan oran, Ekim ayında yüzde 5,4 ile zirveye ulaştıktan sonra Kasım ayında yüzde 4,6'ya geriledi.",
-    "Avrupa genelinde ise Kasım 2026'da yıllık enflasyon, Ekim ayındaki yüzde 4,0 seviyesinden yüzde 3,7'ye düştü. Ancak bu oran, Kasım 2025'teki yüzde 2,1'lik Euro Bölgesi ve yüzde 2,4'lük Avrupa Birliği enflasyon oranlarının hala üzerinde bulunuyor. Kasım ayı verileri, aylık bazdaki gevşemeye rağmen Avrupa'da enflasyonun bir yıl öncesine göre daha yüksek olduğunu gösterdi.",
-    "Avrupa Birliği üye ülkeleri arasında Kasım ayında en düşük yıllık enflasyon yüzde 1,6 ile İsveç'te, en yüksek enflasyon ise yüzde 6,7 ile Romanya'da kaydedildi. Euro Bölgesi enflasyonuna en büyük katkıyı 1,63 puanla enerji sektörü yaparken, hizmetler 1,44 puanla ikinci sırada yer aldı. Gıda, alkol ve tütün ürünleri 0,30 puan, enerji dışı sanayi ürünleri ise 0,28 puanlık katkı sağladı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Avrupa Birliği genelinden daha yüksek bir enflasyon oranına sahip olması, yerel alım gücü üzerindeki baskının sürdüğünü gösteriyor.",
-    "Enflasyonun enerji ve hizmet sektörü kaynaklı artışları, hanehalkı bütçeleri üzerindeki maliyetlerin temel nedenlerini ortaya koyuyor.",
-    "Ülkenin bir yıl içinde en düşük enflasyon oranlarından birine sahipken en yükseklerden birine geçiş yapması, ekonomik dengelerdeki hızlı değişimi gözler önüne seriyor."
-   ],
-   "t": "2026-12-17T12:18:15.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/11/inflation-recession-economy-business-cash-supermarket-cost-of-living.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1a3imqj"
    ]
   }
  ]
