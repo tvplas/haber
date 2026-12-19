@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-19T19:04:10.086Z",
+ "guncel": "2026-12-19T19:20:14.339Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -24,6 +24,28 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-9wwxgf"
+   ]
+  },
+  {
+   "id": "gh-1ui4v8k",
+   "kat": "Kıbrıs",
+   "b": "Çatalköy'de ters yöne giren minibüs sürücüsüne ceza",
+   "s": "Çatalköy'de ana yolda ters yönde ilerleyen minibüs sürücüsü, sosyal medyadaki görüntülerin ardından polis tarafından tespit edildi.",
+   "p": [
+    "Çatalköy'de bulunan Beşparmaklar Caddesi üzerinde yaşanan trafik ihlali, bölgedeki güvenlik endişelerini artırdı. Bir minibüs sürücüsünün, bir akaryakıt istasyonuna ulaşmak amacıyla ana yolda ters yöne girdiği belirlendi.",
+    "Sürücünün tehlikeli manevralar yaptığı anlar, çevredeki vatandaşlar tarafından kaydedilerek sosyal medyada paylaşıldı. Görüntülerin kısa sürede yayılması üzerine, Girne Polis Müdürlüğü'ne bağlı Trafik Şubesi ekipleri olayla ilgili inceleme başlattı.",
+    "Yapılan çalışmalar neticesinde kimliği tespit edilen sürücüye, trafik güvenliğini tehlikeye attığı gerekçesiyle yasal işlem uygulandı. Ekipler, sürücüye toplamda 7 bin 89 TL tutarında para cezası kesti.",
+    "Para cezasının yanı sıra sürücünün ehliyetine 15 ceza puanı işlendi. Polis Basın Subaylığı tarafından yapılan açıklamada, trafik kurallarını ihlal eden sürücülere yönelik denetimlerin kararlılıkla devam edeceği vurgulandı."
+   ],
+   "n": [
+    "Trafik güvenliğini hiçe sayan sürücülerin tespit edilerek cezalandırılması, benzer ihlallerin önlenmesi açısından önem taşıyor.",
+    "Sosyal medya üzerinden yapılan ihbarların, emniyet birimlerinin olaylara hızlı müdahale etmesindeki rolünü ortaya koyuyor."
+   ],
+   "t": "2026-12-19T18:49:02.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1797700643911POLIS-LOGO.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1ui4v8k"
    ]
   },
   {
@@ -5189,29 +5211,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "n3xvu4"
-   ]
-  },
-  {
-   "id": "gh-axn5n8",
-   "kat": "Kıbrıs",
-   "b": "21-25 Aralık Milli Mücadele ve Şehitler Haftası kapsamında anma törenleri düzenlenecek",
-   "s": "Kıbrıs Türk halkının varoluş mücadelesinde şehit düşenler, 21-25 Aralık tarihleri arasında ülke genelinde gerçekleştirilecek çeşitli törenlerle anılacak.",
-   "p": [
-    "Kıbrıs Türk halkının varoluş ve özgürlük mücadelesinde hayatını kaybedenler, 21-25 Aralık Milli Mücadele ve Şehitler Haftası dolayısıyla düzenlenecek etkinliklerle yad edilecek. Milli Günleri Kutlama Merkez Komitesi tarafından yapılan açıklamaya göre, anma programı pazartesi günü saat 08.00’de Güvenlik Kuvvetleri Komutanlığı’ndan bir subayın Bayrak Radyo Televizyon Kurumu’nda yapacağı konuşma ile başlayacak. Söz konusu konuşma, aynı gün saat 18.00’de tekrar yayımlanacak. Ayrıca pazartesi günü saat 11.49’da KKTC genelindeki tüm merkezi camilerde şehitler için mevlit okunacak.",
-    "Başkent Lefkoşa’da pazartesi günü iki ayrı tören gerçekleştirilecek. İlk tören saat 09.30’da Lefkoşa Şehitler Abidesi önünde yapılacak; çelenk sunumu, saygı duruşu, saygı atışı ve İstiklal Marşı eşliğinde bayrakların göndere çekilmesinin ardından Cumhurbaşkanı Tufan Erhürman ile Kıbrıs Türk Barış Kuvvetleri Komutanı Korgeneral Ertan İnaltekin Anıt Özel Defteri’ni imzalayacak. İkinci tören ise saat 09.50’de Atatürk Kültür Merkezi’nde düzenlenecek Şehitleri Anma Programı olacak. Burada Kıbrıs TMT Mücahitler Derneği Başkanı Celal Bayar, Şehit Aileleri ve Malul Gaziler Derneği Başkanı Gürsel Benan ve Cumhurbaşkanı Tufan Erhürman birer konuşma yapacak, program Osman Örek Meslek Lisesi öğrencilerinin oratoryosuyla son bulacak.",
-    "Ülke genelindeki diğer merkezlerde de anma törenleri düzenlenecek. Gazimağusa’daki tören saat 09.00’da Suriçi’ndeki Şehitler Anıtı’nda, Girne’deki tören saat 09.55’te Deniz Şehitliği’nde, Güzelyurt’taki tören saat 10.00’da Atatürk Anıtı önünde, Lefke’deki tören saat 09.00’da Kemal Özalper Şehitliği’nde ve İskele’deki tören saat 10.00’da Larnaka Şehitler Anıtı önünde gerçekleştirilecek. Tüm bu törenlerde çelenk sunumu, saygı duruşu, saygı atışı, İstiklal Marşı, günün anlam ve önemine dair konuşmalar, şiir dinletileri ve dua okuma gibi etkinlikler yer alacak.",
-    "Anma etkinlikleri 25 Aralık tarihine kadar devam edecek. Bu kapsamda 22 Aralık Salı günü saat 10.00’da Lefkoşa Tekke Bahçesi’nde Türkeli (Ayvasıl) Şehitleri anılacak; törende Şehit Aileleri ve Malul Gaziler Derneği Başkanı Gürsel Benan ile Cumhurbaşkanı Tufan Erhürman konuşma yapacak. 23 Aralık Çarşamba günü saat 10.00’da İskele’de Larnaka Şehitleri, 24 Aralık Perşembe günü saat 10.00’da Barbarlık Müzesi’nde Kumsal Şehitleri anılacak.",
-    "Hafta kapsamındaki son etkinlik 25 Aralık Cuma günü gerçekleştirilecek. Saat 09.30’da başlayacak olan törenle Küçükkaymaklı Şehitleri ve Şehit Hüseyin Ruso anılarak anma programı tamamlanacak."
-   ],
-   "n": [
-    "Kıbrıs Türk halkının tarihsel varoluş mücadelesinin ve bu uğurda verilen kayıpların hatırlanmasını sağlar.",
-    "Şehit aileleri ve gazilerle dayanışma içerisinde, toplumsal hafızanın canlı tutulmasına katkıda bulunur."
-   ],
-   "t": "2026-12-18T14:02:00.000Z",
-   "g": "https://kibrisgenctvcom.teimg.com/crop/1280x720/kibrisgenctv-com/uploads/2026/12/179759612459021-aralik1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Genç TV",
-   "u": [
-    "axn5n8"
    ]
   }
  ]
