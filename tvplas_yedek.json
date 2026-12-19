@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-19T16:04:52.694Z",
+ "guncel": "2026-12-19T16:19:53.911Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-sashy8",
+   "kat": "Güney",
+   "b": "Okul otobüsünde yangın paniği: Velilerden acil önlem çağrısı",
+   "s": "Güney Kıbrıs'ta 40 öğrenciyi taşıyan okul otobüsünde çıkan yangın, velilerin tepkisine yol açtı. Olayda yaralanan olmazken, veliler araçların güvenliği konusunda acil denetim talep etti.",
+   "p": [
+    "Güney Kıbrıs'ta Kallithea bölgesinde 40 öğrenciyi taşıyan bir okul otobüsünde cuma günü meydana gelen yangın, velileri ayağa kaldırdı. Organize veli birlikleri, sorunlu otobüslerin derhal trafikten çekilmesini, sıkı mekanik kontrollerin yapılmasını ve sorumluların hesap vermesini talep etti.",
+    "Yayımladıkları açıklamada öfke ve hayal kırıklıklarını dile getiren veliler, bunun son yıllarda yaşanan beşinci benzer olay olduğunu vurguladı. Veliler, \"Etkili önlemler alınması için illa birilerinin hayatını mı kaybetmesi gerekiyor?\" sorusunu yöneltti.",
+    "Açıklamada, 2025 yılında uzmanların yangınların temel nedeni olarak araçların yetersiz bakımını ve diğer kritik ihmalleri işaret ettiği hatırlatıldı. Veliler, bu uzman görüşlerinin ne kadar ciddiye alındığını sorgulayarak, hem kendilerine hem de Rum Temsilciler Meclisi Eğitim Komitesi'ne verilen güvencelerin \"dün alevler tarafından boşa çıkarıldığını\" ifade etti.",
+    "Rum Ulaştırma Bakanlığı'ndan somut adımlar bekleyen veliler, \"Açıklamalardan bıktık. Artık icraat zamanı\" diyerek caydırıcı cezaların uygulanmasını istedi. Çocuklarının güvenliğinin pazarlık konusu olamayacağını belirten veliler, kararlı bir duruş sergiledi.",
+    "Olay, Pera Horio-Nisou Bölge Ortaokulu öğrencilerini taşıyan otobüste cuma günü öğle saatlerinde yaşandı. Şoförün aracı güvenli bir noktada durdurarak tüm öğrencileri zamanında tahliye etmesi sayesinde herhangi bir yaralanma meydana gelmedi.",
+    "İtfaiye Teşkilatı'ndan yapılan açıklamaya göre yangın, mekanik veya elektriksel bir arıza sonucu çıktı. Yangın, motor bölümünde büyük hasara yol açarken, yolcu kabininin bir kısmını da etkiledi."
+   ],
+   "n": [
+    "Öğrencilerin can güvenliğini doğrudan ilgilendiren kronik bir ulaşım sorunu yaşanmaktadır.",
+    "Velilerin talepleri, toplu taşıma araçlarının denetim mekanizmalarındaki eksiklikleri gözler önüne sermektedir."
+   ],
+   "t": "2026-12-19T16:08:54.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/leoforio_kallithe-.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-sashy8"
+   ]
+  },
   {
    "id": "gn-1p3j4rh",
    "kat": "Güney",
@@ -5196,30 +5220,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-wu2jye"
-   ]
-  },
-  {
-   "id": "gn-1jddvul",
-   "kat": "Güney",
-   "b": "Larnaka Devlet Hastanesi'ndeki genişletme çalışmalarının 2027 başında bitmesi planlanıyor",
-   "s": "Larnaka Devlet Hastanesi'nde devam eden acil servis genişletme projesinin 2027 yılının başında tamamlanması beklenirken, hastaneye yeni kliniklerin ve uzmanlık hizmetlerinin eklenmesi hedefleniyor.",
-   "p": [
-    "Güney Kıbrıs Devlet Sağlık Hizmetleri Örgütü (Okypy), Larnaka Devlet Hastanesi'ndeki acil servis bölümünün genişletilmesine yönelik çalışmaların 2027 yılının başlarında tamamlanacağını duyurdu. Hastanenin mevcut hizmetleri, hasta sayıları ve devam eden projeler, Larnaka ve Gazimağusa hastaneleri İdari Direktörü Stalo Haralambus'un katılımıyla düzenlenen bir toplantıda basın mensuplarına aktarıldı.",
-    "Haralambus, Larnaka bölgesindeki en büyük sağlık kuruluşu olan hastanenin sunduğu geniş tıbbi hizmet yelpazesine dikkat çekti. Hastanede acil bakım, kardiyoloji, cerrahi, ortopedi, yoğun bakım, pediatri, kadın doğum, hematoloji ve talasemi gibi pek çok alanda uzmanlaşmış sağlık hizmeti veriliyor. Ayrıca hastane, platin kategorisinde akreditasyona sahip olup Gregorios Kliniği ve Obezite Merkezi olmak üzere iki mükemmeliyet merkezini bünyesinde barındırıyor.",
-    "2026 yılı verilerine göre hastanede 9 bin 359 yatan hasta ve 97 bin 64 ayakta hasta tedavi edildi. Aynı dönemde 19 bin 181 günübirlik hasta kabulü, 42 bin 809 acil servis ziyareti ve bin 871 cerrahi operasyon gerçekleştirildi. Hastanede 120 doktor, 353 hemşire, 68 paramedik personel, 38 servis asistanı ve 241 idari destek personeli görev yapıyor.",
-    "Yılın her günü 24 saat hizmet veren acil serviste günlük ortalama 120 ila 130 hasta kabul ediliyor ve burada 15 doktor ile 40 hemşire çalışıyor. Ana departmandaki yoğunluğu azaltmak amacıyla cuma, cumartesi, pazar ve resmi tatillerde 14.30-21.30 saatleri arasında daha hafif vakalar için hızlı hasta hizmet kliniği de faaliyet gösteriyor. Haralambus, hastaların geliş sırasına göre değil, uluslararası kabul görmüş Acil Durum Şiddet Endeksi sistemine göre önceliklendirildiğini vurguladı.",
-    "Hastanenin yeni kanadının ikinci katında iki ameliyathane, üç endoskopi odası ve 12 yataklı günübirlik bakım ünitesi yer alacak. Yapay böbrek ünitesi şu anda 21 istasyonla 160 hemodiyaliz hastasına hizmet veriyor; ancak yoğunluk nedeniyle bekleme listesindeki altı hasta Lefkoşa ve Gazimağusa devlet hastanelerine yönlendiriliyor. Okypy, 3 Temmuz'dan bu yana Gazimağusa'ya giden hemodiyaliz hastaları için ücretsiz ulaşım desteği sağlıyor.",
-    "Gelecek planları arasında radyoloji bölümünün yenilenmesi ve ayakta hastalar için 128 kesitli BT tarayıcısının kurulumu yer alıyor. 2027 yılı için hedeflenen diğer yenilikler arasında yatak dağılımının yeniden düzenlenmesi, bir kardiyoloji kliniğinin açılması ve her cuma bir onkoloğun hastaneyi ziyaret etmesinin sağlanması bulunuyor. Toplantı, yeni kanadın ikinci katında yer alan endoskopi, küçük cerrahi ve günübirlik bakım birimlerine yapılan inceleme gezisiyle sona erdi."
-   ],
-   "n": [
-    "Larnaka bölgesindeki sağlık hizmetlerinin kapasitesinin artırılması ve yeni kliniklerin açılması, bölge halkının uzmanlık gerektiren tedavilere erişimini kolaylaştıracak.",
-    "Acil servis ve radyoloji birimlerindeki modernizasyon çalışmaları, hastanedeki hasta yoğunluğunun yönetilmesine ve bekleme sürelerinin iyileştirilmesine katkı sağlayacak."
-   ],
-   "t": "2026-12-18T13:41:41.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2020/01/Larnaca-hospital.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1jddvul"
    ]
   }
  ]
