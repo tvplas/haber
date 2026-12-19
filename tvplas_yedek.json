@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-19T15:04:19.733Z",
+ "guncel": "2026-12-19T15:19:56.615Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-f2bu5h",
+   "kat": "Güney",
+   "b": "Lefkoşa-Limasol otoyolunda araç yangını",
+   "s": "Lefkoşa-Limasol otoyolunun Alambra mevkisinde seyir halindeki bir araç alevlere teslim oldu.",
+   "p": [
+    "Lefkoşa ile Limasol'u birbirine bağlayan otoyol üzerinde bugün öğleden sonra bir araç yangını meydana geldi. Olay, otoyolun Alambra bölgesinde, Limasol istikametine doğru ilerleyen kesimde yaşandı.",
+    "Edinilen ilk bilgilere göre, alevlerin sardığı araç yolun emniyet şeridinde hareketsiz bir şekilde duruyor. Yangının başlamasıyla birlikte bölgede trafik akışında aksamalar meydana geldi.",
+    "İhbar üzerine olay yerine intikal eden İtfaiye Teşkilatı ekipleri, yangını kontrol altına almak ve söndürmek için yoğun bir çalışma başlattı. Ekiplerin müdahalesi sırasında güvenlik önlemleri de artırıldı.",
+    "Yangının çıkış nedenine ilişkin henüz resmi bir açıklama yapılmadı. İtfaiye ekiplerinin soğutma çalışmaları devam ederken, sürücülerin bölgeden geçerken dikkatli olmaları istendi."
+   ],
+   "n": [
+    "Otoyol üzerindeki yangın, bölgedeki trafik akışını olumsuz etkileyerek ulaşımda gecikmelere neden oldu.",
+    "Sürücülerin benzer durumlarda emniyet şeridini kullanmaları ve acil durum ekiplerine yol vermeleri hayati önem taşıyor."
+   ],
+   "t": "2026-12-19T15:11:51.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/oxima-fotia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-f2bu5h"
+   ]
+  },
   {
    "id": "gn-17b90g3",
    "kat": "Güney",
@@ -26,6 +48,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-17b90g3"
+   ]
+  },
+  {
+   "id": "gn-390f94",
+   "kat": "Güney",
+   "b": "Latsia'da büfe soygunu gerçekleştiren 29 yaşındaki şahıs yakalandı",
+   "s": "Güney Kıbrıs'ın Latsia bölgesindeki bir büfeyi silahla soyup çalışanı yaralayan 29 yaşındaki şüpheli, polis tarafından gözaltına alındı.",
+   "p": [
+    "Güney Kıbrıs polisi, Latsia'da meydana gelen bir büfe soygunu ve bağlantılı suçlarla ilgili olarak aranan 29 yaşındaki bir şahsın yakalandığını duyurdu. Söz konusu şahıs, yürütülen soruşturma kapsamında gözaltına alınarak tutuklandı.",
+    "Olay, 18 Aralık 2026 tarihinde sabaha karşı saat 04:20 sularında gerçekleşti. Yüzü açık bir şekilde büfeye giren saldırgan, tabanca olduğu değerlendirilen bir cisimle tehdit ettiği 22 yaşındaki çalışana saldırarak onu başından vurdu ve yere düşürdü.",
+    "Saldırgan, büfe kasasında bulunan bir miktar parayı alarak olay yerinden kaçtı. Polis ekipleri, yapılan incelemeler ve elde edilen tanık ifadeleri doğrultusunda 29 yaşındaki şüpheliye ulaştı.",
+    "Şahıs, soygunun yanı sıra başkasına ait mülke izinsiz giriş, korku yaratmak amacıyla silah taşıma ve gerçek bedensel zarara yol açan saldırı suçlamalarıyla karşı karşıya bulunuyor. Şüphelinin yakalanması için 18 Aralık 2026 tarihinde fotoğrafı ve kişisel bilgileri kamuoyuyla paylaşılmıştı.",
+    "Cumartesi günü mahkeme emriyle tutuklanan şüphelinin, gözaltı süresinin uzatılması talebiyle Lefkoşa Bölge Mahkemesi'ne çıkarılması bekleniyor. Şahsın yakalanmasının ardından, daha önce paylaşılan kişisel bilgilerinin ve fotoğrafının yayınlanmasına gerek kalmadığı belirtildi."
+   ],
+   "n": [
+    "Bölgedeki ticari işletmelerin güvenliği ve benzer suçların önlenmesi açısından emniyet birimlerinin yürüttüğü operasyonların takibi önem arz etmektedir.",
+    "İş yerlerine yönelik şiddet içeren soygun vakalarının artışı, çalışan güvenliği konusunda kamuoyunda hassasiyet yaratmaktadır."
+   ],
+   "t": "2026-12-19T14:45:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577600/xiropedes.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-390f94"
    ]
   },
   {
@@ -5180,52 +5225,6 @@
    "gk": "Fotoğraf: Topuz Gazetesi",
    "u": [
     "d5ztd5"
-   ]
-  },
-  {
-   "id": "gh-19fsb3g",
-   "kat": "Kıbrıs",
-   "b": "KTSYD Basketbol Kupası'nda yeni maç takvimi açıklandı",
-   "s": "Elektrik kesintileri nedeniyle ertelenen KTSYD Basketbol Kupası'nın yeni programı belirlendi; turnuva 18-23 Aralık tarihleri arasında oynanacak.",
-   "p": [
-    "Kıbrıs Türk Spor Yazarları Derneği (KTSYD) ile KKTC Basketbol Federasyonu ortaklığında organize edilen KTSYD Basketbol Kupası'nda takvim değişikliğine gidildi. Ülkede yaşanan elektrik kesintileri sebebiyle turnuvanın maç programı ve karşılaşmaların yapılacağı salonlar yeniden düzenlendi.",
-    "Daha önce 17-22 Aralık tarihleri arasında yapılması planlanan turnuva, güncellenen takvimle birlikte 18-23 Aralık 2026 tarihleri arasında gerçekleştirilecek. Kupa heyecanı, bu akşam Lefkoşa Atatürk Spor Salonu'nda Mağusa Canbulat Spor Kulübü ile Soyer Spor Kulübü arasında oynanacak erkekler ön eleme mücadelesiyle start alacak.",
-    "Turnuvanın kadınlar ve erkekler kategorilerindeki yarı final maçları, 20 Aralık Pazar günü Uluslararası Kıbrıs Üniversitesi (UKÜ) Spor Salonu'nda oynanacak. Basketbolseverler, söz konusu günde toplam üç karşılaşmayı takip etme imkanı bulacak.",
-    "KTSYD Basketbol Kupası'nda şampiyonlar, 23 Aralık Çarşamba günü Lefkoşa Atatürk Spor Salonu'nda oynanacak final maçları neticesinde belli olacak. Kadınlar finali saat 18.00'de, erkekler finali ise saat 20.00'de başlayacak.",
-    "18 Aralık 2026 Cuma günü Lefkoşa Atatürk Spor Salonu'nda saat 19.00'da Mağusa Canbulat SK ile Soyer SK erkekler ön eleme maçına çıkacak. 20 Aralık Pazar günü UKÜ Spor Salonu'nda ise 12.00'de Soyer Gelişim SK ile ön eleme galibi, 14.00'te Kooperatif Merkez Bankası SK ile Ada Eğitim ve SK, 16.00'da ise kadınlar kategorisinde Doğu Akdeniz Üniversitesi Tenis Kulübü ile Ada Eğitim ve SK karşı karşıya gelecek.",
-    "23 Aralık 2026 Çarşamba günü Lefkoşa Atatürk Spor Salonu'nda oynanacak final gününde, 18.00'de Mağusa Canbulat SK ile kadınlar yarı final galibi, 20.00'de ise birinci ve ikinci yarı finalin galipleri kupa için mücadele edecek."
-   ],
-   "n": [
-    "Elektrik kesintileri nedeniyle değişen maç programı, turnuvayı takip eden sporseverlerin planlamalarını güncellemelerini gerektiriyor.",
-    "Kupada şampiyonların belirleneceği final tarihleri ve saatleri, basketbol camiası için sezonun önemli dönemeçlerinden birini oluşturuyor."
-   ],
-   "t": "2026-12-18T13:24:02.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797600230-8111-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "19fsb3g"
-   ]
-  },
-  {
-   "id": "gn-1qn92a",
-   "kat": "Güney",
-   "b": "Limasol Emniyet Müdürlüğü'ndeki olay sonrası polis memuru açığa alındı",
-   "s": "Limasol Emniyet Müdürlüğü'nde bir avukata yönelik tehdit ve hakaret içerikli görüntülerin ardından, ilgili polis memuru hakkında disiplin soruşturması başlatılarak açığa alındı.",
-   "p": [
-    "Güney Kıbrıs'ta Limasol Emniyet Müdürlüğü'nde yaşanan ve kamuoyunda büyük tepki çeken olayla ilgili yeni bir gelişme yaşandı. Sosyal medyaya yansıyan ve bir polis memurunun bir avukatı tehdit edip hakaretler savurduğu, ayrıca bekleme salonundaki sandalyeleri tekmelediği görüntüler üzerine harekete geçildi.",
-    "Rum Emniyet Genel Müdürü Temistos Arnaoutis, olaya ilişkin hazırlanan olay raporunu teslim alıp değerlendirdikten sonra söz konusu polis memurunun açığa alınmasına karar verdi. Arnaoutis, aynı zamanda memur hakkında kapsamlı bir disiplin soruşturması başlatılması için gerekli talimatları verdi.",
-    "Olayın ortaya çıkmasının ardından Emniyet Genel Müdürlüğü, konuyu büyük bir ciddiyetle ele aldığını duyurmuştu. Yapılan açıklamada, tüm polis teşkilatı üyelerinin vatandaşlara karşı profesyonellik, özdenetim ve saygı çerçevesinde hareket etme yükümlülüğü bulunduğu vurgulandı.",
-    "Emniyet birimleri, vatandaşların onurunu zedeleyen ve kuruma duyulan güveni sarsan davranışların teşkilat içerisinde kabul edilemez olduğunu belirtti. Arnaoutis'in daha önce talep ettiği olay raporu, olayın gerçekleştiği koşulların netleştirilmesi ve atılması gereken adımların belirlenmesi açısından kritik bir rol oynadı."
-   ],
-   "n": [
-    "Emniyet teşkilatı içerisindeki disiplin süreçlerinin şeffaflığı ve kamu güveni açısından önem taşımaktadır.",
-    "Vatandaş-polis ilişkilerinde profesyonellik ve etik standartların korunması gerekliliğini vurgulamaktadır."
-   ],
-   "t": "2026-12-18T13:24:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577228/arnaoytis.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1qn92a"
    ]
   }
  ]
