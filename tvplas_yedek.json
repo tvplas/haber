@@ -1,7 +1,79 @@
 {
- "guncel": "2026-12-19T05:19:40.791Z",
+ "guncel": "2026-12-19T05:34:20.632Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1i3rgz",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta asayiş operasyonu: 8 gözaltı ve çok sayıda trafik cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen önleyici polis operasyonlarında hırsızlık suçlamasıyla 8 kişi gözaltına alınırken, alkol ve uyuşturucu etkisi altında araç kullanan 26 sürücü tespit edildi.",
+   "p": [
+    "Güney Kıbrıs polisi, suçun önlenmesi ve kamu düzeninin sağlanması amacıyla gece saatlerinde kapsamlı ve hedefe yönelik operasyonlar düzenledi. Yapılan çalışmalar neticesinde, aralarında ev soygunu, hırsızlık, motosiklet hırsızlığı ve hırsızlık aleti bulundurma gibi suçların da bulunduğu çeşitli gerekçelerle toplam 8 kişi gözaltına alındı.",
+    "Operasyonlar kapsamında polis ekipleri gece boyunca 933 sürücüyü ve 187 yolcuyu durdurarak detaylı kontroller gerçekleştirdi. Ayrıca suç oranlarını düşürmek amacıyla 48 farklı iş yeri denetlendi ve bu denetimler sonucunda 8 ayrı ihlal raporu tutuldu.",
+    "Trafik denetimlerinde ise toplam 272 ceza kesilirken, trafik kurallarını ihlal eden 9 ayrı olay hakkında soruşturma başlatıldı. Kesilen cezaların 85'i hız sınırının aşılmasıyla ilgili olurken, polis ekipleri yürütülen incelemeler neticesinde 12 araca el koydu.",
+    "Alkol ve uyuşturucu denetimleri de operasyonun önemli bir parçasını oluşturdu. Yapılan 361 alkol testinde 24 sürücünün yasal sınırın üzerinde alkollü olduğu tespit edilerek haklarında işlem yapıldı; ayrıca gerçekleştirilen 3 önleyici uyuşturucu testinden 2'si pozitif sonuç verdi.",
+    "Polis teşkilatı, suçla mücadele ve caydırıcılık faaliyetlerinin kararlılıkla devam edeceğini belirtti. Artırılmış polis varlığı ve hedefe yönelik denetimlerle, vatandaşların güvenlik duygusunun pekiştirilmesi ve kamu düzeninin korunması hedefleniyor."
+   ],
+   "n": [
+    "Güney Kıbrıs genelinde suç oranlarını düşürmek amacıyla yapılan operasyonların kapsamı hakkında bilgi verir.",
+    "Trafik güvenliğini tehdit eden alkollü ve uyuşturucu etkisindeki sürücülere yönelik denetimlerin yoğunluğunu gözler önüne serer.",
+    "Polisin asayişi sağlamak adına yürüttüğü günlük denetim stratejileri hakkında güncel veriler sunar."
+   ],
+   "t": "2026-12-19T05:25:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/09/peripolika-astinomia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1i3rgz"
+   ]
+  },
+  {
+   "id": "gn-1qgs0zj",
+   "kat": "Güney",
+   "b": "Poli Hrisohus Belediye Başkanı ile Baf Çok Çocuklu Aileler Derneği Başkanı bir araya geldi",
+   "s": "Poli Hrisohus Belediye Başkanı Yotis Papahristofi ve Baf Çok Çocuklu Aileler Derneği Başkanı Mihalis Makris, çok çocuklu ailelerin desteklenmesi ve demografik sorunların çözümü için görüştü.",
+   "p": [
+    "Poli Hrisohus Belediye Binası'nda gerçekleştirilen toplantıda, çok çocuklu ailelerin desteklenmesi, demografik sorunlarla mücadele edilmesi ve daha fazla çocuk sahibi olunmasını teşvik edecek özendirici unsurların yaratılması konuları ele alındı. Poli Hrisohus Belediyesi tarafından yapılan açıklamaya göre, toplantıya Poli Hrisohus Belediye Başkanı Yotis Papahristofi ile Baf Çok Çocuklu Aileler Derneği Başkanı Mihalis Makris katıldı.",
+    "Oldukça olumlu bir atmosferde geçen görüşme sırasında, çok çocuklu ailelerin karşılaştığı zorluklar detaylı bir şekilde masaya yatırıldı. Ayrıca, yerel yönetimlerin inisiyatifleri aracılığıyla bu ailelerin güçlendirilmesi ve desteklenmesi için mevcut olan olanaklar değerlendirildi.",
+    "Toplantıda, toplumun önemli bir yapı taşı olan ve demografik sorunun çözümünde belirleyici bir rol oynayan çok çocuklu ailelerin katkılarının somut bir şekilde tanınması gerektiğine özel bir vurgu yapıldı. Ailelerin toplum içindeki değeri ve karşılaştıkları engellerin aşılması için atılabilecek adımlar üzerinde duruldu.",
+    "Görüşmede, genç çiftleri daha fazla çocuk sahibi olmaya teşvik edecek özendirici unsurların belirlenmesi konusunda fikir alışverişinde bulunuldu. Bu tür teşviklerin aile kurumunu güçlendireceği ve ülkenin demografik geleceği açısından kritik bir öneme sahip olduğu belirtildi.",
+    "Poli Hrisohus Belediyesi ile Baf Çok Çocuklu Aileler Derneği, çok çocuklu ailelerin yararına olacak somut girişimlerin ve eylemlerin hayata geçirilmesi amacıyla yakın iş birliği içinde olma ve iletişim kanallarını açık tutma konusunda ortak görüşe vardı.",
+    "Poli Hrisohus Belediyesi, sosyal dayanışma politikalarını ilerletme ve aileyi merkeze alan, yerel toplumun refahını gözeten eylemleri destekleme konusundaki kararlılığını bir kez daha yineledi."
+   ],
+   "n": [
+    "Çok çocuklu ailelerin yaşadığı ekonomik ve sosyal zorlukların yerel yönetim düzeyinde ele alınması açısından önem taşıyor.",
+    "Güney Kıbrıs'taki demografik krizin çözümüne yönelik yerel düzeyde atılabilecek adımların belirlenmesi hedefleniyor.",
+    "Belediye ve sivil toplum kuruluşu arasındaki iş birliğinin, aile odaklı sosyal politikaların geliştirilmesine katkı sağlaması bekleniyor."
+   ],
+   "t": "2026-12-19T05:24:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577425/fb_img_1797615617222.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1qgs0zj"
+   ]
+  },
+  {
+   "id": "gn-1u62dq",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs 2027-2028 büyüme beklentilerinde Avrupa Birliği'nde üçüncü sırada",
+   "s": "Avrupa Parlamentosu Araştırma Servisi'nin raporuna göre Güney Kıbrıs, 2027-2028 döneminde %6'yı aşan kümülatif büyüme oranıyla AB ülkeleri arasında üçüncü sırada yer alıyor.",
+   "p": [
+    "Avrupa Parlamentosu Araştırma Servisi (EPRS) tarafından yayımlanan üç aylık rapora göre, Güney Kıbrıs 2027-2028 yılları arasındaki kümülatif ekonomik büyüme beklentileri bakımından Avrupa Birliği'nin 27 üye ülkesi arasında üçüncü sırada bulunuyor. Ülkenin bu iki yıllık dönemdeki Gayri Safi Yurt İçi Hasıla (GSYH) artışının %6'yı aşması öngörülüyor. Güney Kıbrıs'ın önünde ise yalnızca İrlanda ve Malta yer alıyor.",
+    "Raporda, jeopolitik gerilimler, ticari rekabet ve enflasyonist baskıların yarattığı belirsizliklere rağmen Avrupa ekonomisinin büyüme beklentilerinde hafif bir iyileşme kaydedildiği belirtiliyor. Avrupa Birliği genelinde kümülatif büyümenin %2,9, Euro Bölgesi'nde ise %2,6 seviyesinde gerçekleşeceği tahmin ediliyor. Avrupa Komisyonu'nun sonbahar ekonomik tahminlerine göre, AB'de büyüme oranlarının 2026 ve 2027 yıllarında %1,4, 2028 yılında ise %1,5 olması bekleniyor.",
+    "Enflasyon verilerine bakıldığında, Ekim 2026 itibarıyla AB ve Euro Bölgesi'nde enflasyonun %4 seviyesine ulaştığı görülüyor. En yüksek enflasyon oranları %7 ile Romanya, %6,1 ile Litvanya ve %5,9 ile Bulgaristan'da kaydedildi. Avrupa Komisyonu, enflasyonun 2026 ve 2027 yıllarında %3'ün üzerinde seyredeceğini, 2028 yılında ise %2 seviyelerine gerileyeceğini öngörüyor.",
+    "Raporda, hanehalkı reel harcanabilir gelirindeki artışın yavaşlamasının, uygun fiyatlı konuta erişim sorununu daha da kötüleştirebileceği uyarısı yapılıyor. Kamu maliyesi açısından ise Güney Kıbrıs'ın 2027 ve 2028 yıllarında AB üye devletleri arasında en yüksek bütçe fazlasını veren ülke olması bekleniyor. AB genelinde bütçe açığının 2027'de %3,7, 2028'de ise %3,8 seviyesine ulaşacağı tahmin ediliyor.",
+    "Kamu borcu üzerindeki faiz harcamalarının 2025 yılındaki %1,9 seviyesinden 2028 yılında %2,4'e çıkması bekleniyor. Bu artışın, kamu harcamaları ve yatırımlar için ayrılan bütçe alanını kısıtlayacağı ifade ediliyor. Ayrıca, bütçe açığı %3 sınırını aşan üye devlet sayısının 2026'da 12 iken, 2027 ve 2028 yıllarında 17'ye yükseleceği öngörülüyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın AB genelindeki yüksek büyüme performansı ve bütçe fazlası, ülkenin ekonomik istikrarı açısından kritik bir gösterge sunuyor.",
+    "Enflasyon ve konut erişimi gibi veriler, bölge ekonomisinin önündeki temel risk faktörlerini anlamak için önemli veriler sağlıyor."
+   ],
+   "t": "2026-12-19T05:20:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577423/economy_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1u62dq"
+   ]
+  },
   {
    "id": "gn-1qyxtn8",
    "kat": "Güney",
@@ -5150,76 +5222,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1fdmodt"
-   ]
-  },
-  {
-   "id": "gn-1nl9e",
-   "kat": "Güney",
-   "b": "Ekonomist Stelios Platis'ten 2028 seçimleri için 'değişim cephesi' girişimi",
-   "s": "Ekonomist Stelios Platis, 2028 başkanlık seçimleri öncesinde partiler üstü bir değişim cephesi kurmak için harekete geçti. Kendi adaylığını dışlamayan Platis, ELAM dışındaki tüm siyasi güçlerle iş birliğine açık olduğunu belirtti.",
-   "p": [
-    "Ekonomist Stelios Platis, 2028 yılında düzenlenecek başkanlık seçimleri öncesinde, Güney Kıbrıs'ta bir değişim cephesi oluşturmak amacıyla yeni bir girişim başlattı. Siyasi figürler, parti temsilcileri, sivil toplum örgütleri ve vatandaşlarla bir dizi temas gerçekleştiren Platis, bu süreçte kendi adaylığını da seçenekler arasında tutuyor.",
-    "Sigma kanalındaki 'Mesimeri kai Kati' programına katılan Platis, kişisel adaylığının bu girişimin bir ön koşulu olmadığını vurguladı. Temel amacının, Güney Kıbrıs'ın rotasını değiştirmek isteyen güçleri birleştirmek ve başkan adayını kolektif bir kararla belirlemek olduğunu ifade eden Platis, \"Hiç aday olmasam da hiç sorun etmem, kendimi aday olarak masaya koymuyorum\" dedi. Bununla birlikte, sorumluluk almaktan veya halkın önüne çıkmaktan hiçbir zaman kaçınmadığını da sözlerine ekledi.",
-    "Görüşmelerinin henüz orta aşamasında olduğunu belirten Platis, tatil sonrasında da temaslarını sürdüreceğini açıkladı. Henüz siyasi partilerle resmi bir görüşme yapmadığını, ancak parti yönetimlerinde yer alan isimlerle diyalog halinde olduğunu belirtti. İş birliği kapsamına ilişkin bir soru üzerine Platis, ELAM hariç DISY ve DIKO dahil olmak üzere hiçbir siyasi partiyi dışlamadığını, hedefinin ideolojik sınırların ötesinde ortak bir yönetim önerisi oluşturmak olduğunu kaydetti.",
-    "Platis, devlet kurumlarının yeniden yapılandırılması için beş yıllık bir sürece ihtiyaç duyulduğunu ve bu süreçte hem sağ hem de sol kesimden gelen politikaların değerlendirilebileceğini savundu. Kıbrıs sorununun ülkenin en önemli meselesi olduğunu kabul eden Platis, çözüm şekli konusundaki farklı yaklaşımların, değişim isteyen güçlerin ortak bir cephede buluşmasının önünde engel teşkil edebileceğini belirtti.",
-    "Mevcut ekonomik modelin tükendiğini savunan Platis; hayat pahalılığı, elektrik maliyetleri, konut krizi, düşük emekli maaşları ve oligopollerin yarattığı sorunlara dikkat çekti. 2015 yılında 65 yaş üstü kişilerde yoksulluk sınırında olanların oranının yüzde 18'in altında olduğunu hatırlatan Platis, bu oranın bugün yüzde 33,2'ye yükseldiğini ifade etti. Platis, \"Mevcut modelimiz tükendi. Dolayısıyla beş veya on yıl sonra değil, bugün Kıbrıs olarak nereye gittiğimizi yeniden değerlendirmemiz şart\" değerlendirmesinde bulundu."
-   ],
-   "n": [
-    "2028 başkanlık seçimleri için şimdiden başlayan ittifak arayışlarını ve siyasi hareketliliği göstermesi açısından önemlidir.",
-    "Güney Kıbrıs'taki ekonomik modelin sürdürülebilirliği, yoksulluk oranları ve kurumların işleyişi gibi temel sorunlara yönelik bir eleştiri ve çözüm arayışı sunmaktadır."
-   ],
-   "t": "2026-12-18T10:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577135/platis.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1nl9e"
-   ]
-  },
-  {
-   "id": "gn-1f46m4l",
-   "kat": "Güney",
-   "b": "Lefkoşa Üniversitesi'nden uluslararası tanınırlığa sahip uzaktan eğitim fırsatları",
-   "s": "Lefkoşa Üniversitesi, 40'tan fazla lisans ve lisansüstü uzaktan eğitim programıyla öğrencilere esnek ve dünya standartlarında bir akademik kariyer imkanı sunuyor.",
-   "p": [
-    "Sürekli değişen küresel koşullarda eğitim, kişisel ve profesyonel gelişim için en temel araçlardan biri olmaya devam ediyor. Uzaktan eğitim alanında köklü bir deneyime ve öncü bir konuma sahip olan Lefkoşa Üniversitesi (UNIC), hem lisans hem de lisansüstü düzeyde 40'ın üzerinde modern eğitim programı sunuyor.",
-    "Lefkoşa Üniversitesi, sadece bir uzaktan eğitim programı değil, uluslararası prestije sahip bir akademik kurumda öğrenim görme fırsatı sağlıyor. Üniversite, akademik kalite, araştırma ve inovasyona olan bağlılığıyla dünya genelindeki en iyi üniversiteler arasında istikrarlı bir şekilde yer alıyor.",
-    "Times Higher Education (THE) 2027 Dünya Üniversiteler Sıralaması'na göre Lefkoşa Üniversitesi, dünya genelinde 501-550 bandında yer alıyor. Avrupa Birliği üniversiteleri arasında 153. sırayı paylaşan kurum, araştırma kalitesi alanında ise Yunanistan ve Güney Kıbrıs'taki üniversiteler arasında 1. sırada bulunuyor. Bu başarılar, üniversitenin uluslararası görünürlüğünü ve öğrencilerine sunduğu akademik deneyimin değerini tescilliyor.",
-    "Üniversitenin uzaktan eğitim programları, öğrencilere coğrafi sınırlamalar olmaksızın kendi zaman ve hızlarına göre çalışma imkanı tanıyor. UNIC'teki uzaktan eğitim süreci, sadece internet üzerinden ders takibiyle sınırlı kalmayıp; modern dijital araçlar, interaktif platformlar, organize eğitim materyalleri ve öğretim üyeleriyle sürekli etkileşim içeren kapsamlı bir dijital öğrenme ortamı sunuyor.",
-    "Öğrenciler, çalışma ve özel hayatlarıyla uyumlu bir şekilde akademik süreçlere aktif olarak katılabiliyor. Lefkoşa Üniversitesi, farklı bilimsel alanlarda ve profesyonel yönelimlerde geniş bir yelpazede programlar sunarak, öğrencilerin kariyer hedeflerine uygun uzmanlaşmalarına olanak tanıyor.",
-    "2027 Bahar Dönemi için başvurular başlamış durumda. Adaylar, üniversitenin resmi web sitesi üzerinden başvuru yapabilir, programlar ve burs imkanları hakkında detaylı bilgi alabilirler. Ayrıca, Uzaktan Eğitim Bölümü ile dl.admissions@unic.ac.cy e-posta adresi veya +357 22367300 ve +30 2103004660 numaralı telefonlar üzerinden iletişime geçilebilir."
-   ],
-   "n": [
-    "Uluslararası sıralamalarda üst sıralarda yer alan bir üniversiteden diploma alma avantajı sağlar.",
-    "İş ve özel hayatı aksatmadan, esnek zaman yönetimiyle akademik kariyer yapma imkanı sunar.",
-    "Güncel piyasa ihtiyaçlarına yönelik tasarlanmış, yüksek talep gören alanlarda uzmanlaşma fırsatı yaratır."
-   ],
-   "t": "2026-12-18T10:29:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577120/0cd31d340cc54887b482398ab19a9b12e365d802_1920x1280.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1f46m4l"
-   ]
-  },
-  {
-   "id": "gn-1wk32vn",
-   "kat": "Güney",
-   "b": "Lefkoşa'da hırsızlık şüphelisi aranıyor",
-   "s": "Lefkoşa bölgesinde gerçekleşen iki ayrı hırsızlık olayıyla bağlantılı olarak polis bir şahsı arıyor.",
-   "p": [
-    "Lefkoşa bölgesinde 19 Kasım 2026 ve 20 Kasım 2026 tarihlerinde meydana gelen iki farklı mal hırsızlığı olayıyla ilgili soruşturma devam ediyor. Polis ekipleri, söz konusu olaylarla bağlantısı olduğu düşünülen bir şahsın kimliğinin tespit edilmesi için çalışma başlattı.",
-    "Aranan şahsın fiziksel özelliklerine dair bilgiler de paylaşıldı. Yapılan açıklamaya göre şüpheli, yaklaşık 1.65 metre boyunda ve normal vücut yapısına sahip bir kişi olarak tanımlandı.",
-    "Güvenlik güçleri, şahsın fotoğrafını kamuoyuyla paylaşarak vatandaşlardan yardım istedi. Şüpheliyi tanıyan veya olayla ilgili herhangi bir bilgiye sahip olan kişilerin polise ulaşması bekleniyor.",
-    "Konuyla ilgili bilgi vermek isteyen vatandaşların Lakatamya Polis Karakolu'na 22-802882 numaralı telefondan ulaşabileceği belirtildi. Ayrıca en yakın polis merkezine başvurulabileceği veya 1460 numaralı Vatandaş Hattı üzerinden ihbarda bulunulabileceği ifade edildi."
-   ],
-   "n": [
-    "Lefkoşa bölgesinde artan hırsızlık olaylarına karşı halkın dikkatli olması ve şüpheli durumları bildirmesi önem taşıyor.",
-    "Polis soruşturmasının selameti açısından, şüpheli şahsın kimliğinin belirlenmesi suçların aydınlatılmasına doğrudan katkı sağlayacak."
-   ],
-   "t": "2026-12-18T10:27:16.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/astinomia.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1wk32vn"
    ]
   }
  ]
