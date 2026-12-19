@@ -1,7 +1,123 @@
 {
- "guncel": "2026-12-19T03:48:54.241Z",
+ "guncel": "2026-12-19T04:04:26.939Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-t9h76k",
+   "kat": "Güney",
+   "b": "Yılbaşı döneminde ev kazalarına dikkat: Uzmanlardan uyarılar",
+   "s": "Yeni bilimsel araştırmalar ve Güney Kıbrıs'taki acil servis verileri, yılbaşı süsleri ve geleneklerinin ciddi sağlık riskleri taşıdığını ortaya koyuyor.",
+   "p": [
+    "Edinburgh'dan bilim insanlarının yaklaşık seksen yıllık (1946–2025) 49 bilimsel yayını incelediği araştırma ve ABD'de 2005-2024 yılları arasındaki göz yaralanmalarını kapsayan çalışma, yılbaşı geleneklerinin sağlık üzerindeki gizli tehlikelerini gözler önüne seriyor. Güney Kıbrıs'taki hastanelerin Acil Servis (TAEP) doktorlarına göre, ada genelindeki durum da dünya genelindeki verilerle benzerlik gösteriyor. Bayram dönemlerinde çocukların yabancı cisim yutması vakalarında artış yaşanırken, aile toplantılarında yaşlıların yanında getirdiği ilaçların güvenliğine dikkat edilmesi gerektiği vurgulanıyor.",
+    "Araştırmalarda yer alan çarpıcı vakalar arasında, iki yaşındaki bir çocuğun gırtlağından çıkarılan plastik süs ve 14 aylık bir bebeğin akciğerinde bulunan yılbaşı ağacı ışığı bulunuyor. Benzer şekilde, 2024 yılında Yunanistan'da 73 yaşındaki bir hastanın, yılbaşı pastasının (vasilopita) içinden çıkan metal bir nesneyi yutması sonucu ince bağırsağının delindiği ve yoğun bakımda tedavi gördüğü kaydedildi. Kuzey İrlanda ve Zürih'teki veriler ise yılbaşı süslemesi sırasında yaşanan düşmeler, kırıklar ve yangın kaynaklı ciddi yanık vakalarının hayati risk oluşturabildiğini gösteriyor.",
+    "ABD'de yapılan bir çalışmaya göre, 2005-2024 yılları arasında yılbaşı ile ilişkili yaklaşık 14.763 göz yaralanması acil servislere yansıdı. Bu yaralanmaların %93,4'ü Kasım ve Ocak ayları arasında gerçekleşirken, vakaların yaklaşık dörtte birini 10 yaş altı çocuklar oluşturuyor. Yaralanmaların %43,4'ü elektrikli olmayan süs eşyalarından, %36,8'i ise yapay yılbaşı ağaçlarından kaynaklanıyor.",
+    "Lefkoşa Genel Hastanesi Acil Servis Müdürü Savvas Savva, bayram ziyaretlerinde yaşlıların ilaçlarını çocukların ulaşabileceği yerlerde bırakmaması konusunda aileleri uyarıyor. Ayrıca, çocukların küçük nesneleri burunlarına veya kulaklarına sokma vakalarının arttığına dikkat çekiyor. Limasol Genel Hastanesi Acil Servis Müdür Yardımcısı Traianos Plugarlis ise çocukların güvenli kabul edilen oyuncaklarla oynarken bile gözetim altında tutulması gerektiğini ve oyuncakların yaş sınırlamalarına uyulmasının önemini hatırlatıyor.",
+    "Ev içindeki kablolar, uzatma kabloları ve dekoratif eşyalar hem çocuklar hem de yaşlılar için düşme riski oluşturuyor. Uzmanlar, evdeki koridorların açık tutulması ve özellikle alkol tüketimi sonrası merdiven kullanımında dikkatli olunması gerektiğini belirtiyor. Ayrıca, bayram hazırlıkları sırasında mutfakta yaşanan kesik ve yanık vakalarının yanı sıra, günlerce bekletilen yemeklerin tüketilmesi sonucu oluşan gıda zehirlenmelerine karşı da tedbirli olunması gerektiği ifade ediliyor."
+   ],
+   "n": [
+    "Yılbaşı süsleri ve küçük parçalı dekoratif ürünlerin çocuklarda boğulma ve yaralanma riski taşıdığı konusunda farkındalık sağlar.",
+    "Yaşlıların kullandığı ilaçların saklanması ve mutfak güvenliği gibi ev içi kazalara karşı alınabilecek önlemleri hatırlatır.",
+    "Bayram dönemlerinde artan acil servis başvurularının nedenlerini bilimsel verilerle açıklar."
+   ],
+   "t": "2026-12-19T04:03:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/TAEP.webp",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-t9h76k"
+   ]
+  },
+  {
+   "id": "gn-6phxc1",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'taki yeni tuzdan arındırma tesisleri için çevresel uyarı",
+   "s": "Rum Yönetimi Genel Denetçisi Andreas Papakonstantinu, Mazotos ve Ayia Thekla'daki yeni tuzdan arındırma tesisi projelerinde çevresel süreçlerin atlandığını belirterek ciddi uyarılarda bulundu.",
+   "p": [
+    "Rum Yönetimi Genel Denetçisi Andreas Papakonstantinu, 15 Aralık 2026 tarihinde Tarım, Kırsal Kalkınma ve Çevre Bakanı'na gönderdiği yedi sayfalık mektupta, Mazotos ve Ayia Thekla'da planlanan yeni tuzdan arındırma tesislerinin çevresel lisanslama süreçlerine yönelik ciddi eleştirilerde bulundu. Papakonstantinu, hızlandırılmış prosedürlerin ve gerekli etki değerlendirmeleri yapılmadan gerçekleştirilen yer değişikliklerinin, geri dönüşü olmayan çevresel hasarlara yol açabileceği ve projelerin uygulanabilirliğini tehlikeye atabileceği konusunda uyardı. Su kıtlığının, Avrupa ve ulusal çevre mevzuatının baypas edilmesi için bir 'bahane' olarak kullanılamayacağını vurguladı.",
+    "Mazotos'ta kurulması planlanan mobil tuzdan arındırma tesisiyle ilgili veriler, Denetim Ofisi tarafından oldukça endişe verici olarak nitelendirildi. Temmuz 2026'da yedi yıllık bir kararname ile onaylanan bu proje için Çevre Otoritesi, Nisan 2026'da Çevresel Etki Değerlendirmesi (ÇED) raporuna gerek olmadığına karar vermişti. Ancak, 2 Aralık'ta Parlamento Çevre Komitesi'ne sunulan raporlar, bölgedeki Poseidonia çayırları ve resifler gibi Avrupa Birliği 92/43/EOK direktifi uyarınca koruma altındaki habitatların ciddi risk altında olduğunu ortaya koydu.",
+    "Mazotos bölgesindeki bir diğer kritik sorun ise jeolojik riskler olarak öne çıkıyor. AKTH araştırma merkezi, tesisin 'Jeolojik Tehlike Bölgesi 1' içerisinde yer aldığını ve bölgedeki kıyı şeridinin korunması için özel jeolojik ve jeoteknik çalışmalar yapılmadan inşaata başlanmaması gerektiğini belirtti. Denetim Ofisi, Çevre Otoritesi'ni geri dönüşü olmayan adımlar atılmadan önce mevcut verileri yeniden değerlendirmeye ve projenin modifiye edilip edilmeyeceğine karar vermeye çağırdı.",
+    "Ayia Thekla'daki proje ise daha keskin eleştirilere maruz kalıyor. 2 Eylül 2026'da Ayia Napa'daki tesisin iptal edilerek Ayia Thekla'ya taşınması kararı, bölgenin Natura 2000 ağı içindeki 'Ayia Thekla-Liopetri' Özel Koruma Bölgesi'ni doğrudan etkiliyor. Papakonstantinu, orijinal yerin Natura 2000 dışında olduğunu, yeni yerin ise koruma alanı içinde kaldığını belirterek, bu değişikliğin yasal olarak yeterince gerekçelendirilmediğini ifade etti. AB direktifleri uyarınca, projenin çevresel etkilerinin 'şüpheye yer bırakmayacak şekilde' değerlendirilmesi gerektiği hatırlatıldı.",
+    "Genel Denetçi, Dekelya, Ayia Thekla, Poli Hrisohus ve Doğu Limasol'u kapsayan 180.000 metreküp/gün kapasiteli yeni tuzdan arındırma programının bütünü için Stratejik Çevresel Değerlendirme (SÇD) yapılmadığını belirtti. 2025-2031 dönemini ve 2050 vizyonunu içeren bu programın, 102(I)/2005 sayılı yasa gereği SÇD'ye tabi olması gerektiğini vurgulayan Denetim Ofisi, Su İşleri Dairesi'nden tüm programı nihai karardan önce Çevre Otoritesi'ne sunmasını istedi.",
+    "Son olarak, Rum Hukuk Dairesi 30 Kasım 2026 tarihli yazısında, çevresel etki değerlendirmesinden muafiyetin ancak kuraklık gibi acil durumların öngörülemez olması veya projenin daha erken bir tarihte başlatılamamış olması durumunda hukuki bir dayanağı olabileceğini belirtti. Denetim Ofisi, Bakanlar Kurulu'nun 29 Ekim 2025'te aldığı muafiyet kararının, çevresel riskleri göz ardı ederek otomatik olarak yeni lokasyonlara uygulanamayacağını yineledi."
+   ],
+   "n": [
+    "Prosedürlerin atlanması, bölgedeki hassas deniz ekosistemlerinin ve koruma altındaki habitatların kalıcı olarak zarar görmesine neden olabilir.",
+    "Yasal süreçlere uyulmaması, projelerin ilerleyen aşamalarda durdurulmasına veya iptal edilmesine yol açarak kamu kaynaklarının boşa harcanması riskini doğurmaktadır.",
+    "Su kıtlığı ile mücadele edilirken, çevresel sürdürülebilirlik ilkelerinin göz ardı edilmesi, uzun vadeli ekolojik ve yasal sorunları beraberinde getirmektedir."
+   ],
+   "t": "2026-12-19T04:02:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mazotos-afalatosi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-6phxc1"
+   ]
+  },
+  {
+   "id": "gn-txol28",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta siyasi kriz: Milletvekili Dimitris Baros ve 'Doğrudan Demokrasi' tartışmaları",
+   "s": "Rum Temsilciler Meclisi'nde yaşanan olaylar ve 'Doğrudan Demokrasi' partisindeki istifa süreci, Güney Kıbrıs'taki siyasi sistemin yaşadığı krizi yeniden gündeme taşıdı.",
+   "p": [
+    "Güney Kıbrıs siyasetinde yaşanan son gelişmeler, Haziran 2024'te Fiedias Panayotu'nun Avrupa Parlamentosu'na seçilmesiyle başlayan ve ardından takipçilerinin Rum Temsilciler Meclisi'ne girmesiyle devam eden sürecin yarattığı siyasi krizin derinliğini gözler önüne serdi. Geçtiğimiz çarşamba günü milletvekili Dimitris Baros'un Meclis'te karıştığı olay, sistemin işleyişine dair ciddi soru işaretleri doğurdu.",
+    "Rum Temsilciler Meclisi Başkanı Anita Dimitriyu, konuyla ilgili yaptığı açıklamada, yaşananlardan duyduğu üzüntü ve hayal kırıklığını dile getirdi. Meclis'in itibarının zedelenmesinin kabul edilemez olduğunu belirten Dimitriyu, şu an için elinde ne resmi bir şikayet ne de Dimitris Baros'un 'Doğrudan Demokrasi' partisinden ayrıldığına dair bir mektup bulunduğunu ifade etti. Pazartesi günü yapılacak toplantıda atılacak adımların belirleneceğini kaydeden Dimitriyu, kurumsal süreçlerin eksiksiz işletileceğini vurguladı.",
+    "Doğrudan Demokrasi Partisi Başkanı Fiedias Panayotu ise Baros'un bağımsız bir milletvekili olarak yoluna devam edeceği yönündeki beklentisini paylaşarak, kendisine başarılar diledi. Panayotu, yaşanan olayların sınırları aştığını belirterek, partinin aday belirleme süreçlerini gözden geçirdiklerini açıkladı. Gelecekte adayların onaylanması için bir komite kurulabileceğini belirten Panayotu, partinin yeni olması nedeniyle tüzük değişikliği dahil birçok iyileştirme üzerinde çalıştıklarını ifade etti.",
+    "Partinin kısa süreli meclis geçmişi, sıra dışı olaylarla dikkat çekmeye devam ediyor. Daha önce milletvekili Diana Konstandinidi'nin meclis içerisindeki stil tercihleri ve emzik şeklindeki küpeleri gündeme gelmişti. Ayrıca milletvekili Lauris'in meclis kürsüsünde tahinli çörek göstermesi ve Dimitris Baros'un İsa Mesih bayrağı ile yaptığı inanç açıklamaları, kamuoyunda tartışmalara neden olmuştu."
+   ],
+   "n": [
+    "Siyasi sistemin güvenilirliğinin sorgulanması.",
+    "Meclis disiplini ve etik kuralların uygulanması süreci.",
+    "Yeni kurulan siyasi hareketlerin parlamenter geleneklerle uyumu."
+   ],
+   "t": "2026-12-19T04:01:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/feidia-mparos-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-txol28"
+   ]
+  },
+  {
+   "id": "gn-1rp7ptz",
+   "kat": "Güney",
+   "b": "Rum İçişleri Bakanlığı'nın dijital platformuna 21 Kıbrıs Türk malı şikayeti yapıldı",
+   "s": "Rum İçişleri Bakanlığı tarafından devreye alınan dijital şikayet platformuna iki aydan kısa sürede 21 isimli başvuru yapıldı. Yapılan denetimlerde ise 512 ihlal tespit edildi.",
+   "p": [
+    "Rum İçişleri Bakanlığı, Kıbrıs Türk mallarının yasa dışı kullanımıyla mücadele etmek amacıyla hayata geçirdiği dijital şikayet platformu üzerinden önemli veriler elde etti. Platformun faaliyete girdiği iki aydan kısa süre içerisinde, isim ve adres bilgileriyle birlikte toplam 21 resmi şikayet yapıldı. Bu şikayetlerin 17'si halihazırda incelenerek sonuçlandırılırken, geri kalan 4 dosya üzerindeki incelemeler devam ediyor.",
+    "Yapılan başvurular ağırlıklı olarak Kıbrıs Türk mallarına yönelik yasa dışı müdahaleler, kullanım amacı değişiklikleri ve izinsiz alt kiralama gibi usulsüzlükleri kapsıyor. Rum İçişleri Bakanı Konstantinos İoannu'nun talimatları doğrultusunda, her bir şikayet vakasının karmaşıklık derecesine göre en kısa sürede ele alınması hedefleniyor. Bakanlığın belirlediği hedef, her bir dosyanın yedi gün içerisinde sonuçlandırılması ve şikayet sahibi vatandaşın süreç hakkında bilgilendirilmesi yönünde.",
+    "Kıbrıs Türk Malları Yönetim Birimi tarafından yürütülen çalışmalar, platformun ötesinde kapsamlı denetimleri de içeriyor. Toplam 4 bin 32 sözleşmenin mercek altına alındığı denetim süreçlerinde, 512 farklı ihlal tespit edildi. Bu tespitler sonucunda, usulsüzlük saptanan 280 sözleşme feshedildi ve 79 taşınmaz malın geri alınması sağlandı.",
+    "Dijital platform, vatandaşlara Kıbrıs Türk mallarındaki keyfi uygulamaları, yasa dışı müdahaleleri ve diğer suistimalleri doğrudan bildirme imkanı tanıyan yeni bir araç olarak öne çıkıyor. Özellikle mülteci ihtiyaçlarını karşılamak amacıyla tahsis edilen bu mülklerin korunması hedeflenirken, sistemin sağladığı şeffaflık ve hızın, denetim mekanizmalarını güçlendirdiği belirtiliyor."
+   ],
+   "n": [
+    "Kıbrıs Türk mallarının kullanımına ilişkin usulsüzlüklerin dijital ortamda raporlanabilmesi, denetim süreçlerini hızlandırıyor.",
+    "Yapılan denetimler sonucunda yüzlerce sözleşmenin feshedilmesi, mülklerin yasa dışı kullanımına karşı caydırıcı bir adım oluşturuyor."
+   ],
+   "t": "2026-12-19T04:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577368/b_tourkokipriakesperiousies.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1rp7ptz"
+   ]
+  },
+  {
+   "id": "gn-1p4cuow",
+   "kat": "Güney",
+   "b": "Avrupa Bankacılık Otoritesi'nden bankacılık bürokrasisine yüzde 53'lük kesinti",
+   "s": "Avrupa Bankacılık Otoritesi (EBA), Avrupa'daki bankaların denetim raporlama yükümlülüklerini önemli ölçüde sadeleştirerek veri noktalarını yüzde 53 oranında azaltmayı hedefliyor.",
+   "p": [
+    "Avrupa Bankacılık Otoritesi (EBA), Avrupa genelindeki bankaların tabi olduğu denetim raporlama yükümlülüklerinde köklü bir sadeleşmeye gidiyor. Kurum tarafından hazırlanan nihai öneriler, bankalardan talep edilen veri noktalarında yüzde 53 oranında net bir azalma öngörüyor.",
+    "Bu düzenlemenin temel amacı, bankacılık sektöründeki idari maliyetlerin ve bürokratik süreçlerin sınırlandırılması olarak açıklandı. EBA, bu adımı atarken bankacılık denetiminin etkinliğinden ödün verilmemesinin hedeflendiğini vurguladı.",
+    "Söz konusu değişiklikler, bankaların Avrupa Birliği düzenlemeleri çerçevesinde sunduğu verilerin daha verimli bir şekilde raporlanmasını sağlayacak. Bu sayede, finansal kuruluşların üzerindeki raporlama yükünün hafifletilmesi amaçlanıyor.",
+    "EBA, bu kapsamlı raporlama reformuna ilişkin detayları ve nihai önerilerini 18 Aralık 2026 tarihinde kamuoyu ile paylaştı. Yapılan bu düzenleme, Avrupa bankacılık sisteminde dijitalleşme ve verimlilik odaklı yeni bir dönemin habercisi olarak değerlendiriliyor."
+   ],
+   "n": [
+    "Bankaların idari maliyetlerinin düşmesi, uzun vadede finansal hizmetlerin maliyetlerine olumlu yansıyabilir.",
+    "Denetim süreçlerinin sadeleşmesi, bankaların operasyonel verimliliğini artırarak piyasadaki rekabet gücünü destekleyebilir."
+   ],
+   "t": "2026-12-19T04:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577418/banks_new_size_23826.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1p4cuow"
+   ]
+  },
   {
    "id": "gn-1bkk566",
    "kat": "Güney",
@@ -5098,125 +5214,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1a8hyq8"
-   ]
-  },
-  {
-   "id": "gn-1vus79q",
-   "kat": "Güney",
-   "b": "Vasiliko projesinde 16 milyon Euro'luk dolandırıcılık davası",
-   "s": "Güney Kıbrıs'taki doğal gaz terminali projesinde usulsüzlük yaptıkları iddiasıyla 64 yaşındaki iş insanı İoannis Kontonis ve eşi hakkında dava açıldı.",
-   "p": [
-    "Güney Kıbrıs'ta Vasiliko doğal gaz terminali projesinde taşeron olarak görev yapan 64 yaşındaki Yunan iş insanı İoannis Kontonis, Avrupa Birliği'nin mali çıkarlarına zarar verdiği gerekçesiyle 16 milyon Euro'yu aşkın dolandırıcılık ve kara para aklama suçlamalarıyla karşı karşıya. Kontonis ile birlikte 51 yaşındaki eşi ve iş insanına ait üç şirket de sanık sıfatıyla yargılanacak.",
-    "İddianameye göre, Kontonis'in projeden aldığı yaklaşık 20 milyon Euro'luk ödemenin 16 milyon Euro'dan fazlasının yasa dışı yollarla elde edildiği öne sürülüyor. Söz konusu Avrupa fonlarının, başlangıçta tahsis edildikleri amaçların dışında kullanıldığı iddia ediliyor. Kontonis ve şirketleri, dört dolandırıcılık ve bir kara para aklama suçlamasıyla yargılanacak.",
-    "Dava kapsamında sanık olan Kontonis'in eşinin ise 374 bin 394 Euro tutarındaki kara para aklama suçlamasıyla karşı karşıya olduğu belirtiliyor. İddia makamı, bu tutarın maaş adı altında alındığını ancak eşinin paranın yasa dışı kaynağını bildiğini savunuyor. Suçlamalar, Ocak 2021 ile Temmuz 2024 arasındaki dönemi kapsayan ödemeleri ve fatura sunumundaki eksiklikleri içeriyor.",
-    "Soruşturmanın merkezinde, Doğal Gaz Altyapı Şirketi (ETYFA) ile Çinli konsorsiyum arasında 1 Haziran 2022 tarihinde imzalanan 25 milyon Euro'luk ek sözleşme yer alıyor. Avrupa Yolsuzlukla Mücadele Ofisi (OLAF) ve Avrupa Savcılığı, çelik fiyatlarındaki artış gerekçesiyle imzalanan bu sözleşmenin Avrupa direktiflerine aykırı olduğunu ve özel sektöre haksız kazanç sağladığını tespit etti.",
-    "Bu ek sözleşme, Çinli konsorsiyuma, Kontonis'in şantiyedeki çalışmaları için ETYFA'nın onayını alma zorunluluğunu ortadan kaldıran bir esneklik sağladı. Öte yandan, soruşturma kapsamında bazı Kıbrıslı yetkililerin rollerinin de incelendiği ve bu kişilerin banka hesaplarının incelemeye alındığı bilgisi paylaşıldı."
-   ],
-   "n": [
-    "Vasiliko doğal gaz projesindeki usulsüzlük iddiaları, Avrupa Birliği fonlarının kullanımı ve denetimi açısından büyük önem taşıyor.",
-    "Dava, enerji altyapı projelerinde şeffaflık ve kamu kaynaklarının yönetimi konusundaki tartışmaları yeniden gündeme getiriyor.",
-    "Soruşturmanın üst düzey yetkililere uzanma ihtimali, Güney Kıbrıs'taki bürokratik süreçlerin sorgulanmasına neden oluyor."
-   ],
-   "t": "2026-12-18T09:12:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577083/basiliko.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1vus79q"
-   ]
-  },
-  {
-   "id": "gn-119is8w",
-   "kat": "Güney",
-   "b": "AKEL'den Hristodulidis'e ekonomi eleştirisi: 2 bin 500 aile destek bekliyor",
-   "s": "AKEL, Güney Kıbrıs'ta artan enflasyon ve ekonomik zorluklar nedeniyle Rum Yönetimi Başkanı Hristodulidis'in ekonomi politikalarını sert bir dille eleştirdi.",
-   "p": [
-    "AKEL, Rum Yönetimi Başkanı Nikos Hristodulidis'in ekonomi politikalarına yönelik sert eleştirilerde bulundu. Hükümetin ekonomi alanındaki başarı söylemlerini gerçeklerle bağdaşmadığını belirten parti, Eurostat ve İstatistik Dairesi verilerine dayanarak enflasyonun yarattığı baskılara dikkat çekti.",
-    "Yapılan açıklamada, Güney Kıbrıs'ın bir yıl içerisinde Avrupa Birliği'nde en düşük enflasyona sahip ülkeler arasından çıkarak, en yüksek enflasyona sahip altıncı ülke konumuna yükseldiği vurgulandı. İtalya ile birlikte AB üyesi 27 ülke arasında enflasyonun en hızlı arttığı yerlerden biri haline gelen Güney Kıbrıs'ta, özellikle temel ihtiyaç maddelerine gelen zamların aile bütçelerini ciddi şekilde sarstığı ifade edildi.",
-    "Ekonomik tablonun vahametini ortaya koyan bir diğer veri ise ihtiyaç sahibi ailelerin sayısı oldu. Pan-Kıbrıs Gönüllülük Koordinasyon Konseyi Başkanı İlias Dimitriyu'nun açıklamalarına atıfta bulunan AKEL, bu yılki Noel kampanyası kapsamında destek bekleyen aile sayısının 2 bin 500'e ulaştığını belirtti. Bu rakamın, 2013 ekonomik kriz dönemindeki seviyelere yaklaştığına dikkat çekildi.",
-    "AKEL, mevcut durumu sert bir dille sorgulayarak, \"Nikos Hristodulidis ve onun politikalarına açık çek verenlerin, bu tabloyu bir başarı hikayesi olarak nitelendirmeleri için ne kadar pişkin olmaları gerekiyor?\" ifadesini kullandı. Parti, yaşanan bu ekonomik tablonun mevcut hükümetin tercihleri ve Anastasiadis döneminden kalma politikaların bir devamı olduğunu savundu.",
-    "Son olarak AKEL, ülkenin ekonomik önceliklerinin acilen değiştirilmesi çağrısında bulundu. Üretilen zenginliğin daha adil dağıtılmasını, çalışanların ve küçük-orta ölçekli işletmelerin desteklenmesini öngören yeni bir kalkınma modeline ihtiyaç duyulduğunu belirten parti, ekonomik verilerin halkın yaşam standardına olumlu yansıması gerektiğini vurguladı."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki enflasyon artışının hane halkı üzerindeki doğrudan etkilerini ve ekonomik kırılganlığı gözler önüne seriyor.",
-    "Hükümetin 'başarı hikayesi' söylemi ile muhalefetin sunduğu sosyal veriler arasındaki derin uçurumu belgeliyor.",
-    "İhtiyaç sahibi aile sayısındaki artışın, 2013 kriz dönemine yaklaşması nedeniyle sosyal bir kriz riskine işaret ediyor."
-   ],
-   "t": "2026-12-18T09:08:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577081/akelgrafeia_2048x1363_1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-119is8w"
-   ]
-  },
-  {
-   "id": "gn-79qg3n",
-   "kat": "Güney",
-   "b": "Lidl Güney Kıbrıs'ın 2025 yılı ekonomik etkisi 143 milyon euroya ulaştı",
-   "s": "Lidl Güney Kıbrıs, 2025 yılında ülke ekonomisine 143 milyon euro katkı sağlarken, 2 bin 100 kişilik istihdam yarattı ve kamu gelirlerini 24 milyon euro artırdı.",
-   "p": [
-    "Lidl Güney Kıbrıs tarafından yayımlanan yedinci yıllık sosyo-ekonomik etki raporu, şirketin 2025 yılındaki faaliyetlerinin ekonomik büyüme, yerel üretim ve istihdam üzerindeki verilerini ortaya koydu. 'Güney Kıbrıs'ta Kalan Değer' başlıklı rapora göre, şirketin toplam ekonomik katkısı 2024 yılına kıyasla yüzde 7,4 oranında artış gösterdi. Şirketin gayrisafi katma değere (GVA) sağladığı toplam katkı 143 milyon euroya ulaşarak 2021 yılına göre yüzde 31,5'lik bir büyüme kaydetti.",
-    "Şirketin ekonomik faaliyetleri, Güney Kıbrıs'ın gayrisafi yurt içi hasılasının (GSYH) yaklaşık yüzde 0,4'ünü oluşturdu. İstihdam tarafında ise 22 mağaza ve bir dağıtım merkezinde doğrudan 670 kişiye iş imkanı sağlayan Lidl Güney Kıbrıs, toplamda 2 bin 100 kişilik bir istihdam ekosistemini destekledi. Bu rakam, ülkedeki toplam istihdamın yüzde 0,4'üne denk gelirken, yaklaşık 900 hanenin gelirine doğrudan katkıda bulunulduğu belirtildi.",
-    "Kamu gelirlerine sağlanan katkı 2025 yılında 24 milyon euroya ulaşarak yıllık bazda yüzde 12,5'lik bir artış sergiledi ve toplam devlet gelirlerinin yüzde 0,2'sini karşıladı. Şirket, yerel üreticilerle olan iş birliğine büyük önem vererek yıl boyunca 444 yerel tedarikçiyle çalıştı. Şirketin cirosunun yüzde 40'ı, 100'den fazla Güney Kıbrıslı tedarikçiden alınan ürünlerden elde edildi.",
-    "Tarımsal ve hayvansal üretimde yerel kaynaklara odaklanan şirket, sattığı tüm taze tavuk, domuz ve sığır etlerini Güney Kıbrıslı tedarikçilerden temin etti. Meyve ve sebze cirosunun yüzde 54'ü de yine yerel üreticilerden sağlandı. Ayrıca, Lidl'in uluslararası ağı üzerinden gerçekleştirilen Güney Kıbrıs menşeli ürün ihracatı 2025 yılında 38,8 milyon euroya yükselerek 2024'e göre yüzde 35'lik bir artış gösterdi.",
-    "İhracat verilerine göre, 29 ülkeye gönderilen ürünlerin yüzde 92,5'ini hellim oluşturdu. Sosyal sorumluluk alanında da 571 bin 90 euro tutarında sponsorluk ve bağış gerçekleştiren şirket; Güney Kıbrıs Kanserle Mücadele Derneği, Güney Kıbrıs Kızılhaçı ve Hope For Children gibi kurumları destekledi. Çevresel sürdürülebilirlik kapsamında 2022'den bu yana yüzde 100 yeşil elektrik kullanan firma, dokuzuncu kez 'En İyi İşveren' sertifikasını almaya hak kazandı."
-   ],
-   "n": [
-    "Lidl'in yerel üreticilerle olan güçlü bağı, Güney Kıbrıs tarım ve hayvancılık sektörünün ihracat kapasitesini doğrudan etkiliyor.",
-    "Şirketin sağladığı 2 bin 100 kişilik istihdam alanı, Güney Kıbrıs iş gücü piyasasının genel dengeleri açısından önemli bir yer tutuyor.",
-    "Kamu gelirlerine sağlanan 24 milyon euroluk katkı, perakende sektörünün devlet bütçesi üzerindeki çarpan etkisini gözler önüne seriyor."
-   ],
-   "t": "2026-12-18T09:07:21.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/2560x1920.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-79qg3n"
-   ]
-  },
-  {
-   "id": "gn-1m1vfyk",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs arama kurtarma faaliyetlerinde bölgesel merkez konumunda",
-   "s": "Rum Yönetimi Ulaştırma Bakanı Evie Tsolaki, Güney Kıbrıs'ın arama kurtarma ve insani yardım operasyonları için bölgesel bir merkez haline geldiğini açıkladı.",
-   "p": [
-    "Rum Yönetimi Ulaştırma Bakanı Evie Tsolaki, Larnaka'daki Ortak Arama Kurtarma Koordinasyon Merkezi'nin (JRCC) yıllık eğitim seminerinde önemli açıklamalarda bulundu. Tsolaki, Güney Kıbrıs'ın Levant bölgesinde arama kurtarma ve insani yardım operasyonları konusunda bir merkez haline geldiğini ifade etti.",
-    "Bakan Tsolaki, söz konusu sistemin otuz yılı aşkın bir süredir \"ayrım gözetmeksizin insan hayatını koruma ve kurtarma\" misyonuyla hareket ettiğini belirtti. Bu sistemin üstlendiği görevi \"yüce bir insani görev\" olarak nitelendiren Tsolaki, merkezin çalışmalarından övgüyle bahsetti.",
-    "Sistemde yer alan birimlerin sistematik planlamalar sayesinde operasyonel kabiliyetlerini önemli ölçüde artırdığını vurgulayan Bakan, personelin daha iyi ekipman ve eğitim olanaklarına kavuşturulduğunu kaydetti. Bu gelişmelerin sonucunda Güney Kıbrıs'ın hem güvenilir ve iyi organize edilmiş bir bölgesel merkez hem de uluslararası bir eğitim ve uzmanlık merkezi haline geldiğini dile getirdi.",
-    "Tsolaki, Güney Kıbrıs'ın bu konumunun sivil havacılık ve ticari denizcilik alanındaki uluslararası kuruluşlar tarafından yapılan çok sayıda değerlendirmeyle de kanıtlandığını belirtti. Bakan, bu başarıların uluslararası standartlarla uyumlu bir yapının göstergesi olduğunu ifade etti.",
-    "Geleceğe yönelik hedeflerden de bahseden Ulaştırma Bakanı, etkili bir arama kurtarma sisteminin devletin öncelikleri arasında yer aldığını söyledi. Bu sistemin hem uluslararası yükümlülüklerin yerine getirilmesi hem de bölgesel rolün güçlendirilmesi ve ulusal çıkarların savunulması açısından kritik öneme sahip olduğunu vurguladı.",
-    "Konuşmasını sonlandırırken insani boyuta dikkat çeken Tsolaki, \"Her şeyden önce bu, insan hayatına karşı olan yükümlülüğümüzdür\" değerlendirmesinde bulundu."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın bölgesel arama kurtarma kapasitesinin ve uluslararası iş birliğindeki rolünün güncel durumunu ortaya koymaktadır.",
-    "Rum Yönetimi'nin sivil havacılık ve denizcilik alanındaki stratejik önceliklerini ve uluslararası yükümlülüklerini yansıtmaktadır."
-   ],
-   "t": "2026-12-18T09:05:29.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/DOC.20261218.11374857.261217_ΚΣΕΔ8.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1m1vfyk"
-   ]
-  },
-  {
-   "id": "gn-jtdfi4",
-   "kat": "Güney",
-   "b": "Evi Tsolakidis: Güney Kıbrıs arama kurtarma faaliyetlerinde bölgesel bir merkez haline geldi",
-   "s": "Rum Ulaştırma Bakanı Evi Tsolakidis, Güney Kıbrıs'ın Doğu Akdeniz'de arama kurtarma ve insani yardım operasyonları için güvenilir bir bölgesel merkez olarak konumlandığını belirtti.",
-   "p": [
-    "Rum Ulaştırma, İletişim ve Bayındırlık Bakanı Evi Tsolakidis, Larnaka'da düzenlenen Arama Kurtarma Koordinasyon Merkezi'nin (KSED) yıllık eğitim seminerinde bir konuşma yaptı. Tsolakidis, Güney Kıbrıs'ın arama kurtarma sisteminin otuz yılı aşkın süredir sorumluluk sahası içerisinde ayrım gözetmeksizin insan hayatını korumak için hizmet verdiğini vurguladı.",
-    "Bakan Tsolakidis, Ulaştırma, İletişim ve Bayındırlık Bakanlığı'nın KSED'in yasal ve mali işleyişinden sorumlu olduğunu ve ulusal sistemin sürekli gelişimini yakından takip ettiklerini ifade etti. Metodik çalışmalar ve sistemli planlamalar sayesinde ilgili birimlerin araç, ekipman ve personel eğitimi konularında operasyonel kapasitelerini önemli ölçüde artırdıklarını belirtti.",
-    "Yapılan bu iyileştirmelerin çok sayıda arama kurtarma olayına başarıyla müdahale edilmesini sağladığını kaydeden Tsolakidis, sistem çalışanlarının gösterdiği çabayı insani değerlerin ve sosyal sorumluluğun somut bir ifadesi olarak nitelendirdi. Bakan, bu kolektif çabanın Güney Kıbrıs'ı sadece bir arama kurtarma merkezi değil, aynı zamanda uluslararası bir eğitim ve teknoloji merkezi haline getirdiğini söyledi.",
-    "Tsolakidis, bu başarının sadece yerel bir gözlem olmadığını, sivil havacılık ve ticari denizcilik alanındaki uluslararası kuruluşların raporlarına da yansıdığını dile getirdi. Yıllık eğitim seminerine 20'den fazla devlet kurumunun katılımının, ulusal arama kurtarma sistemindeki yüksek iş birliği seviyesini kanıtladığını sözlerine ekledi.",
-    "Sürekli eğitimin, deneyim paylaşımının ve kurumlar arası birlikte çalışabilirliğin operasyonların güvenliği için temel şart olduğunu belirten Bakan, bakanlığın KSED'in çalışmalarını desteklemeye devam edeceğini taahhüt etti. Tsolakidis, modern ve etkili bir arama kurtarma sistemini korumanın hem uluslararası yükümlülüklerin yerine getirilmesi hem de insan hayatına verilen değer açısından bir öncelik olduğunu vurguladı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Doğu Akdeniz'deki arama kurtarma kapasitesinin ve stratejik öneminin güncel durumunu ortaya koymaktadır.",
-    "Bölgesel insani yardım operasyonlarında Güney Kıbrıs'ın üstlendiği rolün uluslararası kuruluşlarca nasıl değerlendirildiğine dair bilgi sunmaktadır."
-   ],
-   "t": "2026-12-18T09:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577078/efanthia_tsolakh.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-jtdfi4"
    ]
   }
  ]
