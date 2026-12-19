@@ -1,7 +1,52 @@
 {
- "guncel": "2026-12-19T15:19:56.615Z",
+ "guncel": "2026-12-19T15:34:27.824Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1mozm1n",
+   "kat": "Güney",
+   "b": "Lefkoşa-Limasol otoyolunda seyir halindeki araç alev aldı",
+   "s": "Lefkoşa-Limasol otoyolunun Alambra yakınlarında seyir halindeki bir araçta yangın çıktı. Olayda herhangi bir yaralanma yaşanmazken, yolun bir şeridi trafiğe kapatıldı.",
+   "p": [
+    "19 Aralık 2026 Cumartesi günü öğleden sonra Lefkoşa-Limasol otoyolu üzerinde hareket halindeki bir araçta yangın meydana geldi. Olay, otoyolun Alambra bölgesi yakınlarında gerçekleşti.",
+    "Yangının başlamasıyla birlikte bölgede güvenlik önlemleri alındı ve otoyolun sol şeridi trafiğe kapatıldı. Bu durum, bölgedeki trafik akışının kısıtlı bir şekilde ilerlemesine neden oldu.",
+    "İhbar üzerine olay yerine derhal polis ekipleri ve İtfaiye Teşkilatı mensupları sevk edildi. Ekipler, yangına müdahale ederek durumu kontrol altına almak için çalışma başlattı.",
+    "Polis tarafından yapılan ilk açıklamalara göre, seyir halindeyken alev alan araçta bulunan kişiler olaydan yara almadan kurtuldu. Herhangi bir yaralanma vakası bildirilmedi."
+   ],
+   "n": [
+    "Otoyol üzerindeki trafik akışının kısıtlanması nedeniyle sürücülerin bölgeden geçerken dikkatli olması önem arz ediyor.",
+    "Seyir halindeki araçlarda meydana gelebilecek teknik arızaların yangına dönüşebileceği hatırlatılarak, araç bakımlarının düzenli yapılması gerektiği vurgulanıyor."
+   ],
+   "t": "2026-12-19T15:28:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577608/ellada_pirosvestiki.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1mozm1n"
+   ]
+  },
+  {
+   "id": "gn-5u9oru",
+   "kat": "Güney",
+   "b": "Lefkoşa-Limasol otoyolunda araç yangını",
+   "s": "Lefkoşa-Limasol otoyolunun Alambra mevkisinde seyir halindeki bir araç alev aldı. Olayda herhangi bir yaralanma yaşanmadı.",
+   "p": [
+    "Lefkoşa-Limasol otoyolunda, Limasol istikametine doğru seyreden bir araçta yangın meydana geldi. Olay, 19 Aralık 2026 tarihinde öğleden sonra Alambra bölgesi yakınlarında gerçekleşti.",
+    "Yangının bildirilmesi üzerine bölgeye derhal polis ve itfaiye ekipleri sevk edildi. Ekipler yangına müdahale etmek ve güvenlik önlemlerini almak için olay yerinde çalışmalarını sürdürdü.",
+    "Polis tarafından yapılan açıklamaya göre, yangın nedeniyle otoyolun sol şeridi trafiğe kapatıldı. Trafik akışı, güvenlik gerekçesiyle sağ şerit üzerinden kontrollü bir şekilde sağlanmaya devam ediyor.",
+    "Yetkililer, araçta çıkan yangın sonucunda herhangi bir yaralanma veya can kaybı yaşanmadığını bildirdi. Olayın maddi hasarla atlatıldığı ifade edildi.",
+    "Yangının çıkış nedenine ilişkin henüz kesin bir bilgiye ulaşılamadı. Olayla ilgili başlatılan incelemeler devam ederken, yangının neden kaynaklandığı yapılacak teknik araştırmalar sonucunda netlik kazanacak."
+   ],
+   "n": [
+    "Otoyolu kullanan sürücülerin, sol şeridin kapalı olması nedeniyle bölgede trafik yoğunluğu yaşanabileceği konusunda uyarılması.",
+    "Seyir halindeki araçlarda meydana gelebilecek teknik arızaların yaratabileceği güvenlik risklerine karşı dikkatli olunması."
+   ],
+   "t": "2026-12-19T15:21:04.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/fire-1912226.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-5u9oru"
+   ]
+  },
   {
    "id": "gn-f2bu5h",
    "kat": "Güney",
@@ -5177,54 +5222,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "1oqm5id"
-   ]
-  },
-  {
-   "id": "gn-10zbc2q",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ve Birleşik Krallık arasında savunma ve güvenlik yol haritası",
-   "s": "Güney Kıbrıs ve Birleşik Krallık, 2030 yılına kadar sürecek savunma ve güvenlik iş birliğini güçlendirmek amacıyla yeni bir yol haritası belirledi.",
-   "p": [
-    "Güney Kıbrıs ve Birleşik Krallık, savunma ve güvenlik alanındaki ikili iş birliğini geliştirmek için 2030 yılına kadar geçerli olacak kapsamlı bir yol haritası üzerinde anlaştı. Bu stratejik plan, iki ülke arasındaki güvenlik ilişkilerini daha ileri bir seviyeye taşımayı hedefliyor.",
-    "İki ülke, dışişleri ve savunma bakanlarını bir araya getiren yeni bir '2+2' formatı oluşturma kararı aldı. Bu formatın ilk toplantısı, dördüncü Güney Kıbrıs-Birleşik Krallık stratejik diyalog oturumu kapsamında gerçekleştirildi.",
-    "Toplantıya Güney Kıbrıs adına Rum Dışişleri Bakanı Konstantinos Kombos ve Rum Savunma Bakanı Vasilis Palmas katıldı. Birleşik Krallık tarafını ise Avrupa İşlerinden Sorumlu Bakan Lord Wood ve Silahlı Kuvvetler Bakanı Louise Sandher-Jones temsil etti.",
-    "Rum Savunma Bakanı Vasilis Palmas, cuma günü bir radyo programında yaptığı açıklamada, yol haritasında İngiliz üslerinin çevresindeki bölgelerin güvenliğine özel bir önem verildiğini belirtti. Palmas, İngiliz tarafının bölgesel kriz dönemlerinde bölge sakinlerinin güvenliğini en üst düzeyde tutmak için gerekli tüm önlemleri alma taahhüdünde bulunduğunu ifade etti.",
-    "Görüşmelerde ayrıca savunma sanayisinde ortak programların geliştirilmesi ve Güney Kıbrıs ile Birleşik Krallık'ta Ulusal Muhafız personeline yönelik eğitim faaliyetleri ele alındı. İki ülke, askeri kapasitelerini artırmaya yönelik iş birliği alanlarını genişletmeyi planlıyor.",
-    "Avrupa Birliği'nin Avrupa için Güvenlik Eylemi (SAFE) mekanizmasına ilişkin soruları yanıtlayan Palmas, Türkiye'nin bu mekanizmadan hukuki ve siyasi olarak dışlandığını belirtti. Bakan, Ankara'nın Avrupa'da faaliyet gösteren şirketler aracılığıyla dolaylı katılım sağlama arayışında olduğunu kaydetti.",
-    "Türkiye'nin F-35 savaş uçaklarını tedarik etme hedeflerine de değinen Rum Savunma Bakanı, Ankara ile Washington arasındaki olası bir anlaşmaya dair çekincelerini dile getirdi. Palmas, bu sürecin önünde aşılması gereken ciddi usuli ve hukuki engeller bulunduğunu vurguladı."
-   ],
-   "n": [
-    "Güney Kıbrıs ve Birleşik Krallık arasındaki savunma iş birliğinin 2030 yılına kadar olan stratejik önceliklerini ortaya koymaktadır.",
-    "İngiliz üslerinin çevresindeki güvenlik önlemlerinin artırılmasına yönelik taahhütler, bölge halkı için doğrudan güvenlik garantileri içermektedir.",
-    "Türkiye'nin Avrupa savunma mekanizmalarına katılımı ve F-35 tedarik süreci gibi bölgesel güvenlik dengelerini etkileyen konulardaki Rum Yönetimi'nin resmi tutumunu yansıtmaktadır."
-   ],
-   "t": "2026-12-18T13:25:03.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/06/palmas-44.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-10zbc2q"
-   ]
-  },
-  {
-   "id": "gh-d5ztd5",
-   "kat": "Kıbrıs",
-   "b": "Maliye Bakanı Berova'dan 13. maaş açıklaması",
-   "s": "Maliye Bakanı Dr. Özdemir Berova, 13. maaş ödemelerinin 22 Aralık Salı günü yapılacağını duyurdu.",
-   "p": [
-    "Maliye Bakanı Dr. Özdemir Berova, Bakanlık bünyesinde görev yapan teknik uzmanlarla bir araya gelerek kapsamlı bir değerlendirme toplantısı gerçekleştirdi. Söz konusu toplantıda, Bakanlığın mali durumu ve yaklaşan ödeme takvimi masaya yatırıldı.",
-    "Toplantı sonrasında açıklamalarda bulunan Bakan Berova, ay sonuna ilişkin gelir ve gider dengesinin detaylı bir şekilde incelendiğini belirtti. Yapılan teknik çalışmalar ve mali analizler neticesinde, 13. maaşların ödenme tarihi kesinleşti.",
-    "Bakan Berova, 13. maaş ödemelerinin 22 Aralık Salı günü gerçekleştirilmesinin kararlaştırıldığını kamuoyuna duyurdu. Bu karar ile birlikte ödemelerin takvimi netlik kazanmış oldu.",
-    "Ödemelere ilişkin süreci değerlendiren Berova, görev sürelerinin ay sonuna kadar devam etmesi durumunda, normal maaş ödemelerinin de herhangi bir aksaklık yaşanmadan sürdürüleceğini belirtti. Rutin maaş ödeme takviminin planlandığı şekilde işleyeceğini ifade etti."
-   ],
-   "n": [
-    "13. maaş ödemelerinin kesinleşen tarihi, kamu çalışanlarının bütçe planlaması açısından önem taşıyor.",
-    "Normal maaş ödemelerinin rutin takvimde aksamadan devam edeceği bilgisi, ekonomik öngörülebilirlik açısından kritik bir mesaj niteliği taşıyor."
-   ],
-   "t": "2026-12-18T13:25:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/berovanin-13-maas-duyurusu-1.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "d5ztd5"
    ]
   }
  ]
