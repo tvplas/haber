@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-19T07:04:18.626Z",
+ "guncel": "2026-12-19T07:20:39.755Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1n3ij5c",
+   "kat": "Güney",
+   "b": "Lefkoşa'nın Pedulas köyünde ev yangını: İtfaiye müdahale etti",
+   "s": "Lefkoşa'nın Pedulas bölgesindeki iki katlı bir evde çıkan yangın paniğe neden oldu. Ev sakinleri güvenli bir şekilde tahliye edilirken, yangının baca arızasından kaynaklandığı belirlendi.",
+   "p": [
+    "Güney Kıbrıs'ın Lefkoşa bölgesine bağlı Pedulas köyünde dün gece saatlerinde iki katlı bir evde yangın çıktı. İhbar üzerine bölgeye sevk edilen itfaiye ekipleri, yangını kontrol altına almak için hızlı bir çalışma başlattı.",
+    "İtfaiye Teşkilatı Basın Sözcüsü Andreas Kettis, ekiplerin saat 20.56'da olay yerine ulaştığını açıkladı. Müdahale için üç tam donanımlı itfaiye aracı görevlendirildi.",
+    "Yapılan incelemeler sonucunda yangının çıkış nedeni tespit edildi. İtfaiye yetkilileri, yangının hatalı bir bacadan kaynaklandığını ve şömine bacasına temas eden çatıdaki ahşap kirişlerin aşırı ısınması sonucu başladığını belirtti.",
+    "Alevlerin etkisiyle evin zemin katındaki ahşap tavanın bir bölümünde hasar meydana geldi. İtfaiye ekipleri, yangını tamamen söndürebilmek amacıyla tavanın zarar gören kısımlarında kısmi söküm işlemi gerçekleştirdi.",
+    "Olay sırasında evde bulunan sakinler, yangının başlamasıyla birlikte durumu fark ederek binadan dışarı çıktı. Ev sakinlerinin herhangi bir yara almadan güvenli bir şekilde tahliye edildiği bildirildi."
+   ],
+   "n": [
+    "Kış aylarında şömine ve baca bakımlarının hayati önem taşıdığını hatırlatıyor.",
+    "Hatalı baca kurulumlarının ciddi yangın risklerine yol açabileceği konusunda uyarıyor."
+   ],
+   "t": "2026-12-19T07:11:51.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/06/pirosvestiki-new-1068x657-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1n3ij5c"
+   ]
+  },
+  {
+   "id": "gh-1syf7wc",
+   "kat": "Kıbrıs",
+   "b": "Ötüken'de trafik kazası: 30 yaşındaki Osman Süzen hayatını kaybetti",
+   "s": "Gazimağusa-İskele ana yolunda meydana gelen kazada, kontrolden çıkan araç bahçe duvarına çarptı. Kazada 30 yaşındaki Osman Süzen yaşamını yitirdi.",
+   "p": [
+    "Gazimağusa-İskele ana yolu üzerinde, 19 Aralık 2026 tarihinde sabah saat 05.00 sularında ölümlü bir trafik kazası yaşandı. Ötüken Çemberi yakınlarında gerçekleşen olayda, bir aracın kontrolünü kaybederek işletme duvarına çarpması sonucu acı bir bilanço ortaya çıktı.",
+    "Polis Basın Subaylığı tarafından yapılan açıklamaya göre, 29 yaşındaki Fehim Özuğurlu yönetimindeki MN 171 plakalı salon araç, İskele istikametine doğru seyir halindeydi. Sürücünün dikkatsizliği sonucu aracın direksiyon hakimiyetini kaybettiği belirtildi.",
+    "Ötüken Çemberi yakınlarındaki sağa virajlı kısma gelindiğinde, araç yoldan çıkarak bir işletmenin bahçe duvarına çarptı. Çarpmanın etkisiyle meydana gelen kazada, araçta yolcu olarak bulunan 30 yaşındaki Osman Süzen olay yerinde hayatını kaybetti.",
+    "Kazada hafif yaralanan sürücü Fehim Özuğurlu ise olay yerine gelen ekipler tarafından Gazimağusa Devlet Hastanesi'ne kaldırıldı. Özuğurlu'nun hastanedeki tedavisine devam edildiği bildirildi.",
+    "Yaşanan ölümlü trafik kazasıyla ilgili olarak polis ekiplerinin başlattığı soruşturma süreci halen devam ediyor. Yetkililer kaza mahallindeki incelemelerini sürdürüyor."
+   ],
+   "n": [
+    "Trafik güvenliği ve dikkatsiz sürüşün yol açabileceği ölümcül sonuçlara dikkat çekiyor.",
+    "Bölgedeki ulaşım güzergahlarında sürücülerin virajlı yollarda daha dikkatli olması gerektiğini hatırlatıyor."
+   ],
+   "t": "2026-12-19T07:08:37.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797664116-1486-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1syf7wc"
+   ]
+  },
   {
    "id": "gn-6gs85c",
    "kat": "Güney",
@@ -53,6 +99,31 @@
    ]
   },
   {
+   "id": "gh-bjglv4",
+   "kat": "Kıbrıs",
+   "b": "Elektrik kesintileri ne zaman sona erecek?",
+   "s": "Ülke genelinde iki gündür etkili olan elektrik kesintilerinin, KIB-TEK'in çalışmalarıyla bugün itibarıyla sona ermesi bekleniyor.",
+   "p": [
+    "Ülke genelinde 17 Aralık'tan bu yana uygulanan dönüşümlü elektrik kesintileri, günlük yaşamı ciddi şekilde olumsuz etkiledi. Vatandaşların merakla beklediği normale dönüş süreciyle ilgili KIB-TEK'ten açıklama geldi. Kurum, kesintilerin bugünden itibaren sona ermesinin öngörüldüğünü duyurdu.",
+    "Sorun, 17 Aralık tarihinde Teknecik Elektrik Santrali'nde bulunan toplam 7 makinenin aynı anda devre dışı kalmasıyla başladı. KIB-TEK Yönetim Kurulu Başkanı Gürsel Uzun, geçmiş yıllarda 7 gaz türbininin birden devre dışı kaldığı böylesi bir durumla daha önce karşılaşmadıklarını belirtti. Bazı bölgelerde elektrik kesintilerinin süresi 10 saati aştı.",
+    "435 megavat kurulu güce sahip olan Teknecik Santrali'nde, yaşanan arızalar nedeniyle üretim kapasitesi 60 megavata kadar düştü. Meydana gelen açığı kapatabilmek adına AKSA'dan 160 megavat, güneyden ise 30 megavat elektrik takviyesi sağlandı. Ancak makineler devreye alındıktan kısa bir süre sonra tekrar arıza verince, 18 Aralık saat 16.00 itibarıyla dönüşümlü kesintiler yeniden başlatıldı.",
+    "Gürsel Uzun, makinelerin kademeli olarak devreye alındığını ifade ederek Birinci Termik Santral'in çalışmaya başladığını, İkinci Termik Santral'in ise gece yarısına doğru devreye girmesinin beklendiğini aktardı. Uzun, dün gece saat 23.00'ten itibaren kısmi bir iyileşme yaşandığını ve bugün itibarıyla elektrik arzının normale dönmesini beklediklerini vurguladı.",
+    "EL-SEN Başkanı Ahmet Tuğcu ise arızaların giderilmesine rağmen yakıt stoklarının kritik seviyeye indiği uyarısında bulundu. Türkiye'deki olumsuz hava şartları nedeniyle yaklaşık 10 gün içinde yakıt sıkıntısı yaşanabileceğini belirten sendika, yaşanan kesintilerin sorumluluğunu Üstel hükümetine ve KIB-TEK yönetimine yükledi.",
+    "Elektrik kesintileri, Girne'deki su pompa istasyonlarını da devre dışı bıraktı. Girne Belediyesi, kent genelinde suyun eş zamanlı olarak verilemediğini duyurarak vatandaşlara suyu tasarruflu kullanmaları çağrısında bulundu. Su dağıtımının elektrik arzı normale döndükçe kademeli olarak düzelmesi beklenirken, vatandaşlar ALO 185 ve 0392 650 01 00 numaralı hatlardan belediyeye ulaşabiliyor."
+   ],
+   "n": [
+    "Ülke genelindeki elektrik arzının ne zaman normale döneceğine dair güncel bilgileri içerir.",
+    "Yakıt stoklarındaki olası sıkıntılar konusunda sendika tarafından yapılan uyarıları yansıtır.",
+    "Elektrik kesintilerinin su dağıtımı gibi temel hizmetler üzerindeki etkilerini ortaya koyar."
+   ],
+   "t": "2026-12-19T06:58:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/elektrik-kesintileri-ne-zaman-bitecek.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "bjglv4"
+   ]
+  },
+  {
    "id": "gn-5iw9hb",
    "kat": "Güney",
    "b": "Avrupa Sendikalar Konfederasyonu'ndan faiz artışına tepki",
@@ -99,6 +170,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-17jqtk3"
+   ]
+  },
+  {
+   "id": "gh-1jkt7p2",
+   "kat": "Kıbrıs",
+   "b": "KKTC genelinde soğuk hava etkisini sürdürüyor",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde 19 Aralık 2026 Cumartesi günü soğuk ve yer yer bulutlu bir hava hakim.",
+   "p": [
+    "KKTC genelinde 19 Aralık 2026 Cumartesi günü itibarıyla soğuk ve yer yer bulutlu hava koşulları etkili oluyor. Vatandaşların gün boyu sürecek düşük sıcaklıklara karşı tedbirli olmaları önem taşıyor.",
+    "Başkent Lefkoşa'da sabah saat 07.00 itibarıyla termometreler 1 dereceyi gösterirken, hissedilen sıcaklık eksi 3 derece seviyelerine kadar geriledi. Kentte nem oranı yüzde 93 olarak ölçülürken, gün içerisinde hava sıcaklığının 12 dereceye kadar yükselmesi bekleniyor.",
+    "Gazimağusa ve İskele bölgelerinde ise parçalı bulutlu bir hava hakim. Sabah saatlerinde Gazimağusa'da 9 derece, İskele'de ise 7 derece olarak kaydedilen sıcaklıkların, gün içerisinde Gazimağusa'da 14, İskele'de ise 15 dereceye ulaşacağı tahmin ediliyor.",
+    "Girne'de sabah saatlerinde ölçülen 2 derecelik sıcaklık, hissedilen değerlerde eksi 1 dereceye kadar düştü. Bölgede günün en yüksek sıcaklığının 16 derece civarında seyretmesi öngörülüyor.",
+    "Güzelyurt bölgesinde ise sabah saatlerinde 7 derece olarak ölçülen hava sıcaklığının, gün içerisinde yükseliş göstererek 15 derece seviyelerine çıkması bekleniyor.",
+    "OpenWeatherMap verilerine göre ülke genelinde gündüz sıcaklıklarının 12 ile 16 derece arasında değişeceği tahmin ediliyor. Gece saatlerinde ise sıcaklıkların 8 ile 14 derece aralığında seyretmesi bekleniyor."
+   ],
+   "n": [
+    "Düşük hissedilen sıcaklıklar nedeniyle dışarıda vakit geçirecek vatandaşların soğuk hava koşullarına karşı hazırlıklı olması gerekiyor.",
+    "Bölgesel sıcaklık farkları ve nem oranları, günlük planlamalar ve ulaşım açısından dikkat edilmesi gereken unsurlar arasında yer alıyor."
+   ],
+   "t": "2026-12-19T06:47:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2024/11/resim-2024-11-25-080144693.png",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "1jkt7p2"
    ]
   },
   {
@@ -192,6 +287,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1miiczk"
+   ]
+  },
+  {
+   "id": "gh-lyhjdb",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de hava durumu: Don uyarısı yapıldı",
+   "s": "Meteoroloji Dairesi, KKTC genelinde soğuk ve nemli havanın etkili olacağını belirterek, bazı bölgelerde don uyarısında bulundu.",
+   "p": [
+    "Meteoroloji Dairesi tarafından paylaşılan güncel tahmin raporuna göre, Kuzey Kıbrıs Türk Cumhuriyeti genelinde soğuk ve nispeten nemli hava kütlesinin etkisi devam edecek. Hava koşullarının önümüzdeki günlerde parçalı ve az bulutlu bir seyir izlemesi bekleniyor.",
+    "19 Aralık Cumartesi günü sabah saatlerinde, ülkenin bazı bölgelerinde hafif don olayının yaşanabileceği konusunda uyarı yapıldı. Vatandaşların ve üreticilerin bu hava koşullarına karşı tedbirli olmaları önem taşıyor.",
+    "Hafta boyunca hava sıcaklıklarının gündüz saatlerinde iç kesimlerde ve sahillerde 19 ile 22 derece arasında değişeceği öngörülüyor. Yüksek kesimlerde ise sıcaklıkların 12 ile 15 derece arasında seyretmesi bekleniyor.",
+    "Gece saatlerindeki sıcaklık değerlerinin ise haftanın ilerleyen günlerinde artış göstereceği tahmin ediliyor. Rüzgârın kuzey ve doğu yönlerinden orta kuvvette esmesi öngörülüyor."
+   ],
+   "n": [
+    "Hafif don uyarısı, tarımsal faaliyetler ve bitki örtüsü için kritik önem taşıyor.",
+    "Sıcaklık değişimleri, hafta sonu planları ve dış mekan aktiviteleri üzerinde belirleyici olacak."
+   ],
+   "t": "2026-12-19T06:20:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/kktcde-don-uyarisi-ve-hava-tahmini-1.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "lyhjdb"
    ]
   },
   {
@@ -1280,6 +1397,29 @@
    ]
   },
   {
+   "id": "gh-1lx6sjz",
+   "kat": "Kıbrıs",
+   "b": "Gazimağusa'nın Gazi unvanını alışının yıl dönümü 26 Aralık'ta kutlanacak",
+   "s": "Gazimağusa'nın Gazi unvanı ile onurlandırılışının yıl dönümü, 26 Aralık Cumartesi günü düzenlenecek resmi törenle kutlanacak.",
+   "p": [
+    "Gazimağusa'nın Gazi unvanı ile taçlandırılışının yıl dönümü yaklaşırken, kentte düzenlenecek kutlama programı netleşti. Gazimağusa Kaymakamı ve Milli Günleri Kutlama İlçe Komitesi Başkanı Mustafa Yaver, günün anlam ve önemine ilişkin detayları kamuoyuyla paylaştı.",
+    "Resmi kutlama programı, 26 Aralık Cumartesi günü saat 10.00'da Zafer Anıtı'nda gerçekleştirilecek. Tören, anıta çelenklerin sunulmasıyla başlayacak ve kent halkının katılımıyla devam edecek.",
+    "Çelenk sunma merasiminin ardından saygı duruşunda bulunulacak ve İstiklal Marşı eşliğinde bayraklar göndere çekilecek. Programın devamında günün anlamını belirten konuşmalar ve sanatsal etkinlikler yer alacak.",
+    "Etkinlik kapsamında Çanakkale Ortaokulu öğretmeni Nazmiye Burçin Binici bir konuşma yapacak. Ardından yine aynı okuldan öğrenci Birkan Daşkın, günün ruhuna uygun bir şiir seslendirecek.",
+    "Tören, Gazimağusa Belediye Başkanı Süleyman Uluçay'ın yapacağı konuşma ile sona erecek. Kutlamalar, kentin tarihi ve milli değerlerine sahip çıkma kararlılığını bir kez daha gözler önüne serecek."
+   ],
+   "n": [
+    "Gazimağusa'nın tarihi kimliğini ve Gazi unvanının önemini hatırlatması açısından değerlidir.",
+    "Kentteki milli birlik ve beraberlik duygusunu pekiştiren resmi bir kutlama programıdır."
+   ],
+   "t": "2026-12-18T20:19:02.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.7-ozK53bflUqNq1zgOQ2Xw&pid=News",
+   "gk": "Fotoğraf: Kibris Haberci",
+   "u": [
+    "1lx6sjz"
+   ]
+  },
+  {
    "id": "gh-rjuy6w",
    "kat": "Kıbrıs",
    "b": "Mağusa'ya Gazi Unvanı Veriliş Günü 26 Aralık'ta törenle kutlanacak",
@@ -1682,6 +1822,30 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-noyasj"
+   ]
+  },
+  {
+   "id": "gh-5xblr8",
+   "kat": "Kıbrıs",
+   "b": "AB Araştırmacı Gazetecilik Yarışması'nda ödüller sahiplerini buldu",
+   "s": "Avrupa Birliği desteğiyle düzenlenen yarışmada, araştırmacı gazetecilik alanında başarılı olan isimler Lefkoşa'da düzenlenen törenle ödüllendirildi.",
+   "p": [
+    "Avrupa Birliği (AB) Bilgi Merkezi ve Kıbrıs Türk Gazeteciler Birliği (KTGB) iş birliğiyle bu yıl üçüncüsü organize edilen AB Araştırmacı Gazetecilik Yarışması'nın ödül töreni, Lefkoşa'daki AB Bilgi Merkezi'nde gerçekleştirildi. Yarışmada birincilik ödülüne, Kuzey Kıbrıs'ta bir siber saldırı neticesinde 300 bini aşkın kişinin kişisel verilerinin hacker forumlarında sızdırılmasını konu alan haber dizisiyle Tümay Tuğyan layık görüldü.",
+    "Yarışmada ikincilik ödülünü Girne açıklarında meydana gelen Filo jet faciasına dair hazırladığı araştırma dizisiyle Serap Şahin alırken, üçüncülük ödülü göçmen işçilerin maruz kaldığı emek sömürüsü ve kayıt dışına itilme süreçlerini inceleyen çalışmasıyla Cemre Cemali'nin oldu. Gazetecilik öğrencilerini teşvik etmek amacıyla verilen özel ödül ise \"İstanbul'da bir pakta yaşam mücadelesi\" başlıklı haber dizisiyle Berivan Babahan'a takdim edildi.",
+    "Gecenin açılış konuşmasını yapan AB Bilgi Merkezi Takım Lideri Birol Urcan, yarışmanın içeriği ve araştırmacı gazeteciliğin önemi hakkında bilgilendirmelerde bulundu. Ardından Avrupa Komisyonu Kıbrıs Çözüm Destek Birimi İş Birliği Müdürü Stefan Simosas ve KTGB Başkanı Ayşemden Akın birer konuşma yaparak ödül kazanan gazetecileri tebrik etti.",
+    "Avrupa Komisyonu temsilcisi Stefan Simosas, ifade özgürlüğünün AB'nin temel değerlerinden biri olduğunu vurgulayarak, bağımsız gazeteciliğin şeffaflık ve hesap verebilirlik süreçlerindeki kritik rolüne dikkat çekti. Araştırmacı gazeteciliğin gizli kalan konuları gün yüzüne çıkardığını belirten Simosas, Kıbrıs Türk Toplumu'na yönelik AB Yardım Programı kapsamında, mesleki standartları güçlendirmek amacıyla 300 bin euro değerinde bir projeye finansman sağladıklarını açıkladı.",
+    "KTGB Başkanı Ayşemden Akın ise konuşmasında gazeteciliğin günümüzde giderek zorlaştığına işaret ederek, \"Gazetecilik bir cesaret gösterisi olmak zorunda kalmamalı. Hakikati söylemek, hiçbir gazeteci için bedel ödemeyi gerektirmemeli\" ifadelerini kullandı. Araştırmacı gazeteciliğin sadece bilinmeyeni değil, bilinmesi istenmeyeni de toplumla buluşturma sanatı olduğunu belirten Akın, basın özgürlüğünün olmadığı bir ortamda demokrasiden söz edilemeyeceğini vurguladı."
+   ],
+   "n": [
+    "Araştırmacı gazeteciliğin, toplumun bilgi edinme hakkını koruma ve şeffaflığı sağlama konusundaki kritik rolünü vurgular.",
+    "AB'nin basın özgürlüğüne yönelik finansal desteklerini ve yerel gazetecilik standartlarını geliştirme hedeflerini ortaya koyar.",
+    "Gazetecilerin karşılaştığı zorluklara dikkat çekerek, mesleki dayanışmanın ve hak savunuculuğunun önemini hatırlatır."
+   ],
+   "t": "2026-12-18T18:27:14.000Z",
+   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/ab-arastirmaci-gazetecilik-yarismasi-odulleri-aciklandi.jpg",
+   "gk": "Fotoğraf: Havadis",
+   "u": [
+    "5xblr8"
    ]
   },
   {
@@ -5043,171 +5207,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-ej3yj6"
-   ]
-  },
-  {
-   "id": "gn-190s43b",
-   "kat": "Güney",
-   "b": "Limasol'da polisten avukata hakaret: Emniyet Müdürü soruşturma başlattı",
-   "s": "Limasol Polis Müdürlüğü'nde bir polisin, müvekkilleriyle birlikte şikayette bulunmaya gelen bir avukata küfredip bağırdığı görüntüler tepki çekti.",
-   "p": [
-    "Limasol Polis Müdürlüğü'nde yaşanan olayda, bir polis memurunun iki müvekkiliyle birlikte şikayet başvurusu yapmak üzere karakola gelen bir avukata yönelik hakaret ve tehdit içerikli söylemlerde bulunduğu bildirildi. Söz konusu olay, bir video kaydına yansıdı ve kamuoyuna sızan görüntülerde polisin oldukça öfkeli olduğu, avukata bağırarak karakolu terk etmesini istediği görüldü.",
-    "Olayın görüntülerin basına yansımasının ardından bir açıklama yapan Polis Genel Müdürlüğü, yaşananları büyük bir ciddiyetle ele aldıklarını belirtti. Açıklamada, söz konusu görüntülerin toplumda yarattığı haklı endişe ve tepkinin farkında olunduğu vurgulandı.",
-    "Polis teşkilatı, profesyonellik, özdenetim, haysiyet ve her vatandaşa gösterilmesi gereken saygının, görev koşulları ne olursa olsun tüm personel için vazgeçilmez ilkeler olduğunu hatırlattı. Vatandaşların onurunu zedeleyen ve polis ile toplum arasındaki güven ilişkisini sarsan davranışların teşkilat içerisinde yeri olmadığı ifade edildi.",
-    "Polis Genel Müdürü Temistos Arnaoutis, olayın tam olarak hangi koşullar altında gerçekleştiğinin tespit edilmesi ve gerekli işlemlerin başlatılması amacıyla bir durum raporu hazırlanmasını talep etti. Arnaoutis, konunun titizlikle inceleneceğini belirtti.",
-    "Polis yönetimi, disiplin suçu teşkil eden durumlarda sorumluların, hiçbir istisna yapılmaksızın ve taviz verilmeksizin cezalandırılacağı yönündeki kararlı tutumunu yineledi. Toplumun polise duyduğu güvenin, teşkilatın temel görevi olduğu ve tüm üyelerin bu güveni korumakla yükümlü olduğu kaydedildi."
-   ],
-   "n": [
-    "Polis teşkilatındaki disiplin ve etik standartların sorgulanmasına yol açan bir vaka olması.",
-    "Hukuk temsilcileri ile kolluk kuvvetleri arasındaki profesyonel ilişki ve vatandaşın adalet arama hakkı açısından önem taşıması.",
-    "Polis yönetiminin, kamuoyuna yansıyan kötü muamele iddialarına karşı takındığı tavrın şeffaflık açısından değerlendirilmesi."
-   ],
-   "t": "2026-12-18T12:24:41.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/astynomia-lemesou.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-190s43b"
-   ]
-  },
-  {
-   "id": "gn-a1es8z",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Ulusal Konsey toplandı: Yeni sınır kapıları ikişerli açılacak",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis başkanlığında toplanan Ulusal Konsey'de New York'taki üçlü görüşmenin sonuçları ve yeni geçiş noktalarının açılma süreci ele alındı. Yeni geçiş kapılarının karşılıklılık esasına dayalı olarak ikişerli gruplar halinde açılacağı açıklandı.",
-   "p": [
-    "Rum Yönetimi Hükümet Sözcüsü Konstantinos Letimbiotis, yeni geçiş noktalarının ikişerli gruplar halinde açılacağını bildirdi. Letimbiotis, Kıbrıslı Rum müzakerecinin gerekli çalışmaları belirlemek ve kendi taraflarındaki hazırlıkları derhal başlatmak üzere kurulan çalışma gruplarını harekete geçirdiğini belirterek, çalışmaların en kısa sürede tamamlanarak kapıların hizmete girmesinin hedeflendiğini aktardı.",
-    "Rum Yönetimi Başkanı Nikos Hristodulidis başkanlığında Rum Başkanlık Sarayı'nda gerçekleştirilen Ulusal Konsey toplantısının ardından açıklamalarda bulunan Letimbiotis, Hristodulidis'in siyasi parti liderlerine kapsamlı bir bilgilendirme yaptığını söyledi. Bilgilendirmenin, geçtiğimiz eylül ayındaki son toplantıdan ve New York temaslarından bu yana yaşanan gelişmeleri, Kıbrıslı Türk liderle yapılan düzenli görüşmeleri, güven artırıcı önlemler ile müzakerelerin özü ve yöntemine dair sağlanan ilerlemeyi, BM Genel Sekreteri'nin Şahsi Temsilcisi'nin kasım ayındaki temaslarını ve geçen hafta New York'ta yapılan üçlü görüşmenin sonuçlarını kapsadığı belirtildi.",
-    "Letimbiotis, BM Genel Sekreteri Antonio Guterres'in görevini devredeceği tarihe kadar önlerindeki üç aylık süreci nasıl yöneteceklerini değerlendirdiklerini ifade etti. Son üç yılda yürütülen girişimler sayesinde şartların değiştiğini savunan Letimbiotis, artık Kıbrıs sorununun yöntemi ve özünün tartışıldığını, bir dizi güven artırıcı önlemin yanı sıra dört yeni geçiş noktasının açılması konusunda uzlaşı sağlandığını, uluslararası ilginin yeniden canlandığını ve Avrupa Birliği'nin sürece daha etkin katılımının sağlandığını kaydetti.",
-    "Toplantıda New York'taki üçlü görüşmenin sonuçlarının beş temel başlık altında olumlu değerlendirildiği bildirildi. Bu başlıklar; Türk tarafının çerçeve dışındaki tezlerine rağmen BM Güvenlik Konseyi kararları doğrultusunda uzlaşılan çözüm zemininin teyit edilmesi, bugüne kadarki yakınlaşmaların kayda geçirilerek müzakere müktesebatının korunması, sürecin belirli bir takvimle devam etmesi, Guterres'in kendi halefine Kıbrıs konusunu BM'nin öncelikleri arasında tutması yönündeki tavsiyesi ile Guterres çerçevesi ve çapraz müzakere modelinin geçerliliğinin korunması olarak sıralandı.",
-    "Rum Yönetimi Başkanı Hristodulidis'in üçlü görüşmede sunduğu iki ayrı önerinin de konseyde ele alındığı aktarıldı. İlk önerinin kaydedilen tüm yakınlaşmaların derhal taraflara teslim edilmesini içerdiğini belirten Sözcü, ikinci önerinin ise Türkiye'nin BM Güvenlik Konseyi kararlarına uyarak kapalı Maraş bölgesini iade etmesine karşılık AB-Türkiye Gümrük Birliği güncellemesi müzakerelerinin başlatılmasını öngördüğünü ifade etti. Bu öneri paketinde ayrıca Kıbrıslı Türklere yönelik Yeşil Hat Tüzüğü kapsamındaki ürünlerin genişletilmesi ve sağlık hizmetlerine erişim imkânı tanınması gibi iki tek taraflı açılımın da yer aldığı hatırlatıldı.",
-    "Güven artırıcı önlemler ve geçiş kapıları konusundaki ilerlemenin memnuniyet verici olduğunu vurgulayan Letimbiotis, BM Genel Sekreteri Guterres'in daha önce açıkladığı dört geçiş noktasının aynı anda açılması hedefinde uzlaşıya varıldığını kaydetti. Sürecin başından bu yana savundukları karşılıklılık ilkesi çerçevesinde, geçiş noktalarının ikişerli olarak ve eş zamanlı biçimde faaliyete geçmesi için yürütülen çabaların kararlılıkla sürdürüldüğü bildirildi."
-   ],
-   "n": [
-    "Kıbrıs'ta iki taraf arasında mutabakata varılan dört yeni geçiş noktasının açılışının karşılıklılık ilkesiyle ikişerli gruplar halinde yapılacağı kesinleşti.",
-    "Rum Ulusal Konseyi, New York'taki üçlü zirvenin ardından BM Genel Sekreteri Guterres'in görev süresinin bitimine kadar olan üç aylık yol haritasını değerlendirdi.",
-    "Rum tarafı, kapalı Maraş'ın iadesine karşılık Türkiye'nin AB ile Gümrük Birliği müzakerelerinin başlatılması ve Kıbrıslı Türklere yönelik tek taraflı adımları içeren önerisini masada tutuyor."
-   ],
-   "t": "2026-12-18T12:20:58.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/06/constantinos-letympiwtis.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-a1es8z"
-   ]
-  },
-  {
-   "id": "gn-1erpmo8",
-   "kat": "Güney",
-   "b": "Eurobank'tan 2027 yılının ikinci çeyreği için gönüllü ayrılma planı",
-   "s": "Eurobank, 2027 yılının ikinci çeyreğinde uygulamaya koymayı planladığı yeni gönüllü ayrılma programını personeline duyurdu.",
-   "p": [
-    "Güney Kıbrıs'ta faaliyet gösteren Eurobank, çalışanlarına yönelik yeni bir gönüllü ayrılma planı hazırlığında olduğunu açıkladı. Banka yönetimi, söz konusu programın 2027 yılının ikinci çeyreği içerisinde hayata geçirileceğini bildirdi.",
-    "Banka tarafından personele yapılan bilgilendirmede, yeni planın zamanlamasına ilişkin detaylar paylaşıldı. Ancak planın tam olarak hangi tarihte resmen ilan edileceği henüz netlik kazanmadı.",
-    "Yeni gönüllü ayrılma programının içeriği ve sağlanan olanaklar hakkında da bazı bilgiler verildi. Banka yönetimi, planın genel hükümlerinin ve şartlarının, bankanın daha önce uyguladığı önceki gönüllü ayrılma planıyla aynı çerçevede olacağını belirtti.",
-    "Eurobank'ın bu adımı, bankacılık sektöründeki personel yapısını optimize etme stratejisinin bir parçası olarak değerlendiriliyor. Çalışanlar, 2027 yılının ikinci çeyreğinde başlayacak olan bu süreçle ilgili gelişmeleri beklemeye başladı."
-   ],
-   "n": [
-    "Eurobank çalışanları için işten ayrılma koşullarının ve gelecek planlamasının netleşmesi açısından önem taşıyor.",
-    "Güney Kıbrıs bankacılık sektöründeki personel azaltma eğilimlerinin ve kurumsal stratejilerin takibi açısından kritik bir gelişme."
-   ],
-   "t": "2026-12-18T12:19:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577189/eurobank_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1erpmo8"
-   ]
-  },
-  {
-   "id": "gn-1vucc41",
-   "kat": "Güney",
-   "b": "Baf'taki kiralık katil davasında iki sanık 8 Şubat 2027'de mahkemeye çıkacak",
-   "s": "Güney Kıbrıs'ta planlanan cinayetlerle ilgili haklarında ağır suçlamalar bulunan 24 ve 22 yaşındaki iki sanığın yargılanma süreci 8 Şubat 2027'de Baf Ağır Ceza Mahkemesi'nde başlayacak.",
-   "p": [
-    "Baf'ta gündeme gelen ve kamuoyunda 'kiralık katil sözleşmeleri' olarak bilinen dava kapsamında, 24 ve 22 yaşındaki iki sanık Baf Ağır Ceza Mahkemesi'ne sevk edildi. Sanıklar, davanın başlayacağı tarih olan 8 Şubat 2027'ye kadar tutuklu kalmaya devam edecekler.",
-    "Savcılık temsilcisi Neoklis Neokleus, sanıkların kaçma şüphesi bulunduğunu belirterek tutukluluk hallerinin devamını talep etti. Sanıkların avukatı Valentina Haralambus, bu talebe itiraz etmedi ancak müvekkilleri lehine yeni deliller ortaya çıkması durumunda ağır ceza mahkemesi huzurunda savunma haklarını saklı tuttuklarını ifade etti.",
-    "Baf Bölge Mahkemesi'nde 7318/2026 dosya numarasıyla kayıtlı olan dava, ağır ceza mahkemesine havale edildi. Sanıklar; cinayete teşebbüs, suç işlemek için komplo kurmak, yasa dışı silah ve patlayıcı madde tasarrufu ile taşıma, suç örgütüne üyelik ve kara para aklama gibi oldukça ciddi suçlamalarla karşı karşıya bulunuyor.",
-    "Soruşturma kapsamında, cinayetlerin azmettiricisi olduğu iddia edilen Arap asıllı ve İsveç vatandaşı 26 yaşındaki bir şahıs için Avrupa ve uluslararası tutuklama emirleri çıkarıldı. Polis tarafından incelenen 24 yaşındaki sanığın banka ve telekomünikasyon verileri, şahsın internet üzerinden söz konusu azmettiriciyle iletişime geçtiği iddiasını destekliyor. 24 yaşındaki sanığın hesabında, beş kişiyi öldürmesi karşılığında vaat edilen bir milyon avronun ön ödemesi olduğu iddia edilen 4.000 avro tespit edildi.",
-    "Soruşturmanın ilk aşamalarında 23 yaşında bir Kıbrıslı Rum ve 35 yaşında bir şahıs daha gözaltına alınmıştı. Ancak yapılan incelemeler sonucunda bu iki kişinin söz konusu olayla bağlantısı olmadığı anlaşıldı. Baf'ta ikamet eden 35 yaşındaki şahıs, 20.000 avro kefaletle serbest bırakıldı.",
-    "Polis ekiplerinin olayla ilgili geniş çaplı soruşturması devam ediyor. Yetkililer, cinayetlerin planlayıcısı olduğu öne sürülen 26 yaşındaki şahsın yakalanması için çalışmalarını sürdürüyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta organize suç örgütlerinin faaliyetlerine ve kiralık katil iddialarına ışık tutan önemli bir dava sürecini yansıtıyor.",
-    "Cinayet planlarının arkasındaki uluslararası bağlantıların ve dijital izlerin yargı sürecindeki rolünü göstermesi açısından dikkat çekiyor."
-   ],
-   "t": "2026-12-18T12:17:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577188/dikastirio.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1vucc41"
-   ]
-  },
-  {
-   "id": "gn-1d35ze5",
-   "kat": "Güney",
-   "b": "Rum Eğitim Bakanı Hristodulidis: Öğretmen işten çıkarmaları söz konusu değil",
-   "s": "Rum Eğitim Bakanı Atina Hristodulidis, öğretmen atama sistemindeki reformun işten çıkarma içermediğini, aksine yaklaşık 4 bin öğretmene istihdam imkanı sağladığını açıkladı.",
-   "p": [
-    "Rum Eğitim, Spor ve Gençlik Bakanı Dr. Atina Hristodulidis, öğretmen atama sisteminde yapılması planlanan reformlar ve sendikaların grev kararları hakkında açıklamalarda bulundu. Hristodulidis, hazırlanan yasa tasarısının öğretmenlerin işten çıkarılmasını öngörmediğini, aksine yeni istihdam olanakları yarattığını vurguladı.",
-    "Bakan Hristodulidis, eğitim sendikaları POED ve OELMEK'in grev kararı almasından duyduğu üzüntüyü dile getirdi. Uzun süren istişare süreçlerinde sendikaların birçok önerisinin bakanlık tarafından kabul edildiğini belirten Hristodulidis, reformun kamu okullarının modernizasyonu ve sistemdeki kronik sorunların giderilmesi için kritik olduğunu ifade etti.",
-    "Reform kapsamında oluşturulan genişletilmiş kapalı kayıt sistemi, sınavlara girmemiş veya başarılı olamamış yaklaşık 4 bin öğretmenin istihdam edilmeye devam etmesine olanak tanıyacak. 1 Eylül 2027 tarihinden itibaren atamaların tamamen sınav sistemiyle yapılacağını hatırlatan Bakan, yeni düzenlemeyle öğretmenlerin hizmet sürelerinin tanınacağını ve atama süreçlerinin iyileştirileceğini belirtti.",
-    "Yasa tasarısının acil süreçle meclise gönderilmesini savunan Hristodulidis, bu adımın 1 Eylül 2027'de başlayacak yeni sisteme geçişin zamanında tamamlanması için gerekli olduğunu kaydetti. Bakan, bu sürecin diyalogdan kaçınmak anlamına gelmediğini, aksine belirlenen takvime uyum sağlama amacı taşıdığını ifade etti.",
-    "Sendikalarla diyaloğun her zaman açık olduğunu belirten Hristodulidis, yasal ve gerekçelendirilmiş her türlü öneriyi değerlendirmeye hazır olduklarını yineledi. Ancak sendikaların daha önce Rum Yönetimi Başkanı'na söz verdikleri halde, sınavsız kadrolaşma konusunda somut bir öneri sunmadıklarını hatırlattı.",
-    "Bakan Hristodulidis, hükümetin temel hedefinin mevcut öğretmenlerin deneyimlerinden faydalanmak, yeni nesil öğretmenlere eşit fırsatlar sunmak ve kamu eğitiminin kalitesini artırmak olduğunu belirtti. Reformları hayata geçirmenin hükümetin kurumsal ve siyasi sorumluluğu olduğunu vurgulayan Bakan, çalışmaların yasallık ve çocukların yararı gözetilerek süreceğini ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki öğretmen atama sisteminde yapılacak köklü değişikliklerin eğitim camiası üzerindeki etkilerini ortaya koymaktadır.",
-    "Sendikalar ile hükümet arasındaki gerilimin temelinde yatan atama ve kadrolaşma tartışmalarına dair resmi pozisyonu yansıtmaktadır."
-   ],
-   "t": "2026-12-18T12:15:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577186/athina_mikhailidoy.JPG",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1d35ze5"
-   ]
-  },
-  {
-   "id": "gn-18kb24b",
-   "kat": "Güney",
-   "b": "Polis memurunun maaş düzenlemesi davasında mahkemeden haklılık kararı",
-   "s": "İdari Mahkeme, eşit maaş talebi reddedilen polis çavuşu Hristakis Kiriaku'nun başvurusunu haklı bularak, Rum Emniyet Genel Müdürü'nün kararını iptal etti.",
-   "p": [
-    "İdari Mahkeme, polis çavuşu Hristakis Kiriaku tarafından yapılan ve eşit maaş düzenlemesi talebinin reddedilmesine karşı açılan davayı karara bağladı. Avukat Dimostenis Stefanidis aracılığıyla yürütülen hukuki süreçte, Kiriaku ve üç meslektaşı, emniyet teşkilatına aynı tarihte, yani 12 Kasım 1997'de girmelerine rağmen kendilerine uygulanan eşitsiz muameleye itiraz etmişlerdi.",
-    "Dava dosyasında, 1998, 1999 ve 2000 yıllarında teşkilata katılan bazı personelin, aynı tarihte göreve başlayan diğer meslektaşlarına kıyasla daha erken terfi ettirildiği belirtildi. Başvuruda, 22 Aralık 2017 tarihinde çavuşluğa terfi eden meslektaşlarına karşın, kendilerinin 5 Kasım 2011 tarihinde terfi ettirildiği ve bu durumun 1 Temmuz 2018 ile 1 Mart 2018 tarihlerinden itibaren maaş düzenlemelerinde haksızlığa yol açtığı vurgulandı.",
-    "Daha önce İdari İstinaf Mahkemesi, 28 Ocak 2026 tarihinde verdiği kararla, Hristakis Kiriaku'nun başvurusunun zamanında yapıldığına hükmetmiş ve dosyayı diğer hususların incelenmesi için ilk derece mahkemesine geri göndermişti. Mahkeme, Kiriaku'nun başvurusunun süresinde yapıldığını teyit ederek, davanın esasına dair incelemeyi tamamladı.",
-    "Yargıç Stella Maksuti tarafından yönetilen süreçte, İdari Mahkeme, 13 Nisan 2022 tarihli iptal kararının geçerliliğini koruduğunu belirtti. Mahkeme, davalı tarafın bu karara itiraz etmediğini göz önünde bulundurarak, Hristakis Kiriaku'nun talebini diğer başvurucularla aynı gerekçelerle kabul etti.",
-    "Mahkeme, Rum Emniyet Genel Müdürü'nün maaş düzenlemesine ilişkin ret kararını iptal ederek, Hristakis Kiriaku lehine hüküm kurdu. Karar uyarınca, davalı tarafın Kiriaku'ya 600 Euro tutarında mahkeme masrafı ve varsa KDV ödemesine karar verildi."
-   ],
-   "n": [
-    "Polis teşkilatındaki terfi ve maaş düzenlemelerinde yaşanan eşitsizliklerin yargı yoluyla düzeltilmesi açısından emsal teşkil ediyor.",
-    "Kamu görevlilerinin özlük hakları ve eşit işe eşit ücret prensibinin uygulanması konusundaki hukuki süreci gözler önüne seriyor."
-   ],
-   "t": "2026-12-18T12:05:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577184/dikastirio.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-18kb24b"
-   ]
-  },
-  {
-   "id": "gn-nc7w7v",
-   "kat": "Güney",
-   "b": "Dimostenus davasında 'dava içinde dava' süreci tamamlandı",
-   "s": "49 yaşındaki Stavros Dimostenus cinayetiyle ilgili yargı sürecinde, delillerin hukuka uygunluğu üzerine yapılan 'dava içinde dava' oturumları sona erdi.",
-   "p": [
-    "Güney Kıbrıs'ta 49 yaşındaki Stavros Dimostenus'un öldürülmesiyle ilgili görülen davada, önemli bir aşama geride bırakıldı. Limasol Ağır Ceza Mahkemesi'nde yürütülen yargılamada, sanıklardan birinin evinde yapılan arama ve delillere el konulması sürecinin yasallığını sorgulayan 'dava içinde dava' süreci tamamlandı.",
-    "Söz konusu süreç kapsamında toplam dokuz tanık dinlendi. Bu tanıkların yedisi iddia makamı tarafından, ikisi ise savunma tarafı tarafından mahkemeye sunuldu. Bugün gerçekleştirilen oturumla birlikte tanıkların ifadeleri resmen sona ermiş oldu.",
-    "Limasol Ağır Ceza Mahkemesi, tarafların nihai savunmalarını yapmaları için 23 Aralık saat 10:30'u tarih olarak belirledi. Mahkemenin, arama emrinin uygulanması ve delillerin ele geçirilmesiyle ilgili hukuki tartışmalara dair kararını ise 15 Ocak 2027 tarihinde açıklaması bekleniyor.",
-    "Mahkeme, 15 Ocak'ta açıklanacak olan bu kararın ardından davanın ilerleyişiyle ilgili sonraki adımları netleştirecek. Karar, toplanan delillerin dava dosyasında kullanılıp kullanılamayacağı açısından belirleyici bir nitelik taşıyor.",
-    "Davanın üç sanığı olan 31 yaşındaki bir kişi ve 28 yaşındaki iki kişi, Merkezi Cezaevi'nde tutuklu olarak yargılanmaya devam ediyor. Sanıklar; tasarlayarak adam öldürme, cinayet işlemek amacıyla komplo kurma, ateşli silah ve patlayıcı madde tasarrufu, taşıma ve kullanımı gibi ciddi suçlamalarla karşı karşıya bulunuyor."
-   ],
-   "n": [
-    "Dava, cinayet suçlamasıyla yargılanan sanıkların evinde ele geçirilen delillerin mahkeme tarafından kabul edilip edilmeyeceğini belirlemesi açısından kritik öneme sahip.",
-    "Sürecin tamamlanması, 49 yaşındaki Stavros Dimostenus cinayetiyle ilgili ana davanın ilerleyişi için hukuki bir zemin oluşturacak."
-   ],
-   "t": "2026-12-18T11:52:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577181/dikastirio_lemesoy.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-nc7w7v"
    ]
   }
  ]
