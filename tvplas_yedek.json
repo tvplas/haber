@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-19T13:34:47.231Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-19T13:40:19.580Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-gcnwal",
+   "kat": "Güney",
+   "b": "Başbakanlık Müsteşarı Berhan Ongan rüşvet soruşturması kapsamında tutuklandı",
+   "s": "Başbakan Ünal Üstel'in müsteşarı Berhan Ongan, 200 bin avroyu aşan rüşvet iddiaları gerekçesiyle çıkarıldığı mahkemede üç gün süreyle tutuklandı.",
+   "p": [
+    "Başbakan Ünal Üstel'in müsteşarı Berhan Ongan, 200 bin avroyu aşan bir rüşvet şüphesiyle yürütülen soruşturma çerçevesinde cumartesi günü üç gün süreyle tutuklandı. Polis memuru Ertem Hoca, cuma günü polise gönüllü ifade vermesinin ardından gözaltına alınan Ongan için mahkemeden tutukluluk süresi talep etti.",
+    "Ongan'ın, narenciye paketleme ve ihracatı yapan yarı resmi kuruluş Cypfruvex ile bağlantılı bir meselede 2024 yılında 220 bin avro aldığı iddia ediliyor. Şüphelinin ayrıca, 2020 ile 2022 yılları arasında Çalışma Bakanlığı'nda görev yaptığı sırada ihale süreçlerini kolaylaştırmak karşılığında 80 bin TL (1.458 avro) ve 4 bin avro temin ettiği öne sürülüyor.",
+    "Yürütülen tahkikatta, yapılan bu anlaşmaların bir parçası olarak Ongan'ın evine bir adet klima temin edilerek montajının yapıldığı da iddialar arasında yer alıyor. Soruşturma kapsamının, Kıbrıs Türk Elektrik Kurumu'nun sayaç ihalesini de içerdiği bildirildi.",
+    "Ongan'ın, Elektrik Kurumu Yönetim Kurulu'nun gerçekleştirdiği bir toplantı sırasında heyet üyelerinden birini telefonla arayarak sayaç ihalesindeki fiyatın artırılması yönünde talimat verdiği iddia edildi. Polis memuru Ertem Hoca, soruşturmanın gelen şikayetler üzerine 2025 yılında başlatıldığını ve sürecin Ongan'ın tutuklanmasıyla sonuçlandığını aktardı.",
+    "Polis ekipleri soruşturma kapsamında Ongan'ın cep telefonuna ve tabletine el koyarken, bu cihazların incelemesinin sürdüğü açıklandı. Savunma avukatının sorusunu yanıtlayan Hoca, rüşvet dosyalarının geniş çaplı bir soruşturma gerektirdiğini, bu nedenle tutuklamanın gerekli incelemeler tamamlandıktan sonra yapıldığını kaydetti. Ongan, 6 Aralık'ta yapılan genel seçimlerde Ulusal Birlik Partisi'nden milletvekili adayı olmuştu."
+   ],
+   "n": [
+    "Başbakanlık düzeyindeki üst düzey bir bürokrat hakkında ciddi mali suçlama ve rüşvet iddiaları yargıya taşındı.",
+    "Soruşturma, Cypfruvex, Çalışma Bakanlığı ihaleleri ve Elektrik Kurumu sayaç ihalesi gibi kritik kamu süreçlerini kapsıyor.",
+    "Ongan'ın 6 Aralık genel seçimlerinde iktidardaki UBP'den milletvekili adayı olması konunun siyasi boyutunu da öne çıkarıyor."
+   ],
+   "t": "2026-12-19T13:32:48.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Ongan-copy.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-gcnwal"
+   ]
+  },
   {
    "id": "gn-1uspiey",
    "kat": "Güney",
@@ -5191,31 +5215,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1ugzsqg"
-   ]
-  },
-  {
-   "id": "gn-1t8a4ih",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta temel tüketim ürünlerinde fiyat artışı sürüyor",
-   "s": "Güney Kıbrıs'ta temel tüketim ürünlerinin büyük çoğunluğu yıllık bazda zamlanırken, Kasım ayında bazı ürünlerde aylık düşüşler gözlemlendi.",
-   "p": [
-    "Güney Kıbrıs'ta temel tüketim ürünlerinin on kategorisinden sekizi, Kasım ayında bir önceki aya göre fiyat düşüşleri kaydedilmesine rağmen, geçen yıla kıyasla daha pahalı kalmaya devam ediyor. Rum Yönetimi Enerji, Ticaret ve Sanayi Bakanlığı'na bağlı Tüketiciyi Koruma Servisi'nin verilerine göre, incelenen 45 ürün kategorisinden 36'sı yıllık bazda artış gösterdi. Bu artışlar arasında yeşilliklerde yüzde 72,8, tüp gazda ise yüzde 27,2 oranında yükseliş dikkat çekiyor.",
-    "Aylık bazda ise tablo farklılık gösteriyor; 34 ürün kategorisinde fiyat düşüşü yaşanırken, 11 kategoride artış kaydedildi. Kasım ayında aylık bazda en büyük fiyat artışları yüzde 8,6 ile tüp gazda, yüzde 6,9 ile yeşilliklerde ve yüzde 4,7 ile şekerde görüldü. Ayrıca taze et ve yemek soslarının fiyatlarında da yukarı yönlü bir hareketlilik yaşandı.",
-    "Kasım ayındaki aylık artışlara rağmen şeker ve taze et, geçen yılın aynı dönemine göre daha düşük fiyatlarla satılmaya devam ediyor. Diğer taraftan, en büyük aylık fiyat düşüşü yüzde 9,3 ile taze balık ve deniz ürünlerinde kaydedildi; ancak bu ürünler Kasım 2025'e kıyasla hala yüzde 8,1 daha pahalı durumda. Dondurulmuş deniz ürünleri, sıvı yağ ve şişelenmiş su fiyatlarında da önemli düşüşler gözlemlendi.",
-    "Tüketiciyi Koruma Servisi, Kasım ayı verilerinin Orta Doğu'daki savaşın başlamasının ardından son aylarda kaydedilen sürekli fiyat artışlarını yansıttığını belirtiyor. Yıllık enflasyon oranı, Eylül'deki yüzde 3,9 ve Ekim'deki yüzde 4,4 seviyelerinden sonra Kasım ayında yüzde 4,8'e yükselerek dördüncü ay üst üste hızlanma gösterdi. Enflasyonist baskıların temelinde hane halkının iki ana harcama kategorisi yer alıyor.",
-    "Kasım 2026 Tüketici Ürünleri Fiyat Gözlemevi, Güney Kıbrıs genelindeki 400 perakende satış noktasında 250 temel tüketim ürününü kapsıyor. Ortalama ağırlıklı fiyat hesaplamasında, ürünlerin ay boyunca günlük olarak satıldığı miktar ve fiyatlar dikkate alınıyor. Tüketiciyi Koruma Servisi, bu verilerin bilgilendirme amaçlı olduğunu, alışveriş tavsiyesi niteliği taşımadığını ve ürünler arasındaki kalite farklarını yansıtmadığını vurguluyor.",
-    "Kurum, tüketicileri sunulan verileri kullanarak kendi ihtiyaç ve tercihlerine göre kapsamlı bir piyasa araştırması yapmaya davet ediyor. Verilerin, ürünlerin seçimi veya belirli satış noktalarının tercih edilmesi konusunda bir yönlendirme içermediği özellikle hatırlatılıyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta enflasyonun dördüncü ay üst üste yükselerek yüzde 4,8 seviyesine ulaşması, hane halkının alım gücünün daraldığını gösteriyor.",
-    "Tüp gaz ve yeşillik gibi temel ihtiyaç maddelerindeki yüksek yıllık artış oranları, mutfak masraflarındaki maliyet yükünün arttığını kanıtlıyor.",
-    "Tüketiciyi Koruma Servisi'nin verileri, piyasadaki fiyat dalgalanmalarını takip ederek daha bilinçli alışveriş yapılması için önemli bir referans kaynağı sunuyor."
-   ],
-   "t": "2026-12-18T12:58:48.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2024/08/erixe-rithmous-o-plithorismos-meta-apo-tris-mines.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1t8a4ih"
    ]
   }
  ]
