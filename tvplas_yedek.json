@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-20T07:19:25.910Z",
+ "guncel": "2026-12-20T07:34:55.244Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1kblipd",
+   "kat": "Güney",
+   "b": "Küresel asgari kurumlar vergisi: İlk uyum döneminden yansımalar",
+   "s": "Pillar Two kapsamında ilk küresel bilgi beyannamelerinin sunulmasının ardından, şirketlerin uyum süreçlerinde edindiği tecrübeler ve stratejik yaklaşımlar önem kazanıyor.",
+   "p": [
+    "Pillar Two düzenlemeleri kapsamında takvim yılına göre raporlama yapan gruplar için ilk önemli kilometre taşı olan Küresel Bilgi Beyannamesi'nin (GIR) 30 Haziran 2026 tarihinde sunulmasının üzerinden birkaç ay geçti. İlk beyanname sürecinin hatıraları henüz tazeyken, bir sonraki GIR beyanname dönemi hızla yaklaşıyor ve ilk uyum sürecinden çıkarılan derslerin uygulanması gerekiyor.",
+    "PwC Kıbrıs Vergi ve Hukuk Hizmetleri Direktörleri Stavros Supashis ve Joanne Theodorides'in gözlemlerine göre, proaktif olmak büyük önem taşıyor. Sürece erkenden hazırlanan grupların, Pillar Two yolculuğuna geç başlayanlara kıyasla çok daha avantajlı bir konumda olduğu belirtiliyor. Uyum süreci içinde alınan kararların büyük bir etkisi bulunuyor ve sürecin ilerleyen aşamalarında strateji değişikliğine gitmek organizasyonlar içinde maliyet ve zorluklara yol açabiliyor.",
+    "Şirketlerin merkezi veya merkezi olmayan bir uyum yaklaşımı arasında seçim yapması kritik bir adım olarak öne çıkıyor. Her grup için geçerli tek bir doğru cevap bulunmadığından, her yapının kendi kapasitesini ve gerçeklerini değerlendirerek en uygun seçeneği belirlemesi gerekiyor. Genel merkezlerinde güçlü finans ekipleri bulunan gruplar, hesaplamaları ve yükümlülükleri merkezi olarak yöneterek maliyetleri düşürebiliyor ve hizmet sağlayıcılardan alınan merkezi fiyatlandırmalardan yararlanabiliyor.",
+    "Daha küçük merkezi finans ekiplerine sahip gruplar ise bu görevi zorlayıcı bulabilir ve sorumlulukları yerel finans departmanlarına devrederek merkezi olmayan bir yaklaşımı benimseyebilir. Ancak bu yöntemde dahi, hizmet sağlayıcıların seçimi karmaşık ve maliyetli olabileceğinden, tek bir küresel sağlayıcı ile çalışmak sorunların çözümüne büyük katkı sağlıyor. Hangi yaklaşım benimsenirse benimsensin, teknoloji ve otomasyonun uygulanması büyük önem taşıyor; PwC, Beacon destekli 'PwC Pillar Two Engine' gibi bulut tabanlı çözümlerle modelleme ve uyum süreçlerinde müşterilerine destek veriyor.",
+    "Uyum sürecinin ilk yıllarında sadeliğin anahtar olduğu vurgulanırken, Ülke Bazlı Raporlama (CbCR) Geçişli Güvenli Limanlar, tam Pillar Two hesaplama ortamına geçiş için oldukça yararlı bir araç olarak değerlendiriliyor. CbCR güvenli limanları, ilgili Pillar Two düzeltmeleriyle birlikte CbCR rakamlarına dayanan bir basitleştirme sağlıyor. Grupların, CbCR sunumu ile GIR sunumu arasındaki süre kısıtlı olduğundan, CbCR hazırlıklarını hızlandırmaları tavsiye ediliyor.",
+    "Pillar Two yükümlülükleri, gruplara bazı beklenmedik avantajlar da sağladı. Birçok şirket, bu süreç sayesinde iç prosedürlerini yeniden değerlendirme, teknolojiyi daha etkin kullanma ve küresel finans ekipleri arasındaki ilişkileri güçlendirme fırsatı buldu. Pillar Two, uyum ve teknik açıdan karmaşık bir konu olmaya devam ederken, her grubun kendi stratejisini oluşturarak bu süreci sadece bir vergi uyumu değil, aynı zamanda tüm vergi fonksiyonunun dönüşümü olarak görmesi gerektiği belirtiliyor."
+   ],
+   "n": [
+    "Küresel asgari vergi düzenlemelerinin şirketlerin finansal raporlama ve uyum süreçleri üzerindeki operasyonel etkilerini ortaya koymaktadır.",
+    "Merkezi ve merkezi olmayan yönetim modellerinin verimlilik ve maliyet yönetimi açısından karşılaştırmalı analizini sunmaktadır.",
+    "Teknoloji ve otomasyonun, karmaşık vergi yükümlülüklerinin yönetilmesindeki stratejik önemine dikkat çekmektedir."
+   ],
+   "t": "2026-12-20T07:30:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/03/tax-taxes-reform-1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1kblipd"
+   ]
+  },
   {
    "id": "gn-9dv7i0",
    "kat": "Güney",
@@ -5176,31 +5201,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1qvsng1"
-   ]
-  },
-  {
-   "id": "gn-1c2tu0s",
-   "kat": "Güney",
-   "b": "Baf'ta köpek saldırıları: Üç köpek öldü, yedi köpek yaralandı",
-   "s": "Baf'ın Konya köyünde bir komşuya ait köpeklerin sürekli saldırıları bölge sakinlerini ve hayvan sahiplerini tedirgin ediyor.",
-   "p": [
-    "Baf'ın Konya köyünde yaşayan bir köpek eğitmeni, komşusuna ait üç köpeğin bugüne kadar üç köpeği öldürdüğünü, yedi köpeği yaraladığını ve insanlara da saldırdığını rapor etti. Eğitmen, saldırıların 2 Eylül tarihinde köpeklerini gezdirirken başladığını, hayvanların çitlerden atlayarak kendi köpeklerine saldırdığını belirtti. Bu olayın ardından üç hafta sonra ve bir hafta sonra olmak üzere saldırıların tekrarlandığı ifade edildi.",
-    "Saldırgan köpeklerin 16 Aralık tarihinde altı aylık bir yavru köpeğe ve sahibine saldırdığı bildirildi. Köpek eğitmeni, hayvanların artık sadece diğer köpeklere değil, hareket halindeki araçlara ve hatta yeni doğmuş bebeğiyle yürüyen bir kadına dahi saldırmaya çalıştığını aktardı. Köpeklerin bulunduğu alanın bir çocuk parkının karşısında olması, bölge sakinleri için büyük bir güvenlik endişesi yaratıyor.",
-    "Eğitmen, köpeklerin sahibi tarafından defalarca tehdit edildiğini öne sürdü. Tehditlerin, kendisinin ve diğer komşuların köpeklerin dışarı çıkmaması için çitlerin yükseltilmesini talep etmesinin ardından başladığı belirtildi. Mahalle sakinleri artık köpeklerini dışarı çıkaramadıklarını ve çocuklarının güvenli bir şekilde oyun oynayamadığını dile getiriyor.",
-    "Mağdur kadın; Baf Polisi, Veteriner Dairesi, Hayvan Polisi ve Baf Belediyesi'ne şikayette bulunduğunu ancak etkili bir önlem alınmadığını vurguladı. 17 Aralık'ta sosyal medya üzerinden yardım çağrısında bulunan eğitmen, yetkililerin neden harekete geçmediğini sorguladı. Kendisine, köpekler dışarıdayken belediyeyi araması gerektiği söylense de, Ekim ayından bu yana köpeklerin bölgeden uzaklaştırılacağına dair verilen sözlerin tutulmadığı ifade edildi.",
-    "Hayvan Polisi ile yapılan yazışmalarda, belediyenin konuyu ele almaktan kaçındığı ve eğitmenin belediyeye baskı yapması gerektiği yönünde tavsiyeler verildiği görüldü. Baf Belediyesi ise elinden geleni yaptığını belirterek, şikayetçi kadından 'nazik olmasını' istedi. Köpek eğitmeni, bu hayvanların öldürme alışkanlığı kazandığını ve davranışlarının değişmesinin zor olduğunu belirterek, daha fazla yaralanma yaşanmaması için köpeklerin güvenli bir alana nakledilmesi gerektiğini savundu.",
-    "Konuyla ilgili açıklama yapan bir polis sözcüsü, emniyetin olaydan haberdar olduğunu ve gerekli önlemlerin alınacağını doğruladı."
-   ],
-   "n": [
-    "Bölgedeki çocukların ve evcil hayvanların güvenliği için acil idari müdahale gerekliliği.",
-    "Kamu kurumları arasındaki koordinasyon eksikliğinin vatandaşın can güvenliğini nasıl riske attığının bir örneği.",
-    "Saldırgan hayvanların kontrol altına alınması konusunda yasal süreçlerin işleyişindeki aksaklıklar."
-   ],
-   "t": "2026-12-18T17:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/0aa85b63-3ea5-44ef-858f-380f7a3c0850.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1c2tu0s"
    ]
   }
  ]
