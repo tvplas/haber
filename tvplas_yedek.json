@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-20T04:19:37.911Z",
+ "guncel": "2026-12-20T04:34:50.909Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-piq8b8",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta alkol bağımlılığı ve denetimsiz zivaniya tehlikesi",
+   "s": "Güney Kıbrıs'ta 25 bin kişinin alkol bağımlılığı sorunu yaşadığı belirtilirken, denetimsiz zivaniya üretiminin halk sağlığını tehdit ettiği vurgulandı.",
+   "p": [
+    "Rum Yönetimi Bağımlılıkla Mücadele Kurumu (AAEK) Başkanı Dr. Hristos Minas, 3 Aralık 2026 tarihinde Lefkoşa'daki Avrupa Üniversitesi'nde düzenlenen bir panelde, Güney Kıbrıs'ta yaklaşık 20 bin ile 25 bin kişinin klinik düzeyde alkol bağımlılığı veya sorunlu alkol kullanımı yaşadığını açıkladı. Minas, bu kişilerden yıllık sadece 260 ila 300 kişinin tedavi programlarına dahil edildiğini belirterek, bağımlı nüfusun yasa dışı madde kullananlardan on kat daha fazla olduğunu ifade etti.",
+    "Panelde konuşan bağımlılık psikiyatristi Dr. Dimos Fotopulos, alkol bağımlısı sayısı ile tedavi talepleri arasında büyük bir uçurum olduğunu vurguladı. AAEK Politika Sorumlusu Lida Hristodulu ise Güney Kıbrıs'ta alkol bağımlılığının artış eğiliminde olduğunu belirterek, alkol tüketimi ile kadına yönelik şiddet arasındaki ilişkiye dikkat çekti.",
+    "Nörolog ve psikiyatrist Prof. Dr. Kiriakos Veresies, piyasada yaklaşık 100 ton denetimsiz zivaniyanın kontrolsüz bir şekilde dolaşımda olduğunu ve bunun insan sağlığını ciddi şekilde tehlikeye attığını söyledi. Güney Kıbrıs'ta yıllık 600 ton yasal ve denetimli zivaniya üretildiğini ifade eden Veresies, zivaniyanın son otuz yıldır ülkede alkol tüketiminin merkezinde yer aldığını belirtti.",
+    "Rum Sağlık Bakanı Neofitos Haralambidis, gençlerin alkole kolay erişiminin engellenmesi gerektiğini vurgulayarak, okullarda sağlık eğitiminin önemine ve reşit olmayanlara alkol satışını yasaklayan yasaların etkin uygulanmasına değindi. Etkinliğe katılan Rum Sosyal Refah Bakan Yardımcısı Tina Pavlu ve Çocuk Hakları Komiserliği Ofisi yetkilisi Hristina Hacisotiriu ise konuyu çocuk hakları perspektifinden ele aldı.",
+    "Dr. Minas, alkolün yasal ve sosyal olarak kabul edilebilir olması nedeniyle bağımlılığın 'buzdağı etkisi' yarattığını ve büyük ölçüde özel alanlarda gizli kaldığını ifade etti. Gençlerin büfe ve marketlerden kimlik kontrolü olmaksızın kolayca alkol alabildiğini belirten Minas, alkol satış noktalarında sıkı denetimler ve çalışanlara yönelik eğitimler talep etti.",
+    "Prof. Dr. Veresies, 'ev yapımı' zivaniyanın daha saf olduğu yönündeki yaygın efsaneyi eleştirerek, denetimsiz damıtma işlemlerinin metanol gibi zehirli maddelerin oluşumuna yol açabileceği uyarısında bulundu. Uzmanlar, güvenli tüketim için laboratuvar analizleri ve sertifikasyon süreçlerinden geçen endüstriyel veya sistemli denetlenen üretimin şart olduğunu vurguladı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta alkol bağımlılığının yasa dışı maddelere göre çok daha yaygın olmasına rağmen tedaviye erişimin düşük kalması, halk sağlığı açısından ciddi bir risk oluşturuyor.",
+    "Denetimsiz zivaniya üretimi ve satışı, metanol zehirlenmesi gibi hayati tehlikeler barındırıyor.",
+    "Reşit olmayanların alkole kolay erişimi, toplumun geleceği açısından acil önlem alınması gereken bir sorun olarak öne çıkıyor."
+   ],
+   "t": "2026-12-20T04:30:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/04/timoni_odegoi_alkool_ID_1488863.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-piq8b8"
+   ]
+  },
+  {
+   "id": "gn-1efnd4x",
+   "kat": "Güney",
+   "b": "Avrupa Komisyonu'ndan 'Kaliteli İş Yasası': Algoritmalar işten çıkarma yapamayacak",
+   "s": "Avrupa Komisyonu, yapay zekanın iş hayatındaki etkilerini düzenleyen 'Kaliteli İş Yasası' taslağını hazırladı. Yeni düzenleme, algoritmaların işten çıkarma kararı almasını yasaklarken, sendikalar tasarının mevcut hakları zayıflatabileceği endişesini taşıyor.",
+   "p": [
+    "Avrupa Komisyonu, çalışma dünyasındaki değişimlere uyum sağlamak ve çalışan haklarını güçlendirmek amacıyla 'Kaliteli İş Yasası' (Quality Jobs Act) başlıklı yeni bir öneri sundu. Bu tasarı, yapay zekanın iş süreçlerine hızla entegre olduğu bir dönemde, insan merkezli algoritmik yönetim kurallarını belirlemeyi ve mesai saatleri dışında 'bağlantıyı kesme hakkını' yasal güvence altına almayı hedefliyor. Ayrıca, uzaktan çalışma koşullarında sağlık ve güvenlik standartlarının genişletilmesi, psikososyal risklere karşı koruma sağlanması ve taşeron zincirlerindeki çalışanların haklarının artırılması amaçlanıyor.",
+    "Komisyon verilerine göre, Avrupa Birliği genelinde yaklaşık 48 milyon çalışan, iş organizasyonu, izleme ve değerlendirme süreçlerinde yoğun algoritmik yönetim sistemlerine tabi tutuluyor. Yeni yasa ile algoritmaların bir çalışanı işten çıkarma veya önemli disiplin cezaları uygulama yetkisi kesin olarak yasaklanıyor. Çalışanlar, algoritmalar tarafından alınan önemli kararların açıklanmasını talep edebilecek ve bu kararların insanlar tarafından gözden geçirilmesini isteyebilecekler. İşverenler, çalışanların beyin verilerini işleyemeyecek, hassas kişisel bilgileri çıkaramayacak veya bireysel davranışları tahmin edemeyecekler.",
+    "Düzenleme, mesai saatleri dışında işle ilgili iletişim veya faaliyetlere katılmama hakkı olan 'bağlantıyı kesme hakkını' da güçlendiriyor. Mevcut durumda AB'deki her beş çalışandan biri, dinlenme sürelerinde işle ilgili iletişim kurmak zorunda kalıyor. Üye devletler, sosyal ortaklarla istişare ederek bu hakkın pratikte nasıl uygulanacağını belirleyecek ve işverenler çalışanlarını bu düzenlemeler hakkında bilgilendirmekle yükümlü olacak.",
+    "Avrupa Sendikalar Konfederasyonu (ETUC), tasarının isminin vaat ettiği korumayı sağlamadığını ve hatta bazı mevcut hakları tehlikeye atabileceğini savunuyor. Sendikacılar, uzaktan çalışanların ekran başındaki sağlık ve güvenlik korumalarının zayıflayacağından ve dış mekanlarda çalışanların aşırı sıcaklara karşı korunmasız kalacağından endişe ediyor. Ayrıca, 'bağlantıyı kesme hakkı' konusunda getirilen esnekliğin, işverenlerin mesai saatleri dışında çalışmayı dayatmasına yol açabileceği uyarısında bulunuyorlar.",
+    "Teknoloji devleri için yüklenici firmalarda on yıldan fazla çalışan ve 'Working for the Tech Giants' kitabının yazarı olan Markos Mihalakis, önerilen kuralların platform çalışanları için mevcut olanlardan daha zayıf olduğunu belirtti. Mihalakis, işten çıkarmaların tamamen otomatikleştirilmesinin yasaklanmasına rağmen, 'önemsiz' görülen disiplin cezalarının, sözleşme yenilememe kararlarının veya görev atamalarının hala otomatik olarak yapılabildiğine dikkat çekti. Sendikalar, Avrupa Parlamentosu nezdinde tasarının iyileştirilmesi için girişimlerde bulunacaklarını açıkladılar."
+   ],
+   "n": [
+    "Yapay zeka ve algoritmik yönetim sistemlerinin iş yerlerindeki denetim ve disiplin yetkilerini sınırlayarak çalışanların dijital gözetim altında ezilmesini engellemeyi amaçlıyor.",
+    "Mesai saatleri dışında işle bağlantıyı kesme hakkını yasal bir çerçeveye oturtarak, dijitalleşen dünyada iş-özel hayat dengesini korumayı hedefliyor.",
+    "Uzaktan çalışma ve dış mekan çalışmaları gibi modern çalışma modellerinde sağlık ve güvenlik standartlarını güncelleyerek çalışanların fiziksel ve ruhsal sağlığını korumayı öngörüyor."
+   ],
+   "t": "2026-12-20T04:29:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/quality_jobs_act.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1efnd4x"
+   ]
+  },
+  {
+   "id": "gn-17ctc4w",
+   "kat": "Güney",
+   "b": "Marina Teodotu: Mültecilikten Pentagon'a ve oradan Rum Başkanlık Sarayı'na",
+   "s": "1974'te çocuk yaşta Kıbrıs'tan ayrılmak zorunda kalan Marina Teodotu, ABD Savunma Bakanlığı'ndaki tecrübesini şimdi Rum Yönetimi'nin geleceği için kullanıyor.",
+   "p": [
+    "Marina Teodotu, henüz üç yaşındayken ailesiyle birlikte mülteci olarak Kıbrıs'tan ayrılmak zorunda kaldı ve çocukluğu Libya'nın Bingazi kentinde geçti. Daha sonra tek başına Amerika Birleşik Devletleri'ne giden Teodotu, burada kariyer basamaklarını hızla tırmanarak Pentagon'a kadar ulaştı. Bugün ise Rum Yönetimi Başkanı Nikos Hristodulidis'in çağrısı üzerine, ülkesinin geleceğine yön vermek amacıyla kurulan MİTİS Bilim İnsanları Konseyi'nin başkanlığını yürütüyor.",
+    "Teodotu, ABD Savunma Bakanlığı'ndaki Defense Innovation Board'un icra direktörü olarak görev yaptığı 18 aylık süre zarfında, Amerikan Savunma Bakanı'na sunulmak üzere 150 öneri içeren altı farklı çalışma hazırladı. Bu önerilerin birçoğu ABD yönetimi tarafından uygulamaya konuldu. Şimdi ise bu birikimini, Rum Yönetimi'nin stratejik planlamalarına aktarmak için çalışıyor.",
+    "MİTİS Konseyi'nin çalışmaları hakkında bilgi veren Teodotu, 29 Haziran'da Rum Yönetimi Başkanı Hristodulidis ile yaptıkları görüşmenin ardından stratejik öneme sahip konuların değerlendirilmesi için bir çerçeve oluşturduklarını belirtti. Konsey, Rum Başkanlığı bünyesindeki Stratejik Öngörü Grubu ile iş birliği içinde çalışıyor. Teodotu, üzerinde çalıştıkları ilk iki raporun Ocak 2027'de Rum Yönetimi Başkanı'na sunulacağını ifade etti.",
+    "Kıbrıs'ın küçük bir ülke olmasını bir dezavantaj değil, stratejik bir avantaj olarak gören Teodotu, ülkesinin savunma alanında Avrupa için bir laboratuvar görevi görebileceğine inanıyor. Yapay zekanın sunduğu fırsatları ve Batı ile Doğu arasında derinleşen yeni soğuk savaş döneminin zorluklarını analiz eden Teodotu, MİTİS bünyesinde kolektif bir akıl oluşturmayı hedefliyor.",
+    "Teodotu'nun Rum Başkanlık Sarayı'ndaki varlığı, 1974 yazında başlayan mültecilik hikayesinin bir nevi tamamlanması olarak görülüyor. Yarım asır önce ülkesinden ayrılmak zorunda kalan küçük bir kız çocuğu, bugün dünyanın en güçlü karar merkezlerinde edindiği tecrübelerle vatanına hizmet ediyor. Teodotu, bu süreci bir görev ve sorumluluk olarak tanımlıyor."
+   ],
+   "n": [
+    "Kıbrıs'ın savunma ve stratejik planlama süreçlerinde ABD tecrübesine sahip uzmanların rol alması.",
+    "MİTİS Konseyi'nin, Rum Yönetimi'nin gelecekteki güvenlik ve teknoloji politikalarına yön verecek olması.",
+    "Yapay zeka ve küresel jeopolitik değişimlerin Kıbrıs üzerindeki etkilerine dair bilimsel bir yaklaşım geliştirilmesi."
+   ],
+   "t": "2026-12-20T04:24:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/M-THEODOTOU_8187-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-17ctc4w"
+   ]
+  },
   {
    "id": "gn-1d5xg9n",
    "kat": "Güney",
@@ -146,6 +219,53 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-136soz0"
+   ]
+  },
+  {
+   "id": "gn-1ap1wqr",
+   "kat": "Güney",
+   "b": "Lojias Eleni: Bir halkın hafızası ve direnişin sembolü",
+   "s": "Karadeniz dağlarında tek başına direnen Lojias Eleni'nin hikayesi, bir annenin trajedisinden kolektif bir hafızaya dönüşen mücadeleyi anlatıyor.",
+   "p": [
+    "Aralık 1924'te Karadeniz'in Nebyan dağlarında, bir mağarada tek başına yüzlerce askere karşı direnen bir kadın vardı. Evi, yurdu ve onu destekleyecek bir ordusu olmayan Eleni, halkının büyük çoğunluğu sürgün edilmiş, köyleri yakılmış ve toprakları yok edilmişken teslim olmayı reddetti. Son mermisine kadar savaşan Eleni, kimliğinden vazgeçmeyerek direnişin sembolü haline geldi.",
+    "Eleni'nin hikayesi, 20. yüzyılın başında Anadolu'da yeşeren barışçıl bir arada yaşama umudunun nasıl büyük bir felakete dönüştüğünün aynasıdır. Eşini genç yaşta kaybeden Eleni, tek hazinesi olan oğlu Miltiadis'i büyük hayallerle büyüttü. 1908'deki Anayasal Devrim kutlamaları sırasında oğluyla Samsun'a indiğinde, farklı halkların bu topraklarda eşit ve huzurlu bir yaşam kurabileceğine inanıyordu.",
+    "Ancak 1916 yılının Aralık ayında, Samsun'un Havza bölgesindeki Elmalıca köyü askerler ve silahlı gruplar tarafından kuşatıldı. On sekiz yaşındaki oğlu Miltiadis'in de aralarında bulunduğu erkekler ölüm yürüyüşüne gönderilmek istendi. Direnmeye çalışan gençler katledilirken, Eleni elinde odun kestiği baltasıyla meydana koştu ve oğlunun kalbine süngü saplayan Osmanlı çavuşunu gördü.",
+    "Oğlunun ölümüne tanıklık eden Eleni, çavuşu baltasıyla etkisiz hale getirerek intikamını aldı. Yaşadıklarını unutmamak için çavuşun kanlı ceketini ve botlarını giyen Eleni, Nebyan dağlarındaki direnişçilere katıldı. Üzerindeki üniforma nedeniyle 'Lojias (Çavuş) Eleni' olarak anılmaya başlandı ve polis karakollarına yönelik baskınlarda ön saflarda yer aldı.",
+    "Eleni'nin hikayesi, savaş dönemlerinde kadınları pasif ve çaresiz figürler olarak gösteren geleneksel anlatıların aksine, kişisel trajedisini kolektif bir öz savunma iradesine dönüştüren aktif bir özneyi temsil eder. 1914'ten itibaren başlayan ekonomik boykotlar, zorunlu göçler ve 1916-1922 yılları arasında Samsun, Bafra, Havza ve Merzifon gibi bölgelerde yaşananlar, halkın yaşadığı felaketin boyutlarını gözler önüne sermektedir.",
+    "Eleni'nin 1924'teki ölümünün üzerinden geçen bir asır, onun hikayesini unutulmaya terk etmedi. Pontuslu ailelerin kızlarına Eleni ismini vermesi, nesilden nesile aktarılan sessiz ama güçlü bir hafıza direnişine dönüştü. Her çocuk isminin ardındaki hikayeyi sorduğunda, unutulması hedeflenen tarih yeniden konuşmaya başlamaktadır."
+   ],
+   "n": [
+    "Tarihsel hafızanın korunması ve bir halkın kimlik mücadelesinin anlaşılması açısından kritik bir öneme sahiptir.",
+    "Savaş dönemlerinde kadınların pasifize edilen rolüne karşı, bireysel direnişin toplumsal bir sembole dönüşme sürecini belgelemektedir."
+   ],
+   "t": "2026-12-20T04:00:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/5c66e1c62300007f0122991e-2048x1307-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ap1wqr"
+   ]
+  },
+  {
+   "id": "gn-12jj7uh",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta mülk satışlarında aracılık yapan Rumlar dikkat çekiyor",
+   "s": "Güney Kıbrıs'ta bazı Rum aracıların, işgal altındaki bölgelerde bulunan Rum mallarının satışı için devreye girdiği ve bu durumun ciddi endişelere yol açtığı belirtiliyor.",
+   "p": [
+    "Güney Kıbrıs'ta Rum aracıların, işgal altındaki bölgelerde bulunan mülklerin satışı için köy muhtarlarıyla dahi irtibata geçerek komisyon teklif ettikleri iddia ediliyor. Öte yandan, Güney Kıbrıs'taki serbest bölgelerde bazı avukatların, mülkleri Rum göçmenler tarafından kullanılan Kıbrıslı Türklerin haklarını savunmak için temsilcilik yaptığı ifade ediliyor. Rum Temsilciler Meclisi Göçmenler Komitesi Başkanı Nikos Kettiros, bu durumun hukuki olmaktan ziyade ahlaki bir sorun teşkil ettiğini ve sürecin nereye evrildiğini gösterdiğini vurguladı.",
+    "Mülk satışlarının arkasında uzun süredir devam eden Kıbrıs sorunu çözümsüzlüğü, ekonomik zorluklar ve göçmenlerin yaşadığı bıkkınlık gibi faktörler yatıyor. Mülk sahipleri, çocuklarının eğitim ve barınma ihtiyaçlarını karşılamak veya duygusal bağlarını koparmak amacıyla satış yoluna gidiyor. Sonuç olarak, Rum mülkleri Kıbrıslı Türklere, Türklere veya yabancı yatırımcılara geçerek el değiştiriyor.",
+    "İşgal altındaki bölgelerde faaliyet gösteren Taşınmaz Mal Komisyonu'nun (TMK) verilerine göre, 23 Ekim 2026 itibarıyla 8.820 başvuru yapıldı. Bu başvuruların 3.787'si tamamlanırken, toplam 783.124.123 İngiliz Sterlini tutarında tazminat ödendi. Uzmanlar, bu satışların mülklerin gerçek değerinin çok altında gerçekleştiğini ve bir nevi 'elden çıkarma' olduğunu belirtiyor.",
+    "Resmi başvuruların ötesinde, Rus, Ukraynalı, İsrailli veya Çinli yatırımcılar ile şirketler arkasına gizlenen Türkler arasında 'kapalı kapılar ardında' gerçekleşen satışların da olduğu düşünülüyor. Yatırımcılar, hukuki sorun yaşamamak adına mülkü doğrudan yasal Rum sahibinden almayı tercih ediyor. Bu noktada, yasal sahiplere ulaşmaya çalışan Rum aracıların rolü kritik bir hal alıyor.",
+    "Rum Yönetimi Başkanı Temsilcisi Marios Hartsiotis, özellikle Karpaz bölgesindeki satışlarda Rumların 'emlakçı' gibi hareket ederek iş birliği yapmasının endişe verici olduğunu belirtti. Hükümetin bu durumu yakından takip ettiğini ve kabul edilemez bulduğu bu fenomeni durdurmak için gerekli önlemleri alacağını ifade etti. Ayrıca, polis verilerine göre şu anda 148 gasp vakasının soruşturulduğu ve 16 ulusal, Avrupa ve uluslararası tutuklama emrinin çıkarıldığı açıklandı."
+   ],
+   "n": [
+    "İşgal altındaki bölgelerde Rum mülklerinin el değiştirmesi ve bu süreçte Rum aracıların rol alması, mülkiyet hakları ve Kıbrıs sorununun geleceği açısından kritik bir risk oluşturuyor.",
+    "Yasal mülk sahiplerinin mülklerini değerinin altında satması, bölgedeki demografik ve hukuki yapıyı kalıcı olarak etkileyebilecek bir süreç olarak değerlendiriliyor."
+   ],
+   "t": "2026-12-20T04:00:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/1-ΚΑΤΕΧΟΜΕΝΑ.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-12jj7uh"
    ]
   },
   {
@@ -5092,126 +5212,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1q4thkj"
-   ]
-  },
-  {
-   "id": "gh-1j63csj",
-   "kat": "Kıbrıs",
-   "b": "Yeniboğaziçi Spor Kulübü'nde Yusuf Akbelli dönemi başlıyor",
-   "s": "AKSA Birinci Lig temsilcisi Yeniboğaziçi, yaşanan başkanlık krizini eski başkanlardan Yusuf Akbelli üzerinde uzlaşarak çözüme kavuşturuyor.",
-   "p": [
-    "AKSA Birinci Lig'de mücadele eden Yeniboğaziçi Spor Kulübü, bir süredir devam eden başkanlık belirsizliğini geride bırakmaya hazırlanıyor. Kulüp camiası, daha önce başkanlık görevini yürütmüş olan Yusuf Akbelli isminde birleşme kararı aldı.",
-    "Kulüpteki başkanlık krizi, mevcut başkan İbrahim Özişleyen'in sağlık sorunları nedeniyle görevinden ayrılmak zorunda kalmasıyla başlamıştı. Özişleyen'in ayrılığının ardından yönetici Arif Tuğçe, bir süre vekaleten başkanlık görevini üstlenmişti.",
-    "Ligin ilk yarısında oynanan 14 maçta sadece 9 puan toplayabilen Yeniboğaziçi, puan tablosunda 13. sırada yer alarak Play-Out hattına geriledi. Sahada alınan olumsuz sonuçlar ve takımın ligdeki kötü gidişatı, camiayı acil bir çözüm arayışına sevk etti.",
-    "Kötü gidişata dur demek ve takımın ligde kalmasını sağlamak amacıyla eski başkan Kemal Köseoğlu ile geçmişte yöneticilik yapmış İbrahim Diran ve Hüseyin Ercen bir dizi girişimde bulundu. Bu isimlerin öncülüğünde, kulübe geçmişte hizmet vermiş birçok yönetici ve başkan, takımı toparlamak için bir araya geldi.",
-    "Yapılan yoğun istişareler ve görüşmeler neticesinde, camianın ortak adayı olarak Yusuf Akbelli belirlendi. 22 Aralık Salı günü gerçekleştirilecek olan Olağanüstü Genel Kurul'da Akbelli'nin başkanlık için aday olması bekleniyor.",
-    "Üyelerden onay alması durumunda Yusuf Akbelli'nin geniş tabanlı bir yönetim kurulu oluşturacağı ifade edildi. Yeni yönetimde eski başkanların, eski yöneticilerin ve camianın önde gelen isimlerinin görev alması hedefleniyor."
-   ],
-   "n": [
-    "Yeniboğaziçi'nin ligdeki kötü gidişatına son vererek küme düşme hattından uzaklaşması hedefleniyor.",
-    "Kulüp yönetimindeki istikrarsızlığın giderilmesi, takımın saha içi performansına doğrudan etki edebilir.",
-    "Geniş tabanlı bir yönetim modeliyle camianın tüm kesimlerinin desteğinin alınması amaçlanıyor."
-   ],
-   "t": "2026-12-18T15:16:15.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797606962-6152-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1j63csj"
-   ]
-  },
-  {
-   "id": "gh-1rrca30",
-   "kat": "Kıbrıs",
-   "b": "Cumhurbaşkanı Erhürman hükümeti kurma görevini Sıla Usar İncirli'ye verecek",
-   "s": "Cumhurbaşkanı Erhürman, Meclis'te temsil edilen siyasi partilerle yaptığı görüşmelerin ardından hükümeti kurma görevini teamüller gereği CTP Genel Başkanı Sıla Usar İncirli'ye vereceğini açıkladı.",
-   "p": [
-    "Cumhurbaşkanı Erhürman, Meclis'te yer alan dört siyasi partinin yetkilileriyle gerçekleştirdiği temasların ardından basın mensuplarına açıklamalarda bulundu. Erhürman; Yeniden Doğuş Partisi (YDP), Toplumcu Demokrasi Partisi (TDP), Ulusal Birlik Partisi (UBP) ve Cumhuriyetçi Türk Partisi (CTP) genel başkanları ve heyetleriyle bir araya geldiğini belirtti. Demokrat Parti (DP) genel başkanı ve genel sekreterinin adada bulunmaması nedeniyle bu partiyle yapılacak görüşmenin pazartesi gününe ertelendiği ifade edildi.",
-    "Hükümeti kurma görevini teamüller uyarınca en fazla milletvekiline sahip olan CTP Genel Başkanı Sıla Usar İncirli'ye vereceğini belirten Erhürman, bu süreci tamamlamak için tüm partilerle ön görüşmelerin bitmesi gerektiğini vurguladı. Erhürman, \"O görev verildikten sonra hükümet kurma çalışmaları başarıyla sonuçlanmazsa bir sonraki partinin Genel Başkanına yani Sayın Ünal Üstel’e görevi vermem teamül gereği söz konusudur\" ifadelerini kullandı. Cumhurbaşkanı, bu görevi resmi olarak pazartesi günü gerçekleştireceğini belirtti.",
-    "Seçim süreci nedeniyle uzun süredir toplanamayan Siyasal Partiler Konseyi'ne değinen Erhürman, hükümet kurulduktan sonra bu konseyi yeniden toplayacağını duyurdu. Özellikle Kıbrıs sorunuyla ilgili güncel gelişmeleri, önceki formatta olduğu gibi siyasi parti genel başkanlarıyla bu konsey çatısı altında görüşmek istediğini heyetlere ilettiğini kaydetti. Erhürman, ülkenin içinden geçtiği dönemin zorluklarına dikkat çekerek, hükümeti kim kurarsa kursun ciddi bir sorumlulukla karşı karşıya kalacağı konusunda tüm tarafların hemfikir olduğunu belirtti.",
-    "Maliye ve diğer pek çok alanda yaşanan güçlüklerin altını çizen Cumhurbaşkanı, siyasi parti başkanlarına dayanışma ve iş birliği çağrısında bulundu. Cumhurbaşkanlığı makamının tarafsızlık ve bağımsızlık ilkelerini koruyarak her türlü süreci desteklemeye devam edeceğini ifade eden Erhürman, \"Muhalefette olacak olanlar da, iktidarda olacak olanlar da Cumhurbaşkanlığı çalışmaya hazır\" dedi. Ayrıca tüm belediye başkanları ve bağımsız muhtarlarla da istişare içinde çalışmaya kararlı olduklarını dile getirdi.",
-    "Görüşmelerde elektrik kesintileri konusunun da gündeme geldiğini belirten Erhürman, konuyla ilgili hem Ünal Üstel hem de Sıla Usar İncirli ile fikir alışverişinde bulunduklarını söyledi. Kıbrıs Türk Elektrik Kurumu (Kıb-Tek) yetkilileriyle de görüştüğünü ifade eden Erhürman, \"Şu anda süreçleri takip ettiklerini görüyorum. Gerekli olması halinde elbette Cumhurbaşkanlığı olarak bizler Kıb-Tek’teki arkadaşlarımızla bir araya gelmeyi değerlendiririz\" şeklinde konuştu. Elektriğin toplumsal bir mesele olduğunu ve güneyden alınan enterkonnekte elektrik nedeniyle Cumhurbaşkanlığını da doğrudan ilgilendirdiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Ülkedeki hükümet kurma sürecinin yasal ve teamül çerçevesindeki işleyişini göstermesi açısından kritik öneme sahiptir.",
-    "Cumhurbaşkanlığı makamının tarafsızlık ilkesi ve siyasi partilerle kurulacak diyalog kanallarının gelecekteki iş birliği için temel oluşturması beklenmektedir.",
-    "Elektrik kesintileri gibi toplumsal öneme sahip sorunların devletin en üst kademesinde takibinin yapıldığını ortaya koymaktadır."
-   ],
-   "t": "2026-12-18T15:13:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/1797600247843whatsapp-image-2026-12-18-at-144916.jpeg",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "1rrca30"
-   ]
-  },
-  {
-   "id": "gn-148dljx",
-   "kat": "Güney",
-   "b": "Okul otobüsünde yangın paniği: Velilerden 'egzoz kokusu' şikayeti",
-   "s": "Güney Kıbrıs'ın Kallithea bölgesinde 40 öğrenciyi taşıyan bir okul otobüsü alev aldı; öğrenciler yara almadan kurtulurken, veliler daha önce araçta yakıt kokusu olduğunu bildirdiklerini açıkladı.",
-   "p": [
-    "Güney Kıbrıs'ın Kallithea bölgesinde 40 öğrenciyi taşıyan bir okul otobüsünde cuma günü yangın çıktı. Olay sırasında otobüs şoförünün hızlı müdahalesi sayesinde tüm öğrenciler zamanında tahliye edildi ve herhangi bir yaralanma yaşanmadı.",
-    "Güney Lefkoşa-İdali Belediye Başkanı Stavros Haciyannis, olaya tanıklık ettiğini ve velilerin kendisine daha önce şikayette bulunduğunu belirtti. Haciyannis, \"Çocukların kıyafetlerinin günlerdir yakıt ve egzoz koktuğunu\" söyleyen öfkeli velilerin kendisine ulaştığını aktardı.",
-    "Belediye Başkanı, otobüsün motor kısmında egzoz gazı taşıyan bir boru bulunduğunu ve üretici firmanın bu bölgedeki riskler nedeniyle kapsül şeklinde yangın söndürme sistemleri öngördüğünü ifade etti. Haciyannis, bu olayın riskin tahmin edilenden daha büyük olduğunu gösterdiğini belirterek, benzer donanıma sahip diğer otobüslerin de acilen denetlenmesi gerektiğini vurguladı.",
-    "Olay anını anlatan Haciyannis, otobüs durduğunda öğrencilerin dumanı fark ettiğini belirtti. Yangın söndürme tüpleriyle yapılan müdahalenin sonuç vermediğini kaydeden Belediye Başkanı, öğrencileri patlama riskine karşı olay yerinden uzaklaştırdığını ve İtfaiye Teşkilatı'nın müdahalesinin belirleyici olduğunu söyledi.",
-    "Orta Eğitim Veliler Birliği Başkanı Sotiris Hristofi, olayı \"kabul edilemez\" olarak nitelendirdi. Hristofi, Ulaştırma Bakanlığı'nın gerekli denetimleri yapmasını beklediklerini ve veliler olarak daha sıkı kontroller için baskı yapacaklarını dile getirdi.",
-    "İtfaiye Teşkilatı, saat 13:55'te başlayan yangının 14:15'te kontrol altına alındığını bildirdi. Motor kısmında büyük hasara yol açan ve yolcu bölümünü de etkileyen yangının, teknik bir arıza veya elektrik kaynaklı bir sorundan meydana geldiği değerlendiriliyor."
-   ],
-   "n": [
-    "Okul taşımacılığında güvenlik standartlarının ve periyodik denetimlerin hayati önemi bir kez daha gözler önüne serildi.",
-    "Velilerin araçlardaki teknik aksaklıklara dair uyarılarının ciddiye alınması gerektiği vurgulandı.",
-    "Öğrencilerin güvenli tahliyesi için şoförlerin ve yetkililerin acil durum müdahale kapasitesinin önemi ortaya çıktı."
-   ],
-   "t": "2026-12-18T15:07:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577289/leoforio_pyrkagia.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-148dljx"
-   ]
-  },
-  {
-   "id": "gn-1i91ahh",
-   "kat": "Güney",
-   "b": "Uçakta kulak tıkanmasının nedenleri ve rahatlama yöntemleri açıklandı",
-   "s": "Uçak yolculuklarında kabin içi basınç farkından kaynaklanan kulak tıkanması ve ağrısına karşı alınabilecek önlemler ile uzman uyarıları paylaşıldı.",
-   "p": [
-    "Uçakla seyahat eden birçok kişi için kalkış ve özellikle iniş anlarına kulaklarda rahatsız edici bir basınç hissi, duyma yetisinde azalma ve bazen şiddetli ağrı eşlik edebiliyor. Tıpta kulak barotravması olarak adlandırılan bu durum, orta kulaktaki basınç ile uçak kabini içindeki atmosferik basınç arasında oluşan farktan kaynaklanıyor.",
-    "Basıncın dengelenmesinde orta kulağı burnun ve yutağın arka kısmına bağlayan küçük bir kanal olan östaki borusu belirleyici bir rol üstleniyor. Basınç değişimi ani gerçekleştiğinde ve östaki borusu bu duruma uyum sağlamakta geciktiğinde kulak zarı basınca maruz kalıyor ve bunun sonucunda çeşitli rahatsızlıklar meydana geliyor.",
-    "Mayo Clinic ve Amerikan Kulak Burun Boğaz Akademisi'nin aktardığı bilgilere göre, uçuş sırasında bu durumu hafifletmek için bazı basit yöntemler uygulanabiliyor. Bebekler söz konusu olduğunda ise emzirme, biberon kullanımı veya emzik verilmesi yutkunmayı teşvik ettiği için basıncın dengelenmesine yardımcı olabiliyor.",
-    "Soğuk algınlığı, alerjik rinit, sinüzit ve kulak iltihabı gibi rahatsızlıklar östaki borusunun normal işleyişini güçleştirebiliyor. Bu nedenle yoğun burun tıkanıklığı veya kulak enfeksiyonu yaşayan kişilerin uçuş öncesinde doktorlarına danışmaları tavsiye ediliyor. Dekonjestan özellikli ilaçların kullanımı ise özellikle belirli kardiyovasküler sorunları bulunanlar, hamileler ve küçük çocuklar için uygun olmayabiliyor.",
-    "Oluşan rahatsızlıklar çoğu durumda herhangi bir tedaviye ihtiyaç duyulmadan kendiliğinden geçiyor. Ancak şiddetli ağrı, kulaktan kan gelmesi, baş dönmesi veya işitmede ani ve ciddi bir azalma görülmesi durumunda acil tıbbi müdahale gerekiyor. Basınç hissinin veya işitme kaybının uçuştan sonra birkaç gün boyunca devam etmesi halinde de mutlaka bir kulak burun boğaz uzmanına başvurulması öneriliyor."
-   ],
-   "n": [
-    "Uçuş sırasında yaşanan kulak barotravmasının nedenlerini ve buna karşı uygulanabilecek basit adımları açıklıyor.",
-    "Soğuk algınlığı, alerji veya enfeksiyon durumlarında uçuş öncesi doktor kontrolünün ve ilaç kullanımının önemine dikkat çekiyor.",
-    "Şiddetli ağrı, kanama, baş dönmesi veya geçmeyen işitme kaybı durumlarında tıbbi yardım alınması gereken durumları sıralıyor."
-   ],
-   "t": "2026-12-18T15:05:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/voulomena-aftia-ptisi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1i91ahh"
-   ]
-  },
-  {
-   "id": "gh-r1birf",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Gazisi emekli Deniz Yüzbaşı Cafer Yıldız Fatsa'da toprağa verildi",
-   "s": "Kıbrıs Barış Harekâtı'na katılan emekli Deniz Yüzbaşı Cafer Yıldız, Fatsa'da düzenlenen törenle son yolculuğuna uğurlandı.",
-   "p": [
-    "Kıbrıs Gazisi olan emekli Deniz Yüzbaşı Cafer Yıldız, hayatını kaybetti. Yıldız'ın vefatı, sevenlerini ve silah arkadaşlarını derin bir üzüntüye boğdu.",
-    "Merhum gazi için Fatsa ilçesinde bir cenaze töreni düzenlendi. Törene Yıldız'ın ailesi, yakınları, askeri yetkililer ve çok sayıda vatandaş katılım sağladı.",
-    "Türk bayrağına sarılı naaşı, askeri tören eşliğinde ebedi istirahatgahına uğurlandı. Tören sırasında duygusal anlar yaşandı.",
-    "Cafer Yıldız, Kıbrıs Barış Harekâtı'ndaki hizmetleri ve kahramanlığıyla hatırlanacak. Emekli Deniz Yüzbaşı, düzenlenen askeri merasimle Fatsa'da toprağa verildi."
-   ],
-   "n": [
-    "Kıbrıs Barış Harekâtı'nda görev almış bir kahramanın anısını yaşatmak.",
-    "Vatan savunmasında görev yapmış gazilere gösterilen vefa duygusunu yansıtmak."
-   ],
-   "t": "2026-12-18T14:58:47.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.WDPhrv-q1eUjxmnYfpH_IQ&pid=News",
-   "gk": "Fotoğraf: Ünye Kent Gazetesi",
-   "u": [
-    "r1birf"
    ]
   }
  ]
