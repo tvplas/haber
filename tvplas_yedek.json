@@ -1,7 +1,57 @@
 {
- "guncel": "2026-12-20T16:57:29.696Z",
+ "guncel": "2026-12-20T17:20:31.597Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1e8hoee",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta aşırı sıcaklar süt üretimini olumsuz etkiliyor",
+   "s": "Güney Kıbrıs'ta artan sıcaklıklar ve nem, ineklerde ciddi ısı stresine yol açarak süt verimini düşürüyor; uzmanlar teknolojik takip ve yeni bir refah endeksi öneriyor.",
+   "p": [
+    "Güney Kıbrıs'ta uzun süreli sıcak hava dalgaları ve yüksek nem oranları, süt ineklerinde 'ısı stresi' olarak adlandırılan duruma neden oluyor. Bu durum hayvanların besin alımını azaltarak süt üretiminde düşüşe yol açıyor. Araştırma verilerine göre, Güney Kıbrıs'taki bir hayvancılık tesisinde yılın yaklaşık 4 bin saati, yani zamanın yüzde 45'i yüksek ısı stresi koşulları altında geçiyor.",
+    "26 Kasım tarihine kadar Lefkoşa bölgesindeki hayvanlar ısı stresinden etkilenirken, Ksilotimbu ve Aradippu gibi nem oranının daha yüksek olduğu kıyı bölgelerinde bu stresin çok daha şiddetli olduğu gözlemlendi. Modern tesislerde vantilatör ve soğutma sistemleri bulunsa da, bilimsel bulgular mevcut önlemlerin daha hedef odaklı ve teknolojik destekli olması gerektiğini ortaya koyuyor.",
+    "Kıbrıs Enstitüsü'nden zootekni uzmanı Dr. Vasilis Simeu, 'Verilerden Bilgiye, Refaha ve Dayanıklılığa' başlıklı bilimsel bir toplantıda bu verileri paylaştı. Dr. Simeu, Güney Kıbrıs'ın iklim koşullarına özel bir 'Ulusal Refah Endeksi' geliştirilmesini önerdi. Bu endeks, üreticilerin soğutma önlemlerini daha etkili bir şekilde uyarlamasına ve ısıya karşı daha dirençli inekleri tespit etmesine olanak tanıyacak.",
+    "Dali'deki Kulumbris Çiftliği'nde yürütülen DAIRY projesinin ön sonuçlarına göre, ineklerin vücut ısısı 'Sıcaklık ve Nem Endeksi' (THI) 67'yi (22 derece sıcaklık ve normal nem) aştığında yükselmeye başlıyor. Süt kaybının en yoğun olduğu seviye ise THI değerinin 80 ve üzeri olduğu durumlar olarak belirlendi. Isı stresinin, süt kaybı belirginleşmeden önce başladığı vurgulanarak, üreticilerin erken uyarılarla önleyici müdahaleler yapabileceği belirtildi.",
+    "Araştırma, ısı stresinin sadece günün en sıcak saatleriyle sınırlı olmadığını, gece saatlerinde de devam edebildiğini gösteriyor. İneklerin vücut ısısı, dış ortam sıcaklığı düşse bile uzun süre yüksek kalabiliyor. Bu nedenle, koruma önlemlerinin sadece o anki hava durumuna göre değil, hayvanların sürekli izlenerek gerçek ihtiyaçlarına göre ayarlanması gerektiği ifade ediliyor.",
+    "DAIRY projesi kapsamında ineklere yerleştirilen 'bolus' tipi özel sensörler, her on dakikada bir vücut ısısını kaydediyor ve geviş getirme gibi fizyolojik göstergeleri takip ediyor. Bu teknoloji, aynı tesisteki ineklerin bile farklı tepkiler verebildiğini kanıtlıyor. Dr. Simeu, ısıya karşı dayanıklılığın, yani hayvanın yüksek sıcaklıkta normal fonksiyonlarını koruyup hızla toparlanabilme yeteneğinin, hayvancılıkta kritik bir faktör olduğunu vurguluyor."
+   ],
+   "n": [
+    "Sıcaklık artışlarının hayvancılık üzerindeki ekonomik etkilerini ve süt verimindeki düşüşü bilimsel verilerle ortaya koymaktadır.",
+    "Hayvan refahını artırmak için modern sensör teknolojilerinin ve yeni bir ulusal endeksin kullanımını teşvik etmektedir.",
+    "Sıcaklık ve nemin inek sağlığı üzerindeki kümülatif etkilerine dair üreticilere yönelik erken müdahale stratejileri sunmaktadır."
+   ],
+   "t": "2026-12-20T17:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577961/agelades.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1e8hoee"
+   ]
+  },
+  {
+   "id": "gn-135m6v9",
+   "kat": "Güney",
+   "b": "Kıbrıs'ta geleneksel Noel lezzetleri ve sembolik anlamları",
+   "s": "Güney Kıbrıs'ta Noel ve yılbaşı dönemini kapsayan On İki Gün boyunca hazırlanan geleneksel tatlılar, sadece birer lezzet değil, aynı zamanda inanç, bereket ve umudun sembolü olarak kuşaktan kuşağa aktarılıyor.",
+   "p": [
+    "Kültür araştırmacısı Anna Çelepu, Noel döneminde hazırlanan geleneksel tatlıların sadece birer yiyecek olmadığını, bu ürünlerin inanç, bereket ve daha iyi bir yıl beklentisinin somut birer ifadesi olduğunu belirtiyor. Geçmişte evlerdeki odun fırınlarında hazırlanan bu hamur işleri, ailelerin bir araya geldiği sevgi dolu sofraların merkezinde yer alıyordu.",
+    "Noel'den Epifani (Teofania) yortusuna kadar süren 'On İki Gün' boyunca hazırlanan tatlılar arasında Hristopsomo (Noel ekmeği), melomakarona, kurabiye çeşitleri ve Vasilopita öne çıkıyor. Kadınlar, evlerini temizleyip süsledikten sonra büyük bir özenle bu geleneksel lezzetleri hazırlayarak bayram sofralarını donatıyorlardı.",
+    "Kıbrıs köylerinde özel bir yeri olan Hristopsomo, üzerine yerleştirilen haç figürü, ceviz, badem ve kuru üzüm gibi tarımsal ürünlerle süslenerek bereket duası niteliği taşıyordu. Ayrıca, 'vortakuthkia' adı verilen hamur işleri yağmur beklentisini, 'athroputhkia' ölenlerin ruhlarını, 'zembiluthkia' ise yeni yılda bol mahsul dileğini simgeliyordu.",
+    "Melomakarona yapımında kullanılan zeytinyağı, portakal suyu, bal ve ceviz gibi yerel ürünler, toprağın sunduğu nimetlere duyulan şükranı temsil ediyordu. Yılbaşı gecesi kesilen Vasilopita ise aile içinde bir ritüel haline gelmişti; ekmeğin ilk parçaları İsa'ya, Meryem Ana'ya ve yoksullara ayrılarak dayanışma mesajı veriliyordu.",
+    "On İki Gün, Epifani yortusunda hazırlanan şerbetli 'kserotiana' (lokma) tatlılarıyla sona eriyordu. Eski bir geleneğe göre, bu lokmaların bir kısmı çatılara, 'yiyip gitsinler' duasıyla kalikantzaros (yaramaz yaratıklar) için bırakılırdı; bu ritüel, evin huzurunu korumak amacıyla yapılırdı.",
+    "Anna Çelepu, bu geleneklerin sadece günlük alışkanlıklar değil, bir yaşam biçimi ve inanç ifadesi olduğunu vurguluyor. Günümüzde yaşam tarzı değişse de, bu geleneksel lezzetlerin Kıbrıs halkının tarihini ve ruhunu yansıtan en tatlı unsurlar olmaya devam ettiğini ifade ediyor."
+   ],
+   "n": [
+    "Kıbrıs'ın kültürel mirasını ve unutulmaya yüz tutmuş geleneksel ritüellerini kayıt altına almaktadır.",
+    "Geleneksel tatlıların sadece birer yiyecek değil, toplumsal hafıza ve inanç sistemindeki yerini açıklamaktadır.",
+    "Kıbrıs'a özgü Noel ve yılbaşı geleneklerinin tarihsel ve sembolik arka planını sunmaktadır."
+   ],
+   "t": "2026-12-20T17:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577972/khristoyghenniatika_ghlika_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-135m6v9"
+   ]
+  },
   {
    "id": "gn-1s9r0a0",
    "kat": "Güney",
@@ -5140,56 +5190,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1qdl3pu"
-   ]
-  },
-  {
-   "id": "gn-1i5gvdh",
-   "kat": "Güney",
-   "b": "Erdoğan, Guterres, Hristodulidis ve Erhürman arasındaki dörtlü görüşme neden gerçekleşmedi?",
-   "s": "Birleşmiş Milletler Genel Sekreteri'nin önerdiği dörtlü zirve, Türkiye'nin Avrupa Birliği'nin katılımına karşı çıkması nedeniyle hayata geçemedi.",
-   "p": [
-    "Birleşmiş Milletler Genel Sekreteri Antonio Guterres, Rum Yönetimi Başkanı Nikos Hristodulidis'e, Türkiye Cumhurbaşkanı Recep Tayyip Erdoğan ile kendisinin ve Tufan Erhürman'ın katılımıyla dörtlü bir görüşme yapılması önerisini iletti. Söz konusu görüşmenin, Birleşmiş Milletler Genel Kurulu sırasında gerçekleştirilmesi planlanıyordu. Ancak Hristodulidis'in bu tür bir toplantıda Avrupa Birliği'nin de hazır bulunması gerektiğini talep etmesi üzerine Erdoğan'ın bu öneriye geri dönüş yapmadığı belirtildi.",
-    "Diplomatik süreçteki tıkanıklık, 11 Kasım'da Antalya'da düzenlenen COP31 zirvesinde de kendini gösterdi. Nikos Hristodulidis karşılama alanına geldiği sırada Recep Tayyip Erdoğan'ın alanı terk ederek perde arkasına geçtiği ve Hristodulidis'in BM Genel Sekreteri tarafından karşılandığı kaydedildi. Türkiye'nin iki devletli çözüm konusundaki ısrarı ve müzakere sürecine koyduğu engeller, Rum Ulusal Konseyi'ndeki siyasi liderlerin ortaklaştığı temel sorun olarak öne çıkıyor.",
-    "BM Genel Sekreteri'nin kişisel temsilcisi Maria Angela Holguin'in 31 Aralık 2026'da sona erecek görev süresi boyunca izlediği taktikler de eleştiri konusu oldu. Holguin'in hazırladığı yaklaşık 200 sayfalık 'yakınlaşmalar belgesi', taraflar üzerinde uzlaşı sağlanana kadar BM arşivlerinde tutulacak. Hristodulidis, bu belgenin tüm taraflara verilerek müzakerelerin temeli olmasını savunurken, Türk tarafı ve Holguin, belgenin ancak müzakereler başladıktan sonra sunulması gerektiği görüşünü paylaştı.",
-    "Tufan Erhürman'ın tutumu da müzakerelerin önündeki engellerden biri olarak değerlendiriliyor. Erhürman, Athienou (Kiracıköy) - Pyrogi (Gaziler) - Aglantzia (Esendağ) geçiş noktasının açılması için yapılan görüşmelerde, bu geçişin statüsünün Arsos (Yiğitler) - Pyla (Pile) yoluyla aynı olmasını talep etti. Hristodulidis ise Pile'de bir barikat bulunmadığını belirterek bu iki durumun birbirinden farklı olduğunu vurguladı ve öneriyi reddetti.",
-    "Erhürman'ın müzakerelerde ısrarla gündeme getirdiği konulardan biri de dönüşümlü başkanlık oldu. Hristodulidis, siyasi eşitliğin dönüşümlü başkanlığı içermediğini savunarak, güvenlik ve garantiler konuları ele alınmadan bu başlığın tartışılmasının mümkün olmadığını belirtti. Rum Hükümet Sözcüsü, Türkiye'nin Kıbrıs konusundaki tutumunu değiştirmesi halinde Gümrük Birliği sürecinin derhal başlayabileceğini ifade etti.",
-    "Ulusal Konsey toplantısında siyasi parti liderleri de görüşlerini paylaştı. DİSİ Başkanı müzakere çerçevesinin korunması gerektiğini vurgularken, AKEL Genel Sekreteri Stefanos Stefanu, BM'deki liderlik değişimi öncesinde müktesebatın korunması ve bir yol haritası oluşturulması çağrısında bulundu. DİKO Başkanı Nikolas Papadopulos, Türkiye'nin tavrına rağmen müzakereleri başlatma çabalarının devam etmesi gerektiğini belirtirken, ELAM temsilcisi Sotiris İoannu, Federasyon çözümüne ve güven yaratıcı önlemlere karşı olduklarını yineledi."
-   ],
-   "n": [
-    "Kıbrıs müzakerelerinin yeniden başlaması önündeki diplomatik engelleri ve tarafların pozisyonlarını ortaya koyuyor.",
-    "Türkiye'nin Avrupa Birliği'nin çözüm sürecine katılımına yönelik yaklaşımını ve bu durumun zirve trafiğine etkisini gösteriyor.",
-    "Kıbrıs'taki geçiş noktaları ve dönüşümlü başkanlık gibi teknik ve siyasi başlıklardaki tıkanıklık noktalarını detaylandırıyor."
-   ],
-   "t": "2026-12-19T04:15:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/POR-1-6b250da66370e-1920x1280-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1i5gvdh"
-   ]
-  },
-  {
-   "id": "gn-1w1zcqf",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta 1.262 kişi mülteci statüsünde olmamasına rağmen Türk mallarını kullanıyor",
-   "s": "Rum İçişleri Bakanlığı verilerine göre, mültecilerin ihtiyaçları için ayrılan 20.994 Türk malından 1.262'si mülteci olmayan kişilerce kullanılıyor.",
-   "p": [
-    "Rum İçişleri Bakanı Konstantinos Hristodulidis tarafından Rum Temsilciler Meclisi üyesi Dimitris Suglis'in sorusuna verilen yanıt, Türk mallarının dağılımındaki çarpıcı tabloyu gözler önüne serdi. Bakanlığın verilerine göre, tarım arazilerinden ticari mülklere kadar toplam 20.994 Türk malı için kira sözleşmesi bulunuyor ve bu mülklerin 1.262'si mülteci statüsünde olmayan kişiler tarafından kullanılıyor.",
-    "Mülklerin kategorilerine bakıldığında, 1.166 yazlık konuttan 782'sinin mülteciler, 384'ünün ise mülteci olmayan kişiler tarafından kullanıldığı görülüyor. Toplamda 4.769 konutun 4.336'sı mülteciler, 284'ü mülteci olmayanlar tarafından kullanılırken, geri kalan kısım devlet kurumları ve diğer kuruluşlara tahsis edilmiş durumda. Mülteci olmayanlara yapılan tahsislerin bir kısmının geçmişte insani gerekçelerle yapıldığı belirtiliyor.",
-    "Ticari mülkler ve tarım arazilerinde de benzer bir tablo göze çarpıyor. 1.802 ticari mülkün 1.399'u mültecilere, 140'ı mülteci olmayanlara verilirken, 10.269 tarım arazisi parçasından 10.045'i mülteciler tarafından işletiliyor. Ayrıca ticari amaçlı boş alanların 230'u mülteci olmayan kişiler tarafından kullanılıyor.",
-    "Bakan Hristodulidis, geçmişte 'savunmasız gruplar' kriterinin net olmadığını ve mülk dağıtımında objektif kriterlerin bulunmadığını ifade etti. 2025 yılı düzenlemeleriyle birlikte artık mülk tahsislerinin gelir düzeyi, aile yapısı ve engellilik durumu gibi nesnel kriterlere dayalı puanlama sistemiyle yapıldığını vurguladı. Eski dönemlerdeki keyfi dağıtımların artık mümkün olmadığını belirtti.",
-    "Yazlık konutlarını kullanan mülteci olmayan kişiler, Türk Malları Yönetim Birimi'nin mülkleri geri alma girişimlerine karşı çıkıyor. Bu kişiler, mülklerin yenilenmesi için büyük harcamalar yaptıklarını iddia ediyor. Bakanlık, mülklerin ilk kullanıcılarının mirasçılarına kullanım hakkı verilmesi seçeneğini değerlendirirken, Kıbrıs sorunu çözülmediği takdirde mülklerin geri alınacağını ifade ediyor.",
-    "Geçmiş yıllarda siyasi ilişkiler ve kişisel yakınlıklar nedeniyle yaşanan usulsüzlükler, Türk mallarının dağılımında büyük bir adaletsizliğe yol açtı. Her yıl yaklaşık 7 milyon Euro ile desteklenen Türk Malları Yönetim Fonu'nun verimli kullanılması için yasa dışı işgal edilen mülklerin geri alınması süreci devam etse de, bu işlemlerin zaman aldığı ve çeşitli tepkilerle karşılaştığı kaydediliyor."
-   ],
-   "n": [
-    "Türk mallarının dağılımındaki adaletsizlik ve mülteci olmayan kişilerin bu mülkleri kullanması, mülteci hakları açısından tartışma yaratıyor.",
-    "Rum yönetiminin mülk tahsislerinde yeni puanlama sistemine geçmesi, geçmişteki keyfi uygulamaların sona erdirilmesi adına önemli bir adım olarak görülüyor.",
-    "Mülklerin geri alınması süreci, hem hukuki hem de sosyal açıdan mülk kullanıcıları ile yönetim arasında gerilime neden oluyor."
-   ],
-   "t": "2026-12-19T04:13:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/125724262_xl-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1w1zcqf"
    ]
   }
  ]
