@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-20T05:49:27.943Z",
+ "guncel": "2026-12-20T06:04:34.261Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1973gwx",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta çalışma izinlerinin yenilenmesinde dijitalleşme tartışması",
+   "s": "1 Ocak 2027 itibarıyla beş kategorideki çalışma izinlerinin sadece elektronik ortamda yenilenecek olması, özel istihdam bürolarında endişe yarattı.",
+   "p": [
+    "Güney Kıbrıs'ta 1 Ocak 2027 tarihinden itibaren üçüncü ülke vatandaşlarının çalışma izinlerinin yenilenmesi sürecinde yeni bir döneme giriliyor. Beş farklı kategorideki çalışma izni yenileme işlemleri, artık tamamen elektronik ortam üzerinden gerçekleştirilecek. Bu zorunlu dijitalleşme adımı, çalışma izinleri konusunda aracılık yapan özel istihdam büroları arasında çeşitli tartışmaları ve endişeleri beraberinde getirdi.",
+    "Özel istihdam bürosu temsilcileri, sistemde yaşanabilecek teknik aksaklıkların veya gecikmeli başvuruların ciddi sonuçlar doğurabileceği uyarısında bulunuyor. Sektör temsilcileri, teknik sorunlar nedeniyle başvuruların zamanında tamamlanamaması durumunda, yasal statüde çalışan iş gücünün sınır dışı edilme riskiyle karşı karşıya kalabileceğini savunuyor. Bu durumun, iş gücü piyasasında kayıplara yol açabileceği ifade ediliyor.",
+    "Rum Göçten Sorumlu Bakan Yardımcılığı ise söz konusu dijital sistemin aslında geçen temmuz ayından bu yana başarıyla uygulandığını vurguluyor. Bakanlık yetkilileri, hizmetlerin dijitalleştirilmesinin vatandaşlara kolaylık sağlamak amacıyla yapıldığını ve bugüne kadar herhangi bir teknik sorunla karşılaşılmadığını belirtiyor. Ayrıca, sistemin işleyişinde yaşanabilecek istisnai teknik zorlukların değerlendirmeye alınacağı güvencesi veriliyor.",
+    "Bakanlık, dijitalleşme sürecinin sadece bu beş kategoriyle sınırlı kalmayacağını da duyurdu. Yapılan açıklamaya göre, dijital hizmetlerin kapsamı 2027 yılı içerisinde genişletilmeye devam edecek. Yetkililer, geçiş sürecinin sorunsuz ilerlemesi için gerekli altyapı çalışmalarının sürdüğünü ve sistemin verimliliğini artırmaya odaklandıklarını ifade ediyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta çalışan üçüncü ülke vatandaşlarının yasal statülerinin korunması açısından kritik bir süreçtir.",
+    "Dijitalleşme sürecindeki olası teknik aksaklıkların, iş gücü piyasasında sınır dışı edilme gibi ciddi hukuki sonuçlar doğurma riski bulunmaktadır.",
+    "İstihdam büroları ve devlet kurumları arasındaki bu görüş ayrılığı, yabancı iş gücü prosedürlerinin gelecekteki işleyişi hakkında önemli ipuçları vermektedir."
+   ],
+   "t": "2026-12-20T06:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577742/adeies_kypros_new_size1.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1973gwx"
+   ]
+  },
+  {
+   "id": "gn-mg2znw",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava durumu: Sıcaklıklar kıyılarda 19, dağlarda 5 dereceye kadar düşüyor",
+   "s": "Güney Kıbrıs genelinde hava sıcaklıkları düşüşe geçerken, yüksek kesimlerde gece saatlerinde don riski uyarısı yapıldı.",
+   "p": [
+    "Güney Kıbrıs'ta hava durumu 20 Aralık 2026 itibarıyla değişikliğe uğradı. Bölgeyi etkisi altına alan yüksek basınç sistemi nedeniyle hava genel olarak açık olsa da zaman zaman parçalı bulutlu bir seyir izleniyor.",
+    "Gün içerisinde sıcaklıkların iç kesimlerde 17, kıyı şeridinde 19 ve yüksek dağlık bölgelerde 12 derece civarında seyretmesi bekleniyor. Rüzgarların kuzeydoğu ve güneydoğu yönlerinden hafif, zaman zaman ise 3 ile 4 şiddetinde orta kuvvette esmesi öngörülüyor; deniz ise sakin ile hafif dalgalı bir yapıda olacak.",
+    "Gece saatlerinde hava sıcaklıkları belirgin şekilde düşecek. İç kesimlerde 6, güneydoğu ve doğu kıyılarında 9, diğer kıyı bölgelerinde 11 ve yüksek dağlık kesimlerde 5 dereceye kadar gerileyecek olan sıcaklıklar nedeniyle, dağlık alanlarda yerel olarak don olayı yaşanması ihtimali bulunuyor.",
+    "Haftanın ilerleyen günlerinde ise hava durumu genel olarak açık kalmaya devam edecek. Pazartesi ve Çarşamba günleri açık bir hava beklenirken, Salı günü orta ve yüksek seviyeli bulutlanmaların artacağı tahmin ediliyor.",
+    "Noel tatiline doğru ilerlerken sıcaklıkların kademeli olarak artış göstereceği ve mevsim normallerinin üzerine çıkacağı öngörülüyor."
+   ],
+   "n": [
+    "Dağlık bölgelerde gece saatlerinde oluşabilecek don olaylarına karşı sürücülerin ve bölge sakinlerinin tedbirli olması gerekiyor.",
+    "Hafta ortasından itibaren sıcaklıkların mevsim normallerinin üzerine çıkacak olması, dış mekan planlamaları için önem taşıyor."
+   ],
+   "t": "2026-12-20T05:56:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577746/lefkosia_kairos_synnefa.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-mg2znw"
+   ]
+  },
   {
    "id": "gn-gs9g4n",
    "kat": "Güney",
@@ -5162,54 +5208,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-fhootx"
-   ]
-  },
-  {
-   "id": "gh-vpnlmg",
-   "kat": "Kıbrıs",
-   "b": "İtfaiye personeline yangın güvenliği eğitimi verildi",
-   "s": "Polis Genel Müdürlüğü bünyesindeki 16 itfaiye mensubu, iki hafta süren yangın güvenliği eğitimini başarıyla tamamlayarak sertifikalarını aldı.",
-   "p": [
-    "Polis Genel Müdürlüğü bünyesinde görev yapan itfaiye personelinin mesleki yetkinliklerini artırmak amacıyla Polis Okulu Müdürlüğü'nde özel bir eğitim programı düzenlendi. 'Yangın Güvenliği ile İlgili Binaların Denetimi' başlığını taşıyan eğitim, personelin mevcut tecrübelerini geliştirmeyi hedefledi.",
-    "İki hafta boyunca devam eden eğitimler, Türkiye Ankara Büyükşehir Belediyesi İtfaiye Daire Başkanlığı'ndan gelen uzmanlar ile Polis Genel Müdürlüğü'nde görevli alanında uzman eğitmenler tarafından verildi. Program, teorik ve pratik bilgilerin harmanlandığı kapsamlı bir müfredatla yürütüldü.",
-    "Eğitim süresince binaların yangından korunması için alınması gereken önlemler, bu tedbirlerin uygulama esasları, bina güvenliği ve tahliye süreçleri detaylı bir şekilde ele alındı. Ayrıca, yangın çıkmadan önce alınabilecek önleyici itfaiye tedbirleri üzerinde durularak katılımcıların mesleki bilgi birikimleri güçlendirildi.",
-    "Programı başarıyla tamamlayan 16 itfaiye mensubu için bugün Polis Okulu Müdürlüğü'nde bir sertifika töreni gerçekleştirildi. Tören kapsamında kursiyerlere katılım sertifikaları verilirken, eğitim sürecine katkı sağlayan eğitmenlere de teşekkür belgeleri takdim edildi.",
-    "Düzenlenen törene PGM I. Yardımcısı Gökay Karagil, Polis Okulu Müdürü Hüseyin Kadir Çete, PGM AR-GE Müdürü Hüseyin Bora ve İtfaiye Müdürü Rızkı Sönmez katıldı. Etkinlikte eğitmenler ve kursiyerler de hazır bulundu."
-   ],
-   "n": [
-    "İtfaiye personelinin binaların denetimi konusundaki uzmanlığının artması, olası yangın risklerinin önceden tespit edilmesine katkı sağlar.",
-    "Kurumlar arası iş birliği ile verilen eğitimler, yangın güvenliği standartlarının güncel bilgilerle uygulanmasını mümkün kılar.",
-    "Personelin tahliye ve güvenlik konularındaki eğitimi, acil durumlarda can ve mal kaybının en aza indirilmesi açısından kritik öneme sahiptir."
-   ],
-   "t": "2026-12-18T15:41:26.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/f942d13a-649b-4043-9fb9-4809488ae815.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "vpnlmg"
-   ]
-  },
-  {
-   "id": "gn-w8asr9",
-   "kat": "Güney",
-   "b": "Melios Zoo'nun sahibi Menelaos Menelaou'dan hayvanları kurtarma iddiasındaki gruba yanıt",
-   "s": "Güney Kıbrıs'taki Melios Zoo'ya düzenlenen baskını üstlenen anarşist gruba tepki gösteren işletme sahibi Menelaos Menelaou, hiçbir hayvanın çalınmadığını belirterek eylemcileri beceriksizlikle suçladı.",
-   "p": [
-    "Melios Zoo'nun sahibi Menelaos Menelaou, parkta hayvanları serbest bırakma amacıyla baskın düzenlediğini iddia eden anarşist gruba sert bir dille yanıt verdi. Sosyal medya üzerinden bir video paylaşan Menelaou, eylemcilerin kestiği ancak sonrasında onarılan çit noktalarını göstererek, olay sonucunda hiçbir hayvanın kafesinden çıkarılmadığını vurguladı.",
-    "Menelaou, eylemcilerin başarısızlığını şu sözlerle eleştirdi: \"Görüldüğü üzere o kadar beceriksizlerdi ki, videoda elleriyle tuttukları görülmesine rağmen tek bir tavuğun veya tek bir ördeğin bile gitmesini sağlayamadılar.\" Park sahibi, yaşanan olayla ilgili polisin failleri tespit edeceğine ve cezalandırılacaklarına olan inancını dile getirdi.",
-    "İşletme sahibi, olayın arkasında başka kişilerin olabileceğine dair şüphelerini de paylaştı. \"Bir örgüte ait olduklarını söyleyenlerin arkasında, ortaya çıkmaktan korkan başka kişiler mi gizleniyor?\" sorusunu yönelten Menelaou, grubun parka tekrar gelecekleri yönündeki tehditlerini ise ironik bir dille karşıladı ve \"Umarım bir dahaki sefere kafesten bir tavuk çıkarmayı başarırlar\" ifadesini kullandı.",
-    "Söz konusu baskının sorumluluğunu, Athens Indymedia adlı internet sitesinde bir video yayınlayan \"ALF cy\" isimli anarşist grup üstlenmişti. Grup, üyelerinin çitlerin bazı bölümlerini kestiğini ve hayvanları serbest bırakmak amacıyla yiyecek bıraktığını iddia etmişti.",
-    "Polis kaynaklarına göre, işletme sahibinin 10 ile 11 Aralık tarihleri arasında gerçekleşen olayla ilgili yaptığı şikayet üzerine parkta incelemeler yapıldı. Yapılan incelemelerde güney çit hattında hasar tespit edildiği, ancak herhangi bir hırsızlık veya başka bir zarar meydana gelmediği belirlendi. Emniyet birimleri, grubun yayınladığı videoyu da soruşturma kapsamında değerlendirmeye devam ediyor."
-   ],
-   "n": [
-    "Özel bir işletmeye yönelik düzenlenen izinsiz müdahalenin güvenlik boyutunu ortaya koymaktadır.",
-    "Hayvan hakları savunuculuğu adı altında gerçekleştirilen eylemlerin yasal sınırları ve sonuçları hakkında bilgi vermektedir.",
-    "Polis soruşturmasının devam ettiği bir olayın taraflarının iddialarını kamuoyuna yansıtmaktadır."
-   ],
-   "t": "2026-12-18T15:38:55.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/melios-apantisi.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-w8asr9"
    ]
   }
  ]
