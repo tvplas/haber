@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-20T12:06:34.920Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-20T12:21:59.775Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1q8cy3t",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta mevsimsel hastalıklar hastanelerde yoğunluğa neden oluyor",
+   "s": "Güney Kıbrıs'ta A tipi grip ve Covid-19 vakalarındaki artış, kamu hastanelerinde yatak kapasitesini zorluyor. Yetkililer, yaklaşan tatil dönemi öncesinde halkı tedbirli olmaya çağırıyor.",
+   "p": [
+    "Güney Kıbrıs'ta kış döneminin gelmesiyle birlikte A tipi grip, Covid-19, RSV ve Coxsackie virüsü gibi mevsimsel hastalıklarda belirgin bir artış yaşanıyor. Devlet Sağlık Hizmetleri Örgütü (OKYPY) Basın Sözcüsü Haralambos Harilaou, bu durumun kamu hastanelerinin Acil Servis birimlerinde yoğun bir hasta trafiğine yol açtığını açıkladı. Hastanelerdeki yatak kapasitesinin zorlandığını belirten Harilaou, ihtiyaç duyulan noktalarda yedek yatakların devreye alındığını ifade etti.",
+    "Harilaou, Acil Servislere başvuran hastaların bir kısmının gerekli tedavinin ardından taburcu edildiğini, ancak yatarak tedavi görmesi gereken vakaların da bulunduğunu belirtti. Özellikle bir huzurevinde yaşanan Covid-19 yayılımının, Lefkoşa Genel Hastanesi'ne çok sayıda hasta yatışına neden olduğunu kaydeden sözcü, durumun kontrol altında tutulduğunu ancak toplum içinde vaka sayılarının yüksek seyretmeye devam ettiğini vurguladı. Hastanelerde yatan hastaların büyük çoğunluğunu yaşlılar gibi savunmasız grupların oluşturduğu belirtildi.",
+    "Çocuklar özelinde RSV virüsünde şimdilik büyük bir patlama gözlemlenmediğini aktaran Harilaou, geçen yıl Genel Sağlık Sistemi'ne (GeSY) dahil edilen aşılamaların bu süreçte önemli bir rol oynamış olabileceğini değerlendirdi. Öte yandan, yaklaşan Noel ve Yılbaşı tatilleri nedeniyle yapılacak toplu etkinliklerin vaka sayılarını daha da artırabileceği uyarısında bulunuldu. Kapalı ve havalandırması yetersiz mekanlarda bir araya gelmenin virüslerin yayılımını kolaylaştırabileceği hatırlatıldı.",
+    "OKYPY, kamu hastanelerinin her türlü duruma karşı hazırlıklı olduğunu ve kimsenin tıbbi bakımdan mahrum bırakılmayacağını taahhüt ediyor. Harilaou, vatandaşlara semptom göstermeleri durumunda öncelikle kişisel doktorlarına başvurmaları, tatil günlerinde ise GeSY bünyesindeki nöbetçi kliniklerden hizmet almaları çağrısında bulundu. Kamu hastanelerinin Dahiliye ve Göğüs Hastalıkları gibi mevsimsel enfeksiyonların yönetiminde kritik öneme sahip uzmanlık kliniklerine sahip tek kurumlar olduğu vurgulandı.",
+    "Hastanelerin personel durumu ve operasyonel hazırlığı hakkında da bilgi veren Harilaou, önümüzdeki haftalarda yaşanabilecek olası artışlara karşı kamu hastanelerinin yeterli personele sahip olduğunu belirtti. Kurumun, mevcut yatak kapasitesini en verimli şekilde kullanmak için günlük olarak gerekli tüm önlemleri aldığı ve ihtiyaç duyulan her an ek kapasiteyi devreye sokmaya hazır olduğu yinelendi."
+   ],
+   "n": [
+    "Mevsimsel hastalıkların artmasıyla birlikte hastanelerdeki yoğunluk, acil servis hizmetlerine erişimi etkileyebilir.",
+    "Tatil dönemindeki toplu etkinliklerin enfeksiyon riskini artırması nedeniyle halkın sağlık tedbirlerine dikkat etmesi önem taşıyor.",
+    "Sağlık sisteminin kapasitesini zorlayan bu süreçte, vatandaşların doğru sağlık birimlerine (kişisel doktor veya nöbetçi klinik) yönlendirilmesi hayati önem arz ediyor."
+   ],
+   "t": "2026-12-20T12:02:07.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/09/nosokomeio-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1q8cy3t"
+   ]
+  },
   {
    "id": "gn-urr3y3",
    "kat": "Güney",
@@ -22,6 +46,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-urr3y3"
+   ]
+  },
+  {
+   "id": "gn-1pfllpo",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta kış hastalıkları hastanelerde yoğunluğa neden oldu",
+   "s": "Güney Kıbrıs'taki devlet hastanelerinde A tipi grip, koronavirüs ve diğer mevsimsel enfeksiyonlar nedeniyle hasta yoğunluğu yaşanıyor; yetkililer ek yatakları devreye sokuyor.",
+   "p": [
+    "Güney Kıbrıs'ta kış mevsiminin gelişiyle birlikte A tipi grip, koronavirüs, RSV ve Koksaki virüsü vakalarında artış gözlemleniyor. Bu durum, devlet hastanelerinin acil servislerinde hasta trafiğinin yoğunlaşmasına ve yatak kapasiteleri üzerinde baskı oluşmasına yol açtı.",
+    "Devlet Sağlık Hizmetleri Örgütü (OKYPY) Basın Sözcüsü Haralambos Harilau, kurumun artan talebi yönetmek için 'Hızlı Hasta Sevk Poliklinikleri'ni kullandığını ve ihtiyaç duyulan noktalarda yedek yatakları devreye soktuğunu açıkladı. Harilau, kış dönemine tam anlamıyla giriş yapıldığını ve mevsimsel enfeksiyon vakalarında belirgin bir yükseliş olduğunu belirtti.",
+    "Lefkoşa Genel Hastanesi'nde, bir huzurevinde yaşanan COVID-19 yayılımı nedeniyle çok sayıda hastanın tedavi altına alındığı bildirildi. Harilau, durumun sorunsuz bir şekilde yönetildiğini ancak toplum içinde vakaların görülmeye devam etmesi nedeniyle vatandaşların dikkatli olması gerektiğini vurguladı. Özellikle yaşlılar gibi hassas grupların A tipi grip ve COVID-19 nedeniyle hastanelerde tedavi gördüğü ifade edildi.",
+    "Çocuklarda görülen RSV virüsü konusunda ise şu an için özel bir patlama yaşanmadığı, geçen yıldan itibaren Genel Sağlık Sistemi'ne (GeSY) dahil edilen aşıların bu durumda etkili olabileceği değerlendiriliyor. Yetkililer, yaklaşan Noel ve yılbaşı tatillerinde kapalı alanlardaki kalabalıklar ve yetersiz havalandırma nedeniyle vaka sayılarının artabileceği uyarısında bulundu.",
+    "Harilau, devlet hastanelerinin her türlü duruma karşı hazır olduğunu ve kimsenin tıbbi bakımdan mahrum bırakılmayacağını garanti etti. Vatandaşlara, belirti göstermeleri durumunda kişisel doktorlarına başvurmaları, tatil günlerinde ve hafta sonlarında ise GeSY'nin nöbetçi polikliniklerini ziyaret etmeleri çağrısında bulunuldu.",
+    "Devlet hastanelerinin, özellikle enfeksiyon hastalıklarının yönetimiyle ilgili Patoloji ve Göğüs Hastalıkları gibi uzmanlık kliniklerine sahip tek kurumlar olduğu hatırlatıldı. Hastanelerin önümüzdeki haftalarda yaşanabilecek olası artışlara karşı yeterli personele ve hazırlığa sahip olduğu belirtildi."
+   ],
+   "n": [
+    "Mevsimsel hastalıkların artmasıyla hastane kapasitelerinin zorlanması, acil sağlık hizmetlerine erişimi etkileyebilir.",
+    "Tatil dönemlerinde kapalı alanlarda vakit geçirecek vatandaşların enfeksiyon riskine karşı daha dikkatli olması önem taşıyor.",
+    "Belirti gösteren kişilerin hastane acillerine yığılmak yerine öncelikle kişisel doktorlarına veya nöbetçi polikliniklere başvurması, sağlık sisteminin işleyişi açısından kritik önem arz ediyor."
+   ],
+   "t": "2026-12-20T11:48:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/577882/taep_geniku_nosokomiu_asthenoforo.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1pfllpo"
    ]
   },
   {
@@ -5153,54 +5202,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "1jmuo0j"
-   ]
-  },
-  {
-   "id": "gn-zj5cn",
-   "kat": "Güney",
-   "b": "Limasol'da polisin avukata yönelik tavrı tepki çekti",
-   "s": "Limasol'daki polis merkezinde bir polisin avukatı tutuklamakla tehdit ettiği ve şiddet içerikli davranışlarda bulunduğu anlar cep telefonu kamerasına yansıdı.",
-   "p": [
-    "Limasol Polis Müdürlüğü girişinde yaşanan olay, polis teşkilatının imajına zarar veren görüntülerle gündeme oturdu. Avukat Polimnios Mihailidis, müvekkilleriyle birlikte bir şikayette bulunmak üzere dün Limasol merkez polis istasyonuna gitti. Mihailidis, istasyona gitmeden önce polisi telefonla aramasına rağmen hiçbir yanıt alamadığını belirtti.",
-    "Cep telefonuyla kaydedilen görüntülerde, polisin kontrolünü kaybettiği ve cevapsız çağrılar nedeniyle tepkisini dile getiren avukatı tutuklamakla tehdit ettiği görülüyor. Söz konusu polis memurunun küfürler ederek bağırdığı, sandalyeleri tekmelediği ve avukata karşı saldırgan bir tutum sergilediği anlar, çevredeki diğer vatandaşların gözleri önünde gerçekleşti.",
-    "Avukat Polimnios Mihailidis, yaşanan olayla ilgili olarak hem ilgili polis memurunu hem de olay yerinde bulunan bir kadın polisi, Bağımsız Polis Şikayetleri ve İddiaları Kurumu'na şikayet etti. Mihailidis, konuyla ilgili olarak ayrıca Kıbrıs Barolar Birliği'ni de bilgilendirdiğini açıkladı.",
-    "Mihailidis, yaşadığı süreci şu sözlerle anlattı: 'Nöbetçi başkomiserle telefonla iletişim kurmaya çalıştım ancak herhangi bir yanıt alamadım. Telefon görüşmesinin kanıtı elimde mevcut. Birkaç dakika sonra aynı kadın polis geri gelerek bana \"Lütfen buradan git\" dedi. Ben de şikayetimi yapmadan ayrılmayacağımı kendisine yineledim.'",
-    "Polis Genel Müdürü, kamuoyuna yansıyan görüntülerin toplumda yarattığı endişeyi anladıklarını belirterek, olayı büyük bir ciddiyetle ele aldıklarını vurguladı. Polis Genel Müdürü, 'Profesyonellik, özdenetim, onur ve her vatandaşa saygı, polis teşkilatımızın vazgeçilmez ilkeleridir' açıklamasında bulundu.",
-    "Olayın ardından Polis Genel Müdürü, söz konusu polis memuru hakkında bir durum raporu hazırlanmasını talep etti ve memuru açığa aldı."
-   ],
-   "n": [
-    "Güvenlik güçlerinin vatandaşlara ve hukukçulara yönelik tutumu konusunda kamuoyunda oluşan hassasiyeti yansıtıyor.",
-    "Polis teşkilatı içindeki disiplin süreçlerinin ve denetim mekanizmalarının işleyişini gözler önüne seriyor."
-   ],
-   "t": "2026-12-18T18:42:26.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/astynomia-lemesou.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-zj5cn"
-   ]
-  },
-  {
-   "id": "gn-1avvnx0",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yeni cezaevi için düğmeye basıldı: Ocak ayında plan sunulacak",
-   "s": "Rum Adalet Bakanlığı, yeni cezaevi binasına ilişkin ana planın ocak ayı içerisinde hazır olacağını ve ilgili belediyelere sunulacağını açıkladı. Cezaevinde göreve başlayacak 44 yeni personel için üniversite destekli modern bir eğitim dönemi tamamlandı.",
-   "p": [
-    "Güney Kıbrıs'ta yeni ıslah kurumunun hayata geçirilmesine yönelik hazırlıklarda son aşamaya gelindi. Rum Adalet Bakanlığı, yeni cezaevi binasına ilişkin genel planlamayı bir aydan kısa bir süre içerisinde tamamlayarak ilgili mercilerle paylaşmaya hazırlanıyor.",
-    "Rum Adalet Bakanı Kostas Fitiris, yeni ıslah kurumuna dair ana planın ocak ayı içerisinde hazır olacağını belirtti. Bakan Fitiris, \"Yeni Islah Kurumu için master plan ocak ayı içinde hazır olacak. Projenin hayata geçirilmesi sürecinin başlaması amacıyla bunu etkilenen belediyelere sunacağım. Yerel yönetimlerle bunu tartışacağımız, görüşleri dinleyeceğimiz ve gereken nihai plana birlikte karar vereceğimiz konusunda taahhütte bulunduk\" ifadelerini kullandı.",
-    "Hazırlanan kapsamlı projede sadece geliştirilmiş ve yenilenmiş fiziki bina tesisleri yer almayacak; aynı zamanda cezaevi bünyesinde çağdaş kontrol ve güvenlik sistemleri de kurulacak. Bu modern donanımlarla birlikte tesisin hem operasyonel kapasitesinin artırılması hem de güvenliğinin en üst düzeye çıkarılması hedefleniyor.",
-    "Cezaevi yönetiminde fiziki yeniliklerin yanı sıra insan kaynakları alanında da yeni bir döneme geçildi. Eğitimlerini başarıyla noktalayan 44 yeni cezaevi memuru resmen göreve başlamaya hazır hale geldi. Yeni personelin eğitimi, kurumun genel işleyiş felsefesini kökten değiştirmeyi amaçlayan çağdaşlaştırılmış bir program eşliğinde gerçekleştirildi.",
-    "Bakan Kostas Fitiris, personelin eğitim sürecine değinerek infaz koruma memurlarının ilk defa bir üniversite programı aracılığıyla bu şekilde organize edilmiş bir eğitimden geçtiğini vurguladı. Fitiris, memurların artık geleneksel birer gardiyan mantığıyla değil, doğrudan birer ıslah görevlisi olarak eğitilip bu bilinçle faaliyet göstereceklerini kaydetti. Süreç kapsamında ayrıca cezaevi yapısı içerisinde yolsuzluk olaylarına, yetkinin kötüye kullanılmasına ve haksız dış müdahalelere karşı sıfır tolerans gösterileceğinin altı çizildi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta cezaevi altyapısını modernize edecek yeni bina projesinin master planı ocak ayında ilgili belediyelerle paylaşılacak.",
-    "Üniversite programıyla yetiştirilen 44 yeni memurla birlikte cezaevlerinde klasik gardiyanlık anlayışından çağdaş ıslah modeline geçiş hedefleniyor.",
-    "Rum Adalet Bakanlığı, cezaevi personeli ve yönetiminde yolsuzluk ile yetki suiistimaline karşı tavizsiz ve sıfır tolerans politikası uygulayacağını duyurdu."
-   ],
-   "t": "2026-12-18T18:41:46.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/Bleak-Blue-Gray-Prison-Corridor.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1avvnx0"
    ]
   }
  ]
