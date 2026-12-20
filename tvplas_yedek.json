@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-20T07:49:41.913Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-20T08:04:59.858Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-dizxwo",
+   "kat": "Güney",
+   "b": "Strovolos'ta park halindeki dört tekerlekli motosiklet alevlere teslim oldu",
+   "s": "Lefkoşa'nın güneyindeki Strovolos bölgesinde çıkmaz sokakta park halinde bulunan dört tekerlekli motosiklette çıkan yangın büyük hasara yol açtı. İtfaiye ve polis ekipleri yangının çıkış nedenini belirlemek için ortak soruşturma başlattı.",
+   "p": [
+    "Lefkoşa'nın güneyinde yer alan Strovolos'ta dün akşam saatlerinde meydana gelen araç yangını itfaiye ekiplerini alarma geçirdi. Çıkmaz bir sokakta park halinde bulunan dört tekerlekli bir motosiklette henüz bilinmeyen bir nedenle yangın çıktı.",
+    "Rum İtfaiye Teşkilatı Sözcüsü Andreas Kettis'in verdiği bilgilere göre, itfaiye ekiplerine yangın ihbarı saat 18.12'de ulaştı. İhbarın hemen ardından Lefkoşa'daki itfaiye istasyonlarından görevlendirilen tam donanımlı bir itfaiye aracı ile personeli hızla olay yerine sevk edildi.",
+    "Alevlere kısa sürede müdahale eden ekipler yangını kontrol altına alarak söndürdü. Ancak çıkan yangın sonucunda, plakası ve detay bilgileri tespit edilemeyen dört tekerlekli motosiklette çok ciddi ve geniş çaplı maddi hasar oluştuğu bildirildi.",
+    "Yangının tamamen söndürülmesinin ardından bölgede soğutma ve inceleme çalışmaları gerçekleştirildi. Olayın çıkış nedeninin aydınlatılması amacıyla Rum İtfaiyesi ile Rum Polisi iş birliğinde geniş çaplı bir soruşturma yürütülüyor."
+   ],
+   "n": [
+    "Yerleşim yerlerinde park halindeki araçlarda çıkan yangınlar çevre güvenliği açısından tehlike oluşturuyor.",
+    "Yangının kundaklama mı yoksa teknik bir arıza mı olduğu polis ve itfaiyenin ortak soruşturmasıyla belirlenecek.",
+    "İtfaiye birimlerinin hızlı müdahalesi, alevlerin çıkmaz sokaktaki diğer yapılara ve araçlara sıçramasını önledi."
+   ],
+   "t": "2026-12-20T07:55:46.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/pirosvestiki-kipros.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-dizxwo"
+   ]
+  },
+  {
+   "id": "gn-1m03yyp",
+   "kat": "Güney",
+   "b": "Strovolos'ta Park Halindeki Dört Tekerlekli Motosiklette Yangın Çıktı",
+   "s": "Lefkoşa'nın güneyindeki Strovolos bölgesinde park halinde bulunan kime ait olduğu belirsiz dört tekerlekli bir motosiklet çıkan yangın sonucu ağır hasar gördü. İtfaiye ekiplerinin müdahale ettiği olayın çıkış sebebi araştırılıyor.",
+   "p": [
+    "Lefkoşa'nın güneyinde yer alan Strovolos semtinde cumartesi akşam saatlerinde bir araç yangını meydana geldi. Çıkmaz bir sokakta park halinde duran dört tekerlekli motosiklette henüz belirlenemeyen bir nedenle alevler yükseldi.",
+    "Rum İtfaiye Teşkilatı Sözcüsü Andreas Kettis, yangının saat 18.10 sıralarında çıktığını bildirdi. Kettis, alevlerin hedefi olan dört tekerlekli motosikletin kime ait olduğunun ve kimlik bilgilerinin henüz tespit edilemediğini aktardı.",
+    "İhbar üzerine olay yerine personeliyle birlikte bir itfaiye aracı sevk edildi. Ekiplerin yürüttüğü söndürme çalışmalarının ardından yangın kontrol altına alınsa da motosiklette büyük çapta maddi hasar oluştu.",
+    "Yangının çıkış nedeninin belirlenmesi amacıyla inceleme başlatıldı. İtfaiye ekipleri olayın aydınlatılması için Rum Polisi ile iş birliği halinde araştırmalarını sürdürüyor."
+   ],
+   "n": [
+    "Çıkmaz sokakta sahipsiz veya plakası belirsiz bir aracın yanması şüpheli durum ihtimalini gündeme getiriyor.",
+    "Polis ve itfaiyenin ortak tahkikatı kundaklama şüphesini netleştirecek.",
+    "Meskûn mahallerde park edilen araçların güvenliği açısından dikkat çeken bir olay teşkil ediyor."
+   ],
+   "t": "2026-12-20T07:45:31.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/06/pirosvestiki-ipiresia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1m03yyp"
+   ]
+  },
   {
    "id": "gn-172dd0a",
    "kat": "Güney",
@@ -5149,57 +5195,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-3m6uzm"
-   ]
-  },
-  {
-   "id": "gn-b0o8v",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta bazı ısıtıcı modelleri için toplatılma kararı",
-   "s": "Rum Elektromekanik Hizmetler Dairesi, güvenlik standartlarına uymayan dört farklı ısıtıcı modelinin piyasadan çekildiğini duyurdu.",
-   "p": [
-    "Rum Elektromekanik Hizmetler Dairesi, güvenlik gerekliliklerini karşılamadığı tespit edilen üç çeşit ısıtıcı ve bir konvektör tipi ısıtıcının piyasadan toplatılmasına karar verdi. Söz konusu ürünlerin kullanıcılar ve mülkler için güvenlik riski oluşturması nedeniyle üreticiler, ürünleri gönüllü olarak piyasadan çekme yoluna gitti.",
-    "Toplatılan ürünler arasında Baumann SH-08 model parabolik ısıtıcı, Imperial PC1500 model konvektör ısıtıcı ile Oscar Plus SYH-1209D ve Happy House LX-1502HT model kuvars ısıtıcılar yer alıyor. Çin üretimi olan Baumann SH-08'in, sıcaklık artış testlerindeki standartlara tam uyum sağlamadığı ve yangın riski taşıdığı belirtildi. Yine Çin menşeli olan Imperial PC1500 ısıtıcının ise hem elektrik çarpması hem de yangın riski barındırdığı, tehlikeli gerilim altındaki parçalara erişim ve sıcaklık artışı testlerini geçemediği açıklandı.",
-    "Oscar Plus ve Happy House markalı kuvars ısıtıcıların da elektrik çarpması riski taşıdığı ifade edildi. Bu ürünlerin, tehlikeli gerilim altındaki parçalara karşı koruma gerekliliklerini karşılamadığı tespit edildi. Oscar Plus modelinin distribütörlüğünü Cycle Tech Ltd ve Panayiotou E&P Bros Trading Ltd, Happy House modelinin ise A & G Kleima Import Export Ltd firmaları üstleniyor.",
-    "Yetkililer, söz konusu ürünlere sahip olan tüketicilerin bu cihazları kesinlikle kullanmamaları ve satın aldıkları mağazalara iade etmeleri çağrısında bulundu. Ürünlerin, iade sürecinden sorumlu olan ithalatçılara ulaştırılması gerektiği vurgulandı. 2021 tarihli Satış Sözleşmeleri Yasası uyarınca, tüketicilerin ücretsiz onarım veya değişim hakkı bulunduğu hatırlatıldı.",
-    "Onarım veya değişimin mümkün olmadığı durumlarda tüketicilerin sözleşmeyi feshederek para iadesi talep etme hakları bulunuyor. Bu haklar, ürünün teslim tarihinden itibaren iki yıl boyunca geçerli olup, nihai satıcı tüketiciye karşı sorumludur. Satıcıların bu hakları tanımaması durumunda tüketicilerin Tüketiciyi Koruma Servisi'ne yazılı şikayette bulunmaları gerektiği belirtildi.",
-    "Konuyla ilgili daha fazla bilgi almak veya şüpheli satış noktalarını bildirmek isteyen vatandaşların 22800514 ve 22800522 numaralı telefonlardan, msa@ems.mcw.gov.cy e-posta adresinden veya 22348202 numaralı fakstan Elektromekanik Hizmetler Dairesi ile iletişime geçebilecekleri kaydedildi. Ayrıca tüketiciler, Avrupa Birliği genelindeki tehlikeli ürünlerin listelendiği 'Safety Gate' sistemini de takip edebilirler."
-   ],
-   "n": [
-    "Yangın ve elektrik çarpması riski taşıyan ısıtıcıların kullanımı ciddi yaralanmalara veya maddi hasara yol açabilir.",
-    "Tüketiciler, hatalı ürünleri iade ederek yasal hakları olan para iadesi veya değişim imkanından faydalanabilirler.",
-    "Güvenlik standartlarına uymayan ürünlerin tespiti, piyasadaki genel ürün güvenliğinin sağlanması açısından kritik önem taşır."
-   ],
-   "t": "2026-12-18T17:18:23.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/04/thermansi_me_revma_ID_1452457.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-b0o8v"
-   ]
-  },
-  {
-   "id": "gh-1qz54y1",
-   "kat": "Kıbrıs",
-   "b": "KTSO'dan öğrencilere yerli üretim ve mesleki eğitim eğitimi",
-   "s": "Kıbrıs Türk Sanayi Odası, meslek lisesi öğrencilerine yerli üretimin ekonomik değerini ve mesleki eğitimin sanayi için önemini anlattı.",
-   "p": [
-    "Atatürk Meslek Lisesi Gıda Bölümü ve Yeniceköy Meslek Lisesi Motor Bölümü öğrencileri, yerli üretimin ekonomiye olan etkilerini konuşmak üzere düzenlenen özel bir programda bir araya geldi. Etkinlikte ihracat süreçleri, mesleki eğitimin kritik rolü ve coğrafi tescilli ürünlerin önemi detaylı bir şekilde ele alındı.",
-    "KTSO Genel Sekreteri Erçin Tekakpınar, yerli ürünlere yönelmenin ekonomik kaynakların ülke sınırları içerisinde kalmasını sağladığını ifade etti. Tekakpınar, yerli üretimin desteklenmesinin sadece işletmelerin gelişimi için değil, aynı zamanda mevcut istihdamın korunması açısından da hayati bir öneme sahip olduğunu vurguladı.",
-    "KTSO Yönetim Kurulu Danışmanı Belgin Özoğul, öğrencilere Kıbrıs Türk sanayisinin mevcut üretim kapasitesi hakkında kapsamlı bilgiler verdi. Özoğul konuşmasında, sanayideki ürün çeşitliliği, uygulanan kalite standartları ve sektörün sunduğu ihracat olanakları üzerinde durdu.",
-    "Mesleki eğitimin sanayi sektörü için taşıdığı değere dikkat çeken KTSO Yönetim Kurulu Üyesi İrfan Yılmaz, nitelikli iş gücünün yetiştirilmesinde meslek liselerinin kilit bir rol üstlendiğini belirtti. Yılmaz, gençlerin üretime teşvik edilmesi adına sanayiciler, eğitimciler ve hükümet yetkililerinin ortak projeler geliştirmesi gerektiğini savundu.",
-    "KTSO Yönetim Kurulu Üyesi Efe Özman, kendi iş hayatındaki tecrübelerini öğrencilerle paylaşarak üretimden ihracata uzanan süreci anlattı. Özman, tüketicilerin alışverişlerinde yerli ürünleri tercih etmesinin ekonomik kalkınma hedefleri açısından büyük bir önem taşıdığını hatırlattı.",
-    "KTSO Belgelendirme Birimi Sorumlusu Kemal Öztürk ise coğrafi tescil konusuna odaklanarak yöresel ürünlerin özgünlüğünün korunması gerektiğini belirtti. Öztürk, tescil işlemlerinin ürünlerin tanıtılmasına ve ekonomik değerinin artırılmasına doğrudan katkı sağladığını ifade etti.",
-    "Etkinliğin sonunda öğrenciler, üretim, istihdam ve meslek seçimi konularındaki sorularını uzmanlara yöneltme fırsatı buldu. Program, öğrencilere yerli ürünlerden oluşan hediyelerin takdim edilmesiyle sona erdi."
-   ],
-   "n": [
-    "Yerli üretimin ülke ekonomisine ve istihdama olan doğrudan etkilerini kavramak.",
-    "Meslek lisesi öğrencilerinin sanayi sektörüyle bağını güçlendirerek kariyer planlamalarına katkı sağlamak.",
-    "Coğrafi tescil ve yerli ürünlerin markalaşma süreçleri hakkında farkındalık kazanmak."
-   ],
-   "t": "2026-12-18T17:03:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/ktsodan-ogrencilere-yerli-uretim-bilinci.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "1qz54y1"
    ]
   }
  ]
