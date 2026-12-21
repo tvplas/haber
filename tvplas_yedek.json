@@ -1,7 +1,52 @@
 {
- "guncel": "2026-12-21T17:15:07.386Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-21T17:49:01.011Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-7844mx",
+   "kat": "Güney",
+   "b": "Kombos İsrail Meclis Başkanı ve Adalet Bakanı ile görüştü",
+   "s": "Rum Dışişleri Bakanı Konstantinos Kombos, İsrail'e gerçekleştirdiği çalışma ziyareti kapsamında Knesset Başkanı ve Adalet Bakanı ile bir araya geldi.",
+   "p": [
+    "Rum Dışişleri Bakanı Konstantinos Kombos, Pazartesi günü İsrail'e düzenlediği çalışma ziyareti çerçevesinde Knesset (İsrail Parlamentosu) Başkanı Matan Kahana ile bir görüşme gerçekleştirdi. Yapılan bu temas, iki ülke arasındaki diplomatik bağların ele alınması açısından önem taşıdı.",
+    "Bakan Kombos, sosyal medya platformu X üzerinden yaptığı paylaşımda, söz konusu buluşmanın \"mükemmel ikili ilişkileri ve Yunanistan ile gerçekleştirilen üçlü iş birliğini, parlamenter iş birliği de dâhil olmak üzere öne çıkarmak için iyi bir fırsat teşkil ettiğini\" belirtti. Görüşmede parlamentolar arası diyalog da masaya yatırıldı.",
+    "Kombos, X platformundaki bir diğer paylaşımında ise İsrail Adalet Bakanı Oded Forer ile kısa bir görüşme gerçekleştirdiğini duyurdu. Gerçekleşen bu ikili temas, iki yetkili arasındaki iletişimin sürdürülmesi açısından kaydedildi.",
+    "Yapılan açıklamada, iki ismin Güney Kıbrıs ile İsrail arasındaki güçlü bağları teyit ettiği vurgulandı. Ayrıca tarafların, ortak ilgi alanına giren konularda iş birliğinin genişletilmesine yönelik ortak taahhütlerini yineledikleri ifade edildi."
+   ],
+   "n": [
+    "Güney Kıbrıs ile İsrail arasındaki ikili ve parlamenter ilişkilerin mevcut durumu hakkında bilgi edinilmesi.",
+    "Yunanistan'ın da dâhil olduğu üçlü iş birliği mekanizmalarının ve bölgesel temasların takibi."
+   ],
+   "t": "2026-12-21T17:22:43.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/09/kompos-ohe.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-7844mx"
+   ]
+  },
+  {
+   "id": "gn-bhgibm",
+   "kat": "Güney",
+   "b": "Rum Dışişleri Bakanı Kombos İsrail'de temaslarda bulundu",
+   "s": "Rum Dışişleri Bakanı Konstantinos Kombos, İsrail'e gerçekleştirdiği çalışma ziyareti kapsamında Knesset Başkanı Matan Kahana ile bir araya geldi.",
+   "p": [
+    "Rum Dışişleri Bakanı Konstantinos Kombos, 21 Aralık 2026 Pazartesi günü İsrail'e bir çalışma ziyareti gerçekleştirdi. Ziyaret kapsamında Kombos, İsrail Parlamentosu Knesset'in Başkanı Matan Kahana ile resmi bir görüşme yaptı.",
+    "Görüşmenin ardından sosyal medya platformu X üzerinden bir paylaşımda bulunan Kombos, temaslarını değerlendirdi. Kombos, yaptığı açıklamada, \"Güney Kıbrıs ile İsrail arasındaki mükemmel ilişkileri ve Yunanistan'ın da dahil olduğu üçlü ortaklığı, parlamenter iş birliği de dahil olmak üzere vurgulamak için iyi bir fırsat\" ifadelerini kullandı.",
+    "Kombos, Knesset Başkanı Kahana ile yaptığı görüşmenin yanı sıra İsrail Adalet Bakanı Oded Forer ile de kısa bir görüşme gerçekleştirdi. İki bakan arasındaki bu temas, ziyaretin diğer önemli gündem maddelerinden birini oluşturdu.",
+    "Gerçekleştirilen görüşmelerde, Güney Kıbrıs ile İsrail arasındaki güçlü ikili ilişkiler bir kez daha teyit edildi. Bakanlar, karşılıklı çıkar alanlarında iş birliğini genişletmeye yönelik ortak kararlılıklarını vurguladılar."
+   ],
+   "n": [
+    "Güney Kıbrıs ile İsrail arasındaki diplomatik ve parlamenter ilişkilerin güncel durumunu yansıtır.",
+    "Bölgesel üçlü iş birliği mekanizmalarının parlamenter düzeydeki önemine dikkat çeker.",
+    "İki ülke arasındaki stratejik ortaklığın genişletilmesine yönelik siyasi iradeyi ortaya koyar."
+   ],
+   "t": "2026-12-21T17:20:15.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/sdfsdfa.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-bhgibm"
+   ]
+  },
   {
    "id": "gn-14hurcx",
    "kat": "Güney",
@@ -23,6 +68,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-14hurcx"
+   ]
+  },
+  {
+   "id": "gh-ja3j7f",
+   "kat": "Kıbrıs",
+   "b": "Süleyman Göktaş Kupası'nda Göçmenköy ve Gönyeli Karşı Karşıya Gelecek",
+   "s": "Kıbrıs Türk Futbol Antrenörleri Derneği tarafından düzenlenen Süleyman Göktaş Kupası'nda, başkent ekipleri Göçmenköy ile Gönyeli mücadele edecek.",
+   "p": [
+    "Yaşanan elim gemi faciası nedeniyle ertelenen kupa müsabakası, 23 Aralık Çarşamba akşamı gerçekleştirilecek. 2026-2027 futbol sezonu öncesinde geleneksel olarak düzenlenen organizasyonda bu yıl başkent ekipleri Göçmenköy ile Gönyeli karşı karşıya gelecek. Karşılaşmanın beraberlikle sonuçlanması durumunda doğrudan penaltı atışlarına geçilecek.",
+    "Müsabaka ile ilgili olarak Kıbrıs Türk Futbol Antrenörleri Derneği'nde bir basın toplantısı düzenlendi. Toplantıya dernek başkanı Hasan Topaloğlu, As başkan Mustafa Borataş, yöneticiler Hasan Kargılı ve Ahmet Ogan katılım sağladı. Ayrıca iki takımın teknik direktörleri Ahmet Sakallı ve Hasan Özkan ile takım kaptanları Ulaş Candanal ve Bilal Ceylan da hazır bulundu.",
+    "Merhum Süleyman Göktaş’ın oğlu Canol Göktaş'ın da katıldığı toplantıda, KKTFAD dernek başkanı, yöneticileri, kulüp antrenörleri, kaptanlar ve Göktaş'ın oğlu birer konuşma gerçekleştirdi. Yapılan konuşmalarda organizasyonla ilgili detaylar spor basını ile paylaşıldı. Merhum Süleyman Göktaş’ın kişiliği, çalışkanlığı ve başarıları anlatılarak anısının yaşatılacağı vurgulandı.",
+    "2024 yılında hayatını kaybeden Süleyman Göktaş, dernekte 24 yıl boyunca başkanlık yapmış ve onursal başkanlık görevinde bulunmuştu. Bu geleneksel kupa aracılığıyla Göktaş'ın spor camiasındaki izlerinin sürdürülmesi hedefleniyor.",
+    "Kupanın geçmiş yıllardaki sonuçlarına bakıldığında, 2023-2024 sezonunda Değirmenlik, Çanakkale'yi 4-0 mağlup etmişti. 2024-2025 sezonunda Türk Ocağı ile Küçük Kaymaklı 1-1 berabere kalmış ve Türk Ocağı penaltı atışları sonucunda 5-4 galip gelmişti. 2025-2026 sezonunda ise Baf Ülkü Yurdu, Aslanköy'e 1-2 yenilmişti.",
+    "2026-2027 sezonu kapsamında oynanacak Göçmenköy ve Gönyeli karşılaşması, 23 Aralık 2026 Çarşamba günü yapılacak. Saat 17.30'da başlayacak olan maç, Lefkoşa Atatürk Stadı'nda oynanacak."
+   ],
+   "n": [
+    "Kıbrıs Türk futboluna önemli katkılar sunan Süleyman Göktaş'ın anısını yaşatmak.",
+    "Başkent ekipleri Göçmenköy ve Gönyeli'nin sezon öncesi rekabetini izlemek.",
+    "KKTFAD tarafından düzenlenen geleneksel spor organizasyonunun devamlılığını sağlamak."
+   ],
+   "t": "2026-12-21T16:33:56.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797870820-5365-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "ja3j7f"
    ]
   },
   {
@@ -5146,75 +5216,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-135m6v9"
-   ]
-  },
-  {
-   "id": "gh-1hx9sl3",
-   "kat": "Kıbrıs",
-   "b": "Kanlı Noel katliamının 63. yılı: Kıbrıs Türkleri yaşanan acıları anıyor",
-   "s": "Kıbrıs Türk tarihinin en karanlık sayfalarından biri olan Kanlı Noel katliamının üzerinden 63 yıl geçti. O dönem yaşanan vahşet, hayatta kalan tanıkların ifadeleriyle yeniden gündeme taşınıyor.",
-   "p": [
-    "Kıbrıs Türk halkı, 1963 yılında yaşanan ve tarihe 'Kanlı Noel' olarak geçen katliamın 63. yıl dönümünde hayatını kaybedenleri anıyor. 20 Aralık 1963 tarihinde başlayan saldırılar, adadaki Türk varlığına yönelik sistematik bir şiddet dalgasının başlangıcı olarak kabul ediliyor.",
-    "Katliamın yıl dönümü dolayısıyla düzenlenen anma etkinliklerinde, o dönemde yaşanan acı dolu olaylar bir kez daha hafızalara kazınıyor. Hayatta kalan tanıklar, 63 yıl önce yaşananları kendi ifadeleriyle anlatarak tarihe ışık tutmaya devam ediyor.",
-    "Kıbrıs Türklerinin yaşadığı zorlu süreç, dönemin tanıkları tarafından büyük bir hüzünle aktarılıyor. Tanıklar, saldırıların başladığı ilk günlerde yaşanan korku dolu anları ve sevdiklerini kaybetmenin derin acısını paylaşıyor.",
-    "Kanlı Noel, Kıbrıs Türklerinin adadaki varoluş mücadelesinin en kritik dönüm noktalarından biri olma özelliğini koruyor. Bugün düzenlenen anma törenleri, geçmişte yaşananların unutulmaması ve gelecek nesillere aktarılması açısından büyük önem taşıyor."
-   ],
-   "n": [
-    "Kıbrıs Türk halkının tarihsel hafızasının korunmasına katkı sağlar.",
-    "Geçmişte yaşanan acıların unutulmaması ve toplumsal bilincin canlı tutulması açısından değerlidir.",
-    "Adadaki varoluş mücadelesinin tarihsel arka planını anlamak için temel bir referans noktasıdır."
-   ],
-   "t": "2026-12-20T16:57:55.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.HbJ8kERQ6AOoxYewsAZx3g&pid=News",
-   "gk": "Fotoğraf: A Haber",
-   "u": [
-    "1hx9sl3"
-   ]
-  },
-  {
-   "id": "gn-1s9r0a0",
-   "kat": "Güney",
-   "b": "Limasol'da alkol komasına giren 14 yaşındaki çocukla ilgili soruşturma",
-   "s": "Limasol'da alkol tüketimi nedeniyle baygın halde bulunan 14 yaşındaki çocuğa içki satan büfe tespit edildi; benzer bir olayda ikinci bir çocuk daha hastaneye kaldırıldı.",
-   "p": [
-    "Limasol'da Cumartesi akşamı sokak ortasında baygın halde bulunan 14 yaşındaki bir çocuğun yaşadığı olayın ardından polis ekipleri geniş çaplı bir soruşturma başlattı. Yapılan incelemeler sonucunda, çocuğun alkolü temin ettiği büfe tespit edildi.",
-    "Baygın halde bulunan çocuk, olayın hemen ardından tedavi edilmek üzere özel bir kliniğe sevk edildi. Emniyet güçleri, küçük yaştaki çocuğa alkol satışı yapan büfe işletmecisi hakkında gerekli yasal işlemleri başlattı ve şahıs hakkında suç duyurusunda bulunuldu.",
-    "Aynı gece Limasol'da alkol tüketimine bağlı ikinci bir vaka daha yaşandı. 14 yaşındaki başka bir çocuk, aşırı alkol tüketimi nedeniyle ayakta durmakta zorlanır ve sarhoş bir halde sokakta bulundu.",
-    "İkinci olayda tespit edilen çocuk, sağlık ekipleri tarafından hastaneye kaldırılarak tedavi altına alındı. Polis ekipleri, bu ikinci vaka ile ilgili soruşturmanın halen devam ettiğini belirtti.",
-    "Yaşanan her iki olayla ilgili olarak da çocukların ailelerine derhal bilgi verildi. Ayrıca durum, Sosyal Refah Hizmetleri birimlerine de bildirilerek konu hakkında bilgilendirme yapıldı."
-   ],
-   "n": [
-    "Reşit olmayan çocuklara alkol satışı yapılmasına dair yasal denetimlerin ve yaptırımların önemini ortaya koymaktadır.",
-    "Gençler arasında artan alkol tüketimi ve bunun yarattığı sağlık riskleri konusunda aileleri ve işletmeleri uyarmaktadır."
-   ],
-   "t": "2026-12-20T16:45:57.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/poto-alkool.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1s9r0a0"
-   ]
-  },
-  {
-   "id": "gn-zepe48",
-   "kat": "Güney",
-   "b": "Limasol'da 14 yaşındaki çocuğa alkol satan büfeye işlem yapıldı",
-   "s": "Limasol'da alkol tüketimi sonrası hastaneye kaldırılan iki 14 yaşındaki çocukla ilgili soruşturma kapsamında, içkiyi temin ettikleri büfe tespit edilerek hakkında yasal işlem başlatıldı.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol kentinde, 20 Aralık 2026 Cumartesi akşamı alkol tüketimi nedeniyle hastaneye kaldırılan iki 14 yaşındaki çocukla ilgili polis soruşturması derinleşti. Emniyet güçleri, çocuklardan birinin alkolü satın aldığı tespit edilen büfeyi belirleyerek işletme hakkında yasal işlem başlattı.",
-    "Kıbrıs Haber Ajansı'ndan (KİPE) edinilen bilgilere göre, söz konusu işletme, reşit olmayanlara alkollü içecek satışını yasaklayan mevzuatı ihlal ettiği gerekçesiyle şikayet edildi. Polis ekipleri, büfenin yasalara aykırı şekilde satış yaptığını doğruladı.",
-    "Cumartesi akşamı yaşanan iki ayrı olayda, 14 yaşındaki iki çocuk Limasol'un Gladstonos Caddesi ve sahil şeridinde bulundu. Çocuklardan birinin ayakta durmakta zorlandığı ve denge kaybı yaşadığı, diğerinin ise baygın halde bulunduğu bildirildi.",
-    "Sağlık ekipleri tarafından müdahale edilen çocuklar, Limasol Genel Hastanesi ve özel bir kliniğe kaldırılarak tedavi altına alındı. Olayla ilgili olarak çocukların aileleri ve Sosyal Refah Hizmetleri derhal bilgilendirildi.",
-    "Polis ekipleri, baygın halde bulunan ikinci çocuğun alkolü nasıl temin ettiğini ve tükettiğini belirlemek amacıyla yürüttüğü soruşturmayı sürdürüyor. Emniyet teşkilatı, reşit olmayanlara alkol satışının kesinlikle yasak olduğunu hatırlatarak, işletme sahiplerini müşterilerin yaşlarını kontrol etmeleri konusunda uyardı."
-   ],
-   "n": [
-    "Reşit olmayan çocukların alkole erişiminin engellenmesi konusunda işletmelerin yasal sorumluluklarını hatırlatıyor.",
-    "Alkol zehirlenmesi riski taşıyan çocukların sağlık durumları ve sosyal hizmetlerin sürece dahil edilmesi, kamu sağlığı açısından önem arz ediyor."
-   ],
-   "t": "2026-12-20T16:40:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/578057/astinomia_kiproy.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-zepe48"
    ]
   }
  ]
