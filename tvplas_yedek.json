@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-21T05:51:51.662Z",
+ "guncel": "2026-12-21T06:04:52.074Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -22,6 +22,52 @@
    "gk": "Fotoğraf: Yenidüzen",
    "u": [
     "1g3dkii"
+   ]
+  },
+  {
+   "id": "gn-1vt854d",
+   "kat": "Güney",
+   "b": "Rum Yönetimi Başkanı Hristodulidis Baf'taki hava üssünü ziyaret edecek",
+   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, yaklaşan Noel ve yeni yıl tatilleri vesilesiyle Baf'ta bulunan Andreas Papandreu Hava Üssü'ne bir ziyaret gerçekleştirecek.",
+   "p": [
+    "Rum Yönetimi Başkanı Nikos Hristodulidis, bugün öğle saatlerinde Baf'ta yer alan Andreas Papandreu Hava Üssü'ne gidiyor. Hristodulidis'in bu ziyareti, geçmiş aylarda Avrupa Birliği dönem başkanlığı sırasında Avrupalı liderleri ağırladığı ya da bölgede konuşlu ABD güçlerini ziyaret eden Amerikalı yetkililerle bir araya geldiği diplomatik temaslardan farklı bir nitelik taşıyor.",
+    "Başkan Hristodulidis'in bugünkü ziyareti, siyasi bir gündemden ziyade insani bir amaçla gerçekleştiriliyor. Noel ve yeni yıl kutlamaları öncesinde üste görev yapan personelle bir araya gelecek olan Hristodulidis, askerlerle bayramlaşacak.",
+    "Saat 12.00'de gerçekleşecek olan ziyarette Hristodulidis, üste görevli personelle karşılıklı olarak iyi dileklerini paylaşacak. Başkan, askerlerin yeni yılını kutlayarak onlarla bir arada vakit geçirecek.",
+    "Hristodulidis'in bugünkü ziyareti sırasında, söz konusu askeri birliğin modernizasyonuna yönelik planlanan çalışmalarla ilgili bazı duyurular yapması da bekleniyor. Ziyaretin, birliğin altyapısının geliştirilmesi sürecine dair yeni bilgileri içerebileceği ifade ediliyor."
+   ],
+   "n": [
+    "Rum Yönetimi Başkanı'nın askeri birliğe yaptığı ziyaret, ordu personeliyle kurulan iletişimin ve moral desteğinin bir göstergesi olarak değerlendiriliyor.",
+    "Ziyaret sırasında gündeme gelmesi beklenen modernizasyon açıklamaları, Güney Kıbrıs'ın savunma kapasitesinin geliştirilmesi açısından önem taşıyor."
+   ],
+   "t": "2026-12-21T06:00:40.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/stin-vasi-pafou-simera-o-proedros-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1vt854d"
+   ]
+  },
+  {
+   "id": "gn-121i95g",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs için 2032'ye kadar 1 milyar euroluk yapay zeka yatırım önerisi",
+   "s": "Kıbrıs Bilişim İşletmeleri Derneği (CITEA), 2027-2032 yılları arasında yapay zeka alanında 1 milyar euroluk bir yatırım hamlesi başlatılmasını önerdi.",
+   "p": [
+    "Kıbrıs Bilişim İşletmeleri Derneği (CITEA), Güney Kıbrıs ekonomisinde yapay zekanın benimsenmesini hızlandırmak amacıyla 2027-2032 dönemini kapsayan 1 milyar euroluk bir yatırım planı sundu. Söz konusu öneri, CITEA Başkanı Yorgos Malekkos tarafından Araştırma, İnovasyon ve Dijital Politika Müsteşarı Dr. Nikodimos Damianu'ya gerçekleştirilen bir çalışma kahvaltısında iletildi.",
+    "Planın temel hedefleri arasında yapay zekanın küçük ve orta ölçekli işletmeler ile kamu sektöründe yaygınlaştırılması, çalışanların eğitimi ve sertifikalandırılması, ayrıca yerel teknolojik çözümlerin geliştirilerek ihraç edilmesi yer alıyor. CITEA, ilk 100 milyon euroluk kaynağın 2027 yılının ilk 100 günü içerisinde harekete geçirilmesini önerdi. Bu yatırımın, 2025 yılı GSYH verilerine göre yıllık ortalama yüzde 0,44'lük bir paya denk geldiği belirtildi.",
+    "CITEA Başkanı Yorgos Malekkos, önerilerinin Malta ve Estonya gibi ülkelerdeki finansal verilerle desteklendiğini vurguladı. Malekkos, \"Kıbrıs'ın bilgi birikimi, işletmeleri ve insan kaynağı var. Şimdi daha fazla hıza, koordinasyona ve kararlılığa ihtiyacımız var\" ifadelerini kullandı. Ayrıca, her teknolojik yatırımın somut bir iş ihtiyacından yola çıkması ve ölçülebilir sonuçlar doğurması gerektiğinin altını çizdi.",
+    "Araştırma, İnovasyon ve Dijital Politika Müsteşarı Dr. Nikodimos Damianu, süreçlerin hızlandırılması gerekliliğini kabul ettiğini belirtti. Müsteşar, devletin kurumsal çerçeve ve düzenlemelerden kaynaklanan kısıtlamalarla karşı karşıya olduğunu ifade ederek, CITEA'dan ulusal yapay zeka stratejisinin uygulanmasında aktif katkı ve uzmanlık desteği talep etti.",
+    "Toplantıda, Güney Kıbrıs'ın sadece bir teknoloji tüketicisi değil, aynı zamanda bir teknoloji üreticisi ve ihracatçısı konumuna gelmesi hedeflendi. CITEA, devlet, özel sektör ve araştırma topluluğu arasındaki iş birliğinin güçlendirilmesi gerektiğini vurguladı. Malekkos, 2032 yılına gelindiğinde Güney Kıbrıs'ın geliştirdiği çözümlerin uluslararası pazarlarda tercih edilen bir marka haline gelmesini hedeflediklerini belirtti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın dijital dönüşümünde yapay zekanın merkezi bir rol oynaması hedefleniyor.",
+    "Küçük ve orta ölçekli işletmelerin verimliliğini artıracak teknolojik teşviklerin önü açılabilir.",
+    "Ülkenin teknoloji ihracatçısı konumuna gelmesi için devlet ve özel sektör iş birliğinin somut bir yol haritası belirleniyor."
+   ],
+   "t": "2026-12-21T06:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/578166/tekhniti_noimosyni_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-121i95g"
    ]
   },
   {
@@ -788,6 +834,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-iprix0"
+   ]
+  },
+  {
+   "id": "gh-p46pw4",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs Tarih Müzesi ve Sanat Galerisi Güzelyurt'ta yükseliyor",
+   "s": "Güzelyurt'ta inşa edilen Kıbrıs Tarih Müzesi ve Sanat Galerisi, adanın fetihten günümüze uzanan tarihini çok katmanlı bir anlatıyla ziyaretçilere sunmaya hazırlanıyor.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nin en kapsamlı müze kompleksi olma özelliğini taşıyan Kıbrıs Tarih Müzesi ve Sanat Galerisi, Güzelyurt bölgesinde hayata geçiriliyor. Müze Sergi İşleri kurucusu iç mimar Deniz Koç tarafından tasarlanan proje, adanın kültürel ve doğal mirasını ziyaretçilerle buluşturmayı hedefliyor. Müzenin içerik çalışmaları 2024 yılında oluşturulan danışma kurulu ile başlatıldı.",
+    "Müzenin danışma kurulunda Mehmet Karamanoğlu, Hasan Karakaya, Habibe Bektaşoğlu, Ulvi Keser ve Olcay Aydemir gibi isimler yer alıyor. Tasarımcı Deniz Koç, müzeleri artık sadece geçmişi koruyan yapılar olarak değil, geçmiş üzerinden bugünü anlamlandıran ve geleceği tartışmaya açan kamusal düşünce alanları olarak tanımlıyor. Proje, fetihten yakın tarihe kadar uzanan toplumsal bir hafızayı merkeze alıyor.",
+    "Müze kompleksi, bir kent müzesi, etkinlik alanı ve gelecek projeksiyonları için bir laboratuvar işlevi görecek şekilde kurgulandı. Müze ve sanat galerisi, birbirini besleyen ve farklı ziyaretçi deneyimleri sunan bir bütünün parçaları olarak ele alınıyor. Tasarım sürecinde biçimden ziyade içeriğe odaklanıldığını belirten Koç, kolektif bir düşünce yapısıyla hareket ettiklerini ifade ediyor.",
+    "Yapının mimari tasarımı, Kıbrıslı mimar İbrahim Karınca tarafından gerçekleştirildi. İç mekanlarda ziyaretçilerin zaman geçirmesini teşvik eden aydınlık bir görsel dil tercih edilirken, ışık, form ve renk dengesi ön planda tutuldu. Tarihi süreç, birbirinden kopuk olaylar dizisi yerine, katmanların birbirine temas ettiği bir süreklilik içerisinde sergileniyor.",
+    "Kompleks içerisinde kültürel mirasın yanı sıra doğal miras da önemseniyor. Kıbrıs'a özgü endemik bitkiler ve tıbbi aromatik bitkiler için ayrılan alanlarla ziyaretçilere botanik bir gezi imkanı sunuluyor. Ayrıca kafeterya, seramik atölyesi ve müze mağazası gibi birimlerle yaşayan, hareketli bir sosyal alan oluşturulması hedefleniyor.",
+    "Müzenin kentle kurduğu ilişki, sergileme sistemi kadar büyük bir önem taşıyor. Kent sakinlerinin müzeyi sadece sergi gezmek için değil; atölyelere katılmak, söyleşileri dinlemek veya sosyal vakit geçirmek için de ziyaret etmesi amaçlanıyor. Bu sayede müzenin, Güzelyurt'un günlük yaşamının bir parçası haline gelmesi planlanıyor."
+   ],
+   "n": [
+    "Kuzey Kıbrıs'ın en kapsamlı müze kompleksi olarak bölgenin kültürel turizmine ve tarih bilincine katkı sağlaması bekleniyor.",
+    "Müze, sadece sergileme alanı değil, sosyal etkinlikler ve atölyelerle yaşayan bir kamusal alan modeli sunuyor.",
+    "Doğal miras ile kültürel mirası birleştiren tasarımıyla bölgenin ekolojik değerlerine de dikkat çekiyor."
+   ],
+   "t": "2026-12-21T01:11:30.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.5z8mPDCxDZS33Mp5unIoWA&pid=News",
+   "gk": "Fotoğraf: Cumhuriyet",
+   "u": [
+    "p46pw4"
    ]
   },
   {
@@ -5109,75 +5180,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-23map4"
-   ]
-  },
-  {
-   "id": "gn-1xvnmm9",
-   "kat": "Güney",
-   "b": "Kuzey Kıbrıs'ta vatandaşlık vaadiyle dolandırıcılık iddiasına bir tutuklama daha",
-   "s": "Kuzey Kıbrıs'ta Kıbrıs Cumhuriyeti vatandaşlığı vaadiyle dolandırıcılık yaptığı iddia edilen bir tasdik memuru gözaltına alındı.",
-   "p": [
-    "Kuzey Kıbrıs'taki polis teşkilatı, Kıbrıs Cumhuriyeti vatandaşlığı sağlama vaadiyle dolandırıcılık yaptığı öne sürülen H.B. isimli bir tasdik memurunu tutukladı. Şüphelinin, yürütülen soruşturma kapsamında yarın sabah saatlerinde mahkemeye çıkarılması bekleniyor.",
-    "Hakkında işlem başlatılan H.B.'nin, 6 Aralık tarihinde gerçekleştirilen seçimlerde Ulusal Birlik Partisi'nden (UBP) Lefkoşa milletvekili adayı olduğu bilgisi paylaşıldı. Şüphelinin siyasi geçmişi, yürütülen soruşturmanın dikkat çeken detaylarından biri olarak öne çıkıyor.",
-    "Soruşturma süreciyle ilgili daha önce Ç.Y. isimli bir başka şüpheliye yönelik gerçekleştirilen mahkeme oturumunda, polisin verdiği bilgiler dikkat çekmişti. Yetkililer, Kıbrıs Cumhuriyeti vatandaşlığına başvurmak isteyen kişilerin, söz konusu tasdik memuruna yönlendirildiğini belirtmişti.",
-    "Yürütülen geniş çaplı soruşturma kapsamında şu ana kadar polise toplam 187 şikayet ulaştı. Bu şikayetlerin 184'ünün, Kıbrıs Cumhuriyeti vatandaşlığı alma bahanesiyle gerçekleştirilen dolandırıcılık iddialarını içerdiği ifade edildi."
-   ],
-   "n": [
-    "Vatandaşlık vaadiyle yapılan dolandırıcılıkların kamu güvenini zedelemesi.",
-    "Siyasi bir figürün adının karıştığı adli soruşturmanın toplumsal etkisi.",
-    "Resmi işlemler üzerinden yürütülen yasa dışı faaliyetlerin boyutlarının ortaya konması."
-   ],
-   "t": "2026-12-19T13:05:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577566/katexomena_large_thumbnail.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1xvnmm9"
-   ]
-  },
-  {
-   "id": "gn-1t6r2py",
-   "kat": "Güney",
-   "b": "Lefkoşa'da Makarios Caddesi için 'cenaze töreni' düzenlenecek",
-   "s": "Lefkoşa Belediyesi'nin Makarios Caddesi'ni araç trafiğine kısmen açma kararı, OPU adlı grup tarafından sembolik bir cenaze töreniyle protesto edilecek.",
-   "p": [
-    "Pozitif Şehircilik Örgütü (OPU) adlı kolektif yapı, Lefkoşa'daki Makarios Caddesi'nin yeniden araç trafiğine açılmasına tepki göstermek amacıyla sıra dışı bir protesto çağrısında bulundu. Yapılan açıklamaya göre, 20 Aralık Pazar günü saat 15.00'te 'Sürdürülebilir Bir Makarios'un Cenazesi' adı altında bir etkinlik gerçekleştirilecek.",
-    "Lefkoşa Belediyesi'nin caddeyi kısmen trafiğe açma kararına karşı düzenlenen bu eylemde, organizatörler 'Derin bir üzüntüyle sürdürülebilir bir Makarios Caddesi'ne ve daha insancıl bir Lefkoşa'nın başlangıcına veda ediyoruz' ifadelerini kullandı. 'Lefkoşalı kederli vatandaşlar' olarak kendilerini tanımlayan grup, protestonun Spiridakis Meydanı'nda (360) başlayacağını ve ardından Makarios Caddesi 42 numarada bir 'taziye' buluşması yapılacağını duyurdu.",
-    "Eyleme katılacak olan vatandaşlardan siyah giyinmeleri istendi. Çelenk yerine 'temiz havanın anısına dikilmek üzere' küçük birer fidan getirilmesi çağrısı yapıldı. Organizatörler, sürdürülebilir bir Makarios Caddesi'nin ölüm nedeni olarak 'otomobil çılgınlığına, egzoz dumanı bağımlılığına ve herkes yerine sadece azınlığın çıkarlarının gözetilmesine karşı verilen eşitsiz mücadeleyi' gösterdi.",
-    "Daha insancıl bir Lefkoşa vizyonunu paylaşan vatandaşları bu sembolik cenaze törenine davet eden grup, katılımcılardan Makarios Caddesi'ne dair fotoğraflar, çeşitli objeler ve anılarını beraberlerinde getirmelerini istedi. Yapılan çağrıda, 'Gelin, yaşadıklarımızı, sevdiklerimizi ve en önemlisi yaşayabilecekken yaşayamadıklarımızı paylaşalım' denildi."
-   ],
-   "n": [
-    "Lefkoşa'nın merkezindeki trafik düzenlemelerinin kent yaşamı ve çevre üzerindeki etkilerine dair toplumsal tepkiyi yansıtmaktadır.",
-    "Şehir planlama politikaları ile sürdürülebilir yaşam vizyonu arasındaki çatışmayı gözler önüne sermektedir."
-   ],
-   "t": "2026-12-19T12:54:59.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/01/makariou.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1t6r2py"
-   ]
-  },
-  {
-   "id": "gn-1fb1tyf",
-   "kat": "Güney",
-   "b": "Rum Temsilciler Meclisi'nde Dimitris Baros krizi masaya yatırılıyor",
-   "s": "Güney Kıbrıs'ta 'Doğrudan Demokrasi' partisinden ayrılan milletvekili Dimitris Baros ile ilgili yaşanan gerginlikler ve iddialar, Rum Temsilciler Meclisi gündemine taşındı.",
-   "p": [
-    "Rum Temsilciler Meclisi'ndeki siyasi parti liderleri, Baf milletvekili Dimitris Baros ile ilgili yaşanan olayları, sosyal medyaya yansıyan videoları ve partisi 'Doğrudan Demokrasi'den ayrılma sürecini görüşmek üzere Pazartesi günü saat 09:30'da bir araya gelecek. Toplantıda, tarafların birbirlerine yönelik suçlamaları ve eleştirileri detaylı bir şekilde ele alınacak.",
-    "Olayların merkezinde, devlet bütçesinin oylanmasının ardından geçen Çarşamba günü 'Doğrudan Demokrasi'nin Meclis'teki ofislerinde yaşanan gerginlik yer alıyor. Baros, ofislerin dışına kilitlendiğini iddia ederek Meclis güvenliğini çağırmıştı. Bir gün öncesinde ise milletvekili, Meclis kürsüsüne çıkarak konuşmasını yırtmış ve İsa Mesih'in resmedildiği bir bayrak açmıştı.",
-    "İddialara göre, Çarşamba günü Baros ile aynı partiden milletvekili Yannis Lauris arasında sert bir tartışma yaşandı. Parti yönetimi, Baros'u ayrıca çalışma arkadaşlarına yönelik zorbalık yapmakla suçluyor. Olayların ardından Baros ve parti lideri Feidias Panayiotu sosyal medya üzerinden karşılıklı açıklamalarda bulunurken, milletvekilleri de farklı yorumlarla sürece dahil oldu.",
-    "Meclis bünyesindeki özel Etik Komitesi'nin de toplanması gündemde. Komite, resmi bir şikayet olmasa dahi kendiliğinden harekete geçme yetkisine sahip. Komitede Meclis Başkanı'nın yanı sıra DISY'den Fotini Tsiridu ve Nikos Yeoryiu, AKEL-Sol-Toplumsal İttifak'tan Andreas Pasiurtidis ve Argentula Yoannu, ELAM'dan Sotiris Yoannu ile DİKO'dan Panikos Leonidu yer alıyor.",
-    "Rum Meclis Başkanı Annita Dimitriyu, kurumsal ve yasal prosedürlerin eksiksiz uygulanacağını belirterek, Meclis'in itibarının zedelenmesinden duyduğu rahatsızlığı dile getirdi. Dimitriyu, şu ana kadar kendisine ulaşan resmi bir şikayet veya Baros'un partiden ayrıldığına dair bir mektup bulunmadığını, polisten gelecek bilgileri beklediklerini ifade etti.",
-    "Baros'un partiden ayrıldığını resmi olarak bildirmesi durumunda bağımsız milletvekili olarak görevine devam etme hakkı bulunuyor. Ancak milletvekilliğinden istifa etmesi halinde, Baf bölgesinden 'Doğrudan Demokrasi' partisinin yedek listesindeki bir sonraki isim olan Nikos Paliu'nun meclise girmesi için süreç başlatılacak."
-   ],
-   "n": [
-    "Milletvekili dokunulmazlığı ve Meclis etiği kurallarının işleyişi açısından kritik bir örnek teşkil ediyor.",
-    "Siyasi partiler içindeki disiplin süreçlerinin ve milletvekili istifalarının parlamenter yapı üzerindeki etkilerini gösteriyor."
-   ],
-   "t": "2026-12-19T12:51:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577565/mparos_xristos.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1fb1tyf"
    ]
   }
  ]
