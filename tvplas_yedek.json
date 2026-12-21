@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-21T08:56:18.532Z",
+ "guncel": "2026-12-21T09:10:17.172Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -99,6 +99,52 @@
    ]
   },
   {
+   "id": "gn-171omz8",
+   "kat": "Güney",
+   "b": "Lefkoşa Belediye Başkanı Pruntzos'tan Makarios Caddesi'nde araç trafiği kararına açıklama",
+   "s": "Lefkoşa Belediye Başkanı Haralambos Pruntzos, Makarios Caddesi'nin yeniden araç trafiğine açılmasının gerekçelerini ve bölgedeki ticari faaliyetlere yönelik planlarını açıkladı.",
+   "p": [
+    "Lefkoşa Belediye Başkanı Haralambos Pruntzos, Makarios Caddesi'ne araçların geri dönmesiyle ilgili kararı değerlendirdi. Pruntzos, bu kararın arkasında etkili bir toplu taşıma sisteminin eksikliği ve vatandaşların bölgeye erişim ihtiyacının yattığını belirtti. Söz konusu değişikliğin ticari faaliyetleri artıracağına dair bilimsel bir kanıt bulunmadığını kabul eden Belediye Başkanı, bu adımın modern bir yaklaşım olmadığını ancak mevcut ulaşım koşulları nedeniyle zorunlu olduğunu ifade etti.",
+    "Makarios Caddesi'nin tam anlamıyla bir yaya yolu olmadığını ve olamayacağını savunan Pruntzos, caddede halihazırda yaklaşık 1.000 hak sahibinin geçiş izni bulunduğunu, otobüs ve taksilerin de bölgeyi kullandığını hatırlattı. Cadde üzerindeki iş yerlerinin girişleri ve Solomos Meydanı'ndaki terminalin varlığı nedeniyle tam yayalaştırmanın mümkün olmadığını belirten Pruntzos, hafta içi 09:00-17:00 saatleri arasında uygulanacak düzenlemenin toplu taşıma önceliğini korumayı hedeflediğini vurguladı. Hafta sonlarında ise mevcut trafik düzenlemelerinin devam edeceği açıklandı.",
+    "Avrupa Birliği finansmanı konusuna da değinen Pruntzos, araç geçiş yasağının hibe anlaşmasının bir şartı olmadığını savundu. Finansman kriterlerinin otobüs şeritleri, emisyon değerleri, bisiklet yolları ve kamusal alan kullanımıyla ilgili olduğunu belirten Belediye Başkanı, belediye meclisinin son kararının bu kriterleri etkilemediğini öne sürdü. Denetimlerin polis ve belediye trafik ekiplerince yapılacağını, ayrıca Ulaştırma Bakanlığı'ndan akıllı şehir kameralarının trafik cezası sistemine entegre edilmesinin talep edildiğini belirtti.",
+    "Bölgedeki ticari durgunluğun temel nedeninin yüksek kiralar ve mülkiyet yoğunlaşması olduğunu ifade eden Pruntzos, Makarios Caddesi'ndeki mülklerin büyük kısmının sadece beş mülk sahibinin elinde olduğunu açıkladı. Caddede sadece altı adet gerçekten atıl durumda iş yeri bulunduğunu, diğer kapalı dükkanların ise ya kiralandığını ya da sahipleri tarafından kiraya verilmediğini söyledi. Bölgede yaklaşık 400 milyon avroluk yatırımın devam ettiğini belirten Belediye Başkanı, atıl mülk vergisi gibi yeni düzenlemelerin gündemde olduğunu ifade etti.",
+    "Belediye yönetimi, ticari faaliyetleri canlandırmak amacıyla otopark yeri satın alma maliyetlerinde önemli bir indirime gidiyor. Daha önce bir otopark yeri için 8.500 avroya kadar çıkan maliyetin, 1.000 avro ile sınırlandırılacağı açıklandı. Pruntzos, bölgedeki otopark ücretlerinin saatlik 3 avroyu geçmediğini belirterek, bu düzenlemelerin Lefkoşa merkezinin geleceği için bir çağrı niteliğinde olduğunu ve gerçek bir toplu taşıma sisteminin kurulması gerektiğini sözlerine ekledi."
+   ],
+   "n": [
+    "Lefkoşa'nın ana arterlerinden biri olan Makarios Caddesi'ndeki trafik düzenlemesi, bölgedeki ticari hayatı ve ulaşım alışkanlıklarını doğrudan etkiliyor.",
+    "Belediyenin sunduğu yeni teşvikler ve otopark maliyetlerindeki düşüş, bölgedeki esnaf ve yatırımcılar için yeni bir ekonomik dönem başlatabilir.",
+    "Avrupa Birliği fonlarının kullanımı ve kentsel planlama kriterleri arasındaki denge, şehrin gelecekteki projeleri için kritik bir örnek teşkil ediyor."
+   ],
+   "t": "2026-12-21T08:40:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/578331/pruntzos_makariu.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-171omz8"
+   ]
+  },
+  {
+   "id": "gn-5b136i",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta okul otobüslerinde yangın riski: 'Kimin yanıp yanmayacağı şans meselesi'",
+   "s": "Güvenlik analisti Nikos Kammakiotis, okul otobüslerinde 2017'den bu yana yedi yangın vakası yaşandığını belirterek, araçların teknik güvenliği ve denetim süreçlerine yönelik ciddi eleştirilerde bulundu.",
+   "p": [
+    "Güvenlik analisti Nikos Kammakiotis, geçtiğimiz Cuma günü bir okul otobüsünde meydana gelen yangının, 2017 yılından bu yana aynı tip araçlarda yaşanan yedinci olay olduğunu açıkladı. Kammakiotis, bu yedi vakaya ek olarak, park halindeki aynı tip iki otobüsün daha yandığını belirtti. Uzman, Mercedes Citaro modelinin birinci ve ikinci nesillerinde kronik bir teknik sorun bulunduğunu vurgulayarak, bu araçların Londra ve Roma gibi şehirlerden emekli edildiğini, benzer yangın vakalarının Yunanistan'da da görüldüğünü ifade etti.",
+    "Kammakiotis, otobüslerin yirmi yıllık kullanım ömürlerini tamamlayana kadar trafikte tutulmaya çalışıldığını savunarak, \"Sadece kumar oynuyorlar. Yani, birinin yanıp yanmayacağı tamamen şans meselesi\" ifadelerini kullandı. Profesyonel sürücülerden aldığı bilgilere dayanarak, motorun arkasında bulunan yakıt sisteminde bir sorun olduğunu iddia eden Kammakiotis, bu bölümün kontrol edilmesi için motorun sökülmesi gerektiğini, ancak yüksek maliyet nedeniyle bu işlemin yapılmadığını öne sürdü.",
+    "Cuma günü yanan otobüsün arka kapısının açılmamasıyla ilgili şüphelerini dile getiren Kammakiotis, sürücünün kapının yangın nedeniyle açılmadığını belirttiğini ancak kapının aslında otobüsün orta kısmında yer aldığını hatırlattı. Otobüslere takıldığı duyurulan otomatik yangın söndürme sistemlerinin etkinliğini de sorgulayan uzman, bakanlığın standartlara uygun olmayan veya sertifikasız ekipman arayışında olduğunu iddia etti. Ayrıca, Baf'ta daha önce yaşanan iki olaydan sonra özel teknik kontrol merkezlerinin denetimleri eksik yaptığına dair bulgulara dikkat çekti.",
+    "Sorumluluk konusuna da değinen Kammakiotis, devletle sözleşmesi bulunan ana yüklenici firmanın, yanan otobüsün bir alt yükleniciye ait olduğunu savunduğunu belirtti. Olası bir ciddi kazada mahkemenin taraflar arasındaki sorumluluğu paylaştıracağını ifade eden uzman, devlet kurumlarının otobüs güvenliğinden ziyade velilerin mağduriyetini önlemeye odaklandığını eleştirdi. Kammakiotis, parlamentodaki komitelerin ve denetim raporlarının ise somut bir çözüm üretmekten uzak olduğunu, sadece kamuoyu tepkisini dindirmeye yaradığını savundu."
+   ],
+   "n": [
+    "Okul otobüslerinde kronik teknik sorunlar olduğu ve yangın riskinin devam ettiği iddiaları, öğrenci güvenliği açısından büyük bir endişe kaynağı oluşturuyor.",
+    "Denetim süreçlerindeki eksiklikler ve sorumlulukların üstlenilmemesi, kamuoyunda şeffaflık ve güvenlik standartlarının sorgulanmasına neden oluyor."
+   ],
+   "t": "2026-12-21T08:36:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/578321/leoforio_pyrkagia.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-5b136i"
+   ]
+  },
+  {
    "id": "gn-1pvoipv",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta 13. maaşlar ödendi ancak hayat pahalılığı Noel alışverişini kısıtlıyor",
@@ -172,6 +218,26 @@
    ]
   },
   {
+   "id": "gn-rmiwjv",
+   "kat": "Güney",
+   "b": "AEL-APOEL maçı sonrasında olaylar: Polis ve taraftarlara saldırı",
+   "s": "Limasol'daki AlfaMega Stadı'nda oynanan AEL-APOEL futbol maçının ardından çıkan olaylarda bir taraftar yaralandı, araçlarda ve polis ekipmanlarında hasar meydana geldi.",
+   "p": [
+    "Limasol'daki AlfaMega Stadı'nda Pazar akşamı oynanan AEL-APOEL futbol karşılaşmasının tamamlanmasının ardından yaşanan olayların bilançosu bir yaralı taraftar ile araçlarda ve polis ekipmanlarında oluşan maddi hasar oldu. Polis tarafından yapılan açıklamaya göre olaylar, maçın bitiminde taraftarların stadyumdan ayrıldığı sırada, otobana girmeden önce meydana geldi. Araçlarda bulunan bazı kişiler araçlarından inerek Z Timi mensuplarına sopa ve diğer cisimlerle saldırı düzenledi. Bu saldırı sonucunda Z Timi'ne ait iki polisin kaskı zarar görürken, asayiş ancak polis müfrezelerinin müdahalesiyle yeniden sağlandı."
+   ],
+   "n": [
+    "Spor müsabakaları sonrasında yaşanan şiddet olaylarının kamu güvenliğini ve asayişi nasıl tehdit ettiğini göstermesi açısından dikkat çekicidir.",
+    "Polis güçlerine ve sivil vatandaşlara yönelik saldırıların hukuki ve toplumsal sonuçları hakkında bilgi vermektedir.",
+    "Stadyum çevresinde ve yol güzergahlarında alınan güvenlik önlemlerinin ve denetimlerin önemini gözler önüne sermektedir."
+   ],
+   "t": "2026-12-21T08:27:32.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/sfsdfdfs.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-rmiwjv"
+   ]
+  },
+  {
    "id": "gn-1jxahym",
    "kat": "Güney",
    "b": "POVEK: Piyasada hareketlilik arttı ancak yaşam maliyeti tüketimi kısıtlıyor",
@@ -193,6 +259,31 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1jxahym"
+   ]
+  },
+  {
+   "id": "gn-1yqxlgu",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta su faturalarında yeni dönem: Yüksek tüketime zam, belirli gruplara indirim",
+   "s": "İlçe Yerel Yönetim Örgütleri tarafından uygulamaya konulan yeni su fiyatlandırma politikası, aşırı tüketimi engellemeyi hedeflerken, kalabalık aileler için indirimler öngörüyor.",
+   "p": [
+    "Güney Kıbrıs'ta su israfını önlemek amacıyla İlçe Yerel Yönetim Örgütleri (EOA) tarafından yeni bir birleşik fiyatlandırma politikası devreye alınıyor. Lefkoşa EOA Başkanı Konstantinos Yorgacis, yeni düzenlemenin hane halkı faturalarına etkilerini ve hedeflerini açıkladı.",
+    "Yeni fiyatlandırma politikası, EOA'lar, Tarım Bakanlığı, Su Geliştirme Dairesi ve İçişleri Bakanlığı arasında yaklaşık iki yıl süren görüşmelerin ardından şekillendi. Yorgacis, artan ücretlerin yalnızca yüksek tüketim kademelerini hedeflediğini, normal ev tüketiminde bir artış beklenmediğini belirtti. İki aylık dönemde kişi başı ortalama 7 ile 8 metreküp su tüketimi baz alınırken, dört kişilik bir ailenin iki aylık tüketiminin 28 ile 32 metreküp arasında olduğu örnek verildi.",
+    "Düzenleme kapsamında belirli nüfus grupları için indirimler de tanımlandı. Çok çocuklu aileler, su faturalarında yüzde 30, kanalizasyon şebekesi kullanım ücretlerinde ise yüzde 15 oranında indirimden yararlanabilecek. Yorgacis, politikanın temel amacının günlük ihtiyaçlarını karşılayan haneleri cezalandırmak değil, hortumla kaldırım yıkamak gibi suyun israf edildiği durumların önüne geçmek olduğunu vurguladı.",
+    "Lefkoşa EOA Başkanı, su yönetimindeki yetki dağınıklığına dikkat çekerek, tek bir su yönetim kurumu oluşturulması gerektiğini savundu. Konuyu parlamentodaki ilgili komiteye taşıdığını belirten Yorgacis, suyun yönetimi için bütüncül bir strateji ve koordinasyonun şart olduğunu ifade etti.",
+    "Açıklamalarında İdali bölgesindeki kanalizasyon projesinde yaşanan gecikmelere de değinen Yorgacis, maliyet artışına dikkat çekti. 2012 yılında 30 ile 35 milyon Euro olarak hesaplanan projenin bugünkü bütçesinin, yol iyileştirme çalışmalarıyla birlikte 98 milyon Euro'ya ulaştığını ve sadece kanalizasyon işlerinin 75 milyon Euro civarında olduğunu belirtti.",
+    "Yorgacis, gecikmelerin bürokrasi ve kurumlar arası koordinasyon eksikliğinden kaynaklandığını ifade etti. Eski Tarım Bakanı Maria Panayotu'ya bir mektup göndererek projenin neden 20 yıl sürdüğünün araştırılmasını istediğini belirten Yorgacis, amacın cezalandırma değil, sistemdeki zayıflıkları tespit ederek süreçleri iyileştirmek olduğunu sözlerine ekledi."
+   ],
+   "n": [
+    "Yüksek su tüketimi yapan haneler için maliyetlerin artması, tasarruf bilincini zorunlu kılıyor.",
+    "Çok çocuklu aileler için sağlanan indirimler, sosyal destek mekanizmalarının su faturalarına yansımasını sağlıyor.",
+    "Altyapı projelerindeki bürokratik gecikmelerin maliyetleri nasıl katladığı, kamu yönetimi açısından önemli bir örnek teşkil ediyor."
+   ],
+   "t": "2026-12-21T08:24:39.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/nero-agogos-eoa-lefkosias-e1797841259860.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1yqxlgu"
    ]
   },
   {
@@ -265,6 +356,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-fcid0y"
+   ]
+  },
+  {
+   "id": "gn-7qg91a",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yılbaşı sofrası yüzde 10'a varan oranda zamlandı",
+   "s": "Kıbrıs Tüketiciler Derneği'nin araştırmasına göre, yılbaşı sofrasının maliyeti geçen yıla göre yüzde 10'a varan oranlarda artış gösterdi.",
+   "p": [
+    "Kıbrıs Tüketiciler Derneği tarafından gerçekleştirilen araştırmaya göre, bu yılki yılbaşı sofrasının maliyeti geçen yıla kıyasla yüzde 10'a varan oranlarda artış gösterdi. Araştırma, en yüksek yüzdesel artışların düşük gelirli hanelerin bütçelerini daha fazla zorladığını ortaya koyuyor. Dört kişilik bir aile için sofra maliyeti 37 ile 227 Euro arasında değişirken, altı kişilik aileler için bu rakam 54 ile 243 Euro arasında farklılık gösteriyor.",
+    "Araştırma kapsamında 9 ile 18 Aralık 2026 tarihleri arasında temel tarım ürünlerinde önemli fiyat değişimleri gözlemlendi. Domates fiyatları dokuz gün içerisinde iki katına çıkarken, salatalık ve patates fiyatlarında da belirgin artışlar kaydedildi. Tüketiciler Derneği, sofradaki ürün çeşitliliği azaldıkça, 2025 yılına kıyasla maliyet artış oranının yükseldiğine dikkat çekiyor.",
+    "34 farklı ürünü içeren 'zengin sofra' kategorisinde maliyet, dört kişilik aileler için 227 Euro, altı kişilik aileler için ise 243 Euro olarak hesaplandı ve yıllık bazda yüzde 7'lik bir artış görüldü. 19 üründen oluşan 'ekonomik sofra' kategorisinde ise dört kişilik bir aile 108 Euro, altı kişilik bir aile 140 Euro ödemek durumunda kalacak; bu kategorideki artış oranı yüzde 8,5 olarak belirlendi. Sadece 11 temel ürünü içeren ve düşük gelirli hanelere hitap eden en kısıtlı sofrada ise yüzde 10'luk bir artışla maliyetler dört kişi için 37 Euro, altı kişi için 54 Euro seviyesine ulaştı.",
+    "Fiyat araştırması, Lefkoşa'daki süpermarketlerde 34 farklı gıda ve içecek ürünü üzerinden gerçekleştirildi. 18 Aralık tarihinde süpermarketlerdeki indirimler sayesinde kuzu etinde yüzde 10'luk bir fiyat düşüşü yaşanırken, bira ve domuz eti fiyatlarında da gerilemeler gözlendi. Dernek, yılbaşına kadar domates ve salatalık dışında ürünlerde büyük bir fiyat değişikliği beklemediğini belirtti.",
+    "Hesaplamalara, dört veya altı kişilik bir ailenin ihtiyaç duyduğu ortalama miktarlar baz alınarak ulaşıldı. Toplam maliyet hesaplanırken su, limon, tuz, yağ, sirke, peçete, elektrik ve gaz gibi tamamlayıcı giderler için yüzde 5'lik bir ek maliyet de nihai tutara dahil edildi. Araştırmada kullanılan ürün listesi, önceki yıllarla tutarlılığı sağlamak amacıyla aynı tutuldu."
+   ],
+   "n": [
+    "Düşük gelirli ailelerin yılbaşı alışverişindeki maliyet yükünün daha yüksek oranda arttığını gösteriyor.",
+    "Temel gıda ürünlerindeki fiyat dalgalanmalarının hane bütçesi üzerindeki etkisini ortaya koyuyor.",
+    "Yılbaşı sofrası planlayan aileler için ürün bazlı maliyet projeksiyonu sunuyor."
+   ],
+   "t": "2026-12-21T07:52:05.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/03/trapezi_ID_627736.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-7qg91a"
    ]
   },
   {
@@ -5069,52 +5184,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "1ui4v8k"
-   ]
-  },
-  {
-   "id": "gn-9uf3bs",
-   "kat": "Güney",
-   "b": "Baf'ta Noel coşkusu yaşandı",
-   "s": "Baf'ta düzenlenen Noel etkinlikleri, müzik, dans ve geleneksel gösterilerle şehre renkli bir atmosfer kattı.",
-   "p": [
-    "Baf'ta 19 Aralık 2026 Cumartesi günü düzenlenen Noel etkinlikleri, hem çocuklara hem de yetişkinlere unutulmaz anlar yaşattı. Noel Bulvarı'nda gerçekleştirilen kutlamalar, gün boyu süren müzik, dans ve geleneksel performanslarla büyük bir coşkuya sahne oldu.",
-    "Etkinliklerin açılışı, sabah saatlerinde sahne alan 'Nomades' müzik grubunun sunduğu dinletiyle yapıldı. Ardından Yeroskipou Afrodit Folklor Derneği'nin çocuk korosu sahne alarak, seslendirdikleri şarkılarla katılımcılara gerçek bir Noel atmosferi yaşattı.",
-    "Kutlamaların en dikkat çeken bölümlerinden biri, 'Nomades' grubunun verdiği büyük konser oldu. Bu konsere Yeroskipou Afrodit Folklor Derneği, Konya Kültür ve Folklor Atölyesi ile İeroi Kipi Kültür Derneği'nden çocuk dans grupları eşlik etti. Bu buluşma, kültürel mirasın korunmasının ve toplumsal dayanışmanın önemini vurgulayan bir etkinlik olarak öne çıktı.",
-    "Program, Dr. Konstantina Hacieftihyu'nun koreografileri ve eğitmenliğinde, Kikkos ve Ayios Stefanos liselerinin eğitim programları kapsamında hazırlanan dans gösterileriyle devam etti. Ardından Baf Belediyesi Filarmoni Orkestrası sahne alarak etkinliğe kendi özgün müzikal dokunuşunu ekledi.",
-    "19 Aralık günü, sadece eğlenceye değil, aynı zamanda müzik, dans ve gelenekler aracılığıyla insanların bir araya gelmesine adandı. Her bir performans, melodi ve çocukların gülümsemeleri, Noel Bulvarı'nda sıcak ve şenlikli bir ortamın oluşmasına katkıda bulundu.",
-    "Noel Bulvarı'ndaki etkinlikler, Noel'in sadece ışıklandırmalardan ibaret olmadığını, asıl önemli olanın insanlar, paylaşılan anlar ve nesilden nesile aktarılan gelenekler olduğunu bir kez daha kanıtladı. Tüm topluluğun büyük bir arkadaş grubu gibi bütünleştiği bu gün, Baf'ta güzel anılar bıraktı."
-   ],
-   "n": [
-    "Baf şehrindeki kültürel ve sosyal yaşamın canlılığını yansıtan önemli bir toplumsal etkinliktir.",
-    "Yerel folklor derneklerinin ve gençlerin katılımıyla kültürel mirasın gelecek nesillere aktarılmasını teşvik etmektedir."
-   ],
-   "t": "2026-12-19T18:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577698/messenger_creation_d8fe5dae_dfeb_4a36_94de_b1f8ab40b606.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-9uf3bs"
-   ]
-  },
-  {
-   "id": "gh-smdx4j",
-   "kat": "Kıbrıs",
-   "b": "Çatalköy'de ters yönde ilerleyen minibüs sürücüsüne ceza",
-   "s": "Çatalköy Beşparmaklar Caddesi'nde ters yönde seyreden minibüs sürücüsü, sosyal medyadaki görüntülerin ardından tespit edilerek cezalandırıldı.",
-   "p": [
-    "Çatalköy Beşparmaklar Caddesi üzerinde yaşanan trafik ihlali, sosyal medyada paylaşılan görüntülerle gündeme geldi. Bir minibüs sürücüsünün, bir akaryakıt istasyonuna ulaşmak amacıyla anayolda ters yönde ilerlediği tespit edildi.",
-    "Sosyal medyada yayılan ve diğer sürücülerin güvenliğini tehlikeye atan görüntüler, yetkilileri harekete geçirdi. Girne Polis Müdürlüğü’ne bağlı Trafik Ekipleri, söz konusu ihlali gerçekleştiren sürücüyü belirlemek için çalışma başlattı.",
-    "Polis Basın Subaylığı tarafından yapılan açıklamada, görüntülerin incelenmesinin ardından minibüs sürücüsünün tespit edildiği belirtildi. Ekipler, trafik güvenliğini hiçe sayan sürücü hakkında gerekli yasal işlemleri uyguladı.",
-    "Gerçekleştirilen denetimler sonucunda, ters yönde ilerleyen minibüs sürücüsüne 7 bin 89 TL tutarında para cezası kesildi. Ayrıca sürücünün ehliyetine 15 ceza puanı işlendi."
-   ],
-   "n": [
-    "Trafik kurallarının ihlal edilmesinin hem sürücü hem de diğer vatandaşlar için ciddi güvenlik riskleri oluşturduğunu hatırlatır.",
-    "Sosyal medya paylaşımlarının trafik denetimlerinde ve kural ihlallerinin tespit edilmesinde etkin bir rol oynadığını gösterir."
-   ],
-   "t": "2026-12-19T17:52:04.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797702717-7390-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "smdx4j"
    ]
   }
  ]
