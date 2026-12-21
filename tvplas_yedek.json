@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-21T16:42:48.143Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-21T17:15:07.386Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-14hurcx",
+   "kat": "Güney",
+   "b": "İngiliz Üsleri bölgesinde düzensiz göç operasyonu: 6 gözaltı",
+   "s": "İngiliz Üsleri polisi, Güney Kıbrıs polisi ve gümrük birimlerinin ortaklaşa düzenlediği operasyonda, insan kaçakçılığı şüphesiyle 6 kişi yakalandı.",
+   "p": [
+    "İngiliz Üsleri polisi tarafından Pazartesi günü yapılan açıklamada, Pazar akşamı Achna kavşağı yakınlarında düzensiz göçü önlemeye yönelik ortak bir operasyon gerçekleştirildiği duyuruldu. Operasyonun, insan kaçakçılığı yapıldığına dair alınan ihbarlar üzerine başlatıldığı belirtildi.",
+    "Söz konusu operasyon, İngiliz Üsleri polisi, Güney Kıbrıs polisi ve İngiliz Üsleri gümrük departmanının koordineli çalışmasıyla yürütüldü. Ekipler, bölgedeki hareketliliği takip ederek şüpheli şahısları tespit etti.",
+    "Güvenlik güçleri, düzensiz göçmen olduğundan şüphelenilen beş kişi ile onlara rehberlik ettiği düşünülen bir şahsın, Larnaka ve Gazimağusa bölgesine doğru ilerlediğini fark etti. Şüpheliler, polis kontrollerinden kaçmaya çalışarak kuzey yönüne doğru hareket etti.",
+    "Polis ekiplerinin müdahalesi sonucunda, kuzeye doğru kaçmaya çalışan dört kişi yakalanarak gözaltına alındı. Operasyonun devamında, düzensiz göçmen olduğundan şüphelenilen bir kişi ve insan kaçakçısı olduğu iddia edilen bir diğer şahıs daha İngiliz Üsleri polisi tarafından yakalandı.",
+    "Gözaltına alınan iki şüphelinin, mahkemeye çıkarılmayı beklemek üzere İngiliz Üsleri polisinin nezarethanesinde tutulduğu bildirildi. Olayla ilgili soruşturma süreci devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki insan kaçakçılığı faaliyetlerine karşı güvenlik birimlerinin iş birliğini göstermesi açısından önem taşıyor.",
+    "İngiliz Üsleri ve Güney Kıbrıs makamları arasındaki operasyonel koordinasyonun düzensiz göçle mücadeledeki rolünü ortaya koyuyor."
+   ],
+   "t": "2026-12-21T16:39:54.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/British-bases-police-weekly-roundup.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-14hurcx"
+   ]
+  },
   {
    "id": "gn-1uxz4em",
    "kat": "Güney",
@@ -5192,28 +5215,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-zepe48"
-   ]
-  },
-  {
-   "id": "gn-ix3ttv",
-   "kat": "Güney",
-   "b": "Limasol Polis Müdürlüğü nezarethanesinde kavga: Bir tutuklu hastaneye kaldırıldı",
-   "s": "Limasol Polis Müdürlüğü nezarethanesinde tutuklular arasında çıkan kavgada bir kişi yaralanarak hastaneye sevk edildi.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol kentinde bulunan Limasol Polis Müdürlüğü nezarethanesinde, 20 Aralık 2026 Pazar günü bir olay meydana geldi. Nezarethanede tutulan kişiler arasında yaşanan gerginlik kısa sürede fiziksel bir kavgaya dönüştü.",
-    "Yaşanan arbede sonucunda tutuklulardan biri yaralandı. Olayın ardından yaralanan şahıs, gerekli tıbbi müdahalenin yapılması amacıyla hastaneye kaldırıldı.",
-    "Hastaneye sevk edilen tutuklunun sağlık durumunun endişe verici bir boyutta olmadığı belirtildi. Yetkililer, şahsın durumunun kontrol altında olduğunu ifade etti.",
-    "Kavganın çıkış nedenine ilişkin henüz resmi bir açıklama yapılmadı. Olayın neden kaynaklandığına dair detaylar belirsizliğini korurken, konuyla ilgili soruşturma süreci devam ediyor."
-   ],
-   "n": [
-    "Güvenlik birimlerindeki tutukluluk koşullarının ve nezarethane güvenliğinin sorgulanmasına neden olmaktadır.",
-    "Cezaevi ve nezarethane içindeki şiddet olaylarının kamu düzeni ve güvenliği açısından yarattığı riskleri gözler önüne sermektedir."
-   ],
-   "t": "2026-12-20T16:35:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/578038/fylakh_syllhpsh_keli.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-ix3ttv"
    ]
   }
  ]
