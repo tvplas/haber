@@ -1,7 +1,84 @@
 {
- "guncel": "2026-12-21T15:35:42.407Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-21T16:06:59.824Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1krjqdg",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs üçüncü yangın söndürme uçağını 2027'de teslim alacak",
+   "s": "Rum Milli Muhafız Ordusu Havacılık Komutanı Tuğgeneral Yorgos Aleksandru, 2027 yılının ilk yarısında üçüncü yangın söndürme uçağının filoya katılacağını açıkladı.",
+   "p": [
+    "Rum Milli Muhafız Ordusu Havacılık Komutanı Tuğgeneral Yorgos Aleksandru, Pazartesi günü yaptığı açıklamada, Güney Kıbrıs'ın 2027 yılının ilk yarısı içerisinde üçüncü bir hava aracı daha teslim alacağını duyurdu. Aleksandru, önümüzdeki yılın önemli gelişmeler ve artan operasyonel gereksinimler nedeniyle oldukça zorlu geçeceğini ifade etti.",
+    "Baf bölgesinde ilk bölgesel yangın söndürme merkezinin kurulmasına değinen Aleksandru, bu projenin Rum Yönetimi Başkanı Nikos Hristodulidis'in kararlılığı sayesinde hayata geçirildiğini belirtti. Bu merkezin yangınla mücadele kapasitesini artıracağı vurgulandı.",
+    "Yeni hava aracı tedariki hakkında bilgi veren Aleksandru, Temmuz ayında teslim alınan ikinci uçağın ardından, yeni bir AT-802 model yangın söndürme uçağının 2027 yılının ilk yarısında envantere gireceğini açıkladı. Bu alımlarla birlikte Güney Kıbrıs'ın havadan müdahale gücünün genişletilmesi hedefleniyor.",
+    "Yunanistan Hava Kuvvetleri ile yürütülen iş birliğine de değinen Aleksandru, Rum Hava Kuvvetleri personelinin, Yunan F-16 ve Mirage savaş uçaklarını Güney Kıbrıs semalarındaki görevleri sırasında karşılamaktan, desteklemekten ve koordine etmekten büyük gurur duyduğunu dile getirdi.",
+    "Yunan savaş uçaklarının varlığının özel bir sembolizm taşıdığını belirten Aleksandru, bu durumun Güney Kıbrıs ile Yunanistan arasındaki \"zamansız bağları\", iki hava kuvveti arasındaki iş birliğini ve Doğu Akdeniz'de güvenlik ve istikrara olan ortak bağlılığı vurguladığını ifade etti.",
+    "Hava kuvvetlerinin en önemli varlığının insan kaynağı olduğunu vurgulayan Aleksandru, \"Birçoğu bu bayram günlerini ailelerinden uzakta, vatandaşlarımızın güven ve huzur içinde kutlama yapabilmesi için hazır bekleyerek geçirecek\" şeklinde konuştu."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın yangınla mücadele kapasitesinin artırılması, bölgedeki orman yangınlarına müdahale hızını doğrudan etkileyecektir.",
+    "Baf'ta kurulan yeni bölgesel merkez, yangınlara karşı stratejik bir önlem olarak öne çıkmaktadır.",
+    "Yunanistan ile yürütülen hava kuvvetleri iş birliği, Doğu Akdeniz'deki güvenlik politikaları açısından kritik bir öneme sahiptir."
+   ],
+   "t": "2026-12-21T15:38:01.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/airfprce.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1krjqdg"
+   ]
+  },
+  {
+   "id": "gn-19apx3y",
+   "kat": "Güney",
+   "b": "Hayvanlar Partisi'nden Kötü Durumdaki Köpek İçin İhmal Tepkisi",
+   "s": "Güney Kıbrıs'taki Hayvanlar Partisi, kötü durumda olan bir köpeğin durumuyla ilgili yürütülen süreçteki ihmalleri ve ilgisizliği kınayarak acil müdahale çağrısında bulundu.",
+   "p": [
+    "Güney Kıbrıs'taki Hayvanlar Partisi, kötü durumda olduğu bildirilen bir köpeğe yönelik şikayetlerin ele alınış biçimine karşı sert bir tepki gösterdi. Parti, yayımladığı bir açıklama ile konuyla ilgili derin öfke duyduklarını belirtti.",
+    "Hayvanlar Partisi, yetkili birimlerin duruma derhal müdahale etmesini talep etti. Ayrıca köpeğin acilen veteriner kontrolünden geçirilmesi ve hayvanın korunması için gerekli tüm önlemlerin alınması çağrısında bulundu.",
+    "Parti tarafından yapılan bilgilendirmede, belediyenin sağlık biriminden sorumlu görevlinin ilgili alanı ziyaret ettiği aktarıldı. Söz konusu görevlinin, köpeğin durumunun gerçekten kötü olduğunu tespit ettiği belirtildi.",
+    "Belediye görevlisinin, tespitlerin ardından belediyenin Lefkoşa'nın güneyindeki Veteriner Hizmetleri'ne bildirimde bulunduğu bilgisi paylaşıldı. Ancak bu bildirime rağmen sürecin yavaş ilerlediği vurgulandı.",
+    "Hayvanlar Partisi, açıklamasında \"Böylesine bir durumda olan bir hayvan daha ne kadar beklemek zorundadır?\" sorusunu sordu. Partinin, mevcut durumun kabul edilemez olduğunu savunduğu görüldü.",
+    "Parti, \"Bürokrasi bahanesini kabul etmiyoruz. Sorumlulukların birbirine aktarılmasını kabul etmiyoruz\" ifadelerini kullandı. Bu durumun hayvan refahını tehlikeye attığını belirtti.",
+    "Hayvanların korunması konusunun önemsiz bir idari görev gibi görülmesine karşı çıkan parti, \"Hayvanların korunmasının önemsiz bir hizmet yükümlülüğü olarak görülmesini kabul etmiyoruz\" şeklinde açıklama yaptı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta hayvan hakları ve koruma önlemlerindeki bürokratik aksaklıkların ortaya çıkması.",
+    "Resmi kurumların hayvan refahı konusundaki ilgisizliğinin siyasi bir tartışma konusu haline gelmesi.",
+    "Acil müdahale gerektiren durumlarda kurumlar arası koordinasyon eksikliğinin yaşanması."
+   ],
+   "t": "2026-12-21T15:35:10.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/Screenshot-2026-12-21-173243.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-19apx3y"
+   ]
+  },
+  {
+   "id": "gn-473ue1",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Klinik Araştırmalara Katılım Süreçleri ve Hasta Hakları",
+   "s": "Güney Kıbrıs'ta ilaçların klinik deneylerine katılmak isteyen hastalar için bilgilendirme kanalları ve yasal haklar belirlendi. Hastalar, dijital platformlar üzerinden mevcut araştırma programlarına erişebiliyor.",
+   "p": [
+    "İnsan kullanımı için geliştirilen ilaçların klinik deneylerine ilişkin bilgilere, Rum Yönetimi'nin Gov.cy adlı resmi internet portalı üzerinden ulaşılabiliyor. Bu portalda, Sağlık Bakanlığı'na bağlı İlaç Hizmetleri tarafından oluşturulan özel bir arama servisi yer alıyor.",
+    "Söz konusu servis, Avrupa İlaç Ajansı'nın (EMA) ulusal yetkili makamlar ve Avrupa Komisyonu ile iş birliği içinde yönettiği Avrupa Klinik Deneyler Bilgi Sistemi'ne (CTIS) yönlendirme yapıyor. İlgililer, CTIS'in kamuya açık elektronik portalını veya Mart 2025'ten itibaren hizmete giren EMA'nın etkileşimli klinik deneyler haritasını kullanabiliyor.",
+    "Bu dijital araçlar üzerinden aramalar Yunanca dilinde de gerçekleştirilebiliyor. Ancak EMA, bir klinik deneyin yeni katılımcı kabul ettiğine dair ibarenin ülke düzeyindeki durumu yansıttığını, her bir araştırma merkezinin durumunu garanti etmediğini belirtiyor. Bu nedenle, uygunluk durumunun teyidi için çalışma sorumlularıyla iletişime geçilmesi gerekiyor.",
+    "Güney Kıbrıs'taki hastaların klinik çalışmalara katılımı, güvenlik ve hakların korunmasını amaçlayan belirli yasal düzenlemelerle yönetiliyor. 2025 yılında tadil edilen Hasta Haklarının Güvence Altına Alınması ve Korunması Yasası'nın 14. maddesi, yürürlükteki mevzuat çerçevesinde gerekli şartları ve güvenceleri tanımlıyor.",
+    "Ayrıca, Avrupa Birliği'nin 536/2014 sayılı Tüzüğü'nün 28. maddesi uyarınca katılımcılar, herhangi bir zamanda onaylarını geri çekerek klinik deneyden ayrılma hakkına sahip. Bu karar için herhangi bir gerekçe sunma zorunluluğu bulunmadığı gibi, ayrılma kararının katılımcı üzerinde olumsuz bir sonuç doğurmaması garanti altına alınıyor.",
+    "Klinik bir deneye katılmanın her zaman tedavi edici bir fayda sağlamayacağı ve her araştırma programının kendine özgü katılımcı kabul veya reddetme kriterleri olduğu vurgulanıyor. Karar verme aşamasından önce hastaların, kendi doktorlarıyla görüşmeleri ve araştırma ekibinden detaylı bilgi almaları öneriliyor.",
+    "Elektronik servisler aracılığıyla yapılan aramaların yalnızca bir bilgilendirme aracı olduğu hatırlatılıyor. Bu sistemlerin kullanımı, bir hastanın klinik deneye otomatik olarak kaydedilmesi veya kabul edilmesi anlamına gelmiyor."
+   ],
+   "n": [
+    "Hastaların klinik araştırmalara erişim yollarını ve dijital araçları öğrenmesi sağlanıyor.",
+    "Katılımcıların yasal hakları ve deneyden çekilme özgürlükleri netleştiriliyor.",
+    "Klinik deneylerin tedavi garantisi vermediği ve belirli kriterlere bağlı olduğu konusunda farkındalık yaratılıyor."
+   ],
+   "t": "2026-12-21T15:20:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/klinikes-dokimes-astheneis.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-473ue1"
+   ]
+  },
   {
    "id": "gn-12wlwqk",
    "kat": "Güney",
@@ -5128,76 +5205,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-qkd4us"
-   ]
-  },
-  {
-   "id": "gn-qndd7b",
-   "kat": "Güney",
-   "b": "Margarita Liasidu Vakfı'na 100 bin Euro destek",
-   "s": "Rum Sosyal Refah Müsteşarlığı, Baf'taki Margarita Liasidu Vakfı'nın engelli bireylere yönelik bağımsız yaşam programlarını genişletmek için 100 bin Euro destek sağladı.",
-   "p": [
-    "Rum Sosyal Refah Müsteşarlığı, Baf'ta faaliyet gösteren Margarita Liasidu Vakfı'nın engelli yetişkinlerin topluma eşit katılımını ve özerkliğini güçlendirmek amacıyla yürüttüğü bağımsız yaşam programlarını genişletme kararı aldı. Rum Sosyal Refah Müsteşarı Tina Pavlu, kurumun bu alandaki çalışmalarını destekleyeceklerini duyurarak, engelli bireylerin yaşam kalitesini artırmanın devletin temel görevlerinden biri olduğunu vurguladı.",
-    "Vakfı ziyaret eden Pavlu, engelli bireylerin istihdam ve günlük yaşamda fırsat eşitliğine sahip olmalarının öncelikleri arasında yer aldığını belirtti. Müsteşar Pavlu, \"Şu an için duyurabileceğim tek şey, Vakıf ile yaptığımız görüşmeler doğrultusunda bağımsız yaşam programlarının genişletileceğidir\" ifadelerini kullanarak, artan ihtiyaçlar karşısında Müsteşarlığın bu projeye tam destek vereceğini yineledi.",
-    "Vakıf Yönetim Kurulu Başkanı ve Baf Metropoliti Grigorios, sağlanan mali desteğin önemine dikkat çekerek, yıllık devlet katkısının 50 bin Euro'dan 100 bin Euro'ya çıkarıldığını açıkladı. Vakfın yıllık yaklaşık 400 bin Euro'luk bütçesinin dörtte birini karşılayan bu desteğin yanı sıra, beş kişiye konaklama hizmeti sunan 'Ev' projesinin de Müsteşarlık tarafından finanse edildiği belirtildi.",
-    "Metropolit Grigorios, Vakfın Baf için çok önemli bir eser olduğunu belirterek, bu girişimin temelini atan merhum Başpiskopos Hrisostomos II'yi andı. Vakıf bünyesinde engelli bireylere uzman eğitim, bilimsel destek ve bakım hizmetleri sunulduğunu ifade eden Grigorios, tesisin şu anda 40 kişiye günlük bakım sağladığını ve kapasitenin 60 kişiye kadar çıkabildiğini kaydetti.",
-    "Vakıf Müdürü Niovi Fakonti ise Müsteşar Pavlu'nun duyurusundan duyduğu memnuniyeti dile getirerek, bağımsız yaşam programlarının genişletilmesinin zihinsel engelli bireylerin desteklenmesi açısından hayati bir adım olduğunu belirtti. Fakonti, sağlanan destek için Müsteşar Pavlu'ya teşekkürlerini ileterek konuşmasını tamamladı."
-   ],
-   "n": [
-    "Engelli bireylerin toplumsal yaşama daha aktif ve bağımsız katılımını sağlayacak projelerin finansal güvenceye kavuşması.",
-    "Devletin engelli bakım kurumlarına sağladığı yıllık katkının iki katına çıkarılarak hizmet kalitesinin artırılması hedefleniyor."
-   ],
-   "t": "2026-12-20T16:13:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/578030/4a880a0b_63ef_475c_a910_de7e5c2eaae1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-qndd7b"
-   ]
-  },
-  {
-   "id": "gn-1f1s3no",
-   "kat": "Güney",
-   "b": "Lefkoşa'da konut hırsızlığı: Polis eylül ayından beri iki kadını arıyor",
-   "s": "Lefkoşa bölgesinde gerçekleşen bir konut hırsızlığı olayıyla ilgili olarak polis, kimliklerinin tespiti için iki kadının fotoğraflarını kamuoyuyla paylaştı.",
-   "p": [
-    "Lefkoşa bölgesinde meydana gelen bir konut hırsızlığı vakasını aydınlatmaya çalışan polis ekipleri, olayla bağlantılı olduğu düşünülen iki kadının bulunması için halktan yardım istedi. Söz konusu hırsızlık olayının 25 Eylül 2026 tarihinde gerçekleştiği bildirildi.",
-    "Polis tarafından yapılan resmi açıklamada, yürütülen soruşturmanın selameti ve şüphelilerin kimliklerinin bir an önce belirlenmesi amacıyla aranan kişilerin fotoğraflarının yayınlanmasına karar verildiği belirtildi. Yetkililer, bu görsellerin soruşturma sürecini kolaylaştıracağını ifade etti.",
-    "Emniyet birimleri, aranan iki kadın hakkında bilgi sahibi olan veya bu kişilerin yerini tespit edebilecek herhangi bir detaya sahip olan vatandaşların kendileriyle irtibata geçmesini talep etti. Paylaşılan fotoğraflar aracılığıyla halkın desteğinin beklendiği vurgulandı.",
-    "Soruşturma kapsamında elde edilecek her türlü bilginin, hırsızlık olayının aydınlatılması ve faillerin yakalanması noktasında kritik bir öneme sahip olduğu kaydedildi. Polis, vatandaşların vereceği bilgilerin gizli tutulacağını ve soruşturmanın titizlikle devam ettiğini duyurdu."
-   ],
-   "n": [
-    "Bölgedeki konut güvenliğine yönelik tehditlerin takibi açısından önem arz etmektedir.",
-    "Kamuoyunun desteğiyle suçluların tespit edilmesi, benzer olayların önlenmesi adına kritik bir adımdır."
-   ],
-   "t": "2026-12-20T15:28:08.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/astinomia_peripolika.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1f1s3no"
-   ]
-  },
-  {
-   "id": "gn-1bylzc4",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs, Yunanistan ve İsrail arasındaki iş birliğinin temelinde savunma ve kriz yönetimi var",
-   "s": "Kıbrıs Güvenlik ve İstihbarat Enstitüsü'nün araştırmasına göre, üçlü ortaklık enerji çıkarlarından ziyade savunma kapasitesi ve krizlere dayanıklılık üzerine kurulu.",
-   "p": [
-    "Kıbrıs Güvenlik ve İstihbarat Enstitüsü (CySII) tarafından 15 Aralık'ta yayımlanan yeni bir analiz, Güney Kıbrıs, Yunanistan ve İsrail arasındaki ortaklığın enerji çıkarları veya Amerikan desteğinden ziyade savunma iş birliği ve krizlere dayanıklılık üzerine inşa edildiğini ortaya koydu. 20 Ocak 2010 ile 13 Kasım 2026 tarihleri arasında belgelenen 148 ortak faaliyetin incelendiği çalışmada, istatistiksel analiz için 141 faaliyet temel alındı.",
-    "CySII kurucu ortağı ve baş analisti Hristodulos İoannu, ortaklığın sadece söylemden ibaret olmadığını belirterek, \"Ortaklık, beyana dayalı değil, işleyen bir düzenlemedir\" ifadesini kullandı. Kaydedilen faaliyetlerin yüzde 60'ının savunma kapasitesi veya kriz yönetimi ile ilgili olduğu, askeri tatbikatların yıllık olarak tekrarlandığı ve acil durum yardımlarının karşılıklı olarak sürdüğü tespit edildi.",
-    "Üçlü zirve bildirgelerinde verilen 36 somut taahhüdün 23'ü, yani yüzde 63,9'u tamamen uygulanırken, 11'inin devam ettiği belirlendi. Araştırma, ortaklığın eşitsiz olduğu yönündeki iddiaları da çürüterek, Güney Kıbrıs'ın faaliyetlerin yüzde 97'sinden, Yunanistan'ın yüzde 95'inden ve İsrail'in yüzde 94,8'inden tanımlanabilir bir fayda sağladığını ortaya koydu. Raporda, \"Bu ölçüme göre hiçbir devlet küçük ortak değildir\" denildi.",
-    "Enerji projeleri, analiz edilen 141 faaliyetin sadece 18'ini, yani yüzde 12,8'ini oluşturarak savunma ve kriz yönetimi faaliyetlerinin gerisinde kaldı. 2022 yılının Ocak ayında EastMed boru hattı projesinin durmasının iş birliğini kesintiye uğratmaması, ortaklığın sadece gaz çıkarlarına bağlı olmadığını kanıtladı. Ayrıca, ABD'nin 2019'daki ilk 3+1 toplantısından bu yana gerçekleşen 73 faaliyetin yüzde 31,5'ine katıldığı, ancak ortaklığın sadece Washington'a bağımlı olmadığı vurgulandı.",
-    "Araştırmacılar, ortaklığın bir savunma anlaşması anlamına gelmediğini ancak gerçek bir ittifak olarak nitelendirilebileceğini belirtti. Bununla birlikte, güvenlik ikilemi ve ilişkilendirmeden kaynaklanan risklerin dikkatle yönetilmesi gerektiği uyarısında bulunuldu. Güney Kıbrıs için, bu ortaklıktan doğan ek risklerin, adadaki İngiliz askeri varlığı gibi diğer bağlardan kaynaklanan risklerden ayırt edilmesi gerektiği ifade edildi.",
-    "Ortaklığın en belirgin eksikliğinin sivil toplum ve akademik katılım olduğu belirtildi; üniversiteler, araştırma enstitüleri ve iş dünyasının faaliyetlerin sadece yüzde 4,3'ünde yer aldığı görüldü. CySII, askeri tatbikatlarda şeffaflığın artırılmasını, arama-kurtarma ve sivil koruma faaliyetlerine ağırlık verilmesini ve Fransız-Alman Gençlik Ofisi modelinde daimi bir gençlik ve kültür ofisi kurulmasını önerdi."
-   ],
-   "n": [
-    "Güney Kıbrıs, Yunanistan ve İsrail arasındaki iş birliğinin gerçek motivasyonlarını ve stratejik önceliklerini anlamak açısından kritik veriler sunuyor.",
-    "Ortaklığın enerji odaklı bir projeden ziyade, bölgedeki savunma ve kriz yönetimi kapasitesini artırmaya yönelik kalıcı bir yapıya dönüştüğünü gösteriyor.",
-    "Üçlü iş birliğinin gelecekteki olası risklerini ve sivil toplum katılımı gibi eksik kalan alanlarını tanımlayarak bölgesel güvenlik politikalarına ışık tutuyor."
-   ],
-   "t": "2026-12-20T15:23:43.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/feature-eleni-Former-Israeli-Prime-Minister-Benjamin-Netanyahu-President-Christodoulides-and-Greek-PM-Kyriakos-Mitsotakis.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1bylzc4"
    ]
   }
  ]
