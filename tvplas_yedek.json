@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-21T03:05:16.401Z",
+ "guncel": "2026-12-21T03:34:50.113Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-gww9i4",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yılbaşı sofrası yüzde 10'a varan oranda zamlandı",
+   "s": "Kıbrıs Tüketiciler Derneği tarafından yapılan araştırmaya göre, 2026 yılbaşı sofrasının maliyeti geçen yıla oranla yüzde 7 ile yüzde 10 arasında artış gösterdi.",
+   "p": [
+    "Kıbrıs Tüketiciler Derneği, Lefkoşa'daki süpermarketlerde 34 farklı gıda ve içecek ürünü üzerinden 2026 yılı yılbaşı sofrası maliyetlerini inceledi. Araştırma sonuçlarına göre, 2025 yılı ile kıyaslandığında zengin sofra maliyetlerinde yüzde 7, ekonomik sofra maliyetlerinde yüzde 8,5 ve dar gelirli hanelerin sofralarında ise yüzde 10 oranında artış yaşandı.",
+    "Çalışma kapsamında dört ve altı kişilik aileler için üç farklı kategori belirlendi. 34 ürünü kapsayan zengin sofra dört kişilik aile için 227 euro, altı kişilik aile için 243 euro olarak hesaplandı. 19 üründen oluşan ekonomik sofra dört kişilik aile için 108 euro, altı kişilik aile için 140 euro; sadece 11 temel ürünü içeren dar gelirli sofrası ise dört kişilik aile için 37 euro, altı kişilik aile için 54 euro maliyet oluşturdu.",
+    "Maliyet hesaplamalarına su, limon, tuz, yağ, sirke, peçete, elektrik ve gaz gibi tamamlayıcı ihtiyaçlar için toplam tutarın üzerine yüzde 5'lik bir ek maliyet dahil edildi. Araştırma, fiyatların Noel gününe yaklaştıkça değişim gösterip göstermediğini ve başlangıçtaki indirimlerin korunup korunmadığını tespit etmek amacıyla 9-18 Aralık tarihleri arasında gerçekleştirildi.",
+    "İnceleme sürecinde bazı ürünlerde belirgin fiyat dalgalanmaları gözlemlendi. 18 Aralık itibarıyla süpermarketlerdeki kampanyalar sayesinde kuzu etinde yüzde 10'luk bir indirim kaydedilirken, domates fiyatlarında yüzde 100, salatalıkta yüzde 62 ve patateste yüzde 42 oranında yüksek artışlar tespit edildi. Bira ve domuz eti fiyatlarında ise düşüşler görüldü.",
+    "Dernek, araştırmaya dahil edilen ürünlerin çoğunun kampanya fiyatlarını Noel'e kadar koruduğunu belirtti. Sadece domates ve salatalık fiyatlarının Noel'e kadar değişebileceği öngörülse de, bu ürünlerde büyük bir farklılık beklenmediği ifade edildi. Ayrıca, farklı satış noktaları arasında yılbaşı ürünlerinin fiyatlarında önemli farklılıklar olduğu vurgulandı."
+   ],
+   "n": [
+    "Dar gelirli ailelerin yılbaşı sofrasındaki maliyet artışının diğer kategorilere göre daha yüksek olması, alım gücündeki erimeyi gözler önüne seriyor.",
+    "Temel gıda ürünlerindeki yüksek oranlı zamlar, hane halkının bütçe planlamasını doğrudan etkiliyor.",
+    "Farklı satış noktaları arasındaki fiyat değişkenliği, tüketicilerin alışveriş yaparken daha dikkatli olmasını gerektiriyor."
+   ],
+   "t": "2026-12-21T03:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/578168/trapezi_xristugennon.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-gww9i4"
+   ]
+  },
   {
    "id": "gn-1wqdsf6",
    "kat": "Güney",
@@ -5144,30 +5168,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-7ojaw3"
-   ]
-  },
-  {
-   "id": "gn-1lo84fc",
-   "kat": "Güney",
-   "b": "Stefanu'dan 'kara van' tepkisi: Rum makamları kimi, kaç kişiyi ve ne kadar süre izledi?",
-   "s": "AKEL Genel Sekreteri Stefanos Stefanu, casusluk vanı skandalını yeniden gündeme taşıyarak Rum Yönetimi'nden izleme faaliyetleri hakkında açıklama talep etti.",
-   "p": [
-    "AKEL Genel Sekreteri Stefanos Stefanu, Yunanistan'daki bir mahkemede Ulusal İstihbarat Teşkilatının (EYP) Tal Dilian'ın firmasından teçhizat satın aldığının kabul edilmesinin ardından, Güney Kıbrıs'ta da tartışılan \"kara van\" skandalını yeniden gündeme getirdi. Stefanu yaptığı yazılı açıklamada, Rum Yönetimi'ni ve Başsavcılığı sert bir dille eleştirdi.",
-    "Yunanistan'da yaşanan gelişmeleri Güney Kıbrıs'taki dinleme ve gözetleme vakalarıyla ilişkilendiren Stefanu, partisinin müdahalelerinin ardından iktidardakilerin Rum İstihbarat Teşkilatının (KİP) da bu tür bir teçhizat temin ettiğini Rum Temsilciler Meclisi önünde itiraf etmek zorunda kaldığını hatırlattı. Stefanu, söz konusu satın alımlara ilişkin faturaların dahi daha önce kamuoyuna açıklandığını belirtti.",
-    "AKEL lideri daha önce de gündeme getirdikleri soruları yineleyerek, \"Kıbrıs makamları kimi, kaç kişiyi ve ne kadar süre boyunca izledi?\" ifadesini kullandı. Bu soruya bugüne dek hiçbir yanıt verilmediğini belirten Stefanu, Rum Başsavcılığının şirket sahipleri Tal Dilian ve Safran Avni aleyhindeki kovuşturmaları \"kamu yararı\" gerekçesiyle askıya almasını sert biçimde eleştirdi.",
-    "Başsavcılığın öne sürdüğü kamu yararı gerekçelerinin hiçbir zaman somutlaştırılmadığını ifade eden Stefanu, iki iş insanının Güney Kıbrıs'tan ayrılmasına izin verildiğini vurguladı. Bu meselenin yalnızca ilgili servislerin işleyişiyle ilgili olmadığını kaydeden Stefanu; temel insan haklarını, demokratik hakları, haberleşme gizliliğinin korunmasını ve hukuk devleti ilkelerini doğrudan ilgilendirdiğini dile getirerek Rum Yönetimi'ni net bir tutum almaya çağırdı.",
-    "Açıklamasında dikkat çeken değerlendirmelerde bulunan AKEL Genel Sekreteri, Başsavcılığın ileri sürdüğü kamu yararının gerçekte siyasi amaçlara hizmet edip etmediğini sorguladı. Stefanu, \"Acaba Başsavcılığın bahsettiği kamu yararı, nihayetinde yönetenlerin ve DİSİ'nin kendi kirli çamaşırlarının ortaya çıkmaması yönündeki çıkarı mıydı?\" sorusunu yöneltti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta siyaset ve istihbarat alanında tartışma yaratan yasa dışı dinleme ve takip iddialarını yeniden alevlendirdi.",
-    "Vatandaşların haberleşme gizliliği, temel insan hakları ve hukuk devleti ilkelerine dair ciddi soru işaretlerini gündemde tuttu.",
-    "Yunanistan'daki casus yazılım yargılamalarının Güney Kıbrıs makamları ve eski soruşturmalar üzerindeki siyasi baskısını artırdı."
-   ],
-   "t": "2026-12-19T08:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577493/stefanos_stefanu.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1lo84fc"
    ]
   }
  ]
