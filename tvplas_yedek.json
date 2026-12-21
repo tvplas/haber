@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-21T22:48:44.625Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-21T22:50:12.297Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gh-1pvf4kh",
@@ -192,6 +192,29 @@
    "gk": "Fotoğraf: Aksiyon.com.TR",
    "u": [
     "1ojmp79"
+   ]
+  },
+  {
+   "id": "gh-19gjoni",
+   "kat": "Kıbrıs",
+   "b": "Türk Ajansı Kıbrıs Rumca haber servisine başlıyor",
+   "s": "Türk Ajansı Kıbrıs (TAK) Müdürü Gürdallı, kurumun Rumca dilinde haber servisi başlatacağını duyurdu.",
+   "p": [
+    "Türk Ajansı Kıbrıs (TAK) Müdürü Gürdallı, ajansın yeni dönem hedefleri kapsamında önemli bir adım atıldığını açıkladı. Gürdallı, Türk Ajansı Kıbrıs'ın yakın zamanda Rumca dilinde haber servisine başlayacağını belirtti.",
+    "Bu yeni hizmetin, ajansın yayın kapasitesini genişletmesi ve bölgedeki haber akışını farklı dillerde daha geniş kitlelere ulaştırması hedefleniyor. Söz konusu gelişme, kurumun çok dilli yayıncılık vizyonunun bir parçası olarak değerlendiriliyor.",
+    "Rumca haber servisi ile birlikte, Kıbrıs'taki gelişmelerin daha geniş bir coğrafyada ve farklı dil grupları tarafından takip edilmesi amaçlanıyor. Ajansın bu girişimi, bölgedeki medya faaliyetlerinde yeni bir dönemin habercisi niteliğinde.",
+    "Gürdallı, hazırlıkların tamamlanma aşamasında olduğunu ve servisin kısa süre içerisinde aktif hale geleceğini ifade etti. Türk Ajansı Kıbrıs, bu adımla birlikte haber ağını uluslararası standartlarda daha etkin bir seviyeye taşımayı hedefliyor."
+   ],
+   "n": [
+    "Kıbrıs medyasında çok dilli yayıncılığın artması, bölgedeki bilgi akışının çeşitlenmesini sağlıyor.",
+    "Rumca haber servisi, yerel gelişmelerin farklı dillerde daha geniş kitlelere ulaşmasına olanak tanıyor.",
+    "TAK'ın bu girişimi, bölgedeki medya etkileşimini ve haberleşme kapasitesini güçlendirme potansiyeli taşıyor."
+   ],
+   "t": "2026-12-21T19:50:55.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.h50O8_hWZyLdJKUxcKBRcQ&pid=News",
+   "gk": "Fotoğraf: Haber Kıbrıs",
+   "u": [
+    "19gjoni"
    ]
   },
   {
@@ -5238,30 +5261,6 @@
    "gk": "Fotoğraf: Sabah",
    "u": [
     "6ltf3q"
-   ]
-  },
-  {
-   "id": "gn-gi68ds",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta emeklilik reformu için 70 milyon Euro'luk kritik süreç",
-   "s": "Güney Kıbrıs'ta emeklilik reformunun getireceği 70 milyon Euro'yu aşan ek maliyet, işveren örgütleri ile hükümet arasında yoğun görüşmelere neden oluyor.",
-   "p": [
-    "Güney Kıbrıs'ta emeklilik reformu çalışmaları, yıl sonuna yaklaşırken yoğun bir tempoya girdi. İşveren örgütleri, reformun getireceği yıllık ek maliyetin 70 milyon Euro seviyesini aşabileceği konusunda ciddi endişelerini dile getiriyor.",
-    "İşverenler ve Sanayiciler Federasyonu (OEB), konuyla ilgili netlik kazanmak amacıyla bugün Rum Maliye Bakanlığı ile bir araya geliyor. OEB, reformun getireceği mali yükün detaylarını ve olası etkilerini görüşmek üzere yetkililerden açıklama bekliyor.",
-    "Rum Çalışma Bakanı Marinos Musiuttas, reform tasarısının 2026 yılı bitmeden Rum Temsilciler Meclisi'ne sunulması konusundaki kararlılığını koruyor. Bakan, alınacak kararların geriye dönük olarak uygulanacağını ve emeklilerin mevcut haklarından hiçbir şekilde kayıp yaşamayacağını güvence altına alıyor.",
-    "Bakan Musiuttas, aynı zamanda bugün sendikalarla bir araya gelerek İhtiyat Sandıkları konusunu masaya yatırıyor. İşveren örgütleri olan OEB ve KEBE ise, bu görüşmelerde ilk iki sütuna ilişkin düzenlemelerin ve toplam maliyetin kesinleştirilmesini talep ediyor.",
-    "Emeklilik reformu sürecindeki bu hareketlilik, hem iş dünyası hem de çalışan kesim için kritik bir dönemeç olarak görülüyor. Taraflar, reformun mali sürdürülebilirliği ve sosyal hakların korunması arasındaki dengeyi sağlamak için yoğun bir çaba sarf ediyor."
-   ],
-   "n": [
-    "Reformun 70 milyon Euro'yu aşan maliyeti, işverenlerin üzerindeki yükü ve ekonomik dengeleri doğrudan etkiliyor.",
-    "Emeklilik haklarının korunması ve geriye dönük uygulama güvencesi, binlerce emekliyi yakından ilgilendiriyor.",
-    "Yıl sonuna kadar meclise sunulması planlanan tasarı, Güney Kıbrıs'ın sosyal güvenlik sisteminde köklü değişiklikler öngörüyor."
-   ],
-   "t": "2026-12-21T04:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/578161/pensions_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-gi68ds"
    ]
   }
  ]
