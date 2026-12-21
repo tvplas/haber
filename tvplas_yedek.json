@@ -1,7 +1,195 @@
 {
- "guncel": "2026-12-21T14:19:25.575Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-21T14:33:31.450Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1pcdsgo",
+   "kat": "Güney",
+   "b": "Hayvan Partisi'nden Lakatamia'da ihmal edilen köpek için müdahale çağrısı",
+   "s": "Hayvan Partisi, Lakatamia'da ağır ihmal ve acı içinde bulunan bir köpek için yetkililerin harekete geçmemesini sert bir dille eleştirdi.",
+   "p": [
+    "Hayvan Partisi, Pazartesi günü yaptığı açıklamada, Lakatamia bölgesinde \"ağır bir ihmal ve acı içinde\" bulunan bir köpek için yetkililerin derhal müdahale etmesi gerektiğini belirtti. Parti, söz konusu köpeğin durumuna ilişkin gelen şikayetlerin Lakatamia Belediyesi tarafından ele alınış biçimine karşı duyduğu öfkeyi ve tepkiyi dile getirdi.",
+    "Partinin verdiği bilgilere göre, köpek 16 Aralık tarihinde partinin sekreteri ve hukuk danışmanı tarafından bulundu. Durumu fark eden yetkililer, acil müdahale talebiyle derhal ilgili belediye ile iletişime geçmeye çalıştı.",
+    "Parti yönetimi, hem sekreterin hem de parti başkanının Lakatamia Belediye Başkanı ile doğrudan görüşme çabalarının sonuçsuz kaldığını ve anlamlı bir iletişim kurulamadığını ifade etti. Yetkililerin sorumluluk almak yerine birbirlerini işaret ederek konuyu geçiştirdiklerini savunan parti, bu tutumu kabul edilemez buldu.",
+    "Belediyenin sağlık görevlisinin olay yerine gittiğini ve köpeğin kötü durumunu tespit ettiğini belirten parti, görevlinin daha sonra kendilerine Lefkoşa Veteriner Dairesi'ne bilgi verildiğini söylediğini aktardı. Hayvan Partisi, köpeğin hayati tehlike altında olabileceğine dikkat çekerek, yetkililerin köpeklerle ilgili yasalar çerçevesinde müdahale etme yükümlülüğü bulunduğunu hatırlattı.",
+    "Yaşanan süreci kınayan Hayvan Partisi, veteriner hizmetlerinin derhal olay yerine giderek hayvanı muayene etmesini ve koruyucu önlemler almasını talep etti. Belediye tarafından atılacak adımlardan haberdar edilmeyi beklediklerini belirten parti, konunun takipçisi olacaklarını vurguladı.",
+    "Hayvan Partisi, yetkililerin harekete geçmemesi durumunda yasal yollara başvuracaklarını ve sorumlulardan hesap soracaklarını bildirdi. Parti, \"Bir hayvanın hayatı beklemez. Biz de artık beklemeyeceğiz\" ifadeleriyle kararlılıklarını dile getirdi."
+   ],
+   "n": [
+    "Yerel yönetimlerin hayvan refahı konusundaki sorumluluklarını yerine getirip getirmediğini sorgulatıyor.",
+    "Hayvan hakları savunuculuğunun yasal süreçler üzerindeki etkisini ve denetim mekanizmalarının önemini ortaya koyuyor."
+   ],
+   "t": "2026-12-21T14:16:38.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Σκύλος-Λακατάμια1-copy.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1pcdsgo"
+   ]
+  },
+  {
+   "id": "gh-1nnnpna",
+   "kat": "Kıbrıs",
+   "b": "Milli Eğitim Bakanlığı dıştan bitirme sınav takvimini duyurdu",
+   "s": "Milli Eğitim Bakanlığı, 2026-2027 öğretim yılı kış dönemi dıştan bitirme sınavlarının 29 Aralık 2026 ile 19 Ocak 2027 tarihleri arasında yapılacağını açıkladı.",
+   "p": [
+    "Milli Eğitim Bakanlığı tarafından yapılan resmi açıklamada, 2026-2027 öğretim yılı kış dönemi dıştan bitirme sınavlarına ilişkin takvim netleşti. Sınavların 29 Aralık 2026 tarihinde başlayacağı ve 19 Ocak 2027 tarihine kadar devam edeceği belirtildi.",
+    "İlkokul düzeyindeki öğrenciler için planlanan dıştan bitirme sınavları ise takvimin başlangıç günü olan 29 Aralık tarihinde gerçekleştirilecek. Bakanlık, sınavların düzenli bir şekilde yürütülmesi için gerekli planlamaların yapıldığını bildirdi.",
+    "Sınavlara katılacak adayların kayıt işlemlerini tamamlamaları ve sınav programları hakkında detaylı bilgi edinmeleri için 15-25 Aralık tarihleri arasında ilgili sınav merkezlerine başvurmaları zorunlu tutuldu. Başvuru sürecinde belirtilen 15 ve 25 Aralık tarihleri de sürece dahil edildi.",
+    "Sınav merkezleri eğitim düzeylerine göre kategorize edildi. Endüstri Meslek Lisesi sınavları Sedat Simavi Endüstri Meslek Lisesi'nde, Ticaret Lisesi sınavları ise Haydarpaşa Ticaret Lisesi'nde yapılacak.",
+    "Bakanlık tarafından belirlenen tüm sınav merkezlerinin Lefkoşa'da bulunduğu kaydedildi. Adayların sınav takvimine uygun hareket etmeleri ve başvuru tarihlerini kaçırmamaları önem arz ediyor."
+   ],
+   "n": [
+    "Dıştan bitirme sınavlarına girecek adayların kayıt ve sınav programı takibini yapabilmeleri için kritik tarihleri öğrenmelerini sağlar.",
+    "Sınav merkezlerinin Lefkoşa'da hangi okullarda toplanacağını belirterek adayların ulaşım ve hazırlık süreçlerini planlamalarına yardımcı olur."
+   ],
+   "t": "2026-12-21T14:05:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/distan-bitirme-sinavlari-web-1280x720.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "1nnnpna"
+   ]
+  },
+  {
+   "id": "gh-xxz3je",
+   "kat": "Kıbrıs",
+   "b": "Cumhurbaşkanı Erdoğan, eski AYM Başkanı Özkaya ile bir araya geldi",
+   "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, eski Anayasa Mahkemesi Başkanı Zühtü Arslan'ın görev süresinin dolmasının ardından görevi devralan ve daha sonra emekliye ayrılan eski AYM Başkanı'nı kabul etti.",
+   "p": [
+    "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi'nde önemli bir kabul gerçekleştirdi. Erdoğan, eski Anayasa Mahkemesi Başkanı Zühtü Arslan'ın ardından göreve gelen ve görev süresini tamamlayan eski Anayasa Mahkemesi Başkanı'nı makamında ağırladı.",
+    "21 Aralık 2026 tarihinde gerçekleşen bu görüşme, Cumhurbaşkanlığı'nın resmi programı kapsamında yapıldı. Görüşmede, yargı dünyasına ilişkin konuların yanı sıra çeşitli güncel meselelerin değerlendirildiği tahmin ediliyor.",
+    "Zühtü Arslan'ın görev süresinin dolmasıyla birlikte Anayasa Mahkemesi Başkanlığı görevine seçilen ve bu görevi belirli bir süre yürüttükten sonra emekliye ayrılan eski başkan, Cumhurbaşkanı Erdoğan ile bir araya gelerek veda ziyaretinde bulundu.",
+    "Cumhurbaşkanı Erdoğan'ın devletin üst düzey yargı mensuplarıyla gerçekleştirdiği bu tür görüşmeler, devlet protokolü ve kurumlar arası iletişim açısından önem taşıyor. Görüşmenin detaylarına ilişkin resmi kanallardan başka bir açıklama yapılmadı."
+   ],
+   "n": [
+    "Cumhurbaşkanı ile eski bir yüksek yargı organı başkanının görüşmesi, devletin en üst kademesindeki temasların devamlılığını göstermesi açısından önem arz ediyor.",
+    "Yargı ve yürütme organları arasındaki iletişimin sürdürülmesi, hukuk devleti ilkeleri ve kurumlar arası diyalog açısından kritik bir rol oynuyor."
+   ],
+   "t": "2026-12-21T14:04:03.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/erdogan-aa-2512352.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "xxz3je"
+   ]
+  },
+  {
+   "id": "gn-688yv8",
+   "kat": "Güney",
+   "b": "Baf'ta sevgi ve kültürlerin uyumu mesajlarıyla yılbaşı etkinliği",
+   "s": "Baf'ta düzenlenen geleneksel yılbaşı müzik etkinliğinde farklı dillerden şarkılar seslendirilirken, barış, dayanışma ve kültürel birliktelik mesajları verildi.",
+   "p": [
+    "Baf'ta, 18 Aralık tarihinde, Baf Edebiyat ve Sanat Evi'nin Baf Müzik Kulübü ile iş birliği içerisinde gerçekleştirdiği geleneksel Yılbaşı Müzik Etkinliği, çocuk sesleri ve sevgi, barış ile dayanışma mesajlarıyla kutlandı. Etkinlikte, Baf Müzik Kulübü korosu ile Baf Kıbrıs-Rus Derneği'ne bağlı \"Camerton\" çocuk korosu sahne alarak Yunanca, Rusça ve diğer dillerde sevilen yılbaşı şarkılarından oluşan zengin bir müzik programı sundu.",
+    "İki korodaki genç choristler ve üyeler, dinleyicilere unutulmaz müzik anları yaşatırken, seslendirmeleriyle müziğin insanları ve kültürleri birleştirme gücünü gözler önüne serdi. Programın sonunda iki koronun şefleriyle birlikte aynı sahneyi paylaşması, iş birliği, dostluk ve kültürel uyumun simgesi olarak büyük bir duygu yoğunluğu yarattı. Kutlama gecesinde Noel Baba da unutulmazken, Edebiyat ve Sanat Evi Başkanı bir kez daha bu sevilen rolü üstlenerek çocuklara hediyeler dağıttı ve onlara gülümseme ile coşku aşıladı.",
+    "Etkinlik, yetişkinler için sıcak yılbaşı şarabı Glühwein ve çocuklar için meyve suları eşliğinde rahat ve bayram havasında devam etti. Gece, katılımcıların Yunanca ve Rusça şarkılara kendiliğinden eşlik etmesiyle, samimi bir dostluk ve iletişim atmosferi içinde tamamlandı.",
+    "Baf Edebiyat ve Sanat Evi ile Baf Müzik Kulübü yayımladıkları açıklamada, \"Camerton\" çocuk korosuna, şeflere, katkı sunanlara, gönüllülere ve etkinliğin gerçekleştirilmesinde emeği geçen herkese teşekkür etti. Ayrıca açıklamada, oradaki varlıklarıyla çabayı destekleyen tüm katılımcılara da şükranları iletildi.",
+    "Bu yılki etkinlik, farklı dil ve geleneklere sahip insanları müziğin ve kültürün bir araya getirebileceği mesajını vererek, kültürel buluşma ve iş birliği için bir fırsat daha sundu."
+   ],
+   "n": [
+    "Farklı kültürlerin ve dillerin müzik aracılığıyla bir araya gelmesinin toplumsal barışa katkısını gösterir.",
+    "Çocukların ve gençlerin sanat faaliyetlerinde ortaklaşa yer almasının kültürel alışveriş açısından önemini vurgular.",
+    "Yerel kurumların iş birliğiyle düzenlenen sanatsal etkinliklerin toplumsal dayanışmayı güçlendirdiğini ortaya koyar."
+   ],
+   "t": "2026-12-21T14:03:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/578529/stegi.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-688yv8"
+   ]
+  },
+  {
+   "id": "gh-86nard",
+   "kat": "Kıbrıs",
+   "b": "İskele'deki Grand Sapphire'da Yangın Çıktı",
+   "s": "İskele bölgesinde bulunan Grand Sapphire'da meydana gelen yangına itfaiye ekipleri müdahale etti.",
+   "p": [
+    "İskele bölgesinde yer alan Grand Sapphire'da bir yangın meydana geldi. Olayın ardından durum yetkililere bildirildi.",
+    "İhbar üzerine bölgeye hızla intikal eden itfaiye ekipleri yangına müdahale etti. Ekipler alevleri kontrol altına almak için çalıştı.",
+    "Yangının çıkış nedeni ile ilgili incelemeler devam ediyor. Olayın nasıl başladığına dair detaylar araştırılıyor.",
+    "Yangın sonucunda meydana gelen hasarın boyutu üzerinde duruluyor. Hasarın ne kadar olduğu tespit edilmeye çalışılıyor."
+   ],
+   "n": [
+    "İskele bölgesindeki can ve mal güvenliği.",
+    "Grand Sapphire tesisinin mevcut durumu.",
+    "Yangının çıkış sebebinin netleşmesi."
+   ],
+   "t": "2026-12-21T13:57:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/iskele-grand-sapphire-yangin-web-1280x720.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "86nard"
+   ]
+  },
+  {
+   "id": "gh-bywzla",
+   "kat": "Kıbrıs",
+   "b": "Sahte vekâletname davasında tasdik memuruna 250 bin TL teminat",
+   "s": "Lefkoşa'da sahte vekâletname düzenleyerek dolandırıcılık yaptığı iddia edilen tasdik memuru H.B., mahkeme kararıyla teminatla serbest bırakıldı.",
+   "p": [
+    "Lefkoşa'da 'Vekâletname Sahteleme, Sahtelenmiş Vekâletnameyi Tedavüle Sürme, Yetkisiz Belge Düzenleme ve Görevi Kötüye Kullanma' suçlamalarıyla gözaltına alınan Tasdik Memuru H.B., yeniden hâkim karşısına çıkarıldı. Polis memuru Doğukan Can, mahkemede sunduğu şahadette, söz konusu suçların 2024 yılı Eylül ayı ile 2026 yılı Kasım ayı arasında Gönyeli ve Lefkoşa bölgelerinde işlendiğini belirtti.",
+    "Polis tarafından aktarılan bilgilere göre, Ç.Y. isimli şahıs kendisini danışman olarak tanıtarak, karma evlilikler üzerinden Güney Kıbrıs Rum Yönetimi (GKRY) kimlik kartı ve pasaportu temin edebileceği vaadinde bulundu. Bu yöntemle 190 kişiden sahtekârlıkla para toplandığı iddia ediliyor. Zanlı H.B.'nin ise bu kişileri dolandırmak amacıyla, KKTC'de kayıtlı olmayan ve direktörlüğünü Ç.Y.'nin yaptığı öne sürülen bir şirket adına çok sayıda sahte vekâletname hazırladığı öne sürüldü.",
+    "Zanlı H.B.'nin, hazırladığı vekâletnamelerde Ç.Y. adına imza taklidi yaparak belgeleri sahtelediği ve bu belgeleri başvuru sahiplerine vererek tedavüle sürdüğü kaydedildi. Soruşturma kapsamında gönüllü ifade veren H.B., Ç.Y. adına imza atmadığını, belgelerin kendisine zaten imzalı şekilde ulaştığını iddia etti. Ancak polis, uzman incelemesi sonucunda söz konusu imzaların zanlı tarafından atıldığının tespit edildiğini mahkemeye bildirdi.",
+    "Polis memuru Doğukan Can, zanlı aleyhinde yürütülen soruşturmanın henüz tamamlanmadığını ancak tahkikata etki edebileceği kısmın sona erdiğini ifade etti. Bu doğrultuda zanlının teminata bağlanmasını talep etti. Yargıç Gizem Erciyas, sunulan şahadeti değerlendirerek zanlının yurt dışına çıkışının yasaklanmasına ve haftada bir gün polise giderek ıspat-ı vücut yapmasına karar verdi.",
+    "Mahkeme, zanlının tutuksuz yargılanması için 250 bin TL nakit teminat yatırmasına hükmetti. Ayrıca, iki kefilin kişi başı 3'er milyon TL olmak üzere toplam 6 milyon TL değerinde kefalet senedi imzalaması şart koşuldu."
+   ],
+   "n": [
+    "Tasdik memuru gibi resmi görevlilerin karıştığı sahtecilik iddiaları, kamu güvenini ve resmi evrakların geçerliliğini doğrudan etkilemektedir.",
+    "190 mağdurun bulunduğu büyük ölçekli bir dolandırıcılık şebekesinin işleyişi, vatandaşların benzer vaatlere karşı dikkatli olması gerektiğini ortaya koymaktadır.",
+    "Mahkemenin belirlediği yüksek teminat miktarları, suçun ciddiyeti ve kamu görevlisinin sorumluluğu konusundaki yargısal hassasiyeti yansıtmaktadır."
+   ],
+   "t": "2026-12-21T13:54:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/mahkeme-sahtekarlik-1-4.JPG",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "bywzla"
+   ]
+  },
+  {
+   "id": "gh-o6dphl",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs açıklarında doğal gaz arama çalışmaları: Pegasus-2 sondajı başladı",
+   "s": "ExxonMobil ve QatarEnergy ortaklığı, Kıbrıs açıklarındaki Pegasus ve Glaucus doğal gaz yataklarını ticari üretime hazırlamak için sondaj faaliyetlerine start verdi.",
+   "p": [
+    "Rum Enerji, Ticaret ve Sanayi Bakanlığı tarafından yapılan resmi açıklamada, Stena IceMAX isimli sondaj gemisinin Pegasus-2 hedefi üzerinde çalışmalarına başladığı duyuruldu. Bu operasyon, bölgedeki doğal gaz potansiyelinin değerlendirilmesi amacıyla planlanan iki yeni sondajdan ilki olma özelliğini taşıyor.",
+    "İkinci sondaj çalışmasının ise mevcut Pegasus-2 operasyonunun tamamlanmasının hemen ardından gerçekleştirilmesi hedefleniyor. Bu süreçten elde edilecek teknik ve jeolojik veriler, Pegasus doğal gaz yatağının karakteristik özelliklerinin detaylı bir şekilde analiz edilmesine olanak tanıyacak.",
+    "Söz konusu çalışmalar, aynı parsel içerisinde yer alan Glaucus yatağı ile birlikte ticari üretime geçiş planlarının oluşturulmasına doğrudan katkı sağlayacak. Pegasus yatağı, Temmuz 2025 tarihinde Kıbrıs kıyılarının yaklaşık 190 kilometre güneybatısında gerçekleştirilen sondaj faaliyetleri sonucunda keşfedilmişti.",
+    "Haziran 2026 tarihinde Rum yönetimi ile projeyi yürüten şirketler arasında Pegasus ve Glaucus yataklarına ilişkin ticarilik beyanı imzalanmıştı. Enerji yayın kuruluşu MEES'in 18 Aralık tarihli verilerine göre, projede ABD merkezli ExxonMobil yüzde 60, QatarEnergy ise yüzde 40 oranında hisse payına sahip bulunuyor.",
+    "Ortaklık kuran iki şirketin, doğal gaz yataklarının geliştirilmesi ve ticari üretime yönelik kapsamlı planlarını 2027 yılı içerisinde sunması hedefleniyor. Bu adımlar, bölgedeki enerji kaynaklarının ekonomiye kazandırılması sürecinde kritik bir aşama olarak değerlendiriliyor."
+   ],
+   "n": [
+    "Doğu Akdeniz'deki enerji kaynaklarının ticari üretime geçiş süreci bölge ekonomisi için stratejik önem taşıyor.",
+    "ExxonMobil ve QatarEnergy gibi küresel devlerin projeye dahil olması, bölgedeki doğal gaz rezervlerinin geliştirilme potansiyelini artırıyor.",
+    "2027 yılında sunulacak geliştirme planları, bölgedeki enerji arzı ve ticari faaliyetlerin geleceği açısından belirleyici olacak."
+   ],
+   "t": "2026-12-21T13:54:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/pegasus-2-sondaji.webp",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "o6dphl"
+   ]
+  },
+  {
+   "id": "gn-uuq0pi",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'a yeni yangın söndürme uçağı geliyor",
+   "s": "Güney Kıbrıs'ın yangın söndürme filosuna katılacak üçüncü yeni uçağın 2027'nin ilk yarısında teslim alınması bekleniyor.",
+   "p": [
+    "Güney Kıbrıs Hava Kuvvetleri Komutanı Tuğgeneral Yorgos Aleksandru, Baf'taki 'Andreas Papandreu' Hava Üssü'nde yaptığı açıklamada, üçüncü yeni yangın söndürme uçağının 2027 yılının ilk yarısı içerisinde teslim alınacağını duyurdu. Rum Yönetimi Başkanı Nikos Hristodulidis'in üsse gerçekleştirdiği ziyaret sırasında konuşan Aleksandru, geride kalan yılın operasyonel açıdan oldukça yoğun ve zorlu geçtiğini belirtti.",
+    "Aleksandru, İran ile bağlantılı kriz döneminde Güney Kıbrıs Hava Kuvvetleri'nin sergilediği operasyonel hazırlığa vurgu yaparak, bölgeye intikal eden hava ve deniz kuvvetlerinin koordinasyonunun tesadüf olmadığını, bunun doğru bir hazırlık ve operasyonel anlayışın sonucu olduğunu ifade etti. Baf Hava Üssü'nde kurulan Bölgesel Yangın Söndürme Merkezi'nin önemine değinen Komutan, bu merkezin Rum Yönetimi Başkanı Hristodulidis'in kişisel ısrarı ve girişimiyle hayata geçirildiğini belirtti. Ayrıca yangın söndürme filosunun sorumluluğunun Hava Kuvvetleri'ne devredilmesini önemli bir adım olarak nitelendirdi.",
+    "Hava Kuvvetleri Komutanı, satın alınan üç yeni Air Tractor AT-802 tipi yangın söndürme uçağından ikincisinin 29 Temmuz 2026 tarihinde teslim alındığını hatırlattı. Baf Hava Üssü'nün genişletilmesi ve modernizasyonu için dost ülkelerle yakın iş birliği içinde çalışmaların sürdüğünü belirten Aleksandru, Yunanistan ile olan askeri iş birliğine de özel bir parantez açtı. Yunan F-16 ve Mirage uçaklarının Kıbrıs semalarındaki görevlerinin, iki ülkenin kardeşlik bağlarını ve bölgedeki güvenlik ile istikrara olan ortak bağlılıklarını simgelediğini ifade etti.",
+    "Ziyaret kapsamında Rum Yönetimi Başkanı Hristodulidis, üsse bir Augusta tipi helikopterle geldi ve burada Rum Savunma Bakanı Vasilis Palmas ile Milli Muhafız Ordusu Komutanı Korgeneral Emmanuil Teodoru tarafından karşılandı. Hristodulidis, geçen yazdan bu yana tam kapasiteyle çalışan Avrupa Yangın Söndürme Merkezi'ni inceledi ve Baf'ta konuşlu bulunan Yunan Mirage 2000-5 uçaklarının pilotları ve yer personeliyle bir araya gelerek bayramlarını kutladı.",
+    "Yangın Söndürme Merkezi'nin sürekli olarak geliştirildiğini belirten yetkililer, önümüzdeki yaz döneminde Güney Kıbrıs'ın yangın söndürme faaliyetleri için 14'ten fazla hava aracına sahip olmasının beklendiğini açıkladı. Etkinlik, Hava Kuvvetleri Komutanı'nın, Hristodulidis'e filo amblemlerini takdim etmesi ve orkestranın sunduğu Noel dinletisiyle sona erdi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın yangın söndürme kapasitesinin artırılması, bölgedeki orman yangınlarıyla mücadele stratejisi açısından kritik bir öneme sahip.",
+    "Yunanistan ve Güney Kıbrıs arasındaki askeri iş birliğinin, bölgedeki güvenlik ve istikrar dengeleri üzerindeki etkisi takip ediliyor.",
+    "Hava üssü altyapısının modernizasyonu, Güney Kıbrıs'ın operasyonel hazırlık seviyesini doğrudan etkileyen bir gelişme olarak öne çıkıyor."
+   ],
+   "t": "2026-12-21T13:51:16.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/08/ptitika.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-uuq0pi"
+   ]
+  },
   {
    "id": "gn-shogoi",
    "kat": "Güney",
@@ -146,6 +334,31 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1eqxgqm"
+   ]
+  },
+  {
+   "id": "gn-1pazadf",
+   "kat": "Güney",
+   "b": "Vasilikos Enerji Merkezi'nde kapsamlı yangın ve kurtarma tatbikatı",
+   "s": "Güney Kıbrıs İtfaiye Teşkilatı, Vasilikos Enerji Merkezi'ndeki tesislerde acil durum hazırlıklarını test etmek amacıyla bir dizi tatbikat gerçekleştirdi.",
+   "p": [
+    "Güney Kıbrıs İtfaiye Teşkilatı, Pazartesi günü Vasilikos Enerji Merkezi bünyesinde bulunan tesislerde kapsamlı bir operasyon yürüttü. Gerçekleştirilen faaliyetler kapsamında yangın söndürme, arama kurtarma ve teknolojik kaza müdahale senaryoları üzerinde duruldu.",
+    "Tatbikatların temel amacı, enerji merkezindeki tesislerin acil durumlara karşı hazırlık seviyesini güçlendirmek olarak belirlendi. İtfaiye ekipleri, sahada karşılaşılabilecek çeşitli acil durum senaryolarına karşı müdahale yeteneklerini test etti.",
+    "Operasyon sırasında mevcut acil durum planlarının etkinliği de detaylı bir şekilde değerlendirildi. Bu süreçte, planlanan prosedürlerin gerçek saha koşullarında ne kadar verimli çalıştığı gözlemlendi.",
+    "Tatbikatların bir diğer önemli hedefi ise İtfaiye Teşkilatı ile enerji tesislerinde görevli güvenlik ekipleri arasındaki koordinasyonu geliştirmekti. Kurumlar arası iş birliğinin artırılması, olası bir kriz anında daha hızlı hareket edilmesini sağlamayı amaçlıyor.",
+    "Söz konusu girişim, personelin acil durumlara hızlı ve etkili bir şekilde yanıt verebilmesini sağlamaya yönelik devam eden çalışmaların bir parçası niteliğinde. İtfaiye Teşkilatı, önleme faaliyetlerinin, sürekli eğitimin ve hızlı müdahalenin hayati önem taşıdığını vurguladı.",
+    "Yapılan açıklamada, bu tür çalışmaların insan hayatını, mülkiyeti, kritik altyapıyı ve çevreyi korumak için vazgeçilmez olduğu belirtildi. Eğitimlerin, enerji merkezindeki güvenlik standartlarını en üst seviyede tutmak için süreceği ifade edildi."
+   ],
+   "n": [
+    "Vasilikos Enerji Merkezi, Güney Kıbrıs'ın en kritik altyapı tesislerinden biri olduğu için burada yapılan güvenlik tatbikatları bölge güvenliği açısından büyük önem taşıyor.",
+    "İtfaiye ve güvenlik birimleri arasındaki koordinasyonun artırılması, olası endüstriyel kazaların büyümeden kontrol altına alınmasını sağlıyor.",
+    "Düzenli tatbikatlar, kritik tesislerdeki acil durum planlarının güncelliğini ve uygulanabilirliğini denetlemek için temel bir mekanizma oluşturuyor."
+   ],
+   "t": "2026-12-21T13:34:27.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Fire-excercise-4-copy.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1pazadf"
    ]
   },
   {
@@ -4978,215 +5191,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1i2eoch"
-   ]
-  },
-  {
-   "id": "gn-10nlq6w",
-   "kat": "Güney",
-   "b": "Limasol'da aşırı alkol tüketen 14 yaşındaki iki çocuk hastanelik oldu",
-   "s": "Limasol'da sokakta biri baygın diğeri sendeleyen halde bulunan 14 yaşındaki iki çocuk alkol zehirlenmesi şüphesiyle hastaneye kaldırıldı. Rum Polisi, çocuklara alkol temin eden işletmelere yönelik geniş çaplı soruşturma başlattı.",
-   "p": [
-    "Limasol'da reşit olmayan çocukların alkol tüketimiyle bağlantılı iki ayrı vaka üzerine Rum Polisi harekete geçti. Birbirinden bağımsız gelişen her iki olayda da alkol tüketen 14 yaşındaki iki çocuğun sağlık durumlarının kötüleşmesi üzerine acil tıbbi müdahale gerekti. Çocukların her ikisi de tedavi altına alınmak üzere sağlık kuruluşlarına sevk edildi.",
-    "Olaylar dün akşamın erken saatlerinde meydana geldi. Gelen ihbarlar doğrultusunda devriyeye çıkan polis ekipleri, Limasol sokaklarında iki çocuğu tespit etti. Çocuklardan birinin ayakta durmakta güçlük çektiği ve dengesini kaybettiği görülürken, diğer çocuğun ise yerde baygın halde bulunduğu belirlendi.",
-    "Sokakta fenalaşan 14 yaşındaki gençlerden biri derhal Limasol Genel Hastanesi'ne, baygın halde bulunan diğeri ise bölgedeki özel bir kliniğe kaldırılarak müşahede altına alındı. Yaşanan gelişmeler üzerine çocukların ailelerine ve Sosyal Refah Hizmetleri birimine resmi olarak bilgi verildi.",
-    "İlk vakada çocuğun alkollü içeceği ne şekilde ve nereden temin ettiği ile nasıl tükettiğine dair ayrıntıların aydınlatılması için başlatılan incelemeler sürüyor. İkinci vakada ise 14 yaşındaki çocuğun alkollü içeceği Limasol'daki bir büfeden satın aldığı tespit edildi. Polis, bu işletmeye yönelik işlemlerini reşit olmayan bireylere alkol satışını ve tedarikini düzenleyen yasa çerçevesinde yürütüyor.",
-    "Rum Polisi, mevzuat uyarınca reşit olmayan kişilere alkollü içki satılmasının veya temin edilmesinin kesinlikle yasak olduğunu hatırlattı. İşletme sahipleri ile çalışanlarına yasalara titizlikle uyma ve gerekli yaş kontrollerini tavizsiz gerçekleştirme çağrısında bulunuldu.",
-    "Açıklamada ayrıca çocuk yaşta alkol tüketiminin getirdiği ciddi sağlık risklerine dikkat çekildi. Yetkililer, reşit olmayanların sağlığını ve güvenliğini korumak amacıyla toplumun tüm kesimlerinin sorumlu bir tutum sergilemesi gerektiğini vurguladı."
-   ],
-   "n": [
-    "Reşit olmayanlara alkol satışı yasağının ihlal edilmesinin yol açtığı doğrudan hayati tehlikeleri gözler önüne seriyor.",
-    "İşletmelerin yaş kontrolü konusundaki ihmallerine karşı yasal yaptırımların ve denetimlerin artırılacağını gösteriyor.",
-    "Ailelerin ve denetim birimlerinin çocukların korunmasındaki ortak sorumluluğunu ve sosyal tehlikeleri hatırlatıyor."
-   ],
-   "t": "2026-12-20T11:31:11.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/asthenoforo4_0-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-10nlq6w"
-   ]
-  },
-  {
-   "id": "gn-10jo3k0",
-   "kat": "Güney",
-   "b": "Limasol'a bağlı İpsonas'ta bir restoranda çıkan yangın büyük hasara yol açtı",
-   "s": "Limasol bölgesindeki İpsonas'ta sabaha karşı bir suvlaki restoranında çıkan yangın, işletmede geniş çaplı maddi hasara neden oldu.",
-   "p": [
-    "Güney Kıbrıs'ta Limasol'a bağlı İpsonas bölgesinde faaliyet gösteren bir restoranda sabaha karşı yangın çıktı. Edinilen bilgilere göre alevler, pazar günü saat 04.00 sıralarında bir suvlaki restoranında yükselmeye başladı.",
-    "Olayın bildirilmesi üzerine itfaiye ekipleri hızla yangın mahalline sevk edildi. Ekiplerin müdahalesi sonucunda kontrol altına alınarak söndürülen yangın, restoran binasında büyük çapta tahribata yol açtı.",
-    "Yangının işletmede bıraktığı maddi hasarın oldukça geniş kapsamlı olduğu bildirildi. Olay yerine intikal eden polis ekipleri de çevrede güvenlik önlemleri alarak incelemelerde bulundu.",
-    "Yangının kesin çıkış sebebinin belirlenmesi amacıyla polis ve itfaiye birimleri tarafından ortak soruşturma başlatıldı. Ekiplerin işletmedeki incelemeleri devam ediyor."
-   ],
-   "n": [
-    "Limasol'un İpsonas bölgesindeki bir işletmede sabaha karşı meydana gelen yangın ciddi maddi kayba yol açtı.",
-    "Yangının çıkış nedenine ilişkin güvenlik güçleri ve itfaiye ekiplerinin resmi incelemesi sürüyor."
-   ],
-   "t": "2026-12-20T11:30:39.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2022/06/fire-3.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-10jo3k0"
-   ]
-  },
-  {
-   "id": "gn-mm9ucy",
-   "kat": "Güney",
-   "b": "Baf'ın tanınmış doktorlarından Hristos Hristu hayatını kaybetti",
-   "s": "Baf Tabipler Birliği eski başkanı ve Elpis Tıp Merkezi'nin kurucularından 72 yaşındaki Dr. Hristos Hristu, denize girmek üzereyken geçirdiği rahatsızlık sonucu yaşamını yitirdi.",
-   "p": [
-    "Baf toplumunda derin bir üzüntüye yol açan haber, 72 yaşındaki tanınmış doktor Hristos Hristu'nun vefatıyla geldi. Hristu, uzun yıllar boyunca tıp dünyasına ve Baf'ın sosyal yaşamına sunduğu katkılarla bilinen bir isimdi.",
-    "Mesleki kariyerine 1981 yılında Sofya Tıp Akademisi'nden birincilikle mezun olarak başlayan Hristu, ardından Atina'daki hastanelerde görev yaptı. Burada Dahiliye ve Diyabetoloji uzmanlıklarını tamamlayan Hristu, Acil Tıp alanında da önemli bir deneyime sahipti.",
-    "Hristos Hristu, 1990 yılında kurucuları arasında yer aldığı 'Elpis' Tıp Merkezi ile on yıllar boyunca sağlık hizmeti verdi. Tıbbi çalışmalarının yanı sıra Baf Tabipler Birliği'nin eski başkanlığını yürüten Hristu, aynı zamanda 'Eleftheri Skepsi' (Özgür Düşünce) Derneği'nin de başkanlığını yapmıştı.",
-    "Pazar sabahı her zamanki gibi yüzmek için Aşağı Baf'taki Belediye Hamamları bölgesine giden Hristu, kış yüzücüsü olarak biliniyordu. Ancak denize girmeden hemen önce aniden fenalaşarak yere yığıldı.",
-    "Olay yerinde bulunan ve aralarında doktorların da olduğu diğer yüzücüler, Hristu'ya ilk müdahaleyi yaparak onu hayata döndürmeye çalıştı. Yapılan tüm çabalara rağmen 72 yaşındaki doktor kurtarılamadı.",
-    "Hristos Hristu'nun kaybı, hem mesleki hem de sosyal alanda aktif bir rol üstlendiği Baf toplumunda büyük bir boşluk bıraktı. Hristu, tıp ve kültür alanındaki sorumluluklarıyla bölgenin tanınan simalarından biriydi."
-   ],
-   "n": [
-    "Baf sağlık camiasının önde gelen isimlerinden birinin ani vefatı, bölge halkı üzerinde büyük bir üzüntü yarattı.",
-    "Hristos Hristu'nun hem tıp dünyasındaki çalışmaları hem de sosyal sorumluluk projeleriyle Baf'ın toplumsal hafızasında önemli bir yeri bulunuyordu."
-   ],
-   "t": "2026-12-20T11:30:00.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/christou-iatrikos-sil.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-mm9ucy"
-   ]
-  },
-  {
-   "id": "gn-dtzqf1",
-   "kat": "Güney",
-   "b": "Limasol'da alkol tüketen iki 14 yaşındaki çocuk hastaneye kaldırıldı",
-   "s": "Limasol'da aşırı alkol tüketimi nedeniyle fenalaşan iki 14 yaşındaki çocuk tedavi altına alındı; olaylardan biriyle ilgili bir büfe hakkında soruşturma başlatıldı.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol kentinde, 14 yaşındaki iki çocuğun alkol tüketimi sonucu hastanelik olduğu iki ayrı olay polis tarafından soruşturuluyor. Dün akşam saatlerinde meydana gelen vakalarda, çocukların sağlık durumları nedeniyle hastaneye kaldırılmaları gerektiği bildirildi.",
-    "Polis ekipleri, gelen ihbarlar üzerine Limasol sokaklarında yaptıkları kontrollerde iki çocuğu tespit etti. İlk çocukta denge kaybı ve aşırı alkol belirtileri gözlemlenirken, ikinci çocuk baygın halde bulundu. Çocuklardan biri Limasol Genel Hastanesi'ne, diğeri ise özel bir kliniğe sevk edilerek tedavi altına alındı.",
-    "Yaşanan bu iki olayla ilgili olarak çocukların ailelerine ve Sosyal Refah Hizmetleri'ne derhal bilgi verildi. Yetkililer, çocukların sağlık durumlarının takibini sürdürürken, olayların arka planını aydınlatmak için çalışmalarına devam ediyor.",
-    "İlk vaka ile ilgili olarak, 14 yaşındaki çocuğun alkollü içeceği nasıl temin ettiği ve tükettiği konusundaki araştırmalar sürüyor. İkinci vakada ise çocuğun alkolü Limasol'daki bir büfeden satın aldığı tespit edildi. Bu durum üzerine, reşit olmayanlara alkol satışı ve dağıtımını düzenleyen ilgili yasalar çerçevesinde soruşturma başlatıldı.",
-    "Polis, reşit olmayanlara alkollü içecek satılmasının veya temin edilmesinin kesinlikle yasak olduğunu hatırlattı. İşletme sahiplerine ve sorumlulara, yasalara uyma ve müşterilerin yaş kontrollerini titizlikle yapma çağrısında bulunuldu.",
-    "Yetkililer, reşit olmayanların alkol tüketiminin ciddi sağlık riskleri taşıdığına dikkat çekti. Çocukların sağlık ve güvenliklerinin korunması adına toplumun tüm kesimlerinin sorumlu bir tutum sergilemesinin hayati önem taşıdığı vurgulandı."
-   ],
-   "n": [
-    "Reşit olmayan çocukların alkole erişiminin önlenmesi konusundaki yasal denetimlerin hayati önemini ortaya koymaktadır.",
-    "Alkolün çocuklar üzerindeki ani ve ağır sağlık etkileri konusunda ailelerin ve işletmelerin dikkatini çekmektedir.",
-    "İşletmelerin yaş kontrolü konusundaki yasal sorumluluklarının ihlal edilmesinin hukuki sonuçlarını hatırlatmaktadır."
-   ],
-   "t": "2026-12-20T11:24:41.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/asthenoforo.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-dtzqf1"
-   ]
-  },
-  {
-   "id": "gn-yaur93",
-   "kat": "Güney",
-   "b": "Limasol'da alkol tüketen iki 14 yaşındaki çocuk hastaneye kaldırıldı",
-   "s": "Limasol'da aşırı alkol tüketimi nedeniyle hastaneye kaldırılan iki 14 yaşındaki çocuktan birinin baygın halde bulunduğu bildirildi.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol şehrinde, aşırı alkol tüketimi nedeniyle iki 14 yaşındaki çocuk hastanelik oldu. Olayın ardından polis ekipleri, çocukların alkole nasıl ulaştığını belirlemek amacıyla geniş çaplı bir soruşturma başlattı.",
-    "Polis kaynaklarından edinilen bilgilere göre olaylar dün gece saatlerinde meydana geldi. İhbar üzerine harekete geçen ekipler, Limasol sokaklarında iki çocuğu tespit etti; çocuklardan birinin ayakta durmakta zorlandığı, diğerinin ise baygın halde olduğu görüldü.",
-    "Sağlık ekipleri tarafından müdahale edilen 14 yaşındaki çocuklar, Limasol Genel Hastanesi ve özel bir kliniğe sevk edilerek tedavi altına alındı. Olayla ilgili olarak çocukların ailelerine ve Sosyal Refah Hizmetleri birimlerine derhal bilgi verildi.",
-    "Yapılan ilk incelemelerde, çocuklardan birinin alkollü içeceği Limasol'daki bir büfeden satın aldığı tespit edildi. Diğer çocuğun alkole nasıl ulaştığına dair soruşturma ise halen devam ediyor.",
-    "Polis, reşit olmayanlara alkol satışı ve temini konusundaki yasal düzenlemelerin ihlal edilip edilmediğini araştırıyor. Konuyla ilgili açıklama yapan yetkililer, işletme sahiplerini yaş kontrolü yapmaları konusunda uyararak, alkolün çocuklar üzerindeki ciddi sağlık ve güvenlik risklerine dikkat çekti."
-   ],
-   "n": [
-    "Reşit olmayan çocukların alkole erişiminin kolaylığı ve denetim eksiklikleri konusunda ciddi soru işaretleri yaratıyor.",
-    "Alkolün çocuklar üzerindeki fiziksel ve hayati risklerini gözler önüne sererek, işletmelerin yasal sorumluluklarını hatırlatıyor."
-   ],
-   "t": "2026-12-20T11:23:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577878/alkool_methysmeni.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-yaur93"
-   ]
-  },
-  {
-   "id": "gn-2sjum9",
-   "kat": "Güney",
-   "b": "Lefkoşa'da bir kafeye baskın: 42,5 kilo kaçak nargile tütünü ele geçirildi",
-   "s": "Lefkoşa bölgesindeki bir kafeye düzenlenen operasyonda, vergilendirilmemiş 42,5 kilogram nargile tütünü ele geçirildi. İşletme sahibi, 15 bin Euro tutarındaki uzlaşma bedelini ödemesinin ardından serbest bırakıldı.",
-   "p": [
-    "Rum Gümrük Dairesi yetkilileri, Lefkoşa bölgesinde faaliyet gösteren bir kafeye operasyon düzenledi. 16 Aralık tarihinde gerçekleştirilen baskında, gümrük vergisi ödenmemiş 42,5 kilogram nargile tütünü ele geçirildi.",
-    "Gümrük Dairesi tarafından yapılan açıklamaya göre, operasyon Gümrük Müdürlüğü Soruşturma Birimi görevlileri tarafından alınan istihbaratın değerlendirilmesi sonucunda gerçekleştirildi. Yapılan aramalarda ele geçirilen tütün paketlerinin üzerinde yasal zorunluluk olan güvenlik ve izlenebilirlik işaretlerinin bulunmadığı tespit edildi.",
-    "Söz konusu tütün paketlerinin üzerinde, sigaranın zararlarına ilişkin Yunanca ve Türkçe dillerinde yer alması gereken uyarı ibarelerinin de bulunmadığı belirlendi. Tespit edilen tüm kaçak tütün ürünlerine el konuldu.",
-    "Operasyon kapsamında kafenin sahibi suçüstü yakalanarak gözaltına alındı. İşletme sahibi, olayla ilgili olarak 15 bin Euro tutarındaki uzlaşma bedelini ödemeyi kabul etti. Ödemenin yapılmasının ardından şahıs serbest bırakıldı."
-   ],
-   "n": [
-    "Kaçak tütün ürünlerinin piyasaya sürülmesinin önlenmesi ve vergi kayıplarının önüne geçilmesi açısından operasyon önem taşıyor.",
-    "Ürünlerin üzerinde yasal uyarıların bulunmaması, halk sağlığını korumaya yönelik denetimlerin ciddiyetini ortaya koyuyor."
-   ],
-   "t": "2026-12-20T11:20:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577876/narghile_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-2sjum9"
-   ]
-  },
-  {
-   "id": "gn-1146gjy",
-   "kat": "Güney",
-   "b": "Metehan sınır kapısında kaçak sigara operasyonu",
-   "s": "Metehan sınır kapısında bir takside yapılan aramada, 4 bin 600 adet gümrüksüz sigara ele geçirildi. Olayla ilgili 53 yaşındaki bir kadın gözaltına alındı.",
-   "p": [
-    "Rum Gümrük Dairesi görevlileri, 11 Aralık tarihinde Metehan sınır kapısında gerçekleştirdikleri rutin kontroller sırasında kaçakçılık girişimi tespit etti. Kuzeyden güneye geçiş yapan bir takside yapılan aramada, toplam 4 bin 600 adet gümrüksüz sigara ele geçirilerek el konuldu.",
-    "Söz konusu taksinin, beş kişilik İsrailli bir aileyi Larnaka Havalimanı'na götürmek üzere yola çıktığı belirtildi. Araçta bulunan 53 yaşındaki bir kadının bagajında yapılan detaylı incelemede, sigaraların gizlendiği ortaya çıkarıldı.",
-    "Ele geçirilen sigaraların 200'lük paketler halinde toplam 23 karton olduğu bildirildi. Gümrük yetkilileri, bu paketlerin üzerinde sigaranın zararlarına ilişkin zorunlu uyarıların bulunmadığını, ayrıca gerekli güvenlik ve takip özelliklerini taşımadığını açıkladı.",
-    "Olayın ardından suçüstü yakalanan 53 yaşındaki kadın gözaltına alındı ve bagajındaki kaçak ürünlere el konuldu. Kadın, bin 500 Euro tutarındaki uzlaşma bedelini kabul etmesinin ardından serbest bırakıldı."
-   ],
-   "n": [
-    "Sınır geçişlerinde gümrük mevzuatına aykırı ürün taşımanın yasal sonuçları hakkında uyarıcı nitelik taşımaktadır.",
-    "Güney Kıbrıs'a yönelik kaçakçılık faaliyetlerine karşı yürütülen denetimlerin ciddiyetini göstermektedir."
-   ],
-   "t": "2026-12-20T11:16:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577873/tsighara_resized_2.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1146gjy"
-   ]
-  },
-  {
-   "id": "gn-11654j9",
-   "kat": "Güney",
-   "b": "Lefkoşa'da bir kafeteryaya 15 bin euro kaçak nargile tütünü cezası",
-   "s": "Lefkoşa bölgesindeki bir kafeteryada ele geçirilen 42,5 kilogram kaçak nargile tütünü nedeniyle işletme sahibine 15 bin euro para cezası kesildi.",
-   "p": [
-    "Güney Kıbrıs'ta Rum Gümrük Dairesi ekipleri, Lefkoşa kazasında faaliyet gösteren bir kafeteryaya düzenledikleri operasyonda yüksek miktarda gümrüksüz nargile tütünü ele geçirdi. Operasyon sonucunda işletmeci hakkında yasal işlem başlatıldı.",
-    "Rum Başgümrük Soruşturma Birimi görevlileri, elde edilen istihbarat bilgilerini değerlendirmelerinin ardından 16 Aralık 2026 tarihinde söz konusu kafeterya binasına baskın gerçekleştirdi. Yapılan aramalarda işletme içerisinde gizlenmiş yüklü miktarda nargile tütünü tespit edildi.",
-    "Denetimlerde toplam ağırlığı 42 kilo 500 gram olan çeşitli paketlerde nargile tütününe el konuldu. Ele geçirilen paketlerin üzerinde sigara ve tütün ürünlerinin zararlarına dair Türkçe ve Yunanca uyarı yazılarının yer almadığı belirlendi.",
-    "Yetkililer, paketlerde ayrıca zorunlu olan güvenlik bandrolü ile benzersiz takip ve izlenebilirlik kodlarının bulunmadığını, bu durumun tütünlerin kaçak ve vergilendirilmemiş olduğunu kesinleştirdiğini bildirdi.",
-    "Olayın ardından işletme sahibi suçüstü yakalanarak gözaltına alındı. Şüphelinin davanın mahkeme dışı uzlaşma yoluyla çözülmesi yönündeki talebinin kabul edilmesi ve 15 bin euro tutarındaki cezayı ödemesinin ardından serbest bırakıldığı açıklandı."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta işletmelerdeki vergisiz ve kaçak tütün ürünlerine yönelik gümrük denetimlerinin sıkılaştırıldığını göstermektedir.",
-    "Gümrüksüz ve yasal standartlara uymayan tütün ürünleri bulunduran işletmecilerin ağır para cezalarıyla karşı karşıya kalacağını ortaya koymaktadır."
-   ],
-   "t": "2026-12-20T11:13:05.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kapnos-nargile.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-11654j9"
-   ]
-  },
-  {
-   "id": "gn-h1428b",
-   "kat": "Güney",
-   "b": "Baf Havalimanı'nda kaçak tütün ve sigara operasyonu",
-   "s": "Baf Havalimanı'nda Manchester'a gitmeye hazırlanan 35 yaşındaki bir İngiliz vatandaşı, valizinde 15 kiloya yakın tütün ve 3 binden fazla sigarayla yakalandı.",
-   "p": [
-    "Baf Havalimanı'nda 13 Aralık tarihinde gerçekleştirilen kontroller sırasında, İngiltere'nin Manchester şehrine gitmek üzere olan 35 yaşındaki bir İngiliz vatandaşı durduruldu. Gümrük Dairesi ekipleri tarafından yapılan değerlendirmeler sonucunda, şahsın valizlerinde yapılan aramada büyük miktarda vergisiz tütün ürünü ele geçirildi.",
-    "Yapılan detaylı incelemelerde, şahsın beraberinde 3 bin 160 adet sigara ile 14 kilo 975 gram sarma tütün taşıdığı tespit edildi. Söz konusu tütün ürünlerinin üzerinde, yasal mevzuat gereği bulunması zorunlu olan güvenlik işaretleri ve izlenebilirlik özelliklerinin yer almadığı belirlendi.",
-    "Olayın ardından suçüstü yakalanan 35 yaşındaki şahıs gözaltına alındı ve ertesi gün Baf Bölge Mahkemesi'ne çıkarıldı. Mahkeme, şahsın dört gün süreyle tutuklu kalmasına yönelik bir emir verdi.",
-    "Baf Gümrük Dairesi tarafından 18 Aralık tarihinde şahıs aleyhine cezai dava dosyalandı. Mahkeme süreci 21 Aralık Pazartesi günü saat 09.00'da başlayacak şekilde planlandı.",
-    "Yargı süreci devam ederken, sanığın davası sonuçlanana kadar polis gözetiminde tutuklu kalması yönünde bir talep sunuldu."
-   ],
-   "n": [
-    "Havalimanlarında gerçekleştirilen gümrük denetimlerinin kaçakçılıkla mücadeledeki kritik rolünü gözler önüne seriyor.",
-    "Yasal işaret ve izlenebilirlik standartlarını taşımayan tütün ürünlerinin ticaretine yönelik hukuki yaptırımların ciddiyetini vurguluyor."
-   ],
-   "t": "2026-12-20T11:12:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577871/tsighara_resized_1.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-h1428b"
    ]
   }
  ]
