@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-21T13:55:55.980Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-21T14:19:25.575Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-shogoi",
+   "kat": "Güney",
+   "b": "Editörler Birliği'nden Gazeteci Ioanna Mantzippa'ya Yönelik Saldırıya Tepki",
+   "s": "Editörler Birliği, avukat Hristos Kliridis'in gazeteci Ioanna Mantzippa'ya yönelik saldırılarını kınayarak, bu tutumun bir sansür ve kişisel tehdit olduğunu açıkladı.",
+   "p": [
+    "Editörler Birliği, Phileleftheros gazetesinin gazetecisi Ioanna Mantzippa'ya avukat Hristos Kliridis tarafından gerçekleştirilen provokasyonsuz saldırıyı kınadığını duyurdu. Birliğin yayımladığı açıklamada, söz konusu saldırının önleyici bir sansür biçimi olduğu ve meslektaşlarına yönelik dolaylı bir kişisel tehdit içerdiği vurgulandı.",
+    "Açıklamada, Hristos Kliridis'in Ioanna Mantzippa'ya yönelik sarf ettiği \"Kato Mylo'ya selamlar\" şeklindeki görünürde masum olan ifadenin tek bir anlam taşıdığı belirtildi. Bu ifadenin, \"Kimin olduğunu, nereli olduğunu biliyorum ve dikkat et!\" mesajını verdiğine dikkat çekildi.",
+    "Kıbrıs Editörler Birliği Yönetim Kurulu, tanınmış avukat Hristos Kliridis'in Ioanna Mantzippa'ya yönelik saldırısının tamamen adaletsiz, haksız ve meslek etiğine aykırı olduğunu savundu. Kurul, saldırının gerçekleşme biçimi ve kullanılan dil nedeniyle bunun bir sansür ve tehdit girişimi olduğunu değerlendirdi.",
+    "Söz konusu haberde Ioanna Mantzippa'nın gerçekleri çarpıtmadığı veya tahrif etmediği, yalnızca olayları olduğu gibi aktararak gazetecilik görevini yerine getirdiği ifade edildi. Birliğe göre, gazetecinin yayımladığı haberde hiçbir gerçek dışı bilgiye yer verilmedi.",
+    "Hristos Kliridis'in tepkisinin, haberde oğlunun adının geçmesi nedeniyle ortaya çıktığı belirtildi. Haberde Alexandros Kliridis, bir tanığın 30 bin avro karşılığında satın alınması ve tanığa etki etme davasında dört sanıktan biri olarak isimlendirilmişti.",
+    "Haberde kişisel verilerin ihlal edilmediği ve masumiyet karinesinin zedelenmediği savunuldu. Sanığın isminin daha önce hem babası tarafından hem de önceki haberlerde kamuoyuna açıklandığı, bu nedenle ismin belirtilmesinin haber değeri taşıdığı kaydedildi.",
+    "Editörler Birliği Yönetim Kurulu, bu tür davranışları şiddetle kınadığını ve gerekli gördüğü durumlarda müdahale edeceğini bildirdi. Ayrıca, haksız veya kötü niyetli davalara karşı (SLAPP) yasasının Rum Temsilciler Meclisi tarafından 24 Ocak 2026'da kabul edildiği ve 20 Mart 2026'da Resmi Gazete'de yayımlandığı hatırlatıldı."
+   ],
+   "n": [
+    "Basın özgürlüğüne yönelik tehditler ve sansür girişimleri gündeme geldi.",
+    "Gazetecilerin görevlerini yaparken karşılaştıkları kişisel tehditler ve hukuki baskılar tartışılıyor.",
+    "Güney Kıbrıs'ta yürürlüğe giren SLAPP yasasının önemi vurgulandı."
+   ],
+   "t": "2026-12-21T13:49:49.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kliridis.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-shogoi"
+   ]
+  },
   {
    "id": "gn-wak7fe",
    "kat": "Güney",
@@ -49,6 +75,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-qsda8m"
+   ]
+  },
+  {
+   "id": "gn-14m9ig0",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yenilenebilir enerji kullanımı Avrupa Birliği ortalamasının üzerine çıktı",
+   "s": "Eurostat verilerine göre, Güney Kıbrıs'ta ısıtma ve soğutma için kullanılan yenilenebilir enerji kaynaklarının oranı 2025 yılında yüzde 42,7'ye yükseldi.",
+   "p": [
+    "Pazartesi günü yayımlanan Eurostat verileri, Güney Kıbrıs'ta ısıtma ve soğutma amacıyla kullanılan yenilenebilir enerji kaynaklarının (YEK) payını ortaya koydu. 2025 yılı itibarıyla bu oran yüzde 42,7 olarak kaydedildi.",
+    "Söz konusu veri, 2024 yılına kıyasla yüzde 0,4'lük bir artış yaşandığını gösteriyor. Güney Kıbrıs'taki bu oran, 2025 yılında yüzde 28 olan Avrupa Birliği ortalamasından yüzde 14,7 daha yüksek seviyede gerçekleşti.",
+    "Avrupa Birliği genelinde toplam brüt nihai enerji tüketimi içindeki yenilenebilir enerji kaynaklarının payı ise yüzde 26,6 olarak belirlendi. Bu oran, 2024 yılından bu yana yüzde 1,4 oranında bir artış gösterdi.",
+    "Eurostat tarafından paylaşılan bilgilere göre, mevcut durum Avrupa Birliği'nin 2030 yılı için belirlediği yüzde 42,5'lik hedefin gerisinde kalıyor. Bu hedefe ulaşabilmek için 2026 ile 2030 yılları arasındaki dönemde yıllık ortalama yüzde 3,2'lik bir artış sağlanması gerekiyor.",
+    "Yenilenebilir enerji kaynaklarının kullanımında en yüksek pay yüzde 67,4 ile İsveç'te kaydedildi. İsveç'teki bu yüksek oranın temelinde katı biyokütle, hidroelektrik ve rüzgar enerjisi kullanımı yer alıyor.",
+    "Finlandiya, katı biyokütle, rüzgar ve hidroelektrik gücüyle yüzde 54,1'lik oranla ikinci sırada yer aldı. Diğer yandan, yenilenebilir enerji kullanımında en düşük paylar yüzde 14,9 ile Belçika ve yüzde 16,9 ile Slovakya'da görüldü."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın ısıtma ve soğutma enerjisinde AB ortalamasını belirgin şekilde aşması.",
+    "Avrupa Birliği'nin 2030 yılına kadar ulaşmayı hedeflediği enerji dönüşüm hedefleri ve mevcut durum.",
+    "Ülkeler arasındaki yenilenebilir enerji kaynaklarına erişim ve kullanım oranlarındaki farklılıklar."
+   ],
+   "t": "2026-12-21T13:38:14.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2021/01/comment-ellinas-Development-of-renewables-around-the-East-Med-will-receive-a-boost.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-14m9ig0"
    ]
   },
   {
@@ -5136,51 +5187,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-h1428b"
-   ]
-  },
-  {
-   "id": "gn-lzrnn7",
-   "kat": "Güney",
-   "b": "Lefkoşa'da bir kafeye 42 kilogram kaçak nargile tütünü nedeniyle 15 bin Euro ceza",
-   "s": "Lefkoşa bölgesindeki bir kafeteryada yapılan denetimlerde, vergilendirilmemiş 42,5 kilogram nargile tütünü ele geçirildi.",
-   "p": [
-    "Lefkoşa bölgesinde faaliyet gösteren bir kafeteryaya, vergilendirilmemiş nargile tütünü bulundurduğu gerekçesiyle 15 bin Euro tutarında idari para cezası kesildi. Söz konusu işlem, Rum Gümrük Dairesi ekiplerinin yürüttüğü denetimler sonucunda gerçekleştirildi.",
-    "Gümrük Dairesi'nden yapılan açıklamaya göre, 16 Aralık tarihinde Gümrük Müdürlüğü Soruşturma Birimi görevlileri, ellerindeki istihbaratı değerlendirerek Lefkoşa bölgesindeki bir kafeteryaya baskın düzenledi. Yapılan aramalarda, işletmede büyük miktarda vergilendirilmemiş nargile tütünü tespit edildi.",
-    "Ele geçirilen ve el konulan tütün paketlerinin toplam ağırlığının 42 kilogram 500 gram olduğu belirlendi. Söz konusu tütün paketlerinin üzerinde, sigaranın zararlarına ilişkin Türkçe ve Yunanca uyarı ibarelerinin bulunmadığı saptandı.",
-    "Ayrıca paketlerde, ürünlerin yasal yollarla ithal edildiğini gösteren güvenlik işaretleri ve benzersiz izlenebilirlik kodlarının da eksik olduğu görüldü. Bu bulgular, tütün ürünlerinin gümrük vergisi ödenmeden ülkeye sokulduğunu kanıtlar nitelikte değerlendirildi.",
-    "Kafeterya sahibi, suçüstü hükümleri kapsamında gözaltına alındı. Daha sonra işletme sahibinin sunduğu uzlaşma talebinin kabul edilmesi üzerine, 15 bin Euro tutarındaki cezanın ödenmesiyle birlikte şahıs serbest bırakıldı."
-   ],
-   "n": [
-    "Kaçak tütün ürünlerinin piyasaya sürülmesinin önlenmesi ve halk sağlığının korunması açısından denetimlerin önemi vurgulanıyor.",
-    "Gümrük mevzuatına aykırı hareket eden işletmelere uygulanan ağır para cezaları, yasadışı ticaretle mücadelede caydırıcı bir unsur oluşturuyor."
-   ],
-   "t": "2026-12-20T11:11:01.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/KAPNIKA-CAFE-NICOSIA_16122026.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-lzrnn7"
-   ]
-  },
-  {
-   "id": "gn-1inpnfz",
-   "kat": "Güney",
-   "b": "Larnaka Havalimanı'nda kaçak tütün operasyonu",
-   "s": "Larnaka Havalimanı'nda Londra'ya gitmeye hazırlanan 73 yaşındaki bir İngiliz kadının valizinde çok miktarda kaçak tütün ürünü ele geçirildi.",
-   "p": [
-    "Larnaka Havalimanı'nda 16 Aralık tarihinde gerçekleştirilen kontroller sırasında, Londra'ya seyahat etmeye hazırlanan 73 yaşındaki İngiliz uyruklu bir kadın yolcunun valizinde kaçak tütün ürünleri tespit edildi. Rum Gümrük Dairesi tarafından yapılan açıklamaya göre, söz konusu şahıs hakkında istihbarat değerlendirmesi yapıldıktan sonra operasyon başlatıldı.",
-    "Yapılan detaylı aramada, yolcunun valizinde toplam 800 adet sigara ile 6,4 kilogram sarma tütün bulundu. Ele geçirilen bu ürünlerin üzerinde, yasal mevzuatın zorunlu kıldığı güvenlik işaretleri ve izlenebilirlik etiketlerinin bulunmadığı belirlendi.",
-    "Olayın ardından 73 yaşındaki kadın, suçüstü hükümleri gereğince gözaltına alındı. Kadının beraberindeki valiz ve içerisindeki tütün ürünlerine gümrük yetkilileri tarafından el konuldu.",
-    "Gümrük Dairesi, şüphelinin uzlaşma talebinin kabul edildiğini duyurdu. 2 bin 200 Euro tutarındaki uzlaşma bedelini ödeyen İngiliz kadın, işlemlerinin tamamlanmasının ardından serbest bırakıldı."
-   ],
-   "n": [
-    "Havalimanlarında gümrük denetimlerinin kaçakçılıkla mücadeledeki kritik rolünü gözler önüne seriyor.",
-    "Yasal etiket ve güvenlik işareti taşımayan tütün ürünlerinin ticaretine yönelik uygulanan idari yaptırımların caydırıcılığına dikkat çekiyor."
-   ],
-   "t": "2026-12-20T11:09:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577869/tsighara_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1inpnfz"
    ]
   }
  ]
