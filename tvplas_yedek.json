@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-21T10:06:35.822Z",
+ "guncel": "2026-12-21T10:23:10.901Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-ge0i3p",
+   "kat": "Güney",
+   "b": "Dimitris Baros yeni partisi HOK'u kurduğunu açıkladı",
+   "s": "Geçtiğimiz hafta Rum Temsilciler Meclisi'nde yaşanan gerginlik sonrası Doğrudan Demokrasi partisinden ayrılan Dimitris Baros, Hristiyan Ortodoks Partisi'ni kurduğunu duyurdu.",
+   "p": [
+    "Dimitris Baros, yeni bir siyasi oluşum kuracağını kamuoyuna ilan etti. Geçtiğimiz Perşembe günü Rum Temsilciler Meclisi'nde yaşanan gerginliklerin ardından Doğrudan Demokrasi partisinden ayrılan Baros, bundan sonraki siyasi yol haritasını paylaştı.",
+    "Baros'un kurduğu yeni siyasi oluşumun ismi 'Hristiyan Ortodoks Partisi' olarak belirlendi. Partinin kısaltması ise 'HOK' olarak açıklandı.",
+    "Bağımsız milletvekili olarak görevine devam eden Baros, Doğrudan Demokrasi partisinden istifasına yol açan olaylarla ilgili dikkat çekici bir açıklama yaptı. Baros, yaşananlar için 'hiç kimseye kocaman bir özür' borçlu olmadığını ifade etti.",
+    "Sosyal medya üzerinden destekçilerine seslenen Baros, 'Kardeşlerim, Güney Kıbrıs'ın Hristiyan Ortodoksları toplanın, çünkü önümüzde uzun bir yol ve yakacak yakıtımız var' ifadelerini kullandı. Baros ayrıca, partisinin isminin giydiği takım elbisesi gibi 'bembeyaz' olduğunu vurguladı."
+   ],
+   "n": [
+    "Rum parlamentosundaki siyasi dengelerin değişmesi ve yeni bir partinin kurulması.",
+    "Bağımsız bir milletvekilinin meclis içindeki gerginlik sonrası aldığı radikal karar.",
+    "Dini temelli siyasi söylemlerin Güney Kıbrıs siyasetindeki yansımaları."
+   ],
+   "t": "2026-12-21T10:09:05.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-323.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-ge0i3p"
+   ]
+  },
   {
    "id": "gn-2ip9x8",
    "kat": "Güney",
@@ -24,6 +47,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-2ip9x8"
+   ]
+  },
+  {
+   "id": "gn-9ifxzw",
+   "kat": "Güney",
+   "b": "Baf Milletvekili Dimitris Baros yeni bir siyasi parti kuruyor",
+   "s": "Geçtiğimiz hafta Rum Temsilciler Meclisi'nde yaşanan olayların ardından Doğrudan Demokrasi hareketinden ayrılan Baf Milletvekili Dimitris Baros, Hristiyan Ortodoks Partisi'ni kurduğunu duyurdu.",
+   "p": [
+    "Baf Milletvekili Dimitris Baros, sosyal medya hesapları üzerinden paylaştığı bir video aracılığıyla yeni bir siyasi oluşumun temellerini attığını açıkladı. Baros, 'Hristiyan Ortodoks Partisi' (HOK) adını verdiği yeni partisinin kuruluşunu kamuoyuna duyurdu.",
+    "Bu gelişme, Baros'un geçtiğimiz hafta Rum Temsilciler Meclisi'nde yaşanan olayların ardından Doğrudan Demokrasi hareketiyle yaşadığı kopuşun hemen ardından geldi. Söz konusu olaylar, milletvekilinin partisiyle olan bağlarının tamamen kopmasına neden olmuştu.",
+    "Baros, yayınladığı videoda oldukça dikkat çekici ifadeler kullandı. 'Son dönemde kamuoyuna yansıyanlardan sonra, hiç kimseden özür dilemek istemiyorum' diyen Baros, yeni siyasi hareketinin adını bu şekilde ilan etti.",
+    "Milletvekilinin bu çıkışı, siyasi arenada yeni bir tartışma başlattı. Hristiyan Ortodoks kimliğini merkeze alan yeni partinin, önümüzdeki süreçte nasıl bir siyasi yol izleyeceği merak konusu oldu."
+   ],
+   "n": [
+    "Rum Temsilciler Meclisi'ndeki siyasi dengelerin değişebileceğine işaret ediyor.",
+    "Dimitris Baros'un yeni partisiyle nasıl bir ideolojik hat izleyeceği, Güney Kıbrıs'taki sağ siyasetin geleceği açısından önem taşıyor."
+   ],
+   "t": "2026-12-21T10:05:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/578378/mparos_xristos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-9ifxzw"
    ]
   },
   {
@@ -5140,54 +5185,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-11ytmmp"
-   ]
-  },
-  {
-   "id": "gn-11lvk5d",
-   "kat": "Güney",
-   "b": "Lefkoşa Belediyesi'nden kentsel dönüşüm hamlesi: Airbnb ve konut politikalarında yeni dönem",
-   "s": "Lefkoşa Belediyesi, konut krizini çözmek ve şehir dokusunu korumak amacıyla Airbnb kısıtlamaları, boş konut vergisi ve yeni yapılaşma kurallarını içeren kapsamlı bir plan hazırladı.",
-   "p": [
-    "Lefkoşa Belediyesi, şehirdeki yerleşim alanlarının genişletilmesine neredeyse tamamen son vermeyi hedefleyen yeni bir plan önerisi sundu. Mevcut yerleşim bölgelerinin 253 bin 902 kişiyi barındırma kapasitesine sahip olduğunu vurgulayan belediye, şehir sınırları içerisinde 9 bin 861 konutun boş durduğunu veya geçici amaçlarla kullanıldığını belirtti.",
-    "Belediye yönetimi, atıl durumdaki gayrimenkuller için özel bir vergi uygulanmasını talep ediyor. Ayrıca, kısa dönemli kiralama platformu olan Airbnb gibi uygulamalara yüzde 2 ile yüzde 5 arasında bir sınır getirilmesi ve eski mahallelerin dokusunu korumak adına çok katlı binalara kısıtlamalar getirilmesi planlanıyor.",
-    "Dikkat çeken bir diğer öneri ise uygun fiyatlı konut üretimi için sağlanan yüzde 45'e varan ek inşaat hakkı teşvikinin askıya alınması oldu. Lefkoşa Belediyesi, bu teşvikin mahalle yapısına ve kamu altyapısına zarar verdiğini savunarak, müteahhitlerin ek inşaat hakkını bir mülkte kullanıp uygun fiyatlı konutları başka bir bölgede yapmasına karşı çıkıyor.",
-    "Belediye, uygun fiyatlı konutların serbest piyasadaki dairelerle aynı apartmanlarda yer alması gerektiğini savunuyor. Ayrıca, yeni alışveriş merkezlerinin açılmasına veya mevcut olanların genişletilmesine yönelik izinlerin durdurulması da öneriler arasında yer alıyor.",
-    "Lefkoşa Belediyesi, bu kısıtlamaların yanı sıra sınır bölgelerinde ve ana ulaşım aksları üzerinde kalkınmayı teşvik edecek yeni düzenlemeler yapılmasını istiyor. Şehirdeki konut arzının verimli kullanılması hedeflenirken, son nüfus sayımına göre mevcut kapasitenin ihtiyacın çok üzerinde olduğu verilerle ortaya konuyor."
-   ],
-   "n": [
-    "Şehirdeki boş konutların ekonomiye kazandırılması ve kira fiyatlarının dengelenmesi hedefleniyor.",
-    "Mahalle dokusunun korunması ve altyapı üzerindeki yükün azaltılması amaçlanıyor.",
-    "Konut politikalarında daha adil ve sürdürülebilir bir yapı oluşturulması planlanıyor."
-   ],
-   "t": "2026-12-20T04:03:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/577464/shutterstock_2319577577.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-11lvk5d"
-   ]
-  },
-  {
-   "id": "gn-136soz0",
-   "kat": "Güney",
-   "b": "AKEL'de başkanlık seçimleri için aday arayışı hızlanıyor",
-   "s": "Güney Kıbrıs'ta ana muhalefet partisi AKEL, yaklaşan başkanlık seçimleri için aday belirleme sürecini başlatıyor ve olası iş birlikleri için temaslarını sürdürüyor.",
-   "p": [
-    "AKEL yönetimi, başkanlık seçimlerine yönelik aday belirleme sürecini hızlandırma kararı aldı. Parti Sekreterliği, yıl sonuna kadar ilk toplantısını gerçekleştirerek isimler üzerindeki tartışmaları başlatacak ve ardından konuyu yeni yılın başında Siyasi Büro'nun gündemine taşıyacak.",
-    "Parti, ALMA ve VOLT gibi oluşumlardan gelen iş birliği talepleriyle karşı karşıya kalırken, EDEK ve Çevreciler Hareketi ile de ilk temaslarını gerçekleştirdi. AKEL Genel Sekreteri Stefanos Stefanu, geçtiğimiz Perşembe günü EDEK ve Çevreciler liderlikleriyle bir araya gelerek seçimlere yönelik görüş alışverişinde bulundu.",
-    "EDEK'in yeni yönetimi, seçim kararlarını kolektif bir süreçle almayı hedefliyor ve bu nedenle nihai kararların Şubat veya Mart ayına sarkabileceği belirtiliyor. AKEL ise bu sürece dahil olmakla birlikte, parti içi süreçlerini bekletmeden ilerletmeyi ve daha sonra diğer partilerin de bu iş birliği eksenine katılmasına açık kapı bırakmayı planlıyor.",
-    "Aday listesinde ismi öne çıkan isimlerden biri ekonomist Tasos Yiasemidis olarak dikkat çekiyor. Parti yönetimi, Yiasemidis'in EDEK ile kurulabilecek bir iş birliğinde kilit rol oynayabileceğini değerlendiriyor. Öte yandan, ALMA ve VOLT tarafından önerilen Leto Kariolu ve Stavros Zenios isimleri de masada bulunsa da, AKEL yönetiminin bu isimlere karşı temkinli olduğu gözlemleniyor.",
-    "Parti içinde bazı çevreler, Odiseas Mihailidis'in desteklenmesi gerektiğini savunsa da, Mihailidis'in parti destekli bir adaylığa sıcak bakmadığı biliniyor. Ayrıca, eski Kıbrıs Üniversitesi Rektörü Tasos Hristofidis'in ismi de bazı çevrelerce yeniden gündeme getirildi, ancak bu ismin şu an için parti sekreterliğinin öncelikli gündeminde olmadığı ifade ediliyor.",
-    "AKEL kaynakları, 2023 seçimlerinde Andreas Mavroyannis örneğinde olduğu gibi, adayların kısa sürede halk tarafından benimsenebileceğini hatırlatıyor. Parti yönetimi, aday belirleme sürecini diğer partilerle olan diyalogları tüketmeden sonuçlandırmamayı ve geniş tabanlı bir uzlaşı sağlamayı hedefliyor."
-   ],
-   "n": [
-    "AKEL'in aday tercihi, Güney Kıbrıs'taki siyasi dengeleri ve olası seçim ittifaklarını doğrudan etkileyecek.",
-    "Partinin EDEK ve diğer küçük partilerle kuracağı iş birliği, seçim yarışındaki oy dağılımını belirleyecek kritik bir faktör olarak görülüyor."
-   ],
-   "t": "2026-12-20T04:02:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Mavrogiannis-stefanos-giasemides.jpeg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-136soz0"
    ]
   }
  ]
