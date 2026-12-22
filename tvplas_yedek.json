@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-21T22:50:12.297Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-22T00:53:16.380Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
   {
    "id": "gh-1pvf4kh",
@@ -144,6 +144,28 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "1tnftl6"
+   ]
+  },
+  {
+   "id": "gh-1u6ls07",
+   "kat": "Kıbrıs",
+   "b": "Akyazı'da Kıbrıs Gazisi Müslüm Temiz Evinde Ölü Bulundu",
+   "s": "Sakarya'nın Akyazı ilçesinde yaşayan Kıbrıs Gazisi Müslüm Temiz, evinde ölü olarak bulundu.",
+   "p": [
+    "Akyazı ilçesinde üzücü bir olay meydana geldi. Müslüm Temiz isimli vatandaş, ikamet ettiği evde ölü olarak bulundu.",
+    "Hayatını kaybeden kişinin Kıbrıs Gazisi olduğu belirtildi. Müslüm Temiz'in cansız bedenine kendi evinde ulaşıldı.",
+    "Yaşanan bu acı gelişme, bölgede derin bir üzüntü yarattı. Kıbrıs Gazisi Müslüm Temiz'in vefat haberi öğrenildi.",
+    "Olayın gerçekleştiği yer Akyazı olarak kaydedildi. Müslüm Temiz'in evinde ölü bulunmasıyla ilgili süreç yaşandı."
+   ],
+   "n": [
+    "Bir Kıbrıs Gazisinin hayatını kaybetmiş olması.",
+    "Akyazı ilçesinde meydana gelen vefat haberi."
+   ],
+   "t": "2026-12-21T20:15:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.aKOe2I71Xhu82E2MQ0-x4w&pid=News",
+   "gk": "Fotoğraf: T54",
+   "u": [
+    "1u6ls07"
    ]
   },
   {
@@ -721,6 +743,32 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-bhgibm"
+   ]
+  },
+  {
+   "id": "gh-1uq4wf6",
+   "kat": "Kıbrıs",
+   "b": "Cumhurbaşkanı Erdoğan: Türkiye Küresel Siyasetteki Ağırlığını Artırıyor",
+   "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kabine Toplantısı sonrası yaptığı açıklamalarda Türkiye'nin küresel diplomasideki konumuna, Avrupa ile ekonomik ilişkilere ve yeni bütçe düzenlemelerine değindi.",
+   "p": [
+    "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi’nde gerçekleştirilen Kabine Toplantısı'nın ardından gündeme dair değerlendirmelerde bulundu. Van'da meydana gelen depremlerle ilgili bilgi veren Erdoğan, il genelinde elektrik, iletişim ve ulaşım konusunda herhangi bir olumsuzluk yaşanmadığını belirtti. Devletin tüm birimleriyle Vanlı vatandaşların yanında olduğunu vurguladı.",
+    "G20 zirvesine değinen Cumhurbaşkanı Erdoğan, küresel ekonomik meselelerin ele alındığı bu platformda Türkiye'nin hak ve menfaatlerini kararlılıkla savunduklarını ifade etti. Batılı ülkelerin, yükselen ekonomiler karşısında rekabet güçlerini kaybettikleri için serbest ticaretin kurallarını değiştirmeye çalıştıklarını dile getirdi.",
+    "\"Made in Europe\" yaklaşımının Türkiye'yi dışlamasının Avrupa'nın sorunlarını çözmeyeceğini, aksine yeni sorunlar yaratacağını belirten Erdoğan, tedarik zincirlerini çeşitlendirmekten bahsederken entegre sanayi ve lojistik altyapısı olan bir ülkenin dışlanmasının siyasi bir karar olduğunu söyledi. Avrupa'nın güvenlik için Türkiye'ye başvururken ekonomik politikalarda dışlayıcı davranmasının kabul edilemez olduğunu ekledi.",
+    "Yanlış yoldan dönüleceğine dair inancını koruduğunu belirten Erdoğan, müzakereler sonucunda aklıselimin galip gelmesini umduğunu ifade etti. Ancak yanlışta ısrar edilmesi durumunda, Gümrük Birliği'nden doğan hakların ve sanayi menfaatlerinin korunmasında tereddüt etmeyeceklerini söyledi. Savunma sanayisindeki engellerin nasıl sıçrama tahtasına dönüştürüldüğünü hatırlatarak, gerekirse yeni bir rota çizip daha güçlü şekilde devam edeceklerini belirtti.",
+    "ABD Başkanı Trump'ın F-35 uçakları konusundaki yaklaşımının oldukça müspet olduğunu kaydeden Erdoğan, bu meselenin artık geride bırakılmasını istediklerini açıkladı. Miami'deki gözlemlerine dayanarak, \"Türkiye artık farklı bir ligin oyuncusu haline geliyor. Diplomasi deyince akıllarına sadece taviz ve teslimiyet gelenler bu gerçeği kabullenmeseler de Türkiye, küresel siyasetteki ağırlığını artırıyor\" şeklinde konuştu.",
+    "Tüm ülkelerin, dost veya rakip fark etmeksizin Türkiye'nin ulusal çıkarları için neler yapabileceğini bildiğini söyleyen Erdoğan, bunu idrak etmeyenlerin sadece Türkiye'deki bir kısım muhalefet olduğunu savundu. Muhalefetin akademisyenleri, gazetecileri ve siyasetçileriyle birlikte ülkenin tökezlemesine umut bağlamasını ve diplomatik kazanımlardan rahatsız olmasını büyük bir talihsizlik olarak nitelendirdi.",
+    "2027 bütçesinin, sıcak çatışmaların ekonomileri zorladığı bir dönemde toplumun beklentilerini karşılayan sosyal yönü güçlü bir bütçe olduğunu belirten Erdoğan, Aile ve Gençlik Fonu'ndaki kredi artışlarını açıkladı. Ocak ayından itibaren 18-25 yaş arası için 250 bin lira olan kredi miktarının 300 bin liraya, 26-29 yaş arası için 200 bin lira olan tutarın ise 250 bin liraya yükseltildiğini duyurdu."
+   ],
+   "n": [
+    "Türkiye'nin küresel diplomasideki yükselen konumu ve ABD ile F-35 sürecindeki son durum.",
+    "Avrupa Birliği'nin \"Made in Europe\" politikasına karşı Türkiye'nin ekonomik ve sanayi haklarını koruma kararlılığı.",
+    "2027 bütçesi kapsamında gençlere yönelik kredi miktarlarındaki artışlar."
+   ],
+   "t": "2026-12-21T17:14:13.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.IWjNJBOF89XJajq1Smkc2g&pid=News",
+   "gk": "Fotoğraf: Havadis",
+   "u": [
+    "1uq4wf6"
    ]
   },
   {
@@ -5214,53 +5262,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1l0l17q"
-   ]
-  },
-  {
-   "id": "gn-m42njh",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yabancı çalışanların ülkelerine gönderdiği para 1 milyar doları aştı",
-   "s": "Eurostat verilerine göre Güney Kıbrıs, 2025 yılında yabancı çalışanların ülkelerine gönderdiği havaleler nedeniyle Avrupa Birliği'nde en yüksek kişisel transfer açığı veren ülke oldu.",
-   "p": [
-    "Eurostat tarafından açıklanan verilere göre, 2025 yılı içerisinde Güney Kıbrıs'tan yurt dışına gönderilen havaleler 1 milyar doları aşarak rekor kırdı. Ülke, üçüncü ülkelere yapılan kişisel transferlerdeki açık oranıyla Avrupa Birliği genelinde ilk sırada yer aldı. Net açığın gayrisafi yurt içi hasılanın (GSYH) yüzde 0,8'ine ulaşması, Güney Kıbrıs ekonomisinin yabancı iş gücü için bir çekim merkezi haline geldiğini ancak bu kişilerin kazançlarını kendi ülkelerine aktardığını gösteriyor.",
-    "Son on yıllık süreçte özel transfer çıkışları yüzde 73,8 oranında artış gösterdi. 2016 yılında 628 milyon dolar olan bu rakam, 2025 itibarıyla 1,09 milyar dolara yükseldi. Güney Kıbrıslı işverenlerin kalıcı ikametgahı olmayan çalışanlara ödediği maaşlarda da dikkat çekici bir artış yaşandı. Bu ödemeler 2025 yılında 378 milyon euroya çıkarak bir önceki yıla göre yüzde 28,2'lik bir artış kaydetti; bu rakam 2019 yılındaki 119 milyon euroluk seviyenin üç katından fazlasına tekabül ediyor.",
-    "Güney Kıbrıs'taki turizm, gastronomi, inşaat ve evde bakım gibi sektörlerdeki personel açığı, büyük oranda üçüncü ülke vatandaşları tarafından karşılanıyor. Söz konusu kazançlar ağırlıklı olarak Filipinler, Hindistan, Nepal, Sri Lanka ve Vietnam gibi Asya ülkeleri ile Romanya ve Bulgaristan gibi Doğu Avrupa devletlerine gönderiliyor. Güney Kıbrıs'ta maaşlara ayrılan her 100 euronun 2,33 eurosu mevsimlik veya kısa süreli çalışanlara gidiyor.",
-    "Eurostat verileri Avrupa'yı iki farklı kategoriye ayırıyor. Hırvatistan, Letonya ve Romanya gibi ülkeler, göçmenlerin gönderdiği paralar sayesinde ekonomilerine önemli katkı sağlarken, Güney Kıbrıs ve Yunanistan gibi ülkeler yüksek miktarda nakit çıkışıyla karşı karşıya kalıyor. Yunanistan, Filipinli çalışanlara yaptığı 900 milyon euroluk ödeme ile Güney Kıbrıs'a benzer bir tablo çizse de, ekonomisinin büyüklüğü nedeniyle bu durumun etkilerini daha hafif hissediyor.",
-    "Bu durum, Güney Kıbrıs'ın üretim modelindeki köklü değişimi de yansıtıyor. Yurt dışına çıkan yüz milyonlarca euro, yerel tüketimden ve piyasadan çekilen bir likidite kaybı anlamına geliyor. Öte yandan ekonomistler, otelcilik, inşaat ve tarım gibi sektörlerin, yerel iş gücü arzındaki yetersizlik ve nüfusun yaşlanması nedeniyle bu yabancı çalışanlar olmadan faaliyetlerini sürdüremeyeceğini belirtiyor.",
-    "Gelecek yıllar için temel hedef, havaleleri kısıtlamaktan ziyade yerel katma değeri artırmak olarak görülüyor. Uzmanlar, yüksek uzmanlık gerektiren sektörlere geçişin, teknoloji yatırımlarının ve ülkede yatırım yapıp tüketen yüksek gelirli çalışanların çekilmesinin, Güney Kıbrıs'ın ekonomik dengesini koruması için anahtar rol oynayacağını vurguluyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın GSYH'sinin önemli bir kısmının yurt dışına transfer edilmesi, ülkenin cari işlemler dengesi üzerinde baskı oluşturuyor.",
-    "Turizm ve inşaat gibi temel sektörlerin yabancı iş gücüne olan bağımlılığı, yerel ekonominin sürdürülebilirliği açısından kritik bir veri sunuyor.",
-    "Yerel tüketimden çekilen bu likidite, Güney Kıbrıs'ın ekonomik büyüme stratejilerinin yeniden değerlendirilmesi gerekliliğini ortaya koyuyor."
-   ],
-   "t": "2026-12-21T04:03:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2024/12/ergazomenoi-misthoi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-m42njh"
-   ]
-  },
-  {
-   "id": "gh-6ltf3q",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs'ta müzik ziyafeti",
-   "s": "Kıbrıs'ta gerçekleşen etkinlik, izleyicilere unutulmaz anlar yaşatarak büyük bir coşkuya sahne oldu.",
-   "p": [
-    "21 Aralık 2026 tarihinde Kıbrıs'ta düzenlenen etkinlik, bölgedeki müzikseverleri bir araya getirdi. Sabah saatlerinde başlayan hareketlilik, gün boyu devam ederek katılımcılara keyifli anlar sundu.",
-    "Etkinlik alanını dolduran kalabalık, sahne performanslarıyla büyük bir coşku yaşadı. Kıbrıs halkının yoğun ilgi gösterdiği organizasyon, bölgedeki kültürel atmosferi hareketlendirdi.",
-    "Sanatçıların sahne aldığı anlarda izleyiciler şarkılara eşlik ederek eğlenceli vakit geçirdi. Performanslar, katılımcılar tarafından büyük bir beğeniyle karşılandı.",
-    "Kıbrıs'ın farklı noktalarından gelen vatandaşlar, etkinliğin düzenlenmesinden duydukları memnuniyeti dile getirdi. Organizasyon, bölgedeki sosyal yaşamın canlılığını bir kez daha gözler önüne serdi."
-   ],
-   "n": [
-    "Bölgedeki kültürel etkinliklerin devamlılığı açısından önem taşıyor.",
-    "Yerel halkın sosyal etkileşimini ve eğlence ihtiyacını karşılayan bir organizasyon niteliğinde."
-   ],
-   "t": "2026-12-21T04:02:20.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.ALP_-iSG7y2GsSr9RmnGDQ&pid=News",
-   "gk": "Fotoğraf: Sabah",
-   "u": [
-    "6ltf3q"
    ]
   }
  ]
