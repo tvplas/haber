@@ -1,7 +1,97 @@
 {
- "guncel": "2026-12-22T17:05:27.637Z",
+ "guncel": "2026-12-22T17:23:28.624Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1cehr23",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik fiyatları bir yılda yüzde 20 arttı",
+   "s": "Rum Elektrik Kurumu, artan akaryakıt maliyetleri nedeniyle hanelerin bir yıl öncesine göre elektriğe yaklaşık yüzde 20 daha fazla ödediğini açıkladı.",
+   "p": [
+    "Güney Kıbrıs'ta haneler, bir yıl öncesine kıyasla elektrik için yaklaşık yüzde 20 daha fazla ödeme yapıyor. Bu durum, Rum Elektrik Kurumu (EAC) sözcüsü tarafından Salı günü kamuoyuna duyuruldu.",
+    "Christina Papadopoulou basına yaptığı açıklamada, fiyat artışının arkasındaki ana nedenin santrallerde kullanılan ağır fuel-oil gibi akaryakıt maliyetlerindeki büyük sıçrama olduğunu belirtti. İki ayda 800 kilovatsaat tüketen tipik bir hanenin mayıs ayında 215 euro ödediğini hatırlatan Papadopoulou, bu tutarın şimdi yaklaşık 275 euroya ulaştığını ifade etti.",
+    "Akaryakıt maliyetlerinde bir miktar rahatlama görülmesine rağmen, Rum Elektrik Kurumu'nun aralık ayı tarifesi KDV dahil kilovatsaat başına 34 sente denk geliyor. Papadopoulou, ocak ayında hanehalkı faturalarında biraz daha düşüş beklenildiğini dile getirdi. Kilovatsaat başına düşen ücretin küresel petrol fiyatı dalgalanmalarıyla doğrudan bağlantılı olduğunu vurgulayan sözcü, son altı ayda yakıt teslimatları için yaklaşık yüzde 20 daha fazla ödeme yapmak zorunda kaldıklarını kaydetti."
+   ],
+   "n": [
+    "Elektrik faturalarındaki yüzde 20'lik artışın bütçelere yansıması,",
+    "KDV indirimlerinin ve özel tarifelerin hanehalkı üzerindeki etkileri,",
+    "Küresel akaryakıt fiyatlarının yerel enerji maliyetlerine doğrudan etkisi."
+   ],
+   "t": "2026-12-22T17:09:23.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/electricity.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1cehr23"
+   ]
+  },
+  {
+   "id": "gn-1r8cjxo",
+   "kat": "Güney",
+   "b": "Baf'ta şok eden manzara: Bir tarlaya onlarca hayvan leşi atıldı",
+   "s": "Baf bölgesindeki kırsal bir alanda çok sayıda kesilmiş hayvan kalıntısı bulundu. Olayla ilgili sağlık ve güvenlik birimleri soruşturma başlattı.",
+   "p": [
+    "Baf kazasına bağlı Tremithousa ile Empa köyleri arasındaki kırsal ve ıssız bir bölgede, vatandaşlar şoke edici bir manzarayla karşılaştı. Bölgeye gidenler, bir tarlanın hayvan leşleri ve iç organlarıyla dolu olduğunu gördü.",
+    "Tarlaya bırakılan kesilmiş hayvan kalıntıları, bölge için ciddi bir sağlık tehdidi oluşturuyor. Ortaya çıkan bu görüntü, çevre sakinleri arasında büyük tepki ve endişe yarattı.",
+    "Yaşanan bu kabul edilemez durumun ardından polis ekipleri, sağlık birimleri ve Veteriner Dairesi derhal bilgilendirildi. Yetkililer, hayvan kalıntılarının hangi koşullarda ve kimler tarafından çevreye atıldığını belirlemek amacıyla geniş çaplı bir soruşturma başlattı.",
+    "Soruşturma kapsamında, atıkların kaynağı ve çevre sağlığı kurallarına aykırı şekilde neden buraya bırakıldığı araştırılıyor. Ekipler, olayın yasa dışı bir faaliyetle bağlantılı olup olmadığını da inceliyor.",
+    "İncelemeler arasında, yaklaşan tatil dönemi öncesinde yasal düzenlemelere uymayan özel mekanlarda gerçekleştirilen kaçak kesimlerin olup olmadığı da değerlendiriliyor. Yetkililer, gerekli denetimlerden geçmeyen bu tür kesimlerin ve atıkların imha süreçlerinin yasalara aykırı olduğunu vurguluyor."
+   ],
+   "n": [
+    "Bölgedeki çevre kirliliği ve halk sağlığı üzerindeki potansiyel risklerin belirlenmesi.",
+    "Yasa dışı kesim faaliyetlerinin denetimi ve sorumluların tespit edilmesi.",
+    "Hayvansal atıkların çevreye gelişi güzel atılmasının önlenmesi."
+   ],
+   "t": "2026-12-22T17:06:36.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/sfagia2-002.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1r8cjxo"
+   ]
+  },
+  {
+   "id": "gn-lrnzw7",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Ukraynalı sığınmacı oranında Avrupa Birliği'nde ikinci sırada",
+   "s": "Avrupa Birliği verilerine göre Güney Kıbrıs, her bin kişiye düşen Ukraynalı geçici koruma statüsündeki kişi sayısıyla üye ülkeler arasında ikinci sırada yer aldı.",
+   "p": [
+    "Avrupa Birliği tarafından Salı günü yayımlanan güncel verilere göre, Güney Kıbrıs geçtiğimiz ayın sonunda Ukrayna'dan gelen ve geçici koruma altında bulunan kişi sayısı bakımından Avrupa Birliği genelinde en yüksek ikinci orana sahip ülke oldu. Bin kişi başına düşen 27,7'lik oran, 9,7 olan Avrupa Birliği ortalamasının yaklaşık üç katına denk geliyor.",
+    "Sıralamada Güney Kıbrıs'ın önünde 28,2 oranıyla Slovakya yer alırken, Güney Kıbrıs'ı 23,3 oranıyla Polonya takip etti. Ancak bu sıralama, verileri mevcut olmadığı için Çek Cumhuriyeti'ni kapsamıyor; Çek Cumhuriyeti'nin Ekim ayındaki oranı bin kişi başına 35,9 seviyesindeydi ve bu rakam Güney Kıbrıs'ın oldukça üzerinde bulunuyordu.",
+    "Güney Kıbrıs'taki geçici koruma statüsünden yararlanan kişi sayısı 27 bin 430 olarak kaydedildi. Bu sayı bir önceki ay 27 bin 340, Temmuz ayı sonunda ise 26 bin 640 seviyesindeydi.",
+    "Eurostat, Güney Kıbrıs'a ilişkin verilerin, geçici koruma statüsü artık geçerli olmayan bazı kişileri de içerdiğine dikkat çekti. Avrupa Birliği genelinde ise Rusya'nın saldırganlık savaşından kaçan 4,38 milyon Ukraynalı bu statüye sahip durumda bulunuyor.",
+    "Avrupa Birliği genelindeki toplam sayı, Eylül ayına kıyasla 13 bin 345 kişilik veya yüzde 0,3'lük bir artış gösterdi. Rusya'nın işgalinin ardından Mart 2022'de uygulamaya konulan koruma programı, Avrupa Birliği tarafından 4 Mart 2028 tarihine kadar uzatılmıştı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın Avrupa Birliği ortalamasının çok üzerinde bir sığınmacı yükü taşıdığını ortaya koyuyor.",
+    "Ukraynalı sığınmacılara yönelik geçici koruma statüsünün 2028 yılına kadar uzatılmasının Güney Kıbrıs üzerindeki demografik ve sosyal etkilerinin devam edeceğini gösteriyor."
+   ],
+   "t": "2026-12-22T17:03:19.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/02/image_123650291.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-lrnzw7"
+   ]
+  },
+  {
+   "id": "gh-7d3r5r",
+   "kat": "Kıbrıs",
+   "b": "Milli Savunma Bakanı Yaşar Güler, Başbakan Ünal Üstel ile görüştü",
+   "s": "Türkiye Cumhuriyeti Milli Savunma Bakanı Yaşar Güler, Ankara'da Başbakan Ünal Üstel'i ağırladı.",
+   "p": [
+    "Türkiye Cumhuriyeti Milli Savunma Bakanı Yaşar Güler, Başbakan Ünal Üstel ile bir araya geldi. Görüşme, Milli Savunma Bakanlığı binasında gerçekleştirildi.",
+    "Bakanlığın resmi sosyal medya hesabından yapılan bilgilendirmede, Güler'in Üstel ile bakanlık çatısı altında buluştuğu ifade edildi. Görüşmenin içeriğine dair detaylar ise paylaşımda yer almadı.",
+    "Başbakan Ünal Üstel, hükümetin istifasını dün Cumhurbaşkanı Tufan Erhürman’a sunmuştu. Bu kritik siyasi gelişmenin hemen ardından gerçekleşen ziyaret, dikkatleri üzerine çekti."
+   ],
+   "n": [
+    "İstifa sürecindeki bir hükümetin başbakanının Türkiye'deki üst düzey temasları siyasi açıdan önem taşıyor.",
+    "İki ülke arasındaki savunma ve siyasi ilişkilerin güncel durumu açısından görüşme kritik bir noktada duruyor."
+   ],
+   "t": "2026-12-22T17:00:20.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.lRNnxyeuGXrW5c1W9aSdYw&pid=News",
+   "gk": "Fotoğraf: BRT",
+   "u": [
+    "7d3r5r"
+   ]
+  },
   {
    "id": "gn-1qv2nej",
    "kat": "Güney",
@@ -52,6 +142,52 @@
    ]
   },
   {
+   "id": "gh-g7mqfa",
+   "kat": "Kıbrıs",
+   "b": "Okul servis rehberlerine yönelik 20 saatlik mesleki gelişim eğitimi başlıyor",
+   "s": "Öğrenci güvenliğini artırmak ve hizmet kalitesini yükseltmek amacıyla okul servis rehberlerine yönelik kapsamlı bir mesleki gelişim eğitim programı hayata geçiriliyor.",
+   "p": [
+    "Öğrenci güvenliğinin en üst seviyeye çıkarılması ve okul servis taşımacılığında sunulan hizmetin kalitesinin artırılması hedefleri doğrultusunda, servis rehberlerine 20 saatlik mesleki gelişim eğitimleri verilecek. Oda tarafından yapılan açıklamada, sektör temsilcileri, eğitimciler, kamu kurumları ve meslek elemanlarının katılımıyla yürütülen çalışmalar neticesinde okul servis rehberliği mesleğinin görev, yetki ve sorumluluklarının detaylıca tanımlandığı belirtildi.",
+    "Yeni oluşturulan Ulusal Meslek Standardı; dokuz ana görev alanı, 70 mesleki görev ve 327 performans standardından meydana geliyor. Bu standartlar aracılığıyla servis rehberlerinin sahip olması gereken bilgi, beceri, tutum ve davranışlar net bir şekilde belirlendi. Hazırlanan metinde öğrencilerin araca güvenli biniş ve inişleri, seyir halindeki güvenlik önlemleri, çocukların korunması, acil durum yönetimi, öğrenci teslim süreçleri, mesleki etik ve taraflar arası iletişim gibi kritik konulara odaklanıldı.",
+    "Meslek standardının resmen onaylanmasının ardından, hâlihazırda görev yapan rehber ve refakatçilerin yetkinliklerini artırmak amacıyla Okul Servis Rehberliği Uyum ve Mesleki Gelişim Eğitimi başlatılıyor. Eğitim programı; KTEZO, Taner Akcan Çıraklık ve Yetişkin Eğitimi Merkezi, Kıbrıs Türk Kamu Araçları İşletmeleri Birliği (Kamu-Taş) ve Millî Eğitim Bakanlığı Mesleki Teknik Öğretim Dairesi arasındaki iş birliği ile yürütülecek.",
+    "Eğitim programı kapsamında; görev, yetki ve sorumluluklar, güvenli refakat, çocuklarla iletişim, davranış yönetimi, çocuk hakları, öğrenci teslim süreçleri, ilk yardım ve acil durum müdahaleleri ile mesleki etik gibi başlıklar işlenecek. Ayrıca araç başı uygulamalar ve örnek olay çalışmalarıyla teorik bilgiler pekiştirilecek. Programı başarıyla tamamlayan ve sınavda başarılı olan katılımcılara Okul Servis Rehberliği Uyum ve Mesleki Gelişim Eğitimi Başarı Sertifikası verilecek.",
+    "Bu girişimle okul servis taşımacılığında ortak bir mesleki hizmet anlayışının yerleşmesi, çalışanların niteliklerinin yükseltilmesi ve ailelerin servis hizmetlerine duyduğu güvenin pekiştirilmesi amaçlanıyor. Eğitimlerin başvuru şartları, kayıt tarihleri ve uygulama takvimine ilişkin detayların ise önümüzdeki günlerde kamuoyuyla paylaşılacağı ifade edildi."
+   ],
+   "n": [
+    "Öğrencilerin servis araçlarında daha güvenli bir ortamda seyahat etmesini sağlar.",
+    "Servis rehberlerinin mesleki standartlarını yükselterek hizmet kalitesini standardize eder.",
+    "Ailelerin okul servislerine olan güvenini artırarak çocukların ulaşım sürecindeki endişeleri azaltır."
+   ],
+   "t": "2026-12-22T16:26:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/1797950447540-k-t-e-z-o-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "g7mqfa"
+   ]
+  },
+  {
+   "id": "gh-2d86dh",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs gazisi Müslim Temiz Sakarya'da son yolculuğuna uğurlandı",
+   "s": "Sakarya'da hayatını kaybeden Kıbrıs gazisi Müslim Temiz, düzenlenen askeri törenin ardından dualarla toprağa verildi.",
+   "p": [
+    "Kıbrıs Barış Harekâtı'na katılarak vatan hizmetini yerine getiren gazi Müslim Temiz, Sakarya'da düzenlenen törenle ebediyete uğurlandı. Vefat haberi, gazi Temiz'in ailesi, yakınları ve silah arkadaşları arasında büyük bir üzüntüyle karşılandı.",
+    "Gazi Müslim Temiz için Sakarya'da askeri bir tören düzenlendi. Törene, merhumun ailesi ve yakınlarının yanı sıra çok sayıda vatandaş ile askeri yetkililer katılım gösterdi.",
+    "Düzenlenen törende, Türk bayrağına sarılı naaşı başında askerler nöbet tuttu. Kıbrıs gazisi Temiz'in cenazesi, kılınan cenaze namazının ardından dualar eşliğinde toprağa verildi.",
+    "Tören sırasında gazi Müslim Temiz'in yakınları taziyeleri kabul etti. Sevenleri, vatan savunmasında görev almış bir kahramanı son yolculuğuna uğurlamanın hüznünü yaşadı."
+   ],
+   "n": [
+    "Kıbrıs Barış Harekâtı'nın yaşayan bir tanesinin daha kaybedilmesi, yakın tarihimizin önemli bir hafızasının daha yitirildiğini gösteriyor.",
+    "Vatan savunmasında görev almış gazilere gösterilen vefa, toplumsal değerlerin korunması açısından büyük önem taşıyor."
+   ],
+   "t": "2026-12-22T16:25:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.dUoQg11TCAzsU2xT7ns1cw&pid=News",
+   "gk": "Fotoğraf: Manşet Haber",
+   "u": [
+    "2d86dh"
+   ]
+  },
+  {
    "id": "gn-1ebeo8i",
    "kat": "Güney",
    "b": "Lefkoşa Merkezi Cezaevi'nde sürpriz operasyon: Bıçaklar ve uyuşturucu ele geçirildi",
@@ -74,6 +210,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1ebeo8i"
+   ]
+  },
+  {
+   "id": "gh-3gi1fu",
+   "kat": "Kıbrıs",
+   "b": "Gazimağusa'da 20 metrelik kuyuya düşen şahıs kurtarıldı",
+   "s": "Gazimağusa'da evinin avlusunda zeytin toplarken kuyuya düşen bir kişi, ekiplerin müdahalesiyle sağ olarak kurtarıldı.",
+   "p": [
+    "Gazimağusa'da 22 Aralık 2026 tarihinde meydana gelen olayda, Altın isimli bir vatandaş kaza geçirdi. Olay, saat 16.20 sıralarında yaşandı.",
+    "Altın, evinin avlusunda zeytin toplamak amacıyla yaklaşık 20 metre derinliğe sahip olan su kuyusunun üzerine çıktı. Bu sırada kuyunun üzerindeki kapağın kırılması sonucu talihsiz bir şekilde kuyuya düştü.",
+    "Olayın bildirilmesi üzerine bölgeye polis, itfaiye ve Sivil Savunma ekipleri sevk edildi. Ekiplerin koordineli bir şekilde gerçekleştirdiği kurtarma çalışmaları neticesinde Altın, düştüğü kuyudan sağ olarak çıkarıldı.",
+    "Kurtarma operasyonunun ardından sağlık ekipleri tarafından ilk müdahalesi yapılan Altın, Gazimağusa Devlet Hastanesi'ne kaldırıldı. Şahsın hastanedeki tedavisi halen devam etmektedir.",
+    "Emniyet güçleri tarafından olayla ilgili başlatılan soruşturma süreci ise sürdürülmektedir."
+   ],
+   "n": [
+    "Ev ve bahçe gibi alanlarda bulunan su kuyularının kapaklarının güvenlik standartlarına uygunluğunun hayati önem taşıdığını göstermektedir.",
+    "Acil durumlarda polis, itfaiye ve Sivil Savunma ekiplerinin hızlı müdahalesinin hayat kurtarıcı rolünü vurgulamaktadır."
+   ],
+   "t": "2026-12-22T16:09:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/gazimagusa-kuyu-kurtarma-1280x720.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "3gi1fu"
    ]
   },
   {
@@ -493,6 +652,28 @@
    "gk": "Fotoğraf: Havadis",
    "u": [
     "o4bfvo"
+   ]
+  },
+  {
+   "id": "gh-1hktebv",
+   "kat": "Kıbrıs",
+   "b": "Cumhurbaşkanı Erdoğan, eski KKTC Başbakanı Ünal Üstel'i kabul etti",
+   "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi'nde eski KKTC Başbakanı Ünal Üstel ile bir araya geldi.",
+   "p": [
+    "Cumhurbaşkanı Recep Tayyip Erdoğan'ın yoğun çalışma programı kapsamında gerçekleştirdiği diplomatik temaslar devam ediyor. Erdoğan, geçtiğimiz günlerde Milli Egemenliğin Hafızası: Anayasa ve Parlamentonun 150. Yılı Programı'na katılım sağlamıştı.",
+    "Programdaki temaslarının ardından Cumhurbaşkanı Erdoğan, gün içerisinde çeşitli önemli kabuller gerçekleştirdi. Bu görüşmeler dizisi, bugün de Cumhurbaşkanlığı Külliyesi'nde devam etti.",
+    "Erdoğan'ın bugünkü kabulleri kapsamında eski KKTC Başbakanı Ünal Üstel ile bir görüşme gerçekleştirildi. Cumhurbaşkanlığı Külliyesi'nde gerçekleşen bu kabul, basına kapalı olarak yapıldı.",
+    "Görüşmenin zamanlaması, KKTC siyasetindeki hareketli gelişmelerin hemen ardından geldi. Ünal Üstel, hükümetin istifasını dün Cumhurbaşkanı Tufan Erhürman'a sunmuştu."
+   ],
+   "n": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'ndeki hükümet değişikliği sürecinin Türkiye ile ilişkiler üzerindeki yansımasını göstermesi açısından önem taşıyor.",
+    "Cumhurbaşkanı Erdoğan'ın KKTC siyasi temsilcileriyle kurduğu doğrudan temas, iki ülke arasındaki diplomatik trafiğin güncel durumunu ortaya koyuyor."
+   ],
+   "t": "2026-12-22T15:20:15.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.0XKAa-wfuAjvW8NbutDUxg&pid=News",
+   "gk": "Fotoğraf: İletişim Başkanlığı",
+   "u": [
+    "1hktebv"
    ]
   },
   {
@@ -5079,194 +5260,6 @@
    "gk": "Fotoğraf: T54",
    "u": [
     "1u6ls07"
-   ]
-  },
-  {
-   "id": "gh-ib6xh2",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Gazisi Evinde Ölü Bulundu",
-   "s": "Kardeşleri tarafından evinde ölü bulunan Kıbrıs gazisinin vefatı büyük üzüntü yarattı.",
-   "p": [
-    "Kıbrıs gazisi olduğu belirtilen bir kişi, ikamet ettiği evde yaşamını yitirmiş halde bulundu. Acı olay, gazinin kardeşlerinin eve gelmesiyle birlikte ortaya çıktı.",
-    "Eve giriş yapan kardeşleri, gazinin hareketsiz yattığını görerek acı gerçekle karşılaştı. Durumun fark edilmesi üzerine olayla ilgili bildirimlerde bulunuldu.",
-    "Olay yerine intikal eden ekipler, evde hayatını kaybeden Kıbrıs gazisi üzerinde gerekli incelemeleri gerçekleştirdi. Yetkililer tarafından durum kayıt altına alındı.",
-    "Kıbrıs gazisinin evinde ölü bulunması, ailesi ve yakın çevresinde derin bir keder bıraktı. Olayla ilgili detaylı incelemeler sürdürülüyor."
-   ],
-   "n": [
-    "Bir Kıbrıs gazisinin vefat haberi kamuoyuna duyuruldu.",
-    "Olayın detaylarının belirlenmesi için incelemeler devam ediyor."
-   ],
-   "t": "2026-12-21T20:02:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.aKOe2I71Xhu82E2MQ0-x4w&pid=News",
-   "gk": "Fotoğraf: Medyabar",
-   "u": [
-    "ib6xh2"
-   ]
-  },
-  {
-   "id": "gh-1ojmp79",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da Posta Belgeleriyle Rum Propagandası Sergisi Açıldı",
-   "s": "Milli Mücadele ve Şehitler Haftası kapsamında düzenlenen sergide, 1950-2026 yılları arasındaki posta pulları ve zarflar üzerinden yürütülen propaganda faaliyetleri gözler önüne seriliyor.",
-   "p": [
-    "KKTC'de 21-25 Aralık Milli Mücadele ve Şehitler Haftası etkinlikleri çerçevesinde “Posta Faaliyetlerinde Rum Propagandası” isimli bir sergi ziyarete açıldı. Türkiye Cumhuriyeti Cumhurbaşkanlığı İletişim Başkanlığı ile Yunus Emre Enstitüsü'nün ortak çalışmasıyla Lefkoşa Yunus Emre Enstitüsü'nde hazırlanan etkinlikte, Prof. Dr. Ulvi Keser'in şahsi arşivindeki belgeler sergileniyor.",
-    "Açılış töreninde konuşan Yunus Emre Enstitüsü Lefkoşa Koordinatörü Abdullah Aktaş, serginin posta pulları, kartlar ve zarfların Kıbrıs meselesinde nasıl bir propaganda aracı olarak kullanıldığını tarihi belgelerle ortaya koyduğunu ifade etti. Aktaş, Kıbrıs Türk halkının kimliğini, inancını, kültürünü ve Ada'daki varlığını korumak adına uzun yıllar boyunca mücadele verdiğini dile getirdi.",
-    "Ada'nın 1878 yılında İngiliz idaresine geçmesinden 1974 yılındaki Kıbrıs Barış Harekâtı'na kadar olan sürece değinen Aktaş, Kıbrıs'taki Türk varlığının Anadolu'nun Akdeniz güvenliği için kritik bir öneme sahip olduğunu belirtti. Tarihi hafızayı gelecek nesillere aktarmanın ortak bir sorumluluk olduğunu vurgulayan Aktaş, arşivini açan Keser'e ve destek veren kurumlara teşekkürlerini sundu.",
-    "Türkiye Cumhuriyeti Lefkoşa Büyükelçiliği İletişim Müşaviri Dr. Recep Şehitoğlu ise tarihin sadece savaş alanlarında değil, aynı zamanda semboller, kelimeler ve kamuoyuna iletilen mesajlarla şekillendiğini söyledi. Mektupların ve posta pullarının siyasi propaganda amacıyla kullanılabildiğini hatırlatan Şehitoğlu, bu tür tarihi belgelerin milli hafızanın korunmasına ve geçmişin doğru analiz edilmesine katkı sağladığını kaydetti.",
-    "Prof. Dr. Ulvi Keser, 21 Aralık 1963 tarihinin Kıbrıs Türk halkı için bir kırılma noktası olduğunu ifade etti. Kıbrıslı Türklerin iletişim alanının yanı sıra sanatsal, kültürel, sportif ve sosyal faaliyetlerinde kısıtlamalarla karşılaştığını belirten Keser, Rum ve Yunan tarafının posta faaliyetleri aracılığıyla kara propaganda yürüttüğünü savundu.",
-    "Bu sürecin, Yunanistan'ın 1950 yılında Birleşmiş Milletler Güvenlik Konseyine başvurarak “Ada bizimdir” dediği dönemden itibaren başladığını aktaran Keser, koleksiyonun 1950 ile 2026 yılları arasını kapsadığını belirtti. İlerleyen zamanlarda sergiye yeni belgelerin de eklenebileceğini söyleyen Keser, toplamda 8 pano ve 128 föy içerisinde yaklaşık 260 parçanın yer aldığını açıkladı.",
-    "Açılış programının ardından gerçekleştirilen söyleşide, Kıbrıs meselesi kapsamında posta faaliyetleri üzerinden yürütülen propaganda yöntemleri detaylıca ele alındı. Ziyaretçilerin ilgisine sunulan sergi, 25 Aralık tarihine kadar Lefkoşa Yunus Emre Enstitüsü'nde gezilebilecek."
-   ],
-   "n": [
-    "Posta belgelerinin siyasi propaganda aracı olarak nasıl kullanıldığını somut örneklerle göstermesi.",
-    "Kıbrıs Türk halkının kimlik ve varlık mücadelesinin tarihi belgelerle kayıt altına alınması.",
-    "Milli hafızanın korunarak gelecek kuşaklara aktarılmasına katkı sağlaması."
-   ],
-   "t": "2026-12-21T19:59:18.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.ZB23T3C9SUGW2QoHog6NlA&pid=News",
-   "gk": "Fotoğraf: Aksiyon.com.TR",
-   "u": [
-    "1ojmp79"
-   ]
-  },
-  {
-   "id": "gh-19gjoni",
-   "kat": "Kıbrıs",
-   "b": "Türk Ajansı Kıbrıs Rumca haber servisine başlıyor",
-   "s": "Türk Ajansı Kıbrıs (TAK) Müdürü Gürdallı, kurumun Rumca dilinde haber servisi başlatacağını duyurdu.",
-   "p": [
-    "Türk Ajansı Kıbrıs (TAK) Müdürü Gürdallı, ajansın yeni dönem hedefleri kapsamında önemli bir adım atıldığını açıkladı. Gürdallı, Türk Ajansı Kıbrıs'ın yakın zamanda Rumca dilinde haber servisine başlayacağını belirtti.",
-    "Bu yeni hizmetin, ajansın yayın kapasitesini genişletmesi ve bölgedeki haber akışını farklı dillerde daha geniş kitlelere ulaştırması hedefleniyor. Söz konusu gelişme, kurumun çok dilli yayıncılık vizyonunun bir parçası olarak değerlendiriliyor.",
-    "Rumca haber servisi ile birlikte, Kıbrıs'taki gelişmelerin daha geniş bir coğrafyada ve farklı dil grupları tarafından takip edilmesi amaçlanıyor. Ajansın bu girişimi, bölgedeki medya faaliyetlerinde yeni bir dönemin habercisi niteliğinde.",
-    "Gürdallı, hazırlıkların tamamlanma aşamasında olduğunu ve servisin kısa süre içerisinde aktif hale geleceğini ifade etti. Türk Ajansı Kıbrıs, bu adımla birlikte haber ağını uluslararası standartlarda daha etkin bir seviyeye taşımayı hedefliyor."
-   ],
-   "n": [
-    "Kıbrıs medyasında çok dilli yayıncılığın artması, bölgedeki bilgi akışının çeşitlenmesini sağlıyor.",
-    "Rumca haber servisi, yerel gelişmelerin farklı dillerde daha geniş kitlelere ulaşmasına olanak tanıyor.",
-    "TAK'ın bu girişimi, bölgedeki medya etkileşimini ve haberleşme kapasitesini güçlendirme potansiyeli taşıyor."
-   ],
-   "t": "2026-12-21T19:50:55.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.h50O8_hWZyLdJKUxcKBRcQ&pid=News",
-   "gk": "Fotoğraf: Haber Kıbrıs",
-   "u": [
-    "19gjoni"
-   ]
-  },
-  {
-   "id": "gh-137s6sp",
-   "kat": "Kıbrıs",
-   "b": "Bora Kondoz, \"Feel the Music\" ile Türkiye'de Ödüle Uzandı",
-   "s": "BRTK programcısı ve Yakın Doğu Üniversitesi öğrencisi Bora Kondoz, 35. Aydın Doğan Genç İletişimciler Yarışması'nda üçüncülük ödülünü kazandı.",
-   "p": [
-    "Bayrak Radyo Televizyon Kurumu (BRTK) bünyesinde radyo programcılığı görevini yürüten Bora Kondoz, ulusal düzeyde bir başarıya imza attı. Kondoz, aynı zamanda ülkenin tanınmış DJ'leri arasında yer alan bir isimdir.",
-    "Profesyonel çalışmalarının yanı sıra akademik eğitimine de devam eden Kondoz, Yakın Doğu Üniversitesi'nde öğrenim görmektedir. Kendisi üniversitenin Radyo, Televizyon ve Sinema Bölümü öğrencisidir.",
-    "Bora Kondoz, \"Feel the Music\" isimli çalışmasıyla Türkiye'de düzenlenen prestijli bir yarışmaya katılım sağladı. Bu çalışma ile iletişim alanındaki yetkinliğini ortaya koydu.",
-    "Türkiye Gazeteciler Cemiyeti tarafından organize edilen 35. Aydın Doğan Genç İletişimciler Yarışması'nda derece elde eden Kondoz, üçüncülük ödülüne layık görüldü."
-   ],
-   "n": [
-    "Genç bir iletişimcinin ulusal çapta ödül kazanması.",
-    "Akademik eğitimin profesyonel başarıyla taçlandırılması."
-   ],
-   "t": "2026-12-21T19:27:44.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.Nq6ePY2f0r5T2LXekUMrUg&pid=News",
-   "gk": "Fotoğraf: BRT",
-   "u": [
-    "137s6sp"
-   ]
-  },
-  {
-   "id": "gn-nuxg4h",
-   "kat": "Güney",
-   "b": "Araştırma sonuçları: 15-16 yaşındaki çocukların yarısına yakını alkol tüketiyor",
-   "s": "Güney Kıbrıs'ta son dönemde artan çocukların alkol zehirlenmesi vakaları ve son anket verileri, alkole erişim kolaylığını gözler önüne serdi. Yetkililer denetimlerin artırılmasını ve yasal düzenlemelerin sıkılaştırılmasını talep ediyor.",
-   "p": [
-    "Güney Kıbrıs'ta yakın zamanda iki çocuğun alkol tüketimi sonrasında hastaneye kaldırılması, çocukların alkollü içeceklere kolay erişimini, gerçekleştirilen denetimleri ve bu denetimlerin kimler tarafından yapılması gerektiğini yeniden tartışmaya açtı. Kıbrıs Uyuşturucu Bağımlılığı Önleme Birliği (ΑΑΕΚ) Başkanı, Emniyet Müdürüne gönderdiği mektupla, gençlerin bayram dönemindeki artan gece dışarı çıkışları öncesinde alkol satış noktalarındaki denetimlerin yoğunlaştırılmasını talep etti. Bu iki olay, öğrenci nüfusu üzerinde gerçekleştirilen güncel bir pan-Avrupalı araştırmanın verilerini de doğruladı. Araştırmaya göre, Güney Kıbrıs'taki 15-16 yaş grubundaki öğrencilerin yüzde 44'ü son 30 gün içerisinde alkol tükettiğini belirtti.",
-    "Kıbrıs Uyuşturucu Bağımlılığı Önleme Birliği Başkanı Hristos Minas, konuya ilişkin yaptığı açıklamada, \"Eğer doğru hatırlıyorsam 2026'nın yaklaşık üç aylık döneminde 13-14 çocuk vakası hastaneye kaldırıldı, bunların çoğu Limasol'daydı ve dün hastanede tedavi altına alınan 14 yaşındaki iki çocuk da son vakalardı\" ifadelerini kullandı. 2025 yılı boyunca Birlik tarafından Lefkoşa ve Limasol'daki çeşitli alkollü içki satışı yapılan işletmelerde 200 denetim gerçekleştirildiğini belirten Minas, bu işletmelerin henüz yüzde 1'lik kısmının kimlik sorma uygulamasında bulunduğunu aktardı. Uzman, alkolün çocuklar için erişilebilirliğini ve mevcudiyetini azaltmak amacıyla profesyonellerin sistematik kimlik kontrolleri yapmasının ve artırılmış polis devriyelerinin önemine vurgu yaptı.",
-    "Polis Basın Sözcüsü Lefteris Kiriaku ise \"Denetimler gerçekleştiriyoruz ve ruhsatsız alkollü içki satan veya geçmişte reşit olmayanların gece kulüplerine girmesine izin veren işletmelere yönelik epey şikayet bulunuyor\" dedi. Yasanın mevcut olduğunu ve işletme yöneticileri ile sahiplerinin mekânlara kimlerin girdiğini kontrol etmesinin kendi sorumluluğu olduğunu belirtti. Demokratik Seferberlik Partisi (DİSİ) Meclis Grup Başkanvekili, çocuklara alkollü içki satanlara yönelik cezaların daha da sertleştirilmesi amacıyla bir yasa tasarısı hazırlığı içinde bulunuyor. Öngörülen bu cezaların, işletmenin belirli günlerde kapatılmasını da içerdiği ifade edildi.",
-    "Limasol Polis Müdürlüğü Operasyonlardan Sorumlu Yardımcı Emniyet Müdürü Dimitris Dimitriu, tasarıya ilişkin olarak, \"48 veya 72 saatliğine. Canlarını en çok acıttığı yerden. Çünkü ne gazete, ne su, ne de sigara satamayacaklar\" açıklamasında bulundu. Bütün bunlar yaşanırken, Limasol'daki St. Mary's okulundan kız öğrenciler bir yarışma kapsamında tasarladıkları ve kadınları korumayı amaçlayan lip gloss (dudak parlatıcısı) kılıfını yeniden hatırlattı. Tasarlanan ürünün iç kısmında, her türlü ortamda zararlı maddelerin hızlı ve dikkat çekmeyen bir şekilde tespit edilmesini sağlayan alkol test şeritlerinin gizli olduğu belirtildi.",
-    "Satış departmanı yöneticisi olan öğrenci Erika Vasili, \"Çevremizi, kendi yaş grubumuzu kuşatan bir sorunu çözmek istedik. Olaylar duyduk, belki bizim başımıza gelmedi ama arkadaşlarımızdan, tanıdıklarımızdan olaylar duyduk ve bu lip gloss'u yapmayı düşündük\" şeklinde konuştu. Pazarlama yöneticisi Mikaela Tranta ise ürünle ilgili olarak, \"Ketamin, skopolamin, GHB, kokain gibi çeşitli maddeleri tespit ediyoruz\" bilgisini paylaştı. İnternet sitesi üzerinden satışı gerçekleştirilen lip gloss'un tükendiği, öğrencilerin bu kullanışlı aracı büyük miktarlarda üretebilecek bir fabrika arayış sürecinde olduğu kaydedildi."
-   ],
-   "n": [
-    "Çocukların alkole erken yaşta erişimindeki tehlikeleri ve son istatistikleri gözler önüne seriyor.",
-    "Alkol satış yapılan işletmelerin denetim eksikliklerini ve yeni yasal yaptırım hazırlıklarını duyuruyor.",
-    "Gençlerin geliştirdiği yenilikçi koruma ve test ürünleri hakkında farkındalık yaratıyor."
-   ],
-   "t": "2026-12-21T19:23:14.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2024/11/alkool.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-nuxg4h"
-   ]
-  },
-  {
-   "id": "gn-17r1ivh",
-   "kat": "Güney",
-   "b": "Kıbrıs Üniversitesi’nde yeni dönem: İlk kadın rektör görevine başladı",
-   "s": "Kıbrıs Üniversitesi’nin ilk kadın rektörü Marina K.-A. Neofitu, öğrencileri merkeze alan ve tüm toplum kesimlerine açık bir üniversite vizyonuyla görevine başladı.",
-   "p": [
-    "Kıbrıs Üniversitesi’nde düzenlenen devir teslim töreniyle birlikte üniversite tarihinin ilk kadın rektörü Marina K.-A. Neofitu görevini resmen devraldı. Neofitu, törendeki konuşmasında katılımcıları Türkçe de dahil olmak üzere farklı dillerde selamlayarak bir arada yaşama mesajı verdi. Yeni rektör, konuşmasında önceki rektörlük yönetimlerinin çalışmalarına değinirken, Kıbrıs’ta eşitlik yolunu açan kadın nesillerini de andı.",
-    "Yeni dönemde üniversite yönetimi, Rektör Marina K.-A. Neofitu’nun yanı sıra Akademik İşlerden Sorumlu Rektör Yardımcısı Georgia Panayotu ve Uluslararası İlişkiler, Ekonomi ve İdari İşlerden Sorumlu Rektör Yardımcısı Marios D. Dikaiakos’tan oluşuyor. Neofitu, üniversitenin tüm Kıbrıslılar için bir buluşma, diyalog ve ortak üretim alanı olması gerektiğini vurguladı.",
-    "Törenin tarihi bir boyutu olduğunu belirten Neofitu, ilk kez bir kadının bu göreve gelmesinin kişisel bir başarıdan öte, kadınların eğitim, bilim ve karar alma mekanizmalarına erişim mücadelesinin bir parçası olduğunu ifade etti. Kendi annesi Angela İakovu’nun mühendislik eğitimi aldığı döneme atıfta bulunan Neofitu, dilin toplumsal gerçekliği şekillendirdiğini belirterek, “Rektör” (Pritanissa) terimini kullanmayı tercih ettiğini dile getirdi.",
-    "Teknolojik gelişmeler ve Yapay Zeka konusuna da değinen Neofitu, bu dönüşümün bilgi ve öğrenme süreçlerini yeniden tanımladığını belirtti. Bilimin temelinin kesinlik değil, sorgulama ve eleştirel düşünce olduğunu vurgulayan rektör, üniversitenin bağımsızlığının kurumsal bir talep değil, toplumsal bir görev olduğunu kaydetti. Ayrıca, öğrencilerin sadece geleceğin profesyonelleri değil, geleceğin vatandaşları olduğunu hatırlatarak, onlara demokratik değerleri ve diyalog kültürünü aşılamanın önemine dikkat çekti.",
-    "Neofitu, vizyonunu özetlerken, uluslararası akademik kimliğe sahip, bürokrasiyi aşan ve Akdeniz ile Avrupa’da referans noktası olmayı hedefleyen bir araştırma üniversitesi hayal ettiğini belirtti. Kıbrıs’ta barışın soyut bir kavram olmadığını ifade eden Neofitu, “Barış ve ülkemizin yeniden birleşmesi toplumumuzun tarihi talepleri olmaya devam ediyor. Bilim, eğitim ve kültür, ortak buluşma ve anlayış alanları yaratma gücüne sahiptir” ifadelerini kullandı."
-   ],
-   "n": [
-    "Kıbrıs Üniversitesi tarihinde ilk kez bir kadın rektörün göreve gelmesi, akademik yönetimde toplumsal cinsiyet eşitliği açısından önemli bir dönüm noktasını temsil ediyor.",
-    "Yeni rektörün, üniversitenin tüm toplum kesimlerine açık olması ve barışa katkı sağlaması yönündeki vurgusu, adadaki akademik iş birliği ve toplumsal diyalog süreçleri için kritik bir mesaj niteliği taşıyor."
-   ],
-   "t": "2026-12-21T19:22:59.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/marina-neofytou-pritanis-pk.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-17r1ivh"
-   ]
-  },
-  {
-   "id": "gn-2vcmhr",
-   "kat": "Güney",
-   "b": "Kıbrıs Üniversitesi'nde ilk kadın rektör dönemi başladı",
-   "s": "Kıbrıs Üniversitesi'nin ilk kadın rektörü Marina K.-A. Neofitu, görev devir teslim töreninde barış ve birlikte yaşam mesajı vererek Türkçe selamlamada bulundu.",
-   "p": [
-    "Kıbrıs Üniversitesi'nde gerçekleştirilen devir teslim töreniyle birlikte, üniversite tarihinin ilk kadın rektörü olan Marina K.-A. Neofitu görevine resmen başladı. Neofitu, yaptığı konuşmada üniversitenin tüm topluluklara açık olması gerektiğini vurgulayarak, katılımcıları Türkçe selamladı. Yeni rektör, üniversitenin bilgi üretmenin yanı sıra diyalog, barışçıl bir arada yaşam ve ortak bir gelecek inşa etme misyonuna sahip olduğunu belirtti.",
-    "Yeni rektörlük yönetimi, Marina K.-A. Neofitu ile birlikte Akademik İşlerden Sorumlu Rektör Yardımcısı Georgia Panayotu ve Uluslararası İlişkiler, Mali ve İdari İşlerden Sorumlu Rektör Yardımcısı Marios D. Dikiakos'tan oluşuyor. Neofitu, bu göreve gelmesinin sadece kişisel bir başarı olmadığını, kadınların eğitim, bilim ve karar alma mekanizmalarına eşit erişim mücadelesinin bir parçası olduğunu ifade etti. Kendi annesi olan inşaat mühendisi Angela İakovu'nun geçmişteki zorlu eğitim yolculuğuna atıfta bulunarak, kadınların toplumsal hayattaki yerinin önemine dikkat çekti.",
-    "Konuşmasında yapay zekanın eğitim ve düşünce üzerindeki etkilerine de değinen Neofitu, teknolojinin bilgiyi ve öğrenme biçimlerini dönüştürdüğünü belirtti. Yapay zekanın eleştirel düşünceyi zayıflatma riski taşıdığına dikkat çeken rektör, teknik becerilerin tek başına yeterli olmadığını, adalet ve başkalarına saygı gibi değerlerin öncelikli olduğunu savundu. Üniversitenin hakikatin tekelini elinde tutmak yerine, özgür arayışın koşullarını koruması gerektiğini ifade etti.",
-    "Neofitu, üniversitenin demokratik bir bilinç, sosyal farkındalık ve farklılıklara saygı duyulan bir alan olması gerektiğini vurguladı. Öğrencilerin sadece geleceğin profesyonelleri değil, aynı zamanda yarının vatandaşları olduğunu belirten rektör, üniversite içinde diyalog kültürünü daha sistematik bir şekilde geliştirmeyi hedeflediklerini açıkladı. Bürokrasiyi aşarak, güven ve sorumluluk duygusuyla hareket eden bir yönetim anlayışını benimsediğini dile getirdi.",
-    "Kıbrıs'ın tarihsel gerçeklerine de değinen Neofitu, barışın kendileri için soyut bir kavram olmadığını belirtti. Ülkenin yeniden birleşmesinin toplumun temel talebi olduğunu ifade eden rektör, bilim, eğitim ve kültürün ortak bir anlayış ve yaratım alanı oluşturma gücüne sahip olduğunu vurguladı. Üniversitenin Akdeniz ve Avrupa'da bir referans noktası olma hedefiyle, sınırları aşan bir akademik vizyonla hareket edeceğini sözlerine ekledi."
-   ],
-   "n": [
-    "Kıbrıs Üniversitesi'nde ilk kez bir kadının rektörlük koltuğuna oturması, akademik yönetimde toplumsal cinsiyet eşitliği açısından tarihi bir gelişme olarak görülüyor.",
-    "Yeni rektörün Türkçe selamlaması ve barış vurgusu, üniversitenin adadaki tüm toplulukları kapsayıcı bir vizyon izleyeceğinin işareti olarak değerlendiriliyor.",
-    "Yapay zeka ve etik üzerine yapılan açıklamalar, üniversitenin gelecekteki eğitim politikalarının teknolojik dönüşüme nasıl uyum sağlayacağına dair önemli ipuçları veriyor."
-   ],
-   "t": "2026-12-21T19:21:23.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/marina-neofutou-paralavi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-2vcmhr"
-   ]
-  },
-  {
-   "id": "gn-kajd26",
-   "kat": "Güney",
-   "b": "Apostolos Varnavas Manastırı'nda yılın son ayini gerçekleştirildi",
-   "s": "Güney Kıbrıs'tan gelen ziyaretçiler, 2026 yılının son ayini için Apostolos Varnavas Manastırı'nda bir araya gelerek barış ve özgürlük mesajları verdi.",
-   "p": [
-    "Güney Kıbrıs'ta 20 Aralık 2026 Pazar günü, Salamis'te bulunan Apostolos Varnavas Manastırı'nda yılın son ayini düzenlendi. Manastırın Başrahibi Arşimandrit İoannis İoannu tarafından yönetilen ayin, bölgedeki Türk varlığı ve tarihi hafızanın yükü altında gerçekleştirildi.",
-    "Ortodoksluk ve Hristiyanlık için sembolik bir öneme sahip olan bu tarihi mekânda düzenlenen ayine, organize otobüs seferleriyle gelen çok sayıda ziyaretçi katıldı. Katılımcılar, manastırla olan bağlarını korumak adına bu dini buluşmada hazır bulundular.",
-    "Ayin sonrasında konuşan Arşimandrit İoannis İoannu, Noel'in sevgi ve barış mesajlarını vurgulayarak, \"İsa Mesih'in bize öğrettiği gibi düşmanlarımıza bile sevgi ve barış diliyoruz\" ifadelerini kullandı. İoannu, Apostolos Varnavas Manastırı'nı ziyaret etmenin sadece dini değil, aynı zamanda milli bir hac görevi olduğunu belirterek, bu mekanın Türk kontrolü altında olmasına rağmen Kıbrıs'ın kalbi olduğunu ifade etti.",
-    "Noel'in tüm insanlığı kapsayan bir mesaj olduğunu belirten İoannu, ayrım gözetmeksizin herkesin bu bayramı kutlaması gerektiğini söyledi. İoannu, \"Eğer gerçekten İsa ile Noel'i kutlamak istiyorsak, ihtiyacı olanlara, açlara, susuzlara ve çıplaklara yardım etmeliyiz\" diyerek sosyal sorumluluk çağrısında bulundu.",
-    "Konuşmasının sonunda yeni yıl için iyi dileklerini ileten Arşimandrit İoannis İoannu, Kıbrıs'ın özgürlüğü ve yeniden birleşmesi temennisinde bulundu. İoannu, \"Yeni yılın, şehit vatanımız Kıbrıs'a özgürlük, adalet ve yeniden birleşme getirmesini diliyoruz\" diyerek sözlerini tamamladı."
-   ],
-   "n": [
-    "Apostolos Varnavas Manastırı'nın bölgedeki dini ve tarihi önemi.",
-    "Güney Kıbrıs'taki dini toplulukların manastıra yönelik aidiyet duygusu ve ziyaret pratikleri.",
-    "Başrahip İoannis İoannu'nun Kıbrıs sorunu ve barış mesajlarına dair güncel yaklaşımı."
-   ],
-   "t": "2026-12-21T19:17:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/578675/arkhaia_messinia.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-kajd26"
    ]
   }
  ]
