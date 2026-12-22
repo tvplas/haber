@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-22T02:24:48.003Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-22T02:49:20.189Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-igb2je",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yılbaşı sofrası yüzde 10'a varan oranda zamlandı",
+   "s": "Kıbrıs Tüketiciler Derneği'nin araştırmasına göre, bu yıl yılbaşı yemeği maliyetleri geçen yıla oranla yüzde 10'a kadar artış gösterdi.",
+   "p": [
+    "Kıbrıs Tüketiciler Derneği tarafından gerçekleştirilen güncel bir araştırma, bu yıl yılbaşı sofralarının hane bütçeleri üzerindeki yükünün ciddi oranda arttığını ortaya koydu. Araştırma sonuçlarına göre, maliyetlerdeki artış yüzde 10 seviyesine ulaşırken, bu durumdan en çok düşük gelirli ailelerin etkilendiği belirtildi. Lefkoşa'da dört kişilik bir ailenin yılbaşı yemeği maliyeti, en kısıtlı bütçeler için 37 Euro'dan başlarken, daha zengin bir sofra tercih edenler için 227 Euro'ya kadar çıkabiliyor. Altı kişilik aileler için ise bu rakamlar 54 Euro ile 243 Euro arasında değişiyor.",
+    "Araştırma, bayram sofrası maliyetlerindeki artış oranının, kısıtlı mali imkanlara sahip hanelerde daha yüksek olduğunu gösterdi. Dört kişilik bir aile için lüks bir yılbaşı yemeğinin maliyeti 227 Euro, altı kişilik aile için ise 243 Euro olarak hesaplandı; bu rakamlar 2025 yılına kıyasla yüzde 7'lik bir artışa işaret ediyor. Ekonomik bir yılbaşı yemeği ise dört kişilik aileler için 108 Euro, altı kişilik aileler için 140 Euro olarak belirlendi ve bu kategoride yıllık yüzde 8,5 oranında bir artış kaydedildi.",
+    "Düşük gelirli haneler için hazırlanan yılbaşı yemeği maliyeti, dört kişilik ailelerde 37 Euro, altı kişilik ailelerde ise 54 Euro olarak hesaplandı. Bu grup, yüzde 10 ile yıllık bazda en sert artışla karşı karşıya kalan kesim oldu. Dernek, yaptığı açıklamada, \"Hazırlanan detaylı tablolar aracılığıyla, düşük gelirli hanelerin finansal zorluklarla nasıl başa çıkacağını görebiliyoruz\" ifadelerine yer verdi.",
+    "9-18 Aralık tarihleri arasında yürütülen çalışma, Lefkoşa'daki süpermarketleri kapsayacak şekilde 34 farklı yiyecek ve içecek ürünü üzerinden gerçekleştirildi. Ürün listesi önceki yıllarla aynı tutulurken, araştırmanın temel amacının 2026 yılı yılbaşı yemeği maliyetini belirlemek olduğu vurgulandı. Çalışma kapsamında dört ve altı kişilik aileler için üç farklı kategori incelendi: 34 ürün içeren 'lüks', 19 ürün içeren 'ekonomik' ve sadece 11 temel üründen oluşan 'düşük gelirli' sofralar.",
+    "Hesaplamalarda ailelerin ihtiyaç duyduğu miktarlar baz alınırken, su, limon, tuz, yağ, sirke, peçete, elektrik ve mutfak gazı gibi ek giderler için yüzde 5'lik bir pay eklendi. Araştırma süresince ürün fiyatlarında önemli dalgalanmalar gözlemlendi. 18 Aralık itibarıyla kuzu eti fiyatları süpermarket promosyonları sayesinde yaklaşık yüzde 10 düşerken, domates fiyatları iki katına çıktı. Salatalık fiyatları yüzde 62, patates fiyatları ise yüzde 42 oranında artış gösterdi.",
+    "Bira ve domuz eti fiyatlarında ise indirimler kaydedildi. Dernek, domates ve salatalık dışında fiyatlarda büyük bir değişim beklenmediğini belirtti. Geleneksel yılbaşı tatlılarında da perakendeciler arasında önemli fiyat farkları gözlemlendiği, ancak kullanılan malzemelerin çeşitliliği nedeniyle bu ürünler için objektif bir karşılaştırma yapmanın mümkün olmadığı ifade edildi."
+   ],
+   "n": [
+    "Yılbaşı alışverişi yapacak tüketicilerin, temel gıda ürünlerindeki yüzde 10'a varan fiyat artışlarına karşı bütçelerini önceden planlamaları önem taşıyor.",
+    "Düşük gelirli hanelerin temel gıda maddelerine erişiminde yaşadığı maliyet artışı, hane halkı ekonomisi üzerindeki baskının derinleştiğini gösteriyor."
+   ],
+   "t": "2026-12-22T02:24:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/vivienviv0-christmas-581754_1920.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-igb2je"
+   ]
+  },
   {
    "id": "gh-17n3w4i",
    "kat": "Kıbrıs",
@@ -5237,30 +5261,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1ei6ajv"
-   ]
-  },
-  {
-   "id": "gn-rtg9o",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta hava durumu: Bugün güneşli ve parçalı bulutlu, sıcaklıklar artışa geçiyor",
-   "s": "Bölgeyi etkisi altına alan yüksek basınç sistemi nedeniyle hava genel olarak açık seyrederken, hafta ortasına doğru sıcaklıkların mevsim normallerinin üzerine çıkması bekleniyor.",
-   "p": [
-    "Güney Kıbrıs genelinde etkili olan yüksek basınç sistemi, hava koşullarını belirlemeye devam ediyor. Bugün hava durumu genel olarak açık ve güneşli olacak, ancak gün içerisinde zaman zaman yüksek kesimlerde bulutlanma artış gösterecek.",
-    "Rüzgarların kuzeydoğu ve güneydoğu yönlerinden hafif ile orta kuvvette, yani 3 ile 4 Beaufort şiddetinde esmesi öngörülüyor. Bazı bölgelerde rüzgarın şiddeti yerel olarak 4 Beaufort seviyesine ulaşabilirken, denizlerdeki dalga boyu ise hafif dalgalı bir seyir izleyecek.",
-    "Gün içindeki en yüksek hava sıcaklıkları iç kesimlerde 17, kıyı şeridinde 18 ve yüksek dağlık bölgelerde ise 11 derece civarında ölçülecek. Gece saatlerinde ise hava genel olarak açık kalmaya devam edecek.",
-    "Gece rüzgarlar kuzeydoğu ve doğu yönlerinden 3 ile 4 Beaufort şiddetinde esmeye devam edecek. Denizler hafif dalgalı olacak, batı kıyılarında ise durgun ile hafif dalgalı bir deniz yapısı gözlemlenecek.",
-    "Gece saatlerinde sıcaklıklar iç kesimlerde 6, kıyı bölgelerinde 10 ve yüksek dağlık kesimlerde 5 dereceye kadar düşecek. Yüksek rakımlı bölgelerde gece saatlerinde yerel olarak don olayı yaşanması ihtimali bulunuyor.",
-    "Salı, Çarşamba ve Perşembe günleri boyunca gökyüzünde zaman zaman orta ve yüksek seviyeli bulutlanmalar görülecek. Perşembe gününe kadar sıcaklıklarda kademeli bir artış yaşanacak ve hava sıcaklıkları mevsimsel iklim değerlerinin biraz üzerine çıkacak."
-   ],
-   "n": [
-    "Hafta ortasına kadar sıcaklıklarda yaşanacak artış, günlük planlamalar için önem taşıyor.",
-    "Yüksek dağlık bölgelerde gece saatlerinde oluşabilecek don riski, sürücüler ve bölge sakinleri için dikkat edilmesi gereken bir durum oluşturuyor."
-   ],
-   "t": "2026-12-21T04:03:21.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/145303434_l-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-rtg9o"
    ]
   }
  ]
