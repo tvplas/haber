@@ -1,7 +1,57 @@
 {
- "guncel": "2026-12-22T15:51:09.406Z",
+ "guncel": "2026-12-22T16:14:21.281Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-w7879q",
+   "kat": "Güney",
+   "b": "Rum Yönetimi Schengen'e Hazır Olduğunu Açıkladı: Göç Hizmetleri Güçlendiriliyor",
+   "s": "Rum Adalet Bakanı Kostas Firtiris, Güney Kıbrıs'ın Schengen bölgesine katılım süreci için hazır olduğunu belirterek Yabancılar ve Göç Hizmeti'nin personel ve teknolojik imkanlarının artırılacağını duyurdu.",
+   "p": [
+    "Rum Adalet Bakanı Kostas Firtiris, Yabancılar ve Göç Hizmeti'nin (YAGH) faaliyetlerinin değerlendirildiği bir basın toplantısında, Rum Yönetimi'nin Schengen bölgesine giriş sürecini yönetmeye hazır olduğunu belirtti. Firtiris, en iyi sonuçların alınması için gerekli tüm adımların atılacağını vurguladı.",
+    "YAGH'nin resmi giriş-çıkış noktalarının kontrolü ve Yeşil Hat'ın gözetlenmesinde kritik bir rol oynadığını ifade eden Firtiris, birimin daha da güçlendirileceğini açıkladı. Bakan, halihazırda personel alım ilanlarının yayında olduğunu ve ihtiyaç duyulması halinde ek personel ile teknolojik destek sağlanacağını bildirdi.",
+    "YAGH verilerine göre, Güney Kıbrıs'a yönelik düzensiz göçmen gelişleri 2022 yılına oranla yüzde 90 azalarak 1.708 kişiye geriledi. Göç ve Uluslararası Koruma Müsteşarlığı ile yapılan iş birliği sonucunda, 2026 yılında toplam 9.579 kişinin menşe ülkelerine geri gönderildiği kaydedildi.",
+    "Son dört yıl içinde zorunlu ve gönüllü geri dönüşlerle toplam geri gönderilen kişi sayısı 48.376'ya ulaştı. YAGH Müdür Yardımcısı Savvas Stavrinidis, gerekli seyahat belgelerinin düzenlenmesi ve geri dönüşlerin kolaylaştırılması konusunda menşe ülkelerin yetkilileriyle iyi ilişkiler kurulduğunu belirtti.",
+    "Yıl boyunca 16 şüphelinin yer aldığı 12 yasa dışı göçmen kaçakçılığı vakası tespit edildi. YAGH Müdür Yardımcısı Petros Zenyu, göçmenlerin Türkiye, Suriye ve Lübnan'dan hava ve deniz yoluyla geldiğini, ayrıca Ölü Bölge üzerinden yasa dışı geçişlerin yapıldığını açıkladı. Zenyu, kaçakçıların sürekli yöntem değiştirdiğini, bu nedenle EUROPOL ve INTERPOL gibi yabancı servislerle iş birliğinin önemini vurguladı.",
+    "Güney Kıbrıs'ta oturma izni olmayan göçmenlerin yakalanma sayısı, 2025 yılına göre yaklaşık yüzde 5 artışla 2.709'a yükseldi. Polis Müdür Yardımcısı Mihalis Katsunotos, bu kişilerin tespit edilme oranının günümüzde yüzde 1 ile 1,5 arasında kaldığını ifade etti.",
+    "Bakan Firtiris, hizmetlerin sadece bastırma değil, önleme odaklı planlandığını ve bu stratejinin sonuç verdiğini söyledi. Yasal yollarla çalışmaya gelen göçmenlerin her şekilde desteklendiğini belirten Firtiris, \"yasa dışı göçmenler hem ulusal yasalar hem de Avrupa hukuku tarafından öngörüldüğü şekilde yasalarla karşı karşıya kalacaklar\" şeklinde konuştu.",
+    "2025-2028 Bütünleşik Sınır Yönetimi Stratejisi kapsamında Frontex'in Güney Kıbrıs'taki kalıcı varlığına dikkat çekildi. Toplam 75 Frontex sınır muhafızı ülkede görev yaparken, bunların 32'si uluslararası havalimanlarında, 12'si ise Pounara ilk kabul merkezinde bulunuyor. Rum Yönetimi ise AB sınır operasyonlarına katkı sağlamak amacıyla 7 polis memurunu Frontex'in hizmetine tahsis etti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın Schengen bölgesine katılım hazırlıklarının son aşamaya gelmesi.",
+    "Düzensiz göç rakamlarındaki belirgin düşüş ve geri gönderme operasyonlarındaki artış.",
+    "Sınır güvenliği için Frontex ile yapılan stratejik iş birliğinin detayları."
+   ],
+   "t": "2026-12-22T15:54:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579088/iam_diaskepsi_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-w7879q"
+   ]
+  },
+  {
+   "id": "gn-euswzg",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta temizlik görevlisinin otopsi yapması tartışma yarattı",
+   "s": "Güney Kıbrıs'ın tek otopsi uzmanının rahatsızlanarak rapor almasının ardından, yerine temizlik görevlisi olarak çalışan bir kişinin görevlendirilmesi tepkilere yol açtı.",
+   "p": [
+    "Güney Kıbrıs'ta Adli Tıp Servisi'ndeki personel eksikliği, adli tıp uzmanı Marios Matsakis'in yaptığı bir açıklamayla yeniden gündeme geldi. Matsakis, Lefkoşa Genel Hastanesi'nde görevli olan ve ülkedeki tek otopsi uzmanı konumunda bulunan kişinin, çalışma sırasında fenalaşarak bayılması sonucu hastaneye kaldırıldığını ve kendisine uzun süreli bir sağlık raporu verildiğini duyurdu.",
+    "Marios Matsakis, sosyal medya hesabı üzerinden yaptığı paylaşımda, söz konusu uzmanın yokluğunda otopsi işlemlerini yürütmek üzere Larnaka Genel Hastanesi'nde temizlik görevlisi olarak kayıtlı bir personelin görevlendirildiğini iddia etti. Matsakis, \"Adli tıp sorunları devam ediyor\" diyerek, bu durumun ciddiyetine dikkat çekti.",
+    "Konuyla ilgili açıklama yapan yetkili kaynaklar, bahsi geçen kişinin temizlik görevlisi statüsünde çalıştığını doğruladı. Ancak yetkililer, bu kişinin geçmişte uzun yıllar boyunca Sağlık Bakanlığı ile iş birliği içerisinde otopsi işlemlerinde görev aldığını ve bu alanda gerekli deneyime sahip olduğunu savundu.",
+    "Yetkililer, Larnaka'daki otopsi merkezinin kapatılmasının ardından söz konusu kişinin Devlet Sağlık Hizmetleri Örgütü'nde (OKYPY) temizlik görevlisi olarak istihdam edildiğini belirtti. Kaynaklar, \"Bu kişi otopsi yapabilecek yetkinliğe sahipti. Larnaka'daki merkez kapandıktan sonra temizlik görevlisi olarak çalışmaya devam etse de, otopsi gerçekleştirme kapasitesine sahip olduğu açıktır\" ifadelerini kullandı.",
+    "Adli Tıp Servisi'ndeki personel yetersizliği ve yaşanan bu olay üzerine yetkililer, servisin ihtiyaçlarını karşılamak amacıyla ek personel istihdamına yönelik çalışmaların devam ettiğini bildirdi."
+   ],
+   "n": [
+    "Adli tıp süreçlerinin güvenilirliği ve uzmanlık gerektiren işlemlerde liyakat tartışmalarını tetiklemiştir.",
+    "Güney Kıbrıs sağlık sistemindeki personel eksikliğinin, kritik hizmetlerin aksamasına yol açtığını göstermektedir."
+   ],
+   "t": "2026-12-22T15:54:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579089/nekrotomeio1.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-euswzg"
+   ]
+  },
   {
    "id": "gn-u3tx7g",
    "kat": "Güney",
@@ -95,30 +145,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-58sojo"
-   ]
-  },
-  {
-   "id": "gh-11pgxuu",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de ilk İtfaiye Önlem Şube Amirliği kuruluyor",
-   "s": "Kıbrıs Türk Polis Güçlendirme Vakfı, Polis Genel Müdürlüğü bünyesinde yangın güvenliği standartlarını artırmak amacıyla ilk Önlem Şube Amirliği'nin kurulacağını duyurdu.",
-   "p": [
-    "Kıbrıs Türk Polis Güçlendirme Vakfı (POLVAK), Polis Genel Müdürlüğü'ne (PGM) bağlı İtfaiye Müdürlüğü bünyesinde KKTC'nin ilk Önlem Şube Amirliği'nin kurulacağını açıkladı. Bu yeni birim, yangın güvenliği standartlarının geliştirilmesi ve ilgili tüzük kapsamındaki görevlerin eksiksiz yerine getirilmesi hedefiyle hayata geçiriliyor.",
-    "Kurulacak olan Önlem Şube Amirliği, binaların yangından korunmasına ilişkin proje değerlendirme süreçlerini yürütecek. Ayrıca merkezde ve tüm ilçelerde yerinde denetim, raporlama ve eğitim çalışmaları da bu birimin sorumluluğunda olacak. Yeni birimin hizmet vereceği binanın yapımını ise POLVAK üstlenecek.",
-    "Söz konusu birimin faaliyete geçmesi öncesinde itfaiye personeline yönelik kapsamlı teorik ve uygulamalı eğitimler düzenlendi. Eğitim programının ilk aşamasında dört itfaiye personeli, Ankara'da iki hafta süren eğitimlere ve yerinde inceleme çalışmalarına katıldı. Programın ikinci aşaması ise 7-18 Aralık tarihleri arasında KKTC'de gerçekleştirildi.",
-    "Ankara Büyükşehir Belediyesi İtfaiye Daire Başkanlığı'ndan gelen uzman heyet, yangın güvenliği alanındaki yaklaşık 20 yıllık uygulama deneyimini KKTC'deki meslektaşlarına aktardı. Eğitim sürecinin tüm masrafları POLVAK tarafından karşılandı. Eğitimlere mimarların yanı sıra makine, elektrik ve inşaat mühendislerinden oluşan 16 itfaiye mensubu katılım sağladı.",
-    "Katılımcılar eğitim programı kapsamında yangın güvenliği, tahliye yöntemleri ve yerinde denetim konularında uzmanlaştı. Programı başarıyla tamamlayan personele, Polis Okulu Müdürlüğü'nde düzenlenen bir törenle sertifikaları takdim edildi."
-   ],
-   "n": [
-    "Yangın güvenliği standartlarının profesyonel bir yapıya kavuşturulması hedefleniyor.",
-    "Binaların denetim ve proje değerlendirme süreçlerinde uzmanlaşmış bir birim oluşturuluyor.",
-    "İtfaiye personelinin teknik kapasitesi uluslararası standartlarda eğitimlerle artırılıyor."
-   ],
-   "t": "2026-12-22T15:35:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/p-o-l-v-a-k-onlem-sube-amirligi-1280x720.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "11pgxuu"
    ]
   },
   {
@@ -233,28 +259,6 @@
    "gk": "Fotoğraf: Havadis",
    "u": [
     "o4bfvo"
-   ]
-  },
-  {
-   "id": "gh-fmdw16",
-   "kat": "Kıbrıs",
-   "b": "Şehitler Haftası Şampiyonası Girne'de düzenlendi",
-   "s": "Taekwondo Karate Judo Aikido Federasyonu tarafından organize edilen Şehitler Haftası Şampiyonası, Girne Avrasya Taekwondo Merkezi'nde gerçekleştirildi.",
-   "p": [
-    "Taekwondo Karate Judo Aikido Federasyonu, 21-25 Aralık Şehitler Haftası kapsamında özel bir şampiyonaya ev sahipliği yaptı. Girne Avrasya Taekwondo Merkezi'nde düzenlenen müsabakalara ülkenin dört bir yanından sporcular yoğun ilgi gösterdi.",
-    "Şampiyona, tüm bölgelerden gelen sporcuların katılımıyla büyük bir rekabete sahne oldu. Organizasyonun gerçekleştiği merkezde, sporcuların performansları dikkatle takip edildi.",
-    "Müsabakaları yakından takip eden isimler arasında Genel Sekreter Senior Master Öykü Ergin de yer aldı. Şampiyona, Ali Uslu Başkanlığındaki heyetin gözetiminde gerçekleştirildi.",
-    "21 Aralık tarihinde başlayan ve 25 Aralık'a kadar sürecek olan etkinlik, şehitleri anmak amacıyla düzenlendi. Federasyon yetkilileri, sporun birleştirici gücüyle şehitlerin hatırasını yaşatmayı hedeflediklerini belirtti."
-   ],
-   "n": [
-    "Şehitler Haftası'nın anlam ve önemine dikkat çekilerek toplumsal hafızanın canlı tutulması hedefleniyor.",
-    "Ülke genelindeki sporcuların bir araya gelmesiyle branşlar arası etkileşim ve dayanışma teşvik ediliyor."
-   ],
-   "t": "2026-12-22T15:22:23.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797952845-9226-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "fmdw16"
    ]
   },
   {
@@ -466,6 +470,29 @@
    ]
   },
   {
+   "id": "gh-lfi5ln",
+   "kat": "Kıbrıs",
+   "b": "Nuri Ermicik'ten Berhan Ongan hakkında rüşvet iddiası",
+   "s": "Eski Başbakan Müsteşarı Berhan Ongan hakkında yürütülen rüşvet soruşturmasında, Nuri Ermicik isimli şahıs ihraç kararının kaldırılması için 150 bin TL ve 3 bin Euro ödediğini öne sürdü.",
+   "p": [
+    "“Suç gelirlerini aklama”, “rüşvet alma”, “rüşvet talep etme”, “irtikap”, “kamu görevlisinin iltimas karşılığı ödül alması” ve “görevi kötüye kullanma” suçlamalarıyla tutuklanan eski Başbakan Ünal Üstel’in Müsteşarı Berhan Ongan hakkındaki soruşturma derinleşiyor. Bu süreçte, KKTC’den ihraç edilen Nuri Ermicik, ihraç kararının kaldırılması karşılığında kendisinden rüşvet talep edildiğini iddia etti. Ermicik, 150 bin TL’lik ödemenin banka dekontlarının elinde olduğunu belirterek, Berhan Ongan’ın yargılanması durumunda mahkemede şahitlik yapmaya hazır olduğunu ifade etti.",
+    "2012 yılında Güzelyurt’ta evlendiğini ve iki çocuk sahibi olduğunu belirten Ermicik, geçmişte sirkat suçundan cezaevine girdiğini ve cezasını tamamladıktan sonra ülkeden ihraç edildiğini anlattı. İhraç edildikten sonra yasa dışı yollarla tekrar giriş yaptığı için hapis yattığını ve ardından yeniden ihraç edildiğini belirten Ermicik, çocuklarından ayrı kalmamak için dönemin Cumhurbaşkanı Ersin Tatar, Başbakan Ünal Üstel ve İçişleri Bakanı Dursun Oğuz ile görüştüğünü ancak sonuç alamadığını savundu.",
+    "Berhan Ongan ile bağlantısının, Ongan’ın bir arkadaşı aracılığıyla kurulduğunu öne süren Ermicik, eski eşinin ve aracıların Ongan’ın odasına giderek görüştüğünü aktardı. Ermicik, “Berhan Ongan benim ihraç kararımın kaldırılması için söz verdi fakat bunun ufak bir bedelinin olacağını söyledi” dedi. Altı ay boyunca gelişme yaşanmadığını belirten Ermicik, 14 kişinin ihracının kaldırıldığını öğrendikten sonra aracı kişiyi aradığında, “Gardaş paranın devamını bekliyor” yanıtını aldığını iddia etti.",
+    "Ödemelere ilişkin 150 bin TL’lik havale dekontlarını sunabileceğini belirten Ermicik, 3 bin Euro’nun ise elden verildiğini ve bu konuda yeterli kanıtı olmadığını ifade etti. Parayı doğrudan Ongan’a değil, ismini açıklamadığı bir başka kişiye gönderdiğini belirten Ermicik, konuyla ilgili Mali Şube’ye ifade verdiğini vurguladı. İhraç kararının kaldırılmadığını ve parasını geri alamadığını söyleyen Ermicik, “Şikayetini geri çek, paranı vereceğiz” diyen kimsenin olmadığını belirtti.",
+    "İhraç kararlarının kaldırılmasında çifte standart uygulandığını savunan Ermicik, geçmişte İçişleri Bakanı Ziya Öztürkler döneminde de yardım aradığını ve eski eşinin Öztürkler’in kapısında beklediğini iddia etti. Ermicik, “Kendisini hatta yardımcı olsun diye alkol masalarında yedirip içirdik” şeklinde konuştu. Açıklamalarında UBP Lefke Milletvekili Aytaç Çaluda’yı da hedef alan Ermicik, Çaluda’nın seçim sürecinde oy karşılığı para dağıttığını öne sürerek KKTC’deki siyasi yapıya yönelik sert eleştirilerde bulundu."
+   ],
+   "n": [
+    "Üst düzey bir kamu görevlisinin rüşvet ve irtikap suçlamalarıyla tutuklanması, devlet mekanizmalarındaki yozlaşma iddialarını gündeme taşıyor.",
+    "İhraç kararlarının kaldırılması sürecinde iddia edilen usulsüzlükler ve çifte standart uygulamaları, kamu vicdanı ve hukuk devleti ilkeleri açısından tartışma yaratıyor."
+   ],
+   "t": "2026-12-22T14:49:00.000Z",
+   "g": "https://d.yeniduzen.com/news/155565.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "lfi5ln"
+   ]
+  },
+  {
    "id": "gn-1brd1r2",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta kurtarma ve dayanıklılık planı tamamlandı: 310 milyon Euro'luk son ödeme alındı",
@@ -487,6 +514,30 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1brd1r2"
+   ]
+  },
+  {
+   "id": "gh-3hk6tz",
+   "kat": "Kıbrıs",
+   "b": "Sigortacılıkta veri paylaşımı krizi: Hasarsızlık Tüzüğü uygulanamıyor",
+   "s": "KKTC Sigorta Bilgi Merkezi ile Trafik Dairesi arasındaki veri akışının durması, sigortacılık sisteminde ciddi aksaklıklara yol açıyor.",
+   "p": [
+    "Dağlı Sigorta Limited Şirketi Yönetim Kurulu Başkanı Ersan Dağlı, KKTC Sigorta Bilgi Merkezi ile Trafik Dairesi’ne bağlı Araç Kayıt, Muayene ve Ruhsatlandırma Şube Amirliği arasındaki bilgi alışverişinin durduğunu açıkladı. Dağlı, yaşanan bu sorunun sigortacılık sistemini ciddi şekilde etkilediğini belirtti.",
+    "Veri paylaşımındaki kesinti nedeniyle Hasarsızlık Tüzüğü’nün uygulanamaz hale geldiğine dikkat çeken Ersan Dağlı, ilgili kurumları soruna acilen müdahale etmeye çağırdı. Kurumlar arası veri paylaşımının doğru poliçe düzenlenmesi, kayıt güvenliği, etkin denetim ve sigortalıların korunması açısından temel öneme sahip olduğu vurgulandı.",
+    "Entegrasyonun kesintiye uğramasının sektörün operasyonel yükünü artırdığını belirten Dağlı, aynı zamanda sistemin güvenilirliğinin de riske atıldığını ifade etti. Dünyada sigortacılık sektörünün yapay zekâ, anlık veri paylaşımı ve dijital entegrasyonlara yöneldiğini kaydeden Dağlı, Kıbrıs’ta ise yıllar önce hayata geçirilen kazanımların dahi sürdürülemediğini dile getirdi.",
+    "Ersan Dağlı, “Dünya dijitalleşirken biz mevcut sistemlerimizi dahi koruyamıyoruz” diyerek yaşanan duruma tepki gösterdi. Yaşananları basit bir teknik aksaklığın çok ötesinde değerlendiren Dağlı, ilgili kamu otoriteleri ile sektörün düzenleyici kurumlarını sorumluluk almaya davet etti.",
+    "Sigortacılıkta dijitalleşmenin bir tercih değil, zorunluluk olduğunu belirten Dağlı, mevcut kazanımları koruyamayan bir sistemin geleceği yönetmesinin mümkün olmadığını söyledi. Dağlı, sorunun ivedilikle çözülmesi gerektiğinin altını çizdi."
+   ],
+   "n": [
+    "Veri paylaşımı kesintisi, sigorta poliçelerinin doğru düzenlenmesini engelleyerek vatandaşların mağduriyet yaşamasına neden olabilir.",
+    "Hasarsızlık Tüzüğü'nün uygulanamaması, sigorta primlerinin hesaplanmasında adaletsizliklere yol açabilir.",
+    "Sistemdeki entegrasyon eksikliği, sektörün dijitalleşme hedeflerini gerileterek operasyonel verimliliği düşürmektedir."
+   ],
+   "t": "2026-12-22T14:44:00.000Z",
+   "g": "https://d.yeniduzen.com/news/155561.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "3hk6tz"
    ]
   },
   {
@@ -5230,53 +5281,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "m1rkkd"
-   ]
-  },
-  {
-   "id": "gn-1kqkut9",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta emeklilik reformunda yeni mali engel",
-   "s": "Emeklilik reformu tasarısının Bakanlar Kurulu'na sunulması, kamu çalışanlarının temel emekli maaşlarındaki artışın yarattığı 50 milyon euroluk ek maliyet nedeniyle ertelendi.",
-   "p": [
-    "Rum Çalışma Bakanı Marinos Musiouttas, Pazartesi günü yaptığı açıklamada, emeklilik reformu tasarısının Bakanlar Kurulu'na sunulmasını geciktiren öngörülemeyen bir sorunla karşılaştıklarını doğruladı. Söz konusu sorun, kamu sektörü çalışanlarının temel emekli maaşlarında yapılması planlanan artışın yıllık 50 milyon euroluk beklenmedik bir ek kamu harcamasına yol açmasından kaynaklanıyor.",
-    "Temel emekli maaşı, yasal sosyal sigorta emekliliğinin temelini oluşturan ve kişinin yıllık ortalama temel sigorta puanlarının haftalık değerinin yüzde 60'ı olarak hesaplanan sabit bir ödemedir. Planlanan sistem değişikliği kapsamında, temel emekli maaşının aylık yaklaşık 250 euro artırılması hedefleniyor. Kamu sektöründe mesleki emekli maaşları, mahsup etme yöntemiyle Sosyal Sigorta yardımlarına bağlı olduğundan, temel maaştaki bu artış genel devlet harcamalarına yıllık 50 milyon euroluk bir yük getiriyor.",
-    "Emeklilik reformu tasarısının mali açıdan nötr olması gerektiği için, hükümetin bu 50 milyon euroluk ek gideri nasıl karşılayacağını belirlemesi gerekiyor. Bu konu, Rum Maliye Bakanlığı daimi sekreteri ile İşverenler ve Sanayiciler Federasyonu (OEV) heyeti arasında Pazartesi günü gerçekleştirilen toplantıda ele alındı. İşverenleri temsil eden OEV, emeklilik sisteminin reforme edilmesi sürecindeki en önemli paydaşlardan biri konumunda bulunuyor.",
-    "Maliye Bakanlığı daimi sekreteri, OEV'ye bakanlığın bu 50 milyon euroluk sorun için 'yasal ve anayasal bir yol' arayışında olduğunu bildirdi. Bakanlık bu konuda Başsavcılık ofisinden gelecek hukuki görüşü bekliyor. Bakan Musiouttas, bu engel aşıldığında ve Maliye Bakanlığı'ndan onay alındığında, emeklilik reformu tasarısını Bakanlar Kurulu'na sunabileceğini belirtti.",
-    "Bakanlar Kurulu'nun onayının ardından tasarının Rum Temsilciler Meclisi'ne sunulması planlanıyor. Hükümet, tasarının yıl sonuna kadar meclisten geçmesini ve yasanın 1 Ocak 2027 itibarıyla yürürlüğe girmesini hedefliyordu ancak bu hedefe ulaşılması artık oldukça zor görünüyor. Hükümet, daha yüksek emekli maaşlarının 1 Ocak'tan itibaren ödenmeye başlanabilmesi için tasarıya geriye dönük bir madde eklemeyi planlıyor.",
-    "Bakan Musiouttas, geriye dönük uygulamanın sınırlı bir süre için geçerli olacağını ve sadece 2027 yılının ilk üç ayını kapsayacağını ifade etti. Güney Kıbrıs'ta yaklaşık 123 bin emeklinin, hükümetin planladığı reform kapsamında yüzde 5 ile yüzde 55 arasında değişen oranlarda maaş artışı alması öngörülüyor. Artışların beş yıllık bir süreye yayılacak olması, tam zammın 2027 Ocak ayından itibaren uygulanmasını isteyen eleştirmenlerin tepkisine neden oluyor."
-   ],
-   "n": [
-    "Reformun gecikmesi, 123 bin emeklinin beklediği maaş artışlarının takvimini belirsizleştiriyor.",
-    "Kamu maliyesindeki 50 milyon euroluk ek yük, reformun bütçe dengesi üzerindeki etkilerini tartışmaya açıyor.",
-    "Geriye dönük uygulama planı, emeklilerin 2027 başındaki hak kayıplarını telafi etmeyi amaçlıyor."
-   ],
-   "t": "2026-12-21T17:58:13.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/mousiouttas-on-friday.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1kqkut9"
-   ]
-  },
-  {
-   "id": "gh-16onu3k",
-   "kat": "Kıbrıs",
-   "b": "Kanlı Noel'in 63. Yılında Kıbrıs Şehitleri Anıldı",
-   "s": "Kanlı Noel'in 63'üncü yıl dönümü vesilesiyle Kıbrıs şehitleri anıldı ve önemli mesajlar paylaşıldı.",
-   "p": [
-    "Kanlı Noel olaylarının 63'üncü yıl dönümü kapsamında Kıbrıs şehitleri için anma etkinlikleri düzenlendi. Bu programlarla şehitlerin hatıraları yeniden gündeme getirildi.",
-    "Anma törenleri boyunca şehitlerin anısına saygı duruşunda bulunuldu. Etkinlikler kapsamında geçmişte yaşananlar yad edildi.",
-    "Törenlerde yapılan konuşmalarda önemli bir vurgu yapıldı. Konuşmacılar, \"Kıbrıs Türkleri adada hiçbir zaman azınlık olmadı!\" ifadesini kullandı.",
-    "Kanlı Noel'in 63. yılına gelindiği belirtilen anmalarda şehitlerin önemi vurgulandı. Programlar bu çerçevede gerçekleştirildi."
-   ],
-   "n": [
-    "Kanlı Noel'in 63. yıl dönümünün anılması.",
-    "Kıbrıs Türklerinin adadaki konumuna dair yapılan vurgu."
-   ],
-   "t": "2026-12-21T17:53:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.oPr5cJg5FPhEHWjT-Ouh_w&pid=News",
-   "gk": "Fotoğraf: Ulusal Kanal",
-   "u": [
-    "16onu3k"
    ]
   }
  ]
