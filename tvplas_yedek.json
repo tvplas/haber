@@ -1,7 +1,127 @@
 {
- "guncel": "2026-12-22T17:23:28.624Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-22T17:45:59.743Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1967xaj",
+   "kat": "Güney",
+   "b": "Ayia Napa-Larnaka Otoyolunda Deniz Aracı Yolu Kapattı",
+   "s": "Güney Kıbrıs'ta Ayia Napa-Larnaka otoyolunda çekildiği araçtan ayrılan bir deniz aracının şeridi kapatması nedeniyle trafik aksamaları yaşanıyor.",
+   "p": [
+    "Güney Kıbrıs'ta, Ayia Napa-Larnaka otoyolunun Larnaka istikametinde akşam saat 19.15 sularında bir trafik olayı meydana geldi. Rizoelia kavşağının hemen öncesindeki noktada, bir araç tarafından çekilen deniz aracının yolda hareketsiz kalması sonucu sağ şerit trafiğe kapandı.",
+    "Olay, çekici araçla taşınan deniz aracının bağlantısının kopmasıyla gerçekleşti. Bağlantısı kopan deniz aracı, otoyolun sağ şeridinde durarak trafiğin akışını engelledi.",
+    "Trafik akışının düzenlenmesi amacıyla bölgede önlemler alındı. Rizoelia kavşağına ve Aradippou çıkışına doğru ilerleyen araçlar, otoyolun sol şeritleri üzerinden yönlendiriliyor.",
+    "Bölgeye sevk edilen polis ekipleri, hem sürücülere yardımcı olmak hem de trafik düzenini sağlamak amacıyla olay yerinde görev yapıyor. Ekipler, yolu kapatan deniz aracını otoyol dışına çıkarmak için çalışmalarını sürdürüyor.",
+    "Polis tarafından bölgeden geçen sürücüler için özel bir uyarı yayınlandı. Sürücülerin araçlarını güvenli ve düşük hızlarda kullanmaları istendi.",
+    "Ayrıca, önlerinde seyreden araçlarla aralarında güvenli bir takip mesafesi bırakmaları gerektiği vurgulandı. Sürücülerin, bölgedeki polis ekiplerinin yönlendirmelerine ve talimatlarına uymaları çağrısında bulunuldu."
+   ],
+   "n": [
+    "Otoyolun ana şeritlerinden birinin kapanması nedeniyle ulaşımda aksamalar yaşanıyor.",
+    "Sürücülerin can ve mal güvenliği için düşük hız ve dikkatli sürüş kritik önem taşıyor.",
+    "Yolun tamamen açılması için deniz aracının kaldırılması süreci devam ediyor."
+   ],
+   "t": "2026-12-22T17:31:26.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/09/astinomia-highway.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1967xaj"
+   ]
+  },
+  {
+   "id": "gn-wuzr20",
+   "kat": "Güney",
+   "b": "Yüksek Mahkeme'den 15 yaşındaki çocuk için tutuklama kararına inceleme izni",
+   "s": "Güney Kıbrıs'ta cinsel içerikli görüntülerin yayılmasıyla ilgili soruşturmada tutuklanan 15 yaşındaki bir çocuk için Yüksek Mahkeme, tutuklama kararının yasallığının sorgulanması amacıyla inceleme izni verdi.",
+   "p": [
+    "Güney Kıbrıs Yüksek Mahkemesi, Lefkoşa Kaza Mahkemesi tarafından 15 yaşındaki bir çocuk hakkında verilen tutuklama kararının iptali için yapılan başvuruyu değerlendirdi. Mahkeme, tutuklama sürecinin yasallığına ilişkin tartışmalı noktalar bulunduğu gerekçesiyle, çocuğun 'Certiorari' (yargısal denetim) emri için başvuru yapmasına izin verdi. Karar, 18 Aralık 2026 tarihinde çocuğun annesi aracılığıyla yapılan tek taraflı başvuru üzerine alındı.",
+    "Olay, 5 Kasım 2026 tarihinde Lefkoşa'daki bir liseden polise yapılan şikayetle başladı. 15 yaşındaki bir kız öğrenci, eski erkek arkadaşıyla inşaat halindeki bir binada yaşadığı cinsel birlikteliğe ait görüntülerin izni dışında kaydedilip yayıldığını bildirdi. Öğrenci, görüntülerin eski erkek arkadaşının iki arkadaşı tarafından çekildiğini ve bunlardan birinin 15 yaşındaki şüpheli olduğunu iddia etti. Ayrıca, yaklaşık 19 yaşındaki asker olan eski erkek arkadaşının görüntüleri okul arkadaşlarına dağıttığı öne sürüldü.",
+    "Lefkoşa Kaza Mahkemesi, 13 Kasım 2026 tarihinde 15 yaşındaki çocuk hakkında tutuklama emri çıkardı. Çocuk; suç işlemek için komplo kurma, çocuk cinsel istismarı, cinsel istismar materyali edinme, bulundurma, dağıtma ve üretme suçlamalarıyla gözaltına alınarak üç gün tutuklu kaldı. Çocuğun avukatı, tutuklama kararının gerekçesiz olduğunu, polisin tanıkların etkilenmesi veya delillerin karartılması gibi iddialarının somut veriye dayanmadığını savundu.",
+    "Savunma makamı, şikayetin üzerinden dokuz gün geçtiğini, ana tanığın ifadesinin alındığını ve diğer şüphelilerin tespit edildiğini vurguladı. Ayrıca, 55(I)/2021 sayılı 'Suça Sürüklenen Çocuklar Yasası' uyarınca, bu tür davalarda yetkili merciin Kaza Mahkemesi değil, Çocuk Mahkemesi olması gerektiğini belirtti. Çocuk hakları sözleşmeleri gereği tutuklamanın en son çare olması gerektiği ve alternatif tedbirlerin değerlendirilmediği de savunmada öne çıkarıldı.",
+    "Yüksek Mahkeme hakimi, 'Certiorari' sürecinin bir temyiz olmadığını ancak yargı yetkisinin aşılması veya hukuki hata gibi durumlarda istisnai olarak kullanıldığını belirtti. Mahkeme, savunmanın iddialarının, özellikle çocuk şüphelilere yönelik yasal güvenceler açısından tartışılmaya değer olduğunu ifade etti. Bu aşamada davanın esasına girilmediği ve sadece başvuru izni verildiği kaydedildi.",
+    "Yüksek Mahkeme, 15 yaşındaki çocuğa tutuklama kararının iptali için gerekli başvuruyu yapması adına 10 günlük süre tanıdı. Başvurunun, duruşmadan en az üç gün önce Başsavcılığa tebliğ edilmesi gerekiyor. Davanın bir sonraki duruşması 11 Ocak 2027 tarihinde saat 09.00'da görülecek."
+   ],
+   "n": [
+    "Çocukların yargılanma süreçlerinde 'Çocuk Mahkemeleri'nin yetkisi ve tutuklamanın son çare olması ilkesinin uygulanması açısından emsal teşkil edebilir.",
+    "Yargısal denetim (Certiorari) mekanizmasının, kolluk kuvvetlerinin tutuklama kararlarındaki usul hatalarını denetlemedeki rolünü göstermektedir."
+   ],
+   "t": "2026-12-22T17:31:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/02/kinito-tilefono-2019-19-07_ID_1667798.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-wuzr20"
+   ]
+  },
+  {
+   "id": "gn-1pt2627",
+   "kat": "Güney",
+   "b": "Ayia Napa-Larnaka otoyolunda deniz aracı trafiği aksattı",
+   "s": "Ayia Napa-Larnaka otoyolunda seyir halindeki bir araçtan kopan deniz aracı, sağ şeridin trafiğe kapanmasına neden oldu.",
+   "p": [
+    "Güney Kıbrıs'ta Ayia Napa-Larnaka otoyolunda yaşanan sıra dışı bir olay trafiği olumsuz etkiledi. Polis ekipleri, Rizoelia kavşağı öncesinde otoyolun sağ şeridinin trafiğe kapatıldığını duyurdu.",
+    "Olay, 22 Aralık 2026 tarihinde saat 19:15 sularında meydana geldi. Larnaka istikametine doğru seyreden bir araç tarafından çekilen deniz aracı, henüz belirlenemeyen bir nedenle çekici araçtan ayrıldı ve otoyolun sağ şeridinde hareketsiz kaldı.",
+    "Deniz aracının yolda kalması üzerine Rizoelia kavşağına ve Aradippu çıkışına giden trafik akışı, otoyolun sol şeritleri üzerinden kontrollü bir şekilde sağlanmaya başlandı. Bölgeye sevk edilen polis ekipleri, hem trafik güvenliğini sağlamak hem de deniz aracını yoldan kaldırmak için çalışmalarını sürdürüyor.",
+    "Polis yetkilileri, bölgeden geçen sürücüleri dikkatli olmaları konusunda uyardı. Sürücülerden araçlarını düşük ve güvenli bir hızda kullanmaları, önlerindeki araçlarla güvenli takip mesafesini korumaları ve bölgedeki polis memurlarının yönlendirmelerine uymaları istendi."
+   ],
+   "n": [
+    "Otoyol üzerindeki beklenmedik engellerin trafik güvenliğini ciddi şekilde tehlikeye atması.",
+    "Trafik akışının aksamaması için sürücülerin acil durum prosedürlerine ve polis uyarılarına uymasının önemi."
+   ],
+   "t": "2026-12-22T17:28:09.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/astinomia-new-autokinitodromos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1pt2627"
+   ]
+  },
+  {
+   "id": "gn-59nug6",
+   "kat": "Güney",
+   "b": "Ayia Napa-Larnaka otoyolunda tekne kazası: Trafik akışı etkilendi",
+   "s": "Ayia Napa-Larnaka otoyolunda çekiciden kopan bir tekne trafiği aksattı; sağ şerit trafiğe kapatıldı.",
+   "p": [
+    "22 Aralık 2026 tarihinde akşam saatlerinde Ayia Napa-Larnaka otoyolunda tehlikeli bir olay yaşandı. Bir araca bağlı olarak çekilen deniz teknesi, henüz belirlenemeyen bir nedenle çekici araçtan koparak otoyolun sağ şeridinde hareketsiz kaldı.",
+    "Olay, Rizoelia çemberine gelmeden hemen önce meydana geldi. Teknenin otoyolun sağ şeridini kapatması nedeniyle, Larnaka yönüne giden trafik akışı sol şeritler üzerinden kontrollü bir şekilde sağlanmaya başlandı.",
+    "Bölgeye sevk edilen polis ekipleri, trafiği düzenlemek ve güvenliği sağlamak amacıyla çalışmalarını sürdürüyor. Ekipler, otoyol üzerinde mahsur kalan tekneyi yoldan uzaklaştırmak için yoğun bir çaba sarf ediyor.",
+    "Polis yetkilileri, saat 19.15 civarında başlayan bu durum nedeniyle bölgeden geçen sürücüleri dikkatli olmaları konusunda uyardı. Sürücülerin düşük hızla seyretmeleri, önlerindeki araçlarla güvenli takip mesafesini korumaları ve görevli polis memurlarının yönlendirmelerine uymaları önemle vurgulandı.",
+    "Rizoelia çemberine ve Aradippu çıkışına doğru ilerleyen trafik, otoyolun sol şeritleri üzerinden yönlendirilmeye devam ediyor. Yetkililer, tekne yoldan kaldırılana kadar sürücülerin bölgede ekstra dikkatli olmalarını talep ediyor."
+   ],
+   "n": [
+    "Otoyolda seyir halindeki sürücülerin kaza riskine karşı bilgilendirilmesi.",
+    "Trafik akışının normale dönmesi için izlenmesi gereken güzergahların duyurulması."
+   ],
+   "t": "2026-12-22T17:22:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579107/peripoliko.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-59nug6"
+   ]
+  },
+  {
+   "id": "gn-17uflsy",
+   "kat": "Güney",
+   "b": "Polis Chrysochous'taki Arkeolojik Alanlar İçin 300 Bin Avroluk Ek Fon",
+   "s": "Rum Yönetimi Bakanlar Kurulu, Polis Chrysochous belediyesindeki arkeolojik alanların korunması ve birleştirilmesi projesinin tamamlanması için 300 bin avroluk ek ödenek onayladı.",
+   "p": [
+    "Rum Yönetimi Bakanlar Kurulu, 18 Aralık tarihinde gerçekleştirdiği toplantıda, Rum Kültür Bakan Yardımcılığı'nın önerisiyle bir karar aldı. Bu karar kapsamında, Polis Chrysochous Belediyesi'ne, bölgedeki arkeolojik alanların birleştirilmesi, korunması ve ön plana çıkarılması projesinin tamamlanması amacıyla KDV hariç 300 bin avro tutarında ek finansman sağlanması onaylandı.",
+    "Rum Kültür Bakan Yardımcılığı tarafından yapılan açıklamada, söz konusu projenin Rum Yönetimi Başkanı'nın tüm bölgeleri kapsayan toplantıları çerçevesinde duyurulan faaliyetler arasında yer aldığı belirtildi. Proje, Rum Kültür Bakan Yardımcılığı'na bağlı Eski Eserler Departmanı ile Polis Chrysochous Belediyesi'nin iş birliğiyle yürütülüyor. Projenin toplam bütçesi ise 1,7 milyon avro olarak açıklandı.",
+    "Açıklamada projenin önemi şu sözlerle vurgulandı: \"Bu, bölgenin antik Marion krallığından Helenistik, Roma ve erken Hristiyan Arsinoe dönemine kadar uzanan uzun tarihine tanıklık eden anıtların korunmasını, bakımını ve ön plana çıkarılmasını amaçlayan, özel arkeolojik ve tarihi öneme sahip bir projedir.\"",
+    "Proje ile bugüne kadar dağınık ve izole kalmış dört farklı arkeolojik alanın birbirine bağlanması hedefleniyor. Böylece Polis Chrysochous'un merkezinde, ziyaretçilerin antik kentin tarihini ve gelişimini tanımasına olanak sağlayacak tek bir, organize ve erişilebilir arkeolojik park oluşturulacak.",
+    "Aynı zamanda projenin, kent merkezini esasen modernize ederek bir kültür, eğitim ve dinlenme alanı yaratacağı ifade edildi. Bu sayede bölge sakinlerinin kendi yerel tarihi miraslarıyla olan bağlarının güçlendirilmesi amaçlanıyor.",
+    "Projenin tamamlanmasının yerel toplum için çok yönlü faydalar sağlaması bekleniyor. Bu kapsamda, bölge halkının yaşam kalitesinin artırılması, yerel ekonominin ve istihdamın güçlendirilmesi ile yıl boyunca kültürel turizmin teşvik edilmesi hedefleniyor.",
+    "Rum Kültür Bakan Yardımcılığı, Güney Kıbrıs genelindeki arkeolojik alanların korunması ve ön plana çıkarılmasına yönelik projelerle, arkeolojik mirasın halk için daha erişilebilir hale getirilmesini amaçladığını belirtti. Bakanlık ayrıca, bu mirasın vatandaşların günlük yaşamıyla ilişkilendirilmesini ve yerel toplulukların gelişimine katkı sağlanmasını hedeflediğini ekledi."
+   ],
+   "n": [
+    "Polis Chrysochous'taki antik yerleşimlerin tek bir park altında toplanmasıyla bölgenin tarihi mirası daha erişilebilir hale gelecek.",
+    "1,7 milyon avroluk toplam yatırım ile yerel ekonominin canlanması ve kültürel turizmin artması bekleniyor.",
+    "Antik Marion ve Arsinoe gibi önemli tarihi dönemlere ait anıtların korunması ve bakımı sağlanacak."
+   ],
+   "t": "2026-12-22T17:21:19.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/arxaiologikos-xoros.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-17uflsy"
+   ]
+  },
   {
    "id": "gn-1cehr23",
    "kat": "Güney",
@@ -69,27 +189,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-lrnzw7"
-   ]
-  },
-  {
-   "id": "gh-7d3r5r",
-   "kat": "Kıbrıs",
-   "b": "Milli Savunma Bakanı Yaşar Güler, Başbakan Ünal Üstel ile görüştü",
-   "s": "Türkiye Cumhuriyeti Milli Savunma Bakanı Yaşar Güler, Ankara'da Başbakan Ünal Üstel'i ağırladı.",
-   "p": [
-    "Türkiye Cumhuriyeti Milli Savunma Bakanı Yaşar Güler, Başbakan Ünal Üstel ile bir araya geldi. Görüşme, Milli Savunma Bakanlığı binasında gerçekleştirildi.",
-    "Bakanlığın resmi sosyal medya hesabından yapılan bilgilendirmede, Güler'in Üstel ile bakanlık çatısı altında buluştuğu ifade edildi. Görüşmenin içeriğine dair detaylar ise paylaşımda yer almadı.",
-    "Başbakan Ünal Üstel, hükümetin istifasını dün Cumhurbaşkanı Tufan Erhürman’a sunmuştu. Bu kritik siyasi gelişmenin hemen ardından gerçekleşen ziyaret, dikkatleri üzerine çekti."
-   ],
-   "n": [
-    "İstifa sürecindeki bir hükümetin başbakanının Türkiye'deki üst düzey temasları siyasi açıdan önem taşıyor.",
-    "İki ülke arasındaki savunma ve siyasi ilişkilerin güncel durumu açısından görüşme kritik bir noktada duruyor."
-   ],
-   "t": "2026-12-22T17:00:20.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.lRNnxyeuGXrW5c1W9aSdYw&pid=News",
-   "gk": "Fotoğraf: BRT",
-   "u": [
-    "7d3r5r"
    ]
   },
   {
@@ -5165,101 +5264,6 @@
    "gk": "Fotoğraf: Star Kıbrıs",
    "u": [
     "4v5yla"
-   ]
-  },
-  {
-   "id": "gh-sfsj79",
-   "kat": "Kıbrıs",
-   "b": "BM Temsilcisi Holguin'den Cumhurbaşkanı Erhürman'ın Liman Önerisine Destek",
-   "s": "BM Genel Sekreteri’nin Kıbrıs Kişisel Temsilcisi Maria Angela Holguin, KKTC Cumhurbaşkanı Tufan Erhürman’ın liman açma önerisini Türkiye'den gelen olumlu bir mesaj olarak değerlendirdi.",
-   "p": [
-    "BM Genel Sekreteri’nin Kıbrıs Kişisel Temsilcisi Maria Angela Holguin, KKTC Cumhurbaşkanı Tufan Erhürman tarafından sunulan liman önerisine destek verdi. Holguin, Avrupa Birliği’nin Doğrudan Ticaret Tüzüğü’nün yürürlüğe girmesi karşılığında Türkiye’nin bir limanının Rum bayraklı gemilere açılması teklifini, \"Türkiye’den Kıbrıslı Rumlara olumlu bir mesaj\" şeklinde tanımladı.",
-    "New York'ta düzenlenen üçlü görüşmenin ardından gerçekleşen bir röportajda Kıbrıs meselesine dair açıklamalarda bulunan Holguin, önerinin önemine değindi. Türkiye ile istişareler sonucunda hazırlanan bu teklifin, geleceğe yönelik kritik ve önemli bir adım olduğunu ifade etti.",
-    "Resmi müzakerelerin yeniden başlaması veya kapsamlı bir çözüme ulaşılması beklenmeden de somut adımlar atılabileceğini belirten Holguin, geri dönüşü olmayan kararların alınabileceğini vurguladı. Kıbrıs Türk tarafının geçmişteki sonuçsuz kalan müzakere süreçlerinden dolayı duyduğu endişeleri anladığını dile getiren Temsilci, tarafların belirli konularda önceden uzlaşma sağlayabileceğini kaydetti.",
-    "KKTC Cumhurbaşkanı Tufan Erhürman, New York’taki üçlü görüşmenin ardından Türkiye ile koordineli şekilde hazırlanan önerinin detaylarını kamuoyuna duyurmuştu. Söz konusu teklif, AB’nin Doğrudan Ticaret Tüzüğü’nün hayata geçirilmesiyle Kıbrıs Türk halkının AB ülkeleriyle doğrudan ticaret yapabilmesinin önünün açılmasını ve buna karşılık Türkiye’nin bir limanını Rum bayraklı gemilere açmasını öngörüyordu.",
-    "Güney Kıbrıs Rum Yönetimi (GKRY) lideri Nikos Hristodulidis, Cumhurbaşkanı Erhürman tarafından sunulan bu öneriyi reddetti. Böylece teklif, Rum tarafı tarafından kabul görmedi.",
-    "Doğrudan Ticaret Tüzüğü, 2004 yılındaki Annan Planı referandumunun ardından Kıbrıs Türk halkının yaşadığı ekonomik izolasyonun hafifletilmesi amacıyla gündeme getirilmişti. Ancak Rum tarafının itirazları sebebiyle söz konusu tüzük bugüne kadar yürürlüğe konulamadı."
-   ],
-   "n": [
-    "Kıbrıs Türk halkının ekonomik izolasyonunun sona ermesi için kritik olan Doğrudan Ticaret Tüzüğü'nün hayata geçirilme çabalarını ortaya koyuyor.",
-    "BM'nin, Türkiye ve KKTC'nin çözüm odaklı önerilerini desteklemesi uluslararası diplomatik süreçler açısından önem taşıyor.",
-    "GKRY'nin reddi, adadaki ekonomik engellerin ve çözüm sürecindeki tıkanıklığın devam ettiğini gösteriyor."
-   ],
-   "t": "2026-12-21T21:01:58.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.svAkGrLkaAc_YbDqiK-LGQ&pid=News",
-   "gk": "Fotoğraf: Star Kıbrıs",
-   "u": [
-    "sfsj79"
-   ]
-  },
-  {
-   "id": "gh-4bu9j4",
-   "kat": "Kıbrıs",
-   "b": "Ünal Üstel'in istifası kabul edildi, hükümet kurma görevi Sıla Usar İncirli'ye verildi",
-   "s": "Cumhurbaşkanı Tufan Erhürman, Başbakan Ünal Üstel'in istifasını kabul ederek yeni hükümeti kurma görevini CTP Genel Başkanı Sıla Usar İncirli'ye teslim etti.",
-   "p": [
-    "Başbakan Ünal Üstel tarafından sunulan Bakanlar Kurulu'nun istifasının kabul edilmesine dair resmi karar Resmi Gazete'de yayımlandı. Bu karar ile birlikte mevcut hükümetin görev süresi resmen sona ermiş oldu.",
-    "Cumhurbaşkanı Tufan Erhürman, 6 Aralık tarihinde gerçekleştirilen Milletvekilliği Erken Genel Seçimleri'nin ardından gelen süreçte Üstel'in sunduğu istifayı kabul etti. Seçim sonuçlarının ardından gerçekleşen bu gelişme, yönetim değişikliğinin ilk adımını oluşturdu.",
-    "Cumhurbaşkanı Erhürman, Anayasa'nın 106'ncı maddesi uyarınca yeni hükümeti kurma görevini CTP Genel Başkanı Sıla Usar İncirli'ye verdi. İncirli, bu görevlendirme ile yeni kabineyi oluşturma sorumluluğunu üstlenmiş oldu.",
-    "Üstel'in istifasının kabul edilmesi ve Sıla Usar İncirli'nin hükümeti kurmakla görevlendirilmesine ilişkin iki ayrı karar Resmi Gazete'de yayımlanarak yürürlüğe girdi. Böylece KKTC'deki yeni hükümet kurma süreci resmiyet kazandı."
-   ],
-   "n": [
-    "KKTC'de erken genel seçimler sonrası yeni bir yönetim sürecine girilmesi.",
-    "Hükümet kurma görevinin CTP Genel Başkanı Sıla Usar İncirli'ye verilmesi.",
-    "Anayasal sürecin Resmi Gazete üzerinden resmileşmesi."
-   ],
-   "t": "2026-12-21T20:26:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/05/gorsel-2026-05-12-210314320.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "4bu9j4"
-   ]
-  },
-  {
-   "id": "gh-1tnftl6",
-   "kat": "Kıbrıs",
-   "b": "Kuzey Kıbrıs Turkcell Genel Müdürü Murat Küçüközdemir'den TAK'a Ziyaret",
-   "s": "Kuzey Kıbrıs Turkcell Genel Müdürü Murat Küçüközdemir, Türk Ajansı Kıbrıs Müdürü Fehmi Gürdallı'yı ziyaret ederek kurumun 53. kuruluş yıl dönümünü kutladı.",
-   "p": [
-    "Kuzey Kıbrıs Turkcell Genel Müdürü Murat Küçüközdemir, Türk Ajansı Kıbrıs Müdürü Fehmi Gürdallı’ya bir ziyaret gerçekleştirdi. Görüşme kapsamında kurumlar arası ilişkiler değerlendirildi.",
-    "Ziyaretin temel gündem maddelerinden biri olarak Murat Küçüközdemir, Türk Ajansı Kıbrıs’ın 53. kuruluş yıl dönümünü kutladı. Kurumun yayıncılık tarihindeki önemine vurgu yapıldı.",
-    "Söz konusu ziyarette Türk Ajansı Kıbrıs Yönetim Kurulu Başkanı Özgül Gürkut Mutluyakalı da hazır bulundu. Görüşmelerde karşılıklı fikir alışverişinde bulunuldu.",
-    "Kuzey Kıbrıs Turkcell Genel Müdürü Murat Küçüközdemir'e bu ziyareti sırasında Genel Müdür Yardımcısı Deniz Mungan Sonuç eşlik etti. Heyetle birlikte kurum ziyareti gerçekleştirildi.",
-    "Ziyaret heyetinde ayrıca Marka İletişimi Müdürü Özlem Kavaz Soykan da yer aldı. Kurumsal iletişim süreçleri üzerine görüşmeler yapıldı.",
-    "Kurumsal İletişim Uzmanı Gülten Karanfiloğlu Can da beraberindeki ekip ile birlikte ziyarete katılım sağladı. Görüşme, iyi dileklerin paylaşılmasıyla tamamlandı."
-   ],
-   "n": [
-    "Kuzey Kıbrıs Turkcell ve Türk Ajansı Kıbrıs arasındaki kurumsal bağların güçlendirilmesi.",
-    "TAK'ın 53 yıllık kuruluş yıl dönümünün kutlanması ve öneminin vurgulanması.",
-    "İki kurumun üst düzey yöneticilerinin bir araya gelerek iletişim kanallarını aktif tutması."
-   ],
-   "t": "2026-12-21T20:19:03.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1797861480249Turkcell-heyeti-TAK-ziyaret.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1tnftl6"
-   ]
-  },
-  {
-   "id": "gh-1u6ls07",
-   "kat": "Kıbrıs",
-   "b": "Akyazı'da Kıbrıs Gazisi Müslüm Temiz Evinde Ölü Bulundu",
-   "s": "Sakarya'nın Akyazı ilçesinde yaşayan Kıbrıs Gazisi Müslüm Temiz, evinde ölü olarak bulundu.",
-   "p": [
-    "Akyazı ilçesinde üzücü bir olay meydana geldi. Müslüm Temiz isimli vatandaş, ikamet ettiği evde ölü olarak bulundu.",
-    "Hayatını kaybeden kişinin Kıbrıs Gazisi olduğu belirtildi. Müslüm Temiz'in cansız bedenine kendi evinde ulaşıldı.",
-    "Yaşanan bu acı gelişme, bölgede derin bir üzüntü yarattı. Kıbrıs Gazisi Müslüm Temiz'in vefat haberi öğrenildi.",
-    "Olayın gerçekleştiği yer Akyazı olarak kaydedildi. Müslüm Temiz'in evinde ölü bulunmasıyla ilgili süreç yaşandı."
-   ],
-   "n": [
-    "Bir Kıbrıs Gazisinin hayatını kaybetmiş olması.",
-    "Akyazı ilçesinde meydana gelen vefat haberi."
-   ],
-   "t": "2026-12-21T20:15:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.aKOe2I71Xhu82E2MQ0-x4w&pid=News",
-   "gk": "Fotoğraf: T54",
-   "u": [
-    "1u6ls07"
    ]
   }
  ]
