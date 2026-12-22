@@ -1,7 +1,130 @@
 {
- "guncel": "2026-12-22T09:51:22.803Z",
+ "guncel": "2026-12-22T10:08:28.637Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1cwben",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta trafik kazalarındaki ölümlerin çoğu şehir içi yollarda gerçekleşiyor",
+   "s": "Avrupa Ulaştırma Güvenliği Konseyi'nin raporuna göre, Güney Kıbrıs'taki trafik ölümleri Avrupa Birliği ortalamasının aksine büyük oranda şehir içi yollarda yaşanıyor.",
+   "p": [
+    "Avrupa Ulaştırma Güvenliği Konseyi (ETSC) tarafından yayımlanan yeni bir rapor, Güney Kıbrıs'taki trafik kazalarına bağlı ölümlerin büyük bir kısmının şehir içi yollarda meydana geldiğini ortaya koydu. Bu durum, yüzde 38 olan Avrupa Birliği ortalamasıyla kıyaslandığında oldukça dikkat çekici bir fark oluşturuyor. Konsey, Avrupa Birliği genelindeki yol ağında ortalama hızın sadece 1 km/s düşürülmesi halinde yıllık yaklaşık 1.500 kişinin hayatının kurtarılabileceğini tahmin ediyor.",
+    "Aşırı veya uygunsuz hız, tüm trafik kazalarının yüzde 10 ila 15'inden, ölümcül kazaların ise doğrudan yüzde 30'undan sorumlu tutuluyor. ETSC'nin Yol Güvenliği Performans Endeksi (PIN) programı kapsamında hazırlanan rapor, 27 Avrupa Birliği üyesi ülke ile İsviçre, Norveç, Sırbistan ve Birleşik Krallık'taki hız sınırlarına uyumu inceliyor. Güney Kıbrıs, zaman içindeki eğilimleri belirlemek için yeterli veri sağlanamadığından raporun birçok tablo ve grafiğinde yer almıyor.",
+    "Raporda, Güney Kıbrıs'ın şehir içinde 30 km/s hız sınırına sahip bölgeler oluşturma programına değiniliyor ve Limasol'da Avrupa Birliği tarafından ortak finanse edilen bir projeye dikkat çekiliyor. Avrupa genelinde son on yılda hız sınırlarına uyum konusunda çok az ilerleme kaydedildiği ve ülkeler, araç türleri ve yol kategorileri arasında önemli farklılıklar olduğu belirtiliyor. Özellikle savunmasız yol kullanıcılarının en çok maruz kaldığı düşük hız sınırlı yollarda uyum oranlarının oldukça düşük olduğu gözlemleniyor.",
+    "Şehir içi 30 km/s hız sınırına sahip yollarda otomobil ve kamyonet sürücülerinin kurallara uyum oranı Avusturya'da yüzde 34 iken, İsviçre'de yüzde 64 seviyesinde seyrediyor. Motosiklet sürücülerinin ise diğer sürücülere göre kurallara daha az uyum sağladığı görülüyor. 2015-2025 yılları arasında veri sağlayan 27 ülkenin çoğunda, hız kamerası ağlarının genişletilmesi nedeniyle kaydedilen hız ihlallerinde artış yaşandı.",
+    "Avrupa Birliği genelinde şehir içi trafik ölümlerinin yüzde 69'unu savunmasız yol kullanıcıları oluşturuyor. Yunanistan, Haziran 2025'te her yönde tek şeritli şehir içi yollarda 30 km/s hız sınırını uygulamaya koymuş, daha ağır cezalar ve artırılmış denetimlerle desteklemişti. Bu önlemler, 2025 yılında toplam trafik ölümlerinde yüzde 22,3'lük bir düşüşe ve Temmuz 2026'ya kadar yüzde 9,6'lık ek bir azalmaya katkı sağladı.",
+    "ETSC İcra Direktörü Antonio Avenoso, Yunanistan, İspanya ve Galler'den elde edilen kanıtların, şehirlerdeki düşük hızların hayat kurtardığını açıkça gösterdiğini belirtti. Konsey, ulusal hükümetlere şehir içi yollarda 30 km/s, bölünmemiş kırsal yollarda 70 km/s ve otoyollarda 120 km/s veya daha düşük hız sınırları getirmelerini tavsiye ediyor. Ayrıca yıllık denetim hedefleri, ortalama hız kameraları ve daha güvenli yol altyapısı gibi önlemlerin artırılması çağrısında bulunuyor."
+   ],
+   "n": [
+    "Şehir içi yollardaki hız sınırlarına uyumun hayati önem taşıdığını ve kaza riskini doğrudan etkilediğini gösterir.",
+    "Güney Kıbrıs'taki trafik güvenliği verilerinin eksikliği ve iyileştirilmesi gereken alanlar hakkında güncel bilgiler sunar.",
+    "Hız sınırlarının düşürülmesinin trafik ölümlerini azaltmadaki somut etkisini örnek ülkeler üzerinden kanıtlar."
+   ],
+   "t": "2026-12-22T10:00:50.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/06/car-crash-web.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1cwben"
+   ]
+  },
+  {
+   "id": "gn-1l79y9n",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta KDV kayıt işlemleri dijitalleşiyor",
+   "s": "Rum Vergi Dairesi, KDV kayıt ve değişiklik işlemlerinin 2 Ocak 2027 itibarıyla tamamen elektronik ortamda, Tax For All (TFA) portalı üzerinden yapılacağını duyurdu.",
+   "p": [
+    "Rum Vergi Dairesi tarafından yapılan açıklamaya göre, KDV Sicili ile ilgili tüm talepler 1 Ocak 2027 tarihinden itibaren Tax For All (TFA) portalı üzerinden yürütülecek. Yeni sistem, 2 Ocak 2027 tarihinden itibaren tüm başvuru sahipleri için zorunlu hale getirilecek ve bu tarihten sonra farklı yöntemlerle yapılan başvurular kabul edilmeyecek.",
+    "Başvuru sahipleri, sisteme CY Login giriş bilgileriyle erişim sağlayarak ilgili formları ve gerekli destekleyici belgeleri elektronik ortamda yükleyecekler. KDV Siciline kayıt işlemleri için, şirket grupları başvuruları hariç olmak üzere, T.F. 1101 numaralı formun eksiksiz doldurulması ve gerekli belgelerle birlikte sisteme iletilmesi gerekecek.",
+    "Sistem, KDV Sicilinden silinme taleplerini, şirket gruplarına ilişkin kayıt, iptal veya temsilci üye değişikliği işlemlerini ve KDV Özel Rejimlerine giriş veya çıkış taleplerini kapsıyor. İlgililer, her bir durum için özel olarak hazırlanan formları doldurup imzalayarak, gerekli belgelerle birlikte sisteme yüklemekle yükümlü olacaklar. Süreçle ilgili detaylı bilgi almak isteyenler, Vergi Dairesi tarafından yayımlanan 'KDV Sicili Başvuru Kılavuzu'na başvurabilecekler.",
+    "İstisnai bir durum olarak, CY Login erişimi elde etmesi nesnel olarak mümkün olmayan kuruluşlar, TFA hesabına CY Login bağlantısı olmadan giriş yaparak başvuru yapabilecekler. Bu özel durumda, T.F. 1101A numaralı formun doldurulup imzalanması ve gerekli belgelerle birlikte sunulması şart koşuluyor. Vergi Dairesi, bu istisnanın henüz CY Login hesabı oluşturmak için gerekli adımları atmamış kişileri kapsamadığını özellikle vurguladı.",
+    "Konuyla ilgili daha fazla bilgi ve yönergeye ulaşmak isteyenler, Rum Vergi Dairesi'nin resmi internet sitesindeki 'Bilgilendirme Materyali' bölümünü ziyaret edebilirler. Yeni düzenleme, vergi işlemlerinde dijitalleşmeyi artırmayı ve bürokratik süreçleri hızlandırmayı hedefliyor."
+   ],
+   "n": [
+    "KDV mükellefleri için tüm kayıt ve değişiklik süreçlerinin 2 Ocak 2027'den itibaren tamamen dijital ortama taşınması, işlemlerin hızlanmasını sağlayacak.",
+    "Başvuruların sadece TFA portalı üzerinden kabul edilecek olması, mükelleflerin CY Login hesaplarını önceden hazırlamalarını zorunlu kılıyor.",
+    "Yanlış veya eksik yöntemle yapılan başvuruların reddedilecek olması, mükelleflerin yeni kılavuzları dikkatle incelemesini gerektiriyor."
+   ],
+   "t": "2026-12-22T09:59:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/578905/tmima_forologhias.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1l79y9n"
+   ]
+  },
+  {
+   "id": "gn-sem87f",
+   "kat": "Güney",
+   "b": "Doktorlardan yol güvenliği için yeni kampanya: Muayenehanede bir dakika hayat kurtarabilir",
+   "s": "Kıbrıs Tabipler Birliği, trafik kazalarını önlemek amacıyla doktorların hastalarıyla kurduğu güven ilişkisini kullanarak yol güvenliği konusunda farkındalık yaratmayı hedefliyor.",
+   "p": [
+    "Kıbrıs Tabipler Birliği (PIS), trafik kazalarının önlenmesi çabalarına doktorların aktif katılımını sağlamak amacıyla yeni bir farkındalık kampanyası başlattığını duyurdu. 'Yol güvenliği: Önleme muayenehanede başlar' sloganıyla yürütülen bu kampanya, trafik kazalarının azaltılması konusunda tıbbi camianın sorumluluk almasını amaçlıyor.",
+    "Noel ve yılbaşı tatilleri öncesinde harekete geçen PIS, hem kamu hem de özel sektördeki tüm branşlardan doktorlara çağrıda bulundu. Doktorlardan, hastalarıyla kurdukları güvene dayalı ilişkiyi kullanarak, uygun durumlarda muayene süresinin sadece bir dakikasını temel yol güvenliği kurallarını hatırlatmaya ayırmaları istendi.",
+    "Bu yeni girişim, Profesör Doktor Loizos G. Loizou'nun öncülüğünde kurulan Bilgilendirme ve Eğitim Doktorları Grubu tarafından geliştirilen kampanyayı güçlendirerek genişletiyor. PIS, doktorların trafik kazalarının sonuçlarını; can kayıplarından ağır yaralanmalara, kalıcı engellilik durumlarından kazazedelerin ve ailelerinin yaşadığı uzun vadeli etkilere kadar bizzat gören kişiler olduğunu vurguladı.",
+    "Kampanyanın merkezinde, özellikle bayram dönemlerinde alkol tüketmeyi planlayan vatandaşlara yönelik özel bir çağrı yer alıyor. Vatandaşların, güvenli bir şekilde evlerine dönebilmeleri için önceden gerekli düzenlemeleri yapmaları önemle tavsiye ediliyor.",
+    "Sadece bayram dönemiyle sınırlı kalmayacak olan bu çalışma, tıbbi camianın daha geniş kapsamlı bir çabasının başlangıcını oluşturuyor. Kampanya süreci, çeşitli bilgilendirici ve eğitici materyallerle desteklenmeye devam edecek.",
+    "PIS, yol güvenliğinin bir halk sağlığı meselesi olduğunun altını çizerek, bu konuda kurumsal müdahalelerin, yol altyapısının iyileştirilmesinin ve mevcut yasaların etkin bir şekilde uygulanmasının gerekliliğine dikkat çekti."
+   ],
+   "n": [
+    "Trafik kazalarının yarattığı ağır fiziksel ve psikolojik travmaların önlenmesi için toplumsal farkındalığın artırılması.",
+    "Doktor-hasta ilişkisinin, sağlık dışındaki hayati konularda da bilgilendirme aracı olarak kullanılması.",
+    "Bayram dönemlerinde artan trafik kazalarına karşı bireysel önlemlerin teşvik edilmesi."
+   ],
+   "t": "2026-12-22T09:58:55.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/PIS_HD_Landscape1-scaled.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-sem87f"
+   ]
+  },
+  {
+   "id": "gn-qfr92c",
+   "kat": "Güney",
+   "b": "Kıbrıs Menkul Kıymetler Borsası'nda iDNA Genomics hisselerine askıya alma kararı",
+   "s": "Kıbrıs Menkul Kıymetler Borsası, aday danışman bulundurma zorunluluğunu yerine getiremeyen iDNA Genomics'in hisselerini işleme kapattı; Rehub Plc'nin ek tahvil ihracına ise onay verdi.",
+   "p": [
+    "Kıbrıs Menkul Kıymetler Borsası (CSE), iDNA Genomics Public Ltd şirketinin hisselerindeki işlemleri, şirketin bir aday danışman (Nomad) bulundurma yükümlülüğünü yerine getirememesi nedeniyle askıya aldı. 21 Aralık 2026 tarihinde yürürlüğe giren bu karar, Menkul Kıymetler ve Kıbrıs Menkul Kıymetler Borsası Yasası'nın 183. maddesi uyarınca alındı. Söz konusu düzenleme, borsanın Gelişen Şirketler Pazarı'nda işlem gören şirketler için sürekli bir yasal zorunluluk teşkil ediyor.",
+    "Borsa yönetimi tarafından yapılan açıklamada, askıya alma kararının şirket yeni bir aday danışman atayana kadar geçerli kalacağı belirtildi. 379/2014 sayılı Düzenleyici İdari İşlem'in 3.9.1(c) paragrafı gereğince, Gelişen Şirketler Pazarı'nda menkul kıymet ihraç eden şirketlerin aday danışmanlık hizmetlerini kesintisiz sürdürmeleri şart koşuluyor. iDNA Genomics, Pazartesi günü yaptığı duyuruda mevcut aday danışmanıyla olan sözleşmesinin 19 Aralık 2026 tarihi itibarıyla sona erdiğini borsaya ve yatırımcılara bildirmişti.",
+    "Şirket, duyuru tarihi itibarıyla henüz yeni bir atama yapmadığını ifade etti. iDNA Genomics, yeni bir aday danışman atandığında ilgili düzenleyici gereklilikler doğrultusunda borsayı ve yatırımcıları bilgilendireceğini açıkladı. Şirketin hisselerine yönelik bu son askıya alma kararı öncesinde, listelenmiş tahvilleri de mütevelli heyeti üyesinin istifası nedeniyle zaten işlem görmüyordu. Böylece, şirketin borsadaki her iki menkul kıymet kategorisi de farklı gerekçelerle işlem dışı kalmış oldu.",
+    "Öte yandan Kıbrıs Menkul Kıymetler Borsası, Salı günü yaptığı ayrı bir duyuruyla Rehub Plc'ye ait ek tahvillerin Düzenlenmiş Piyasada listelenmesine onay verdiğini teyit etti. Söz konusu ek menkul kıymetler, yüzde 7 faiz oranına sahip ve REHUBS1 kodu ile CY0240712212 ISIN numarası üzerinden işlem gören '2028 Serisi 1' tahvillerini kapsıyor. Faiz kapitalizasyonu sonucunda ortaya çıkan bu yeni tahviller, halihazırda işlem gören tahvillerle aynı hüküm ve koşullara tabi olacak.",
+    "Borsa yönetimi, 95 adet yeni tahvilin eklenmesini onaylayarak bu serideki toplam listelenmiş menkul kıymet sayısını 1.465'e yükseltti. Rehub Plc'nin ek tahvillerinin borsada işlem görmeye başlaması ise 23 Aralık 2026 Çarşamba günü olarak planlandı."
+   ],
+   "n": [
+    "iDNA Genomics hisselerinin askıya alınması, yatırımcıların ilgili hisseler üzerinde işlem yapmasını süresiz olarak engellemektedir.",
+    "Rehub Plc'nin ek tahvil ihracı, şirketin borç yapılandırması ve faiz kapitalizasyonu süreçleri hakkında piyasaya yeni likidite ve yatırım aracı sunmaktadır."
+   ],
+   "t": "2026-12-22T09:58:47.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/01/cse.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-qfr92c"
+   ]
+  },
+  {
+   "id": "gn-19j6dqa",
+   "kat": "Güney",
+   "b": "Okul aile birliklerinden POED ve OELMEK'in grev kararına tepki",
+   "s": "Güney Kıbrıs'taki okul aile birlikleri, 13 Ocak 2027'de yapılması planlanan grev kararının gözden geçirilmesini talep ederek, eğitimdeki sorunların faturasının çocuklara ve ailelere kesilmemesi gerektiğini vurguladı.",
+   "p": [
+    "Güney Kıbrıs Kamu ve Toplum Anaokulları Aile Birlikleri Federasyonu, POED ve OELMEK sendikalarının 13 Ocak 2027 tarihinde gerçekleştireceği grev kararına karşı çıktığını açıkladı. Federasyon, öğretmenlerin anayasal grev hakkına saygı duyduklarını ancak önceliğin çocukların kesintisiz ve nitelikli eğitim hakkının korunması olduğunu belirtti.",
+    "Özellikle okul öncesi çağındaki çocukların günlük rutinlerinde istikrar, sürekli gözetim ve bakıma ihtiyaç duyduklarına dikkat çeken federasyon, grevin bu çocuklar üzerindeki olumsuz etkilerinden endişe duyduklarını ifade etti. Ayrıca, özel desteğe ihtiyaç duyan çocukların, istikrarlı bir ortamdan mahrum kalmalarının daha ciddi sonuçlar doğurabileceği vurgulandı.",
+    "Grev kararının çalışan ebeveynler üzerinde de ek zorluklar yarattığına değinildi. Ebeveynlerin iş programlarını yeniden düzenlemek, izin almak veya çocuk bakımı için alternatif çözümler aramak zorunda kalmasının hem ekonomik maliyetlere hem de gelir kaybına yol açabileceği belirtildi.",
+    "Eğitim Bakanlığı tarafından yürütülen Öğretmen Atama Sistemi reformuna destek verdiklerini yineleyen federasyon, bu görüşlerini ilgili Bakan ile yaptıkları görüşmede de açıkça dile getirdiklerini hatırlattı. Bununla birlikte, mevcut öğretmenlerin mesleki geleceklerine dair endişelerini anladıklarını ve geçiş sürecinde hiçbir öğretmenin mağdur edilmemesi gerektiğini savundu.",
+    "Sistemin 2015 yılında yasalaştığını ve 12 yıllık geçiş sürecinin 31 Ağustos 2027 tarihinde sona ereceğini hatırlatan federasyon, 1 Eylül 2027 itibarıyla Atanacaklar Listesi'nin kaldırılacağını belirtti. Federasyon, bu takvimin yıllardır bilindiğini ve kalan sürenin okulların eksiksiz açılması için kullanılması gerektiğini ifade etti.",
+    "Sendikaları, kurumsal diyalog yollarını kullanmaya ve grev kararını yeniden değerlendirmeye çağıran federasyon, Eğitim Bakanlığı'ndan da öğretmenlerin endişelerine karşı esneklik göstermesini talep etti. Federasyon, gerilimin düşürülmesi için yapıcı bir rol oynamaya hazır olduklarını belirtti.",
+    "Açıklamanın sonunda, tüm taraflara sorumluluk çağrısı yapılarak, taraflar arasındaki anlaşmazlıkların çocuklara ve ailelere yansıtılmaması gerektiği vurgulandı. Federasyon, \"Her eğitim reformunun başlangıç ve bitiş noktası çocuk olmalıdır. Çocuklarımız en iyi eğitim sistemini hak ediyor\" ifadelerini kullandı."
+   ],
+   "n": [
+    "Grev kararı, 13 Ocak 2027 tarihinde Güney Kıbrıs genelinde eğitim faaliyetlerinin aksamasına ve binlerce öğrencinin derslerinden geri kalmasına neden olacak.",
+    "Okul aile birliklerinin müdahalesi, sendikalar ile hükümet arasındaki gerilimin toplumsal boyutta yarattığı huzursuzluğu ve çözüm arayışlarını gözler önüne seriyor.",
+    "Öğretmen atama sistemindeki reform süreci, hem mevcut öğretmenlerin hakları hem de yeni mezunların istihdam beklentileri açısından kritik bir dönemeçte bulunuyor."
+   ],
+   "t": "2026-12-22T09:51:36.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/09/sxoleia-dimotiko-mathites-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-19j6dqa"
+   ]
+  },
   {
    "id": "gn-1f39ax7",
    "kat": "Güney",
@@ -5187,125 +5310,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-hrmehg"
-   ]
-  },
-  {
-   "id": "gn-1vhfb1e",
-   "kat": "Güney",
-   "b": "Lefkoşa Ticaret ve Sanayi Odası'nın yeni başkanı Demos Demosthenous oldu",
-   "s": "Lefkoşa Ticaret ve Sanayi Odası'nda başkanlık görevine 2026-2029 dönemi için Demos Demosthenous getirildi.",
-   "p": [
-    "Lefkoşa Ticaret ve Sanayi Odası (Evel), 2026-2029 dönemi için yeni başkanını belirledi. Yapılan açıklamaya göre, görevi Michalis Moushouttas'tan devralan Demos Demosthenous, odanın yeni başkanı oldu.",
-    "TÜV Cyprus yönetim kurulu üyesi olan Demosthenous, daha önce odada sanayiden sorumlu başkan yardımcısı olarak görev yapıyordu. Yeni başkanın öncelikli hedefleri arasında girişimciliği ve ticari faaliyetleri desteklemek, rekabet gücünü artırmak ve Lefkoşa bölgesinde sürdürülebilir ekonomik kalkınmayı teşvik etmek yer alıyor.",
-    "Oda yönetimi, 2020-2026 yılları arasında altı yıl boyunca başkanlık görevini yürüten Michalis Moushouttas'a katkılarından dolayı teşekkürlerini sundu. Açıklamada, Demosthenous'un sahip olduğu deneyim ve uzmanlığın, odanın başkentteki iş dünyası içindeki rolünü daha da güçlendireceğine olan inanç vurgulandı.",
-    "25 Kasım tarihinde gerçekleştirilen genel kurul seçimlerinin ardından yeni yönetim kadrosu da şekillendi. Lysandros Ioannou ticaret, Antonis Latouros sanayi, Stavros Pantzaris hizmetler, Melita Strati Rolandi turizm ve Pieris Markou ise finans alanından sorumlu başkan yardımcılıklarına getirildi. Marinos Kallis ise onursal sekreter olarak görevlendirildi.",
-    "Yeni seçilen yönetim kurulunda ayrıca Kyriacos Agkastiniotis, Demos Anastasiou, Yiannos Argyrou, Andreas Yiasemides, Akis Kelepeshis, Artemis Kontou, Theodoros Kringou, Giorgos Mountis, Loucas Benfield, Kodros Pilakoutas, Iakovos Photiades, Alexis Charalambides ve Christakis Charalambous yer alıyor. Ayrıca Akis Kelepeshis, Lefkoşa Bölgesel Turizm Kurulu'nun (Etap Nicosia) yeni başkanı olarak atandı."
-   ],
-   "n": [
-    "Lefkoşa'nın iş dünyasını temsil eden en önemli kurumun yeni dönem stratejilerini belirlemesi açısından kritik bir gelişmedir.",
-    "Yeni yönetim kadrosu, başkentteki ekonomik faaliyetlerin yönü ve turizmden sanayiye kadar farklı sektörlerin öncelikleri konusunda belirleyici olacaktır."
-   ],
-   "t": "2026-12-21T08:44:34.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Nicosia-Evel.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1vhfb1e"
-   ]
-  },
-  {
-   "id": "gn-l9dlgz",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta bayram dönemi için güvenlik önlemleri artırıldı",
-   "s": "Güney Kıbrıs Polisi, 23 Aralık 2026 ile 6 Ocak 2027 tarihleri arasında suçun önlenmesi ve trafik güvenliğinin sağlanması amacıyla kapsamlı bir güvenlik planı uygulamaya koyuyor.",
-   "p": [
-    "Güney Kıbrıs Polisi, suçun önlenmesi, trafik güvenliğinin güçlendirilmesi ve halkın korunması amacıyla 23 Aralık 2026 ile 6 Ocak 2027 tarihleri arasında ülke genelinde ek güvenlik önlemleri alacağını duyurdu. Bayram dönemi boyunca yürürlükte olacak bu plan, vatandaşların huzur içinde vakit geçirmesini hedefliyor.",
-    "Alınan önlemler kapsamında, hem motorize hem de yaya devriyelerin sayısı artırılacak. Özellikle alışveriş merkezleri, yoğun caddeler ve halkın kalabalık gruplar halinde bulunduğu diğer noktalarda polis varlığı daha görünür kılınacak.",
-    "Güvenlik güçleri, suçun önlenmesi ve bastırılmasının yanı sıra vatandaşların kendini güvende hissetmesini sağlamak amacıyla denetimlerini yoğunlaştıracak. Bu süreçte şüpheli görülen faaliyetlere karşı daha dikkatli olunması hedefleniyor.",
-    "Trafik güvenliği, bayram dönemi boyunca polisin en çok odaklanacağı alanlardan biri olacak. Ülke genelinde gerçekleştirilecek trafik kontrollerinde, insan hayatını tehlikeye atan ciddi trafik ihlallerine karşı taviz verilmeyecek.",
-    "Polis teşkilatı, trafik güvenliğinin herkesin ortak sorumluluğu olduğunu hatırlatarak sürücüleri Karayolları Trafik Kanunu'na uymaya ve trafikte daha dikkatli, sorumlu davranmaya çağırdı. Ayrıca halktan, mülklerini korumak için gerekli önlemleri almaları ve şüpheli bir durum fark ettiklerinde polisle iş birliği yapmaları istendi.",
-    "Güney Kıbrıs Polisi, tüm bayram dönemi boyunca yüksek operasyonel hazırlık seviyesinde kalacağını belirtti. Teşkilatın temel önceliğinin insan hayatının korunması, suçun önlenmesi ve vatandaşların genel güvenliğinin sağlanması olduğu vurgulandı."
-   ],
-   "n": [
-    "Bayram döneminde artan trafik yoğunluğu ve kalabalık alanlarda oluşabilecek güvenlik risklerine karşı halkın bilgilendirilmesi.",
-    "Polisin denetimlerini sıkılaştıracağı bölgelerde sürücülerin daha dikkatli olması ve trafik kurallarına uyumun artırılması.",
-    "Vatandaşların mülkiyet güvenliği konusunda proaktif önlemler alarak şüpheli durumlarda güvenlik güçleriyle iletişime geçmesinin önemi."
-   ],
-   "t": "2026-12-21T08:43:31.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/06/peripoliko-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-l9dlgz"
-   ]
-  },
-  {
-   "id": "gn-60ilf1",
-   "kat": "Güney",
-   "b": "Tufan Erhurman'dan yeni geçiş kapıları açıklaması",
-   "s": "Tufan Erhurman, yeni geçiş kapılarının açılmasına yönelik çalışmaların hükümetin kurulmasının hemen ardından başlayacağını duyurdu.",
-   "p": [
-    "Tufan Erhurman, yaptığı yazılı açıklamada, yeni geçiş kapılarının açılmasına yönelik çalışmaların hükümetin kurulmasının hemen ardından başlatılacağını belirtti. Erhurman, özellikle Lurucina ve Kambos geçiş kapılarının açılması kararı sonrasında Rum basınında bu süreçle ilgili çeşitli sorunlar olduğuna dair haberlerin yer aldığına dikkat çekti.",
-    "İki ek geçiş kapısının daha açılması yönünde karar alındığını hatırlatan Erhurman, bu kararın hemen ardından yine Rum basınında endişelerin dile getirildiğini ifade etti. Erhurman, söz konusu kararların Birleşmiş Milletler nezdinde sunulduğunu ve resmi kayıtlara geçirildiğini vurguladı.",
-    "Çalışmaların Cumhurbaşkanlığı, hükümet ve belediyeler arasındaki iş birliğiyle yürütüleceğini belirten Erhurman, Birleşmiş Milletler önünde ifade edilen iradenin, üstlenilen taahhütlerin ve alınan kararların gerekliliklerini en kısa sürede yerine getireceklerini kaydetti.",
-    "Diğer taraftan, dört yeni geçiş kapısının açılmasına yönelik ön çalışmaların başladığı bildirildi. Kıbrıs'taki liderlerin hem ada içerisinde hem de New York'ta vardıkları mutabakatların ardından ilgili devlet daireleri arasında toplantılar gerçekleştirildi.",
-    "Rum Haber Ajansı'na göre, Bayındırlık Dairesi projelerin planlanması sürecini başlattı. Ön çalışmalar kapsamında yol güzergahları, altyapı gereksinimleri ve tahmini inşaat maliyetleri üzerinde duruluyor.",
-    "Maliyet tahminleri, Rum Yönetimi kontrolündeki bölgelerde kalan yol kesimlerini kapsıyor. Geçiş kapılarının açılmasından sorumlu teknik komite ise ara bölge içerisinde yapılması gereken çalışmalarla ilgileniyor.",
-    "Rum Yönetimi Başkanı Nikos Hristodulidis ve Tufan Erhurman, Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in kişisel temsilcisi Maria Angela Holguin ile yapılan üçlü görüşmenin ardından 9 Kasım'da Karavostasi ve Lurucina'da geçiş kapılarının açılması konusunda mutabakata varmıştı. Mia Milia ve Pile'deki iki yeni geçiş kapısının açılacağı ise 11 Aralık'ta New York'ta gerçekleştirilen üçlü görüşmenin ardından duyurulmuştu."
-   ],
-   "n": [
-    "Ada genelindeki ulaşım ağının genişletilmesi ve geçişlerin kolaylaştırılması açısından kritik bir gelişmedir.",
-    "Siyasi taraflar arasındaki mutabakatların uygulama aşamasına geçilmesi, tarafların uzlaşı iradesini göstermesi bakımından önem taşımaktadır."
-   ],
-   "t": "2026-12-21T08:43:13.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/erhurman.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-60ilf1"
-   ]
-  },
-  {
-   "id": "gn-171omz8",
-   "kat": "Güney",
-   "b": "Lefkoşa Belediye Başkanı Pruntzos'tan Makarios Caddesi'nde araç trafiği kararına açıklama",
-   "s": "Lefkoşa Belediye Başkanı Haralambos Pruntzos, Makarios Caddesi'nin yeniden araç trafiğine açılmasının gerekçelerini ve bölgedeki ticari faaliyetlere yönelik planlarını açıkladı.",
-   "p": [
-    "Lefkoşa Belediye Başkanı Haralambos Pruntzos, Makarios Caddesi'ne araçların geri dönmesiyle ilgili kararı değerlendirdi. Pruntzos, bu kararın arkasında etkili bir toplu taşıma sisteminin eksikliği ve vatandaşların bölgeye erişim ihtiyacının yattığını belirtti. Söz konusu değişikliğin ticari faaliyetleri artıracağına dair bilimsel bir kanıt bulunmadığını kabul eden Belediye Başkanı, bu adımın modern bir yaklaşım olmadığını ancak mevcut ulaşım koşulları nedeniyle zorunlu olduğunu ifade etti.",
-    "Makarios Caddesi'nin tam anlamıyla bir yaya yolu olmadığını ve olamayacağını savunan Pruntzos, caddede halihazırda yaklaşık 1.000 hak sahibinin geçiş izni bulunduğunu, otobüs ve taksilerin de bölgeyi kullandığını hatırlattı. Cadde üzerindeki iş yerlerinin girişleri ve Solomos Meydanı'ndaki terminalin varlığı nedeniyle tam yayalaştırmanın mümkün olmadığını belirten Pruntzos, hafta içi 09:00-17:00 saatleri arasında uygulanacak düzenlemenin toplu taşıma önceliğini korumayı hedeflediğini vurguladı. Hafta sonlarında ise mevcut trafik düzenlemelerinin devam edeceği açıklandı.",
-    "Avrupa Birliği finansmanı konusuna da değinen Pruntzos, araç geçiş yasağının hibe anlaşmasının bir şartı olmadığını savundu. Finansman kriterlerinin otobüs şeritleri, emisyon değerleri, bisiklet yolları ve kamusal alan kullanımıyla ilgili olduğunu belirten Belediye Başkanı, belediye meclisinin son kararının bu kriterleri etkilemediğini öne sürdü. Denetimlerin polis ve belediye trafik ekiplerince yapılacağını, ayrıca Ulaştırma Bakanlığı'ndan akıllı şehir kameralarının trafik cezası sistemine entegre edilmesinin talep edildiğini belirtti.",
-    "Bölgedeki ticari durgunluğun temel nedeninin yüksek kiralar ve mülkiyet yoğunlaşması olduğunu ifade eden Pruntzos, Makarios Caddesi'ndeki mülklerin büyük kısmının sadece beş mülk sahibinin elinde olduğunu açıkladı. Caddede sadece altı adet gerçekten atıl durumda iş yeri bulunduğunu, diğer kapalı dükkanların ise ya kiralandığını ya da sahipleri tarafından kiraya verilmediğini söyledi. Bölgede yaklaşık 400 milyon avroluk yatırımın devam ettiğini belirten Belediye Başkanı, atıl mülk vergisi gibi yeni düzenlemelerin gündemde olduğunu ifade etti.",
-    "Belediye yönetimi, ticari faaliyetleri canlandırmak amacıyla otopark yeri satın alma maliyetlerinde önemli bir indirime gidiyor. Daha önce bir otopark yeri için 8.500 avroya kadar çıkan maliyetin, 1.000 avro ile sınırlandırılacağı açıklandı. Pruntzos, bölgedeki otopark ücretlerinin saatlik 3 avroyu geçmediğini belirterek, bu düzenlemelerin Lefkoşa merkezinin geleceği için bir çağrı niteliğinde olduğunu ve gerçek bir toplu taşıma sisteminin kurulması gerektiğini sözlerine ekledi."
-   ],
-   "n": [
-    "Lefkoşa'nın ana arterlerinden biri olan Makarios Caddesi'ndeki trafik düzenlemesi, bölgedeki ticari hayatı ve ulaşım alışkanlıklarını doğrudan etkiliyor.",
-    "Belediyenin sunduğu yeni teşvikler ve otopark maliyetlerindeki düşüş, bölgedeki esnaf ve yatırımcılar için yeni bir ekonomik dönem başlatabilir.",
-    "Avrupa Birliği fonlarının kullanımı ve kentsel planlama kriterleri arasındaki denge, şehrin gelecekteki projeleri için kritik bir örnek teşkil ediyor."
-   ],
-   "t": "2026-12-21T08:40:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/578331/pruntzos_makariu.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-171omz8"
-   ]
-  },
-  {
-   "id": "gn-5b136i",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta okul otobüslerinde yangın riski: 'Kimin yanıp yanmayacağı şans meselesi'",
-   "s": "Güvenlik analisti Nikos Kammakiotis, okul otobüslerinde 2017'den bu yana yedi yangın vakası yaşandığını belirterek, araçların teknik güvenliği ve denetim süreçlerine yönelik ciddi eleştirilerde bulundu.",
-   "p": [
-    "Güvenlik analisti Nikos Kammakiotis, geçtiğimiz Cuma günü bir okul otobüsünde meydana gelen yangının, 2017 yılından bu yana aynı tip araçlarda yaşanan yedinci olay olduğunu açıkladı. Kammakiotis, bu yedi vakaya ek olarak, park halindeki aynı tip iki otobüsün daha yandığını belirtti. Uzman, Mercedes Citaro modelinin birinci ve ikinci nesillerinde kronik bir teknik sorun bulunduğunu vurgulayarak, bu araçların Londra ve Roma gibi şehirlerden emekli edildiğini, benzer yangın vakalarının Yunanistan'da da görüldüğünü ifade etti.",
-    "Kammakiotis, otobüslerin yirmi yıllık kullanım ömürlerini tamamlayana kadar trafikte tutulmaya çalışıldığını savunarak, \"Sadece kumar oynuyorlar. Yani, birinin yanıp yanmayacağı tamamen şans meselesi\" ifadelerini kullandı. Profesyonel sürücülerden aldığı bilgilere dayanarak, motorun arkasında bulunan yakıt sisteminde bir sorun olduğunu iddia eden Kammakiotis, bu bölümün kontrol edilmesi için motorun sökülmesi gerektiğini, ancak yüksek maliyet nedeniyle bu işlemin yapılmadığını öne sürdü.",
-    "Cuma günü yanan otobüsün arka kapısının açılmamasıyla ilgili şüphelerini dile getiren Kammakiotis, sürücünün kapının yangın nedeniyle açılmadığını belirttiğini ancak kapının aslında otobüsün orta kısmında yer aldığını hatırlattı. Otobüslere takıldığı duyurulan otomatik yangın söndürme sistemlerinin etkinliğini de sorgulayan uzman, bakanlığın standartlara uygun olmayan veya sertifikasız ekipman arayışında olduğunu iddia etti. Ayrıca, Baf'ta daha önce yaşanan iki olaydan sonra özel teknik kontrol merkezlerinin denetimleri eksik yaptığına dair bulgulara dikkat çekti.",
-    "Sorumluluk konusuna da değinen Kammakiotis, devletle sözleşmesi bulunan ana yüklenici firmanın, yanan otobüsün bir alt yükleniciye ait olduğunu savunduğunu belirtti. Olası bir ciddi kazada mahkemenin taraflar arasındaki sorumluluğu paylaştıracağını ifade eden uzman, devlet kurumlarının otobüs güvenliğinden ziyade velilerin mağduriyetini önlemeye odaklandığını eleştirdi. Kammakiotis, parlamentodaki komitelerin ve denetim raporlarının ise somut bir çözüm üretmekten uzak olduğunu, sadece kamuoyu tepkisini dindirmeye yaradığını savundu."
-   ],
-   "n": [
-    "Okul otobüslerinde kronik teknik sorunlar olduğu ve yangın riskinin devam ettiği iddiaları, öğrenci güvenliği açısından büyük bir endişe kaynağı oluşturuyor.",
-    "Denetim süreçlerindeki eksiklikler ve sorumlulukların üstlenilmemesi, kamuoyunda şeffaflık ve güvenlik standartlarının sorgulanmasına neden oluyor."
-   ],
-   "t": "2026-12-21T08:36:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/578321/leoforio_pyrkagia.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-5b136i"
    ]
   }
  ]
