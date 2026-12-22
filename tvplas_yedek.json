@@ -1,7 +1,78 @@
 {
- "guncel": "2026-12-22T13:53:31.995Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-22T14:07:38.320Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-1wl4mux",
+   "kat": "Güney",
+   "b": "Haralambos Pazaros: Öğrenci güvenliği söz değil eylem gerektirir",
+   "s": "Baf milletvekili Haralambos Pazaros, bir okul otobüsünde daha yangın çıkması üzerine Rum Ulaştırma Bakanlığı'nı sert bir dille eleştirerek acil önlem çağrısında bulundu.",
+   "p": [
+    "Baf bölgesi DİSİ milletvekili Haralambos Pazaros, yaklaşık 40 öğrenciyi taşıyan bir okul otobüsünde meydana gelen ve serinin beşincisi olan yangın olayı üzerine öğrenci taşımacılığındaki güvenlik endişelerini dile getirdi. Pazaros, okul otobüslerinde tekrarlanan bu yangınların, öğrenci taşımacılığı sektöründeki güvenlik açıklarını endişe verici bir şekilde gözler önüne serdiğini belirterek, daha sıkı ve etkili denetimlerin şart olduğunu vurguladı.",
+    "Parlamento Ulaştırma Komitesi üyesi olan Pazaros, DİSİ adına konuyu meclise taşıdığını ve hem özel teknik kontrol merkezlerine hem de okul taşımacılığını üstlenen şirketlere yönelik daha sıkı denetim, yasal mevzuatın tam uygulanması ve caydırıcı yaptırımlar talep ettiğini belirtti. Milletvekili, endişelerini 2027 bütçe görüşmeleri sırasında Rum Ulaştırma Bakanı'na da ilettiğini ancak bakanın DİSİ parlamento grubuna karşı 'kırıcı ve aşağılayıcı' bir tutum sergilediğini iddia etti.",
+    "Pazaros, bu tür davranışların, zamanında işaret edilen sorunların ciddiyetini azaltmadığını ifade ederek, Ulaştırma Bakanlığı'nın durumun tehlikesini anlaması için daha kaç benzer olayın yaşanması gerektiğini sordu. Bakanı sorumluluk almaya ve okul otobüslerinin güvenliğiyle ilgili riskleri ortadan kaldırmak için gerekli adımları atmaya çağıran Pazaros, bakanın görevlerini yerine getiremediğini düşünüyorsa yerini başkalarına bırakması gerektiğini savundu.",
+    "DİSİ milletvekili, çocukların güvenliğinin sadece sertifika kontrolü veya liste tamamlama gibi formalite süreçleriyle ele alınamayacağını, sürekli gözetim, gerçek önleme ve ihmal durumlarında hesap verebilirlik gerektirdiğini belirtti. Pazaros, artık söz verme aşamasının geçildiğini, somut kararların alınması ve uygun olmayan hiçbir otobüsün öğrenci taşımayacağına dair garantilerin verilmesi gerektiğini ifade etti.",
+    "Açıklamalarını 'Çocuklarımızın güvenliği pazarlık konusu olamaz' sözleriyle noktalayan Pazaros, daha ciddi bir felaket yaşanmadan önce acil eylem planının devreye sokulmasını talep etti."
+   ],
+   "n": [
+    "Okul taşımacılığında yaşanan yangınlar, öğrencilerin can güvenliği açısından ciddi bir risk oluşturuyor.",
+    "Siyasi temsilciler, denetim mekanizmalarının yetersizliği ve bakanlık düzeyindeki yönetim eksikliklerini kamuoyu gündemine taşıyarak hesap verebilirliği zorluyor."
+   ],
+   "t": "2026-12-22T14:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579037/033a817d_97c8_41ad_b4c4_6b0fd3670176.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1wl4mux"
+   ]
+  },
+  {
+   "id": "gn-c335w6",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta düzensiz göçmen girişlerinde yüzde 90 azalma",
+   "s": "Rum Yabancılar ve Göç Dairesi'nin 2026 verilerine göre, düzensiz göçmen girişleri ciddi oranda düşerken, ülkelerine geri gönderilen kişi sayısı 9 bin 579'a ulaştı.",
+   "p": [
+    "Rum Yabancılar ve Göç Dairesi, 2026 yılına ilişkin faaliyet raporunu açıkladı. Verilere göre, 2022 yılında 17 bin 434 olan düzensiz göçmen girişi, 2026 yılında 1.708'e gerileyerek yüzde 90 oranında bir düşüş kaydetti.",
+    "Ülkede yasal statüsü bulunmayan kişilerin geri gönderilmesi konusunda da yoğun bir çalışma yürütüldü. 2026 yılı içerisinde toplam 9 bin 579 kişi kendi ülkelerine gönderildi. Böylece son dört yıl içerisinde zorunlu ve gönüllü yollarla ülkelerine dönenlerin toplam sayısı 48 bin 376'ya yükseldi.",
+    "Operasyonel faaliyetler kapsamında yasa dışı ikamet edenlere yönelik tutuklamalarda da artış gözlendi. 2025 yılında 2 bin 581 olan tutuklama sayısı, 2026 yılında yaklaşık yüzde 5'lik bir artışla 2 bin 709'a ulaştı.",
+    "Yabancılar ve Göç Dairesi, insan kaçakçılığı yapan organize suç örgütlerini çökertmeye odaklanan özel bir birimle çalışmalarını sürdürüyor. 2026 yılında insan kaçakçılığıyla bağlantılı 12 vaka tespit edildi ve bu olaylara karıştığı belirlenen 16 kişi hakkında işlem yapıldı.",
+    "Güney Kıbrıs'ın resmi giriş-çıkış noktalarının kontrolü ve Yeşil Hat üzerindeki denetimler, Yabancılar ve Göç Dairesi'nin temel görevleri arasında yer alıyor. Bu çalışmalar, 2025-2028 Entegre Sınır Yönetimi Stratejisi çerçevesinde, Frontex gibi Avrupa kuruluşlarıyla iş birliği içinde yürütülüyor.",
+    "2026 yılı faaliyet raporu, Trafik Eğitim Parkı'nda düzenlenen basın toplantısıyla kamuoyuna duyuruldu. Toplantıya Rum Adalet ve Kamu Düzeni Bakanı Kostas Fitiris ile Rum Polis Genel Müdürü Themistos Arnaoutis de katıldı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki göç politikalarının etkinliği ve sınır güvenliği stratejilerinin sonuçları hakkında güncel veriler sunmaktadır.",
+    "İnsan kaçakçılığıyla mücadele ve geri dönüş süreçlerinin operasyonel boyutunu ortaya koymaktadır."
+   ],
+   "t": "2026-12-22T13:54:52.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/metanasteyseis-apologismos-yam.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-c335w6"
+   ]
+  },
+  {
+   "id": "gn-126q3ny",
+   "kat": "Güney",
+   "b": "Rum Yönetimi'nden halloumi için yeni süt oranı adımı",
+   "s": "Rum Yönetimi Gıda Bakanlııı, halloumi yapımında keçi ve koyun sütü oranını 2027 yılı boyunca kademeli olarak düzenleyen acil bir mektup yayımladı.",
+   "p": [
+    "Rum Yönetimi Tarım, Kırsal Kalkınma ve Çevre Bakanlııı, halloumi yapımında kullanılan asgari keçi ve koyun sütü oranını 2027 yılı içerisinde kademeli olarak değiştirecek bir adım attı. Hükümet, şubat ayı sonuna kadar asgari oranı yüzde 15'te tutmayı ve devamında kademeli bir artış belirlemeyi koordine ediyor. Bakanlıktan alınan bilgiye göre, yeni nerendide asgari keçi ve koyun sütü oranının 1 Ocak 2027 ile 28 Şubat 2027 tarihleri arasında yüzde 15 olarak sürdürülmesi, 1 Mart 2027 ile 31 Aralık 2027 tarihleri arasında ise yüzde 20'ye çıkarılması öngörülüyor.",
+    "Hatırlanacağı üzere, geçtiğimiz mayıs ayında yayınlanan bir bakanlar kurulu kararı ile halloumi üretimindeki keçi ve koyun sütü asgari oranı, 15 Mayıs ila 31 Aralık 2026 dönemi için şap hastalığı nedeniyle gerçekleşen hayوان ifnaları dolayısıyla yüzde 25'ten yüzde 15'e düşürülmüştü. Oranlara ilişkin bu yeni öneri, Tarım Bakanlııı Genel Müdürü Andreas Grigoriu tarafından 21 Aralık 2026 tarihli acil bir mektupla Ticaret Bakanlıı Genel Müdürü Kiriakos Iordanu'ya iletildi. Mektubun içeriği halihazırda Tarım Bakanı Hristos Senekis tarafından onaylanmıı durumda.",
+    "Hayvancılık sektöründeki kayıplar nedeniyle inek yetiştiricileri, keçi-koyun yetiştiricileri ve peynirciler arasında Tarım Bakanlııı'nın koordinesinde görüşmeler yürütülüyor. Bu görüşmelerin amacı, temmuz 2029'da geçiş döneminin sona ermesiyle birlikte halloumi menşei korumalı ad (POP) dosyasında yer alan ve yüzde 51 keçi-koyun sütü oranını öngören kural için de değişiklik yapılmasıdır. Peynirciler Birliği'nin de 2029 sonrası uygulanacak oranla ilgili bir teklif sunması bekleniyor.",
+    "Kıbrıs Peynirciler Birliği Genel Sekreteri ve KEBE yetkilisi Mihalis Kulluros, üretimin sürdürülebilirliğini ve ihracatın sarsıntısız devam etmesini sağlayacak düzenlemeler için paydaşların Tarım Bakanlıı ile görüşme halinde olduğunu belirtti. Kulluros, eğer yüzde 51 keçi-koyun sütüne geçiği mevcut üretim koşullarında uygulanmaya kalkılsaydı, mevcut üretim hacimlerini destekleyecek yeterli keçi ve koyun sütü miktarı bulunmadığı için ihracatın yüzde 50 ila yüzde 60'lık kısmının kaybedilebileceğini ifade etti.",
+    "Böyle bir durumun tüm üretim zincirini etkileyeceğini belirten Kulluros, küçük peynir imalathanelerinin mevcut süt miktarı için rekabet etmekte zorlanacağını ve istihdam kayıpları yaşanabileceğini, aynı zamanda bütün inek sütünün de atıl kalabileceğini vurguladı. Güney Kıbrıs'taki toplam süt üretiminin yaklaşık yüzde 80'inin halloumi yapımına gittiği belirtiliyor. Ancak oran değişikliği planları tüm taraflarca olumlu karşılanmıyor ve bazı keçi-koyun üreticisi grupları hukuki yollara başvuruyor.",
+    "Yargı cephesinde ise, Yönetim Mahkemesi keçi-koyun üreticileri grubunun (O.P.A.) 15 Mayıs 2026 tarihli kararın askıya alınması yönndeki başvurusunu reddetti. 30 Kasım 2026 tarihli ara kararı açıklayan Hukuk Dairesi, başvuru sahiplerinin önceki AB döneminin bittiğini ve bakanın bu kararı çıkarma yetkisinin kalmadığı iddialarına karşın, ilk bakışta açık bir hukuka aykırılık görülmediğini belirtti. Mahkeme, keçi-koyun üreticilerinin uğradıklarını iddia ettikleri zararların genel ve belgesiz olduğunu savunarak geçici yürütmeyi durdurma talebini geri çevirdi."
+   ],
+   "n": [
+    "Halloumi üretimindeki süt oranlarının değişmesi, Güney Kıbrıs'taki tüm süt ve peynir endüstrisinin geleceğini ve ihracat hacmini doğrudan etkiliyor.",
+    "Hayvancılık sektöründe yaşanan krizler ve hukuki süreçler, üreticiler ile imalathaneler arasındaki dengeleri hassas bir noktaya taşıyor."
+   ],
+   "t": "2026-12-22T13:50:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579025/khalloymi.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-126q3ny"
+   ]
+  },
   {
    "id": "gn-1o1soi0",
    "kat": "Güney",
@@ -5236,79 +5307,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-wak7fe"
-   ]
-  },
-  {
-   "id": "gh-uh9yx8",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de izinsiz ikamet eden iki yabancı uyruklu şahıs için tutukluluk kararı",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yasal izinleri olmaksızın ikamet ettikleri belirlenen iki yabancı uyruklu zanlı, mahkeme kararıyla 8 gün süreyle tutuklandı.",
-   "p": [
-    "KKTC'de gerçekleştirilen denetimler sonucunda, izinsiz ikamet ettikleri tespit edilen Nijerya uyruklu 27 yaşındaki D.O.O. ve Malavi uyruklu 26 yaşındaki E.C.S. yeniden hakim karşısına çıkarıldı. Zanlıların yasal statülerine ilişkin yürütülen hukuki süreç devam ediyor.",
-    "Mahkemede olaya ilişkin şahadet veren polis memuru Ahmet Sinanoğlu, Lefkoşa Polis Müdürlüğü’ne bağlı Cürümleri Önleme Şubesi ekiplerinin gümrüksüz mal bulunduğuna dair bir ihbar aldığını belirtti. Bu ihbar üzerine 14 Aralık 2026 tarihinde, saat 21.30 ile 22.00 arasında zanlıların ikamet ettiği evde arama yapıldı.",
-    "Yapılan kontroller neticesinde, Nijerya uyruklu D.O.O.'nun 26 Aralık 2019 tarihinden bu yana toplam 2 bin 545 gündür, Malavi uyruklu E.C.S.'nin ise 7 Eylül 2026 tarihinden itibaren 98 gündür ülkede izinsiz ikamet ettiği tespit edildi.",
-    "Polis memuru Sinanoğlu, soruşturmanın henüz başlangıç aşamasında olduğunu vurguladı. Zanlılarla ilgili İçişleri Bakanlığı'ndan gerekli ifadelerin alınması ve ülkede bulundukları süre zarfında başka herhangi bir suça karışıp karışmadıklarının detaylıca araştırılması gerektiğini ifade etti.",
-    "Ayrıca zanlılar adına ihraç yazısı hazırlandığını ve bu konuda gelecek cevabın beklendiğini belirten polis, soruşturmanın selameti açısından zanlıların 8 gün süreyle poliste tutuklu kalmasını talep etti.",
-    "Huzurundaki şahadeti değerlendiren Yargıç Gizem Erciyas, zanlıların soruşturma maksatlı olarak 8 gün süreyle poliste tutuklu kalmasına emir verdi."
-   ],
-   "n": [
-    "Ülke genelinde izinsiz ikamet eden yabancı uyruklu şahısların yasal statülerinin belirlenmesi ve kamu düzeninin korunması açısından önem taşımaktadır.",
-    "Zanlıların geçmişe dönük suç kayıtlarının araştırılması, olası diğer yasa dışı faaliyetlerin aydınlatılması adına kritik bir süreçtir."
-   ],
-   "t": "2026-12-21T13:45:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/mahkeme-kacaklar-30.JPG",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "uh9yx8"
-   ]
-  },
-  {
-   "id": "gn-qsda8m",
-   "kat": "Güney",
-   "b": "Yüksek Mahkeme'den polis için telekomünikasyon verilerine erişim kararı",
-   "s": "Yüksek Mahkeme, polisin şüphelilere ait telekomünikasyon verilerine erişimini kısıtlayan önceki kararı bozarak, ciddi suçlarda bu erişimin önünü açtı.",
-   "p": [
-    "Yüksek Mahkeme, Pazartesi günü Başsavcı tarafından yapılan itirazı oy birliğiyle kabul etti. Mahkeme, daha önce polisin bir şüphelinin telekomünikasyon verilerine erişimini sağlayan mahkeme emrini iptal eden kararı bozarak, söz konusu erişim iznini yeniden yürürlüğe koydu.",
-    "Üç üyeli bir temyiz mahkemesi olarak toplanan Yüksek Mahkeme, hangi cezai suçların telekomünikasyon verilerine erişimi gerektirecek kadar ciddi olduğuna dair anayasal eşiği netleştirdi. Hukuk Dairesi'nin açıklamasına göre Başsavcı, Yüksek Mahkeme'nin ilk derece mahkemesi sıfatıyla verdiği kararda hata yaptığını savundu.",
-    "Başsavcı, Bilgi Sistemlerine Saldırı Yasası'nın ihlaliyle ilgili soruşturma altındaki suçların, ciddi suç tanımlamasına girmediği gerekçesiyle erişim emrinin iptal edilmesinin yanlış olduğunu belirtti. Anayasa uyarınca, telekomünikasyon verilerine erişim, belirli koşullara ve mahkeme emrinin alınmasına bağlı olarak ciddi suçların soruşturulmasında izin verilen bir uygulamadır.",
-    "Temyiz başvurusunu inceleyen Yüksek Mahkeme, ilgili anayasal hükümlerin doğru yorumlanması sonucunda, bu tür emirlerin beş yıla kadar hapis cezası öngören suçlar için verilebileceğine hükmetti. Mahkeme, söz konusu davada soruşturulan suçların da bu kategoriye girdiğini tespit etti.",
-    "Hukuk Dairesi, bu kararın öneminin, özellikle polisin bir şüphelinin telekomünikasyon verilerine erişimi konusunda ciddi suç teşkil eden kriterlerin belirlenmesine açıklık getirmesinde yattığını vurguladı."
-   ],
-   "n": [
-    "Karar, polisin dijital delillere erişim yetkisini genişleterek soruşturma süreçlerini hızlandırıyor.",
-    "Hangi suçların 'ciddi' kabul edileceğine dair anayasal sınır netleşerek hukukta uygulama birliği sağlandı.",
-    "Kişisel verilerin korunması ile suç soruşturması arasındaki denge, beş yıllık hapis cezası kriteriyle yeniden tanımlandı."
-   ],
-   "t": "2026-12-21T13:43:08.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/supreme-court-10.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-qsda8m"
-   ]
-  },
-  {
-   "id": "gh-1hgesu5",
-   "kat": "Kıbrıs",
-   "b": "Kimliksizler Derneği Avrupa Komisyonu Yetkilileriyle Bir Araya Geldi",
-   "s": "Kimliksizler Derneği heyeti, Avrupa Komisyonu yetkilileriyle görüşerek karma evliliklerden doğan çocukların ve ailelerin yaşadığı sorunları gündeme taşıdı.",
-   "p": [
-    "Kimliksizler Derneği adına hareket eden bir heyet, Avrupa Komisyonu bünyesindeki Kıbrıs Çözüm Destek Birimi Bölüm Başkanı Michel Vedrenne Gutiérrez ile bir görüşme gerçekleştirdi. Söz konusu toplantıda ayrıca Kıbrıs'taki İş Birliği Başkanı Stefan Simosas da hazır bulundu.",
-    "Dernek tarafından paylaşılan bilgilere göre, toplantının ana gündem maddesini karma evliliklerden dünyaya gelen çocukların ve bu çocukların ailelerinin yaşadığı sorunlar oluşturdu. Görüşme boyunca bu kişilerin karşılaştığı mağduriyetler ayrıntılı bir şekilde masaya yatırıldı.",
-    "Toplantı kapsamında bölgedeki güncel gelişmeler ve geçişlerde meydana gelen problemler üzerine değerlendirmeler yapıldı. Yaşanan aksaklıkların giderilmesi amacıyla hazırlanan çözüm önerileri yetkililerle paylaşılarak analiz edildi.",
-    "Avrupa Komisyonu'nda görev yapan yetkililer, söz konusu mağduriyetlerin farkında olduklarını açıkça ifade ettiler. Yetkililerin, yaşanan sorunların boyutları konusunda bilgi sahibi oldukları belirtildi.",
-    "Kıbrıs Cumhuriyeti'nin Schengen Bölgesi'ne katılım süreciyle ilgili olarak kritik değerlendirmelerde bulunuldu. Bu geçiş sürecinde Kıbrıslı Türklerin herhangi bir hak kaybına uğramaması ve sorunla karşılaşmaması adına gerekli girişimlerin yapılacağı aktarıldı.",
-    "Uluslararası platformlarda yürütülen diplomatik girişimlerin yanı sıra hak arama sürecinin kararlılıkla sürdürüleceği vurgulandı. Bu doğrultuda, hukuk mücadelesinin ve hak arayışlarının devam edeceği kaydedildi."
-   ],
-   "n": [
-    "Karma evliliklerden doğan çocukların ve ailelerin yaşadığı hak kayıplarının uluslararası düzeyde gündeme getirilmesi.",
-    "Kıbrıs Cumhuriyeti'nin Schengen sürecinde Kıbrıslı Türklerin haklarının korunmasına yönelik girişimlerin planlanması.",
-    "Mağduriyetlerin giderilmesi için hem hukuki hem de diplomatik yolların açık tutulması."
-   ],
-   "t": "2026-12-21T13:40:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155529.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1hgesu5"
    ]
   }
  ]
