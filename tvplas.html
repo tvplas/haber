@@ -133,6 +133,13 @@ dialog#ilPencere .il-kapat{position:absolute;z-index:2;top:10px;right:12px;width
 .il-tek .il-dugme:hover{filter:brightness(1.1)}
 /* 2026-11-25 kullanıcı: MÜZİK menüsü, kendi şarkılarımız (kapak görseli + çalar) */
 .muzik-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+/* 2026-12-22 kullanıcı: MÜZİK menüsüne alfabetik alt menü */
+.harf-menu{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.harf-menu button{min-width:44px;min-height:44px;padding:0 12px;border:1px solid rgba(219,39,119,.55);border-radius:10px;background:#17131f;color:#f3f1f6;font-family:inherit;font-weight:700;font-size:17px;cursor:pointer}
+.harf-menu button:hover{background:#3a1430}
+.harf-menu button:focus-visible{outline:3px solid #f9a8d4;outline-offset:2px}
+.harf-menu button[aria-pressed="true"]{background:#db2777;border-color:#db2777;color:#fff}
+.sarki-kart[hidden]{display:none}
 .sarki-kart{background:#000;border:1px solid rgba(255,255,255,.12);border-top:4px solid #db2777;border-radius:14px;overflow:hidden;color:#f3f1f6;max-width:720px}
 .sarki-kart video{width:100%;aspect-ratio:16/9;display:block;background:#000}   /* 2026-12-14 video klipler */
 .sarki-kart img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#111}
@@ -875,6 +882,7 @@ const BOLUMLER = ["Kıbrıs", "Güney", "Türkiye", "Dünya", "UK", "Video", "K�
 // /var/lib/tvplas-abr/muzik/ klasöründe durur (https://2-29-142-134.sslip.io/muzik/...); kapak (g) depodaki muzik/ klasöründe.
 // 2026-12-14 kullanıcı: "yönetim kartında Yayındakiler listesinde müzik menüsü yok" -> liste artık muzik/sarkilar.json'da
 // (yonetim.html de onu okur). Yeni şarkı/klip oraya eklenir; aşağıdaki liste yalnızca dosya okunamazsa kullanılan yedektir.
+let muzikHarf = "";   // 2026-12-22 kullanıcı: alfabetik alt menü; "" = TÜMÜ
 let SARKILAR = [
   { ad: "Aynı Candan Can", kim: "Söz: Ahmet Ömerağa (Albayrak) · TVplas Band · Video klip", g: "muzik/ayni-candan-can.jpg", v: "https://2-29-142-134.sslip.io/muzik/ayni-candan-can.mp4" },
   { ad: "Kapına Gelirim Sanma", kim: "Söz: Mahmut Taylan · TVplas Band · Video klip", g: "muzik/kapina-gelirim-sanma.jpg", v: "https://2-29-142-134.sslip.io/muzik/kapina-gelirim-sanma.mp4" },
@@ -2219,8 +2227,28 @@ function ciz() {
   // 2026-11-25 kullanıcı: "MÜZİK diye bir menü aç ve ilk şarkımızı görselle birlikte yerleştir"
   if (!q && bolum === "Müzik") {
     const izgara = el("div", "muzik-izgara");
-    for (const s of SARKILAR) {
-      const kart = el("article", "sarki-kart");
+    // 2026-12-22 kullanıcı: "alfabe sırasına göre alfabetik alt menü": şarkılar Türk alfabesine göre dizilir, yalnızca şarkısı olan harfler düğme olur
+    const harfi = s => (String(s.ad || "").trim()[0] || "#").toLocaleUpperCase("tr");
+    const sirali = [...SARKILAR].sort((a, b) => String(a.ad).localeCompare(String(b.ad), "tr"));
+    const harfler = [...new Set(sirali.map(harfi))];
+    if (!harfler.includes(muzikHarf)) muzikHarf = "";
+    const harfMenu = el("div", "harf-menu");
+    harfMenu.setAttribute("role", "group"); harfMenu.setAttribute("aria-label", "Şarkıları baş harfine göre seç");
+    const harfSec = h => {
+      muzikHarf = h;
+      harfMenu.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.harf === h)));
+      izgara.querySelectorAll(".sarki-kart").forEach(k => {
+        k.hidden = !!h && k.dataset.harf !== h;
+        if (k.hidden) k.querySelectorAll("audio, video").forEach(a => a.pause());
+      });
+    };
+    for (const h of ["", ...harfler]) {
+      const b = el("button", "", h || "TÜMÜ"); b.type = "button"; b.dataset.harf = h;
+      b.addEventListener("click", () => harfSec(h));
+      harfMenu.append(b);
+    }
+    for (const s of sirali) {
+      const kart = el("article", "sarki-kart"); kart.dataset.harf = harfi(s);
       const bilgi = el("div", "sarki-bilgi");
       if (s.v) {   // 2026-12-14: video klip kartı (kapak resmi poster, tıklayınca oynar)
         const vid = el("video"); vid.controls = true; vid.preload = "none"; vid.poster = s.g; vid.src = s.v; vid.playsInline = true;
@@ -2238,7 +2266,8 @@ function ciz() {
       izgara.append(kart);
     }
     const kutu = el("section", "il-bolum");
-    kutu.append(izgara);
+    kutu.append(harfMenu, izgara);
+    harfSec(muzikHarf);
     liste.replaceChildren(el("div", "bolum-baslik", "🎵 Müzik · TVplas Band şarkıları"), kutu);
     return;
   }
@@ -2365,7 +2394,7 @@ document.querySelectorAll(".menu button").forEach(b => b.onclick = () => {
   if (b.dataset.k === "Anket") return anketAc();
   if (b.id === "menuKibrisTv") return void window.open("kibris-tv.html", "_blank", "noopener");   // 2026-12-10 Kıbrıs TV kanalları sayfası
   document.querySelectorAll(".menu button").forEach(x => x.classList.toggle("aktif", x === b));
-  bolum = b.dataset.k;
+  bolum = b.dataset.k; muzikHarf = "";
   ara.value = "";
   if (!CANLI_USTTE) { if (bolum === "Canlı") canliBaslat(); else canliDurdur(); }
   ciz();
