@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-23T14:51:23.766Z",
+ "guncel": "2026-12-23T15:06:42.649Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-11ebubw",
+   "kat": "Güney",
+   "b": "Portekiz'de yapay zeka destekli siber saldırılar nedeniyle alarm durumu",
+   "s": "Portekiz, yapay zeka kullanan siber saldırıların artması ve devlet bankası Caixa Geral de Depositos'un hedef alınması üzerine Siber Kriz Ofisi'ni teyakkuza geçirdi.",
+   "p": [
+    "Portekiz hükümeti, yapay zeka teknolojilerinden yararlanan siber saldırılardaki ani artış nedeniyle Siber Kriz Ofisi'ni hazırlık durumuna getirdi. Büyük ölçekli siber olaylara ulusal düzeyde müdahale eden bu kurum, artan tehditler karşısında koordinasyonu sağlamakla görevlendirildi.",
+    "Söz konusu karar, Bakan Antonio Leitao Amaro başkanlığında toplanan Üst Düzey Siber Güvenlik Konseyi'nde alındı. Toplantıya, ülkedeki siber güvenlikten sorumlu tüm ulusal kurumların temsilcileri katılım sağladı.",
+    "Harekete geçilmesindeki temel neden, 20 Aralık tarihinde ülkenin en büyük bankası olan devlet bankası Caixa Geral de Depositos'a düzenlenen siber saldırı oldu. Bu saldırı nedeniyle banka, internet sitesine ve mobil uygulamasına erişimi geçici olarak durdurmak zorunda kaldı.",
+    "Uygulamaya konulan 'Hazırlık Durumu', Portekiz'in siber tehditlere karşı oluşturduğu üç aşamalı ulusal planın ikinci seviyesini oluşturuyor ve 'Kriz Durumu'ndan hemen önce geliyor. Bu aşama; güvenlik otoriteleri tarafından daha sıkı bir izleme, tehditler hakkında hızlı bilgi paylaşımı ve kritik kurumların olası saldırılara karşı önleyici tedbirler almasını kapsıyor.",
+    "Hükümet yetkilileri, özellikle son haftalarda siber tehdit ortamının ciddi şekilde kötüleştiğini vurguladı. Hem olay sayısında hem de saldırganların sistem açıklarını kullanma hızında çok keskin bir artış gözlemlendiği belirtildi.",
+    "Yapılan açıklamada, yapay zeka araçlarının saldırganlara büyük bir avantaj sağladığı ifade edildi. Bu araçların, sistemlerdeki zayıf noktaların tespit edilmesini ve istismar edilmesini hızlandırdığı, bu durumun savunma mekanizmalarının tepki verme kapasitesini zorladığı kaydedildi."
+   ],
+   "n": [
+    "Yapay zeka destekli saldırıların, geleneksel savunma yöntemlerini aşacak hızda geliştiğini göstermesi açısından kritik bir örnek teşkil ediyor.",
+    "Devlet bankası gibi kritik altyapıların hedef alınması, dijital güvenlik önlemlerinin ulusal güvenlik için ne kadar hayati olduğunu ortaya koyuyor."
+   ],
+   "t": "2026-12-23T14:53:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579473/kybernoepithesh_kybernoasfalia.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-11ebubw"
+   ]
+  },
   {
    "id": "gn-1bs2alx",
    "kat": "Güney",
@@ -386,30 +410,6 @@
    ]
   },
   {
-   "id": "gh-ionkry",
-   "kat": "Kıbrıs",
-   "b": "Mağusa ve Lefkoşa'da alkollü sürücülerin karıştığı iki kaza",
-   "s": "Mağusa ve Lefkoşa'da dün gece meydana gelen trafik kazalarında alkollü oldukları tespit edilen iki sürücü hakkında yasal işlem başlatıldı.",
-   "p": [
-    "Gazimağusa ve Lefkoşa'da dün gece saatlerinde yaşanan iki ayrı trafik kazası, maddi hasarla atlatıldı. Her iki olayda da alkollü oldukları belirlenen sürücüler hakkında polis tarafından yasal süreç başlatıldı.",
-    "Gazimağusa'daki kazada, 128 miligram alkollü olduğu tespit edilen 37 yaşındaki Cafer Gezek, yönetimindeki HT 518 plakalı araçla seyir halindeyken dikkatsizlik sonucu park halindeki HT 759 plakalı araca çarptı. Çarpmanın şiddetiyle savrulan HT 759 plakalı araç, bir evin demir çardak profiline ve ardından duvara çarparak durabildi.",
-    "Kontrolsüz şekilde savrulmaya devam eden Cafer Gezek yönetimindeki HT 518 plakalı araç ise bir yardımcı evin duvarına çarptı. Araç, garaj kapısı ile park halindeki başka bir araca daha çarparak durabildi. Şans eseri yaralananın olmadığı kazanın ardından Cafer Gezek hakkında yasal işlem başlatıldı.",
-    "Lefkoşa'da Dr. Burhan Nalbantoğlu Caddesi üzerinde meydana gelen diğer kazada ise 116 miligram alkollü olan 25 yaşındaki Ozan Okumuş, AB 750 B plakalı aracıyla soldan birinci şeritte seyrediyordu. Okumuş, dikkatsizliği sonucu önünde soldan ikinci şeritte ilerleyen Mustafa Egemen Ataman yönetimindeki VD 484 plakalı araca çarptı.",
-    "55 yaşındaki Mustafa Egemen Ataman'ın kullandığı araca çarpan Ozan Okumuş'un karıştığı kazada herhangi bir yaralanma yaşanmadı. Alkollü içki tesiri altında araç kullanarak kazaya sebebiyet veren Ozan Okumuş hakkında da yasal işlem başlatıldı.",
-    "Polis ekiplerinin her iki kaza ile ilgili başlattığı soruşturma işlemleri devam ediyor."
-   ],
-   "n": [
-    "Alkollü araç kullanımının hem sürücüler hem de çevre sakinleri için ciddi bir güvenlik riski oluşturduğunu gösteriyor.",
-    "Trafik kazalarının maddi hasarla atlatılmasına rağmen, alkolün dikkatsizliği artırarak çoklu araç ve mülk hasarına yol açtığını kanıtlıyor."
-   ],
-   "t": "2026-12-23T13:49:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155594.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "ionkry"
-   ]
-  },
-  {
    "id": "gh-9srmur",
    "kat": "Kıbrıs",
    "b": "KKTC'de hafta sonu yağışlı hava etkili olacak",
@@ -504,6 +504,28 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "585hm3"
+   ]
+  },
+  {
+   "id": "gh-mdidmy",
+   "kat": "Kıbrıs",
+   "b": "Dışişleri Bakanı Hakan Fidan, eski KKTC Başbakanı Ünal Üstel ile görüştü",
+   "s": "Dışişleri Bakanı Hakan Fidan, Ankara'da Kuzey Kıbrıs Türk Cumhuriyeti eski Başbakanı Ünal Üstel'i kabul etti.",
+   "p": [
+    "Dışişleri Bakanı Hakan Fidan, Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) eski Başbakanı Ünal Üstel ile Ankara'da bir araya geldi. Gerçekleştirilen görüşmede iki isim gündemdeki konuları değerlendirdi.",
+    "Ünal Üstel, görevinden ayrılma sürecine ilişkin olarak dün hükümetin istifasını KKTC Cumhurbaşkanı Tufan Erhürman'a sunmuştu. Bu gelişmenin ardından Üstel, temaslarda bulunmak üzere Ankara'ya geldi.",
+    "Ünal Üstel, Ankara'daki temasları kapsamında dün de Cumhurbaşkanı Recep Tayyip Erdoğan ile bir araya gelmişti. Cumhurbaşkanlığı Külliyesi'nde gerçekleşen bu görüşme basına kapalı olarak yapılmıştı.",
+    "Bakan Hakan Fidan ile Ünal Üstel arasındaki görüşme, Üstel'in istifa sürecinin hemen ardından gerçekleşmesi bakımından dikkat çekti. Görüşmenin içeriğine dair detaylı bir açıklama yapılmadı."
+   ],
+   "n": [
+    "KKTC'deki hükümet değişikliği sürecinin Türkiye ile olan diplomatik yansımalarını göstermesi açısından önem taşıyor.",
+    "Türkiye'nin KKTC'deki siyasi gelişmeleri yakından takip ettiğini ve üst düzey temasların sürdüğünü ortaya koyuyor."
+   ],
+   "t": "2026-12-23T13:42:20.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.eCZBrPB_5tUiSXBtYPyHqg&pid=News",
+   "gk": "Fotoğraf: Haber 500",
+   "u": [
+    "mdidmy"
    ]
   },
   {
@@ -652,6 +674,28 @@
    ]
   },
   {
+   "id": "gh-1oiiw63",
+   "kat": "Kıbrıs",
+   "b": "Pembe Hanoğlu için acil B Rh pozitif kan ihtiyacı",
+   "s": "Pembe Hanoğlu'nun tedavisi için acil olarak B Rh pozitif kana ihtiyaç duyuluyor. Bağış yapmak isteyenlerin Lefkoşa Devlet Hastanesi'ne başvurması bekleniyor.",
+   "p": [
+    "Sağlık durumu nedeniyle acil kan ihtiyacı bulunan Pembe Hanoğlu için yardım çağrısı yapıldı. Hastanın tedavisine destek olmak isteyen gönüllülerin B Rh pozitif kan grubuna sahip olması gerekiyor.",
+    "Kan bağışında bulunmak isteyen vatandaşların, Lefkoşa Devlet Hastanesi Kan Bankası’na gitmeleri önemle duyuruldu. Bağışların doğrudan Pembe Hanoğlu adına yapılması gerektiği belirtildi.",
+    "Sağlık ekipleri, ihtiyaç duyulan kanın temini için sürecin hassasiyetle takip edildiğini ifade etti. Kan bağışı yapacak kişilerin hastane prosedürlerine uygun şekilde hareket etmeleri bekleniyor.",
+    "Konuyla ilgili daha fazla bilgi almak veya bağış süreci hakkında detaylı bilgi edinmek isteyenlerin Lefkoşa Devlet Hastanesi ile iletişime geçebileceği hatırlatıldı. Pembe Hanoğlu'nun sağlığına kavuşması için yapılan bu çağrıya duyarlı vatandaşların katılımı bekleniyor."
+   ],
+   "n": [
+    "Acil kan ihtiyacı, hastanın tedavi sürecinin devamlılığı için hayati önem taşımaktadır.",
+    "B Rh pozitif kan grubuna sahip vatandaşların yapacağı bağışlar, doğrudan bir hastanın yaşam mücadelesine destek sağlamaktadır."
+   ],
+   "t": "2026-12-23T13:32:26.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/5bb6ea9b-a69c-489d-956b-e205640e9c4c.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1oiiw63"
+   ]
+  },
+  {
    "id": "gn-125z65x",
    "kat": "Güney",
    "b": "Vasiliko'daki LNG terminali 2030 yılına kadar işlevini yitirecek",
@@ -698,6 +742,75 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1mle5gl"
+   ]
+  },
+  {
+   "id": "gh-1t2egco",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de hükümeti kurma görevi CTP'ye verildi",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yeni hükümeti kurma çalışmaları kapsamında görev, Cumhuriyetçi Türk Partisi'ne (CTP) tevdi edildi.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde siyasi gündemin en önemli maddesi olan hükümet kurma süreciyle ilgili kritik bir gelişme yaşandı. 23 Aralık 2026 tarihinde yapılan resmi açıklamaya göre, yeni hükümeti kurma görevi Cumhuriyetçi Türk Partisi'ne (CTP) verildi.",
+    "Ülkedeki siyasi dengeler ve parlamentodaki temsil oranları göz önünde bulundurularak atılan bu adım, hükümet kurma çalışmalarının resmen başlamasını sağladı. CTP yönetimi, kendisine verilen bu görevi yerine getirmek üzere parti içi istişarelere ve olası koalisyon seçeneklerini değerlendirmeye başladı.",
+    "Siyasi çevreler, CTP'nin önümüzdeki günlerde diğer siyasi partilerle temas kurarak bir hükümet modeli üzerinde uzlaşı arayışına gireceğini öngörüyor. Hükümetin kurulması için gerekli olan çoğunluğun sağlanması adına yapılacak görüşmeler, ülkenin yakın gelecekteki yönetim yapısını belirleyecek.",
+    "Cumhuriyetçi Türk Partisi'nin hükümeti kurma sürecinde izleyeceği yol haritası ve diğer partilerle yürüteceği müzakereler, KKTC kamuoyu tarafından yakından takip ediliyor. Sürecin ilerleyişine dair resmi açıklamaların önümüzdeki günlerde devam etmesi bekleniyor."
+   ],
+   "n": [
+    "Ülkedeki siyasi istikrarın sağlanması ve yeni hükümetin kurulması süreci, KKTC'nin idari işleyişi açısından kritik bir öneme sahip.",
+    "Hükümet kurma çalışmaları, ülkenin önümüzdeki dönemdeki iç ve dış politika kararlarını doğrudan etkileyecek."
+   ],
+   "t": "2026-12-23T13:27:07.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.LmvXOE2P9GE-Uw_HXepF1g&pid=News",
+   "gk": "Fotoğraf: Stratejik Düşünce Enstitüsü",
+   "u": [
+    "1t2egco"
+   ]
+  },
+  {
+   "id": "gh-wyxyoj",
+   "kat": "Kıbrıs",
+   "b": "Polis bülteni: İnsan kaçakçılığı, izinsiz ilaç satışı ve gümrüksüz mal operasyonları",
+   "s": "Polis ekipleri tarafından gerçekleştirilen son operasyonlarda insan kaçakçılığı, uyuşturucu madde, izinsiz ilaç satışı ve gümrüksüz mal tasarrufu suçlamalarıyla çok sayıda kişi hakkında işlem yapıldı.",
+   "p": [
+    "21 Aralık 2026 tarihinde gece saat 00.01 sularında Çayönü köyünün güneyinde yasa dışı bir insan kaçakçılığı girişimi tespit edildi. 35 yaşındaki E.A.'nın, 42 yaşındaki G.H. ve kimliği henüz belirlenemeyen dört erkek şahsı yasa dışı yollarla Güney Kıbrıs'a geçirmek üzere anlaştığı belirlendi. E.A.'nın bu işlem karşılığında kişi başı 250 Euro olmak üzere toplam 1.250 Euro aldığı ve şahısları birinci derecede askeri yasak bölgeye bırakarak araçtan indirdiği açıklandı.",
+    "Sınır temas hattında görevli askerler tarafından fark edilen G.H. alıkonularak polise teslim edildi. Olayla bağlantılı olan E.A. ise 22 Aralık tarihinde Lefkoşa'da yakalanarak tutuklandı. Kimlikleri henüz tespit edilemeyen diğer dört şahsın aranmasına devam ediliyor.",
+    "23 Aralık 2026 tarihinde Lefkoşa'da Narkotik ve Kaçakçılığı Önleme Müdürlüğü ekipleri tarafından yapılan operasyonda, 30 yaşındaki A.U.O.'nun üzerinde ve evinde arama gerçekleştirildi. Aramalar sonucunda yaklaşık 4 gram ağırlığında hint keneviri türü uyuşturucu olduğuna inanılan madde ele geçirildi ve şahıs tutuklandı.",
+    "Güzelyurt'ta 22 Aralık günü saat 14.15'te Cürümleri Önleme Şube Amirliği ekipleri, izinsiz ilaç satışı yapan 62 yaşındaki F.B.'yi suçüstü yakaladı. F.B.'nin bir şahsa 24 kutu takviye edici gıda sattığı belirlenirken, yapılan aramalarda olay yerinde 38 kutu, Lefkoşa'daki ikametgâhında ise bin 143 kutu olmak üzere toplam bin 181 kutu takviye edici gıda ele geçirildi. Zanlı tutuklanırken soruşturma süreci devam ediyor.",
+    "Lefkoşa'daki Metehan Kara Geçiş Kapısı'nda 22 Aralık günü saat 09.15'te 36 yaşındaki L.T.'nin aracında yapılan aramada, gümrüğe beyan edilmemiş dört adet transpalet forklift bulundu. Gümrük ve Rüsumat Dairesi yetkilileri, L.T.'ye 935 bin TL tutarında idari para cezası uyguladı.",
+    "Girne Polis Müdürlüğü ekipleri, 23 Aralık 2026 tarihinde eğlence yerlerine yönelik denetimler gerçekleştirdi. Üniversite Yolu üzerinde faaliyet gösteren bir işletmenin, gerekli müzik izni olmaksızın ses yükseltici aletlerle yayın yaptığı tespit edildi ve işletmeci hakkında yasal işlem başlatıldı."
+   ],
+   "n": [
+    "Bölgedeki yasa dışı geçiş girişimleri ve askeri yasak bölge ihlalleri güvenlik riskleri oluşturuyor.",
+    "İzinsiz ilaç ve takviye edici gıda satışı, halk sağlığını doğrudan tehdit eden ciddi bir suç teşkil ediyor.",
+    "Gümrük kaçakçılığı ve izinsiz ticari faaliyetler, ekonomik düzeni bozarak yasal işletmelerin haklarını ihlal ediyor."
+   ],
+   "t": "2026-12-23T13:25:00.000Z",
+   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2024/11/tutuklamafd.jpg",
+   "gk": "Fotoğraf: Gündem Kıbrıs",
+   "u": [
+    "wyxyoj"
+   ]
+  },
+  {
+   "id": "gh-1sv154a",
+   "kat": "Kıbrıs",
+   "b": "Cumhurbaşkanı Erhürman'dan Girne Çarşamba Pazarı'na ziyaret",
+   "s": "Cumhurbaşkanı Tufan Erhürman, yaklaşan yılbaşı öncesinde Girne'deki Çarşamba Pazarı'nı ziyaret ederek esnaf ve vatandaşlarla bir araya geldi.",
+   "p": [
+    "Cumhurbaşkanı Tufan Erhürman, 23 Aralık 2026 tarihinde Girne Açık Pazarı'na bir ziyaret gerçekleştirdi. Yılbaşı öncesi döneme denk gelen bu ziyarette, Erhürman'a Cumhuriyetçi Türk Partisi (CTP) milletvekilleri eşlik etti.",
+    "Ziyaret programında Erhürman'a Girne Belediyesi Asbaşkanı Haşim Yücel ve belediye yöneticileri de katılım sağladı. Heyet, pazar yerindeki incelemeleri sırasında yerel yönetim temsilcileriyle birlikte hareket etti.",
+    "Cumhurbaşkanı Erhürman, pazar alanındaki esnafı tek tek ziyaret ederek hayırlı işler diledi. Esnafın sorunlarını ve taleplerini dinleyen Erhürman, bölgedeki ekonomik hareketliliği yerinde gözlemledi.",
+    "Pazar ziyareti sırasında alışveriş yapmak için alana gelen vatandaşlarla da bir araya gelen Erhürman, halkla sohbet etti. Vatandaşların yoğun ilgisiyle karşılaşan Cumhurbaşkanı, pazarın genel durumu hakkında bilgi aldı."
+   ],
+   "n": [
+    "Cumhurbaşkanı'nın halkla ve esnafla doğrudan temas kurarak yerel ekonominin nabzını tutması açısından önem taşıyor.",
+    "Yılbaşı öncesi dönemde piyasadaki hareketliliğin ve vatandaşın beklentilerinin en üst düzeyde gözlemlenmesine olanak sağlıyor."
+   ],
+   "t": "2026-12-23T13:21:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/981362160-1631071445711179-7503187656569485564-n.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "1sv154a"
    ]
   },
   {
@@ -5096,121 +5209,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-lrnzw7"
-   ]
-  },
-  {
-   "id": "gn-1qv2nej",
-   "kat": "Güney",
-   "b": "Larnaka'da engelli bireyler için özel tasarımlı akıllı bank hizmete girdi",
-   "s": "Larnaka'daki Orta Çağ Kalesi önüne yerleştirilen özel tasarım bank, engelli bireylerin sosyal yaşama katılımını kolaylaştıran teknolojik donanımlarla hizmet veriyor.",
-   "p": [
-    "Larnaka'da Orta Çağ Kalesi'nin bulunduğu Finikudes bölgesine, engelli bireylerin ihtiyaçlarına yönelik özel olarak tasarlanmış bir bank yerleştirildi. Dışarıdan bakıldığında basit bir oturma birimi gibi görünse de, bu bank engelli vatandaşların günlük hayatta karşılaştığı erişilebilirlik sorunlarını aşmak amacıyla geliştirildi.",
-    "Bu çalışma, Larnaka Bölgesi Turizm Geliştirme ve Tanıtma Şirketi'nin (ETAP) girişimiyle, Larnaka Belediyesi ile iş birliği içinde ve Turizm Müsteşarlığı'nın desteğiyle hayata geçirildi. Proje, Larnaka'nın herkes için erişilebilir ve dost canlısı bir turizm destinasyonu haline getirilmesi hedefi doğrultusunda yürütülen faaliyetlerin bir parçası olarak tasarlandı.",
-    "Bankın orta kısmında, tekerlekli sandalye kullanan bireylerin yanlarındaki kişilerle birlikte rahatça oturabilmesi için özel bir boşluk bırakıldı. Ayrıca bank üzerinde yer alan QR kodları sayesinde ziyaretçiler, Larnaka'nın tarihi, turistik yerleri ve bölgedeki etkinlikler hakkında bilgilere kolayca ulaşabiliyor.",
-    "QR kodlarından ilki, işitme engelli bireyler için işaret diliyle hazırlanmış ve İngilizce altyazı desteği sunan kısa bir bilgilendirme videosuna erişim sağlıyor. İkinci QR kodu ise görme engelli bireyler için Yunanca ve İngilizce sesli anlatım seçenekleri sunarak bilgiye erişimi kolaylaştırıyor.",
-    "Proje kapsamında, 'Agios Varnavas' Körler Okulu ile iş birliği yapılarak banka Braille alfabesiyle 'Welcome to Larnaka – Larnaka'ya Hoş Geldiniz' yazılı özel bir tabela yerleştirildi. Ayrıca erişilebilirlik şirketi Ablebook'tan da görüş alınarak tasarımın kapsayıcılığı artırıldı.",
-    "Larnaka ETAP tarafından yapılan açıklamada, bu girişimin erişilebilirlik alanında öncü bir yaklaşım olduğu vurgulandı. Açıklamada, 'Bu müdahale, erişilebilir kentsel altyapıyı modern teknoloji, işaret dili, sesli bilgilendirme ve Braille alfabesiyle birleştirdiği için öncü bir yaklaşımdır. Bu sayede oturma birimi sadece bir dinlenme alanı değil, ziyaretçilerin farklı ihtiyaçlarını gözeten kapsamlı bir karşılama ve bilgilendirme noktası haline gelmiştir' ifadelerine yer verildi."
-   ],
-   "n": [
-    "Engelli bireylerin kamusal alanlarda sosyal hayata daha aktif katılımını destekleyen bir model sunuyor.",
-    "Teknolojik çözümlerin (QR kodları, sesli anlatım, işaret dili) kentsel mobilyalarla entegre edilerek erişilebilirliğin nasıl artırılabileceğini gösteriyor.",
-    "Turistik bölgelerde kapsayıcı altyapı uygulamalarının yaygınlaşması için bir örnek teşkil ediyor."
-   ],
-   "t": "2026-12-22T17:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Foinikoudes-Fully-Accessible-Bench-2-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1qv2nej"
-   ]
-  },
-  {
-   "id": "gh-pitwzq",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs gazisi Müslim Temiz Sakarya'da toprağa verildi",
-   "s": "Sakarya'da yalnız yaşadığı evinde hayatını kaybeden Kıbrıs gazisi Müslim Temiz, düzenlenen askeri törenle son yolculuğuna uğurlandı.",
-   "p": [
-    "Sakarya'da ikamet eden Kıbrıs gazisi Müslim Temiz, yaşamını sürdürdüğü evinde hayatını kaybetti. Vefat eden gazi için Sakarya Merkez Yeni Cami'de bir cenaze töreni gerçekleştirildi.",
-    "Cenaze törenine gazinin yakınları, askeri yetkililer ve çok sayıda vatandaş katılım gösterdi. İkindi vaktinde kılınan cenaze namazının ardından Müslim Temiz'in Türk bayrağına sarılı tabutu, askeri tören kıtası tarafından omuzlara alındı.",
-    "Törenin ardından Temiz'in naaşı, defin işlemleri için Karaçalılık Yeni Mezarlığı'na götürüldü. Gazi, burada gerçekleştirilen defin merasimiyle son yolculuğuna uğurlandı.",
-    "Müslim Temiz'in vefatı, bölgedeki gazi camiası ve yakınları arasında üzüntüyle karşılandı. Tören, askeri erkanın katılımıyla gerçekleştirilen resmi uğurlama ile sona erdi."
-   ],
-   "n": [
-    "Kıbrıs Barış Harekatı'na katılmış bir gazinin vefatı, toplumsal hafızanın korunması açısından önem taşımaktadır.",
-    "Düzenlenen askeri tören, devletin kahraman gazilerine gösterdiği vefa ve saygının bir yansımasıdır."
-   ],
-   "t": "2026-12-22T16:40:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.0slLrn5y-WrZ5FcYjcjWtw&pid=News",
-   "gk": "Fotoğraf: Medya Detay",
-   "u": [
-    "pitwzq"
-   ]
-  },
-  {
-   "id": "gn-fwyjgd",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta narkotik testinde pozitif çıkan sürücülerin ehliyetine el konuluyor",
-   "s": "Güney Kıbrıs'ta narkotik testinde pozitif sonuç veren sürücülerin ehliyetleri, reçeteli ilaç kullansalar dahi laboratuvar onayı beklenmeksizin askıya alınıyor.",
-   "p": [
-    "Güney Kıbrıs'ta narkotik testinde pozitif çıkan sürücülerin, doktor reçetesiyle psikiyatrik tedavi gördüklerini beyan etseler dahi ehliyetlerine el konulabiliyor. Rum Polisi, ehliyetin askıya alınması işleminin, ön test sonucunun laboratuvar tarafından doğrulanmasından önce yürürlüğe girdiğini açıkladı. Trafik Şubesi verilerine göre, 2026 yılının başından 31 Ekim tarihine kadar ülke genelinde 1.255 narkotik testi yapıldı ve 636 sürücünün sonucu pozitif çıktı. Ayrıca polis kayıtları, 2021-2025 yılları arasında alkol, uyuşturucu veya her ikisinin kombinasyonu nedeniyle 46 kişinin trafik kazalarında hayatını kaybettiğini gösteriyor.",
-    "Polis yetkilileri, ön testin pozitif çıkması durumunda ehliyetin olay yerinde alınmasından başka bir seçenek bulunmadığını belirtti. Sürücülerden, son yedi gün içinde kullandıkları ilaçları beyan ettikleri bir form imzalamaları isteniyor. Eğer sürücü bir ilaç beyan ederse, polis sonuçların negatif çıkması durumunda ehliyetin en kısa sürede iade edilebilmesi için Devlet Genel Kimya Laboratuvarı'ndan analizi hızlandırmasını talep ediyor. Polis, sürücülerin ilaçların prospektüslerinde yer alan sürüş uyarılarını dikkate almaları gerektiğini vurguladı.",
-    "Kıbrıs Bağımlılıklarla Mücadele Kurumu (AAEK) tarafından yayınlanan talimatlara göre; sakinleştiriciler, antipsikotikler, opioidler ve ağrı kesiciler gibi çeşitli ilaç kategorileri sürüş yeteneğini olumsuz etkileyebiliyor. Reçeteli ilaçların Karayolu Güvenliği Yasası kapsamına alınması, gerekli görülmesi halinde ilerleyen aşamalarda değerlendirilebilecek bir konu olarak görülüyor. Kurum, doktorların hastalarını ilaçların sürüş üzerindeki etkileri konusunda bilgilendirmesi gerektiğini hatırlatıyor. Narkotik testinin uygulanmasında, ölümlü trafik kazalarından alınan örneklerden elde edilen verilerin önceliklendirildiği ifade ediliyor.",
-    "Polis açıklamasına göre, tükürükten alınan narkotik testi; esrar, kokain, opioidler, amfetamin ve metamfetamini tespit edebiliyor ve cihaz hangi madde grubunun bulunduğunu gösteriyor. Pozitif sonuç sonrası alınan ikinci tükürük örneği Devlet Genel Kimya Laboratuvarı'na gönderiliyor. Sürücü ehliyetini polise teslim ediyor ve kendisine askıya alma gerekçelerini içeren yazılı bir bildirim veriliyor. Bu bildirimle birlikte sürücüden güncel ve orijinal bir sağlık raporu sunması isteniyor; zira pozitif sonuç, sürücünün sürüş için gerekli fiziksel ve zihinsel yeterliliğe sahip olmadığına dair makul bir şüphe oluşturuyor.",
-    "Sürücünün sunacağı sağlık raporunun, bağımlılık yapıcı maddeler kullanımı bağlamında kişinin ruh sağlığına değinmesi ve güvenli sürüş yapıp yapamayacağını doğrulaması gerekiyor. Raporun, diğer sürüş yeterlilik koşullarını da kapsaması talep edilebiliyor. Ardından Karayolu Taşımacılığı Dairesi, sürücüyü devlet doktorlarından oluşan bir sağlık kuruluna sevk ediyor. Polis, sağlık kurulunun raporu sunulana kadar ehliyetin askıda kalabileceğini belirtiyor."
-   ],
-   "n": [
-    "Reçeteli ilaç kullanan sürücülerin, test sonucunun doğrulanma sürecinde ehliyetlerini kaybetme riskiyle karşı karşıya kalması.",
-    "Sürücülerin kullandıkları ilaçların sürüş yetenekleri üzerindeki etkileri konusunda daha dikkatli olmaları ve doktor bilgilendirmelerinin önemi.",
-    "Pozitif test sonucu sonrası ehliyetin geri alınması sürecinde izlenmesi gereken tıbbi raporlama prosedürleri."
-   ],
-   "t": "2026-12-22T16:30:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/narcotest-drug-test-police-roadsite-check.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-fwyjgd"
-   ]
-  },
-  {
-   "id": "gh-2d86dh",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs gazisi Müslim Temiz Sakarya'da son yolculuğuna uğurlandı",
-   "s": "Sakarya'da hayatını kaybeden Kıbrıs gazisi Müslim Temiz, düzenlenen askeri törenin ardından dualarla toprağa verildi.",
-   "p": [
-    "Kıbrıs Barış Harekâtı'na katılarak vatan hizmetini yerine getiren gazi Müslim Temiz, Sakarya'da düzenlenen törenle ebediyete uğurlandı. Vefat haberi, gazi Temiz'in ailesi, yakınları ve silah arkadaşları arasında büyük bir üzüntüyle karşılandı.",
-    "Gazi Müslim Temiz için Sakarya'da askeri bir tören düzenlendi. Törene, merhumun ailesi ve yakınlarının yanı sıra çok sayıda vatandaş ile askeri yetkililer katılım gösterdi.",
-    "Düzenlenen törende, Türk bayrağına sarılı naaşı başında askerler nöbet tuttu. Kıbrıs gazisi Temiz'in cenazesi, kılınan cenaze namazının ardından dualar eşliğinde toprağa verildi.",
-    "Tören sırasında gazi Müslim Temiz'in yakınları taziyeleri kabul etti. Sevenleri, vatan savunmasında görev almış bir kahramanı son yolculuğuna uğurlamanın hüznünü yaşadı."
-   ],
-   "n": [
-    "Kıbrıs Barış Harekâtı'nın yaşayan bir tanesinin daha kaybedilmesi, yakın tarihimizin önemli bir hafızasının daha yitirildiğini gösteriyor.",
-    "Vatan savunmasında görev almış gazilere gösterilen vefa, toplumsal değerlerin korunması açısından büyük önem taşıyor."
-   ],
-   "t": "2026-12-22T16:25:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.dUoQg11TCAzsU2xT7ns1cw&pid=News",
-   "gk": "Fotoğraf: Manşet Haber",
-   "u": [
-    "2d86dh"
-   ]
-  },
-  {
-   "id": "gh-1flpof2",
-   "kat": "Kıbrıs",
-   "b": "Milli Savunma Bakanı Güler, Üstel ile bir araya geldi",
-   "s": "Türkiye Milli Savunma Bakanı Yaşar Güler, Kuzey Kıbrıs Türk Cumhuriyeti Başbakanı Ünal Üstel ile resmi bir görüşme gerçekleştirdi.",
-   "p": [
-    "Türkiye Milli Savunma Bakanı Yaşar Güler, 22 Aralık 2026 tarihinde Kuzey Kıbrıs Türk Cumhuriyeti Başbakanı Ünal Üstel ile bir görüşme gerçekleştirdi. İki isim arasındaki bu temas, bölgesel güvenlik ve iş birliği konularının ele alınması açısından önem taşıyor.",
-    "Görüşmede, Türkiye ile Kuzey Kıbrıs Türk Cumhuriyeti arasındaki savunma ve güvenlik alanındaki mevcut ilişkiler değerlendirildi. İki tarafın da bölgedeki gelişmelere dair karşılıklı görüş alışverişinde bulunduğu ifade edildi.",
-    "Bakan Güler ve Başbakan Üstel, iki ülke arasındaki stratejik ortaklığın ve dayanışmanın önemine vurgu yaptı. Görüşme sırasında, savunma sanayii ve güvenlik iş birliğinin güçlendirilmesi konuları üzerinde duruldu.",
-    "Söz konusu ziyaret, iki ülke arasındaki diplomatik ve askeri düzeydeki yakın iletişimin bir parçası olarak gerçekleşti. Görüşmenin detaylarına ilişkin taraflardan resmi açıklamalar yapıldı."
-   ],
-   "n": [
-    "Türkiye ve KKTC arasındaki savunma iş birliğinin güncel durumunu yansıtır.",
-    "Bölgesel güvenlik politikaları açısından iki ülke arasındaki koordinasyonu gösterir."
-   ],
-   "t": "2026-12-22T16:23:45.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.lRNnxyeuGXrW5c1W9aSdYw&pid=News",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1flpof2"
    ]
   }
  ]
