@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-23T08:25:56.228Z",
+ "guncel": "2026-12-23T08:42:16.046Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-b6uwq4",
+   "kat": "Güney",
+   "b": "Limasol'un İpsona bölgesinde su kesintisi yaşanıyor",
+   "s": "Limasol'daki İpsona belediye bölgesinde meydana gelen şebeke arızası nedeniyle geniş çaplı su kesintisi uygulanıyor. Ekiplerin onarım çalışmaları devam ederken, suyun öğleden sonra verilmesi planlanıyor.",
+   "p": [
+    "Limasol'un İpsona belediye bölgesinde, su şebekesinde meydana gelen bir arıza nedeniyle geniş çaplı bir su kesintisi yaşanıyor. Bölgedeki su akışını durduran arızanın giderilmesi için Limasol Bölgesel Özyönetim Örgütü (EOA) ekipleri sahada çalışmalarını sürdürüyor.",
+    "Yapılan resmi açıklamaya göre, arızanın onarılması ve bölgeye yeniden su verilmesinin 23 Aralık Çarşamba günü öğleden sonra saat 13.00 civarında tamamlanması hedefleniyor. Ekipler, kesintiden etkilenen hatlarda onarım işlemlerine hız kesmeden devam ediyor.",
+    "Kesintiden etkilenen sokaklar arasında Kikkou, Ayiu Sila, Yanni Haciyanni, Lisiou, Platonos, İras, İroon, Anastasi Tsamadou, Zinonos Kitieos, Diagorou, Dios, Arhiepiskopou Leontiou, Nikolaou Saripolou, Zakinthou, Serron, Mitilinis, Thrakis, Arkadias, Amathountos, Nafpaktou, Emil Zola, Apollonos, Karpasias, Monis Mahaira, Vizantiou, Lampousas, Akropoleos, Makedonias, Spartis, Apostolou Varnava, Evrota, Andrea Miaouli, Nazaret, İppokratous, Dimokritou, Sarantaporou, Hanion, Arsinois, Pavlou Liasidi, Evropis, Kirineias, Efesou, Yeoryiou Griva Digeni, Dodekanisou, Rodopis, Olimpou, Rethimnou, Ayias Sofias, Thivon, Aishilou, Lemesou, Pontou, Konstandinoupoleos, Riga Fereou, Mesolongiou, Mikonou, Ammohostou, Savva Rotsidi, Spiridonos Trikoupi, Larnakos, Grevenon, Kithiron, Pindarou, Foti Pitta, Afroditis, Themidos, Arhiepiskopou Makariou III, Athinon, Mistra, Zalongou, Navarinou, Thermopilon, Pentelis, Athinas, Apostolon Petrou ke Pavlou, Ellados, Psiloriti, Ayiou Spiridonos, Ayiou Therissou, Kiriakou Matsi, Grigori Afxentiou, Panayias Faneromenis, Troodous, Ayiou Ioanni Hrisostomou, Megalou Alexandrou, Patron Germanou, Arhimidi, Dimosthenous, Pandoras, Rodou, Skiathou, Epidavrou, Kitiou Kiprianou, Lamias, Mesaorias, Pafou, Stasinou, Konstandinou Kanari, Seichellon, Perikleous, Salaminos, Apostolou Louka, Ioustinianou, Yialousas, Likavitou, Milou, Tellou Agra, Volou, Romis, Vavilonos, Laerti, Yeoryiou Seferi, Nikis, Artemidos, Ifaistou, Panayias Hrisopolitissis, İlia Venezi, Konteas Parodos, Solonos, Pentadaktilou, Trion İerarhon, Dorieon, Konteas, Mihail Karaoli, Egnatias, Nafpliou, Kodrou, Eptanisou, Kritis, Aitotolias, Andrea Singrou, Souliou, Ahilleos, Lesvou, Psaron, Kitsou Tzavela, İpirou, Kroisou, Evrou, Lefkados, Ayiou Orous, Ayiou Neofitou, Kozanis, Kikladon, İdras, Vakkhou, Antiocheias, Xanthis, Evripidou, Golgon, Louki Akrita, Kifisias, Tinou, Tamasou, Yianni Ritsou, Evagorou, Dimokratias, Artas, Kassianou, Korinthou, Vithleem, Miltiadous, Attikis, Bouboulinas, Estias, Harilaou Mihail, Mitropolitou Nikodimou Milona, Mitropolitou Nikodimou Milona Parodos, Eleftherias, Imitou, Kimonos, Thessalonikis, Onisillou ve Dilou yer alıyor.",
+    "Yetkililer, bölge sakinlerinin mağduriyetinin giderilmesi için çalışmaların titizlikle yürütüldüğünü belirtti. Su kesintisi süresince vatandaşların dikkatli olmaları ve gelişmeleri takip etmeleri öneriliyor."
+   ],
+   "n": [
+    "İpsona bölgesinde yaşayan binlerce hane ve iş yerini etkileyen su kesintisi, günlük yaşamı doğrudan kısıtlıyor.",
+    "Arızanın onarım süreci, bölgedeki altyapı hizmetlerinin güncel durumunu ve müdahale hızını göstermesi açısından önem taşıyor."
+   ],
+   "t": "2026-12-23T08:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579288/shutterstock_2658333469.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-b6uwq4"
+   ]
+  },
   {
    "id": "gn-1wk6xcq",
    "kat": "Güney",
@@ -690,28 +712,6 @@
    "gk": "Fotoğraf: haberediyoruz.com",
    "u": [
     "14znga6"
-   ]
-  },
-  {
-   "id": "gh-opev2g",
-   "kat": "Kıbrıs",
-   "b": "Ege Denizi'nde deprem meydana geldi",
-   "s": "Ege Denizi merkezli bir deprem gerçekleşti. Sarsıntı İzmir'de de hissedildi.",
-   "p": [
-    "Ege Denizi'nde 23 Aralık 2026 tarihinde bir deprem meydana geldi. Sarsıntı, bölgedeki vatandaşlar tarafından hissedildi.",
-    "Depremin etkisi özellikle İzmir ve çevresinde yoğun bir şekilde hissedildi. Bölge sakinleri sarsıntının ardından kısa süreli panik yaşadı.",
-    "Yetkililer tarafından depremin merkez üssü ve büyüklüğüne dair detaylı teknik verilerin paylaşılması bekleniyor. Sarsıntının ardından bölgedeki tarama çalışmaları sürüyor.",
-    "Şu ana kadar deprem nedeniyle herhangi bir can veya mal kaybı yaşanıp yaşanmadığına dair resmi bir açıklama yapılmadı. Ekiplerin bölgedeki incelemeleri devam ediyor."
-   ],
-   "n": [
-    "Ege Denizi'nde meydana gelen deprem, bölgedeki sismik hareketliliğin takibi açısından önem taşıyor.",
-    "İzmir'de hissedilen sarsıntı, deprem gerçeğiyle yaşayan bölge halkı için güvenlik önlemlerinin hatırlatılması adına kritik bir gelişme."
-   ],
-   "t": "2026-12-23T05:04:02.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/deprem-1483697.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "opev2g"
    ]
   },
   {
@@ -1836,29 +1836,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-zcbk3"
-   ]
-  },
-  {
-   "id": "gh-1p9h7ta",
-   "kat": "Kıbrıs",
-   "b": "Kapalı Maraş'ta bir apart otelin mülkiyeti KKTC'ye devredildi",
-   "s": "Kapalı Maraş'ta bulunan bir apart otel, Taşınmaz Mal Komisyonu nezdinde sağlanan dostane çözümle KKTC mülkiyetine geçti.",
-   "p": [
-    "Kapalı Maraş bölgesinde yer alan bir apart otelin mülkiyet durumu, Taşınmaz Mal Komisyonu (TMK) bünyesinde yürütülen dostane çözüm süreciyle neticelendi. Söz konusu mülkiyetin KKTC'ye devredilmesiyle birlikte, bölgedeki taşınmazlara yönelik hukuki süreçlerde yeni bir aşamaya geçilmiş oldu.",
-    "K.V. Mediterranean Tours Ltd. tarafından Avrupa İnsan Hakları Mahkemesi'ne (AİHM) taşınan başvuru, Haziran 2025 tarihinde ihlal kararıyla sonuçlanmıştı. TMK nezdinde yürütülen mutabakat görüşmeleri ve tamamlanan yasal işlemlerin ardından, başvurunun nihai sonuçlanma aşamasına geldiği bildirildi.",
-    "Şirketin TMK nezdindeki avukatı Murat Metin Hakkı, Komisyon önünde tarafların dostane bir çözüme ulaştığını doğruladı. Hakkı, mülkiyet hakkının Kıbrıs Türk makamlarına devri ve tazminat ödenmesiyle sonuçlanan bu sürecin, toplamda 16 yıllık bir hukuki mücadelenin ardından tamamlandığını belirtti.",
-    "Avukat Murat Metin Hakkı, elde edilen bu mutabakatın Maraş'taki mülkiyet meseleleri ve genel Kıbrıs sorunu bağlamında yeni hukuki ve siyasi fırsatlar doğurabileceğini savundu. TMK üzerinden benzer düzenlemelerin yapılabileceğine dikkat çeken Hakkı, bu yolla mal iadeleri ve rızaya dayalı alım satım işlemlerinin önünün açılabileceğini kaydetti.",
-    "Maraş'ta atılabilecek olası yeni adımlarda AİHM'in geçmiş kararlarının hukuki ve diplomatik bir dayanak olarak kullanılabileceğini ileri süren Hakkı, hak sahiplerinin rızasına dayalı mülkiyet işlemlerinin yeni bir sürecin başlangıcı olabileceğini ifade etti."
-   ],
-   "n": [
-    "16 yıllık hukuki mücadelenin ardından varılan çözüm, Maraş'taki mülkiyet sorunlarının çözümünde TMK'nın rolünü pekiştiriyor.",
-    "Rızaya dayalı devir ve tazminat modeli, bölgedeki diğer mülkiyet dosyaları için emsal teşkil edebilecek yeni bir hukuki yol haritası sunuyor."
-   ],
-   "t": "2026-12-22T18:48:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/gorsel-2026-12-22-204852486.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1p9h7ta"
    ]
   },
   {
@@ -3456,29 +3433,6 @@
    "gk": "Fotoğraf: halk54.com",
    "u": [
     "1jhf8p7"
-   ]
-  },
-  {
-   "id": "gh-lfi5ln",
-   "kat": "Kıbrıs",
-   "b": "Nuri Ermicik'ten Berhan Ongan hakkında rüşvet iddiası",
-   "s": "Eski Başbakan Müsteşarı Berhan Ongan hakkında yürütülen rüşvet soruşturmasında, Nuri Ermicik isimli şahıs ihraç kararının kaldırılması için 150 bin TL ve 3 bin Euro ödediğini öne sürdü.",
-   "p": [
-    "“Suç gelirlerini aklama”, “rüşvet alma”, “rüşvet talep etme”, “irtikap”, “kamu görevlisinin iltimas karşılığı ödül alması” ve “görevi kötüye kullanma” suçlamalarıyla tutuklanan eski Başbakan Ünal Üstel’in Müsteşarı Berhan Ongan hakkındaki soruşturma derinleşiyor. Bu süreçte, KKTC’den ihraç edilen Nuri Ermicik, ihraç kararının kaldırılması karşılığında kendisinden rüşvet talep edildiğini iddia etti. Ermicik, 150 bin TL’lik ödemenin banka dekontlarının elinde olduğunu belirterek, Berhan Ongan’ın yargılanması durumunda mahkemede şahitlik yapmaya hazır olduğunu ifade etti.",
-    "2012 yılında Güzelyurt’ta evlendiğini ve iki çocuk sahibi olduğunu belirten Ermicik, geçmişte sirkat suçundan cezaevine girdiğini ve cezasını tamamladıktan sonra ülkeden ihraç edildiğini anlattı. İhraç edildikten sonra yasa dışı yollarla tekrar giriş yaptığı için hapis yattığını ve ardından yeniden ihraç edildiğini belirten Ermicik, çocuklarından ayrı kalmamak için dönemin Cumhurbaşkanı Ersin Tatar, Başbakan Ünal Üstel ve İçişleri Bakanı Dursun Oğuz ile görüştüğünü ancak sonuç alamadığını savundu.",
-    "Berhan Ongan ile bağlantısının, Ongan’ın bir arkadaşı aracılığıyla kurulduğunu öne süren Ermicik, eski eşinin ve aracıların Ongan’ın odasına giderek görüştüğünü aktardı. Ermicik, “Berhan Ongan benim ihraç kararımın kaldırılması için söz verdi fakat bunun ufak bir bedelinin olacağını söyledi” dedi. Altı ay boyunca gelişme yaşanmadığını belirten Ermicik, 14 kişinin ihracının kaldırıldığını öğrendikten sonra aracı kişiyi aradığında, “Gardaş paranın devamını bekliyor” yanıtını aldığını iddia etti.",
-    "Ödemelere ilişkin 150 bin TL’lik havale dekontlarını sunabileceğini belirten Ermicik, 3 bin Euro’nun ise elden verildiğini ve bu konuda yeterli kanıtı olmadığını ifade etti. Parayı doğrudan Ongan’a değil, ismini açıklamadığı bir başka kişiye gönderdiğini belirten Ermicik, konuyla ilgili Mali Şube’ye ifade verdiğini vurguladı. İhraç kararının kaldırılmadığını ve parasını geri alamadığını söyleyen Ermicik, “Şikayetini geri çek, paranı vereceğiz” diyen kimsenin olmadığını belirtti.",
-    "İhraç kararlarının kaldırılmasında çifte standart uygulandığını savunan Ermicik, geçmişte İçişleri Bakanı Ziya Öztürkler döneminde de yardım aradığını ve eski eşinin Öztürkler’in kapısında beklediğini iddia etti. Ermicik, “Kendisini hatta yardımcı olsun diye alkol masalarında yedirip içirdik” şeklinde konuştu. Açıklamalarında UBP Lefke Milletvekili Aytaç Çaluda’yı da hedef alan Ermicik, Çaluda’nın seçim sürecinde oy karşılığı para dağıttığını öne sürerek KKTC’deki siyasi yapıya yönelik sert eleştirilerde bulundu."
-   ],
-   "n": [
-    "Üst düzey bir kamu görevlisinin rüşvet ve irtikap suçlamalarıyla tutuklanması, devlet mekanizmalarındaki yozlaşma iddialarını gündeme taşıyor.",
-    "İhraç kararlarının kaldırılması sürecinde iddia edilen usulsüzlükler ve çifte standart uygulamaları, kamu vicdanı ve hukuk devleti ilkeleri açısından tartışma yaratıyor."
-   ],
-   "t": "2026-12-22T14:49:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155565.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "lfi5ln"
    ]
   },
   {
