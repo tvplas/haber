@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-23T20:35:21.385Z",
+ "guncel": "2026-12-23T20:48:46.732Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-b4pk7m",
+   "kat": "Kıbrıs",
+   "b": "Peru'da toprak kayması felaketi: 54 ölü, 60 kayıp",
+   "s": "Peru'da And Dağları'nda meydana gelen toprak kayması sonucu 54 kişi hayatını kaybetti, 60 kişiden ise haber alınamıyor.",
+   "p": [
+    "Peru'da And Dağları'ndaki bir kara yoluna düşen devasa toprak ve kaya kütlesi büyük bir felakete yol açtı. Ulusal Acil Durum Operasyon Merkezi (COEN), yaşanan heyelanlar sonucunda hayatını kaybedenlerin sayısının 54'e yükseldiğini duyurdu. Bölgede halen 60 kişinin kayıp olduğu belirtilirken, arama kurtarma çalışmaları ekiplerin yoğun çabalarıyla devam ediyor.",
+    "Puno Bölgesel Acil Durum Operasyon Merkezi (COER) Başkanı John Nilton Ccama, yerel basına yaptığı açıklamada, arama kurtarma faaliyetleri sırasında kimliği henüz tespit edilemeyen 20 kişinin daha cansız bedenine ulaşıldığını belirtti. Ccama, acil durum ekiplerinin şehirlerarası otobüslerdeki yolcuların tamamını kurtardığını, ancak bazı özel araçların hala toprak altında bulunduğunu ifade etti. Çamur ve kaya yığınlarının altında başka kazazedelerin olabileceği üzerinde duruluyor.",
+    "San Gaban Belediye Başkanı Antonio Escobar, Güney Okyanuslararası Karayolu'nun bir bölümünün ulaşıma kapandığını açıkladı. Afet nedeniyle 10 binden fazla ilçe sakini ulaşım, su ve elektrik hizmetlerinden mahrum kaldı. Bölgedeki altyapının ciddi zarar görmesi, yaşam koşullarını daha da zorlaştırıyor.",
+    "Peru Devlet Başkanı Keiko Fujimori, yaşanan ikinci toprak kayması felaketi nedeniyle bir taziye mesajı yayımladı. Fujimori, durumu ağır olan yaralıların hastanelere nakledilmesi için askeri helikopterlerin görevlendirileceğini bildirdi. Ulusal basında yer alan haberlerde, arama kurtarma çalışmaları sürerken ölü sayısının artmasından büyük endişe duyulduğu vurgulanıyor.",
+    "Türkiye Dışişleri Bakanlığı da yaşanan felaket üzerine bir başsağlığı mesajı yayımladı. Bakanlık açıklamasında, \"Peru'da meydana gelen heyelanların yol açtığı can kayıpları ve maddi hasardan dolayı derin üzüntü duyuyoruz. Hayatını kaybedenlerin yakınlarına ve Peru halkına başsağlığı, yaralılara acil şifalar diliyoruz\" ifadelerine yer verildi."
+   ],
+   "n": [
+    "And Dağları'ndaki ulaşım altyapısının çökmesi sonucu 10 binden fazla kişinin temel hizmetlere erişimi kesildi.",
+    "Arama kurtarma çalışmalarının devam ettiği bölgede, toprak altında kalan araçlar nedeniyle ölü sayısının artma riski bulunuyor.",
+    "Uluslararası dayanışma kapsamında Türkiye dahil birçok ülke, Peru'daki felakete yönelik taziye mesajlarını iletti."
+   ],
+   "t": "2026-12-23T20:30:23.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1798057808-7843-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "b4pk7m"
+   ]
+  },
   {
    "id": "gn-lwyfgt",
    "kat": "Güney",
@@ -23,6 +47,30 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-lwyfgt"
+   ]
+  },
+  {
+   "id": "gh-6uf43z",
+   "kat": "Kıbrıs",
+   "b": "CTP ve TDP koalisyon görüşmelerinde önemli aşama kaydedildi",
+   "s": "Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli, Toplumcu Demokrasi Partisi ile yürütülen hükümet kurma görüşmelerinde program ve görev dağılımı konularında büyük ilerleme sağlandığını duyurdu.",
+   "p": [
+    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, Toplumcu Demokrasi Partisi (TDP) ile sürdürülen koalisyon müzakerelerine ilişkin açıklamalarda bulundu. İncirli, hükümetin temel ilkeleri ve programının ana hatları üzerinde mutabakat sağlandığını, görev dağılımı konusunda da önemli bir mesafe kat edildiğini belirtti.",
+    "6 Aralık seçimlerinin ardından 21 Aralık Pazartesi günü hükümeti kurmakla görevlendirilen Sıla Usar İncirli, sürece dair güncel bilgileri sosyal medya hesabı üzerinden paylaştı. İncirli, CTP ve TDP’nin 25 Aralık Cuma günü saat 19.00’da eş zamanlı olarak Parti Meclislerini toplayacağını ifade etti.",
+    "Parti Meclislerinde yapılacak değerlendirmelerin ardından alınan kararların kamuoyuyla paylaşılacağını belirten CTP lideri, sürecin şeffaf bir şekilde yürütüldüğünün altını çizdi. İncirli, her iki partinin yetkili organlarının nihai kararı vereceğini vurguladı.",
+    "Sıla Usar İncirli, koalisyon çalışmalarındaki temel hedeflerini şu sözlerle açıkladı: “Halkımızın beklentilerine yanıt verecek, güçlü, uyumlu, istikrarlı ve uzun soluklu bir hükümetin oluşturulması hedefiyle çalışmalarımızı büyük bir sorumluluk anlayışı içerisinde sürdürüyoruz.”",
+    "6 Aralık seçimlerinden birinci parti olarak çıkan CTP, Meclis’te 25 sandalyeye sahip bulunuyor. TDP’nin ise 3 milletvekili bulunuyor. Toplam 50 sandalyeli Meclis’te, kurulacak hükümetin güvenoyu alabilmesi için en az 26 milletvekilinin desteği gerekiyor."
+   ],
+   "n": [
+    "Seçim sonuçlarının ardından ülkenin yeni hükümetine kavuşması için kritik bir aşamaya gelindiğini gösteriyor.",
+    "CTP ve TDP'nin oluşturacağı olası koalisyonun Meclis aritmetiğindeki güvenoyu yeterliliğini doğrudan etkiliyor.",
+    "Siyasi istikrarın sağlanması adına yürütülen müzakerelerin somut bir takvime bağlanması, kamuoyundaki beklentileri karşılıyor."
+   ],
+   "t": "2026-12-23T20:19:03.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1798055336529s-la-usar-incirli.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "6uf43z"
    ]
   },
   {
@@ -5166,51 +5214,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1wky626"
-   ]
-  },
-  {
-   "id": "gn-1guxwa1",
-   "kat": "Güney",
-   "b": "Baf Devlet Hastanesi'nde kalp pili ve şok cihazı operasyonları yeniden başlıyor",
-   "s": "Baf Devlet Hastanesi Kardiyoloji Kliniği, bünyesine kazandırdığı yeni teknolojik altyapı sayesinde kalıcı kalp pili ve implante edilebilir kardiyoverter defibrilatör (ICD) operasyonlarına tekrar başlıyor.",
-   "p": [
-    "Baf Devlet Hastanesi Kardiyoloji Kliniği, bölgedeki hastalara sunulan uzmanlaşmış kardiyoloji hizmetlerini güçlendirme hedefi doğrultusunda önemli bir adım attı. Devlet Sağlık Hizmetleri Örgütü (OKYPY), hastanede kalıcı kalp pili ve implante edilebilir kardiyoverter defibrilatör (ICD) yerleştirme işlemlerinin yeniden başlayacağını duyurdu.",
-    "Bu gelişmenin temelinde, hastaneye kazandırılan özel olarak tasarlanmış ve tam donanımlı 'Mini Angio' tipi girişimsel kardiyoloji salonunun faaliyete geçmesi yatıyor. Söz konusu birim, bu tür tıbbi müdahalelerin gerçekleştirilmesi için gerekli olan tüm teknolojik altyapı ve donanıma sahip bulunuyor.",
-    "Yeni oluşturulan bu imkân, Baf Kardiyoloji Kliniği'nin mevcut altyapısını güçlendirirken, bölge sakinlerine sunulan uzmanlaşmış sağlık hizmetlerinin yelpazesini de genişletiyor. Bu sayede, belirli kardiyolojik işlemler için hastaların başka hastanelere sevk edilme veya seyahat etme ihtiyacı önemli ölçüde azaltılmış olacak.",
-    "OKYPY tarafından yapılan açıklamada, bu gelişmenin kamu sağlık hizmetlerini yükseltmeye yönelik sürekli çabaların bir parçası olduğu vurgulandı. Kurum, modern ekipmanlara, teknolojik altyapılara ve uzmanlaşmış tıbbi hizmetlere yapılan yatırımların, sağlık hizmetlerinin kalitesini artırmadaki önemine dikkat çekti."
-   ],
-   "n": [
-    "Baf bölgesindeki hastaların, kalp pili ve şok cihazı gibi kritik operasyonlar için başka şehirlere gitme zorunluluğu ortadan kalkıyor.",
-    "Hastaneye kazandırılan yeni girişimsel kardiyoloji salonu, bölgedeki sağlık hizmetlerinin teknolojik kapasitesini ve uzmanlık seviyesini artırıyor."
-   ],
-   "t": "2026-12-23T06:13:15.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/the-surgeon-in-the-operating-room-looks-at-the-monitor-screen-checks-the-indicators-and-controls-the-work-of-the-robot-ai-generative-photo-e1798006481284.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1guxwa1"
-   ]
-  },
-  {
-   "id": "gn-1ewbub5",
-   "kat": "Güney",
-   "b": "Larnaka'da Aleksandros Panagulis Bulvarı için protesto kararı",
-   "s": "AKEL Larnaka İlçe Örgütü, 20 yıldır tamamlanmayan Aleksandros Panagulis Bulvarı'nın ikinci etabı için Ocak ayında protesto düzenleyeceğini duyurdu.",
-   "p": [
-    "AKEL Larnaka İlçe Örgütü, kentin en önemli ulaşım projelerinden biri olan Aleksandros Panagulis Bulvarı'nın ikinci etabının hayata geçirilmesi talebiyle Ocak ayında bir protesto eylemi gerçekleştireceğini açıkladı. Projenin, yolun şu an sona erdiği Livadya bölgesinden Rizoelia otoyoluna kadar uzatılması hedefleniyor. AKEL yetkilileri, söz konusu yolu 'özensiz yönetim ve gecikmelerin bir anıtı' olarak nitelendirdi.",
-    "Larnaka şehri ve çevresi için kritik öneme sahip olan bu yol projesi, 2006 yılından bu yana yarım kalmış durumda. Projenin, Larnaka-Dekelya sahil yolu, Livadya bölgesi ve genel kentsel ağın trafik yükünü hafifletmesi bekleniyordu. Başlangıçtaki planlama, yolun Spiros Kiprianu Bulvarı'nı Rizoelia-Ayia Napa otoyoluna bağlamasını öngörüyordu; ancak yol 20 yıldır Livadya'daki Ayios Savvas Kilisesi yakınında kesiliyor.",
-    "AKEL Larnaka İlçe Sekreteri Hristos Hristu Kkone, 2027 devlet bütçesi ve kentteki bekleyen projeler üzerine düzenlenen basın toplantısında, verilen tüm sözlere rağmen projenin yerinde saydığını belirtti. Kkone, Aleksandros Panagulis Bulvarı'nın Larnaka Yerel Planı'na göre 'Birincil Önem' taşıyan bir yol olduğunu ve Şehircilik Dairesi'nin yetki alanına girdiğini hatırlattı. Hükümetin tutarsızlığına örnek olarak, eski Ulaştırma Bakanı Aleksis Vafeadis'in 4 Ocak 2024 tarihinde milletvekili Andreas Pasiurtidis'in soru önergesine verdiği yanıtı gösterdi.",
-    "Bakan Vafeadis, 2025 yılı içerisinde iki yıl sürecek bir etüt çalışması için ihale açılacağını belirtmişti. Ancak Kkone, sürecin bir yılı aşkın süredir Çevre Dairesi'nde tıkandığını ve 2027 bütçesinde ana altyapı projeleri listesinde bu iş için herhangi bir ödenek ayrılmadığını vurguladı. Ayrıca, Temmuz 2023'te dönemin Livadya Belediye Başkanı ve şimdiki Belediye Başkan Yardımcısı Marios Armenis'in İçişleri ve Ulaştırma Bakanları ile yaptığı görüşmede, projenin 2025'te başlayacağına dair verilen sözlerin de tutulmadığı ifade edildi.",
-    "Basın toplantısında, Larnaka'nın bu yol projesiyle ilgili hükümetin vurdumduymazlığı karşısında artık seyirci kalamayacağı vurgulandı. AKEL, projenin derhal ilerletilmesi ve tamamlanması için Ocak ayında sokağa inerek tepkilerini dile getireceklerini yineledi."
-   ],
-   "n": [
-    "Larnaka'nın trafik sorununu doğrudan etkileyen 20 yıllık bir altyapı eksikliğinin güncel durumu hakkında bilgi verir.",
-    "Hükümetin altyapı projeleri konusundaki vaatleri ile gerçekleşen icraatları arasındaki tutarsızlığı gözler önüne serer."
-   ],
-   "t": "2026-12-23T06:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/579203/al_panaghoyli_livadia_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1ewbub5"
    ]
   }
  ]
