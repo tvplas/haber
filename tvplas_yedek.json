@@ -1,7 +1,55 @@
 {
- "guncel": "2026-12-23T18:37:35.609Z",
+ "guncel": "2026-12-23T18:50:28.638Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-bz3ro8",
+   "kat": "Güney",
+   "b": "Ayia Napa, uluslararası düğün destinasyonu olma yolunda yeni bir kampanya başlattı",
+   "s": "Ayia Napa Belediyesi, bölgeyi dünya çapında bir düğün merkezi olarak tanıtmak amacıyla \"Agia Napa – The Place to Say “I Do”\" adlı yeni bir dijital rehber hazırladı.",
+   "p": [
+    "Ayia Napa Belediyesi, bölgenin uluslararası bir düğün destinasyonu olarak tanıtılması hedefiyle \"Agia Napa – The Place to Say “I Do”\" (Ayia Napa – \"Evet\" Demenin Yeri) başlıklı yeni bir dijital rehber yayımladı. Bu girişim, belediyenin turizm çeşitliliğini artırma, yerel ekonomiyi güçlendirme ve Ayia Napa'yı yılın her döneminde tercih edilen bir merkez haline getirme stratejisinin bir parçası olarak hayata geçirildi.",
+    "Dijital formatta hazırlanan rehber, bölgenin doğal güzelliklerini, Kıbrıs misafirperverliğini, kültürel mirasını ve modern turistik altyapısını ön plana çıkarıyor. Yayın, çiftlere sadece bir düğün töreni değil, aynı zamanda konaklama, gastronomi, eğlence ve kültürel aktivitelerle birleştirilmiş kapsamlı bir seyahat deneyimi sunmayı amaçlıyor.",
+    "Rehberde, resmi nikahların kıyılabileceği onaylı mekanların yanı sıra, tören ve düğün davetlerinin organizasyonuna yönelik sunulan hizmetler hakkında detaylı bilgiler yer alıyor. Ayia Napa Belediyesi, bu modern dijital araçla uluslararası pazarlardaki rekabet gücünü artırmayı ve kaliteli bir turizm ürünü sunmayı hedefliyor.",
+    "Ayia Napa Belediye Başkanı Hristos Zanettos, bölgenin uluslararası bir düğün merkezi olarak daha güçlü ve tanınır hale gelmesi için gerekli tüm karakteristik özelliklere sahip olduğunu belirtti. Zanettos, bölgenin karşılaştırmalı avantajlarını sistematik bir şekilde değerlendirmeyi ve turizm sektörüyle iş birliğini güçlendirerek çiftlere bütünsel bir deneyim sunmayı amaçladıklarını ifade etti.",
+    "Belediye Başkanı Zanettos, düğün turizminin sadece bir turizm faaliyeti olmadığını, aynı zamanda yerel ekonomi için katma değer yaratan, girişimciliği destekleyen ve kaliteli bir turizm ürünü oluşturulmasına katkı sağlayan önemli bir kalkınma fırsatı olduğunu vurguladı. Bu çalışma, Ayia Napa'nın çok boyutlu bir destinasyon olarak yıl boyu canlı kalmasını hedefleyen \"Agia Napa All Year Round\" stratejisiyle doğrudan bağlantılıdır."
+   ],
+   "n": [
+    "Bölgenin turizm çeşitliliğini artırarak yılın 12 ayına yayılmasını hedefleyen stratejik bir adım olması.",
+    "Düğün turizmi aracılığıyla yerel ekonomiye ve girişimciliğe doğrudan katkı sağlanması.",
+    "Dijital tanıtım araçlarıyla uluslararası pazarlarda rekabet gücünün yükseltilmesi."
+   ],
+   "t": "2026-12-23T18:50:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579550/aghia_napa_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-bz3ro8"
+   ]
+  },
+  {
+   "id": "gn-mnucxx",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta mevsimsel hastalıklar artışta: 16 kişi hayatını kaybetti",
+   "s": "Güney Kıbrıs'ta son haftalarda etkisini artıran grip ve koronavirüs vakaları nedeniyle 16 kişi yaşamını yitirdi, hastanelerdeki doluluk oranı yüzde 90'ı aştı.",
+   "p": [
+    "Güney Kıbrıs'ta son haftalarda mevsimsel grip ve koronavirüs vakalarında ciddi bir artış gözlemleniyor. Rum Sağlık Bakanlığı verilerine göre, 2 Kasım ile 20 Aralık tarihleri arasında Covid-19 nedeniyle 12, grip nedeniyle ise 4 kişi hayatını kaybetti.",
+    "Hastanelerdeki tedavi süreçlerine ilişkin veriler de durumun ciddiyetini ortaya koyuyor. Toplam 117 kişi grip şikayetiyle hastaneye kaldırılırken, bu hastaların 10'u yoğun bakım ünitelerinde tedavi altına alındı. Koronavirüs tanısıyla hastaneye yatan 119 hastadan 12'si ise yoğun bakımda takip edildi.",
+    "Mevsimsel enfeksiyonlardaki bu yayılım, kamu hastanelerinin işleyişi üzerinde büyük bir baskı oluşturuyor. Kamu hastanelerindeki doluluk oranının yüzde 90'ın üzerine çıktığı bildirildi.",
+    "Devlet Sağlık Hizmetleri Örgütü (OKYPY) Basın Sözcüsü Haralambos Harilaou, hastanelerdeki zorluklara dikkat çekerek, \"Bu durum, mevsimsel virüs vakalarının izolasyon gerektirmesinden kaynaklanıyor. Sadece bir yatağa sahip olmak yeterli değil, aynı zamanda izolasyon alanının da olması gerekiyor; çünkü örneğin grip ile Covid vakalarını aynı yere koyamazsınız\" açıklamasında bulundu.",
+    "OKYPY, hafif semptomlar gösteren hastaların doğrudan acil servislere başvurmak yerine kişisel doktorlarıyla iletişime geçmeleri çağrısında bulundu. Harilaou, \"Hafif semptomlarımız olduğunda uygun tıbbi tavsiyeyi almak için kişisel doktorlarımızla iletişim kurmamız iyi olur; eğer hafta sonu veya tatil günüyse nöbetçi doktorlara başvurmalı, herkes acil servislere (TAEP) gitmemelidir\" ifadelerini kullandı.",
+    "Haralambos Harilaou, mevcut durumun kontrol altında olduğunu belirtti. Harilaou, artan ihtiyaçları karşılamak amacıyla gerektiğinde yedek yatakların devreye sokulduğunu vurguladı."
+   ],
+   "n": [
+    "Mevsimsel hastalıkların artışıyla hastanelerdeki doluluk oranlarının kritik seviyeye ulaşması, sağlık hizmetlerine erişimi zorlaştırıyor.",
+    "Hafif semptom gösteren hastaların acil servisler yerine alternatif sağlık birimlerine yönlendirilmesi, sistemin tıkanmaması açısından hayati önem taşıyor."
+   ],
+   "t": "2026-12-23T18:45:41.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/12/nosokomeio-elladaa.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-mnucxx"
+   ]
+  },
   {
    "id": "gn-hhlnby",
    "kat": "Güney",
@@ -5173,56 +5221,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-74uxnb"
-   ]
-  },
-  {
-   "id": "gn-1qvvm9x",
-   "kat": "Güney",
-   "b": "Larnaka çarşısında yeni dönem: Zenonos Kitieos caddesi trafiğe açıldı",
-   "s": "Larnaka şehir merkezindeki kapsamlı yenileme çalışmalarında sona gelindi; Zenonos Kitieos caddesinin son bölümü yaya ve araç trafiğine açıldı.",
-   "p": [
-    "Larnaka çarşısında, yürütülen yenileme çalışmalarının son aşamasının tamamlanmasıyla birlikte yeni bir dönem başladı. Atrium Zenon oteli ile Pieridis Müzesi arasında kalan Zenonos Kitieos caddesi üzerindeki çalışma alanı, bugün itibarıyla hem yayaların hem de araçların kullanımına açıldı.",
-    "Bu bölümün trafiğe açılması, Larnaka'nın köklü bir şekilde yenilenen ticaret merkezinin yeni çehresini simgeliyor. Çalışmalar süresince iş hacimlerinde düşüş yaşayan ve zorlu bir süreçten geçen bölge esnafı için de bu adım büyük bir rahatlama anlamına geliyor.",
-    "Larnaka Belediyesi tarafından yapılan bilgilendirmeye göre, projenin resmi teslim töreni 9 Ocak tarihinde gerçekleştirilecek. Dimitriyu meydanı ve diğer bazı noktalarda devam eden küçük çaplı çalışmaların, bölgedeki ulaşımı ve yaya akışını olumsuz etkilemeyeceği belirtildi.",
-    "Larnaka çarşısının dönüşüm süreci, 2024 yılının sonbahar aylarında iki büyük proje ile başlatılmıştı. Alki ve Akropolis meydanlarının yeniden düzenlenmesi ile çarşı merkezinin taş döşeme çalışmalarını kapsayan bu iki projenin toplam maliyeti 15 milyon Euro'yu aştı ve çalışmalar THALIA 2021-2027 programı kapsamında eş finansmanla yürütüldü.",
-    "Bölgedeki ziyaretçi sayılarına ilişkin ilk veriler oldukça olumlu seyrediyor; özellikle düzenlenen etkinlikler vatandaşların çarşıya olan ilgisini artırıyor. Geçtiğimiz hafta sonu, düzenlenen etkinlikler ve araç trafiğinin kısıtlanması nedeniyle merkezde yoğun bir kalabalık gözlemlendi. Noel müzikleri eşliğinde aileler ve çocuklar, güvenli bir ortamda çarşıda vakit geçirme imkanı buldu.",
-    "Larnaka Belediye Başkanı, uzun süredir boş kalan dükkanların kiralanmaya veya satın alınmaya başlandığını, ayrıca yeni otel birimlerine yönelik talebin de arttığını ifade etti. Esnafın temel beklentisi ise, tatil döneminin ardından bu hareketliliğin kalıcı olması yönünde."
-   ],
-   "n": [
-    "Larnaka şehir merkezindeki ticari faaliyetlerin canlanması ve bölgenin turistik cazibesinin artması bekleniyor.",
-    "Uzun süren altyapı çalışmaları nedeniyle ekonomik sıkıntı yaşayan yerel esnaf için iyileşme süreci başlıyor.",
-    "Şehir merkezindeki yaya dostu düzenlemeler, bölgenin sosyal yaşam kalitesini doğrudan etkiliyor."
-   ],
-   "t": "2026-12-23T04:09:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/emporiko-kentro.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1qvvm9x"
-   ]
-  },
-  {
-   "id": "gn-5k4xsw",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ekonomisi için 2027-2029 dönemi uyarısı",
-   "s": "Güney Kıbrıs Merkez Bankası, 2027-2029 yılları arasında ekonomi için dört ana risk faktörü bulunduğunu belirterek enflasyon ve emeklilik reformu konusunda uyarılarda bulundu.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası, Aralık 2026 tarihli revize edilmiş makroekonomik tahminlerinde 2027-2029 dönemi için dikkat çekici uyarılarda bulundu. Euro Sistemi'nin geniş kapsamlı çalışmaları çerçevesinde hazırlanan raporda, temel senaryonun ekonomide dayanıklılık gösterdiği ve GSYH'nin yıllık yüzde 3,2 oranında büyüyeceği, işsizliğin ise yüzde 3,8 seviyesinde kalacağı öngörülüyor. Ancak banka uzmanları, gelecek yıldan itibaren dengelerin değişebileceğine ve daha düşük büyüme ile daha yüksek enflasyon riskinin arttığına dikkat çekiyor.",
-    "Enflasyonist baskıların ana kaynağı olarak enerji maliyetleri öne çıkıyor. Mart 2027 sonunda elektrikteki KDV indiriminin ve akaryakıttaki tüketim vergisi indiriminin, Nisan 2027 sonunda ise ısınma yakıtındaki indirimlerin sona ermesi bekleniyor. Rum Yönetimi Maliye Bakanlığı için kritik bir sınav olan bu süreçte, yeni bir uzatma olmazsa hane halkı bahar aylarında doğrudan fiyat artışlarıyla karşılaşacak. Ayrıca 2028'de devreye girecek olan Avrupa Emisyon Ticaret Sistemi (ETS2), akaryakıt fiyatlarını daha da yukarı çekecek.",
-    "Genel enflasyonun 2026'daki yüzde 3,6 seviyesinden 2029'da yüzde 2,2'ye gerilemesi beklense de, bu oran Avrupa Merkez Bankası'nın yüzde 2'lik hedefinin üzerinde kalmaya devam edecek. Merkez Bankası, enerji maliyetlerinin gıda ve hizmet fiyatlarına yansımasının 2027'de zirve yapacağını, Otomatik Fiyat Ayarlama Mekanizması (ATA) üzerinden hizmet sektöründeki ikincil etkilerin ise 2028'de en üst seviyeye ulaşacağını öngörüyor.",
-    "Raporun en dikkat çekici bölümlerinden biri, emeklilik reformuna ilişkin endişeler. Emeklilik ödemelerindeki artışların hesaplanandan daha yüksek olması veya maaşlar ile şirket kâr marjlarının beklenenin üzerinde artması durumunda enflasyonun yeniden tetiklenebileceği vurgulanıyor. Bu durum, özel tüketimi desteklemesi beklenen reformun ekonomi üzerinde çift taraflı bir etki yaratabileceğini gösteriyor.",
-    "Dış faktörler arasında Orta Doğu'daki savaş, en büyük belirsizlik kaynağı olmaya devam ediyor. Çatışmaların tırmanması enerji fiyatlarını ve tedarik zincirlerini olumsuz etkileyebilir, bu da turizm sektörünü ve büyük özel yatırımların takvimini riske atabilir. Ayrıca iklim değişikliği ve buna bağlı aşırı hava olaylarının ekonomik etkileri de ilk kez riskler arasında açıkça yer alıyor.",
-    "Güney Kıbrıs ekonomisi 2026 yılında net ihracattaki düşüş nedeniyle yüzde 2,9'luk bir yavaşlama yaşasa da, iç tüketim ve teknoloji ile finans gibi hizmet ihracatındaki artışla destekleniyor. 2027-2029 yılları arasında toparlanma beklenmesine rağmen, bu durum Merkez Bankası'nın işaret ettiği risklerin gerçekleşmemesine bağlı. Büyük konut ve konut dışı yatırımların ise jeopolitik belirsizliklere rağmen uzun vadeli hedeflerle devam edeceği öngörülüyor."
-   ],
-   "n": [
-    "Enerji desteklerinin sona ermesiyle hane halkının alım gücünde yaşanabilecek düşüşler.",
-    "Emeklilik reformunun enflasyonist baskıları tetikleme riski.",
-    "Orta Doğu'daki çatışmaların turizm ve yatırım takvimleri üzerindeki olası olumsuz etkileri."
-   ],
-   "t": "2026-12-23T04:09:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/ilketrismos-times.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-5k4xsw"
    ]
   }
  ]
