@@ -1,7 +1,56 @@
 {
- "guncel": "2026-12-23T13:06:07.273Z",
+ "guncel": "2026-12-23T13:21:13.168Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-brnf6x",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta konut tipi enerji depolama sistemleri için başvurular yeniden başladı",
+   "s": "Rum Elektrik Kurumu (AHK), İçişleri Bakanlığı'nın yeni yangın güvenliği düzenlemesiyle birlikte konutlarda enerji depolama sistemleri için başvuru kabulüne yeniden başladığını duyurdu.",
+   "p": [
+    "Güney Kıbrıs'ta konutlarda enerji depolama sistemlerinin kurulumuna yönelik başvuruların alınması ve değerlendirilmesi süreci yeniden başladı. Bu adım, İçişleri Bakanlığı tarafından yayımlanan ve sistemlerin yerleşimi ile yangın güvenliği gerekliliklerini belirleyen yeni kararnamenin ardından atıldı.",
+    "Rum Elektrik Kurumu (AHK) Dağıtım Sistemi Operatörü tarafından yapılan açıklamaya göre, 459/2026 sayılı yeni kararname, müstakil evleri ve yüksekliği 21 metreye kadar olan apartmanları kapsıyor. Kararnamenin yürürlüğe girmesiyle birlikte, operatörün sistemlerin denetimlerini planlaması ve dağıtım şebekesine bağlantılarını gerçekleştirmesi mümkün hale geldi.",
+    "Sistemlerin denetimi ve şebekeye bağlantısı için yetkili bir mühendis tarafından hazırlanacak belge zorunlu tutuluyor. Bu belge, kurulumun özellikle yerleşim ve yangın güvenliği açısından kararnamede belirtilen hükümlere uygun olduğunu tasdik etmelidir. Dağıtım Sistemi Operatörü, yeni hükümlerin tutarlı bir şekilde uygulanmasını sağlamak amacıyla ilgili birimlerle iş birliği içinde denetim süreçlerini ve kontrolleri kesinleştiriyor.",
+    "Kararnamenin 13.7 numaralı paragrafı uyarınca, alternatif tasarımların söz konusu olduğu durumlarda özel gereklilikler uygulanıyor. Bu gibi durumlarda, sistemin kurulumundan önce ilgili Yapı Denetim Makamı aracılığıyla İtfaiye Teşkilatı'na sunulması gereken uzman bir yerleşim ve yangın güvenliği raporu hazırlanması ve onay alınması gerekiyor.",
+    "Operatör, mühendisleri ve kurulumu yapacak kişileri, denetim ve bağlantı sürecinde yaşanabilecek gecikmeleri önlemek adına kurulumların kararname hükümlerine, ilgili onaylara ve üretici talimatlarına tam uyumlu olması konusunda uyarıyor. AHK, denetim süreci, gerekli kontroller ve başvuru öncesinde sunulması gereken belgelerle ilgili detaylı bilgileri içeren yeni bir duyurunun yakında yapılacağını belirtti.",
+    "Dağıtım Sistemi Operatörü, temel hedeflerinin enerji depolama sistemlerinin dağıtım şebekesine güvenli ve sorunsuz bir şekilde bağlanmasını sağlamak olduğunu vurguladı."
+   ],
+   "n": [
+    "Konutlarda enerji depolama sistemlerinin kurulumu için gerekli olan yasal çerçeve ve güvenlik standartları netleştirildi.",
+    "Başvuru sahiplerinin, bağlantı sürecinde gecikme yaşamamaları için yeni yangın güvenliği ve yerleşim kriterlerine uymaları zorunlu kılındı.",
+    "Süreç, enerji depolama sistemlerinin şebekeye güvenli entegrasyonunu hedefleyen teknik denetim prosedürlerini içeriyor."
+   ],
+   "t": "2026-12-23T13:12:08.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2024/03/mpataries.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-brnf6x"
+   ]
+  },
+  {
+   "id": "gn-q23ena",
+   "kat": "Güney",
+   "b": "İngiliz Kraliyet Hava Kuvvetleri'ne ait insansız hava aracı Güney Kıbrıs açıklarında denize düştü",
+   "s": "Güney Kıbrıs açıklarında teknik bir arıza yaşayan İngiliz Kraliyet Hava Kuvvetleri'ne ait Protector RG1 tipi insansız hava aracı, kontrollü bir şekilde denize indirildi.",
+   "p": [
+    "İngiliz Kraliyet Hava Kuvvetleri (RAF), bir Protector RG1 tipi insansız hava aracının teknik bir arıza nedeniyle Güney Kıbrıs açıklarında denize kontrollü bir iniş yaptığını doğruladı. Olayın ardından bölgede kurtarma çalışmaları başlatılırken, kazanın kesin nedenini belirlemek üzere kapsamlı bir soruşturma yürütülüyor.",
+    "Konuyla ilgili açıklama yapan bir RAF sözcüsü, \"Silahsız ve mürettebatsız bir RAF Protector hava aracı, teknik bir arıza sonrasında Kıbrıs adası açıklarında denize kontrollü bir iniş yapmıştır. Şu anda bir kurtarma operasyonu ve olayın nedenini belirlemek için soruşturma devam etmektedir\" ifadelerini kullandı.",
+    "Edinilen bilgilere göre, hava aracının denize kontrollü inişi Lincolnshire'daki RAF Waddington, RAF Ağrotur ve Hava ve Uzay Komutanlığı personeli tarafından koordine edildi. RAF ekiplerinin bu tür senaryoları eğitimlerinin bir parçası olarak düzenli şekilde tatbikatlarla çalıştığı belirtilirken, olayda herhangi bir düşmanca faaliyet izine rastlanmadığı vurgulandı.",
+    "Protector RG1 tipi hava araçları, kapsamlı bir test ve değerlendirme programının ardından Haziran 2025'te RAF bünyesinde hizmete girmişti. ABD merkezli savunma şirketi General Atomics Aeronautical Systems tarafından üretilen ve MQ-9B SkyGuardian modelini temel alan bu uçaklar, RAF'in Reaper tipi uzaktan kumandalı hava aracı filosunun yerini almak üzere tasarlanmıştı.",
+    "İngiltere, 40 saatin üzerinde havada kalma süresine sahip olan ve Waddington'da görevli RAF personeli tarafından uzaktan yönetilebilen 16 adet Protector siparişi vermişti. İstihbarat, gözetleme, hedef tespiti ve keşif görevlerinin yanı sıra hassas vuruş operasyonları için geliştirilen bu araçlar, önceki modellerden farklı olarak sivil hava sahası sertifikasyon gerekliliklerini karşılayacak şekilde üretildi.",
+    "Bu tasarım özelliği sayesinde Protector tipi araçlar, geleneksel hava trafik kontrol prosedürleri altında mürettebatlı uçaklarla birlikte aynı hava sahasında operasyon yürütebiliyor."
+   ],
+   "n": [
+    "İngiliz Kraliyet Hava Kuvvetleri'nin envanterindeki yeni nesil bir insansız hava aracının teknik arıza yaşaması, bölgedeki askeri hava trafiğinin güvenliği açısından önem arz ediyor.",
+    "Olayın, sivil hava sahası sertifikasyonuna sahip bir askeri aracın operasyonel süreçlerini ve bölgedeki askeri hareketliliği yakından ilgilendirmesi dikkat çekiyor."
+   ],
+   "t": "2026-12-23T13:06:32.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/ProtectorRG1AkrotiriOfficial_1-1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-q23ena"
+   ]
+  },
   {
    "id": "gn-zbr1tr",
    "kat": "Güney",
@@ -23,6 +72,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-zbr1tr"
+   ]
+  },
+  {
+   "id": "gn-5sa2k",
+   "kat": "Güney",
+   "b": "Videogate soruşturmasında görev süresi uzatılabilir",
+   "s": "Rum Başsavcı Yorgos Savvidis, Videogate davasını yürüten ceza müfettişi Andreas Paskalidis'in görev süresinin uzatılabileceğini açıkladı.",
+   "p": [
+    "Güney Kıbrıs'ta kamuoyunu meşgul eden Videogate davasına ilişkin soruşturma süreci devam ediyor. Rum Başsavcı Yorgos Savvidis, davayı incelemekle görevli olan ceza müfettişi Andreas Paskalidis'in görev süresinin uzatılması ihtimalinin masada olduğunu belirtti.",
+    "Soruşturmada hala tamamlanmamış bazı noktalar bulunduğunu ifade eden Savvidis, özellikle tartışmalı videonun kaynağının tespit edilmesinin kritik bir aşama olduğunu vurguladı. Başsavcı, videonun ortaya çıkış sürecini kimin başlattığının belirlenmesinin soruşturmanın en önemli eksikliklerinden biri olduğunu kaydetti.",
+    "Konuyla ilgili kendisine henüz resmi bir talep ulaşmadığını belirten Yorgos Savvidis, Andreas Paskalidis'in yıl sonuna kadar bir uzatma talebinde bulunmasını beklediğini ifade etti. Savvidis, \"Yıl sonuna kadar bu talebin gelmesini bekliyorum\" şeklinde konuştu.",
+    "Başsavcı, müfettişin görev süresinin uzatılması talebini değerlendirmeye hazır olduğunu da sözlerine ekledi. Savvidis, \"Eğer benden bir uzatma talep ederse ve gerekçelerini açıklarsa, bu nedenler haklı görüldüğü takdirde elbette onay vereceğim\" açıklamasında bulundu.",
+    "Videogate davası, Güney Kıbrıs'taki hukuki süreçlerin en çok takip edilen dosyalarından biri olmaya devam ediyor. Soruşturmanın derinleştirilmesi ve videonun kökenine inilmesi, davanın seyri açısından belirleyici bir rol oynayacak."
+   ],
+   "n": [
+    "Videogate davasının arka planındaki karanlık noktaların aydınlatılması, Güney Kıbrıs'taki siyasi ve hukuki şeffaflık açısından büyük önem taşıyor.",
+    "Soruşturmanın uzatılması, davanın kapsamlı bir şekilde sonuçlandırılması ve sorumluların ortaya çıkarılması için kritik bir adım olarak görülüyor."
+   ],
+   "t": "2026-12-23T13:03:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579432/videogate_resized_2.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-5sa2k"
    ]
   },
   {
@@ -49,6 +121,30 @@
    ]
   },
   {
+   "id": "gn-nou6ry",
+   "kat": "Güney",
+   "b": "Stavros Dimosthenous cinayeti davasında 'dava içinde dava' kararı 15 Ocak'ta",
+   "s": "49 yaşındaki iş insanı Stavros Dimosthenous'un öldürülmesiyle ilgili davada, arama emrinin yasallığına ilişkin yürütülen 'dava içinde dava' süreci tamamlandı.",
+   "p": [
+    "49 yaşındaki Stavros Dimosthenous cinayeti davasında, iddia makamı ve 4 numaralı sanığın avukatının son savunmalarını sunmasıyla 'dava içinde dava' süreci nihayete erdi. Limasol Ağır Ceza Mahkemesi, söz konusu ara kararın 15 Ocak 2027 tarihinde açıklanmasına hükmetti.",
+    "Çarşamba sabahı tekrar Limasol Ağır Ceza Mahkemesi huzuruna çıkarılan 31 yaşındaki bir sanık ile 28 yaşındaki iki sanık (4, 5 ve 6 numaralı sanıklar) duruşmayı takip etti. Mahkemede her iki tarafın görüşleri yazılı olarak sunuldu ve sözlü beyanlar dinlendi.",
+    "Söz konusu 'dava içinde dava' süreci, 4 numaralı sanığın evinde gerçekleştirilen arama emrinin yasallığının sorgulanması üzerine başlatılmıştı. İtirazın temelinde, arama emrinde yazılı olan adres numarasının hatalı olması ve emre dahil edilmeyen bazı delillerin ele geçirilmesi yer alıyor.",
+    "Daha önceki oturumlarda 'dava içinde dava' kapsamında toplam dokuz tanık dinlendi. Bu tanıkların yedisi iddia makamı tarafından, ikisi ise savunma tarafı tarafından mahkemeye çağrıldı.",
+    "Mahkeme, 15 Ocak 2027 saat 11:30'da kararını açıklayacak. Bu kararın ardından, 17 Ekim 2025 tarihinde işlenen 49 yaşındaki iş insanı cinayetine ilişkin ana davanın sonraki adımları belirlenecek.",
+    "Tasarlayarak adam öldürme, suç işlemek için komplo kurma, cinayet işlemek için komplo kurma, ateşli silah ve patlayıcı maddeyi yasa dışı bulundurma, taşıma ve kullanma suçlamalarıyla yargılanan üç sanık, Merkezi Cezaevi'nde tutuklu bulunmaya devam ediyor."
+   ],
+   "n": [
+    "Dava, arama emrindeki usulsüzlük iddiaları nedeniyle delillerin kabul edilebilirliği açısından emsal teşkil edebilir.",
+    "Cinayet davasının ilerleyişi, Güney Kıbrıs'taki yargı sürecinin şeffaflığı ve hukuki prosedürlerin titizliği açısından kamuoyunca yakından takip ediliyor."
+   ],
+   "t": "2026-12-23T12:57:02.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/10/dimosthenous-kai-oxima.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-nou6ry"
+   ]
+  },
+  {
    "id": "gn-1ni6qg1",
    "kat": "Güney",
    "b": "İran'dan Kıbrıs'ın yeniden birleşmesi perspektifine destek",
@@ -69,6 +165,31 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1ni6qg1"
+   ]
+  },
+  {
+   "id": "gn-60aafx",
+   "kat": "Güney",
+   "b": "Uzmanlardan uyarı: Yılbaşında 'ikiz salgın' riski ve MERS belirsizliği",
+   "s": "Atina Üniversitesi Tıp Fakültesi'nden epidemiyolog Gikas Magiyorkinis, grip ve koronavirüsün oluşturduğu 'ikiz salgın'ın Ocak ayı başında zirve yapacağını belirterek uyarılarda bulundu.",
+   "p": [
+    "Atina Üniversitesi Tıp Fakültesi'nden epidemiyolog Gikas Magiyorkinis, Yunanistan'da grip ve koronavirüs vakalarının hızla yayıldığını ve hastaneye yatış oranlarının üç katına çıktığını açıkladı. Magiyorkinis, bu iki virüsün eş zamanlı artışını 'ikiz salgın' olarak nitelendirerek, salgının Ocak ayının ilk on gününde zirveye ulaşmasının beklendiğini ifade etti.",
+    "Magiyorkinis, özellikle 60 yaş üstü bireylerin hem grip hem de COVID-19 aşılarını yaptırmaları gerektiğini vurguladı. Ayrıca altı ay ile beş yaş arasındaki çocukların grip aşısı olması gerektiğini belirten uzman, kanser ve diyabet hastaları gibi yüksek risk grubundaki kişilerin aşılanmasının hayati önem taşıdığını hatırlattı.",
+    "Yılbaşı kutlamaları ve sosyal toplantılar konusunda uyarılarda bulunan Magiyorkinis, semptom gösteren kişilerin başkalarına bulaştırmamak adına bu tür etkinliklerden kaçınmaları gerektiğini belirtti. Boğaz ağrısı, öksürük ve ateş gibi belirtiler gösteren yüksek risk grubundaki kişilerin vakit kaybetmeden test yaptırmalarını ve doktorlarıyla iletişime geçerek tedavi sürecini başlatmalarını tavsiye etti.",
+    "Koronavirüsün evrimine de değinen Magiyorkinis, Omicron varyantının baskın hale geldiğini ve o günden bu yana ortaya çıkan alt varyantların hastalık şiddeti ve bulaşıcılık açısından önemli bir farklılık göstermediğini belirtti. Ölüm oranlarının hala mevcut olduğunu hatırlatan uzman, risk grupları için tehlikenin devam ettiğini vurguladı.",
+    "Çin'de tespit edilen üç MERS vakası hakkında da değerlendirmelerde bulunan Magiyorkinis, bu durumun bilim dünyasında soru işaretleri yarattığını belirtti. Hastaların develerle veya MERS'in yaygın olduğu bölgelerle herhangi bir temas geçmişinin bulunmaması, virüsün başka bir hayvan türü üzerinden bulaşmış olabileceği ihtimalini gündeme getiriyor.",
+    "Magiyorkinis, MERS vakalarının kaynağının henüz bilinmediğini ve bu kişilerin birbirleriyle bağlantılı olmadığını ifade etti. Bilim insanları, virüsün insanlar arasında yayılmasından ziyade, bölgedeki başka bir hayvanın 'ara konakçı' olarak işlev görmüş olabileceği senaryosu üzerinde duruyor ve önümüzdeki haftalarda daha fazla verinin ortaya çıkması bekleniyor."
+   ],
+   "n": [
+    "Grip ve COVID-19 vakalarındaki artışın Ocak ayı başında zirve yapacak olması, sağlık sistemine yönelik baskının artabileceğini gösteriyor.",
+    "MERS virüsünün kaynağının belirsiz olması ve alışılmadık vakaların görülmesi, yeni bir halk sağlığı riski olup olmadığı konusunda dikkatli olunması gerektiğini ortaya koyuyor.",
+    "Uzmanların aşılanma ve semptom gösterenlerin izolasyonu konusundaki uyarıları, özellikle risk grupları için hayati önem taşıyor."
+   ],
+   "t": "2026-12-23T12:48:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579420/adia_asthenias_arrostos_griph.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-60aafx"
    ]
   },
   {
@@ -5060,118 +5181,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-qgtd6h"
-   ]
-  },
-  {
-   "id": "gh-1qw31md",
-   "kat": "Kıbrıs",
-   "b": "Gazimağusa Serbest Liman'da tır dorsesinde yangın",
-   "s": "Gazimağusa Serbest Liman bölgesinde park halindeki bir tırın dorsesinde çıkan yangın, itfaiye ekiplerinin müdahalesiyle söndürüldü.",
-   "p": [
-    "Gazimağusa'da bulunan Serbest Liman içerisinde bugün hareketli anlar yaşandı. Bir tırın dorsesinde henüz tespit edilemeyen bir sebepten dolayı yangın meydana geldi.",
-    "Polis Basın Subaylığı tarafından paylaşılan bilgilere göre, olay bugün saat 10.15 sıralarında gerçekleşti. Yangının çıkış nedeni ile ilgili başlatılan teknik inceleme ve soruşturma süreci devam ediyor.",
-    "Alevlerin dorsedeki yükü etkisi altına alması sonucunda, tırda taşınan 8 palet kömür yanarak zarar gördü. Maddi hasara yol açan yangın, bölgedeki itfaiye ekiplerinin zamanında müdahalesi ile kontrol altına alınarak söndürüldü.",
-    "Olay yerinde soğutma çalışmaları gerçekleştirilirken, yangının çıkış noktası ve sebebiyle ilgili detaylı araştırmalar sürüyor. Yetkililer, yangınla ilgili soruşturmanın çok yönlü olarak devam ettiğini belirtti."
-   ],
-   "n": [
-    "Liman gibi kritik lojistik bölgelerde meydana gelen yangınlar, iş güvenliği ve mal güvenliği açısından risk oluşturmaktadır.",
-    "Olayın çıkış nedeninin belirlenmesi, benzer durumların yaşanmaması adına alınacak önlemler için önem taşımaktadır."
-   ],
-   "t": "2026-12-22T14:51:38.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.LBB_z8ncbT8YJz96GrOExw&pid=News",
-   "gk": "Fotoğraf: Haber Kıbrıs",
-   "u": [
-    "1qw31md"
-   ]
-  },
-  {
-   "id": "gh-1r3almo",
-   "kat": "Kıbrıs",
-   "b": "Cumhurbaşkanı Erhürman'dan TAK'ın 53. yıl dönümü mesajı",
-   "s": "Cumhurbaşkanı Tufan Erhürman, bilgi kirliliğinin arttığı günümüzde Türk Ajansı Kıbrıs (TAK) gibi kurumsal yapıların objektif habercilikteki önemine vurgu yaptı.",
-   "p": [
-    "Cumhurbaşkanı Tufan Erhürman, Türk Ajansı Kıbrıs’ın (TAK) 53’üncü kuruluş yıl dönümü vesilesiyle kendisini ziyaret eden heyeti kabul etti. Görüşmede, günümüzde bilgi kaynaklarının çeşitlenmesiyle birlikte doğru ve tarafsız habere erişimin güçleştiğine dikkat çekildi.",
-    "Erhürman, yaşanan bu bilgi kirliliği ortamında TAK gibi köklü ve kurumsal yapıların değerinin daha da arttığını ifade etti. Ajansın yürüttüğü objektif habercilik faaliyetlerinin toplumsal bilgi akışı açısından kritik bir rol oynadığını belirtti.",
-    "Ziyarette TAK heyetinde Yönetim Kurulu Başkanı Özgül Gürkut Mutluyakalı, TAK Müdürü Fehmi Gürdallı ve Yönetim Kurulu Üyesi Artun Çağa yer aldı. Heyet, kurumun 53 yıllık geçmişi ve çalışmaları hakkında Cumhurbaşkanı Erhürman’a bilgi verdi.",
-    "Cumhurbaşkanlığı yerleşkesinde gerçekleştirilen kabulde, Cumhurbaşkanlığı Basın ve Halkla İlişkiler Sorumlusu Tünay Mertekçi de hazır bulundu. Görüşme, ajansın kuruluş yıl dönümü etkinlikleri kapsamında gerçekleştirildi."
-   ],
-   "n": [
-    "Bilgi kirliliğinin yoğun olduğu dönemlerde resmi haber ajanslarının güvenilir bilgi kaynağı olma rolünü pekiştiriyor.",
-    "Kurumsal yapıların toplumsal hafızayı koruma ve doğru haberciliği sürdürme konusundaki kritik önemini vurguluyor."
-   ],
-   "t": "2026-12-22T14:50:00.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1797950994-7422-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1r3almo"
-   ]
-  },
-  {
-   "id": "gh-1jhf8p7",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Gazisi Müslüm Temiz askeri törenle son yolculuğuna uğurlandı",
-   "s": "Kıbrıs Barış Harekâtı'na katılan gazilerden Müslüm Temiz, düzenlenen askeri törenin ardından ebediyete uğurlandı.",
-   "p": [
-    "Kıbrıs Gazisi Müslüm Temiz, hayatını kaybetmesinin ardından düzenlenen askeri törenle son yolculuğuna uğurlandı. Gazinin vefatı, yakınları ve sevenleri arasında büyük bir üzüntüye neden oldu.",
-    "Merhum gazi için gerçekleştirilen uğurlama töreninde askeri erkan ve vatandaşlar hazır bulundu. Türk bayrağına sarılı naaşı, tören mangası tarafından taşınarak dualar eşliğinde son durağına götürüldü.",
-    "Kıbrıs Barış Harekâtı'ndaki hizmetleriyle bilinen Müslüm Temiz, düzenlenen törenle askeri protokol kuralları çerçevesinde defnedildi. Törene katılanlar, gazinin ailesine başsağlığı dileklerini iletti.",
-    "22 Aralık 2026 tarihinde gerçekleştirilen bu veda töreni, gazinin vatanına olan hizmetlerinin bir nişanesi olarak büyük bir saygıyla icra edildi. Müslüm Temiz, dualar ve askeri selamlarla ebedi istirahatgahına tevdi edildi."
-   ],
-   "n": [
-    "Kıbrıs Barış Harekâtı'nda görev almış bir gazinin anısını yaşatmak ve ona gösterilen vefa duygusunu yansıtmak adına önemlidir.",
-    "Askeri törenlerin, vatan savunmasında yer almış kahramanlara duyulan saygının bir ifadesi olması bakımından toplumsal değeri yüksektir."
-   ],
-   "t": "2026-12-22T14:49:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.CHTPQvqwZDytgSIGz6dZUg&pid=News",
-   "gk": "Fotoğraf: halk54.com",
-   "u": [
-    "1jhf8p7"
-   ]
-  },
-  {
-   "id": "gn-1brd1r2",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kurtarma ve dayanıklılık planı tamamlandı: 310 milyon Euro'luk son ödeme alındı",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, Avrupa Komisyonu'ndan gelen 310 milyon Euro'luk son ödemeyle birlikte kurtarma ve dayanıklılık planının başarıyla tamamlandığını duyurdu.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Avrupa Komisyonu tarafından sağlanan 310 milyon Euro'luk son dilimin ardından Güney Kıbrıs'ın kurtarma ve dayanıklılık planının başarıyla tamamlandığını açıkladı. Hristodulidis, ülkenin mevcut Avrupa fonlarının yüzde 97,3'ünü başarıyla kullandığını belirterek, bunun zorlu programları tasarlama ve uygulama kapasitesini kanıtladığını ifade etti. Planın bir önceki yönetim döneminde hazırlandığını hatırlatan Hristodulidis, kendi hükümetinin 2023 yılından itibaren uygulayıcı sorumluluğu üstlendiğini belirtti.",
-    "Toplamda 1 milyar Euro'yu aşan yatırım ve projelerin sağlık, eğitim, enerji verimliliği, iş dünyasının modernizasyonu ve dijital dönüşüm gibi alanları kapsadığını vurgulayan Hristodulidis, \"Sonuç somut ve ölçülebilir. Bunlar vatandaşların günlük yaşamlarını iyileştiren, ülkemizde kalacak ve gelecek nesillere fırsatlar yaratacak projelerdir\" dedi. Hristodulidis, bir sonraki hedefin 2028-2034 dönemini kapsayan, 3,4 milyar Euro değerindeki ortak finansmanlı projeler ve reformlar için birleşik bir plan hazırlamak olduğunu duyurdu.",
-    "Avrupa Birliği'nin NextGenerationEU programının merkezinde yer alan Kurtarma ve Dayanıklılık Fonu (RRF) kapsamında yapılan bu ödeme, yedinci ve son dilimi oluşturuyor. Güney Kıbrıs, kendisine ayrılan 1,02 milyar Euro'luk fonun 992,5 milyon Euro'sunu temin etti. Ancak, yeşil vergilendirme, karbon ve çöp depolama vergileriyle ilgili taahhütlerin kısmen yerine getirilmesi nedeniyle 27,7 milyon Euro'luk bir kesinti yapıldı. Rum Maliye Bakanlığı, bu kesintinin hanehalkı ve işletmeleri ek mali yüklerden korumak amacıyla motor yakıtlarına ek vergi getirilmemesi ve yerel yönetimlerin çöp depolama ücretlerinde artışa gidilmemesi kararlarından kaynaklandığını açıkladı.",
-    "Program kapsamında toplam 220 hedef ve kilometre taşı başarıyla tamamlandı. Öne çıkan reformlar arasında zorunlu okul öncesi eğitimin dört yaşından itibaren ücretsiz hale getirilmesi, yeni öğretmen değerlendirme sistemi, uzaktan çalışma düzenlemeleri ve sağlık sisteminde kalite odaklı geri ödeme modelleri yer alıyor. Enerji sektöründe ise Elektrik Kurumu'ndan bağımsız bir iletim sistemi operatörünün kurulması, elektrik piyasasında rekabetin önünü açtı. Ayrıca stratejik yatırımları kolaylaştıran yasalar, telekomünikasyon düzenleyicisinin güçlendirilmesi, KOBİ'ler için İş Geliştirme Örgütü'nün kurulması ve yolsuzlukla mücadele için bağımsız bir otoritenin oluşturulması gibi adımlar atıldı.",
-    "Yaklaşık 600 milyon Euro değerindeki altyapı projeleri kapsamında Baf Devlet Hastanesi'ne diyaliz ünitesi, Lefkoşa Devlet Hastanesi'ne ise nöroloji kliniği ve inme ünitesi gibi tesisler kazandırıldı. 405 okulda güneş enerjisi ve ısı yalıtımı çalışmaları tamamlanırken, Limasol ve Larnaka'da sürdürülebilir kentsel hareketlilik planları hayata geçirildi. Ayrıca 50 binden fazla konuta fotovoltaik sistem veya çatı yalıtımı desteği sağlandı, 470'ten fazla işletme modernizasyon ve dijitalleşme hibelerinden yararlandı. Rum Maliye Bakanlığı, programın başarıya ulaşmasında yaklaşık 40 yasa tasarısını kabul eden Rum Temsilciler Meclisi'nin katkısının büyük olduğunu belirtti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın Avrupa Birliği fonlarını kullanma kapasitesini ve ülkenin ekonomik dayanıklılığını göstermesi açısından kritik bir gelişmedir.",
-    "Sağlık, eğitim ve enerji gibi temel sektörlerde yapılan reformların vatandaşların günlük yaşamına ve uzun vadeli ekonomik büyümeye doğrudan etkisi olacaktır.",
-    "2028-2034 dönemi için planlanan 3,4 milyar Euro'luk yeni yatırım süreci, ülkenin gelecek vizyonunu belirlemesi bakımından önem taşımaktadır."
-   ],
-   "t": "2026-12-22T14:46:28.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/re-re1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1brd1r2"
-   ]
-  },
-  {
-   "id": "gh-fkuy8n",
-   "kat": "Kıbrıs",
-   "b": "Cumhurbaşkanı Erdoğan, eski KKTC Cumhurbaşkanı ile görüştü",
-   "s": "Cumhurbaşkanı Recep Tayyip Erdoğan, eski Kuzey Kıbrıs Türk Cumhuriyeti Cumhurbaşkanı'nı kabul ederek bir görüşme gerçekleştirdi.",
-   "p": [
-    "Cumhurbaşkanı Recep Tayyip Erdoğan, 22 Aralık 2026 tarihinde başkent Ankara'da önemli bir kabul gerçekleştirdi. Erdoğan, eski Kuzey Kıbrıs Türk Cumhuriyeti Cumhurbaşkanı'nı makamında ağırladı.",
-    "Gerçekleştirilen görüşmede, Türkiye ile Kuzey Kıbrıs Türk Cumhuriyeti arasındaki ilişkiler ve bölgesel gelişmelerin ele alındığı tahmin ediliyor. Kabul sırasında her iki tarafın da gündemdeki konulara dair fikir alışverişinde bulunduğu belirtildi.",
-    "Cumhurbaşkanlığı Külliyesi'nde gerçekleşen bu görüşme, iki ülke arasındaki diplomatik temasların bir parçası olarak kayıtlara geçti. Görüşmenin içeriğine dair detaylı bir açıklama yapılmazken, toplantı yaklaşık olarak öğleden sonra saat 14:45 sularında kamuoyuna yansıdı.",
-    "Eski KKTC Cumhurbaşkanı'nın Türkiye ziyareti kapsamında gerçekleşen bu temas, iki taraf arasındaki tarihi bağların korunması açısından önem taşıyor. Görüşme, resmi program dahilinde gerçekleştirilen ikili bir buluşma olarak gerçekleşti."
-   ],
-   "n": [
-    "Türkiye ve KKTC arasındaki diplomatik ilişkilerin güncel durumunu yansıtması açısından önem taşımaktadır.",
-    "Kıbrıs meselesi ve bölgesel istikrar konularında taraflar arasındaki iletişimin devamlılığını göstermektedir."
-   ],
-   "t": "2026-12-22T14:45:07.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.9P8sAI-ScM7-FNCLEjFUQg&pid=News",
-   "gk": "Fotoğraf: Afyon Star Haber",
-   "u": [
-    "fkuy8n"
    ]
   }
  ]
