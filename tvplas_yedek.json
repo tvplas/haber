@@ -1,7 +1,127 @@
 {
- "guncel": "2026-12-23T09:23:37.448Z",
+ "guncel": "2026-12-23T09:40:15.850Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-lwz1ch",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta mal ve hizmet arzı 101,48 milyar euroya ulaştı",
+   "s": "Güney Kıbrıs'ta 2023 yılı toplam mal ve hizmet arz ve kullanımı 101,48 milyar euro olarak kaydedildi. İş hizmetleri, genel arzın neredeyse yarısını oluşturarak ekonomideki en büyük paya sahip oldu.",
+   "p": [
+    "Rum İstatistik Dairesi (Cystat) tarafından yayımlanan 2023 yılına ait arz-kullanım ve girdi-çıktı tabloları, ekonomide mal ve hizmetlerin üretim, ithalat, tüketim ve ihracat dağılımını ortaya koydu. Açıklanan verilere göre, Güney Kıbrıs'ın 2023 yılındaki toplam mal ve hizmet arzı ile kullanımı 101,48 milyar euroya ulaştı. Temel fiyatlarla brüt katma değer (BKD) 29,48 milyar euro olurken, piyasa fiyatlarıyla gayrisafi yurt içi hasıla (GSYİH) 33,14 milyar euro seviyesinde gerçekleşti.",
+    "Toplam arzın bileşenleri parasal değer olarak incelendiğinde; temel fiyatlarla yurt içi üretim 68,62 milyar euro, toplam ithalat ise 29,20 milyar euro oldu. Ürünler üzerindeki net vergiler ise genel arza 3,66 milyar euro katkı sağladı. Böylece toplam arzın yüzde 67,6'sını yurt içi üretim, yüzde 28,8'ini ithalat ve kalan yüzde 3,6'sını net vergiler oluşturdu.",
+    "Sektörel dağılımda iş hizmetleri, yüzde 46,8'lik oranla Güney Kıbrıs'ın toplam arzındaki en büyük payı elde etti. İmalat ürünleri yüzde 25,1 ile ikinci sırada yer alırken, bunu yüzde 11,1 ile dağıtım ve taşımacılık hizmetleri izledi. Diğer hizmetler toplam arzın yüzde 8,8'ini, inşaat işleri yüzde 6,8'ini ve tarım, ormancılık ve balıkçılık ürünleri ise yüzde 1,4'ünü oluşturdu. Veriler ayrıca imalat sanayisinde ithalatın önemini gözler önüne serdi; imalat ürünleri arzının yüzde 49,1'ini ithal mallar karşıladı. Net vergiler ise inşaat işlerinde yüzde 8,7, imalat ürünlerinde ise yüzde 7,6'lık paya ulaştı.",
+    "Ekonomideki kullanım ayağında, işletmelerin diğer mal ve hizmetleri üretmek için kullandığı mal ve hizmetleri ifade eden toplam ara tüketim 39,13 milyar euro olarak hesaplandı. Nihai tüketim harcamaları 26,92 milyar euro, bina, makine ve teçhizat gibi varlıklara yapılan yatırımları içeren gayrisafi sermaye oluşumu 7,31 milyar euro ve toplam ihracat 28,12 milyar euro oldu. Bu rakamlarla birlikte ara tüketim genel kullanımın yüzde 38,6'sını, ihracat yüzde 27,7'sini, nihai tüketim harcamaları yüzde 26,5'ini ve gayrisafi sermaye oluşumu yüzde 7,2'sini meydana getirdi.",
+    "Ürün ve hizmetlerin sektörlere göre nihai kullanımı da belirgin farklılıklar gösterdi. Ara tüketim, tarım, ormancılık ve balıkçılıkta yüzde 55,8, imalat ürünlerinde yüzde 39,4 ve iş hizmetlerinde yüzde 41,7 ile en büyük payı aldı. Diğer hizmetlerin yüzde 89,1'i nihai tüketim harcamalarına ayrıldı. İnşaat faaliyetlerinin yüzde 56,9'u gayrisafi sermaye oluşumuna ve yüzde 42,2'si ara tüketime giderken, dağıtım ve taşımacılık hizmetlerinin yüzde 47,3'ü ihraç edildi, yüzde 44,1'i ise ara tüketim olarak kullanıldı."
+   ],
+   "n": [
+    "Güney Kıbrıs ekonomisinde iş hizmetleri yüzde 46,8 ile toplam arzın merkezinde yer alıyor.",
+    "İmalat sektörünün tedarik zincirinde neredeyse yüzde 50 oranında ithal ürünlere bağımlı olduğu görülüyor.",
+    "Ülkedeki toplam kullanımın en büyük kısmını işletmelerin üretim süreçlerindeki ara tüketimleri oluşturuyor."
+   ],
+   "t": "2026-12-23T09:31:47.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/05/cyprus-business-now-nicosia-1.jpeg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-lwz1ch"
+   ]
+  },
+  {
+   "id": "gn-1lqnxc2",
+   "kat": "Güney",
+   "b": "MERS virüsü yeni bir pandemiye yol açar mı?",
+   "s": "Lefkoşa Üniversitesi Tıp Fakültesi'nden Dr. Petros Karayannis, MERS virüsünün kolay bulaşmadığını belirterek, Çin'de görülen vakaların yeni bir pandemi riski taşımadığını açıkladı.",
+   "p": [
+    "Lefkoşa Üniversitesi Tıp Fakültesi Mikrobiyoloji ve Moleküler Viroloji Profesörü Dr. Petros Karayannis, Çin'de tespit edilen üç MERS vakasının ardından yaptığı değerlendirmede, mevcut verilerin yeni bir pandemi riski taşımadığını belirtti. Karayannis, MERS virüsünün insandan insana kolaylıkla bulaşmadığını vurgulayarak, kamuoyunu sakin olmaya çağırdı. COVID-19 pandemisine neden olan koronavirüs ile MERS'in bulaşma özelliklerinin birbirinden oldukça farklı olduğunu ifade etti.",
+    "MERS virüsünün 2012 yılından bu yana bilim dünyası tarafından bilindiğini hatırlatan Karayannis, virüsün yarasalardan kaynaklandığını ve develerin, özellikle tek hörgüçlülerin (Camelus dromedarius) ara konakçı olduğunu açıkladı. Dünya Sağlık Örgütü verilerine göre 2012'den bu yana yaklaşık 2.500 MERS vakası kaydedildiğini belirten uzman, vakalar arasındaki ölüm oranının %33 ile %35 arasında değiştiğini ifade etti. Ancak bu oranın, hafif veya semptomsuz geçirilip teşhis edilemeyen vakalar nedeniyle yanıltıcı olabileceğine dikkat çekti.",
+    "Virüsün yaşlılar ve kronik hastalığı olanlar için daha tehlikeli olduğunu belirten Karayannis, verilerin erkeklerin kadınlara oranla daha fazla etkilendiğini gösterdiğini söyledi. İnsandan insana bulaşmanın genellikle hastane ortamlarında, geç teşhis ve yetersiz koruyucu önlemler nedeniyle sağlık personeli arasında yaşandığını ifade etti. Karayannis, virüsün bulaşması için hastayla çok yakın temasın şart olduğunu, toplum içinde kolayca yayıldığına dair bir kanıt bulunmadığını yineledi.",
+    "Çin'de kaydedilen üç vakanın birbiriyle bağlantılı olmadığını ve temaslı takibi yapılan yaklaşık 250 kişide başka bir pozitif vakaya rastlanmadığını belirten Karayannis, bu durumun virüsün kolay bulaşmadığının bir kanıtı olduğunu savundu. Vakaların kaynağının henüz netleşmediğini, enfekte develerle veya bu hayvanlardan elde edilen ürünlerle temas ihtimalinin değerlendirildiğini ekledi. 14 yıldır MERS ile ilgili geniş çaplı bir yayılım gözlemlenmediğini vurguladı.",
+    "Güney Kıbrıs için özel bir risk bulunmadığını belirten Karayannis, sağlık sisteminin olası şüpheli vakaları yönetmek için COVID-19 döneminden kalan gerekli protokollere sahip olduğunu ifade etti. Teşhis ve izolasyon imkanlarının mevcut olduğunu vurgulayan uzman, vatandaşların gereksiz bir panik havasına girmemeleri gerektiğini belirterek, sadece vakaların görüldüğü bölgelere seyahat edeceklerin dikkatli olmalarının yeterli olacağını söyledi."
+   ],
+   "n": [
+    "MERS virüsünün bulaşma dinamikleri ve pandemi potansiyeli hakkında bilimsel bir perspektif sunar.",
+    "Güney Kıbrıs'ın olası bir salgına karşı hazırlık durumu ve mevcut sağlık protokolleri hakkında bilgi verir.",
+    "Toplumda oluşabilecek gereksiz paniği önlemek adına uzman görüşü ve güncel verileri aktarır."
+   ],
+   "t": "2026-12-23T09:25:47.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/MERS-virus-CDC-e1797864154454-1000x576-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1lqnxc2"
+   ]
+  },
+  {
+   "id": "gn-ywys3a",
+   "kat": "Güney",
+   "b": "Genikes Insurance Güney Kıbrıs'ın en iyi genel sigorta şirketi seçildi",
+   "s": "Genikes Insurance, 2026 World Finance Sigorta Ödülleri kapsamında Güney Kıbrıs'ın en iyi genel sigorta şirketi unvanına layık görüldü.",
+   "p": [
+    "Genikes Insurance, 2026 World Finance Sigorta Ödülleri'nde Güney Kıbrıs'ın en iyi genel sigorta şirketi olarak belirlendi. Şirket, bu uluslararası başarının sigorta ürünlerine, teknolojiye ve müşteri hizmetlerine yaptıkları sürekli yatırımların bir sonucu olduğunu belirtti.",
+    "Şirket tarafından yapılan açıklamaya göre bu ödül, yüksek kaliteli sigorta çözümleri sunma ve değişen müşteri gereksinimlerine yanıt verme konusundaki çabaların bir takdiri niteliği taşıyor. World Finance Sigorta Ödülleri, uluslararası sigorta sektöründeki gelişmeleri ve başarıları ödüllendirmesiyle biliniyor.",
+    "Genikes Insurance Genel Müdürü Hristiana Agrotis, şirketin stratejisinin insanı ve modern yaşamın taleplerini operasyonlarının merkezine yerleştirdiğini ifade etti. Agrotis, sigorta şirketinin ürünlerini, hizmetlerini ve genel müşteri deneyimini geliştirmek için yatırım yapmaya devam ettiğini vurguladı.",
+    "Hristiana Agrotis, bu çalışmaların müşterilerin hayatlarının farklı aşamalarında onlara koruma ve güvence sağlama amacı taşıdığını açıkladı. Şirket, bu yaklaşımı teknoloji kullanımı, yenilikçi çözümlerin geliştirilmesi ve iç süreçlerin sürekli iyileştirilmesi yoluyla sürdürdüğünü belirtti.",
+    "Elde edilen bu son başarı, Genikes Insurance tarafından iş stratejilerinin ve müşteri odaklı yaklaşımlarının önemli bir onayı olarak tanımlandı. Şirketin hedefi, poliçe sahiplerinin gelişen ihtiyaçlarına ayak uydururken kalite, güvenilirlik ve etkinlik ile öne çıkan sigorta ürünleri sunmaya devam etmektir.",
+    "Genikes Insurance, bu uluslararası tanınırlığın kendilerini sundukları hizmetleri geliştirmeye teşvik edeceğini ifade etti. Şirket, müşterileri için daha fazla değer yaratmayı ve Güney Kıbrıs'ın sigorta sektöründeki standartların yükselmesine katkıda bulunmayı sürdüreceğini duyurdu."
+   ],
+   "n": [
+    "Güney Kıbrıs sigorta sektöründeki hizmet kalitesi standartlarının uluslararası düzeyde tescillenmesi.",
+    "Bölgedeki sigorta şirketlerinin dijitalleşme ve müşteri odaklılık stratejilerine dair güncel eğilimleri yansıtması."
+   ],
+   "t": "2026-12-23T09:24:38.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/2026-GI-World-Finance-Insurance-Awards.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-ywys3a"
+   ]
+  },
+  {
+   "id": "gn-1udwmf6",
+   "kat": "Güney",
+   "b": "MERS koronavirüsü ve yeni bir pandemi riski: Uzmanlar ne diyor?",
+   "s": "Lefkoşa Üniversitesi Tıp Fakültesi'nden Dr. Petros Karayiannis, Çin'de görülen MERS vakalarının yeni bir pandemi riski taşımadığını ve virüsün insandan insana kolay bulaşmadığını belirtti.",
+   "p": [
+    "Lefkoşa Üniversitesi Tıp Fakültesi Mikrobiyoloji ve Moleküler Viroloji Profesörü Dr. Petros Karayiannis, Çin'de kaydedilen üç MERS vakasının ardından yaptığı açıklamada, mevcut verilerin yeni bir pandemi riskine işaret etmediğini vurguladı. MERS virüsünün COVID-19'a neden olan koronavirüsten farklı bulaşma özelliklerine sahip olduğunu belirten Karayiannis, virüsün insandan insana kolaylıkla yayılmadığını ifade etti.",
+    "MERS'in bilim dünyası tarafından 2012 yılından beri bilindiğini hatırlatan Karayiannis, virüsün kökeninin yarasalara dayandığını ve develerin, özellikle tek hörgüçlü dromedarların ara konakçı olduğunu açıkladı. Dünya Sağlık Örgütü verilerine göre 2012'den bu yana yaklaşık 2.500 MERS vakası tanımlandığını belirten uzman, bu vakalarda ölüm oranının %33 ile %35 arasında değiştiğini, ancak hafif seyreden ve teşhis edilemeyen vakalar nedeniyle bu oranın gerçek tabloyu tam yansıtmayabileceğini kaydetti. Virüsün özellikle yaşlılar ve kronik hastalığı olan bireyler için daha tehlikeli olduğu ve erkekleri kadınlara oranla daha fazla etkilediği gözlemleniyor.",
+    "İnsandan insana bulaşmanın genellikle hastane ortamlarında, koruyucu önlemlerin eksikliği nedeniyle gerçekleştiğini belirten Karayiannis, virüsün toplum içinde kolay yayılmadığını vurguladı. Çin'deki üç vaka arasında bir bağlantı bulunmadığını ve temaslı takibi yapılan 250 kişide başka bir pozitif vakaya rastlanmadığını belirten uzman, bu durumun virüsün bulaşma kapasitesinin düşük olduğunun kanıtı olduğunu söyledi. Çin'deki vakaların enfeksiyon kaynağı henüz netleşmemiş olsa da, enfekte develerle veya bu hayvanlardan elde edilen ürünlerle temas ihtimali üzerinde duruluyor.",
+    "Güney Kıbrıs için özel bir endişe kaynağı olmadığını belirten Karayiannis, son 14 yılda riskin sıfıra yakın olduğunu ifade etti. Güney Kıbrıs'ın sağlık sisteminin, COVID-19 döneminde oluşturulan protokoller sayesinde olası şüpheli veya doğrulanmış vakaları yönetebilecek altyapıya sahip olduğunu belirten uzman, vatandaşlara panik yapmamaları çağrısında bulundu. Karayiannis, mevcut veriler ışığında yeni bir küresel sağlık krizinin beklenmediğini ve gereksiz bir psikolojik huzursuzluk yaratılmaması gerektiğini sözlerine ekledi."
+   ],
+   "n": [
+    "MERS virüsünün bulaşma yolları ve pandemi riski konusunda bilimsel verilerle güncel durumun anlaşılmasını sağlar.",
+    "Güney Kıbrıs'ın olası bir sağlık krizine karşı mevcut hazırlık durumu ve protokolleri hakkında bilgi verir.",
+    "Toplumda gereksiz paniğin önlenmesi adına uzman görüşlerini ve risk değerlendirmesini sunar."
+   ],
+   "t": "2026-12-23T09:24:27.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/merscov.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1udwmf6"
+   ]
+  },
+  {
+   "id": "gn-774xjj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'taki devlet hastanelerinde doluluk oranı yüzde 90'ı aştı",
+   "s": "Mevsimsel virüslerin etkisiyle hastanelerde yoğunluk artarken, yetkililer hafif semptomları olan hastaları acil servisler yerine kişisel doktorlara ve nöbetçi kliniklere yönlendiriyor.",
+   "p": [
+    "Güney Kıbrıs'taki devlet hastanelerinde doluluk oranı yüzde 90 seviyesinin üzerine çıktı. Mevsimsel virüslerin toplumda yaygınlaşması ve yıl boyunca devam eden diğer sağlık sorunları, hastanelerin işleyişi üzerinde ciddi bir yük oluşturuyor.",
+    "Devlet Sağlık Hizmetleri Örgütü (OKYPY) Basın Sözcüsü Pampos Harilaou, kış döneminin gelmesiyle birlikte tüm devlet hastanelerinin Acil Servislerine (TAEP) başvurularda belirgin bir artış yaşandığını belirtti. Harilaou, hastanelerin sadece virüs vakalarıyla değil, aynı zamanda kardiyovasküler sorunlar, trafik kazaları ve inme gibi acil müdahale gerektiren vakalarla da uğraştığını ifade etti.",
+    "Yüksek doluluk oranının sadece yatak sayısıyla ilgili olmadığını vurgulayan Harilaou, mevsimsel virüs taşıyan hastaların izolasyon gerekliliklerinin süreci zorlaştırdığını açıkladı. Farklı enfeksiyonlara sahip hastaların aynı alanda tutulamaması nedeniyle yatak kapasitesi ve izolasyon alanları günlük olarak yeniden değerlendiriliyor. Harilaou, mevcut durumun baskı altında olmasına rağmen yönetilebilir olduğunu ve Lefkoşa Genel Hastanesi'ndeki Özel Enfeksiyonlar Birimi ile diğer kliniklerin aktif şekilde çalıştığını belirtti.",
+    "Lefkoşa Genel Hastanesi başta olmak üzere acil servislerde yaşanan gecikmelerin, acil olmayan vakalardan kaynaklandığını dile getiren Harilaou, vatandaşlara çağrıda bulundu. Hafif semptomları olan kişilerin acil servisleri meşgul etmek yerine kişisel doktorlarıyla iletişime geçmeleri veya hafta sonları ile tatil günlerinde nöbetçi kliniklere başvurmaları istendi.",
+    "Noel ve tatil dönemlerinde devlet hastanelerinin 24 saat esasına göre normal şekilde hizmet vermeye devam edeceğini belirten Harilaou, tüm uzmanlık dallarının nöbetçi olacağını kaydetti. Öte yandan, nöbetçi kliniklerin OKYπY'ye değil, Sağlık Sigortası Örgütü'ne (OAY) bağlı olduğunu hatırlatarak, vatandaşların bu kliniklerin konum ve iletişim bilgilerine OAY'nin internet sitesinden ulaşabileceklerini ifade etti.",
+    "Tatil dönemlerinde birçok özel hekimin izinli olması nedeniyle acil servislere başvuruların arttığına dikkat çeken yetkililer, nöbetçi kliniklerin kullanımının hastanelerdeki yığılmayı azaltacağını ve hizmet kalitesini artıracağını vurguladı."
+   ],
+   "n": [
+    "Hastanelerdeki yoğunluk nedeniyle acil servislerde bekleme süreleri uzayabilir.",
+    "Hafif rahatsızlıklar için acil servis yerine kişisel doktorlara veya nöbetçi kliniklere başvurmak, sağlık sisteminin tıkanmasını önlemek adına kritiktir.",
+    "Tatil dönemlerinde sağlık hizmetlerine erişim için OAY'nin sunduğu nöbetçi klinik bilgilerinin önceden kontrol edilmesi önem taşımaktadır."
+   ],
+   "t": "2026-12-23T09:17:48.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/paidikos-thalamos-nosokomeio-ammoxostoy.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-774xjj"
+   ]
+  },
   {
    "id": "gn-2wbikk",
    "kat": "Güney",
@@ -5057,29 +5177,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-g3gapu"
-   ]
-  },
-  {
-   "id": "gn-13wq1kz",
-   "kat": "Güney",
-   "b": "Pyla'daki iş insanının ofisine kundaklama davasında karar",
-   "s": "Larnaka Ağır Ceza Mahkemesi, Pyla'da bir iş insanına ait araçların kundaklanması ve güvenlik görevlisine ateş açılmasıyla ilgili davada iki Suriye uyruklu şahsı suçlu buldu.",
-   "p": [
-    "Larnaka Ağır Ceza Mahkemesi, 22 Aralık tarihinde aldığı kararla, Suriye uyruklu 23 ve 18 yaşlarındaki iki kişiyi, araç kundaklama ve bir başka şahsı tehlikeye atacak şekilde ateşli silah kullanma suçlarından mahkûm etti. Aynı dava kapsamında yargılanan 37 yaşındaki bir kişi beraat ederken, 44 yaşındaki bir hükümlü hakkındaki ceza davasının ise durdurulmasına karar verildi.",
-    "Olay, 14 Ağustos 2025 tarihinde Pyla'da bir iş insanına ait araç kiralama şirketinde meydana geldi. Mahkeme, suçlu bulunan iki şahsın söz konusu tarihte araçları ateşe verdiğini ve olay yerindeki güvenlik görevlisine ateş açtığını tespit etti. Açılan ateş sonucu merminin görevlinin 50 santimetre yakınından geçerek duvara saplandığı belirtildi.",
-    "Mahkeme, sanıkların güvenlik görevlisini öldürme niyetine sahip olduklarına dair yeterli kanıt bulunmadığı gerekçesiyle, 'adam öldürmeye teşebbüs' ve 'cinayet için komplo kurma' suçlamalarından beraat etmelerine hükmetti. Sanıklar ayrıca, kundaklama olayının ardından Dhenia'daki bir hücre evinde ele geçirilen 1 kilo 90 gram metamfetamin, dört tabanca ve çok sayıda mühimmat bulundurmaktan da suçlu bulundu.",
-    "Dava sürecinde, 37 yaşındaki sanık, suçta kullanılan aracın faillere tesliminden önce kendisine ait olduğuna dair kanıt bulunamadığı için beraat ettirildi. Olayın azmettiricisi olduğu iddia edilen 44 yaşındaki hükümlü hakkında ise yeterli delil bulunamadığı için hakkındaki dava durduruldu; ancak bu şahsın Baf ve Limasol'daki başka kundaklama olayları nedeniyle yeniden tutuklandığı ve yargılanmaya devam ettiği kaydedildi.",
-    "Davanın bir sonraki duruşması 3 Şubat tarihinde gerçekleştirilecek. Bu tarihte sanık avukatları, cezaların hafifletilmesi talebiyle savunma yapacaklar. Davada iddia makamını Antonis Antoniu temsil ederken, savunma avukatlığı görevini Kostas Sialis, Maria Athanasiu ve Yannis Meraklis üstlendi."
-   ],
-   "n": [
-    "Bölgedeki ticari işletmelere yönelik organize suç faaliyetlerinin yargı önündeki seyri hakkında bilgi vermektedir.",
-    "Güvenlik görevlilerine yönelik şiddet içeren suçların hukuki sınıflandırması ve delil yetersizliği durumunda mahkeme kararlarının nasıl şekillendiğini göstermektedir."
-   ],
-   "t": "2026-12-22T12:10:35.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/ikastirio.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-13wq1kz"
    ]
   }
  ]
