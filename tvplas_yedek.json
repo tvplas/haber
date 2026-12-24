@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-24T15:40:50.369Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-24T15:59:09.050Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-1xuweq4",
@@ -28,6 +28,53 @@
    ]
   },
   {
+   "id": "gh-5homlw",
+   "kat": "Kıbrıs",
+   "b": "Dışişleri Bakanı Ertuğruloğlu'ndan BRTK'nın 63. kuruluş yıl dönümüne özel mesaj",
+   "s": "Dışişleri Bakanı Tahsin Ertuğruloğlu, 63 yıl önce zor şartlarda yayın hayatına başlayan BRTK'nın tarihi bir misyon üstlendiğini vurguladı.",
+   "p": [
+    "Dışişleri Bakanı Tahsin Ertuğruloğlu, Bayrak Radyo Televizyon Kurumu’nun (BRTK) 63’üncü kuruluş yıl dönümü vesilesiyle bir kutlama mesajı yayımladı. Ertuğruloğlu mesajında, kurumun aynı inanç, sorumluluk ve başarıyla yayın faaliyetlerini sürdürmesi temennisinde bulundu.",
+    "Ertuğruloğlu, BRTK’nın kuruluş sürecinin Kıbrıs Türk halkının varoluş ve özgürlük mücadelesinin en zorlu dönemlerine denk geldiğini hatırlattı. Kurumun, Rumların 21 Aralık 1963 tarihinde başlattığı Kanlı Noel saldırılarının hemen ardından, 25 Aralık 1963’te kıt imkanlar ve olağanüstü koşullar altında yayın hayatına başladığına dikkat çekti.",
+    "Bakan Ertuğruloğlu, Bayrak Radyosu’nun “Kıbrıs Türk Mücahidinin Sesi” olarak doğduğunu ifade etti. Halkın haklı davasını dünyaya duyurmak adına tarihi bir misyon üstlenen kurumun, bugün televizyon, radyo, yabancı dil ve dijital yayınlarıyla çağın gereklerine uyum sağladığını belirtti. BRTK’nın devletin en köklü yayın organı olma vasfını sürdürdüğünü vurguladı.",
+    "Kurumun gelişiminde ve uluslararası alanda güçlenmesinde emeği geçenlere de değinen Ertuğruloğlu, Anavatan Türkiye Cumhuriyeti’ne ve Türkiye Radyo Televizyon Kurumu’na (TRT) teşekkürlerini iletti. Türkiye’nin her zaman Kıbrıs Türkü’nün yanında olduğunu belirten Bakan, desteklerinden dolayı her iki kuruma da minnettar olduğunu ifade etti.",
+    "Ertuğruloğlu mesajının sonunda, kurumun bugünlere ulaşmasında katkısı olan tüm çalışanları selamladı. Hayatını kaybeden BRTK mensuplarını da anan Ertuğruloğlu, vefat edenlere rahmet diledi."
+   ],
+   "n": [
+    "BRTK'nın Kıbrıs Türk halkının varoluş mücadelesindeki tarihsel önemini hatırlatır.",
+    "Kurumun 63 yıllık yayıncılık serüvenindeki gelişimini ve Türkiye ile olan iş birliğini vurgular."
+   ],
+   "t": "2026-12-24T15:29:06.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.GSboZ95DsjSpIr-y9j6nxg&pid=News",
+   "gk": "Fotoğraf: Haber Kıbrıs",
+   "u": [
+    "5homlw"
+   ]
+  },
+  {
+   "id": "gh-1029v0e",
+   "kat": "Kıbrıs",
+   "b": "Ersin Tatar: Türkiye'nin bizi tanıması 100 ülkenin tanımasına bedeldir",
+   "s": "KKTC 5. Cumhurbaşkanı Ersin Tatar, Hatay'da katıldığı konferansta Türkiye ile KKTC arasındaki bağın önemine vurgu yaptı.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) 5. Cumhurbaşkanı Ersin Tatar, Hatay'da bulunan İskenderun Teknik Üniversitesi'nde (İSTE) düzenlenen \"Doğu Akdeniz’de Kuzey Kıbrıs Türk Cumhuriyeti’nin Stratejik Önemi\" başlıklı konferansta konuştu. Tatar, etkinlikte Kıbrıs'ın tarihi geçmişi, Doğu Akdeniz'deki jeopolitik dengeler ve bölge siyaseti üzerine kapsamlı değerlendirmelerde bulundu.",
+    "Kıbrıs'ın 1571 yılında Osmanlı Devleti tarafından fethedildiğini hatırlatan Tatar, adanın Türk milleti için taşıdığı derin anlamı şu sözlerle ifade etti: \"Kıbrıs maneviyattır, tarihtir, atalarımızdan bize kalan bir mirastır, namusumuzdur, onurumuzdur, vatanımızdır, toprağımızdır ve millet meselesidir. Türkiye Cumhuriyeti’nin Kuzey Kıbrıs Türk Cumhuriyeti’ni tanıması 100 ülkenin bizi tanımasına bedeldir. O kadar kıymetli ve değerlidir.\"",
+    "Dünyada yaşanan gelişmelerin Anadolu coğrafyası ile KKTC ve Doğu Akdeniz'in stratejik önemini artırdığını belirten Tatar, Mersin'in Anamur ilçesinden deniz altına döşenen boru hattı projesine değindi. 2015 yılından bu yana adaya yılda 75 milyon metreküp su ulaştırıldığını aktaran Tatar, bu girişimin adanın tarımını, ekonomik potansiyelini ve genel çehresini değiştirdiğini vurguladı.",
+    "KKTC'ye yönelik uygulanan ambargo ve izolasyonların, Türkiye üzerinden sağlanan ulaşım, ticaret ve iletişim imkanlarıyla aşıldığını belirten Tatar, Ercan Havalimanı'na her gün 50 uçağın iniş-kalkış yaptığını ve KKTC üniversitelerinde 144 farklı ülkeden öğrencinin eğitim aldığını kaydetti. Kıbrıs Barış Harekatı'nın 50. yıl dönümünde TCG Anadolu öncülüğünde 50 gemiyle gerçekleştirilen deniz geçit törenini anımsatan Tatar, 2074 yılındaki 100. yıl dönümünde 100 gemiyle aynı törenin yapılması vasiyetinde bulundu.",
+    "Konferansın sonunda İSTE Rektörü Prof. Dr. Mehmet Duruel, KKTC'nin Doğu Akdeniz'deki stratejik önemine dair bir konuşma yaparak Tatar'a hediye ve plaket takdim etti. İskenderun Kaymakamı Muhammed Önder, öğretim görevlileri ve öğrencilerin katılımıyla gerçekleşen program, bölgedeki akademik ve siyasi çevrelerin ilgisini çekti."
+   ],
+   "n": [
+    "Türkiye ve KKTC arasındaki stratejik ve manevi bağın güncel jeopolitik dengeler üzerindeki etkisini ortaya koymaktadır.",
+    "KKTC'ye uygulanan izolasyonların aşılması noktasında Türkiye ile yürütülen projelerin somut sonuçlarını göstermektedir.",
+    "Kıbrıs meselesinin sadece bölgesel değil, Türkiye'nin ulusal güvenlik ve tarihsel mirası açısından taşıdığı önemi vurgulamaktadır."
+   ],
+   "t": "2026-12-24T15:23:36.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1798125806-5115-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1029v0e"
+   ]
+  },
+  {
    "id": "gn-upys0z",
    "kat": "Güney",
    "b": "Ağrotur'daki alarm hakkında İngiliz Üsleri'nden açıklama yapıldı",
@@ -49,6 +96,101 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-upys0z"
+   ]
+  },
+  {
+   "id": "gh-1dniz1l",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs Türk Yazarlar Birliği 16. Genel Kurulu gerçekleştirildi",
+   "s": "Kıbrıs Türk Yazarlar Birliği’nin 16. Genel Kurulu’nda Prof. Dr. Şevket Öznur yeniden başkanlığa seçilirken, kültür ve sanat politikalarına dair önemli kararlar alındı.",
+   "p": [
+    "Kıbrıs Türk Yazarlar Birliği, 16. Genel Kurulu’nu toplayarak yeni dönem yönetimini belirledi. Divan oluşumuyla başlayan toplantı, faaliyet raporlarının okunması ve oylanmasıyla devam etti.",
+    "Yapılan seçimler sonucunda Prof. Dr. Şevket Öznur, üyelerin oy birliğiyle yeniden başkanlık görevine getirildi. Yeni dönemde görev yapacak Yönetim Kurulu ve Denetleme Kurulu üyeleri de netleşti.",
+    "Birlik bünyesinde Genel Sekreter ve Faal Üye olarak Prof. Dr. Turgay Akalın görev alırken, Dış İlişkiler Sorumlusu Yrd. Doç. Dr. Çağın Zort oldu. Şirin Zaferyıldızı Zaimağaoğlu ise yedek üye olarak belirlendi.",
+    "Genel Kurul’da kültür, sanat ve edebiyat ortamının sürdürülebilirliği ile toplumsal belleğin korunması adına kapsamlı kararlar alındı. Birlik, bu kararların kamuoyu ve ilgili makamlarla paylaşılacağını duyurdu.",
+    "Alınan kararlar arasında Kültür Dairesi bütçesinin artırılması ve destek politikalarının şeffaf hale getirilmesi öne çıktı. Ayrıca kütüphane alım politikalarının sembolik olmaktan çıkarılıp düzenli bir standarda bağlanması talep edildi.",
+    "Dijital kültür arşivi kurulması ve Millî Arşiv’in küresel erişime açılması için özel bütçe ayrılması gerektiği vurgulandı. Ülke tanıtımının sadece turizmle değil, kültür ve sanat odaklı bir yaklaşımla yapılması gerektiği de kararlar arasında yer aldı."
+   ],
+   "n": [
+    "Kültür ve sanat politikalarının geleceğine dair atılacak adımları belirler.",
+    "Yazarların ve edebiyat dünyasının devletten beklentilerini kurumsal bir çerçeveye oturtur.",
+    "Dijital arşivleme ve kütüphane destekleri gibi somut taleplerin kamuoyuyla paylaşılmasını sağlar."
+   ],
+   "t": "2026-12-24T15:16:00.000Z",
+   "g": "https://d.yeniduzen.com/news/155643.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "1dniz1l"
+   ]
+  },
+  {
+   "id": "gh-zl1sjt",
+   "kat": "Kıbrıs",
+   "b": "İskele'de Atatürk Koşusu heyecanı: Çocuklar ve gençler Ata için ter döktü",
+   "s": "Ada genelinde geleneksel olarak düzenlenen Atatürk Koşuları'nın İskele etabı, çok sayıda öğrencinin katılımıyla büyük bir coşkuyla gerçekleştirildi.",
+   "p": [
+    "İskele'de düzenlenen Atatürk Koşuları, Ecevit Meydanı'ndaki Atatürk büstüne çelenk sunulmasıyla başladı. Saygı duruşu ve İstiklal Marşı eşliğinde bayrakların göndere çekilmesinin ardından start verilen etkinlikte, çocuklar ve gençler bitiş çizgisine ulaşmak için büyük bir mücadele sergiledi.",
+    "İskele'den Karpaz'a kadar geniş bir bölgeden çok sayıda okulun katılım gösterdiği yarışlar, farklı noktalardan başlayıp İskele Ecevit Meydanı'nda son buldu. Koşuların startını İskele Belediye Başkanı Sermet Nereli verdi. Etkinlik süresince İskele Polis Müdürlüğü ekipleri, İskele Belediyesi Zabıta Birimi ve Sağlık Birimi ile ambulans ekipleri güvenlik ve sağlık önlemleri kapsamında hazır bulundu.",
+    "Yarışlar sonunda dereceye giren başarılı sporculara katılım belgeleri ve madalyaları takdim edildi. 800 metre Küçük Kızlar kategorisinde Almira Şöfer birinci, Maya Mirhajivarzaneh ikinci, Eylül Ada Türkmen üçüncü oldu; takım sıralamasında ise Şehit İlker Karter İlkokulu birinciliği elde etti. 1000 metre Küçük Erkekler kategorisinde Derviş Tumay birinciliği, Nikolas Kavacık ikinciliği, Mehmet Baran Korkmaz ise üçüncülüğü kazandı; bu kategoride takım birincisi Dr. Suat Günsel Devlet İlkokulu İskele oldu.",
+    "Yıldızlar ve gençler kategorilerinde de kıyasıya rekabet yaşandı. 1500 metre Yıldız Kızlarda Avjin Dağ birinci, Meyra Bektaş ikinci, Mia Borisenko üçüncü olurken; 2000 metre Yıldız Erkeklerde Serhii Obolonskyi birinci, Mustafa Çakır ikinci, David Khan üçüncü sırada yer aldı. Takım sıralamalarında Erenköy Lisesi ve Muharrem Döveç Ortaokulu öne çıkan kurumlar oldu.",
+    "Gençler kategorisinde ise 2000 metre Genç Kızlarda Beril Ece Aktaş birinci, Hatice Tilki ikinci, Alivya Lenis İmam üçüncü oldu. 3000 metre Genç Erkekler kategorisinde ise Mustafa Sarı birinciliği, Burak Kaan Özer ikinciliği, Rasım Çalış ise üçüncülüğü elde etti. Takım sıralamasında Genç Kızlarda Erenköy Lisesi, Genç Erkeklerde ise Bekirpaşa Lisesi birincilik kürsüsüne çıktı."
+   ],
+   "n": [
+    "Geleneksel spor etkinliklerinin bölgedeki gençlerin fiziksel gelişimine ve sosyal uyumuna katkı sağlaması.",
+    "Atatürk'ü anma etkinliklerinin yerel düzeyde geniş katılımlı bir spor organizasyonuyla taçlandırılması.",
+    "Okullar arası rekabetin spor disiplini ve centilmenlik çerçevesinde teşvik edilmesi."
+   ],
+   "t": "2026-12-24T15:14:18.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1798125254-7493-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "zl1sjt"
+   ]
+  },
+  {
+   "id": "gh-1yii683",
+   "kat": "Kıbrıs",
+   "b": "Süper Kupa finali öncesi takımlardan iddialı açıklamalar",
+   "s": "China Bazaar Gençlik Gücü ile Cihangir arasında oynanacak Süper Kupa finali öncesinde teknik direktörler ve takım kaptanları basın toplantısında bir araya geldi.",
+   "p": [
+    "Kıbrıs Türk Futbol Federasyonu (KTFF) tarafından düzenlenen Süper Kupa finali, 25 Aralık 2026 tarihinde China Bazaar Gençlik Gücü ile Cihangir takımlarını karşı karşıya getirecek. Lefkoşa Atatürk Stadı’nda saat 18.00’de başlayacak olan kritik müsabaka öncesinde her iki ekibin teknik heyeti ve oyuncuları düzenlenen basın toplantısında görüşlerini paylaştı.",
+    "China Bazaar Gençlik Gücü Teknik Direktörü Turan Altay, geçen yıla damga vuran iki ekibin mücadelesine tanıklık edileceğini belirterek, camiaları adına bir ilk olan bu kupayı kazanmak istediklerini ifade etti. Cihangir Teknik Direktörü Çağan Çerkez ise hazırlıklarını tamamladıklarını vurgulayarak, camia olarak bu kupaya büyük ihtiyaç duyduklarını ve oyuncularından sahada her şeylerini ortaya koymalarını beklediğini söyledi.",
+    "China Bazaar Gençlik Gücü futbolcusu Ünal Kaya, her iki kulübün de müzesinde Süper Kupa bulunmadığını hatırlatarak, sahada tarih yazılacağını ve kazanan taraf olmak istediklerini belirtti. Takım kaptanı Kemal Bağbal ise gemi faciası nedeniyle ertelenen kupa için başsağlığı dileklerini ileterek, 2025-2026 sezonu için koydukları üç kupa hedefine ulaşmaya bir adım kaldığını dile getirdi.",
+    "Cihangir kaptanı Ali Öztürk, daha önce oynadıkları finali kaybettiklerini hatırlatarak, bu kez kupayı kazanmaya inançlarının tam olduğunu ifade etti. İki başarılı takımın sahada olacağını belirten Öztürk, futbolseverlere keyifli bir mücadele izlettirmek istediklerini sözlerine ekledi.",
+    "KTFF Başkanı Hasan Sertoğlu, toplantının sonunda yaptığı konuşmada, ülke olarak zor bir dönemden geçildiğine dikkat çekerek dostluk ve kardeşlik vurgusu yaptı. Sertoğlu, maçın sonucundan ziyade birlik ve beraberliğin sahaya yansımasının önemine değinerek, \"Sonuç ne isterse olsun önemli olan futbol kazansın\" ifadelerini kullandı. Toplantı, teknik direktör ve futbolcuların kupa ile birlikte fotoğraf çektirmesiyle sona erdi."
+   ],
+   "n": [
+    "İki takımın da tarihinde ilk kez Süper Kupa kazanma hedefi taşıması, mücadelenin rekabet düzeyini artırıyor.",
+    "KTFF Başkanı Hasan Sertoğlu'nun vurguladığı gibi, maçın toplumsal birlik ve dayanışma açısından sembolik bir önemi bulunuyor.",
+    "2025-2026 sezonunun en başarılı iki ekibinin karşı karşıya gelmesi, sezonun genel performansının bir özeti niteliğini taşıyor."
+   ],
+   "t": "2026-12-24T15:12:26.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1798125134-3588-1.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "1yii683"
+   ]
+  },
+  {
+   "id": "gh-ldi40j",
+   "kat": "Kıbrıs",
+   "b": "Yüksek Mahkeme yeni binasında hizmet vermeye başlıyor",
+   "s": "Yüksek Mahkeme, 28 Aralık Pazartesi gününden itibaren Metehan'daki yeni hizmet binasında faaliyetlerini sürdürecek.",
+   "p": [
+    "Yüksek Mahkeme, uzun süredir beklenen taşınma sürecini tamamlayarak yeni hizmet binasına geçiş yapıyor. Yapılan resmi duyuruya göre, kurum 28 Aralık Pazartesi günü itibarıyla Metehan bölgesindeki yeni yerleşkesinde çalışmalarına başlayacak.",
+    "Taşınma ve kurulum işlemlerinin başarıyla sonuçlanmasının ardından Yüksek Mahkeme, Osman Örek Caddesi üzerinde bulunan modern binasında hizmet vermeye hazır hale geldi. Bu geçişle birlikte mahkemenin idari ve yargısal faaliyetleri yeni adreste yürütülecek.",
+    "Pazartesi gününden itibaren mahkemeye yapılacak tüm başvurular, dava dosyalama işlemleri ve planlanan duruşmalar yeni hizmet binasında gerçekleştirilecek. Vatandaşların ve hukuki süreçlerin taraflarının herhangi bir mağduriyet yaşamaması adına işlemlerini bu yeni adreste yapmaları önem arz ediyor.",
+    "Yetkililer, mahkemeyle ilgili iş ve işlemleri olan tüm ilgililerin bundan böyle Osman Örek Caddesi'ndeki yeni binaya müracaat etmeleri gerektiğini hatırlattı. Yeni yerleşke, mahkeme hizmetlerinin daha düzenli ve erişilebilir bir ortamda yürütülmesini hedefliyor."
+   ],
+   "n": [
+    "Yargı süreçlerinin aksamaması için vatandaşların yeni adresi dikkate alması gerekmektedir.",
+    "Yeni hizmet binası, mahkeme işlemlerinin yürütüleceği merkezi nokta haline gelmiştir."
+   ],
+   "t": "2026-12-24T15:06:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/yuksek-mahkeme-metehan-web-1280x720.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "ldi40j"
    ]
   },
   {
@@ -5053,146 +5195,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1hq9bh8"
-   ]
-  },
-  {
-   "id": "gh-14lnlfx",
-   "kat": "Kıbrıs",
-   "b": "Onbeş Kasım Kıbrıs Üniversitesi'nden anlamlı seminer: Kıbrıs Türk Milli Mücadelesi konuşulacak",
-   "s": "21–25 Aralık Milli Mücadele ve Şehitler Haftası kapsamında düzenlenecek seminerde, Kıbrıs Türk halkının varoluş mücadelesi ve şehitlerin mirası ele alınacak.",
-   "p": [
-    "Onbeş Kasım Kıbrıs Üniversitesi, 21–25 Aralık Milli Mücadele ve Şehitler Haftası dolayısıyla özel bir etkinliğe ev sahipliği yapmaya hazırlanıyor. “Tarihten Geleceğe: Kıbrıs Türk Milli Mücadelesi ve Şehitlerimizin Mirası” başlığını taşıyan seminer, Kıbrıs Türk halkının tarihsel varoluş sürecini ve bu süreçten kalan mirası kapsamlı bir şekilde incelemeyi hedefliyor.",
-    "Etkinlik, 26 Aralık Cuma günü saat 10.30’da üniversite bünyesindeki Meral Tekin Birinci Konferans Salonu’nda gerçekleştirilecek. Üniversite yönetimi tarafından yapılan açıklamada, seminerin Kıbrıs Türk halkının geçmişine ışık tutacağı ve tarihi değerlerin korunması konusuna odaklanacağı belirtildi.",
-    "Seminerin moderatörlüğünü Onbeş Kasım Kıbrıs Üniversitesi Rektör Yardımcısı Doç. Dr. Barış Koyuncu üstlenecek. Oturumda konuşmacı olarak ise akademisyen, yazar ve eski Cumhurbaşkanlığı Özel Kalem Müdürü Dr. Çağın Zort, emekli KBB uzmanı, başhekim, eski milletvekili ve tarih araştırmacısı Dr. Hasan Topal ile emekli başhemşire ve hemşirelik hizmetleri uzmanı Fatma Duygulu yer alacak.",
-    "Programın bir diğer önemli bölümünde ise Dr. Ayten Salih Berkalp’e “Üstün Hizmet Ödülü” takdim edilecek. Ödül töreni ile birlikte, Kıbrıs Türk toplumuna hizmet etmiş isimlerin onurlandırılması amaçlanıyor.",
-    "Genç nesillere Kıbrıs Türk halkının varoluş mücadelesini ve şehitlerin bıraktığı tarihî mirası aktarmayı amaçlayan bu anlamlı etkinliğe, ülke genelindeki tüm liseler davet edildi. Organizasyon, öğrencilerin tarih bilincini geliştirmek ve milli mücadele ruhunu anlamalarını sağlamak adına önemli bir platform sunuyor."
-   ],
-   "n": [
-    "Kıbrıs Türk halkının tarihsel varoluş mücadelesinin genç nesillere doğru bir şekilde aktarılmasına katkı sağlar.",
-    "Milli Mücadele ve Şehitler Haftası’nın öneminin akademik ve tarihi bir perspektifle hatırlanmasına olanak tanır.",
-    "Toplumsal hafızanın korunması ve şehitlerin mirasına sahip çıkılması konusunda farkındalık oluşturur."
-   ],
-   "t": "2026-12-23T14:56:11.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.CihySNABHeWSyClmPMHZ8A&pid=News",
-   "gk": "Fotoğraf: Giynik Gazetesi",
-   "u": [
-    "14lnlfx"
-   ]
-  },
-  {
-   "id": "gn-11ebubw",
-   "kat": "Güney",
-   "b": "Portekiz'de yapay zeka destekli siber saldırılar nedeniyle alarm durumu",
-   "s": "Portekiz, yapay zeka kullanan siber saldırıların artması ve devlet bankası Caixa Geral de Depositos'un hedef alınması üzerine Siber Kriz Ofisi'ni teyakkuza geçirdi.",
-   "p": [
-    "Portekiz hükümeti, yapay zeka teknolojilerinden yararlanan siber saldırılardaki ani artış nedeniyle Siber Kriz Ofisi'ni hazırlık durumuna getirdi. Büyük ölçekli siber olaylara ulusal düzeyde müdahale eden bu kurum, artan tehditler karşısında koordinasyonu sağlamakla görevlendirildi.",
-    "Söz konusu karar, Bakan Antonio Leitao Amaro başkanlığında toplanan Üst Düzey Siber Güvenlik Konseyi'nde alındı. Toplantıya, ülkedeki siber güvenlikten sorumlu tüm ulusal kurumların temsilcileri katılım sağladı.",
-    "Harekete geçilmesindeki temel neden, 20 Aralık tarihinde ülkenin en büyük bankası olan devlet bankası Caixa Geral de Depositos'a düzenlenen siber saldırı oldu. Bu saldırı nedeniyle banka, internet sitesine ve mobil uygulamasına erişimi geçici olarak durdurmak zorunda kaldı.",
-    "Uygulamaya konulan 'Hazırlık Durumu', Portekiz'in siber tehditlere karşı oluşturduğu üç aşamalı ulusal planın ikinci seviyesini oluşturuyor ve 'Kriz Durumu'ndan hemen önce geliyor. Bu aşama; güvenlik otoriteleri tarafından daha sıkı bir izleme, tehditler hakkında hızlı bilgi paylaşımı ve kritik kurumların olası saldırılara karşı önleyici tedbirler almasını kapsıyor.",
-    "Hükümet yetkilileri, özellikle son haftalarda siber tehdit ortamının ciddi şekilde kötüleştiğini vurguladı. Hem olay sayısında hem de saldırganların sistem açıklarını kullanma hızında çok keskin bir artış gözlemlendiği belirtildi.",
-    "Yapılan açıklamada, yapay zeka araçlarının saldırganlara büyük bir avantaj sağladığı ifade edildi. Bu araçların, sistemlerdeki zayıf noktaların tespit edilmesini ve istismar edilmesini hızlandırdığı, bu durumun savunma mekanizmalarının tepki verme kapasitesini zorladığı kaydedildi."
-   ],
-   "n": [
-    "Yapay zeka destekli saldırıların, geleneksel savunma yöntemlerini aşacak hızda geliştiğini göstermesi açısından kritik bir örnek teşkil ediyor.",
-    "Devlet bankası gibi kritik altyapıların hedef alınması, dijital güvenlik önlemlerinin ulusal güvenlik için ne kadar hayati olduğunu ortaya koyuyor."
-   ],
-   "t": "2026-12-23T14:53:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/579473/kybernoepithesh_kybernoasfalia.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-11ebubw"
-   ]
-  },
-  {
-   "id": "gh-lvqp8q",
-   "kat": "Kıbrıs",
-   "b": "Ercan Havalimanı işletmecisi Terminal Yapı, Taşyapı için iflas davası açtı",
-   "s": "Ercan Havalimanı ihalesini birlikte kazanan iki ortaktan Terminal Yapı, Emrullah Turanlı'nın sahibi olduğu Taşyapı İnşaat'a karşı doğrudan iflas talebiyle dava süreci başlattı.",
-   "p": [
-    "İstanbul 3. Asliye Ticaret Mahkemesi, Terminal Yapı ve Ticaret A.Ş. tarafından Emrullah Turanlı’nın sahibi olduğu Taşyapı İnşaat Taahhüt Sanayi ve Ticaret A.Ş. aleyhine açılan davayı gündemine aldı. 17 Aralık 2026 tarihli mahkeme ilanına göre, İcra ve İflas Kanunu’nun 177’nci maddesi uyarınca doğrudan iflas talebiyle başlatılan hukuki süreç Milliyet Gazetesi’nde yayımlanan ilanla kamuoyuna duyuruldu.",
-    "2026/1948 esas numarası ile kayıt altına alınan davanın ilk duruşma tarihi belli oldu. Mahkeme, tarafların katılımıyla gerçekleşecek olan duruşmanın 1 Nisan 2027 tarihinde, saat 14.20’de İstanbul’da yapılmasına karar verdi.",
-    "Söz konusu dava süreci, Başbakan Ünal Üstel’in 17 Aralık 2026 tarihinde yaptığı borç açıklamalarının ardından dikkatleri üzerine çekti. Üstel, Taşyapı ve T&T Havalimanı İşletmeciliği adına 23 Ekim 2025 tarihinde ayrı ayrı borç tahakkuk ettirildiğini ve bu tutarların tahsil edilmesi amacıyla Vergi Dairesi’ne iletildiğini belirtmişti. Başbakan, Taşyapı’nın borçlarının euro cinsinden hesaplandığını ve yasal tahsilat süreçlerinin devreye alındığını ifade etmişti.",
-    "Başbakan Ünal Üstel, borçların ödenmemesi durumunda yaşanacak gelişmelere dair de uyarıda bulunmuştu. Üstel, 23 Kasım 2026 tarihinde T&T Havalimanı İşletmeciliği’ne resmi bir yazı gönderildiğini ve borçların ödenmemesi halinde haciz işlemlerinin başlatılacağını bildirmişti.",
-    "Ercan Havalimanı’nın 25 yıllık işletme hakkını kapsayan ihale, 2012 yılında Emrullah Turanlı’ya ait Taşyapı İnşaat ile Terminal Yapı’nın ortaklığıyla kazanılmıştı. Ocak 2013 tarihinde işletme hakkı, bu iki şirketin ortak girişimi olan T&T Havalimanı İşletmeciliği’ne devredilmişti. Terminal Yapı’nın ortağı olduğu T&T ile Taşyapı arasında yaşanan bu iflas davasının, havalimanı işletmeciliği üzerindeki etkileri yakından takip ediliyor."
-   ],
-   "n": [
-    "Ercan Havalimanı'nın işletme ortakları arasındaki hukuki ihtilaf, havalimanının gelecekteki yönetim yapısını doğrudan etkileyebilir.",
-    "Devletin alacakları ve şirketlerin iflas süreçleri, havalimanı işletmeciliğinde ciddi bir belirsizlik ortamı yaratıyor.",
-    "İflas davası ve haciz uyarıları, havalimanı operasyonlarının sürdürülebilirliği açısından kritik bir dönemeç teşkil ediyor."
-   ],
-   "t": "2026-12-23T14:44:52.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/52e71ade-390d-44fb-8125-ec220aca507c.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "lvqp8q"
-   ]
-  },
-  {
-   "id": "gn-1bs2alx",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yabancı uyruklu vatandaşlar için dijital ehliyet dönemi başladı",
-   "s": "Güney Kıbrıs'ta kalıcı olarak ikamet eden yabancı uyruklu kişiler, artık hükümetin Dijital Vatandaş uygulaması üzerinden dijital ehliyetlerini alabiliyor.",
-   "p": [
-    "Güney Kıbrıs'ta kalıcı ikamet izni bulunan yabancı uyruklu vatandaşlar için yeni bir dijital hizmet hayata geçirildi. Hükümet tarafından geliştirilen Dijital Vatandaş uygulaması, artık yabancıların dijital ehliyetlerini mobil cihazlarına tanımlamalarına olanak tanıyor.",
-    "Bu hizmetten, geçerli bir ikamet belgesine ve sürüş ehliyetine sahip olan hem Avrupa Birliği vatandaşları hem de üçüncü ülke vatandaşları yararlanabiliyor. Uygulama, geniş bir kullanıcı kitlesine dijitalleşme kolaylığı sunmayı hedefliyor.",
-    "Dijital ehliyet başvurusunda bulunmak isteyen kullanıcıların izlemesi gereken belirli bir prosedür bulunuyor. Kullanıcıların, ehliyet talebinde bulunmadan önce, ikamet belgelerinin dijital bir kopyasını uygulama üzerinden temin etmeleri zorunlu tutuluyor.",
-    "Rum Araştırma, İnovasyon ve Dijital Politika Bakan Yardımcılığı tarafından yapılan açıklamada, hizmete erişim için gerekli olan teknik şartlar da belirtildi. Buna göre, kullanıcıların dijital ehliyet hizmetinden faydalanabilmeleri için doğrulanmış bir CY Login hesabına sahip olmaları gerekiyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta ikamet eden yabancı uyruklu kişilerin resmi belgelerine dijital ortamda erişimini kolaylaştırıyor.",
-    "Dijital Vatandaş uygulaması üzerinden sunulan bu hizmet, bürokratik süreçleri hızlandırarak fiziksel belge taşıma zorunluluğunu azaltıyor."
-   ],
-   "t": "2026-12-23T14:40:32.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/07/driver-7424134_1920.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1bs2alx"
-   ]
-  },
-  {
-   "id": "gh-h1c5z",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Sigorta Dergisi 7. sayısıyla okurlarıyla buluştu",
-   "s": "Kurumsal yayıncılık faaliyetlerine devam eden Kıbrıs Sigorta, dergisinin yedinci sayısını yayımlayarak okuyucularının beğenisine sundu.",
-   "p": [
-    "Kıbrıs Sigorta, kurumsal yayıncılık çalışmaları kapsamında hazırladığı dergisinin yeni sayısını okuyucularıyla paylaştı. Yayın yolculuğuna 7. sayı ile devam eden dergi, sektörel gelişmeleri ve kurumsal içerikleri takip edenler için hazırlandı.",
-    "Yeni sayısıyla birlikte okuyucularına keyifli bir okuma deneyimi sunmayı hedefleyen dergi, içeriğiyle dikkat çekiyor. Yayın, kurumun faaliyetlerini ve sektöre dair güncel bilgileri geniş bir yelpazede ele alıyor.",
-    "Kıbrıs Sigorta Dergisi’nin 7. sayısına ulaşmak isteyen okuyucular, dijital yayın platformu üzerinden erişim sağlayabiliyor. Dergi, tüm okuyucular için ücretsiz olarak kullanıma sunulmuş durumda.",
-    "Derginin yeni sayısını incelemek ve dijital ortamda okumak isteyenler, kurumun sunduğu bağlantı üzerinden yayına ulaşabiliyor. Okuyucular, ilgili bağlantıya tıklayarak derginin tamamını görüntüleyebiliyor."
-   ],
-   "n": [
-    "Sektörel gelişmeleri ve kurumsal yayıncılık faaliyetlerini takip etmek isteyenler için güncel bir kaynak sunuyor.",
-    "Dijital platform üzerinden ücretsiz erişim imkanı sayesinde geniş bir okuyucu kitlesine kolay ulaşım sağlıyor."
-   ],
-   "t": "2026-12-23T14:37:52.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/70772829-91e9-4cb7-adb7-aa4863c2e33f.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "h1c5z"
-   ]
-  },
-  {
-   "id": "gn-cg8uxq",
-   "kat": "Güney",
-   "b": "Aşilidis: EVKAF'ın kapalı Maraş üzerindeki iddiası artık geçerli değil",
-   "s": "Hukukçu Aşilidis, K.V. Mediterranean Tours Ltd davasının sonuçlanmasıyla, EVKAF'ın kapalı Maraş'ın kendisine ait olduğu yönündeki iddiasının çürütüldüğünü belirtti.",
-   "p": [
-    "Hukukçu Aşilidis Dimitriadis, K.V. Mediterranean Tours Ltd davası üzerinden yaptığı açıklamada, EVKAF'ın kapalı Maraş bölgesinin kendisine ait olduğu yönündeki iddiasının artık hukuki bir dayanağının kalmadığını ifade etti. 22 yıllık bir sürecin ardından şirketin haklı bulunduğunu belirten Dimitriadis, mülkiyetten feragat karşılığında tazminatların tahsil edildiğini duyurdu.",
-    "Dimitriadis, davanın geçmişine dair verdiği bilgilerde, sürecin 2004 yılında Loizidu modeli temelinde Avrupa İnsan Hakları Mahkemesi'ne (AİHM) yapılan başvuruyla başladığını anlattı. 2010 yılında AİHM'in Dimopulos kararı sonrasında bu başvuruların reddedildiğini ve şirketin Türkiye'deki Taşınmaz Mal Komisyonu'na (TMK) başvurduğunu belirtti.",
-    "Sürecin uzaması nedeniyle 2017 yılında AİHM'e tekrar başvurduklarını kaydeden Dimitriadis, EVKAF'ın sürece müdahil olma çabalarına karşı şikayette bulunduklarını söyledi. 2025 yılında AİHM'in bir ihlal olduğuna karar verdiğini ve tazminat konusunu tarafların anlaşmasına bıraktığını, anlaşma sağlanamaması durumunda ise mahkemenin tazminat miktarını belirleyeceğini açıkladı.",
-    "Dimitriadis, bu aşamada Türkiye'nin hem AİHM hem de TMK'daki davayı sonlandırmak için 12,6 milyon euro teklif ettiğini, yapılan müzakereler sonucunda bu rakamın 14 milyon euroya çıkarıldığını belirtti. Dimitriadis, \"Önemli olan, bu kararla Türkiye'nin bizzat kendisinin, kapalı Maraş'ın EVKAF'a ait olduğu argümanını çürütmesidir. Kendisinin EVKAF'a ait olduğunu iddia ettiği bir yer için neden 14 milyon euro ödesin? Dolayısıyla Güney Kıbrıs'ın mülkiyet tapuları tanınmış oldu\" dedi.",
-    "EVKAF, 2016 yılı civarında Osmanlı dönemine ait Abdullah Paşa, Lala Mustafa Paşa ve Bilal Ağa vakıfları ile 1878 Osmanlı-İngiliz anlaşmasını gerekçe göstererek, İngiliz sömürge döneminde Rumlara yapılan toprak devirlerinin yasa dışı olduğunu iddia etmeye başlamıştı. 2019 yılında dönemin EVKAF Müdürü İbrahim Fatih Benter, kapalı bölgedeki mülklerin kaydını tutmaya başlamış ve TMK ile AİHM'deki Rum başvurularına hukuki müdahalelerde bulunmuştu."
-   ],
-   "n": [
-    "Kapalı Maraş'taki mülkiyet iddialarının hukuki zeminini sarsan önemli bir emsal teşkil ediyor.",
-    "Türkiye'nin tazminat ödemeyi kabul etmesi, EVKAF'ın vakıf mülkiyeti tezine karşı bir çelişki olarak değerlendiriliyor.",
-    "Mülk sahiplerinin bireysel hak arama süreçlerinin sonuç alabileceğini gösteren bir örnek oluşturuyor."
-   ],
-   "t": "2026-12-23T14:33:14.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/varosi-katexomena.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-cg8uxq"
    ]
   }
  ]
