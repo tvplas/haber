@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-24T13:06:25.933Z",
+ "guncel": "2026-12-24T13:22:38.266Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-az7j9n",
+   "kat": "Güney",
+   "b": "Gazeteci Ali Kişmir davasında Anayasa Mahkemesi'nden emsal karar",
+   "s": "Güney Kıbrıs'taki Rum basınında yer alan habere göre, Kuzey Kıbrıs'ta gazeteci Ali Kişmir'in yargılanmasına dayanak olan ve 10 yıla kadar hapis öngören yasa maddesi 'anayasaya aykırı' bulundu.",
+   "p": [
+    "Kuzey Kıbrıs'taki 'Anayasa Mahkemesi', gazeteci ve Basın-Sen Başkanı Ali Kişmir'in yargılanmasına temel teşkil eden 'Askeri Suç ve Cezalar Yasası'ndaki bir maddeyi anayasaya aykırı bularak iptal etti. Söz konusu yasa maddesi, 10 yıla kadar hapis cezası öngörüyordu. Mahkeme, bu düzenlemenin suçun unsurları bakımından belirsiz olduğuna ve tanımlanan eylemin askeri suç niteliği taşımadığına hükmetti.",
+    "Ali Kişmir, 15 Ağustos 2020 tarihinde sosyal medya hesabında yayımladığı bir makale nedeniyle 'güvenlik kuvvetleri' yönetiminin manevi şahsiyetine hakaret ve iftira atmakla suçlanıyordu. Söz konusu makale, Girne'deki 'Beyaz Ev' adlı askeri tesiste gerçekleşen gizli bir toplantıyı konu alıyordu. Toplantıya dönemin UBP yetkilileri, Türkiye'nin o dönemki büyükelçisi ve 'güvenlik kuvvetleri komutanı' katılmış, gündemde ise 2020 'cumhurbaşkanlığı seçimleri' öncesindeki parti içi süreçler yer almıştı.",
+    "Lefkoşa 'Kaza Mahkemesi', savunmanın talebi üzerine 20 Ocak 2025 tarihinde davanın anayasaya uygunluğunun incelenmesi için dosyayı 'Anayasa Mahkemesi'ne havale etmişti. Mahkeme, 'Askeri Suç ve Cezalar Yasası'nın 26. maddesinin, anayasanın 18. maddesi ve 156. maddesinin 2. fıkrasına aykırı olduğuna karar verdi. Kararın ardından Kişmir'in avukatı Cemre İptçiler, mahkemenin ilgili düzenlemeyi belirsiz ve muğlak bulduğunu belirterek, bu kararın ceza davasının seyrini değiştirdiğini ifade etti.",
+    "Basın-Sen avukatı Cansu Nazlı ise kararı basın ve ifade özgürlüğü adına tarihi bir gelişme olarak nitelendirdi. Nazlı, 'Kanunsuz suç ve ceza olmaz' ilkesine vurgu yaparak, bir vatandaşın yasayı okuduğunda neyin suç olduğunu anlayabilmesi gerektiğini belirtti. Mahkemenin, suç unsurlarındaki belirsizliğin yasallık ilkesini ihlal ettiğini ve eylemin askeri suç olarak düzenlenemeyeceğini tespit ettiğini kaydetti.",
+    "Kıbrıs Türk Gazeteciler Birliği Başkanı Ayşemden Akın, Kişmir'in 5 yılı aşkın süredir yargılandığını hatırlatarak, yeni dönemde basın özgürlüğü için somut adımlar atılması gerektiğini söyledi. Akın, gazetecilerin haber yaptıkları veya makale yazdıkları için yargılanmadığı, aksine haber konusu olan meselelerin araştırıldığı bir düzenin kurulması çağrısında bulundu. Ali Kişmir ise bu kararın sadece kendisi için değil, toplumun ifade özgürlüğü için bir kazanım olduğunu vurguladı.",
+    "Kişmir, beklenen yeni hükümete seslenerek ceza yasasında değişikliğe gidilmesi ve iftira ile hakaret suçlarının kaldırılması çağrısını yineledi. Hükümetin bu konuda gerekli çoğunluğa sahip olduğunu belirten Kişmir, demokratikleşme adına bu yasal düzenlemelerin bir an önce yapılmasını beklediklerini ifade etti. Gazeteci örgütleri, bu sürecin takipçisi olacaklarını ve yasal değişiklikler için mücadeleye devam edeceklerini açıkladı."
+   ],
+   "n": [
+    "Gazetecilerin ifade özgürlüğü üzerindeki yasal baskıların yargı kararıyla sınırlandırılması açısından emsal teşkil ediyor.",
+    "Askeri yasaların sivil gazetecilik faaliyetlerine karşı bir araç olarak kullanılmasına yönelik hukuki bir engel oluşturuyor.",
+    "Kuzey Kıbrıs'taki ceza yasalarının güncellenmesi ve basın özgürlüğü lehine reform yapılması için siyasi bir zemin hazırlıyor."
+   ],
+   "t": "2026-12-24T13:11:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579868/ali_kishmir.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-az7j9n"
+   ]
+  },
   {
    "id": "gn-ywzid2",
    "kat": "Güney",
@@ -5178,30 +5203,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-860f69"
-   ]
-  },
-  {
-   "id": "gn-1s0e7ur",
-   "kat": "Güney",
-   "b": "Şap hastalığı nedeniyle ihracatçı firmalara 1 milyon Euro destek",
-   "s": "Rum Yönetimi Bakanlar Kurulu, şap hastalığı kısıtlamaları nedeniyle zarar gören hayvansal ürün ihracatçısı firmalara 1 milyon Euro tutarında hibe desteği verilmesini onayladı.",
-   "p": [
-    "Rum Yönetimi Bakanlar Kurulu, Çarşamba günü gerçekleştirdiği toplantıda, Güney Kıbrıs'ta görülen şap hastalığı vakaları nedeniyle ekonomik kayba uğrayan hayvansal ürün ihracatçısı işletmeleri desteklemek amacıyla 1 milyon Euro bütçeli bir hibe programını onayladı.",
-    "Rum Enerji, Ticaret ve Sanayi Bakanı Mihalis Damianu, toplantı sonrasında yaptığı açıklamada, programın temel hedefinin Avrupa Birliği üyesi devletlere ve üçüncü ülkelere yönelik ihracatın askıya alınması sonucu oluşan net kâr kaybının telafi edilmesi olduğunu belirtti.",
-    "Söz konusu destek programı, şap hastalığı nedeniyle uygulanan kısıtlayıcı önlemlerden etkilenen hayvansal ürünlerin ihracatıyla uğraşan, ölçeği fark etmeksizin tüm Güney Kıbrıs merkezli işletmeleri kapsıyor.",
-    "Mali yardım, Avrupa Birliği'nin 'de minimis' (küçük ölçekli yardımlar) tüzüğü çerçevesinde verilecek olup, sadece net kâr kaybını karşılamayı hedefliyor; gelir kaybı ise bu kapsamın dışında tutuluyor.",
-    "Bakan Damianu, konuya ilişkin yaptığı açıklamada, 'Özellikle, başka herhangi bir kamu hibesi veya sigorta tazminatına erişimi olmayan net kâr kaybı kısmını kapsayacaktır' ifadesini kullandı.",
-    "Net kâr kaybının hesaplanmasında her bir işletmenin mali verileri dikkate alınacak olup, temel şart kaybın doğrudan şap hastalığı vakalarıyla bağlantılı olmasıdır. Programın kapsadığı azami dönem ise 19 Şubat 2026 ile 19 Kasım 2026 tarihleri arasını içermektedir."
-   ],
-   "n": [
-    "Şap hastalığı nedeniyle ihracatı duran firmaların finansal sürdürülebilirliğinin korunması amaçlanıyor.",
-    "Hibe desteği, doğrudan kâr kaybını hedefleyerek işletmelerin yaşadığı ekonomik daralmayı hafifletmeyi hedefliyor."
-   ],
-   "t": "2026-12-23T13:38:36.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/afthodis-pyretos.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1s0e7ur"
    ]
   }
  ]
