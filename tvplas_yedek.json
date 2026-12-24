@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-24T11:23:32.470Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-24T11:40:19.655Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-1fgnnf8",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Noel'de ılık hava bekleniyor, pazar günü hava bozacak",
+   "s": "Güney Kıbrıs'ta Noel döneminde mevsim normallerinin üzerinde sıcaklıklar etkili olurken, pazar gününden itibaren yağış ve fırtınalı havanın gelmesi bekleniyor. Meteoroloji yetkilisi Panayiotis Muskos, hava durumuna ilişkin güncel tahminleri paylaştı.",
+   "p": [
+    "Meteoroloji yetkilisi Panayiotis Muskos, perşembe günü yaptığı açıklamada, Noel döneminin genel olarak hoş ve ılık sıcaklıklarla geçeceğini bildirdi. Muskos, bölgeyi etkisi altına alan sıcak hava kütlesi nedeniyle Noel arifesinde ve Noel gününde sıcaklıkların yüksek seyretmeye devam edeceğini dile getirdi.",
+    "Noel günü gökyüzündeki bulutluluğun artacağını belirten Muskos, gün içerisinde yağmur geçişlerinin görülebileceğini aktardı. Fırtına çıkma ihtimalinin düşük olmasına karşın tamamen göz ardı edilemeyeceğini ifade eden yetkili, yağış ihtimaline rağmen sıcaklıkların mevsimine göre oldukça elverişli kalacağını vurguladı.",
+    "Hafta sonu hava durumundaki değişime işaret eden Muskos, cumartesi günü yerel yağışların beklendiğini, asıl değişimin ise pazar ve pazartesi günleri yaşanacağını söyledi. Bu iki gün boyunca Güney Kıbrıs'ın birçok bölgesinde sağanak yağış ve fırtınaların etkili olması öngörülürken, cumartesiden itibaren sıcaklıkların kademeli şekilde düşerek mevsim normallerine gerileyeceği kaydedildi.",
+    "Rüzgar şiddetine ilişkin soruları da yanıtlayan meteoroloji yetkilisi, Noel arifesinde kuzeydoğu yönünden 4 ila yer yer 5 bofor kuvvetinde rüzgar eseceğini bildirdi. Muskos, bu seviyedeki rüzgarların gevşek veya sabitlenmemiş bazı nesneleri sürükleyebileceğini, öte yandan çalı, kuru ot ve benzeri hafif cisimlerin daha düşük rüzgar hızlarında bile uçuşabileceğini hatırlattı.",
+    "Yılbaşı haftasına dair tahminlerin şu aşamada kesinlik taşımadığını vurgulayan Muskos, pazar ve pazartesi günü etkili olacak yoğun hava kütlesinin salı gününden itibaren etkisini yitirmesinin beklendiğini belirtti. Gelecek haftanın sonuna doğru oluşabilecek hava olaylarının ise çok daha münferit ve yerel düzeyde kalacağı tahmin ediliyor."
+   ],
+   "n": [
+    "Noel döneminde sıcaklıkların mevsim normallerinin üzerinde seyretmesi bekleniyor.",
+    "Pazar gününden itibaren başlayacak sağanak ve fırtına ile sıcaklıklar kademeli olarak mevsim normallerine düşecek.",
+    "Noel arifesinde 5 bofora kadar çıkabilecek rüzgarlar nedeniyle uçabilecek hafif nesnelere karşı dikkatli olunması öneriliyor."
+   ],
+   "t": "2026-12-24T11:32:54.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/03/vroxes-arxeio-1103.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1fgnnf8"
+   ]
+  },
+  {
+   "id": "gn-2nccgw",
+   "kat": "Güney",
+   "b": "Demans hastalarının hastane sürecinde küçük müdahalelerle büyük fark yaratılabilir",
+   "s": "Demans hastalarının hastaneye yatışı sırasında yaşanan oryantasyon kaybı ve davranış değişiklikleri, doğru müdahalelerle yönetilebilir.",
+   "p": [
+    "Demans hastaları için hastaneye yatış süreci, alışık oldukları referans noktalarının kaybı anlamına gelebilir. Farklı bir oda, tanımadıkları yüzler, uyku düzenindeki değişimler ve günlük rutinlerin kesintiye uğraması, bu hastalar üzerinde ciddi bir stres faktörü oluşturmaktadır.",
+    "İngiliz Ulusal Sağlık ve Klinik Mükemmeliyet Enstitüsü'nün (NICE) yayımladığı kılavuzlara göre, demans hastaları hastanede kaldıkları süre boyunca 'deliryum' olarak bilinen akut konfüzyonel durum geliştirme konusunda yüksek risk altındadır. Bu durumun önlenmesi, günlük hemşirelik bakımına entegre edilebilecek bir dizi kişiselleştirilmiş müdahaleyi gerektirmektedir.",
+    "Sağlık profesyonellerinin, sessiz kalan hastaların her zaman iyi hissettiği yanılgısına düşmemeleri gerekmektedir. Özellikle deliryumun, zamanında teşhis edilemeyebilecek olan 'hipoaktif' yani düşük aktiviteli formuna karşı özel bir dikkat gösterilmesi hayati önem taşımaktadır.",
+    "Aniden içine kapanan, sorulara yanıt vermekte zorlanan, hareketliliği azalan veya iştah kaybı yaşayan bir hasta, acil klinik değerlendirmeye ihtiyaç duyuyor olabilir. Bu tür davranışsal değişiklikler, doğrudan hastanın mevcut demans durumuna bağlanmamalı ve dikkatle incelenmelidir.",
+    "Hastanın yakınlarından alınacak bilgiler, kişinin normal davranış kalıplarından sapmaların tespit edilmesinde büyük rol oynamaktadır. Hastanın günlük rutinini korumak ve oryantasyonunu desteklemek, hastane sürecindeki olumsuz etkileri en aza indirmek için temel adımlar olarak öne çıkmaktadır."
+   ],
+   "n": [
+    "Demans hastalarının hastane ortamında yaşadığı deliryum riskini azaltmak için kritik uyarılar içerir.",
+    "Hasta yakınlarının ve sağlık çalışanlarının, hastadaki davranış değişikliklerini nasıl yorumlaması gerektiğine dair rehberlik eder."
+   ],
+   "t": "2026-12-24T11:30:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/asthenis-anoia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-2nccgw"
+   ]
+  },
   {
    "id": "gn-1x0qm75",
    "kat": "Güney",
@@ -5154,53 +5201,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-125z65x"
-   ]
-  },
-  {
-   "id": "gn-1mle5gl",
-   "kat": "Güney",
-   "b": "Elektrikli ısıtıcıların cilt üzerindeki etkileri ve dikkat edilmesi gerekenler",
-   "s": "Kış aylarında ısınmak için kullanılan elektrikli ısıtıcıların uzun süreli kullanımı, ciltte kalıcı hasarlara ve yanıklara yol açabiliyor.",
-   "p": [
-    "Kış aylarında evlerde ısınmak amacıyla elektrikli ısıtıcıların karşısında uzun süre vakit geçirmek yaygın bir alışkanlık haline geldi. Ancak bu ısı kaynaklarına uzun süre maruz kalmanın vücut üzerinde ne gibi etkileri olduğu ve bu durumun ne kadar güvenli olduğu konusu önem taşıyor.",
-    "Isıtıcıların cilt üzerindeki etkileri sadece sıcak yüzeylerle doğrudan temas sonucu oluşan yanıklarla sınırlı değildir. Isıya sık ve uzun süreli maruz kalmak, doğrudan yanık oluşturacak kadar şiddetli olmasa bile 'termal eritem' (erythema ab igne) olarak bilinen bir cilt rahatsızlığına yol açabilir.",
-    "Bu rahatsızlık başlangıçta ağ benzeri bir kızarıklık şeklinde ortaya çıkar. Tekrarlayan maruziyetler sonucunda ise cilt renginde değişimler, kahverengi lekeler, kaşıntı, yanma hissi ve ciltte incelme gibi belirtiler gözlemlenebilir.",
-    "Böyle bir durumda ısı kaynağından uzaklaşmak şarttır. Eğer ciltteki lezyonlar devam ederse veya iyileşmeyen yaralar oluşursa, mutlaka bir dermatolog tarafından muayene edilmek gerekir.",
-    "Isıtıcıların kullanımı sırasında özellikle bazı grupların daha dikkatli olması gerekmektedir. Isıyı algılama veya ısı kaynağından zamanında uzaklaşma yeteneği düşük olan kişilerde yaralanma ve aşırı ısınma riski daha yüksektir.",
-    "İngiliz Ulusal Sağlık Sistemi (NHS) tarafından verilen talimatlara göre, yanık durumunda bölgenin soğutulması ve uygun şekilde müdahale edilmesi hayati önem taşır. Geniş veya derin yanıklar, yüz bölgesindeki yanıklar ve elektrik akımından kaynaklanan yaralanmalar acil tıbbi değerlendirme gerektirir. Ciddi durumlarda ise 112 acil çağrı hattı aranmalıdır."
-   ],
-   "n": [
-    "Isıtıcıların neden olduğu 'termal eritem' gibi cilt hastalıklarına karşı farkındalık sağlar.",
-    "Yanık durumunda yapılması gereken acil müdahaleler konusunda rehberlik eder.",
-    "Risk grubundaki bireylerin ısıtıcı kullanımı sırasında alması gereken önlemleri hatırlatır."
-   ],
-   "t": "2026-12-23T13:30:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/thermastra.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1mle5gl"
-   ]
-  },
-  {
-   "id": "gh-1t2egco",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de hükümeti kurma görevi CTP'ye verildi",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yeni hükümeti kurma çalışmaları kapsamında görev, Cumhuriyetçi Türk Partisi'ne (CTP) tevdi edildi.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'nde siyasi gündemin en önemli maddesi olan hükümet kurma süreciyle ilgili kritik bir gelişme yaşandı. 23 Aralık 2026 tarihinde yapılan resmi açıklamaya göre, yeni hükümeti kurma görevi Cumhuriyetçi Türk Partisi'ne (CTP) verildi.",
-    "Ülkedeki siyasi dengeler ve parlamentodaki temsil oranları göz önünde bulundurularak atılan bu adım, hükümet kurma çalışmalarının resmen başlamasını sağladı. CTP yönetimi, kendisine verilen bu görevi yerine getirmek üzere parti içi istişarelere ve olası koalisyon seçeneklerini değerlendirmeye başladı.",
-    "Siyasi çevreler, CTP'nin önümüzdeki günlerde diğer siyasi partilerle temas kurarak bir hükümet modeli üzerinde uzlaşı arayışına gireceğini öngörüyor. Hükümetin kurulması için gerekli olan çoğunluğun sağlanması adına yapılacak görüşmeler, ülkenin yakın gelecekteki yönetim yapısını belirleyecek.",
-    "Cumhuriyetçi Türk Partisi'nin hükümeti kurma sürecinde izleyeceği yol haritası ve diğer partilerle yürüteceği müzakereler, KKTC kamuoyu tarafından yakından takip ediliyor. Sürecin ilerleyişine dair resmi açıklamaların önümüzdeki günlerde devam etmesi bekleniyor."
-   ],
-   "n": [
-    "Ülkedeki siyasi istikrarın sağlanması ve yeni hükümetin kurulması süreci, KKTC'nin idari işleyişi açısından kritik bir öneme sahip.",
-    "Hükümet kurma çalışmaları, ülkenin önümüzdeki dönemdeki iç ve dış politika kararlarını doğrudan etkileyecek."
-   ],
-   "t": "2026-12-23T13:27:07.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.LmvXOE2P9GE-Uw_HXepF1g&pid=News",
-   "gk": "Fotoğraf: Stratejik Düşünce Enstitüsü",
-   "u": [
-    "1t2egco"
    ]
   }
  ]
