@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-24T08:41:18.024Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-24T08:53:54.307Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1wgftas",
+   "kat": "Güney",
+   "b": "Larnaka'da kafa kafaya çarpışma: 76 yaşındaki sürücü yaralandı",
+   "s": "Larnaka'nın Livadia bölgesinde meydana gelen trafik kazasında 76 yaşındaki sürücü yaralanırken, diğer sürücünün yasal sınırın çok üzerinde alkollü olduğu tespit edildi.",
+   "p": [
+    "Larnaka'nın Livadia ve Oroklin bölgesi yakınlarında Çarşamba günü öğleden sonra iki özel aracın karıştığı ciddi bir trafik kazası meydana geldi. Kafa kafaya çarpışma sonucu 76 yaşındaki bir sürücü araç içerisinde sıkıştı.",
+    "İtfaiye ekipleri saat 17:17 sularında iki itfaiye aracıyla olay yerine intikal etti. İtfaiye Basın Sözcüsü Andreas Kettis, kurtarma aracının da dahil olduğu müdahale sonucunda 76 yaşındaki sürücünün herhangi bir özel kurtarma ekipmanı kullanılmadan araçtan çıkarıldığını belirtti.",
+    "Olay yerinde sağlık ekiplerine teslim edilen yaralı, Larnaka Genel Hastanesi'ne kaldırıldı. Yapılan kontrollerde göğüs kafesinde kırıklar olduğu tespit edilen 76 yaşındaki sürücünün hastanede tedavi altına alındığı ve hayati tehlikesinin bulunmadığı açıklandı.",
+    "Kazaya karışan diğer aracın sürücüsü olan 40 yaşındaki şahsa polis tarafından alkol testi yapıldı. Yapılan ölçümde sürücünün 84 mikrogram alkollü olduğu, yasal sınırın ise 22 mikrogram olduğu belirlendi.",
+    "Alkol sınırını aşması nedeniyle 40 yaşındaki sürücü suçüstü yakalanarak gözaltına alındı. Kazanın meydana geliş koşullarıyla ilgili polisin başlattığı soruşturma devam ediyor."
+   ],
+   "n": [
+    "Trafikte alkollü araç kullanımının ciddi yaralanmalara yol açan kazalara neden olduğunu hatırlatır.",
+    "Bölgedeki trafik güvenliği ve sürücülerin alkol limitlerine uyumunun hayati önem taşıdığını vurgular."
+   ],
+   "t": "2026-12-24T08:28:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579743/shutterstock_2330146995.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1wgftas"
+   ]
+  },
+  {
+   "id": "gn-7ju5ta",
+   "kat": "Güney",
+   "b": "Baf'ta alkollü sürücü kazaya karıştı: Polise hakaret edip direndi",
+   "s": "Baf'ta 40 yaşındaki bir sürücü, 75 yaşındaki bir vatandaşın aracına çarptıktan sonra alkollü olduğu gerekçesiyle müdahale eden polislere hakaret ederek direniş gösterdi.",
+   "p": [
+    "Baf'ta meydana gelen olayda, 40 yaşındaki bir sürücü, önünde seyreden ve 75 yaşındaki bir vatandaşın kullandığı araca çarptı. Çarşamba akşamı saat 20.00 sularında Baf Belediyesi sınırları içerisinde gerçekleşen kazada, şans eseri herhangi bir yaralanma meydana gelmedi.",
+    "Olay yerine intikal eden polis ekipleri, 40 yaşındaki sürücünün sergilediği tutum ve alkollü olduğuna dair belirtiler üzerine inceleme başlattı. Sürücünün çevrede yarattığı huzursuzluk nedeniyle polis ekiplerinin müdahalesi zorunlu hale geldi.",
+    "Polis ekiplerine karşı hakaret içerikli ifadeler kullandığı belirtilen 40 yaşındaki şahıs, gözaltına alınmaya çalışıldığı sırada görevli memurlara direniş gösterdi. Şahsın bu tavrı üzerine suçüstü hükümleri gereği gözaltı işlemi gerçekleştirildi.",
+    "Sürücü, alkol kontrolü için nefes örneği vermeyi de reddetti. Bunun üzerine şahıs polis tarafından tutuklanarak gözetim altına alındı.",
+    "Olayla ilgili soruşturma Baf Merkez Polis Karakolu ve Baf Trafik Şubesi tarafından yürütülüyor. Sürücünün karıştığı çeşitli suçlarla ilgili yasal süreç devam ediyor."
+   ],
+   "n": [
+    "Trafik güvenliğini tehlikeye atan alkollü sürüş vakalarının ciddiyetini gözler önüne sermektedir.",
+    "Kamu görevlilerine karşı sergilenen direnme ve hakaret suçlarının yasal sonuçları hakkında bilgilendirici niteliktedir."
+   ],
+   "t": "2026-12-24T08:23:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579737/shutterstock_2412922585.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-7ju5ta"
+   ]
+  },
   {
    "id": "gn-hfrep1",
    "kat": "Güney",
@@ -26,6 +72,55 @@
    ]
   },
   {
+   "id": "gn-1rc5tss",
+   "kat": "Güney",
+   "b": "Limasol ve Baf'ta bayram süresince ücretsiz otopark uygulaması",
+   "s": "Limasol ve Baf belediyeleri, bayram dönemi boyunca şehir merkezlerindeki ticari alanlarda ücretsiz park imkanı sunulacağını duyurdu.",
+   "p": [
+    "Limasol Belediyesi, şehrin geleneksel ticaret merkezi bölgesinde 31 Aralık Perşembe gününe kadar ücretsiz park uygulamasına geçildiğini açıkladı. Bu düzenleme kapsamında, Andrea Themistokleous Caddesi üzerindeki otopark alanı hariç olmak üzere, tüm belediye otoparkları, parkometreler ve yol kenarındaki park cihazları günlük olarak ücretsiz kullanılabilecek.",
+    "Belediye yetkilileri, sürücüleri bu uygulamadan yararlanmaya davet ederken, aynı zamanda tüm vatandaşların hizmet alabilmesi adına araçların gün boyu aynı park yerlerini işgal etmemeleri konusunda ricada bulundu. Uygulamanın denetiminin belediyenin trafik zabıta birimi tarafından yapılacağı belirtilirken, sürücülerin kurallara ve trafik görevlilerinin yönlendirmelerine uymaları gerektiği hatırlatıldı.",
+    "Baf Belediyesi de benzer bir uygulamayı hayata geçirerek, şehrin geleneksel ticaret merkezi bölgesinde 6 Ocak 2027 Çarşamba gününe kadar ücretsiz park imkanı sağlanacağını duyurdu. Bu süreçte, yol kenarındaki park alanları hariç tutularak, tüm belediye otoparklarında araçlar için günlük ücretsiz park olanağı sunulacak.",
+    "Baf Belediyesi tarafından yapılan açıklamada, uygulamanın hayata geçirilmesi ve düzenin sağlanması sürecinin belediyenin trafik zabıta birimi tarafından yakından takip edileceği ifade edildi. Sürücülerin bayram dönemi boyunca bu imkandan faydalanırken trafik kurallarına riayet etmeleri önemle vurgulandı."
+   ],
+   "n": [
+    "Bayram alışverişi için şehir merkezine gidecek sürücülere maliyet avantajı sağlar.",
+    "Ücretsiz park alanlarının belirlenmesi, şehir merkezlerindeki trafik yoğunluğunun düzenlenmesine yardımcı olur.",
+    "Belediyelerin sunduğu bu hizmet, yerel esnafın desteklenmesi ve ticaretin canlanması açısından önem taşır."
+   ],
+   "t": "2026-12-24T08:11:18.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2022/12/xristougenna-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1rc5tss"
+   ]
+  },
+  {
+   "id": "gn-mrkzw",
+   "kat": "Güney",
+   "b": "Etek'ten kaçak yapılaşmaya karşı planlama değişikliği talebi",
+   "s": "Kıbrıs Teknik Odası (Etek), izinsiz inşaat yapanların gelecekteki projelerinin muafiyet yoluyla yasallaştırılmasının önünü kesmek için harekete geçti.",
+   "p": [
+    "Kıbrıs Teknik Odası (Etek), sunduğu bir muhtıra ile planlama izni olmaksızın inşaat yapan geliştiricilerin, gelecekteki projelerini muafiyetler aracılığıyla yasallaştırma imkanını kaybetmeleri gerektiğini talep etti. Etek, Planlama Muafiyet Kurulu'ndaki (Symepa) istisnaların kural haline gelme riski taşıdığını belirterek, bu suistimalleri durdurmak adına radikal değişiklikler önerdi. Önerilen yasak, yeni kurallar yayınlandıktan sonra başladığı kanıtlanan ve hiçbir zaman izin almamış projeleri kapsayacak.",
+    "Onaylanmış planlardan sapan geliştirmelerin ise incelenmeye devam edebileceği belirtildi. Etek Başkanı Konstantinos Konstantis tarafından imzalanan teklifler, 18 Aralık tarihinde Şehir Planlama Dairesi'ne iletildi. Bu adım, Baf'taki Cape Greco'da bulunan ve Natura 2000 koruma alanı içerisinde izinsiz inşa edilen manastırla ilgili Symepa'nın henüz nihai bir karara varmadığı bir dönemde geldi.",
+    "Symepa, Ekim ayında dört oya karşı bir oyla projeyi desteklemiş, Etek ise tek itiraz eden taraf olmuştu; ancak kurul daha sonra dosyayı yeniden açtı. Hem Çevre Dairesi hem de Şehir Planlama Dairesi, projenin reddedilmesi yönünde görüş bildirdi. Denetim Ofisi ise geçtiğimiz ay hükümeti Avrupa Komisyonu'na şikayet edip etmeyeceğini değerlendirdiğini açıkladı.",
+    "Denetim Ofisi, sonraki planların veya çalışmaların 'halihazırda işlenmiş yasadışı eylemleri meşrulaştırma mekanizması' olarak kullanılamayacağı konusunda uyardı. Etek ayrıca, büyük ve karmaşık projelerin genel mekansal planlar aracılığıyla muafiyet aramasının stratejik planlamayı etkilediğini savunarak buna karşı çıkıyor ve bu tür projelerin yerel planlar kapsamında değerlendirilmesi gerektiğini vurguluyor.",
+    "Etek'in diğer önerileri arasında kurul üyelerinden ikisinin kanıtlanmış uzmanlığa sahip olması, üyelerin kişisel veya profesyonel çıkar çatışmalarını beyan ederek görevden çekilmesi ve halka açık oturumların zorunlu hale getirilmesi yer alıyor. Ayrıca Symepa'nın başkan veya başkan yardımcısının, Etek başkanı veya yardımcısı olması öneriliyor. Öneriler arasında resmi raporlar için bağlayıcı süreler, muafiyet onaylarının uzatılmasının sona erdirilmesi ve önerilen maksimum konut taban alanının 200 metrekareden 190 metrekareye düşürülmesi de bulunuyor.",
+    "Kurul ile ilgili endişeler geçtiğimiz ay Rum Temsilciler Meclisi İçişleri Komitesi'nde gündeme geldi. Komitede, üç yıl içinde yapılan 294 muafiyet başvurusundan yaklaşık 200'ünün onaylandığı bilgisi paylaşıldı. Symepa Başkan Yardımcısı ve Etek temsilcisi Elena Hristodulu, net 'kırmızı çizgiler' çağrısında bulunarak, izinsiz inşaatlar için 'ivmenin en başından durdurulması gerektiğini' ifade etti.",
+    "Komite Başkanı ve AKEL milletvekili Aristo Damianu, 'Bir mülteci evindeki pergolayı veya odayı yıkamazsınız ama koruma altındaki alanlarda koca arazileri yutabilirsiniz' diyerek duruma tepki gösterdi. Buna karşılık DISY milletvekili Andreas Konstantinu ise manastırın 'ruhsatlandırılması gerektiği' konusunda ısrarcı oldu."
+   ],
+   "n": [
+    "Kaçak yapılaşmanın yasal boşluklar kullanılarak meşrulaştırılmasının önüne geçilmesi hedefleniyor.",
+    "Natura 2000 gibi koruma altındaki bölgelerin imara açılması riskine karşı denetim mekanizmalarının güçlendirilmesi amaçlanıyor.",
+    "Planlama süreçlerinde şeffaflığın artırılması ve uzman görüşünün karar mekanizmalarında daha etkili olması savunuluyor."
+   ],
+   "t": "2026-12-24T08:10:50.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/05/cape-greco-monastery.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-mrkzw"
+   ]
+  },
+  {
    "id": "gn-1q53nzh",
    "kat": "Güney",
    "b": "Baf Belediyesi'nin Noel konserinde Müzik Okulu öğrencileri ve opera sanatçıları sahne aldı",
@@ -46,6 +141,29 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1q53nzh"
+   ]
+  },
+  {
+   "id": "gn-19qxyz5",
+   "kat": "Güney",
+   "b": "Baf'ta şampuan şişesinde uyuşturucu operasyonu",
+   "s": "Baf'taki Polis Chrysochous karakolunda bir tutukluya uyuşturucu sokmaya çalışan 23 yaşındaki şahıs suçüstü yakalandı.",
+   "p": [
+    "Güney Kıbrıs'ın Baf bölgesinde bulunan Polis Chrysochous karakolunda dikkat çekici bir uyuşturucu girişimi engellendi. Çarşamba günü karakola gelen 23 yaşındaki bir şahıs, gözaltında tutulan bir kişiye uyuşturucu madde temin etmeye çalıştığı iddiasıyla tutuklandı.",
+    "Polis ekiplerinin verdiği bilgilere göre, 23 yaşındaki şahıs, karakolda tutulan 20 yaşındaki bir şahsı ziyaret etmek amacıyla karakola geldi. Söz konusu 20 yaşındaki şahsın, ülkede yasal olmayan yollarla ikamet ettiği gerekçesiyle gözaltında tutulduğu ve hakkında sınır dışı edilme kararı bulunduğu belirtildi.",
+    "Ziyaret sırasında polis memurları, 23 yaşındaki şahsın tutukluya verilmek üzere getirdiği kişisel eşyaları rutin bir kontrolden geçirdi. Yapılan detaylı inceleme sonucunda, bir şampuan şişesinin içerisine gizlenmiş vaziyette küçük bir plastik poşet bulundu. Poşetin içerisinde 0,45 gram ağırlığında cannabis olduğu tespit edildi.",
+    "Olay yerinde gözaltına alınan 23 yaşındaki şahıs, başlatılan soruşturma kapsamında tutuklu olarak cezaevine gönderildi. Şahsın emniyetteki işlemleri devam ederken, olayla ilgili soruşturma süreci de titizlikle yürütülüyor.",
+    "Soruşturma, Organize Suçlarla Mücadele Müdürlüğü (DAOE) bünyesinde faaliyet gösteren Baf Narkotik Şube Müdürlüğü (Ykan) tarafından sürdürülüyor. Ekipler, Polis Chrysochous karakolu ile iş birliği içerisinde olayın tüm detaylarını aydınlatmak için çalışmalarına devam ediyor."
+   ],
+   "n": [
+    "Karakol gibi yüksek güvenlikli alanlara uyuşturucu sokma girişimlerinin ciddiyetini gözler önüne seriyor.",
+    "Güvenlik güçlerinin tutuklu ve hükümlülere yönelik eşya kontrollerindeki hassasiyetin önemini vurguluyor."
+   ],
+   "t": "2026-12-24T07:57:35.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/police-arrest-handcuffs-5.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-19qxyz5"
    ]
   },
   {
