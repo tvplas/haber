@@ -1,7 +1,122 @@
 {
- "guncel": "2026-12-24T07:20:39.393Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-24T07:34:57.329Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-9tersf",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece denetimleri: 6 gözaltı ve 209 trafik cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen gece operasyonlarında çok sayıda trafik ihlali tespit edilirken, uyuşturucu ve alkol etkisi altında araç kullanan sürücüler yakalandı.",
+   "p": [
+    "Güney Kıbrıs'ta polis ekipleri tarafından Çarşamba gecesi gerçekleştirilen kapsamlı denetimlerde 6 kişi gözaltına alındı. Yapılan kontrollerde toplam 209 trafik ihlali kayıt altına alınırken, uyuşturucu testi uygulanan 3 sürücünün sonuçları pozitif çıktı.",
+    "Gözaltına alınan şahısların yasa dışı istihdam, sarhoşluk ve alkollü araç kullanma gibi çeşitli suçlardan şüpheli oldukları belirtildi. Emniyet güçleri, gece boyunca yürüttükleri operasyonlarda kamu düzenini bozduğu tespit edilen kişilere yönelik müdahalelerde bulundu.",
+    "Trafik denetimlerinde hız sınırını aşan sürücüler dikkat çekti; toplam 54 sürücüye hız ihlali nedeniyle ceza kesildi. Ayrıca polis ekipleri tarafından 105 sürücüye alkol testi uygulandı ve bu kontroller sonucunda 13 kişi hakkında alkollü araç kullanmaktan rapor tutuldu.",
+    "Gece boyunca süren operasyonlarda polis ekipleri toplam 455 aracı durdurarak denetledi. Yapılan kontrollerde 662 kişinin kimlik ve yasal durum sorgulaması gerçekleştirildi. Denetimler sırasında kurallara uymadığı belirlenen 5 araca ise el konularak yediemin otoparkına çekildi."
+   ],
+   "n": [
+    "Trafik güvenliğini tehdit eden alkollü ve uyuşturucu etkisinde araç kullanımına karşı denetimlerin sıkılaştırıldığını gösteriyor.",
+    "Yasa dışı istihdam ve trafik suçlarına yönelik operasyonların, bölgedeki genel güvenlik ve düzeni sağlama amacı taşıdığını ortaya koyuyor."
+   ],
+   "t": "2026-12-24T07:29:03.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/police2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-9tersf"
+   ]
+  },
+  {
+   "id": "gn-gyfhz2",
+   "kat": "Güney",
+   "b": "Strovolos'ta hatalı kurulan soba yangına neden oldu",
+   "s": "Güney Kıbrıs'ın Strovolos bölgesindeki bir evde, hatalı kurulum nedeniyle aşırı ısınan odun sobası yangın çıkardı.",
+   "p": [
+    "Güney Kıbrıs'ın Strovolos bölgesinde bulunan bir konutta, Çarşamba akşamı saatlerinde yangın meydana geldi. İtfaiye ekiplerinin yaptığı açıklamaya göre, yangının çıkış nedeni hatalı bir şekilde monte edilen odun sobasının aşırı ısınması olarak belirlendi.",
+    "Aşırı ısınan soba, çevresindeki ahşap tavan kısmının tutuşmasına yol açtı. İtfaiye ekipleri, yangının büyümeden kontrol altına alınmasıyla olası bir felaketin önüne geçildiğini belirtti.",
+    "İtfaiye Sözcüsü Andreas Kettis, sosyal medya hesabı üzerinden yaptığı paylaşımda, olaya müdahale etmek üzere iki itfaiye aracı ve ekiplerinin saat 19.21'de bölgeye sevk edildiğini duyurdu. Ekiplerin hızlı müdahalesi sayesinde yangın kısa sürede söndürüldü.",
+    "Olay sırasında evde bulunan sakinlerin herhangi bir zarar görmediği ve sağlık durumlarının iyi olduğu bildirildi. Evde yaşayan hiç kimsenin yangın nedeniyle hayati bir riskle karşı karşıya kalmadığı ifade edildi.",
+    "Yangın sonucunda evin tavanında maddi hasar meydana geldi. İtfaiye ekipleri, hasarın sobanın baca kısmını çevreleyen küçük bir ahşap bölümle sınırlı kaldığını açıkladı."
+   ],
+   "n": [
+    "Kış aylarında ısınma amaçlı kullanılan sobaların kurulumunda teknik standartlara uyulmasının hayati önem taşıdığını gösterir.",
+    "Hatalı montajın yangın riskini artırdığına dikkat çekerek, ev sahiplerini ısıtma sistemlerinin bakımı konusunda uyarmaktadır."
+   ],
+   "t": "2026-12-24T07:26:43.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/06/fire-brigade.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-gyfhz2"
+   ]
+  },
+  {
+   "id": "gn-14o7t64",
+   "kat": "Güney",
+   "b": "Baf'ta trafik kazası sonrası olaylı gözaltı",
+   "s": "Baf'ta bir trafik kazasına karışan 40 yaşındaki sürücü, polise hakaret edip alkol testini reddedince gözaltına alındı.",
+   "p": [
+    "Baf'ta Çarşamba günü saat 20:00'den kısa bir süre önce meydana gelen trafik kazası ve ardından gerçekleşen olaylı gözaltı süreci, bölgedeki polis ekiplerini harekete geçirdi. Yiannou Kranidioti Caddesi üzerinde seyir halinde olan 40 yaşındaki sürücü, henüz belirlenemeyen bir nedenle önünde ilerleyen 75 yaşındaki bir sürücünün kullandığı araca çarptı.",
+    "Kaza mahalline intikal eden polis ekipleri, 40 yaşındaki sürücünün çevrede huzursuzluk yarattığını ve alkollü olduğuna dair belirtiler gösterdiğini tespit etti. Şahıs, kontroller sırasında polis memurlarına yönelik hakaret içerikli sözler sarf etti.",
+    "Sürücü, polis ekiplerinin alkol kontrolü yapma talebini reddederek nefes örneği vermeyi kabul etmedi. Ekiplerin kendisini gözaltına alma girişimi sırasında ise 40 yaşındaki şahıs direnç gösterdi.",
+    "Polis memurlarının müdahalesi sonucunda şahıs etkisiz hale getirilerek gözaltına alındı. Kazaya karışan 75 yaşındaki diğer sürücüye yapılan alkol testinde ise herhangi bir alkol bulgusuna rastlanmadı.",
+    "40 yaşındaki sürücünün, kazanın meydana geliş koşullarının tam olarak aydınlatılması amacıyla gözaltında tutulmaya devam ettiği bildirildi."
+   ],
+   "n": [
+    "Trafik güvenliğini tehlikeye atan alkollü sürüş ve polise mukavemet vakalarının hukuki sonuçlarını göstermesi açısından önemlidir.",
+    "Kazaya karışan tarafların yasal süreçleri ve alkol testinin zorunluluğu konusundaki prosedürleri yansıtmaktadır."
+   ],
+   "t": "2026-12-24T07:23:24.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/astynomia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-14o7t64"
+   ]
+  },
+  {
+   "id": "gn-ekst9r",
+   "kat": "Güney",
+   "b": "Livadia'da kaza: Yasal sınırın dört katı alkollü sürücü tutuklandı",
+   "s": "Güney Kıbrıs'ın Livadia bölgesinde meydana gelen kafa kafaya çarpışmada, yasal sınırın yaklaşık dört katı alkollü olduğu belirlenen 40 yaşındaki sürücü gözaltına alındı; kazada 76 yaşındaki bir kişi yaralandı.",
+   "p": [
+    "Güney Kıbrıs'ın Livadia bölgesinde yaşanan trafik kazasında, yasal alkol sınırını neredeyse dört kat aşan 40 yaşındaki bir sürücü tutuklandı.",
+    "İki aracın kafa kafaya çarpışmasıyla sonuçlanan kaza, Çarşamba günü öğleden sonra saat 17.30'a çok az bir süre kala meydana geldi.",
+    "Olay yerine sevk edilen itfaiye ekipleri, araç içerisinde sıkışan 76 yaşındaki sürücüyü kurtararak hastaneye sevk etti.",
+    "Hastanede tedavi altına alınan yaşlı adamın göğüs kemiklerinde kırıklar olduğu bildirilirken, polis açıklamasına göre hayati tehlikesi bulunmuyor ve tedavisi sürüyor.",
+    "Kazaya karışan ikinci aracın 40 yaşındaki sürücüsüne olay yerinde alkol testi uygulandı.",
+    "Yapılan nefes alkolü testinde nihai sonucun 84 miligram çıktığı, bu rakamın 22 miligramlık yasal sınırın oldukça üzerinde olduğu belirlendi.",
+    "Polis ekipleri kazanın meydana geldiği kesin koşulları belirlemek üzere soruşturmayı sürdürüyor."
+   ],
+   "n": [
+    "Alkollü araç kullanımının trafikteki diğer sürücülerin ve yayaların hayatını nasıl doğrudan tehdit ettiğini göstermektedir.",
+    "Yasal sınırların çok üzerinde alkol alarak direksiyon başına geçen sürücülerin yol açtığı ciddi kazalara ve hukuki sonuçlarına dikkat çekmektedir."
+   ],
+   "t": "2026-12-24T07:22:56.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/police-copy.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-ekst9r"
+   ]
+  },
+  {
+   "id": "gn-hctkpp",
+   "kat": "Güney",
+   "b": "Limasol'daki bir kavşakta yangın paniği",
+   "s": "Limasol'da bulunan Ayios Athanasios kavşağında gece saatlerinde çıkan yangın bölgede kısa süreli paniğe yol açtı.",
+   "p": [
+    "Güney Kıbrıs'ın Limasol kentinde bulunan Ayios Athanasios kavşağında Çarşamba akşamı hareketli dakikalar yaşandı. Bölgede çıkan yangın, çevredeki vatandaşlar arasında huzursuzluğa neden oldu.",
+    "Polis birimlerinden yapılan açıklamaya göre, yangın saat 22:00 sularında meydana geldi. Söz konusu yangının, kavşak çevresinde bulunan atık maddelerin ateşe verilmesi sonucu başladığı belirtildi.",
+    "Olay anı, bölgeden geçmekte olan bir sürücü tarafından cep telefonu kamerasıyla kaydedildi. RoadReportCY isimli sayfada paylaşılan görüntülerde, alevlerin kavşağa giriş şeridinde yükseldiği görülüyor.",
+    "Görüntülerde, yangının devam ettiği esnada diğer araçların kavşaktan geçmeye devam ettiği fark ediliyor. Polis ekipleri, olayın çıkış nedenini ve sorumlularını belirlemek amacıyla soruşturma başlattı."
+   ],
+   "n": [
+    "Kavşak gibi yoğun trafik noktalarında meydana gelen bu tür olaylar, sürücülerin güvenliğini doğrudan tehlikeye atmaktadır.",
+    "Olayın kasıtlı olarak çıkarılmış olması, bölgedeki güvenlik önlemlerinin ve denetimlerin artırılması gerekliliğini gündeme getirmektedir."
+   ],
+   "t": "2026-12-24T07:11:17.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/Screenshot-2026-12-24-091004.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-hctkpp"
+   ]
+  },
   {
    "id": "gn-1m15ajl",
    "kat": "Güney",
@@ -5079,125 +5194,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1j97d8n"
-   ]
-  },
-  {
-   "id": "gn-1o1zizn",
-   "kat": "Güney",
-   "b": "Yeni bir pandemi riski mi var? MERS virüsü hakkında bilinenler ve COVID-19 ile farkları",
-   "s": "Çin'de görülen MERS vakaları ve bir hastanın hayatını kaybetmesi endişe yaratırken, uzmanlar virüsün bulaşma yolları ve COVID-19 ile kıyaslaması hakkında önemli açıklamalarda bulundu.",
-   "p": [
-    "Çin'de bildirilen MERS vakaları ve bir hastanın yaşamını yitirmesi, virüsün bulaşma kaynağı belirsiz olan vakaların da ortaya çıkmasıyla birlikte endişelere yol açtı. Özellikle seyahat geçmişi veya bilinen bir enfeksiyon kaynağıyla teması bulunmayan kişilerin hastalanması, sağlık otoritelerinin dikkatini çekti.",
-    "Avrupa Kıbrıs Üniversitesi Pediatri Bölümü Öğretim Üyesi ve Çocuk Sağlığı Uzmanı Dr. Zoi Dorotea Pana, MERS'in yeni bir virüs olmadığını ve koronavirüs ailesinin bir üyesi olduğunu belirtti. Orta Doğu Solunum Sendromu'na (MERS-CoV) neden olan bu virüs, temel olarak Orta Doğu bölgesiyle ilişkilendiriliyor.",
-    "Dr. Pana'ya göre virüsün ana hayvan rezervuarı develerdir ve bu hayvanlar virüsü insanlara bulaştırabilmektedir. Uzman, en çok endişe veren noktanın, bilinen bulaşma kaynaklarıyla net bir bağlantısı olmayan vakaların ortaya çıkması olduğunu vurguladı.",
-    "Dünya Sağlık Örgütü'nün bu durumu aydınlatmak ve bulaşma nedenlerini anlamak için detaylı bir araştırma yürüttüğünü ifade eden Dr. Pana, MERS'in yeni bir pandemiye dönüşme ihtimaline karşı mevcut veriler ışığında sakin olunması gerektiğini belirtti. MERS'in, COVID-19'a yol açan virüs kadar kolay bulaşmadığının altını çizdi.",
-    "Dr. Pana, virüsün temel özelliğinin alt solunum yollarında zatürre ve diğer ciddi komplikasyonlara yol açarak ağır hastalık tablosu yaratması olduğunu açıkladı. \"Bir tarafta daha düşük bulaşıcılık, diğer tarafta ise daha ağır seyreden bir hastalık tablosu var\" diyen uzman, durumun ciddiyetine dikkat çekti.",
-    "Dünya Sağlık Örgütü'nden gelecek değerlendirmelerin beklendiğini belirten Dr. Pana, ne yaşandığının tam olarak anlaşılması ve yayılma riskinin belirlenmesi için sürekli takip ve bilgilendirmenin hayati önem taşıdığını sözlerine ekledi."
-   ],
-   "n": [
-    "MERS virüsünün bulaşma yollarındaki belirsizliklerin, halk sağlığı açısından yeni bir risk oluşturup oluşturmadığını anlamak için kritik öneme sahiptir.",
-    "Virüsün COVID-19'dan farklı olarak daha ağır klinik tablolara yol açması, erken teşhis ve takip süreçlerinin önemini artırmaktadır."
-   ],
-   "t": "2026-12-23T11:50:52.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/zwi-dorothea-pana-kina-ios.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1o1zizn"
-   ]
-  },
-  {
-   "id": "gn-1jvmkzt",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta 571 kadın astsubaya 34,46 milyon avroluk tazminat ödemesi yapılacak",
-   "s": "Rum Yönetimi, geçmişte kadroya alınmalarında yaşanan gecikmeler nedeniyle 571 kadın astsubaya toplam 34,46 milyon avro tazminat ödenmesini onayladı.",
-   "p": [
-    "Rum Yönetimi Bakanlar Kurulu, geçmişte kadroya alınma süreçlerinde yaşanan gecikmelerin yarattığı mağduriyeti gidermek amacıyla 571 kadın astsubaya toplam 34,46 milyon avro tutarında tazminat ödenmesine karar verdi. Rum Savunma Bakanı Vasilis Palmas, bu kararın söz konusu kadınların yaşadığı adaletsizliği telafi etmeyi amaçladığını açıkladı.",
-    "Bakan Palmas, bu sorunun 36 yıldır çözümsüz kaldığını belirterek, geçmişte beş Rum Yönetimi Başkanı, yedi hükümet, 19 Savunma Bakanı ve 15 Maliye Bakanı görev yapmasına rağmen konunun çözüme kavuşturulamadığını ifade etti. Palmas, \"Bugün dolayısıyla bu sorunun nihayet çözüldüğünü duyurmaktan mutluluk duyuyorum\" dedi. Söz konusu kadın astsubayların, aynı dönemde işe alınan erkek meslektaşlarıyla hem zamanlama hem de kadroya alınma koşulları açısından eşit fırsatlara sahip olmadıkları vurgulandı.",
-    "Tazminat ödemeleri, 2027 yılının başından 2030 yılına kadar dört yıllık taksitler halinde gerçekleştirilecek. Taksitlerin miktarlarının eşit olmayabileceğini belirten Palmas, Bakanlığın bütçe imkanlarına göre esneklik sağlanacağını kaydetti. Bakan, \"Eğer bu yıl Bakanlığımızın bütçesinden daha fazla ödeme yapabilirsek, gelecek yıl biraz daha az ödeyerek bu esnekliğe sahip olmak istiyoruz\" açıklamasında bulundu.",
-    "Bakan Palmas ayrıca, Baf ve Mari'deki askeri üslerin modernizasyonu için yürütülen çalışmalara da değindi. Andreas Papandreu Hava Üssü'nü de kapsayan bu projelerin çalışmalarının 2027 yılının ortalarında tamamlanması ve ardından modernizasyon sürecinin başlaması hedefleniyor. Bu çalışmaların, Güney Kıbrıs'ın Doğu Akdeniz'deki jeopolitik rolünü güçlendirmeyi amaçladığı belirtildi.",
-    "Askeri altyapı projelerinin finansmanı için Avrupa Birliği kaynaklarından yararlanılmaya çalışılacağını ifade eden Palmas, gerekli durumlarda devlet bütçesinden de kaynak aktarılacağını belirtti. Bakan, \"Avrupa veya diğer fonlar için yaptığımız başvuruların onaylanmaması durumunda, projelerin hayata geçirilmesi için bütçemize para eklenmesini öngördük\" dedi. Üslerdeki çalışmaların, operasyonel faaliyetlerin aksamaması adına kademeli olarak yürütüleceği ifade edildi."
-   ],
-   "n": [
-    "36 yıllık bir mağduriyetin giderilmesi adına 571 kadın astsubaya yönelik büyük bir tazminat paketinin devreye girmesi.",
-    "Güney Kıbrıs'ın Doğu Akdeniz'deki askeri altyapısını güçlendirmek için Baf ve Mari'deki üslerde kapsamlı modernizasyon çalışmalarına başlanması."
-   ],
-   "t": "2026-12-23T11:47:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/579393/doc20221001391252301sp22.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1jvmkzt"
-   ]
-  },
-  {
-   "id": "gn-zqweqe",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta turizmde düşüş: Aralık ayı rezervasyonları yüzde 20 azaldı",
-   "s": "Güney Kıbrıs'ta otel rezervasyonları Aralık ayında geçen yıllara göre yüzde 20 geriledi. Turizm sektörü temsilcileri, 2027 yılı için erken rezervasyonlardaki durgunluktan endişe duyuyor.",
-   "p": [
-    "Güney Kıbrıs'ta otel rezervasyonları, Noel ve yılbaşı dönemindeki talebe rağmen Aralık ayında önceki yıllara kıyasla yaklaşık yüzde 20 oranında düşüş gösterdi. Turizm sektörü temsilcileri, sadece mevcut durumdan değil, aynı zamanda 2027 yılına yönelik erken rezervasyonların seyrinden de endişe duyduklarını ifade ediyor. Sektör paydaşları, hayat pahalılığı, uçak bileti maliyetleri ve jeopolitik belirsizliklerin turizm endüstrisi üzerinde ciddi zorluklar yarattığını vurguluyor.",
-    "Seyahat Acenteleri Birliği (ACTTA) Basın Sözcüsü Antonis Ortodoksu, Kıbrıslıların yurt dışı seyahat tercihlerinin 2025 yılı seviyelerinde seyrettiğini belirtti. Yunanistan, Atina'nın yanı sıra Selanik ve kış turizmi için tercih edilen Arahova gibi bölgelerle Kıbrıslıların bir numaralı tercihi olmaya devam ediyor. Orta Avrupa destinasyonları da popülaritesini artırırken, bir dönem talebin neredeyse sıfırlandığı Dubai'ye yönelik ilginin ise kademeli olarak yeniden canlandığı gözlemleniyor.",
-    "Noel tatili için ilk çıkışlar 23 Aralık Çarşamba günü öğleden sonra başlarken, tatilcilerin büyük çoğunluğu dönüşlerini Pazar gününe planlıyor. Genellikle dört gece ve beş günlük paketleri tercih eden Kıbrıslılar, Noel'i aile ortamında geçirmeyi yeğlerken, yurt dışı seyahatleri için daha çok yılbaşı dönemini tercih ediyor. Ortodoksu, Kasım ayında da benzer bir düşüş yaşandığını ve 2027 yılı için erken rezervasyonların beklentilerin altında kaldığını belirterek, bölgedeki çatışmaların yarattığı belirsizliğin ziyaretçileri bekle-gör politikasına ittiğini ifade etti.",
-    "Otelciler Birliği (PASYXE) Genel Müdürü Hristos Angelidis, tatil döneminde otellere yönelik bir talep artışı olsa da, Aralık ayının genel tablosunun önceki yılların yüzde 20 gerisinde kaldığını doğruladı. Angelidis, bu düşüşü hayat pahalılığı, hane halkı gelirindeki azalma, jeopolitik riskler ve uçuş bağlantılarına olan bağımlılık gibi dört ana faktöre bağladı. Sadece otel indirimlerinin yeterli olmadığını belirten Angelidis, daha agresif bir pazarlama stratejisi ve havayolu şirketleriyle daha iyi bir planlama yapılması gerektiğinin altını çizdi.",
-    "2027 yılına dair beklentiler konusunda temkinli bir iyimserlik çağrısı yapan sektör temsilcileri, turizmin ekonomik planlamalara ve dış etkenlere karşı hassasiyetini koruduğunu belirtiyor. Yerel turizmde ise otellerin sunduğu fiyatların geçen yılki seviyelerde olduğu ve özellikle dağlık bölgelere yönelik üç günlük konaklama taleplerinin sürdüğü kaydedildi. Sektör, tatil döneminden sonra da hareketliliğin devam etmesini ve ekonomiye katkı sağlamasını umut ediyor."
-   ],
-   "n": [
-    "Güney Kıbrıs ekonomisinin ana lokomotiflerinden olan turizm sektöründeki yüzde 20'lik daralma, genel ekonomik büyüme hedefleri üzerinde risk oluşturuyor.",
-    "Bölgesel jeopolitik gerilimlerin ve artan maliyetlerin, 2027 yılı turizm sezonu için şimdiden bir belirsizlik ortamı yarattığı görülüyor.",
-    "Kıbrıslıların seyahat alışkanlıklarındaki değişimler ve popüler destinasyonlardaki güncel eğilimler, yerel turizm stratejilerinin yeniden gözden geçirilmesini zorunlu kılıyor."
-   ],
-   "t": "2026-12-23T11:44:05.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/taxidia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-zqweqe"
-   ]
-  },
-  {
-   "id": "gn-1c1fbko",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta tatil planları: Otel rezervasyonlarında yüzde 20 düşüş",
-   "s": "Güney Kıbrıslıların yurt dışı tatil tercihleri geçen yılla benzer seviyelerde seyrederken, otel rezervasyonları ortalama yüzde 20 oranında geriledi.",
-   "p": [
-    "Kıbrıs Seyahat Acenteleri Birliği (ACTTA) Basın Sözcüsü Antonis Ortodoksos, tatil döneminde yurt dışına yönelik seyahat rezervasyonlarının geçen yılki seviyelerde olduğunu belirtti. Kıbrıslıların tercihlerinde Yunanistan'ın yanı sıra Avusturya, Çekya, Macaristan ve Polonya gibi Orta Avrupa ülkeleri ile Londra öne çıkıyor. Dubai'ye yönelik ilginin ise geçen yılki zirve noktasına ulaşmasa da yeniden canlanmaya başladığı ifade edildi.",
-    "Seyahat edenlerin büyük çoğunluğu Noel yerine yılbaşı dönemini tercih ediyor. Tatiller genellikle dört gece ve beş gün sürerken, 23 Aralık öğleden sonra başlayan hareketliliğin pazar günü sona ermesi bekleniyor. İstatistik Servisi verilerine göre, kasım ve aralık aylarındaki gelen turist sayısında geçen yıla kıyasla düşüş gözlemlendi.",
-    "Turizm sektörü temsilcileri 2027 yılı için endişeli. Bölgedeki jeopolitik gerilimler, hayat pahalılığı ve enflasyonun ön rezervasyonları olumsuz etkilediği belirtiliyor. Avrupa'daki potansiyel ziyaretçilerin, Kıbrıs'ın bölgeye yakınlığı nedeniyle temkinli davrandığı ve bekle-gör politikası izlediği ifade ediliyor.",
-    "Kıbrıs Otelciler Birliği (PASYXE) Genel Müdürü Hristos Angelidis, aralık ayı otel rezervasyonlarının geçen yıla göre ortalama yüzde 20 daha düşük olduğunu açıkladı. Bu düşüşün temel nedenleri arasında turistik pazarlardaki ekonomik baskı, enerji maliyetleri ve uçak bileti fiyatlarındaki artış gösteriliyor. Sektör, sadece indirimlerin yeterli olmayacağını, daha agresif pazarlama stratejilerine ihtiyaç duyulduğunu vurguluyor.",
-    "Angelidis, 2027 yılının ekonomik planlamalar ve havayolu şirketlerinin stratejileri açısından zorlu geçeceğini öngörüyor. Kıbrıs'ın ulaşımının sadece havayoluyla sağlanması, adayı diğer ülkelere göre daha dezavantajlı bir konuma getiriyor. Buna rağmen, otellerin sunduğu rekabetçi fiyatlar ve dağlık bölgelere olan ilgiyle sektörün hareketliliğini koruması hedefleniyor."
-   ],
-   "n": [
-    "Turizm sektöründeki yüzde 20'lik daralma, Güney Kıbrıs ekonomisi için önemli bir gelir kaybı riski taşıyor.",
-    "Bölgesel gerilimler ve enflasyonun, 2027 yılı turizm sezonu için ciddi bir belirsizlik yarattığı görülüyor.",
-    "Ulaşım maliyetleri ve hayat pahalılığı, hem yerel halkın tatil tercihlerini hem de adaya gelen turist sayısını doğrudan etkiliyor."
-   ],
-   "t": "2026-12-23T11:43:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/579390/trips_large_thumbnail.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1c1fbko"
-   ]
-  },
-  {
-   "id": "gn-ww6p5",
-   "kat": "Güney",
-   "b": "Yapay zekanın geleceği: GPT-6.3 Astra'nın araştırma yetenekleri ve riskleri",
-   "s": "Neapolis Üniversitesi Rektör Yardımcısı ve Yapay Zeka Profesörü Savvas Hacihristofis, yeni yapay zeka modellerinin bilimsel yöntemleri uygulama kapasitesini ve beraberinde getirdiği güvenlik endişelerini değerlendirdi.",
-   "p": [
-    "Neapolis Üniversitesi Rektör Yardımcısı ve Yapay Zeka Profesörü Savvas Hacihristofis, yeni nesil yapay zeka modellerinin, kullanıcıların programlama bilgisi olmasa dahi bilimsel yöntemleri gerçek zamanlı olarak uygulayabildiğini belirtti. Hacihristofis, bu araçların artık bilimsel literatürü tarayabildiğini, mevcut kodları tespit edebildiğini ve karmaşık sorunlara çözüm üretmek için bu kodları çalıştırabildiğini ifade etti.",
-    "İnternetteki videolarda görülen el hareketlerinden yazı okuma, dudak hareketlerinden bilgi çözme veya parçalanmış belgeleri birleştirme gibi yeteneklerin, yapay zekanın kendi kendine geliştirdiği becerilerden ziyade, bilimsel yayınlarla birlikte sunulan kodların sistem tarafından kullanılmasıyla ilgili olduğunu açıkladı. Profesör, bu gelişmeyi bilginin demokratikleşmesi adına atılmış bir adım olarak nitelendirerek, kullanıcıların artık binlerce satır kod yazmadan araştırmacıların geliştirdiği yöntemleri uygulayabildiğini vurguladı.",
-    "Hacihristofis, yapay zeka sistemlerinin ulaştığı sonuçlara giden süreçteki ara adımların takip edilememesinin ciddi bir endişe kaynağı olduğunu belirtti. Bir çocuğun yapay zekadan arkadaşlık üzerine bir mektup yazmasını istemesi ile daha önce kendine zarar verme konusunda bilgi araması arasındaki bağlantının sistem tarafından kurulup kurulmadığının ve denetleyicilerin bu muhakeme sürecini anlayıp anlamadığının kritik olduğunu ifade etti.",
-    "Şirket temsilcilerinin yapay zekanın riskleri hakkındaki açıklamalarına temkinli yaklaşılması gerektiğini belirten Hacihristofis, bu söylemlerin ticari veya stratejik motivasyonlar içerebileceğine dikkat çekti. Şirketlerin sistemlerinin gücünü vurgulayarak piyasa değerlerini artırma ve ABD'deki düzenleyici çerçeveyi kendi lehlerine şekillendirme amacı güdebileceklerini savundu.",
-    "Avrupa Birliği'nin Yapay Zeka Yasası'na (AI Act) değinen Hacihristofis, Avrupa'nın platformların hesap verebilirliği konusunda daha güçlü bir rol üstlenmesi gerektiğini belirtti. ABD'nin daha esnek bir düzenleme benimseme ihtimaline karşı Avrupa'nın büyük bir pazar gücüne sahip olduğunu hatırlatan profesör, insan haklarını korumak adına Avrupa ve ABD düzenlemelerinin uyumlaştırılmasının önemini vurguladı."
-   ],
-   "n": [
-    "Yapay zekanın karmaşık bilimsel süreçleri kodlama bilgisi gerektirmeden uygulayabilmesi, teknolojiye erişimi kolaylaştırırken denetim ihtiyacını artırıyor.",
-    "Sistemlerin ulaştığı sonuçların arkasındaki muhakeme sürecinin şeffaf olmaması, özellikle güvenlik ve etik açısından ciddi riskler barındırıyor.",
-    "Teknoloji şirketlerinin kendi sistemleri üzerindeki söylemlerinin ticari çıkarlar içerebileceği gerçeği, bağımsız denetim mekanizmalarının önemini ortaya koyuyor."
-   ],
-   "t": "2026-12-23T11:39:49.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/chat-gpt-texniti-nomosini.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-ww6p5"
    ]
   }
  ]
