@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-24T03:04:52.451Z",
+ "guncel": "2026-12-24T03:50:54.503Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1tqpc57",
+   "kat": "Güney",
+   "b": "24 Aralık 2026 Perşembe günü nöbetçi eczaneler",
+   "s": "Güney Kıbrıs genelinde Noel arifesi olan 24 Aralık 2026 Perşembe günü hizmet verecek nöbetçi eczanelerin listesi yayımlandı.",
+   "p": [
+    "Güney Kıbrıs'ta sağlık hizmetlerine erişimi kolaylaştırmak amacıyla, 24 Aralık 2026 Perşembe günü yani Noel arifesinde açık kalacak nöbetçi eczanelerin listesi kamuoyu ile paylaşıldı.",
+    "Vatandaşların acil ilaç ihtiyaçlarını karşılayabilmeleri için tüm bölgelerdeki nöbetçi eczanelerin adres ve iletişim bilgileri erişime açıldı.",
+    "Haberde, gün boyu hizmet verecek eczanelerin yanı sıra gece boyunca açık kalacak olan nöbetçi eczanelerin de listelendiği belirtildi.",
+    "Güney Kıbrıs'ın tüm bölgelerini kapsayan bu sağlık rehberi, Noel tatili öncesinde yaşanabilecek olası sağlık sorunlarına karşı halkın bilgilendirilmesini hedefliyor."
+   ],
+   "n": [
+    "Noel arifesinde acil ilaç ihtiyacı olan vatandaşların nöbetçi eczanelere kolayca ulaşmasını sağlar.",
+    "Bölgesel bazda eczane bilgilerine erişim imkanı sunarak sağlık hizmetlerinde aksama yaşanmasını önler."
+   ],
+   "t": "2026-12-24T03:45:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmakeia-16.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1tqpc57"
+   ]
+  },
   {
    "id": "gn-1a66hew",
    "kat": "Güney",
@@ -5180,30 +5202,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1exyd5y"
-   ]
-  },
-  {
-   "id": "gn-1831pco",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta emeklilik reformu çıkmaza girdi",
-   "s": "Güney Kıbrıs hükümetinin en önemli reform projelerinden biri olan emeklilik düzenlemesi, artan maliyetler ve taraflar arasındaki uzlaşmazlıklar nedeniyle büyük bir siyasi ve ekonomik darboğaza sürüklendi.",
-   "p": [
-    "Güney Kıbrıs'ta emeklilik reformu süreci, hükümetin görev süresi boyunca üstlendiği en kritik projelerden biri olmasına rağmen ciddi bir siyasi ve ekonomik çıkmaza girdi. Reformun getirdiği ek maliyetlerin devlet tarafından karşılanamaması, taraflar arasında yeni tartışmaları ve karşılıklı suçlamaları beraberinde getirerek süreci kilitledi.",
-    "Reformun ilk ayağında emeklilik hakkının kazanılması, yüzde 12'lik kesinti düzenlemesi ve erkeklere dul maaşı bağlanması gibi konularda görüş ayrılıkları devam ediyor. Ayrıca, kamu çalışanlarının mesleki emeklilik planlarını kapsayan ikinci ayağa ilişkin yeni sorunlar da ortaya çıkmış durumda. Maliye Bakanlığı, reformun kamu sektörü emekli maaşları üzerindeki etkisinden kaynaklanan 53 milyon Euro'luk ek maliyeti üstlenmeyeceğini belirtiyor. Bu yük, sosyal emeklilik ve ilgili düzenlemeler hariç tutulduğunda 318 milyon Euro'ya, yıllık 22,5 milyon Euro'luk sosyal yardım maliyetleri de eklendiğinde ise toplamda 450 milyon Euro'yu aşan bir rakama ulaşıyor.",
-    "Kamu çalışanları ve geniş kamu sektörü çalışanları, 2022 tarihli mesleki emeklilik yasasında hükümetin istişaresiz değişiklik yapma girişimine karşı çıkarak kırmızı çizgi çekti. Koordinasyon Kurulu (SYFOKY), hükümeti kurumsal sosyal diyalog süreçlerini ihlal etmekle suçlarken, kamu çalışanları dinamik eylemler düzenleme tehdidinde bulundu. Yarı kamu kuruluşu çalışanları da kendilerinin günah keçisi ilan edilmesine izin vermeyeceklerini vurguladı.",
-    "Çalışma Bakanı Marinos Musiuttas, Maliye Bakanlığı'ndan beklediği yanıtları alması durumunda, tüm itirazlara rağmen yasa tasarılarını Rum Temsilciler Meclisi'ne sunmakta kararlı olduğunu ifade ediyor. İşveren tarafı ise anlamlı bir uzlaşmanın öncelikli olması gerektiğini savunuyor. Rum Temsilciler Meclisi'nin ise bu reformun başarısızlığı durumunda ortaya çıkacak siyasi maliyeti üstlenmeye pek istekli olmadığı görülüyor.",
-    "Güney Kıbrıs Merkez Bankası, makroekonomik tahminlerinde emekli maaşlarındaki kademeli artışları hesaba katsa da, reformun geleceği belirsizliğini koruyor. Merkez Bankası, emekli maaşlarındaki artışların hane halkı gelirini artırarak ekonomiye olumlu katkı sağlayacağını öngörse de, daha yüksek artışların enflasyon ve büyüme üzerinde risk oluşturabileceği konusunda uyarıyor. Hükümet, 123 bin emekliyi etkileyecek olan ve üç yıla yayılan artış planıyla düşük gelirli emeklilere yönelik taahhütlerini yerine getirmeye çalışıyor; bu kapsamda 600 Euro'ya kadar maaş alanlara aylık en az 30 Euro, düşük gelirli ödeneği alanlara ise 790 Euro'dan 910 Euro'ya yükselen bir destek hedefleniyor."
-   ],
-   "n": [
-    "Reformun başarısızlığı, 123 bin emeklinin beklediği maaş artışlarının belirsizliğe girmesine neden oluyor.",
-    "Kamu maliyesindeki 450 milyon Euro'yu aşan ek yük, Güney Kıbrıs ekonomisi için ciddi bir risk faktörü oluşturuyor.",
-    "Hükümet ile kamu sendikaları arasındaki gerilim, ülkede yeni grev ve protesto dalgalarını tetikleyebilir."
-   ],
-   "t": "2026-12-23T07:22:10.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/09/sintaxiodotiko-dyskolies.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1831pco"
    ]
   }
  ]
