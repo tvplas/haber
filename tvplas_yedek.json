@@ -1,7 +1,56 @@
 {
- "guncel": "2026-12-24T15:23:39.340Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-24T15:40:50.369Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-1xuweq4",
+   "kat": "Güney",
+   "b": "Emeklilik reformu yasa tasarıları önümüzdeki hafta Bakanlar Kurulu'na sunulacak",
+   "s": "Rum Çalışma Bakanı Marinos Musiutas, emeklilik reformuna ilişkin iki yasa tasarısının önümüzdeki hafta Bakanlar Kurulu'nun onayına sunulacağını açıkladı.",
+   "p": [
+    "Rum Çalışma Bakanı Marinos Musiutas, Perşembe günü yaptığı açıklamada, emeklilik reformunu içeren iki yasa tasarısının büyük olasılıkla önümüzdeki hafta Bakanlar Kurulu'na sunulacağını belirtti. Musiutas, Çalışma Bakanlığı ile Maliye Bakanlığı'nın şu anda tasarılarla ilgili hukuki konular üzerinde Başsavcılık ofisi ile koordinasyon içinde çalıştığını ifade etti.",
+    "Bakanlıkların Başsavcılıktan nihai görüşleri önümüzdeki hafta alması bekleniyor. Bu görüşlerin ulaşmasının ardından yasa tasarıları, bir sonraki Bakanlar Kurulu toplantısında gündeme getirilecek. Bakanlar Kurulu'nun onayının rutin bir süreç olduğu değerlendirilirken, onay sonrası tasarılar Rum Temsilciler Meclisi'ne gönderilecek.",
+    "İki bakanlık, Sosyal Sigorta Fonu ile ilgili olan tasarı hakkında Başsavcılıktan özel bir görüş talep etti. Bu talebin nedeni, kamu sektörü çalışanlarının temel emekli maaşlarında yapılması planlanan artışla ilgili yakın zamanda ortaya çıkan bir sorun oldu. Kamu sektöründe mesleki emekli maaşları, sosyal sigorta yardımları ile mahsuplaşma yoluyla birbirine bağlı durumda bulunuyor. Temel emekli maaşının artırılmasının, genel devlet harcamalarına yıllık fazladan 50 milyon Euro ek bir yük getireceği tespit edildi.",
+    "Emeklilik reformu tasarısının mali açıdan nötr olması hedeflendiğinden, hükümetin bu 50 milyon Euro'luk ek harcamayı karşılayacak yasal veya anayasal bir yol bulması gerekiyor. Bu karmaşık durum, reform tasarılarının Rum Temsilciler Meclisi'ne sunulmasını geciktirdiği için hükümet çeşitli eleştirilerin hedefi oldu. 2027 yılına sadece bir hafta kala, hükümetin yasayı yıl sonuna kadar meclisten geçirme hedefini tutturamadığı görülüyor.",
+    "Emeklilik reformunun 1 Ocak 2027 itibarıyla yürürlüğe girmesi planlanıyordu. Bu gecikmeyi telafi etmek amacıyla tasarılara geriye dönük bir hüküm eklendi; böylece Rum Temsilciler Meclisi yasayı Mart 2027'ye kadar onaylarsa, düzenleme yasal olarak 1 Ocak tarihinden itibaren geçerli sayılacak. Bakan Musiutas, reform sürecine yönelik eleştirilere yanıt vererek, 'Bugünlerde emeklilik reformu konusunda çok fazla gürültü var, üzülerek söylüyorum ki buna hükümetin Waterloo'su diyenler ve hatta gerçekleşmeyeceğini iddia edenler oldu' ifadelerini kullandı.",
+    "Musiutas, 'Bitiş çizgisine yaklaşıyoruz. Evet, hala anlaşmazlıklar var; bir taraf daha fazlasını isterken diğeri daha azını istiyor. Bizim hükümet olarak rolümüz doğru çözümü bulup ilerlemektir' dedi. Reformun detaylarına değinen Bakan, emekli maaşı artışlarının duruma göre yüzde 5 ile yüzde 55 arasında değişeceğini yineledi. Düşük gelirli emekliler için maaş ödemelerinin mevcut 790 Euro seviyesinden 900 Euro'ya çıkarılacağını belirten Musiutas, 'Bazıları 1.100 Euro'ya çıkmamızı istiyor, ancak bunu yapamayız' şeklinde konuştu."
+   ],
+   "n": [
+    "Emeklilik reformu, kamu maliyesini doğrudan etkileyen 50 milyon Euro'luk ek bir harcama kalemi nedeniyle yasal bir tıkanıklıkla karşı karşıya.",
+    "Reformun 1 Ocak 2027'de yürürlüğe girmesi hedeflenmesine rağmen, meclis onay sürecindeki gecikmeler nedeniyle geriye dönük işletilmesi planlanıyor.",
+    "Düşük gelirli emekliler için maaş artış oranları ve tavan ödemeler, reformun en çok tartışılan sosyal boyutunu oluşturuyor."
+   ],
+   "t": "2026-12-24T15:29:26.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/Labour-Minister-Mousiouttas.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1xuweq4"
+   ]
+  },
+  {
+   "id": "gn-upys0z",
+   "kat": "Güney",
+   "b": "Ağrotur'daki alarm hakkında İngiliz Üsleri'nden açıklama yapıldı",
+   "s": "Güney Kıbrıs'taki Ağrotur bölgesinde hava saldırısı alarmı verilmesinin ardından İngiliz Üsleri'nden resmi açıklama geldi.",
+   "p": [
+    "Güney Kıbrıs'taki İngiliz Kuvvetleri, çok katmanlı savunma sistemlerinin bilinmeyen bir nesneyi tespit etmesinin ardından hava saldırısı uyarısında bulundu. Yapılan resmi açıklamada, söz konusu nesnenin artık uzaklaştırıldığı ve üs için bir tehdit oluşturmadığı belirtildi. Yetkililer, personel ile ailelerinin güvenliğinin öncelikleri olmaya devam ettiğini vurgulayarak, sakinlere İngiliz Kuvvetlerinin talimatlarına uymaya devam etmeleri tavsiyesinde bulundu.",
+    "Bu açıklama, bölge sakinlerinin cep telefonlarına saat 16.15'te gelen uyarı mesajı ve çalan sirenlerle ilgili olarak İngiliz Üsleri basın bürosu tarafından yapıldı. Tam saat 16.15'te geniş bölgedeki sakinler, Curium Belediyesi'nden hava saldırısı tehlikesine karşı uyaran bir mesaj almış ve aynı anda sirenler çalmaya başlamıştı.",
+    "Gönderilen uyarı mesajında şu ifadeler yer almıştı: \"Ağrotur sakinleri için. Hemen en yakın güvenli sığınama gidin. Pencerelerden uzaklaşın ve dayanıklı, sağlam mobilya veya yapıların arkasında ya da altında saklanın. Ayakta durmak yerine alçakta kalarak uzanın veya oturun. Lütfen daha fazla talimat bekleyin.\"",
+    "Alarmın çalmasından yirmi dakika sonra ise durumun sona erdiğini belirten ikinci bir mesaj gönderildi. Alarmın sona ermesinden dakikalar sonra Rum Yönetimi Sözcüsü Konstantinos Letimbiotis bir paylaşım yaparak herhangi bir tehdit bulunmadığını ve endişe edecek bir durum olmadığını bildirdi.",
+    "Letimbiotis yaptığı paylaşımda şu ifadeleri kullandı: \"Ağrotur İngiliz Üsleri'ndeki alarmın etkinleştirilmesiyle ilgili olarak, yetkili makamlardan aldığımız bilgilere göre, Kıbrıs Cumhuriyeti için herhangi bir tehdit ortaya çıkmadığı netleştirilmiştir. Endişe edecek bir durum yoktur\""
+   ],
+   "n": [
+    "Ağrotur bölgesinde yaşanan hava saldırısı alarmı ve sonrasındaki gelişmeler hakkında resmi makamların bilgilendirmelerini içerir.",
+    "Bölge sakinlerinin cep telefonlarına gelen acil durum mesajları ve alınan güvenlik önlemlerini özetler.",
+    "Rum Yönetimi'nin olayla ilgili resmi değerlendirmesini ve herhangi bir tehdit bulunmadığı yönündeki açıklamasını aktarır."
+   ],
+   "t": "2026-12-24T15:18:56.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/03/AP26065483620787-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-upys0z"
+   ]
+  },
   {
    "id": "gn-1232cz0",
    "kat": "Güney",
@@ -5144,49 +5193,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-cg8uxq"
-   ]
-  },
-  {
-   "id": "gh-1kf9kpy",
-   "kat": "Kıbrıs",
-   "b": "KKTC bankacılık sektöründe aktif büyüklük 617 milyar TL'ye ulaştı",
-   "s": "KKTC Merkez Bankası verilerine göre, bankacılık sektörünün aktif toplamı eylül ayı sonu itibarıyla 617 milyar TL seviyesine yükseldi.",
-   "p": [
-    "KKTC Merkez Bankası tarafından paylaşılan verilere göre, bankacılık sektörünün aktif toplamı 2026 yılının eylül ayı sonunda, haziran ayına kıyasla yüzde 8,41 oranında bir artış gösterdi. Bu artışla birlikte sektörün toplam aktif büyüklüğü 617 milyar TL seviyesine ulaştı.",
-    "Ekonomik göstergelerdeki hareketlilik bütçe verilerine de yansıdı. 2026 yılının ilk dokuz aylık döneminde bütçe açığı 6 milyar 988 milyon TL olarak kayıtlara geçti.",
-    "Üçüncü çeyrek sonu itibarıyla iç borç stoku verileri de güncellendi. Yapılan hesaplamalara göre, ülkenin iç borç stoku 32 milyar 475 milyon TL seviyesine yükseldi."
-   ],
-   "n": [
-    "Bankacılık sektöründeki büyüme oranları, ülkenin finansal kapasitesini ve likidite durumunu yansıtması açısından kritik öneme sahiptir.",
-    "Bütçe açığı ve iç borç stoku verileri, KKTC'nin genel ekonomik dengeleri ve borçlanma stratejileri hakkında güncel bir tablo sunmaktadır."
-   ],
-   "t": "2026-12-23T14:30:40.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.3srJj-4IwhfkJx2MD4LLiA&pid=News",
-   "gk": "Fotoğraf: BRT",
-   "u": [
-    "1kf9kpy"
-   ]
-  },
-  {
-   "id": "gh-tiwx2",
-   "kat": "Kıbrıs",
-   "b": "Genelkurmay Başkanı Orgeneral Bayraktaroğlu, eski KKTC Başbakanı Üstel'i kabul etti",
-   "s": "Genelkurmay Başkanı Orgeneral Selçuk Bayraktaroğlu, eski Kuzey Kıbrıs Türk Cumhuriyeti Başbakanı Ünal Üstel ile Genelkurmay Başkanlığı Karargahı'nda bir araya geldi.",
-   "p": [
-    "Genelkurmay Başkanı Orgeneral Selçuk Bayraktaroğlu, diplomatik temasları kapsamında eski Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Başbakanı Ünal Üstel ile görüştü. Söz konusu görüşme, başkentin merkezinde yer alan Genelkurmay Başkanlığı Karargahı'nda gerçekleştirildi.",
-    "Görüşmeye dair detaylar, Genelkurmay Başkanlığı'nın resmi sosyal medya hesabı üzerinden kamuoyu ile paylaşıldı. Yapılan resmi açıklamada, iki ismin karargahta bir araya geldiği bilgisi teyit edildi.",
-    "Paylaşımda, Orgeneral Bayraktaroğlu ve Ünal Üstel'in gerçekleştirdiği görüşmeye ilişkin fotoğraflara da yer verildi. Görüşmenin içeriğine dair başka bir detay paylaşılmazken, ziyaretin resmi bir protokol çerçevesinde yapıldığı görüldü.",
-    "23 Aralık 2026 tarihinde gerçekleşen bu buluşma, Türkiye ile KKTC arasındaki üst düzey temasların bir parçası olarak kayıtlara geçti. Görüşme, Genelkurmay Başkanlığı'nın resmi kanallarından duyurularak kamuoyuna aktarıldı."
-   ],
-   "n": [
-    "Türkiye ve KKTC arasındaki askeri ve siyasi ilişkilerin güncel durumunu yansıtması açısından önem taşımaktadır.",
-    "Üst düzey askeri karargahlarda gerçekleştirilen bu tür diplomatik görüşmeler, iki ülke arasındaki stratejik iş birliğinin devamlılığını göstermektedir."
-   ],
-   "t": "2026-12-23T14:30:23.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.A4gfzEvhQT0mHhxFDXBcgA&pid=News",
-   "gk": "Fotoğraf: A Haber",
-   "u": [
-    "tiwx2"
    ]
   }
  ]
