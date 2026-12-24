@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-24T07:13:57.587Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-24T07:20:39.393Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-1m15ajl",
@@ -121,6 +121,28 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1virhu0"
+   ]
+  },
+  {
+   "id": "gn-17d3qyv",
+   "kat": "Güney",
+   "b": "Baf'ta trafik kazası sonrası gergin anlar: Polise hakaret etti ve alkol testini reddetti",
+   "s": "Baf'ta meydana gelen trafik kazasına karışan 40 yaşındaki sürücü, olay yerine gelen polislere hakaret ederek alkol testine girmeyi reddetti.",
+   "p": [
+    "Güney Kıbrıs'ın Baf kentinde Çarşamba akşamı yaşanan trafik kazası bölgede huzursuzluğa neden oldu. Polis ekiplerinden alınan bilgilere göre, 40 yaşındaki bir sürücü saat 20.00 sularında önünde seyreden bir araca arkadan çarptı.",
+    "Kaza mahalline ulaşan güvenlik güçleri, sürücünün çevreyi rahatsız edici davranışlarda bulunduğunu tespit etti. Ekipler olay yerine vardığında, 40 yaşındaki şahsın taşkınlık yapmaya devam ettiği ve alkol aldığına dair belirtiler gösterdiği gözlemlendi.",
+    "Sürücü, olay yerindeki polis memurlarına yönelik hakaret içerikli ifadeler kullandı. Ekiplerin alkol kontrolü yapma girişimi ise şahsın direnciyle karşılaştı.",
+    "40 yaşındaki sürücü, kendisine yöneltilen ön alkol testine numune vermeyi kesin bir dille reddetti. Yaşanan bu gelişmelerin ardından şahıs, polis ekipleri tarafından gözaltına alınarak tutuklandı."
+   ],
+   "n": [
+    "Trafik güvenliğini tehlikeye atan sürücülerin yasal süreçlere direnmesi, kamu düzeninin korunması açısından önem arz ediyor.",
+    "Alkol testini reddetmenin hukuki sonuçları ve trafik kazalarındaki sorumluluk bilinci konusunda toplumsal farkındalık oluşturuyor."
+   ],
+   "t": "2026-12-24T06:36:49.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/08/astinomia-peripolika-troxaia.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-17d3qyv"
    ]
   },
   {
@@ -498,6 +520,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1mzmsx0"
+   ]
+  },
+  {
+   "id": "gn-zeeg6",
+   "kat": "Güney",
+   "b": "Kissonerga İlkokulu'na yeni kantin yapılıyor",
+   "s": "Kissonerga İlkokulu'ndaki okul tesislerinin iyileştirilmesi kapsamında 15 bin Euro değerinde yeni bir kantin inşaatı için sözleşme imzalandı.",
+   "p": [
+    "Kissonerga İlkokulu'ndaki okul tesislerinin yükseltilmesi adına önemli bir adım daha atıldı. Okul bünyesine eklenecek olan yeni kantin ile öğrencilere sunulan hizmetin kalitesinin artırılması ve okulun günlük işleyişinin daha verimli hale getirilmesi hedefleniyor.",
+    "Akama Okul Yönetim Kurulu Başkanı Andri Gavriil, 23 Aralık 2026 Çarşamba günü konuyla ilgili resmi sözleşmeyi imzaladı. Sözleşme, okul tesislerine yeni bir kantin inşa edilmesi ve eklenmesi amacıyla NA POLYVIOU METAL CONSTRUCTIONS LTD şirketi ile yapıldı.",
+    "İmzalanan sözleşmenin bedeli KDV hariç 15.000 Euro olarak belirlendi. Yeni kantinin inşasının, okul altyapısının modernizasyonu için kritik bir müdahale olduğu ve öğrencilerin günlük ihtiyaçlarının karşılanmasında daha iyi koşullar sağlayacağı belirtildi.",
+    "Akama Okul Yönetim Kurulu, eğitim topluluğu ve çocuklar için daha işlevsel bir ortam yaratmak amacıyla okul altyapılarını iyileştirme çalışmalarını sürdürüyor. Yapılan açıklamada, bu tür yatırımların okul biriminin günlük işlevselliğini güçlendirmeye yönelik olduğu vurgulandı."
+   ],
+   "n": [
+    "Kissonerga İlkokulu'ndaki öğrencilerin günlük okul yaşamındaki hizmet kalitesini artıracak bir altyapı yatırımıdır.",
+    "Eğitim kurumlarının fiziksel koşullarının iyileştirilmesi ve modernizasyonu adına atılan somut bir adımdır."
+   ],
+   "t": "2026-12-24T06:03:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579638/kisso_img.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-zeeg6"
    ]
   },
   {
@@ -5154,54 +5198,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-ww6p5"
-   ]
-  },
-  {
-   "id": "gn-1mhutxi",
-   "kat": "Güney",
-   "b": "Dr. Pana'dan Noel uyarısı: Grip ve koronavirüs artışı nedeniyle yakın temastan kaçının",
-   "s": "Güney Kıbrıs'ta solunum yolu enfeksiyonlarının artmasıyla birlikte uzmanlar, özellikle Noel dönemindeki kutlamalarda yaşlılar ve kronik hastalar için dikkatli olunması çağrısında bulundu.",
-   "p": [
-    "Güney Kıbrıs'ta koronavirüs ve grip A vakalarında yaşanan artış, sağlık uzmanlarını harekete geçirdi. Avrupa Üniversitesi Kıbrıs Pediatri Bölümü Öğretim Üyesi Dr. Zoi Dorothea Pana, özellikle yaklaşan Noel tatili dönemindeki sosyal hareketliliğin virüslerin yayılımını kolaylaştırdığına dikkat çekerek, halkı temel koruma önlemlerini yeniden uygulamaya çağırdı.",
-    "Dr. Pana, öksürük veya ateş gibi solunum yolu semptomları gösteren kişilerin, yaşlılar ve kronik hastalığı olan bireylerle yakın temastan kaçınmaları gerektiğini vurguladı. Dr. Pana, \"Eğer semptomlarımız varsa, onları riske atabileceğimiz için sarılma veya öpüşme sürecine girmemeliyiz\" ifadelerini kullandı.",
-    "Semptom gösteren bireylerin vakit kaybetmeden kişisel doktorlarıyla iletişime geçmeleri gerektiğini belirten uzman, erken aşamada uygulanan antiviral tedavilerin hastalığın ağır seyretme riskini azalttığını hatırlattı. Dr. Pana, solunum yolu enfeksiyonları nedeniyle hala hastaneye yatırılan ve ciddi komplikasyonlar yaşayan hastaların varlığından duyduğu endişeyi dile getirerek, bu durumların bir kısmının önlenebilir olduğunu ifade etti.",
-    "Yaşlı bakım evlerinin yüksek riskli alanlar olduğunu belirten Dr. Pana, bu kurumlarda önleme ve kontrol tedbirlerinin sıkı bir şekilde uygulanması gerektiğini savundu. Maske kullanımı, hijyen kuralları ve personel için düzenli test yapılması konusundaki eksikliklere değinen Dr. Pana, sadece devlet müdahalesinin yeterli olmayacağını belirtti.",
-    "Dr. Pana, \"Laboratuvar testleri yardımcı bir araçtır. Ancak kurumlar kendi başlarına önlemleri alma sorumluluğunu üstlenmezlerse, her şeyi devletten bekleyemeyiz\" şeklinde konuştu. Kurum yönetimlerinin personel eğitimi ve denetimi konusunda inisiyatif alarak temel koruma protokollerini sistematik bir şekilde uygulamaları gerektiğinin altını çizdi.",
-    "Sağlık personelinin aşılanmasının zorunlu bir ihtiyaç olduğunu belirten Dr. Pana, çalışanların virüsü yüksek risk altındaki hastalara taşıma ihtimaline karşı bu konunun kritik önem taşıdığını sözlerine ekledi."
-   ],
-   "n": [
-    "Noel dönemi gibi toplu kutlamaların olduğu zamanlarda virüslerin yayılma hızının artması ve riskli grupların korunması.",
-    "Bakım evleri gibi hassas kurumlarda bireysel ve kurumsal sorumluluğun, devlet denetimi kadar önemli olması.",
-    "Erken teşhis ve antiviral tedavinin, solunum yolu hastalıklarının ağırlaşmasını önlemedeki hayati rolü."
-   ],
-   "t": "2026-12-23T11:38:47.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/agkalies-christmas-pana-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1mhutxi"
-   ]
-  },
-  {
-   "id": "gn-bvj1tk",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs yenilenebilir enerji üretiminde Avrupa ortalamasının gerisinde kaldı",
-   "s": "Avrupa Birliği genelinde elektrik üretiminin yarısından fazlası yenilenebilir kaynaklardan sağlanırken, Güney Kıbrıs'ta bu oran yüzde 31,1'de kaldı.",
-   "p": [
-    "Eurostat tarafından çarşamba günü açıklanan verilere göre, 2026 yılının üçüncü çeyreğinde Avrupa Birliği genelinde yenilenebilir enerji kaynaklarının toplam elektrik üretimindeki payı yüzde 50,7 seviyesine ulaştı. Aynı dönemde Güney Kıbrıs, yüzde 31,1'lik oranıyla Avrupa ortalamasının 19,6 puan gerisinde kalarak dikkat çekici bir fark oluşturdu.",
-    "Güney Kıbrıs'ta temmuz-eylül 2026 dönemini kapsayan üçüncü çeyrekte, yenilenebilir enerji kaynaklarından elde edilen toplam elektrik üretimi 591,94 gigavatsaat (GWh) olarak kaydedildi. Haziran 2026'da yüzde 36,8 olan yenilenebilir enerji payı, temmuz ve ağustos aylarında düşüş gösterdikten sonra eylül ayında sınırlı bir toparlanma yaşadı.",
-    "Mutlak rakamlar incelendiğinde, Güney Kıbrıs'ta yenilenebilir kaynaklardan elektrik üretimi üçüncü çeyrek boyunca düşüş eğilimi gösterdi. Temmuz ve eylül ayları arasında yenilenebilir enerji üretimi 35,78 GWh, yani yaklaşık yüzde 16,6 oranında azalma kaydetti.",
-    "Avrupa Birliği genelinde ise yenilenebilir enerjinin toplam elektrik üretimindeki payı, 2025 yılının üçüncü çeyreğindeki yüzde 49,6 seviyesinden 2026'nın aynı döneminde yüzde 50,7'ye yükselerek yıllık bazda 1,1 puanlık bir artış gösterdi. Birlik genelindeki yeşil enerji üretiminde güneş enerjisi yüzde 44,2'lik pay ile ilk sırada yer alırken, rüzgar enerjisi yüzde 29,9 ile ikinci sırada takip etti.",
-    "Üye ülkeler arasındaki enerji üretimi verilerinde büyük uçurumlar gözlemlenmeye devam ediyor. Letonya yüzde 96,9'luk oranla Avrupa sıralamasında zirvede yer alırken, bu ülkeyi rüzgar enerjisinde Danimarka ve hidroelektrik üretiminde Avusturya takip ediyor; bu üç ülke yüzde 90 barajını aşmayı başardı. Listenin diğer ucunda ise Malta, Slovakya ve Çekya en düşük yenilenebilir enerji üretim oranlarına sahip ülkeler olarak kaydedildi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın AB ortalamasının oldukça altında kalması, ülkenin enerji dönüşümü hedeflerine ulaşma konusundaki zorluklarını gözler önüne seriyor.",
-    "Yenilenebilir enerji üretimindeki düşüş eğilimi, ülkenin enerji arz güvenliği ve sürdürülebilirlik politikaları açısından kritik bir gösterge oluşturuyor."
-   ],
-   "t": "2026-12-23T11:34:45.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/10/ape.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-bvj1tk"
    ]
   }
  ]
