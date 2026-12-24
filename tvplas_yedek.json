@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-24T11:40:19.655Z",
+ "guncel": "2026-12-24T11:52:04.970Z",
  "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-90cke3",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta konut fiyatları 2026'nın üçüncü çeyreğinde yüzde 9,9 arttı",
+   "s": "Güney Kıbrıs genelinde konut fiyatları, yabancı yatırımcı talebi ve yükselen inşaat maliyetlerinin etkisiyle 2026 yılının üçüncü çeyreğinde yıllık bazda yüzde 9,9 artış kaydetti. Aynı dönemde konut satış sözleşmeleri yüzde 11,7 artarken, yeni konut kredisi hacmi de 399 milyon avroya ulaştı.",
+   "p": [
+    "Rum Merkez Bankası tarafından açıklanan verilere göre, Güney Kıbrıs'ta konut fiyatları 2026 yılının üçüncü çeyreğinde hız kazanarak genel Konut Fiyat Endeksi'nde yıllık bazda yüzde 9,9 oranında yükseliş gösterdi. Bir önceki çeyrekte yüzde 8,5 olan bu artış oranı, hem yerli hem de yabancı alıcıların güçlenen talebi ile inşaat maliyetlerindeki artış ve iş gücü eksikliklerinden kaynaklandı. Çeyreklik bazda ise konut fiyatları yüzde 2,5 artarken, daire fiyatlarındaki üç aylık artış yüzde 2,0'ye hızlandı, müstakil ev fiyatlarındaki çeyreklik artış ise yüzde 2,1 ile hafif yavaşladı.",
+    "Yıllık bazda incelendiğinde müstakil ev fiyatları yüzde 7,5, daire fiyatları ise yüzde 9,2 oranında arttı. Genel Konut Fiyat Endeksi'nin yıllık artış hızı Larnaka dışındaki tüm bölgelerde ivme kazandı; Lefkoşa'da yüzde 6,9, Limasol'da yüzde 8,5, Baf'ta yüzde 14,3 ve Mağusa bölgesinde yüzde 14,4 artış ölçülürken, Larnaka'da artış hafif bir yavaşlamayla yüzde 9,6 seviyesinde kaldı. Müstakil ev fiyatları Lefkoşa'da yüzde 6,4, Limasol'da yüzde 4,6, Larnaka'da yüzde 10,2, Baf'ta yüzde 9,7 ve Mağusa'da yüzde 16,9 arttı. Daire fiyatlarındaki yıllık artış ise Lefkoşa'da yüzde 5,2, Limasol'da yüzde 7,9 ve Mağusa'da yüzde 8,1'e ulaştı; artış hızının önceki döneme göre yavaşladığı Larnaka'da yüzde 6,1 ve Baf'ta yüzde 17,0 olarak kayıtlara geçti. Baf bölgesindeki yüksek seyrin, kentsel alanlarda mevcut konutların yüksek bedellerle yeniden satılmasından ve daire talebinin güçlü kalmasından kaynaklandığı belirtildi.",
+    "Rum Tapu ve Kadastro Dairesi verilerine göre, her tür mülkü kapsayan satış sözleşmesi sayısı 2026'nın üçüncü çeyreğinde yıllık bazda yüzde 11,7 artarak 4 bin 444'ten 4 bin 962'ye çıktı. Yerli alıcılar pazardaki birincil talep kaynağı olmayı sürdürse de sözleşmelerdeki artışın ana motorunu yabancı alıcılar oluşturdu. Yabancılara yapılan satışlar yıllık yüzde 15,8 artışla bin 827'den 2 bin 116'ya, yerli alıcılara yapılan satışlar ise yüzde 8,8 artışla 2 bin 617'den 2 bin 846'ya yükseldi. Bölgesel işlemlerde Limasol 1.596 satış sözleşmesiyle ilk sırada yer alırken, onu 1.128 sözleşmeyle Larnaka, 1.022 sözleşmeyle Lefkoşa, 1.007 sözleşmeyle Baf ve 209 sözleşmeyle Mağusa izledi. Alıcı profilinde ise yerlilerin oranı Lefkoşa'da yüzde 86, Limasol'da yüzde 61 ve Mağusa'da yüzde 56 oldu; Larnaka'da yerli ve yabancı alıcı dağılımı dengeli seyrederken, Baf'ta alıcıların yüzde 71'ini yabancılar oluşturdu.",
+    "Hanehalkına yönelik konut kredileri de üçüncü çeyrekte gayrimenkul talebini beslemeye devam etti. Rum Merkez Bankası'nın verilerine göre yeni net konut kredisi hacmi, yıllık bazda yüzde 19,4 artarak 2025'in aynı dönemindeki 334,3 milyon avrodan 399,0 milyon avroya ulaştı. Konut kredilerindeki ağırlıklı ortalama faiz oranı ise Eylül 2025'teki yüzde 3,03 seviyesinden Eylül 2026'da yüzde 3,26'ya yükseldi. Banka Kredi Anketi sonuçları hanehalkının konut kredisi talebinin çeyreklik bazda arttığını ortaya koyarken, kredi kriterlerinin sıkılaştığı, bankaların dördüncü çeyrekte de sıkı kriterleri korumayı ancak kredi talebinde artış görmeyi beklediği bildirildi.",
+    "Arz yönünde ise inşaat faaliyetleri güçlenmeye devam etti. Rum İstatistik Dairesi'nin verilerine göre, gelecekteki yapılaşmanın öncü göstergesi kabul edilen inşaat izni verilen konut birimi sayısı 2026'nın ilk sekiz ayında yüzde 58,8 oranında arttı. Ocak-Ağustos 2025 döneminde 9 bin 275 olan ruhsatlı konut sayısı, 2026'nın aynı döneminde 14 bin 728'e ulaştı. Bu gelişmenin orta vadede piyasadaki konut arzını kademeli biçimde artırması öngörülürken, Avrupa Komisyonu'nun Eylül 2026 Ekonomik Uyum Araştırmaları da inşaat faaliyetine ilişkin yayılma endeksinin pozitif bölgede kalarak arz artışını desteklediğini gösterdi."
+   ],
+   "n": [
+    "Yabancı alıcıların ilgisi ve inşaat maliyetlerindeki artış, Güney Kıbrıs genelinde konut fiyatlarını hızlandırarak yıllık yüzde 9,9'luk artışa ulaştırdı.",
+    "Kredi faizlerindeki artışa ve bankaların sıkılaşan kredi şartlarına rağmen net konut kredisi kullanımında yüzde 19,4'lük büyüme kaydedildi.",
+    "Yapı ruhsatı verilen konut sayısının sekiz ayda yüzde 58,8 artması, orta vadede piyasaya önemli miktarda yeni konut arzı gireceğine işaret ediyor."
+   ],
+   "t": "2026-12-24T11:43:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579829/akinita_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-90cke3"
+   ]
+  },
   {
    "id": "gn-1fgnnf8",
    "kat": "Güney",
@@ -5177,30 +5201,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "1oiiw63"
-   ]
-  },
-  {
-   "id": "gn-125z65x",
-   "kat": "Güney",
-   "b": "Vasiliko'daki LNG terminali 2030 yılına kadar işlevini yitirecek",
-   "s": "Enerji uzmanı Charles Ellinas, Vasiliko'daki doğal gaz terminalinin 2017 yılındaki planlamalara dayandığını ve 2030 yılına gelindiğinde çağ dışı kalacağını belirtti.",
-   "p": [
-    "Enerji uzmanı Charles Ellinas, Vasiliko'da yapımı devam eden doğal gaz terminalinin tamamlandığında işlevini yitirmiş olacağını ifade etti. Ellinas, projenin 2017 yılından kalma planlara dayandığını ve hükümetin bu planlarla 2030 yılının ihtiyaçlarını karşılamayı umduğunu belirtti. Hükümetin kapsamlı bir strateji oluşturmak yerine parçalı planlara ve 'temennilere' başvurduğunu savundu.",
-    "Salı günü yayımlanan bir denetim raporuna atıfta bulunan Ellinas, doğal gazın zamanında devreye alınması durumunda Güney Kıbrıs'ın 2020 ile 2029 yılları arasında yaklaşık 2,5 milyar avro tasarruf edebileceğini vurguladı. Raporda ayrıca, projenin temel amacına ulaşılamamasına rağmen 2008 ile 2024 yılları arasında 300 milyon avro harcandığı bilgisi yer aldı. Ellinas, raporun 2029 yılının ötesine geçmediğini ve Vasiliko'daki inşaat çalışmalarının maliyetini hesaplamadığını hatırlattı.",
-    "Zamanlamanın kritik olduğunu belirten Ellinas, elektrik kurumunun dizelden doğal gaza ne zaman geçiş yapabileceğinin de büyük önem taşıdığını söyledi. Uzman, terminal faaliyete geçene kadar toplam maliyetin 1 milyar avroyu aşacağını tahmin etti. Rum Enerji Bakanı Mihalis Damianos'un terminalin 2029 yılı sonuna kadar hazır olacağına dair açıklamalarını değerlendiren Ellinas, bunun gerçekçi bir planlama değil, 'temenni' olduğunu dile getirdi.",
-    "Ellinas, 2017 yılında yenilenebilir enerji kaynakları, batarya sistemleri veya Büyük Deniz Bağlantısı (Great Sea Interconnector) gibi unsurların bulunmadığını, ancak 2031 yılında bunların hepsinin mevcut olacağını hatırlattı. Doğal gaza olan ihtiyacın 2035 yılına kadar yüzde 50, 2040 yılına kadar ise yüzde 20 seviyesine düşeceğini öngördü. Tam kapasiteyle çalışmayacak bir terminal için 1 milyar avro harcanacağını ve bunun sonucunda sadece küçük miktarlarda doğal gaz ithalatı yapılabileceğini vurguladı.",
-    "Planların yeniden gözden geçirilmesi gerektiğini belirten Ellinas, terminalin maliyetinin elektrik faturalarına yansıtılacağını ifade etti. Bu durumun, Vasiliko projesinden elde edilecek faydayı sıfıra indireceği uyarısında bulundu."
-   ],
-   "n": [
-    "Vasiliko terminaline harcanan yüksek maliyetlerin elektrik fiyatlarına doğrudan yansıyacak olması.",
-    "Projenin güncel enerji teknolojileri ve yenilenebilir kaynaklar karşısında verimliliğini yitirme riski.",
-    "Hükümetin enerji planlamasındaki eksikliklerin kamu kaynakları üzerindeki olumsuz etkisi."
-   ],
-   "t": "2026-12-23T13:31:57.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/04/comment-ellinas-main-Various-developments-support-bringing-back-the-idea-of-an-LNG-export-plant-at-Vasilikos.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-125z65x"
    ]
   }
  ]
