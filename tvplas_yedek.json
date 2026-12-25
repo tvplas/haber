@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-25T11:37:40.757Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-25T11:51:29.022Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-12l6gbw",
+   "kat": "Güney",
+   "b": "Lefkoşa'da uyuşturucu, silahlı saldırı ve şantaj operasyonu: 5 tutuklama",
+   "s": "Lefkoşa Kaza Mahkemesi, dört kilo esrarın çalınması ve 32 bin Euro şantaj iddiasıyla ilgili beş kişiyi sekiz günlüğüne tutukladı.",
+   "p": [
+    "Lefkoşa Kaza Mahkemesi, yaşları 21, 30, 31 ve 32 olan dört erkek ile 20 yaşındaki bir kadının, uyuşturucu kaçakçılığı ve tehdit suçlamalarıyla sekiz gün süreyle tutuklu kalmasına karar verdi. Söz konusu kişiler, uyuşturucu madde ticareti, silah ve patlayıcı madde bulundurma, gasp ve kara para aklama gibi ciddi suçlamalarla karşı karşıya bulunuyor.",
+    "Olay, polisin patlayıcı madde ve saldırı aleti bulundurma suçlamasıyla yürüttüğü başka bir soruşturma sırasında gün yüzüne çıktı. Bu ilk soruşturma kapsamında 21 ve 30 yaşındaki iki şüpheli zaten beş günlük tutukluluk süreci geçiriyordu.",
+    "Polis tarafından elde edilen ifadelere göre, 18 Aralık tarihinde 32 yaşındaki erkek ve 20 yaşındaki kadın, 21 ve 30 yaşındaki şüphelilere dört kilo esrar teslim etmek üzere Lefkoşa'da belirlenen bir noktaya gitti. Ancak buluşma noktasında bir grubun saldırısına uğrayan ikili, uyuşturucularını ve yanlarındaki parayı çaldırdı; ayrıca araçlarında maddi hasar meydana geldi. Saldırı sırasında gruptan bir kişinin havaya ateş açtığı belirtildi.",
+    "Olayın ertesi günü, 19 Aralık'ta, 31 ve 32 yaşındaki şüpheliler Lefkoşa'ya giderek karşı tarafla görüştü ve tehdit yoluyla 32 bin Euro talep etti. 22 Aralık'ta haklarında tutuklama emri çıkarılan beş şüpheli, 23 ve 24 Aralık tarihlerinde gözaltına alındı.",
+    "Lefkoşa Adli Şube Amirliği tarafından yürütülen soruşturma, suç işlemek için komplo kurma, B sınıfı uyuşturucu madde tasarrufu ve temini, ateşli silah ve patlayıcı madde taşıma gibi geniş bir yelpazeyi kapsıyor. İlk soruşturma kapsamında tutuklu bulunan 21 ve 30 yaşındaki şüphelilerin tutukluluk sürelerinin uzatılması talebiyle yeniden mahkemeye çıkarılması bekleniyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta uyuşturucu kaçakçılığı ve organize suç grupları arasındaki çatışmaların boyutunu gözler önüne seriyor.",
+    "Silahlı saldırı ve şantaj gibi ağır suçların birleştiği vaka, bölgedeki güvenlik endişelerini artırıyor."
+   ],
+   "t": "2026-12-25T11:50:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580066/eparkhiako_dikastirio_lefkosias_3.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-12l6gbw"
+   ]
+  },
   {
    "id": "gn-140np6o",
    "kat": "Güney",
@@ -22,6 +45,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-140np6o"
+   ]
+  },
+  {
+   "id": "gn-20oaa6",
+   "kat": "Güney",
+   "b": "Baf'ta denizdeki dalgakırana çıkan kadının kurtarılma operasyonu sona erdi",
+   "s": "Baf'ta kıyafetleriyle denize girip 20 metre uzaklıktaki dalgakırana tırmanan ve inmeyi reddeden bir kadın, ekiplerin müdahalesiyle güvenli bir şekilde karaya çıkarıldı.",
+   "p": [
+    "Baf sahilinde sabah saatlerinde yaşanan ve endişe dolu anlara sahne olan olay, mutlu sonla noktalandı. Bir kadın, denize girerek kıyıdan yaklaşık 20 metre açıkta bulunan dalgakırana kadar yüzdü.",
+    "Olayın başlangıcı sabah saat 10.00 sularında gerçekleşti. Üzerindeki kıyafetlerle suya giren kadın, kısa sürede dalgakırana ulaştı ve yapının üzerine tırmandı.",
+    "Çevredeki vatandaşların durumu fark etmesi üzerine bölgeye polis ekipleri çağrıldı. Aynı zamanda kadını ikna etmek ve güvenli bir şekilde kıyıya getirmek amacıyla cankurtaranlar da operasyona dahil edildi.",
+    "Ekiplerin tüm çağrılarına rağmen kadın, uzun bir süre dalgakırandan inmeyi ve karaya dönmeyi reddetti. Bölgede gergin anlar yaşanırken, kadının ikna edilmesi için yoğun çaba sarf edildi.",
+    "Olayın çözümü için Liman Polisi de devreye girdi. Yapılan müdahalenin ardından kadın, dalgakıran üzerinden alınarak bir sabitleme tahtasına yerleştirildi ve güvenli bir şekilde karaya ulaştırıldı."
+   ],
+   "n": [
+    "Sahil bölgelerinde yaşanan bu tür sıra dışı olaylar, kamu güvenliği ve acil müdahale ekiplerinin koordinasyonunun önemini bir kez daha ortaya koyuyor.",
+    "Olayın herhangi bir yaralanma yaşanmadan atlatılması, bölgedeki kurtarma ekiplerinin hızlı müdahalesinin başarısını gösteriyor."
+   ],
+   "t": "2026-12-25T11:23:24.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/istockphoto-1359477755-612x612-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-20oaa6"
    ]
   },
   {
@@ -5112,52 +5158,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1gsejb1"
-   ]
-  },
-  {
-   "id": "gn-1n9763z",
-   "kat": "Güney",
-   "b": "Baf'ta bir ağıldan çok sayıda küçükbaş hayvan çalındı",
-   "s": "Baf'ın Yeroşibu Belediyesi'ne bağlı Ayia Marinuda bölgesindeki bir ağıldan 65 küçükbaş hayvan çalındı. Olay, bölgede artan kaçak et ticareti endişelerini yeniden gündeme getirdi.",
-   "p": [
-    "Güney Kıbrıs'ta tüketiciler için hassas bir dönem olan Noel tatili sürecinde, et ticaretiyle bağlantılı olumsuz olaylar birbiri ardına yaşanmaya devam ediyor. Aradippu'da ortaya çıkarılan kaçak mezbaha ve Baf bölgesinde bulunan hayvan kalıntılarının ardından, Baf'ta yeni bir hırsızlık vakası daha kayıtlara geçti. Bu son olayın, piyasaya izinsiz ve denetimsiz et sürme faaliyetleriyle bağlantılı olabileceğine dair ciddi şüpheler bulunuyor.",
-    "Baf'ın Yeroşibu Belediyesi sınırları içerisinde yer alan Ayia Marinuda bölgesinde hayvancılık yapan bir üretici, ağılına giren hırsızlar tarafından mağdur edildi. Üretici, toplam 70 küçükbaş hayvanının bulunduğu tesisten 65 tanesinin çalındığını yetkililere bildirdi. İki gün önce hırsızlığı fark eden hayvan sahibi, durumu derhal polise ihbar etti ve olayla ilgili soruşturma başlatıldı.",
-    "Konuyla ilgili olarak DİKO Baf Milletvekili Hrisantos Savvidis de bir açıklama yaparak sürece dahil oldu. Hayvan sahibinden olayla ilgili doğrudan bilgi alan Savvidis, yaşanan hırsızlık olayından duyduğu derin endişeyi dile getirdi. Milletvekili, bu olayın son günlerde gıda arzı konusunda yaşanan sağlık ihlalleri zincirinin yeni bir halkası olduğunu vurguladı.",
-    "Savvidis, çalınan hayvanların akıbetinin en kısa sürede tespit edilmesi gerektiğini belirtti. Tüketicilerin halk sağlığını tehlikeye atan uygulamalara karşı duyduğu endişenin giderilmesi gerektiğini ifade eden Savvidis, bu tür yasa dışı faaliyetlerin kamu sağlığı açısından büyük riskler taşıdığına dikkat çekti."
-   ],
-   "n": [
-    "Noel döneminde artan kaçak et ticareti ve gıda güvenliği ihlalleri hakkında kamuoyunu bilgilendirir.",
-    "Baf bölgesindeki hayvancılık tesislerine yönelik güvenlik zafiyetlerini ve halk sağlığını tehdit eden yasa dışı faaliyetleri gözler önüne serer."
-   ],
-   "t": "2026-12-24T06:24:17.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/amnoerifia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1n9763z"
-   ]
-  },
-  {
-   "id": "gn-icalhc",
-   "kat": "Güney",
-   "b": "Strovolos'ta Yanlış Kurulan Odun Sobası Yangına Neden Oldu",
-   "s": "Güney Kıbrıs'ın Strovolos bölgesindeki bir evde, yanlış kurulan odun sobasının aşırı ısınması sonucu yangın çıktı. Yangında evin tavanının bir kısmı zarar gördü.",
-   "p": [
-    "Güney Kıbrıs'ın Strovolos bölgesinde yer alan bir konutta, 23 Aralık Çarşamba akşamı bir yangın meydana geldi. İtfaiye ekipleri, olayla ilgili yaptıkları incelemeler sonucunda yangının çıkış nedenini belirledi.",
-    "İtfaiye teşkilatına gelen yangın ihbarı saat 19:21'de gerçekleşti. Konutun ahşap tavanında başlayan yangına müdahale etmek amacıyla bölgeye iki adet personel yüklü itfaiye aracı sevk edildi.",
-    "Yangın sonucunda, odun sobasının bacasının çevresinde bulunan ahşap tavanın küçük bir bölümü yandı. Alevlerin yayılması itfaiye ekiplerinin müdahalesiyle önlendi.",
-    "Olay sırasında evde bulunan sakinlerin herhangi bir tehlike altında kalmadığı bildirildi. Yangın nedeniyle herhangi bir yaralanma veya can kaybı yaşanmadı.",
-    "İtfaiye tarafından yapılan teknik değerlendirmeler sonucunda yangının kesin nedeni ortaya konuldu. Yangının, odun sobasının yanlış kurulması ve buna bağlı olarak meydana gelen aşırı ısınma nedeniyle çıktığı tespit edildi."
-   ],
-   "n": [
-    "Isınma araçlarının yanlış kurulumunun ciddi güvenlik riskleri oluşturduğunu göstermesi.",
-    "Yangın müdahale ekiplerinin hızlı aksiyonu sayesinde can kaybının önlenmiş olması.",
-    "Ev içi güvenlik önlemlerinin ve teknik kurulumların önemine dikkat çekmesi."
-   ],
-   "t": "2026-12-24T06:21:49.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/01/b_pirosvestiki_ipiresia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-icalhc"
    ]
   }
  ]
