@@ -1,7 +1,76 @@
 {
- "guncel": "2026-12-25T07:49:05.735Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-25T08:17:30.614Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-ec7vyx",
+   "kat": "Güney",
+   "b": "Akaki'de ev yangını: 76 yaşındaki kadın hayatını kaybetti",
+   "s": "Lefkoşa'nın güneyindeki Akaki köyünde gece saatlerinde meydana gelen ev yangınında 76 yaşındaki bir kadın yaşamını yitirdi.",
+   "p": [
+    "Lefkoşa bölgesine bağlı Akaki köyünde, Cuma günü gece yarısından hemen sonra bir evde yangın çıktı. 76 yaşındaki bir kadının hayatını kaybettiği trajik olay, bölgede büyük üzüntüye neden oldu.",
+    "Polis ekipleri, yangın ihbarının saat 00.30 sularında kendilerine ulaştığını bildirdi. İhbarın ardından olay yerine çok sayıda polis memuru ve itfaiye ekibi sevk edildi.",
+    "İtfaiye ekiplerinin müdahalesiyle yangın kısa sürede söndürüldü. Yapılan ilk incelemeler sonucunda, 76 yaşındaki kadın evin yatak odasında bilinci kapalı bir halde bulundu.",
+    "Olay yerinde yapılan ilk müdahalenin ardından ambulansla Lefkoşa Genel Hastanesi'ne kaldırılan yaşlı kadın, tüm çabalara rağmen kurtarılamadı. Hastanedeki doktorlar, kadının hayatını kaybettiğini resmen açıkladı.",
+    "Yetkililer, yangının çıkış nedenini belirlemek amacıyla kapsamlı bir soruşturma başlattı. Olayla ilgili detaylı incelemelerin Cuma sabahı itibarıyla devam etmesi bekleniyor."
+   ],
+   "n": [
+    "Ev yangınlarında alınması gereken güvenlik önlemlerinin hayati önemini hatırlatmaktadır.",
+    "Yaşlı bireylerin yaşadığı konutlarda yangın riskine karşı dikkatli olunması gerektiğini göstermektedir."
+   ],
+   "t": "2026-12-25T08:02:19.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/01/Arson.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-ec7vyx"
+   ]
+  },
+  {
+   "id": "gn-1q67aoi",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Noel arifesinde geniş çaplı polis denetimleri",
+   "s": "Güney Kıbrıs genelinde Noel arifesinde gerçekleştirilen önleyici polis operasyonlarında 154 trafik cezası kesildi ve bir kişi tutuklandı.",
+   "p": [
+    "Güney Kıbrıs'ta polis ekipleri, Noel arifesi kapsamında geniş çaplı önleyici operasyonlar düzenledi. Yapılan denetimlerde 927 araç durdurulurken, bu araçlarda bulunan 1.200 kişinin kimlik ve güvenlik kontrolleri gerçekleştirildi.",
+    "Operasyonlar sırasında ciddi suçlar işlediği tespit edilen bir kişi polis tarafından tutuklandı. Ayrıca, suçla mücadele kapsamında 40 farklı iş yeri denetlendi ve bu denetimler sonucunda iki işletme hakkında yasal işlem başlatıldı.",
+    "Trafik ekiplerinin yürüttüğü kontrollerde toplam 154 trafik cezası kesilirken, 14 ayrı trafik suçuyla ilgili soruşturma başlatıldı. Kesilen cezaların 13'ünün hız sınırının aşılması nedeniyle uygulandığı belirtildi. Denetimler esnasında 13 araca ise el konuldu.",
+    "Alkol denetimleri kapsamında 680 sürücü teste tabi tutuldu ve bunlardan 43'ünün alkollü olduğu belirlenerek haklarında işlem yapıldı. Uyuşturucu madde kullanımına yönelik yapılan dokuz testten üçü ise pozitif sonuç verdi."
+   ],
+   "n": [
+    "Noel döneminde artan trafik yoğunluğu ve güvenlik risklerine karşı alınan önlemlerin kapsamını göstermektedir.",
+    "Alkol ve uyuşturucu madde etkisinde araç kullanımının trafik güvenliği üzerindeki etkilerine dair güncel veriler sunmaktadır."
+   ],
+   "t": "2026-12-25T07:57:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580008/astinomia_peripoliko2.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1q67aoi"
+   ]
+  },
+  {
+   "id": "gn-1ki7n8y",
+   "kat": "Güney",
+   "b": "Menelau: Türkiye'nin iki devlet ısrarı genişletilmiş toplantıyı engelliyor",
+   "s": "Kıbrıs Rum müzakereci Menelaos Menelau, Türkiye'nin iki devletli çözüm ısrarı ve yakınlaşmalar tutanağına itirazının genişletilmiş bir Kıbrıs toplantısı yapılmasını engellediğini söyledi.",
+   "p": [
+    "Kıbrıs Rum müzakereci Menelaos Menelau, Kıbrıs sorunundaki çabaların sürdürülmesini ve sürecin daha somut bir aşamaya taşınmasını hedeflediklerini belirtti. Menelau, yürütülen sürecin müzakerelerin yeniden başlaması, varılan yakınlaşmaların teyit edilmesi ve askıda kalan konulara odaklanılması hedefleriyle somut bir aşamaya dönüştürülmek istendiğini kaydetti. Birleşmiş Milletler tarafından hazırlanan yakınlaşmalar belgesinin taraflara sunulmasına Türkiye'nin itiraz etmeye devam ettiğini aktaran Menelau, Ankara'nın iki devletli çözüm ısrarının üzerinde uzlaşılan çerçeve ve yakınlaşmaların içeriğiyle çatıştığını ifade etti.",
+    "Kıbrıs Türk toplumunun liderliğinde Kasım 2025'te yaşanan değişimin ardından bir tutum kayması görüldüğünü dile getiren Menelau, federal çerçeveye atıf bulunmadığı için bu değişimin henüz tamamlanmadığını söyledi. Genişletilmiş bir toplantının yakınlaşmaları teyit edip askıdaki konular için müzakereleri başlatma kararıyla sonuçlanması gerektiğini savunan Menelau, Türkiye'nin bilinen pozisyonunu sürdürmesinin genişletilmiş toplantının önünde engel teşkil ettiğini kaydetti. Menelau ayrıca, sürece katkı sağlayabilecek unsurları harekete geçirmek için Türkiye-Avrupa Birliği ilişkileri düzeyindeki temasların da devam ettiğini ifade etti.",
+    "Türk tarafının genel bir yavaşlatma yaklaşımı sergilediğini ve bunun geçiş noktaları anlaşmasının ardından daha belirgin hale geldiğini belirten Menelau, bu anlaşmanın tek başına esas meselelerde ilerleme sağlamadığını dile getirdi. Yeni geçiş noktalarının açılması için yetkili birimlerin yerel makamlarla koordinasyon içinde plan hazırlıklarına başladığını ve geçiş noktaları teknik komitesi çerçevesinde temasların yürütüldüğünü aktaran Menelau, kesin bir takvim verilemese de bazı geçiş noktalarındaki hazırlıklar erken tamamlanırsa ilk olarak ikisinin, ardından diğer ikisinin açılabileceğini bildirdi.",
+    "İki tarafın müzakerecilerinin gelecek temasları programlamak ve gelecek üç ay için öngörülen çalışmaları yoğunlaştırmak amacıyla bu hafta bir araya geleceğini aktaran Menelau, liderler düzeyinde de görüşmelerin ayarlanmasının beklendiğini söyledi. Birleşmiş Milletler Genel Sekreteri'nin görev süresi ve örgütteki liderlik değişiminin etkilerine de değinen Menelau, Güvenlik Konseyi kararlarından kaynaklanan görev tanımlarının ve kurumsal devamlılığın sürdüğünü hatırlattı. Menelau, Türk tarafının Genel Sekreter'in görev süresi dolana kadar zaman kazanmaya çalışarak uzlaşılan çerçeveyi ve yakınlaşmaları zayıflatmayı hedeflediğini savundu.",
+    "Antonio Guterres'in son üçlü zirve sonrasındaki açıklamasıyla müzakere müktesebatını koruyacak güvencelerin mevcut olduğunu belirten Menelau, Kıbrıs'a ilişkin iki yeni raporun mevcut Genel Sekreter tarafından hazırlanacağını ifade etti. Ocak ayında Güvenlik Konseyi'ne sunulacak bu raporların Barış Gücü'nün görev süresinin uzatılması kararına temel oluşturacağını belirten Menelau, BM Genel Sekreteri'nin Kişisel Temsilcisi Maria Angela Holguin'in görev süresinin geçici bir düzenlemeyle uzatılabileceğini ve konunun daha sonra yeni BM yönetimiyle değerlendirileceğini kaydetti."
+   ],
+   "n": [
+    "Türkiye'nin iki devletli çözüm ısrarı ve yakınlaşmalar belgesine yönelik itirazı, genişletilmiş bir Kıbrıs toplantısının yapılmasını engelliyor.",
+    "Yeni geçiş noktalarının açılması için teknik hazırlıklar başlarken, çalışmaların tamamlanma durumuna göre geçiş kapılarının aşamalı olarak açılabileceği ifade ediliyor.",
+    "BM Genel Sekreteri'nin görev süresinin sonuna yaklaşılırken, müzakere müktesebatının korunması ve Maria Angela Holguin'in görev süresinin geçici olarak uzatılması öngörülüyor."
+   ],
+   "t": "2026-12-25T07:45:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580007/menelaos_menelau.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ki7n8y"
+   ]
+  },
   {
    "id": "gh-pq4q02",
    "kat": "Kıbrıs",
@@ -390,29 +459,6 @@
    "gk": "Fotoğraf: Topuz Gazetesi",
    "u": [
     "j3ghrp"
-   ]
-  },
-  {
-   "id": "gh-1wd3wn1",
-   "kat": "Kıbrıs",
-   "b": "CTP ve TDP Parti Meclisleri koalisyon gündemiyle toplanıyor",
-   "s": "Cumhuriyetçi Türk Partisi ve Toplumcu Demokrasi Partisi, koalisyon hükümeti kurma çalışmalarındaki son durumu değerlendirmek üzere bu akşam bir araya geliyor.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) ile Toplumcu Demokrasi Partisi (TDP) arasında sürdürülen koalisyon hükümeti kurma çalışmaları kritik bir aşamaya ulaştı. İki partinin Parti Meclisleri, bugün saat 19.00'da eş zamanlı olarak toplanarak görüşmelerde gelinen son noktayı masaya yatıracak.",
-    "Yapılacak toplantıların ardından koalisyon sürecine ilişkin alınan kararların kamuoyuyla paylaşılması bekleniyor. CTP Genel Başkanı Sıla Usar İncirli, 22 Aralık tarihinde başlayan resmi koalisyon görüşmelerinde hükümetin temel ilkeleri ve programının ana hatları üzerinde mutabakata varıldığını daha önce açıklamıştı.",
-    "İncirli, süreçle ilgili yaptığı değerlendirmelerde görev dağılımı konusunda da önemli ölçüde ilerleme sağlandığını ifade etmişti. 6 Aralık 2026 tarihinde gerçekleştirilen erken genel seçimlerin ardından CTP 25, TDP ise 3 milletvekili ile parlamentoya girmişti.",
-    "İki partinin koalisyon konusunda anlaşmaya varması halinde, toplam 28 milletvekiline sahip olacak hükümet, Cumhuriyet Meclisi'nde salt çoğunluğu sağlamış olacak. Cumhurbaşkanı Tufan Erhürman, hükümeti kurma görevini 21 Aralık tarihinde CTP Genel Başkanı Sıla Usar İncirli'ye vermişti.",
-    "İncirli'nin hükümeti kurmak için sahip olduğu 15 günlük anayasal sürenin 5 Ocak 2027 tarihinde dolacağı belirtiliyor. Bugün gerçekleştirilecek Parti Meclisi toplantıları, koalisyonun geleceği açısından belirleyici bir adım olarak görülüyor."
-   ],
-   "n": [
-    "Koalisyonun kurulması, 28 milletvekili ile Cumhuriyet Meclisi'nde salt çoğunluğun sağlanması anlamına geliyor.",
-    "Sıla Usar İncirli'nin hükümeti kurmak için sahip olduğu 15 günlük anayasal sürenin dolmasına az bir zaman kalması, toplantıyı kritik kılıyor."
-   ],
-   "t": "2026-12-25T06:30:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/gorsel-2026-12-25-083702691.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1wd3wn1"
    ]
   },
   {
@@ -5130,51 +5176,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1nzps9p"
-   ]
-  },
-  {
-   "id": "gn-r8ezkc",
-   "kat": "Güney",
-   "b": "Limasol'da Noel öncesi Ayios Athanasios kavşağında yangın",
-   "s": "Limasol'da Ayios Athanasios kavşağında gece saatlerinde çıkan yangın, sürücülerin güvenliği konusunda endişe yarattı.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol kentinde bulunan Ayios Athanasios kavşağında, Çarşamba günü saat 22.00 sularında yangın çıktı. Yoğun dumanların yükseldiği olay, bölgeden geçen sürücülerin güvenliği açısından ciddi bir tehlike oluşturdu.",
-    "Görgü tanıklarının ifadelerine göre, olay yerinde bulunan bazı gençlerin yol kenarına bırakılan sandalyeleri ateşe verdiği iddia edildi. RoadReportCY tarafından paylaşılan görüntülerde de alevlerin kavşak noktasında yükseldiği görüldü.",
-    "Bu olay, son on gün içerisinde Limasol'da yaşanan ikinci benzer vaka olarak kayıtlara geçti. Daha önce 13 Aralık tarihinde, Mesa Yitonia kavşağı yakınlarındaki otoyol üzerinde yanan lastikler bulunmuştu.",
-    "Benzer bir olay, 2025 yılının Noel arifesinde de yine Ayios Athanasios kavşağında yaşanmıştı. O dönemde iki farklı noktada yangın tespit eden polis ekipleri, olayla bağlantılı bir çocuğu gözaltına almıştı.",
-    "Yaşanan bu tekrarlayan olaylar, Limasol'daki kritik yol ağlarında polis devriyelerinin artırılması ve önleyici tedbirlerin alınması gerekliliğini yeniden gündeme getirdi."
-   ],
-   "n": [
-    "Limasol'daki ana ulaşım noktalarında tekrarlanan kundaklama olayları, trafik güvenliğini doğrudan tehdit ediyor.",
-    "Benzer vakaların Noel dönemlerinde yoğunlaşması, bölgedeki güvenlik önlemlerinin yetersizliği tartışmalarını beraberinde getiriyor."
-   ],
-   "t": "2026-12-24T06:19:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/579651/kammeno_autokinhto.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-r8ezkc"
-   ]
-  },
-  {
-   "id": "gh-15ryl3",
-   "kat": "Kıbrıs",
-   "b": "CTP ve TDP'nin Hükümet Kuracağı Bildirildi",
-   "s": "24 Aralık 2026 tarihli bilgilere göre, CTP ve TDP'nin yeni bir hükümet kurması bekleniyor.",
-   "p": [
-    "24 Aralık 2026 tarihinde siyasi gündeme dair yeni bir gelişme yaşandı. CTP ve TDP'nin hükümet kurma yolunda olduğu belirtildi.",
-    "Paylaşılan manşet bilgilerinde CTP-TDP hükümetinin gelmekte olduğu ifade edildi. Bu durum siyasi gündemde yer buldu.",
-    "Söz konusu haber 24 Aralık 2026 tarihinde saat 09:15'te yayınlandı. Tarih ve saat detayları net bir şekilde belirtildi.",
-    "CTP ve TDP'nin ortaklığında bir hükümet kurulumu sürecinin başladığı vurgulandı. Gelişmeler bu çerçevede aktarıldı."
-   ],
-   "n": [
-    "CTP ve TDP'nin yönetim ortaklığına dair bilgiler paylaşıldı.",
-    "Yeni bir hükümet kurulumu sürecinin başladığı bildirildi."
-   ],
-   "t": "2026-12-24T06:15:27.000Z",
-   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/55-12.jpg",
-   "gk": "Fotoğraf: Özgür Gazete",
-   "u": [
-    "15ryl3"
    ]
   }
  ]
