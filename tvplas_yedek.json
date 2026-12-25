@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-25T07:06:08.846Z",
+ "guncel": "2026-12-25T07:21:53.287Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-lrspxi",
+   "kat": "Güney",
+   "b": "Akaki'de Noel günü yangın faciası: 76 yaşındaki kadın hayatını kaybetti",
+   "s": "Güney Kıbrıs'ın Akaki köyünde Noel günü bir evde çıkan yangında 76 yaşındaki Mirofora Mihail yaşamını yitirdi.",
+   "p": [
+    "Güney Kıbrıs'ın Akaki köyünde Noel günü büyük bir trajedi yaşandı. Bir evde meydana gelen yangın sonucunda 76 yaşındaki Mirofora Mihail hayatını kaybetti.",
+    "Polis birimlerinden edinilen bilgilere göre, yangın ihbarı 25 Aralık 2026 tarihinde gece saat 00:30 sularında alındı. İhbarın ardından olay yerine hızla intikal eden polis ve itfaiye ekipleri, yangını söndürmek için müdahalede bulundu.",
+    "Yangın sırasında evde bulunan 76 yaşındaki Mirofora Mihail, yatak odasında hareketsiz bir şekilde bulundu. Talihsiz kadın, olay yerine gelen ambulansla Lefkoşa Genel Hastanesi'ne sevk edildi.",
+    "Lefkoşa Genel Hastanesi'nde görevli doktorlar tarafından yapılan tüm müdahalelere rağmen 76 yaşındaki kadının hayatını kaybettiği belirlendi. Hastanede yapılan kontroller sonucunda ölüm haberi resmen teyit edildi.",
+    "Olayın ardından yangının çıkış nedenlerini belirlemek amacıyla kapsamlı bir soruşturma başlatıldı. Sabah saatlerinde yangının kesin nedenini ortaya çıkarmak için detaylı incelemelerin yapılması bekleniyor.",
+    "Söz konusu trajik olayla ilgili soruşturma süreci Peristerona Polis Karakolu tarafından yürütülmeye devam ediyor."
+   ],
+   "n": [
+    "Noel kutlamaları sırasında meydana gelen yangın, ev güvenliği ve yangın önlemleri konusundaki hassasiyeti artırıyor.",
+    "Yaşlı bireylerin yaşadığı konutlarda alınması gereken güvenlik tedbirlerinin hayati önem taşıdığını gösteriyor."
+   ],
+   "t": "2026-12-25T07:07:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579989/pirosvestiki.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-lrspxi"
+   ]
+  },
+  {
+   "id": "gn-p58i88",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta bahar tadında Noel: Hafta sonu yağış ve fırtına bekleniyor",
+   "s": "Güney Kıbrıs'ta Noel günü hava sıcaklıkları mevsim normallerinin üzerinde seyrediyor. Ancak hafta sonundan itibaren yerini yağışlı ve fırtınalı bir havaya bırakması bekleniyor.",
+   "p": [
+    "Güney Kıbrıs genelinde etkili olan zayıf alçak basınç sistemi, Noel gününde baharı aratmayan sıcaklıkların yaşanmasına neden oluyor. Atmosferde zaman zaman toz taşınımı gözlemlenirken, bölge genelinde parçalı bulutlu bir hava hakim.",
+    "Bugün hava sıcaklıklarının iç kesimlerde ve kıyı şeridinde 22 dereceye, yüksek kesimlerde ise 17 dereceye kadar çıkması bekleniyor. Gün içerisinde yer yer sağanak yağışlar ve gök gürültülü fırtınalar görülebilir. Rüzgarların ise başlangıçta kuzeydoğu ve güneydoğu yönlerinden orta şiddette, 4 bofor hızında esmesi, ilerleyen saatlerde ise güneybatı ve kuzeybatı yönlerine dönerek hafif ile orta şiddet arasında seyretmesi öngörülüyor.",
+    "Deniz durumu bugün için hafif dalgalı ile dalgalı arasında bir seyir izlerken, akşam saatlerinde yerini daha sakin bir yapıya bırakacak. Gece saatlerinde hava parçalı bulutlu olacak ve yerel olarak sis oluşumu bekleniyor. Gece sıcaklıkları iç kesimlerde 10, kıyı bölgelerinde 13, yüksek dağlık kesimlerde ise 9 dereceye kadar düşecek.",
+    "Cumartesi günü hava parçalı bulutlu olacak ve aralıklarla münferit yağışlar görülecek. Pazar ve Pazartesi günleri ise havanın daha kapalı olması ve yerel yağışlar ile gök gürültülü fırtınaların etkili olması tahmin ediliyor.",
+    "Hava sıcaklıklarında önümüzdeki günlerde kademeli ve hissedilir bir düşüş yaşanması bekleniyor. Sıcaklıkların bu düşüşle birlikte mevsimsel iklim değerlerine gerilemesi öngörülüyor."
+   ],
+   "n": [
+    "Noel tatilini dışarıda geçirecek vatandaşların ani hava değişimlerine ve yağışlara karşı hazırlıklı olması gerekiyor.",
+    "Sıcaklıkların düşüşüyle birlikte mevsim normallerine dönülecek olması, özellikle yüksek kesimlerdeki ulaşım ve sağlık planlamaları için önem arz ediyor."
+   ],
+   "t": "2026-12-25T07:06:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579988/broxes_kairos.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-p58i88"
+   ]
+  },
   {
    "id": "gn-10disdc",
    "kat": "Güney",
@@ -45,6 +92,140 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-10mcocj"
+   ]
+  },
+  {
+   "id": "gn-j4c4w4",
+   "kat": "Güney",
+   "b": "Akaki'de Noel günü ev yangını: 76 yaşındaki kadın hayatını kaybetti",
+   "s": "Güney Kıbrıs'ın Akaki köyünde Noel gecesi meydana gelen ev yangınında 76 yaşındaki bir kadın yaşamını yitirdi.",
+   "p": [
+    "Güney Kıbrıs'ın Akaki köyünde Noel günü büyük bir trajedi yaşandı. Gece yarısından yarım saat sonra bir evde çıkan yangın sonucunda 76 yaşındaki bir kadın hayatını kaybetti.",
+    "Polis birimlerinden edinilen bilgilere göre, yangın ihbarı saat 01.30 sularında ulaştı. İhbar üzerine olay yerine intikal eden polis ekipleri ve İtfaiye Teşkilatı görevlileri yangına müdahale ederek söndürme çalışmalarını gerçekleştirdi.",
+    "Yapılan incelemeler sonucunda evin yatak odasında 76 yaşındaki Mirofora Mihail isimli kadın baygın halde bulundu. Olay yerindeki ilk müdahalenin ardından ambulansla Lefkoşa Genel Hastanesi'ne kaldırılan Mihail'in, hastanede görevli doktorlar tarafından hayatını kaybettiği resmen açıklandı.",
+    "Yangının kesin çıkış nedeninin belirlenmesi amacıyla bugün sabah saatlerinde detaylı incelemeler başlatılacak. Peristerona Polis Karakolu, olayla ilgili soruşturmayı sürdürüyor."
+   ],
+   "n": [
+    "Noel gibi özel bir günde meydana gelen bu trajik olay, ev güvenliği ve yangın önlemleri konusundaki hassasiyeti bir kez daha gündeme getirdi.",
+    "Olayın soruşturma süreci, yangının çıkış nedeninin aydınlatılması ve benzer durumların önlenmesi açısından önem taşıyor."
+   ],
+   "t": "2026-12-25T06:59:41.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/08/fotia-deh.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-j4c4w4"
+   ]
+  },
+  {
+   "id": "gh-24qycb",
+   "kat": "Kıbrıs",
+   "b": "Rüşvet iddiaları yargıya taşındı",
+   "s": "25 Aralık 2026 tarihinde gündeme gelen rüşvet iddiaları, kamuoyunda geniş yankı uyandırdı.",
+   "p": [
+    "25 Aralık 2026 tarihinde yansıyan bilgilere göre, rüşvet taleplerinin defalarca tekrarlandığına dair ciddi iddialar ortaya atıldı. Söz konusu durum, ilgili taraflar arasında yaşanan gerilimi gözler önüne serdi.",
+    "Olayın detaylarına ilişkin süreç, 25 Aralık 2026 sabah saatlerinde kamuoyuyla paylaşıldı. İddiaların merkezinde yer alan rüşvet taleplerinin sistematik bir şekilde devam ettiği öne sürüldü.",
+    "Konuyla ilgili gelişmeler, 25 Aralık 2026 tarihli haber bültenlerinde geniş yer buldu. Yaşanan bu durum, ilgili kurumların ve kişilerin faaliyetleri üzerindeki soru işaretlerini artırdı.",
+    "İddiaların doğruluğu ve sürecin nasıl ilerleyeceği merakla bekleniyor. Olayın tarafları ve tanıkları, 25 Aralık 2026 itibarıyla konu hakkında sessizliklerini koruyor."
+   ],
+   "n": [
+    "Kamu kurumlarındaki şeffaflık ve dürüstlük ilkelerinin sorgulanmasına neden oluyor.",
+    "Yasal süreçlerin işleyişi ve yolsuzlukla mücadele konusundaki hassasiyeti artırıyor."
+   ],
+   "t": "2026-12-25T06:50:16.000Z",
+   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/66-4.jpg",
+   "gk": "Fotoğraf: Özgür Gazete",
+   "u": [
+    "24qycb"
+   ]
+  },
+  {
+   "id": "gh-1gu4pp3",
+   "kat": "Kıbrıs",
+   "b": "KKTC serbest piyasasında döviz kurları: 25 Aralık verileri",
+   "s": "Haftanın son işlem gününde KKTC serbest piyasasında sterlin, euro ve doların güncel alış ve satış fiyatları belli oldu.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) serbest piyasa, haftanın son gününe hareketli bir başlangıç yaptı. 25 Aralık 2026 tarihi itibarıyla döviz kurlarında kaydedilen güncel veriler piyasaya yansıdı.",
+    "Saat 08.30 itibarıyla serbest piyasada euro, 55 TL alış ve 55,40 TL satış fiyatı üzerinden işlem görüyor. Avrupa'nın para birimi olan eurodaki bu seyir, piyasa takipçileri tarafından yakından izleniyor.",
+    "İngiliz sterlini ise güne 65,80 TL alış fiyatıyla başladı. Sterlinin satış fiyatı ise 66,20 TL seviyesinde belirlenmiş durumda.",
+    "Amerikan doları tarafında da benzer bir hareketlilik gözlemleniyor. Dolar, 51,40 TL'den alıcı bulurken, satış fiyatı 51,70 TL olarak kaydedildi."
+   ],
+   "n": [
+    "Döviz kurlarındaki değişimler, KKTC'deki ithalat ve tüketim maliyetlerini doğrudan etkilemektedir.",
+    "Haftanın son işlem günündeki fiyatlar, yatırımcıların ve piyasa aktörlerinin güncel ekonomik planlamaları için temel oluşturmaktadır."
+   ],
+   "t": "2026-12-25T06:49:02.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1798180632646179809485432917975775415871797231301952s.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1gu4pp3"
+   ]
+  },
+  {
+   "id": "gh-sq3mvw",
+   "kat": "Kıbrıs",
+   "b": "Küçük Kaymaklı şehitleri için anma töreni düzenleniyor",
+   "s": "21-25 Aralık Millî Mücadele ve Şehitler Haftası etkinlikleri çerçevesinde, Küçük Kaymaklı şehitleri bugün düzenlenecek törenle yad edilecek.",
+   "p": [
+    "21-25 Aralık Millî Mücadele ve Şehitler Haftası kapsamında gerçekleştirilecek olan anma programı, bugün Küçük Kaymaklı şehitlerini bir kez daha hatırlatacak. Hafta boyunca süren anma etkinliklerinin bir parçası olarak düzenlenen tören, bölgedeki şehitleri anmak amacıyla organize edildi.",
+    "Düzenlenecek olan anma töreni, Küçük Kaymaklı Şehitler Anıtı önünde gerçekleştirilecek. Törenin başlama saati ise 09.30 olarak belirlendi.",
+    "Anma törenine katılımın sağlanmasıyla birlikte, Millî Mücadele döneminde hayatını kaybeden şehitlerin anısı onurlandırılacak. Bölge halkının ve yetkililerin katılımıyla gerçekleşecek olan etkinlikte, şehitler için saygı duruşunda bulunulması bekleniyor.",
+    "Küçük Kaymaklı Şehitler Anıtı'ndaki tören, 21-25 Aralık Millî Mücadele ve Şehitler Haftası'nın ruhuna uygun bir şekilde icra edilecek. Anma programı, şehitlerin fedakarlıklarının gelecek nesillere aktarılması açısından önem taşıyor."
+   ],
+   "n": [
+    "Millî Mücadele döneminde verilen kayıpların anılması ve toplumsal hafızanın canlı tutulması açısından önem arz ediyor.",
+    "Şehitlerin anısına düzenlenen bu tür törenler, tarihsel bilincin korunmasına katkı sağlıyor."
+   ],
+   "t": "2026-12-25T06:42:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/kucuk-kaymakli-sehitleri-bugun-anilacak.jpg",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "sq3mvw"
+   ]
+  },
+  {
+   "id": "gn-1oszmsz",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Noel arifesinde 43 alkollü sürücü yakalandı",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen geniş çaplı denetimlerde, çok sayıda trafik kuralı ihlali tespit edilirken bir kişi ciddi suçlamalarla gözaltına alındı.",
+   "p": [
+    "Güney Kıbrıs polisi, Perşembe gecesi gerçekleştirdiği kapsamlı operasyonlar neticesinde bir kişiyi ciddi suçlamalarla tutukladı. Emniyet birimleri tarafından yapılan açıklamada, operasyonların suçla mücadele ve trafik güvenliğini sağlama amacı taşıdığı belirtildi.",
+    "Güvenlik güçleri, gece boyunca yürüttüğü önleyici faaliyetler kapsamında toplam 927 aracı durdurarak kontrol etti. Bu araçlarda bulunan 1.200 kişinin kimlik ve güvenlik kontrolleri titizlikle gerçekleştirildi.",
+    "Asayiş denetimleri sadece yollarla sınırlı kalmadı. Suç olaylarının önüne geçmek amacıyla 40 farklı iş yeri denetlendi ve bu denetimler sonucunda iki ayrı işletme hakkında yasal işlem başlatıldı.",
+    "Trafik denetimlerinde ise toplam 154 farklı kural ihlali rapor edildi. Bu ihlallerle ilgili olarak 14 ayrı soruşturma dosyası açılırken, hız sınırını aşan 13 sürücüye de cezai işlem uygulandı. Denetimler sırasında kurallara aykırı bulunan 13 araç ise trafikten men edilerek alıkonuldu.",
+    "Alkol ve uyuşturucu denetimleri de gece boyunca devam etti. Yapılan 680 alkol testinde 43 sürücünün yasal sınırın üzerinde alkollü olduğu tespit edildi. Ayrıca gerçekleştirilen 9 uyuşturucu testinden 3'ü pozitif sonuç verdi."
+   ],
+   "n": [
+    "Trafik güvenliğini tehdit eden alkollü araç kullanımı gibi ciddi ihlallerin boyutunu gözler önüne seriyor.",
+    "Polisin bayram dönemlerinde aldığı güvenlik önlemlerinin kapsamı hakkında bilgi veriyor."
+   ],
+   "t": "2026-12-25T06:40:03.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/04/astynomia-vradi-e1781783787964.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1oszmsz"
+   ]
+  },
+  {
+   "id": "gh-j3ghrp",
+   "kat": "Kıbrıs",
+   "b": "CTP ve TDP koalisyon görüşmelerinde kritik viraj: Parti meclisleri toplanıyor",
+   "s": "Cumhuriyetçi Türk Partisi ve Toplumcu Demokrasi Partisi arasındaki koalisyon görüşmelerinde sona gelindi. İki partinin parti meclisleri, bugün akşam saatlerinde süreci değerlendirmek üzere bir araya geliyor.",
+   "p": [
+    "Cumhuriyetçi Türk Partisi (CTP) ile Toplumcu Demokrasi Partisi (TDP) arasında yürütülen koalisyon görüşmelerinde kritik bir aşamaya girildi. Taraflar, hükümet programının temel hatları üzerinde uzlaşma sağlarken, bakanlıkların ve görevlerin dağılımı konusunda da ciddi bir ilerleme kaydetti.",
+    "Sürecin bir sonraki adımı olarak, her iki partinin Parti Meclisi bugün saat 19.00’da ayrı ayrı toplanacak. Bu toplantılarda koalisyon görüşmelerinin mevcut durumu masaya yatırılacak ve çıkacak kararların yeni hükümetin kuruluş sürecine doğrudan yön vermesi öngörülüyor.",
+    "CTP Genel Başkanı Sıla Usar İncirli, 22 Aralık tarihinde başlayan resmi görüşmelerin ardından önemli açıklamalarda bulunmuştu. İncirli, hükümetin temel ilkeleri ve programının ana hatlarında mutabık kaldıklarını, görev dağılımı konusunda ise önemli bir mesafe katettiklerini ifade etmişti.",
+    "6 Aralık 2026 tarihinde düzenlenen erken genel seçimlerin sonuçlarına göre CTP 25, TDP ise 3 milletvekili çıkarmıştı. Olası bir koalisyon hükümeti, toplam 28 milletvekili sayısı ile Cumhuriyet Meclisi’nde salt çoğunluğu temsil edecek.",
+    "Cumhurbaşkanı Tufan Erhürman tarafından 21 Aralık’ta hükümeti kurmakla görevlendirilen Sıla Usar İncirli için anayasal süreç işliyor. İncirli’nin hükümeti kurması için tanınan 15 günlük yasal süre, 5 Ocak 2027 tarihinde dolacak."
+   ],
+   "n": [
+    "Koalisyonun kurulması, 28 milletvekili ile mecliste salt çoğunluğun sağlanması ve hükümet krizinin aşılması anlamına geliyor.",
+    "Parti meclislerinden çıkacak kararlar, ülkenin 5 Ocak 2027 tarihine kadar yeni hükümetine kavuşup kavuşmayacağını belirleyecek."
+   ],
+   "t": "2026-12-25T06:33:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/c-t-p-t-d-p-web-klasik.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "j3ghrp"
    ]
   },
   {
@@ -4999,198 +5180,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-ccj9qi"
-   ]
-  },
-  {
-   "id": "gn-7e56bg",
-   "kat": "Güney",
-   "b": "Baf'ın spor haritası 2027 yılında değişiyor",
-   "s": "Baf'taki spor tesislerinin iyileştirilmesi süreci, Rum Spor Örgütü (KOA) ile kurulan yapıcı iş birliği sayesinde hız kazandı ve 2027 yılına kadar kentin çehresinin tamamen yenilenmesi hedefleniyor.",
-   "p": [
-    "Baf'taki spor alanlarının iyileştirilmesi, bölgedeki yerel yönetim, spor ve sosyal paydaşlar tarafından artık kazanılmış bir iddia olarak görülüyor. Bölgedeki yetkililer, Baf tarihinde ilk kez Rum Spor Örgütü (KOA) ile bu denli yapıcı ve sürekli bir iş birliği gözlemlendiğini belirterek, bu durumun 2027 yılında Baf'ı tamamen yeni ve modernize edilmiş spor altyapılarıyla buluşturacağını ifade ediyor.",
-    "Söz konusu paydaşlar, Stelios Kiriakidis Stadyumu'nun özel bir yatırımcıya devredilmesi için yürütülen sürecin, yeni yılda beklenen değişimlerin sadece görünen kısmı olduğunu vurguladı. Yetkililer, KOA Başkanı Yannis Yoannu ve çalışma arkadaşlarının, Baf'ın spor altyapısının bütünüyle yükseltilmesi konusundaki kararlılıklarının artık kanıtlanmış bir gerçek olduğunu dile getirdi.",
-    "2026 yılı boyunca gerçekleştirilen temaslardan elde edilen bilgilere göre, KOA'nın planlaması sadece Stelios Kiriakidis Stadyumu'nun Baf FC'nin ihtiyaçları doğrultusunda devredilmesini kapsamıyor. Kurumun hedefinin, kentteki tüm spor paydaşlarının ihtiyaçlarını karşılayacak şekilde Baf'ın genel spor altyapısını modernize etmek olduğu net bir şekilde ortaya konuldu.",
-    "Bölgedeki spor altyapısının yükseltilmesinin Rum Spor Örgütü'nün temel hedefi olduğunu belirten KOA Başkanı Yannis Yoannu, kurumun Yönetim Kurulu'nun bu hedefe odaklanarak çalıştığını Baf'taki temsilcilere bizzat açıkladı. Baf bölgesi temsilcileri ise gelinen noktada, yürütülen iş birliğinin seyrinden duydukları tam memnuniyeti ifade ettiler."
-   ],
-   "n": [
-    "Baf'taki spor altyapısının kapsamlı bir şekilde yenilenmesi, bölgedeki spor faaliyetlerinin kalitesini ve kapasitesini artıracaktır.",
-    "Stelios Kiriakidis Stadyumu'nun özel bir yatırımcıya devri, kentin spor ekonomisi ve işletme modeli açısından kritik bir dönüşüm sürecini başlatmaktadır.",
-    "Rum Spor Örgütü (KOA) ile yerel paydaşlar arasındaki iş birliği, bölgedeki spor yatırımlarının geleceği açısından yeni bir model oluşturmaktadır."
-   ],
-   "t": "2026-12-24T05:36:49.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/koa-pafos1.gif",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-7e56bg"
-   ]
-  },
-  {
-   "id": "gn-1szbb35",
-   "kat": "Güney",
-   "b": "Baf'ta yeni yıl için polis teyakkuzda: Artırılmış devriyeler ve günlük kontroller",
-   "s": "Baf Polis Müdürlüğü, Noel ve yeni yıl döneminde artan hareketlilik nedeniyle bölgedeki güvenlik önlemlerini en üst seviyeye çıkardı.",
-   "p": [
-    "Baf'taki polis yetkilileri, yaz dönemi ve turistik yoğunluğun yaşandığı aylardaki güvenlik uygulamalarının oldukça etkili olduğunu değerlendiriyor. Yetkililere göre, münferit trafik kazaları ve gençlerin sergilediği bazı antisosyal davranışlar dışında, Baf şehir merkezi ve ilçesi, Güney Kıbrıs'taki diğer bölgelere kıyasla çok daha huzurlu ve güvenli bir dönem geçirdi.",
-    "Noel günlerinde ve bölgedeki hareketliliğin artmasıyla birlikte, Baf şehir merkezi ve çevre bölgelerde polisin görünürlüğü artırıldı. Yetkililer, kamu düzenini sağlamak ve vatandaşların güvenlik hissini pekiştirmek amacıyla bu yoğun denetimlerin önümüzdeki dönemde de kesintisiz bir şekilde devam edeceğini vurguladı. Tatil dönemine girilmesiyle birlikte Baf'taki insan trafiğinin kalıcı olarak yüksek seyretmesi bekleniyor.",
-    "Baf Polis Müdürlüğü'ne bağlı devriyeler, her gün sokaklarda aktif olarak görev yapacak. Ekipler, trafik ihlallerine yönelik cezai işlemler uygularken, ciddi suçların ve yasa dışı eylemlerin önlenmesi için de çalışmalar yürütecek. Ayrıca polis, özellikle gençlerle iletişim kurarak onları antisosyal faaliyetlerden ve trafikteki tehlikeli uygulamalardan uzak tutmayı hedefliyor.",
-    "Baf Polis Müdürlüğü yetkilileri, güvenlik ve kamu düzeninin güçlendirilmesi noktasında polis ile toplum arasındaki iş birliğinin önemine dikkat çekiyor. Emniyet teşkilatı, vatandaşların gösterdiği duyarlılıktan duyduğu memnuniyeti dile getirerek, önleyici faaliyetlerine ve halkı bilgilendirme çalışmalarına devam ediyor.",
-    "Baf'a gelen öğrenci nüfusunun da etkisiyle Noel döneminde ziyaretçi sayısında ciddi bir artış yaşanıyor. Polis birimleri, bu yoğunluk karşısında hem asayişi korumak hem de halkın güvenliğini sağlamak adına teyakkuz halindeki çalışmalarını sürdürüyor."
-   ],
-   "n": [
-    "Tatil dönemlerinde artan trafik yoğunluğu ve kalabalıklar nedeniyle bölgedeki güvenlik önlemlerinin güncel durumu hakkında bilgi sağlar.",
-    "Polisin suç önleme stratejileri ve gençlere yönelik yürüttüğü sosyal farkındalık çalışmaları hakkında detay sunar.",
-    "Baf bölgesindeki genel güvenlik ortamı ve emniyet birimlerinin yaklaşımı konusunda güncel bir değerlendirme içerir."
-   ],
-   "t": "2026-12-24T05:34:10.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/xristougenna-astynomeusi-pafos.gif",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1szbb35"
-   ]
-  },
-  {
-   "id": "gn-1tgw6w8",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta trafik denetimleri: 209 sürücüye ceza, 6 gözaltı",
-   "s": "Güney Kıbrıs genelinde gerçekleştirilen geniş çaplı polis operasyonlarında alkollü ve uyuşturucu etkisinde araç kullanan sürücüler tespit edildi, çok sayıda trafik ihlali rapor edildi.",
-   "p": [
-    "Güney Kıbrıs genelinde polis ekipleri, kamu düzenini sağlamak, ciddi suçları önlemek ve halkın güvenlik duygusunu artırmak amacıyla kentsel bölgelerin kritik noktalarında yoğunlaştırılmış devriye faaliyetleri yürüttü. Gece boyunca gerçekleştirilen bu kapsamlı operasyonlar, suçla mücadele ve trafik güvenliğini sağlama hedeflerine odaklandı.",
-    "Yapılan denetimler sonucunda, yasa dışı istihdam, sarhoşluk, kamuya açık alanda huzursuzluk çıkarma, alkollü araç kullanma ve kesinleşmiş mahkeme para cezası emirleri gibi çeşitli suçlardan toplam altı kişi gözaltına alındı. Operasyonlar çerçevesinde gece boyunca 455 araç durdurularak kontrol edildi ve bu araçlarda bulunan 662 kişinin kimlik sorgulaması yapıldı.",
-    "Polis ekipleri, suç ve kabahatlerin önlenmesi amacıyla 34 iş yerinde de denetim gerçekleştirdi. Bu denetimler sonucunda iki işletme hakkında yasal işlem başlatıldı. Trafik denetimleri kapsamında ise toplam 209 sürücüye çeşitli trafik ihlalleri nedeniyle ceza kesilirken, dört ayrı trafik suçuyla ilgili soruşturma başlatıldı ve beş araç trafikten men edilerek alıkonuldu.",
-    "Trafik cezalarının 54'ü hız sınırının aşılması nedeniyle uygulandı. Alkollü araç kullanımına yönelik yapılan 105 kontrolde, 13 sürücünün yasal sınırın üzerinde alkollü olduğu tespit edilerek haklarında işlem yapıldı. Uyuşturucu madde etkisinde araç kullanımına yönelik yapılan altı kontrolde ise üç sürücünün test sonucu pozitif çıkarken, bir sürücü uyuşturucu testi için numune vermeyi reddetti.",
-    "Polis yetkilileri, suçun önlenmesi ve bastırılmasına yönelik bu operasyonların günlük olarak devam edeceğini belirtti. Vatandaşların korunması ve kamu düzeninin korunması amacıyla polis varlığının artırıldığı, hedeflenmiş kontrollerin ve operasyonel faaliyetlerin kararlılıkla sürdürüleceği vurgulandı."
-   ],
-   "n": [
-    "Trafik kurallarına uymayan sürücülerin yarattığı riskler konusunda kamuoyunu bilgilendirir.",
-    "Güney Kıbrıs genelindeki güvenlik operasyonlarının kapsamı ve suç oranlarına dair güncel veriler sunar.",
-    "Alkollü ve uyuşturucu etkisinde araç kullanmanın yasal sonuçları hakkında caydırıcı bir hatırlatma sağlar."
-   ],
-   "t": "2026-12-24T05:31:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/09/peripolika-astinomia-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1tgw6w8"
-   ]
-  },
-  {
-   "id": "gn-1qf6brp",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ekonomi gündemi: Feribot seferleri, büyüme tahminleri ve yeni düzenlemeler",
-   "s": "Güney Kıbrıs'ta feribot rotalarının genişletilmesi, ekonomik büyüme tahminleri, dijitalleşen göçmenlik işlemleri ve sektörel ödüller öne çıkıyor.",
-   "p": [
-    "Baf Ticaret ve Sanayi Odası (Evep), 2027 yılında mevcut sözleşmenin sona ermesiyle birlikte Güney Kıbrıs-Yunanistan feribot hattına Girit'in Hanya limanının da eklenmesi için girişim başlattı. Oda yönetimi, turizm, ticaret ve ekonomik iş birliğini artırmak amacıyla Denizcilik Müsteşarlığı temsilcileriyle bir araya gelerek konuyu görüştü. Görüşmede odayı Başkan Haralambos Papantoniou ve Direktör Marinos Stilianu temsil ederken, müsteşarlıktan Adonis Pavlidis ve Nikolas Mihael hazır bulundu.",
-    "Güney Kıbrıs Merkez Bankası, 2026 yılı için ekonomik büyüme tahminini yüzde 2,9 olarak açıklarken, 2027-2029 yılları arasında büyümenin yıllık yüzde 3,2 seviyesine çıkacağını öngördü. Banka, Orta Doğu'daki savaşın enerji maliyetleri, turizm ve ihracat üzerinde baskı oluşturmaya devam ettiği konusunda uyarılarda bulundu. Buna rağmen iç tüketim ve güçlü iş gücü piyasasının ekonomik direnci destekleyeceği belirtildi.",
-    "Güney Kıbrıs Ticaret ve Sanayi Odası (Keve), 1 Ocak 2027 tarihinden itibaren üçüncü ülke vatandaşlarına yönelik oturma izni yenileme başvurularının sadece 'gov.cy' portalı üzerinden çevrim içi yapılacağını duyurdu. Göç Dairesi'nin kararı uyarınca; maaşlı çalışanlar, ev hizmetlileri, yabancı sermayeli şirket çalışanları ve aile birleşimi kapsamındaki kişiler artık fiziksel başvuru yapamayacak. İnsan Kaynakları Geliştirme Kurumu (Anad) ise 2027'nin ilk yarısı için 5,26 milyon Euro bütçeli 97 yüksek öncelikli eğitim programını onayladı.",
-    "Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), yatırım firmaları ve piyasa işletmecileri için yıllık ücret hesaplama yöntemlerini değiştiren yeni bir çerçeve yayımladı. Bu düzenleme, ücretlerin faaliyetlerin ölçeği ve karmaşıklığı ile uyumlu hale getirilmesini hedefliyor. Öte yandan, Aegean Airlines 17-21 Aralık 2026 tarihleri arasında 39 bin 214 adet kendi hissesini 439 bin 135 Euro bedelle geri satın aldığını duyurdu.",
-    "Orta Doğu'da tırmanan gerilim denizcilik sektörünü de etkiledi. Yunan yönetimi altındaki 'GasLog Greece' adlı LNG taşıyıcı gemi, Birleşik Arap Emirlikleri açıklarında tanımlanamayan bir cismin hedefi oldu. Mürettebatın yangını söndürdüğü ve herhangi bir yaralanma veya çevre kirliliği rapor edilmediği belirtildi. Ayrıca, Genikes Insurance şirketi, World Finance Insurance Awards 2026 kapsamında 'Güney Kıbrıs'ın En İyi Genel Sigorta Şirketi' seçildi.",
-    "Güney Kıbrıs İstatistik Servisi (Cystat), 2023 yılına ait mal ve hizmet arzı ile kullanım verilerini paylaştı. Buna göre, toplam arz ve kullanım 101,48 milyar Euro seviyesine ulaştı. Temel fiyatlarla brüt katma değer 29,48 milyar Euro olarak kaydedilirken, piyasa fiyatlarıyla gayrisafi yurt içi hasıla (GSYH) 33,14 milyar Euro olarak gerçekleşti."
-   ],
-   "n": [
-    "Feribot hattındaki olası değişiklikler, bölgedeki turizm ve ticaret rotalarını doğrudan etkileme potansiyeli taşıyor.",
-    "Oturma izni süreçlerinin tamamen dijitalleşmesi, yabancı çalışanlar ve şirketler için bürokratik işleyişi değiştirecek.",
-    "Merkez Bankası'nın büyüme tahminleri ve bölgesel risk uyarıları, yatırımcılar ve yerel işletmeler için kritik bir rehber niteliğinde."
-   ],
-   "t": "2026-12-24T05:30:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/photo-by-Kyriacos-Nicolaou-all-rights-reserved-Cyprus-Business-now-tourism-tourist-Paphos-pafos-harbour-copyright-Kyriacos-Nicolaou.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1qf6brp"
-   ]
-  },
-  {
-   "id": "gn-olg5gt",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs genelinde geniş çaplı polis operasyonu: 6 gözaltı ve 200'den fazla trafik cezası",
-   "s": "Güney Kıbrıs genelinde düzenlenen kapsamlı polis denetimlerinde 6 kişi tutuklandı, 209 trafik ihlali tespit edildi ve çok sayıda araç kontrol edildi.",
-   "p": [
-    "Güney Kıbrıs genelinde dün gece gerçekleştirilen kapsamlı polis operasyonları, kentsel bölgelerin kritik noktalarında yoğunlaştırılmış devriyelerle yürütüldü. Operasyonların temel amacının ciddi suç eylemlerini önlemek, kamu düzenini sağlamak ve halkın güvenlik duygusunu artırmak olduğu belirtildi.",
-    "Gerçekleştirilen önleyici polis operasyonları sonucunda toplam altı kişi tutuklandı. Tutuklanan şahısların yasa dışı istihdam, sarhoşluk, kamu huzurunu bozma, alkollü araç kullanma ve haklarında bekleyen mahkeme para cezası emirleri gibi çeşitli suçlardan gözaltına alındığı açıklandı.",
-    "Gece boyunca süren denetimler kapsamında 455 araç durdurularak kontrol edildi ve bu araçlarda bulunan 662 kişinin kimlik sorgulaması yapıldı. Ayrıca suç teşkil eden durumlarla mücadele etmek amacıyla 34 iş yeri denetlendi ve bu denetimler sonucunda iki ayrı şikayet kayda geçirildi.",
-    "Trafik denetimleri sırasında toplam 209 ceza kesilirken, dört ayrı trafik ihlali vakası hakkında soruşturma başlatıldı. Polis ekiplerinin yaptığı incelemeler neticesinde beş araca el konularak muhafaza altına alındı.",
-    "Trafik ihlalleriyle ilgili olarak 54 sürücüye hız sınırını aşmaktan ceza kesildi. Alkollü araç kullanımıyla ilgili 105 sürücü üzerinde test yapılırken, 13 sürücü hakkında yasal işlem başlatıldı. Uyuşturucu etkisi altında araç kullanma şüphesiyle yapılan altı kontrolde üç sürücünün testi pozitif çıkarken, bir sürücü ise uyuşturucu testi için numune vermeyi reddetti.",
-    "Suçun önlenmesi ve bastırılmasına yönelik bu tür polis operasyonlarının günlük olarak devam edeceği vurgulandı. Vatandaşların korunması ve kamu düzeninin sağlanması amacıyla güçlendirilmiş polis varlığı, hedef odaklı denetimler ve operasyonel faaliyetlerin sürdürüleceği ifade edildi."
-   ],
-   "n": [
-    "Güney Kıbrıs genelindeki güvenlik seviyesi ve suç oranlarına dair güncel verileri sunmaktadır.",
-    "Trafik kurallarına uyum ve alkol/uyuşturucu denetimlerinin yoğunluğu hakkında kamuoyunu bilgilendirmektedir.",
-    "Polisin kamu düzenini sağlamaya yönelik yürüttüğü operasyonel stratejilerin kapsamını göstermektedir."
-   ],
-   "t": "2026-12-24T05:28:41.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/astinomia-seo.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-olg5gt"
-   ]
-  },
-  {
-   "id": "gn-19mopib",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta hava durumu: Noel'de yağış ve fırtına bekleniyor",
-   "s": "Güney Kıbrıs'ta etkili olan alçak basınç sistemi nedeniyle Noel gününde yerel yağışlar ve gök gürültülü sağanaklar öngörülüyor.",
-   "p": [
-    "Güney Kıbrıs genelinde zayıf bir alçak basınç sistemi etkisini göstermeye başladı. Atmosferde zaman zaman toz taşınımı gözlemlenmesi bekleniyor.",
-    "Noel arifesinde hava durumu, zaman zaman artan orta ve yüksek seviyeli bulutlarla seyredecek. Rüzgarlar kuzeydoğu ve güneydoğu yönlerinden orta şiddette, kıyı kesimlerde ise 4 ila 5 Beaufort şiddetinde esecek. Denizler hafif dalgalı ile dalgalı bir görünüm sergilerken, hava sıcaklıkları iç kesimlerde 21, batı kıyılarında 24, diğer kıyılarda 22 ve yüksek dağlık kesimlerde 19 derece civarında seyredecek.",
-    "Noel gecesi boyunca bulutlu hava etkisini sürdürecek. Rüzgarlar 3 ila 4 Beaufort şiddetinde, kıyılarda ise 4 ila 5 Beaufort şiddetinde esmeye devam edecek. Gece saatlerinde sıcaklıklar iç kesimlerde 11, kıyı bölgelerinde 14 ve yüksek dağlık kesimlerde 10 dereceye kadar düşecek.",
-    "Noel gününde ise zaman zaman artan bulutlulukla birlikte yerel yağışlar ve gök gürültülü sağanaklar görülebilir. Cumartesi günü hava parçalı bulutlu olacak ve yer yer yağışlar bekleniyor. Pazar günü ise hava genel olarak bulutlu seyredecek ve özellikle öğleden sonra yerel yağışlar ile münferit fırtınalar etkili olacak.",
-    "Sıcaklıklar Noel günü küçük bir artış göstererek mevsim normallerinin belirgin şekilde üzerinde seyredecek. Ancak pazar gününe kadar sıcaklıklarda kademeli ve belirgin bir düşüş yaşanması ve değerlerin mevsim normallerine yaklaşması öngörülüyor."
-   ],
-   "n": [
-    "Noel tatili süresince planlanan açık hava etkinlikleri için yağış ve fırtına riskine karşı dikkatli olunması gerekiyor.",
-    "Hava sıcaklıklarındaki ani değişimler ve hafta sonuna doğru beklenen düşüş, günlük planlamalar için önem taşıyor."
-   ],
-   "t": "2026-12-24T05:21:51.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/10/vroxes-raining-ar-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-19mopib"
-   ]
-  },
-  {
-   "id": "gn-1l7px1l",
-   "kat": "Güney",
-   "b": "Sürücülere uyarı: Şiddetli rüzgar nedeniyle otoyola çalılar savruldu",
-   "s": "Güney Kıbrıs'ta etkili olan şiddetli rüzgarlar, Astromerit-Evrihu otoyolunda ulaşımı olumsuz etkiledi. Polis, yola savrulan kurumuş çalılar nedeniyle sürücüleri dikkatli olmaları konusunda uyardı.",
-   "p": [
-    "Güney Kıbrıs genelinde etkisini gösteren şiddetli rüzgarlar, trafik güvenliğini tehdit etmeye başladı. Polis ekipleri, özellikle Astromerit-Evrihu otoyolunu kullanan sürücüleri, bölgedeki olumsuz hava koşulları nedeniyle dikkatli olmaya çağırdı.",
-    "Şiddetli rüzgarların etkisiyle çevredeki kurumuş çalıların yola savrulduğu ve yol yüzeyini kapladığı bildirildi. Bu durumun sürüş güvenliğini tehlikeye attığını belirten yetkililer, bölgeden geçecek olan vatandaşların tedbirli olmasını istedi.",
-    "Sürücülere, yoldaki engellere karşı düşük hızla seyretmeleri ve önlerindeki araçlarla güvenli takip mesafesini korumaları yönünde tavsiyelerde bulunuldu. Otoyolun ilgili kesiminde yaşanabilecek olası kazaların önlenmesi için bu kurallara uyulması büyük önem taşıyor.",
-    "Ülke genelindeki diğer ana arterlerde ise şu an için herhangi bir ciddi sorun yaşanmadığı kaydedildi. Trafik akışının diğer bölgelerde normal seyrinde devam ettiği bilgisi paylaşıldı.",
-    "Bununla birlikte, Güney Kıbrıs'ın çeşitli bölgelerinde devam eden yol yapım çalışmaları nedeniyle trafik akışında yer yer aksamalar yaşanabileceği hatırlatıldı. Sürücülerin güncel yol durumu bilgilerini takip etmeleri önerildi.",
-    "Polis teşkilatı, tüm sürücüleri trafik kurallarına harfiyen uymaya ve trafik işaretlerine riayet etmeye davet etti. Olası trafik kazalarının önüne geçmek adına dikkatli olunması gerektiği vurgulandı."
-   ],
-   "n": [
-    "Astromerit-Evrihu otoyolunu kullanan sürücülerin yola savrulan çalılar nedeniyle kaza yapma riskine karşı uyarılması.",
-    "Trafik güvenliğini sağlamak amacıyla düşük hız ve takip mesafesi kurallarının hatırlatılması.",
-    "Devam eden yol çalışmaları ve hava muhalefeti nedeniyle sürücülerin güncel trafik bilgilerini takip etmesinin önemi."
-   ],
-   "t": "2026-12-24T05:12:50.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/04/astinomia-2.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1l7px1l"
-   ]
-  },
-  {
-   "id": "gn-5h0k18",
-   "kat": "Güney",
-   "b": "Sürücülere uyarı: Şiddetli rüzgar nedeniyle otoyola çalılar savruldu",
-   "s": "Güney Kıbrıs'ta etkili olan şiddetli rüzgarlar, Astromerit – Evrihu otoyolunda trafik güvenliğini tehlikeye attı. Polis, bölgeden geçecek sürücüleri dikkatli olmaları konusunda uyardı.",
-   "p": [
-    "Güney Kıbrıs'ta etkisini gösteren şiddetli rüzgarlar, ulaşımda aksamalara ve tehlikeli durumlara yol açtı. Polis teşkilatı, özellikle Astromerit – Evrihu otoyolunu kullanan sürücülerin çok daha dikkatli olmaları gerektiğini duyurdu.",
-    "Bölgede şiddetini artıran rüzgarlar nedeniyle çevredeki kuru çalılar yerlerinden sökülerek otoyolun üzerine savruldu. Yola dağılan bu bitki parçaları, seyir halindeki araçlar için beklenmedik engeller oluşturuyor.",
-    "Yetkililer, sürücülerin olası kazalardan kaçınmak adına hızlarını düşürmelerini ve önlerinde seyreden araçlarla güvenli takip mesafesini korumalarını tavsiye etti. Trafik güvenliğinin sağlanması için bu önlemlerin hayati önem taşıdığı vurgulandı.",
-    "Astromerit – Evrihu hattı dışındaki ana arterlerde ise şu an için herhangi bir ciddi sorun yaşanmadığı bildirildi. Diğer bölgelerdeki trafik akışının normal seyrinde devam ettiği belirtildi.",
-    "Polis, genel olarak tüm sürücüleri karayollarında dikkatli olmaya davet etti. Trafik kazalarının önlenmesi amacıyla trafik kurallarına harfiyen uyulması ve trafik işaret ile işaretçilerine riayet edilmesi gerektiği hatırlatıldı."
-   ],
-   "n": [
-    "Şiddetli rüzgarın yola savurduğu engeller, ani fren veya manevra gerektirerek kaza riskini artırıyor.",
-    "Güvenli sürüş için hız sınırlarına uyulması ve takip mesafesinin korunması, olası trafik kazalarının önlenmesi açısından kritik önem taşıyor."
-   ],
-   "t": "2026-12-24T05:06:49.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/06/autokinitodromos.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-5h0k18"
    ]
   }
  ]
