@@ -1,7 +1,57 @@
 {
- "guncel": "2026-12-25T07:21:53.287Z",
+ "guncel": "2026-12-25T07:35:55.383Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-vxo4lb",
+   "kat": "Güney",
+   "b": "Lefkoşa'da bıçaklı soygun: 22 yaşındaki genç hastaneye kaldırıldı",
+   "s": "Lefkoşa'nın Trikupi bölgesinde iki kişi tarafından bıçaklı saldırıya uğrayan 22 yaşındaki bir genç, hem yaralandı hem de soyuldu.",
+   "p": [
+    "Güney Kıbrıs'ın başkenti Lefkoşa'da gece saatlerinde meydana gelen olayda 22 yaşındaki bir genç, kimliği belirsiz iki kişinin saldırısına uğradı. Olay, gece saat 01.00 sularında Trikupi bölgesinde gerçekleşti.",
+    "Saldırıya uğrayan genç, olayın ardından Lefkoşa Merkez Polis Karakolu ekipleri eşliğinde Lefkoşa Adli Polis Birimi'ne (TAE) giderek durumu bildirdi. Gencin polise verdiği ifadeye göre, iki saldırgan kendisini bıçakla tehdit ederek yaraladı.",
+    "Saldırganların, 22 yaşındaki gencin üzerinde bulunan cep telefonunu ve bir miktar nakit parayı zorla aldığı belirtildi. Soygunun ardından olay yerinden kaçan saldırganların kimlik tespiti için çalışmalar başlatıldı.",
+    "Bıçaklı saldırı sonucu yaralanan genç, Lefkoşa Genel Hastanesi'ne sevk edildi. Yapılan kontrollerde gencin kaburga bölgesinde küçük bir kesik olduğu tespit edildi.",
+    "Hastanede tedavi altına alınan 22 yaşındaki gencin, tedbir amaçlı olarak müşahede altında tutulmasına karar verildi. Lefkoşa Adli Polis Birimi, olayla ilgili soruşturmayı çok yönlü olarak sürdürüyor."
+   ],
+   "n": [
+    "Bölgedeki güvenlik zafiyetine ve artan sokak suçlarına dikkat çekiyor.",
+    "Vatandaşların gece saatlerinde Trikupi gibi bölgelerde dikkatli olmaları gerektiğini hatırlatıyor.",
+    "Polis soruşturmasının devam ettiği olay, bölge halkı arasında endişeye yol açtı."
+   ],
+   "t": "2026-12-25T07:33:54.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/astinomia-peripoliko-mera-2.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-vxo4lb"
+   ]
+  },
+  {
+   "id": "gn-m04zyz",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik fiyatları 2040'a kadar yüzde 56 oranında düşebilir",
+   "s": "Enerji sistemleri uzmanı Andreas Poullikkas, Avrupa elektrik şebekelerine bağlanmanın Güney Kıbrıs'ın enerji maliyetlerini ciddi oranda düşürebileceğini belirtti.",
+   "p": [
+    "Enerji sistemleri uzmanı ve eski Rum Enerji Düzenleme Kurumu (CERA) Başkanı Andreas Poullikkas, planlanan Avrupa elektrik ara bağlantılarının hayata geçirilmesi durumunda Güney Kıbrıs'taki elektrik fiyatlarının 2040 yılına kadar yaklaşık yüzde 56 oranında düşebileceğini açıkladı. Frederick Üniversitesi'nde enerji sistemleri profesörü ve rektör yardımcısı olan Poullikkas, adanın süregelen elektrik izolasyonunun ekonomik maliyetine dikkat çekti. Uluslararası Para Fonu'nun (IMF) küçük ve izole elektrik piyasalarının daha geniş Avrupa ağlarına bağlanmasının potansiyel faydalarına ilişkin yakın tarihli çalışmasının önemli nicel kanıtlar sunduğunu ifade etti.",
+    "IMF'nin 'Enerji Fiyatları, Piyasa Parçalanması ve Avrupa'da Elektrik Piyasası Entegrasyonunun Makroekonomisi' başlıklı çalışması, Avrupa elektrik piyasalarındaki parçalanmanın fiyatları ve genel ekonomik performansı nasıl etkilediğini inceliyor. Poullikkas, bu raporun IMF'nin Avrupa ve Araştırma departmanlarındaki ekonomistler tarafından hazırlanan genel bir araştırma olduğunu ve Güney Kıbrıs'a özel bir değerlendirme içermediğini belirtti. Araştırma, operasyonel elektrik ara bağlantılarından elde edilen ampirik verileri, 2040 yılına kadar Avrupa'nın enerji sisteminin gelişimini inceleyen simülasyonlarla birleştiriyor.",
+    "Araştırma bulgularına göre, ulusal elektrik piyasaları arasındaki güçlü bağlantılar, mevcut üretimin daha verimli kullanılmasını sağlıyor, fiyat farklılıklarını azaltıyor ve düşük emisyonlu üretime geçişi kolaylaştırıyor. Son 15 yılda Avrupa elektrik sistemine dahil edilen ara bağlantılar, toptan elektrik fiyatlarında ortalama yüzde 5, fiyatların başlangıçta özellikle yüksek olduğu pazarlarda ise yüzde 8 civarında düşüş sağladı. Çalışma, elektriğin zaten daha ucuz olduğu pazarlarda sistematik bir fiyat artışı tespit etmedi.",
+    "Modelleme bileşeni, 2040 yılına kadar planlanan 31 Avrupa ara bağlantısının uygulanmasını inceledi. Bu projelerin, ortalama bir AB ülkesinde elektrik fiyatlarını yaklaşık yüzde 9 ila 12 oranında düşüreceği tahmin edilirken, en büyük düşüşlerin daha küçük ve izole pazarlarda olması bekleniyor. Güney Kıbrıs için öngörülen sonucun ise çok daha belirgin olduğunu vurgulayan Poullikkas, 'Planlanan ara bağlantıların uygulanmasını içeren senaryoda, bileşik elektrik fiyatının 2040 yılında, ek elektrik ara bağlantısı olmayan referans senaryoya kıyasla yaklaşık yüzde 56 oranında düşeceği tahmin ediliyor' dedi.",
+    "Poullikkas, bu rakamın dikkatli yorumlanması gerektiğini belirterek, ara bağlantı devreye girdiğinde bugünkü hane halkı elektrik faturasının otomatik olarak yüzde 56 düşeceği anlamına gelmediğini açıkladı. Toptan elektrik fiyatlarındaki düşüşlerin, ağ ücretleri, vergiler ve diğer maliyetleri içeren tüketici faturalarına yansımasının piyasanın işleyişine ve altyapı maliyetlerinin nasıl finanse edildiğine bağlı olduğunu ifade etti. Ayrıca, elektrik ara bağlantısının arz risklerini ortadan kaldırmayacağını, ancak bu risklerin yönetilme biçimini değiştireceğini ve yeterli yedekleme mekanizmalarının gerekliliğini vurguladı.",
+    "Ekonomik tasarrufların mantığını açıklayan Poullikkas, izole bir sistemin ihtiyaçlarını yalnızca yerel üretimle karşılamak zorunda olduğunu, düşük maliyetli üretim yetersiz kaldığında ise daha pahalı yöntemlere başvurulduğunu belirtti. Ara bağlantının, elektriğin daha ucuz olduğu durumlarda ithalat, yerel üretimin talebi aştığı durumlarda ise ihracat imkanı sağlayarak çift yönlü bir değer yarattığını ifade etti. IMF modellemesinde Güney Kıbrıs'ın 2040 yılına kadar ağırlıklı olarak dizel yakıtlı üretime dayandığı varsayımı, tahmin edilen faydanın ölçeğini etkileyen bir faktör olarak değerlendirildi.",
+    "Bu bulgular, Güney Kıbrıs'ı Yunanistan ve İsrail'e bağlaması planlanan Büyük Deniz Ara Bağlantısı (GSI) tartışmalarıyla doğrudan ilişkilendiriliyor. Poullikkas, IMF'nin proje kataloğunda 1.000 megavat iletim kapasitesine sahip ve 2030 yılında faaliyete geçmesi planlanan Kıbrıs-Yunanistan-İsrail ara bağlantısının da yer aldığını belirtti. Araştırmanın bu projeyi bağımsız bir yatırım olarak değil, daha geniş bir altyapı kataloğunun bir parçası olarak ele aldığını ifade eden Poullikkas, yine de çalışmanın elektrik ara bağlantısının stratejik değerine dair güçlü bir gösterge sunduğunu sözlerine ekledi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın enerji maliyetlerini düşürme potansiyeli taşıyan Avrupa elektrik şebekelerine entegrasyon sürecine dair bilimsel bir projeksiyon sunmaktadır.",
+    "Elektrik arz güvenliği ve maliyet yönetimi konusunda adanın gelecekteki enerji stratejisi için kritik veriler içermektedir.",
+    "Büyük Deniz Ara Bağlantısı (GSI) gibi büyük ölçekli altyapı projelerinin ekonomik değerini anlamak açısından önemli bir referans oluşturmaktadır."
+   ],
+   "t": "2026-12-25T07:30:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/05/GSI-great-sea-interconnector-subsea-cable-underwater-admie.jpeg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-m04zyz"
+   ]
+  },
   {
    "id": "gn-lrspxi",
    "kat": "Güney",
@@ -5131,55 +5181,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1lv3keb"
-   ]
-  },
-  {
-   "id": "gn-11fj8uv",
-   "kat": "Güney",
-   "b": "Avrupa genelinde inşaat sektörü daralırken Güney Kıbrıs'ta maliyetler ve talep artıyor",
-   "s": "Eurostat ve Güney Kıbrıs İstatistik Servisi verilerine göre, Avrupa Birliği'nde inşaat üretimi düşüş yaşarken, Güney Kıbrıs'ta konut projelerine yönelik güçlü talep ve artan maliyet baskısı dikkat çekiyor.",
-   "p": [
-    "Eurostat verilerine göre, Avrupa Birliği genelinde inşaat üretimi Ekim 2026'da bir önceki yılın aynı ayına kıyasla yüzde 2,7 oranında geriledi. Euro bölgesinde ve AB genelinde aylık bazda yüzde 0,4'lük bir düşüş kaydedilirken, sektördeki zayıflık üye devletler arasında farklılıklar gösterdi. Ekim 2025 ile karşılaştırıldığında, inşaat üretimi Euro bölgesinde yüzde 2,9, AB genelinde ise yüzde 2,7 oranında azaldı.",
-    "Üye devletler arasındaki farklılıklar oldukça belirginleşti. Romanya yüzde 9,8 ile aylık bazda en büyük düşüşü yaşarken, İspanya yüzde 2,5 ve Slovenya yüzde 2,2 oranında gerileme kaydetti. Buna karşılık Macaristan yüzde 9,1, Slovakya yüzde 3 ve Çek Cumhuriyeti yüzde 2,5 oranında artış gösterdi. Yıllık bazda ise İspanya yüzde 17,2'lik düşüşle en büyük daralmayı yaşarken, Finlandiya yüzde 14,5'lik artışla zirvede yer aldı.",
-    "Güney Kıbrıs'ta ise Avrupa genelindeki zayıflamaya rağmen konut projelerinde güçlü bir talep ve planlanan projelerde artış gözlemleniyor. Ancak yerel inşaat firmaları, artan işçilik ve malzeme maliyetleri nedeniyle ciddi bir baskı altında. 2026'nın üçüncü çeyreğinde Güney Kıbrıs'ta saatlik işçilik maliyetleri yıllık bazda yüzde 3,7 artarak AB ortalaması olan yüzde 3,6'yı ve Euro bölgesi ortalaması olan yüzde 3,5'i geride bıraktı.",
-    "İnşaat sektörü, Güney Kıbrıs ekonomisinde saatlik işçilik maliyetlerinin en çok arttığı alan oldu. Sektördeki işçilik maliyetleri yüzde 4,4 oranında yükselirken, bu artışın hem maaşları hem de maaş dışı giderleri kapsadığı belirtildi. İkinci çeyrekte de yüzde 4,7'lik bir artış kaydedilmesi, sektördeki maliyet baskısının sürekliliğini ortaya koyuyor.",
-    "Güney Kıbrıs İstatistik Servisi (Cystat) verilerine göre, inşaat malzemesi fiyatları Kasım 2026'da yıllık bazda yüzde 4,86 oranında artış gösterdi. Fiyat endeksi 124,39 birime ulaşırken, metalik ürünler yüzde 7,21 ve elektromekanik ürünler yüzde 6,55'lik artışla başı çekti. Yılın ilk on bir ayında ise malzeme fiyatları, 2025'in aynı dönemine göre yüzde 2,65 daha yüksek seyretti.",
-    "Maliyet artışlarına rağmen Güney Kıbrıs'ta ruhsatlı inşaat faaliyetlerinde büyük bir artış yaşanıyor. 2026'nın ilk sekiz ayında verilen yapı ruhsatlarının toplam alanı, bir önceki yılın aynı dönemine göre yüzde 38,7 artarak 2,77 milyon metrekareye ulaştı. Toplam değeri 3,38 milyar Euro'ya ulaşan bu projelerin büyük çoğunluğunu, konut alanındaki yüzde 56,5'lik büyüme ile konut projeleri oluşturuyor."
-   ],
-   "n": [
-    "İnşaat sektöründeki maliyet artışlarının konut fiyatlarına ve piyasa erişilebilirliğine doğrudan etki etmesi bekleniyor.",
-    "Güney Kıbrıs'taki yüksek talep ve ruhsat artışı, sektörün Avrupa genelindeki daralmadan ayrışarak büyüme potansiyelini koruduğunu gösteriyor.",
-    "Artan işçilik ve malzeme maliyetleri, inşaat firmalarının kârlılık marjlarını ve proje teslim sürelerini zorlayabilecek bir risk unsuru oluşturuyor."
-   ],
-   "t": "2026-12-24T06:00:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/10/cyprus-business-now-construction-property-real-estate-3.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-11fj8uv"
-   ]
-  },
-  {
-   "id": "gn-ccj9qi",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs genelinde gece operasyonları: 6 gözaltı ve 209 trafik cezası",
-   "s": "Polis ekiplerinin Güney Kıbrıs genelinde gerçekleştirdiği gece operasyonlarında 6 kişi gözaltına alınırken, trafik kurallarını ihlal eden 209 sürücüye ceza kesildi.",
-   "p": [
-    "Güney Kıbrıs genelindeki kentsel bölgelerde, suçun önlenmesi ve kamu düzeninin sağlanması amacıyla düzenlenen gece operasyonları ve devriyeler kapsamında 6 kişi gözaltına alındı. Operasyonlar sırasında polis ekipleri, belirlenen kritik noktalarda yoğun güvenlik önlemleri aldı.",
-    "Gözaltına alınan şahısların, yasa dışı istihdam, sarhoşluk, kamuya açık alanda huzursuzluk çıkarma, alkollü araç kullanma ve kesinleşmiş mahkeme para cezası emirleri gibi çeşitli suçlardan arandığı bildirildi. Polis, bu tür operasyonların vatandaşların güvenliğini korumak adına günlük olarak devam ettiğini vurguladı.",
-    "Denetimler sırasında toplam 455 araç durdurularak kontrol edildi ve bu araçlarda bulunan 662 kişi sorgulandı. Ayrıca 34 farklı iş yeri denetimden geçirildi; bu kontroller sonucunda işletmelere yönelik iki ayrı yasal işlem başlatıldı.",
-    "Trafik ekiplerinin gerçekleştirdiği kontrollerde, Karayolları Trafik Kanunu'nu ihlal eden 209 sürücüye ceza yazıldı. Dört ayrı vaka üzerinde soruşturma sürerken, incelemeler kapsamında 5 araca el konuldu.",
-    "Trafik cezalarının 54'ü hız sınırının aşılması nedeniyle kesildi. Ayrıca 105 alkol testi yapıldı ve alkollü olduğu tespit edilen 13 sürücü hakkında yasal işlem başlatıldı.",
-    "Uyuşturucu madde etkisinde araç kullanıp kullanılmadığını belirlemek amacıyla yapılan 6 kontrolde, 3 sürücünün test sonucu pozitif çıktı. Bir sürücü ise uyuşturucu testi için örnek vermeyi reddettiği gerekçesiyle kayıtlara geçti."
-   ],
-   "n": [
-    "Güney Kıbrıs genelinde artırılan polis denetimlerinin trafik güvenliği ve suç oranları üzerindeki etkisini göstermesi açısından önem taşıyor.",
-    "Operasyonların, kamu düzenini sağlama ve halkın güvenlik algısını güçlendirme hedefleri doğrultusunda günlük olarak sürdürülmesi dikkat çekiyor."
-   ],
-   "t": "2026-12-24T05:49:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/579620/peripoliko.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-ccj9qi"
    ]
   }
  ]
