@@ -1,7 +1,55 @@
 {
- "guncel": "2026-12-25T14:25:12.977Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-25T14:46:11.635Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-y2suxz",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik arz güvenliği için seçim süreci riski",
+   "s": "Güney Kıbrıs'ın 2030-2031 yıllarında yaşanması muhtemel elektrik üretim açığını aşması için 2027 yılında kritik kararlar alması gerekiyor; ancak yaklaşan seçimlerin bu süreci sekteye uğratmasından endişe ediliyor.",
+   "p": [
+    "Güney Kıbrıs, 2030-2031 yılları arasında ciddi bir elektrik üretim kapasitesi açığıyla karşı karşıya kalabilir. Ancak 2032 yılından itibaren bu durumun yerini önemli bir fazlalığa bırakması bekleniyor. Bu dönüşümün, 2027 yılı boyunca yapılacak yatırım kararlarını temelden etkilemesi gerektiği vurgulanıyor.",
+    "22 Aralık'ta yayımlanan Sayıştay raporu, 2030 yılından itibaren yaşanabilecek elektrik yeterlilik sorununa dikkat çekerek endişeleri artırıyor. Şubat 2028'de yapılacak başkanlık seçimleri nedeniyle yürütülecek seçim kampanyalarının, geçici çözümlerin bile zamanında uygulanmasını engelleyebileceği belirtiliyor. Güney Kıbrıs mali gücünü yeniden kazanmış olsa da planlama, karar alma ve altyapı teslimi konularında zorluklar yaşamaya devam ediyor.",
+    "2029 yılı sonunda dokuz eski üretim ünitesinin devreden çıkarılmasıyla, Kıbrıs Elektrik Kurumu'nun (EAC) mevcut konvansiyonel kapasitesinin yarısından fazlasına denk gelen 750 MW'lık bir kayıp yaşanacak. 2030 yılına kadar yenilenebilir enerji ve batarya depolama sistemlerinin artırılması ile Dhekelia'da toplam 81 MW kapasiteli üç yeni EAC ünitesinin devreye girmesi planlanıyor. Ayrıca Power Energy Cyprus'un (PEC) 260 MW'lık santralinin tamamlanmasıyla, 200 MW'lık bir kapasitenin başlangıçta dizel, ardından doğal gaz ile sisteme dahil edilmesi öngörülüyor.",
+    "Tüm bu veriler ışığında, 2030-2031 döneminde yaklaşık 300 MW ek konvansiyonel kapasiteye ihtiyaç duyulacağı tahmin ediliyor. Hükümet, mevcut emisyon muafiyetinin 2032'ye kadar uzatılmasını istese de, daha önce alınan uzatmalar nedeniyle bu talebin reddedilme riski bulunuyor. Avrupa Komisyonu'ndan, Dhekelia'daki bazı ünitelerin sınırlı çalışma saatleriyle acil durum rezervi olarak tutulması için onay istenmesinin daha kabul edilebilir bir yaklaşım olabileceği değerlendiriliyor.",
+    "2031 yılında devreye girmesi beklenen Great Sea Interconnector (GSI) projesi, 2032'den itibaren 500 MW'lık güvenilir bir kapasite sağlayarak ihtiyacı önemli ölçüde değiştirebilir. Vasilikos LNG terminalinin tamamlanmasıyla EAC'nin doğal gaza geçişi hızlanacak ve 2032'den itibaren 500-600 MW'lık bir kapasite fazlası oluşabilecektir. Bu durum, kalıcı yatırımlar yerine kiralama yönteminin tercih edilmesini daha mantıklı kılıyor; zira satın alma, sadece iki yıl kullanılacak ekipmanlar için yüz milyonlarca avroluk bir maliyet ve atıl varlık riski yaratıyor.",
+    "Ekipman tedarikindeki küresel yoğunluk nedeniyle, 300 MW'lık bir kapasitenin satın alınıp devreye alınması 26-38 ay sürebilirken, kiralama yöntemiyle bu süre 14-20 aya indirilebiliyor. 2027 yılının seçim çalışmalarıyla, 2028 yılının ise hükümet geçiş süreciyle kaybedilmesi durumunda, 2030 yılına kadar çözüm üretmek imkansız hale gelebilir. Bu nedenle, teknik değerlendirmeler ve yasal onaylar dahil olmak üzere hazırlıkların hızlandırılması ve 2027 yılı içinde kiralama anlaşmalarının yapılması gerektiği ifade ediliyor."
+   ],
+   "n": [
+    "2030 yılından itibaren yaşanabilecek elektrik kesintilerini önlemek için 2027 yılında atılacak adımlar hayati önem taşıyor.",
+    "Seçim süreci nedeniyle kararların ertelenmesi, tüketicilerin hem kesinti riskiyle karşı karşıya kalmasına hem de kalıcı ve gereksiz yatırımlar nedeniyle yüksek maliyetlere katlanmasına yol açabilir.",
+    "Kiralama yöntemi, hem arz güvenliğini sağlamak hem de 2032 sonrası oluşacak kapasite fazlası nedeniyle oluşabilecek ekonomik kayıpları minimize etmek için stratejik bir seçenek olarak öne çıkıyor."
+   ],
+   "t": "2026-12-25T14:29:46.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/09/Vassiliko-port-LNG-terminal-Christos-photo-4.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-y2suxz"
+   ]
+  },
+  {
+   "id": "gn-1y9rntz",
+   "kat": "Güney",
+   "b": "Larnaka'da engelli bireyler için erişilebilir oturma alanı",
+   "s": "Larnaka Turizm Geliştirme ve Tanıtma Şirketi, engelli bireylerin ihtiyaçlarına göre tasarlanmış, teknolojik donanımlı yeni bir oturma birimini hizmete sundu.",
+   "p": [
+    "Larnaka Turizm Geliştirme ve Tanıtma Şirketi (ETAP) ve Larnaka Belediyesi, 'Herkes için Turizm' girişimi kapsamında engelli bireylerin kullanımına uygun, erişilebilir bir oturma birimi inşa etti. Finikudes sahil şeridinde, Orta Çağ Kalesi'nin yakınında yer alan bu birim, Rum Turizm Bakanlığı'nın desteğiyle hayata geçirilen projelerden biri olarak dikkat çekiyor.",
+    "Yeni oturma birimi, farklı engel gruplarının ihtiyaçlarını karşılamak üzere yenilikçi özelliklerle tasarlandı. Yapının merkezinde, tekerlekli sandalye kullanan bireylerin arkadaşlarıyla birlikte rahatça oturabilmesi için özel bir boşluk alanı oluşturuldu.",
+    "Birimde bulunan QR kodları sayesinde ziyaretçiler, Larnaka'nın tarihi, turistik yerleri ve aktiviteleri hakkında alternatif iletişim yöntemleriyle bilgi edinebiliyor. İlk QR kodu, işitme engelli bireyler için İngilizce altyazılı ve işaret diliyle hazırlanmış kısa bir bilgilendirme videosuna erişim sağlıyor. İkinci QR kodu ise görme engelli bireyler için Yunanca ve İngilizce sesli anlatım hizmeti sunuyor.",
+    "Erişilebilirliği artırmak amacıyla Aziz Varnavas Körler Okulu ile iş birliği yapılarak, oturma birimine Braille alfabesiyle 'Welcome to Larnaka - Larnaka'ya Hoş Geldiniz' yazılı özel bir tabela yerleştirildi. Projenin geliştirilme sürecinde, erişilebilirlik konusunda uzmanlaşmış Ablebook şirketinden de görüş alındı.",
+    "ETAP Larnaka, bu girişimin sadece bir dinlenme alanı değil, aynı zamanda modern teknoloji, işaret dili ve Braille alfabesini birleştiren kapsamlı bir karşılama ve bilgilendirme noktası olduğunu vurguladı. Son yıllarda Larnaka'nın önemli noktalarında erişilebilirliği iyileştirmek için çeşitli çalışmalar yürütülmekte ve turizm sektöründe engelli bireylere daha iyi hizmet verilmesi için özel atölye çalışmaları düzenlenmektedir."
+   ],
+   "n": [
+    "Engelli bireylerin turistik bölgelerde bağımsız hareket edebilmesini ve bilgiye erişimini kolaylaştırır.",
+    "Modern teknolojinin (QR kodları, sesli anlatım) kentsel altyapı ile birleştirilerek kapsayıcı bir turizm anlayışı oluşturulmasını sağlar."
+   ],
+   "t": "2026-12-25T14:29:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580105/etap_larnaka.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1y9rntz"
+   ]
+  },
   {
    "id": "gn-13rtoa9",
    "kat": "Güney",
@@ -5116,49 +5164,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1wetu0b"
-   ]
-  },
-  {
-   "id": "gn-yzxpj4",
-   "kat": "Güney",
-   "b": "İlahiyatçının otomobilini çalan şahsın hapis cezası düşürüldü",
-   "s": "Etiyolojideki bir ayrıntı nedeniyle istinaf mahkemesi hapis cezasını 18 aydan 14 aya indirdi.",
-   "p": [
-    "Güney Kıbrıs'ta Limasol'da bir papazın otomobilini çalan erkek şahsın hapis cezası, istinaf mahkemesi tarafından oy birliğiyle düşürüldü. Kararda, ilk derece mahkemesinin verdiği cezanın uygulanması durumunda daha önceden başkanlık affıyla ertelenmiş olan 141 günlük ek hapis cezasının da devreye girecek olmasının göz önünde bulundurulması gerektiği vurgulandı.",
-    "22 Aralık 2026 tarihli karara göre, istinaf mahkemesi erkeğin yaptığı itirazı kabul ederek hapis cezasını 18 aydan 14 aya indirdi. Dava, Limasol'daki Ayios Antonios Kilisesi'ne ait bir papaza ait otomobilin yanı sıra aracın içinde bulunan kilise eşyaları ve kişisel eşyaların çalınmasını kapsıyordu."
-   ],
-   "n": [
-    "Yargı süreçlerinde cezaların adaleti ve bütünlüğü açısından emsal teşkil edebilecek bir karardır.",
-    "Mahkemelerin karar aşamasında tüm yasal geçmişi ve ek cezaları bilmesinin önemini gözler önüne sermektedir."
-   ],
-   "t": "2026-12-24T06:52:57.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/car-theft-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-yzxpj4"
-   ]
-  },
-  {
-   "id": "gn-1cqn9ll",
-   "kat": "Güney",
-   "b": "Astromeritis-Evrychou yolunda şiddetli rüzgar uyarısı",
-   "s": "Güney Kıbrıs'ta etkili olan şiddetli rüzgarlar, Astromeritis-Evrychou otoyoluna çalıların savrulmasına neden oldu.",
-   "p": [
-    "Güney Kıbrıs genelinde etkisini gösteren şiddetli rüzgarlar, ulaşımda aksamalara yol açtı. Polis ekipleri, özellikle Astromeritis-Evrychou otoyolunu kullanacak olan sürücüleri dikkatli olmaları konusunda uyardı.",
-    "Bölgede etkili olan kuvvetli rüzgarların, kurumuş çalıları ve çeşitli atıkları otoyolun üzerine savurduğu belirtildi. Bu durumun sürüş güvenliğini tehlikeye attığı ifade edildi.",
-    "Polis tarafından yapılan resmi açıklamada, sürücülerin hızlarını düşürmeleri ve önlerindeki araçlarla güvenli takip mesafesini korumaları istendi. Trafik güvenliğinin sağlanması adına bu önlemlerin hayati önem taşıdığı vurgulandı.",
-    "Adanın diğer ana yol güzergahlarında ise herhangi bir ciddi sorun yaşanmadığı bildirildi. Ekipler, diğer bölgelerdeki trafik akışının normal seyrinde devam ettiğini kaydetti.",
-    "Yetkililer, tüm yol kullanıcılarını dikkatli olmaya, trafik kurallarına uymaya ve trafik işaretlerine riayet etmeye çağırdı. Olası trafik kazalarının önlenmesi için sürücülerin her zamankinden daha tedbirli olması gerektiği hatırlatıldı."
-   ],
-   "n": [
-    "Şiddetli hava koşullarının otoyol güvenliği üzerindeki doğrudan etkisini gösterir.",
-    "Sürücülerin olumsuz hava şartlarında alması gereken güvenlik önlemleri konusunda bilgilendirici niteliktedir."
-   ],
-   "t": "2026-12-24T06:39:41.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2022/11/Roadworks-NicosiaLimassol.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1cqn9ll"
    ]
   }
  ]
