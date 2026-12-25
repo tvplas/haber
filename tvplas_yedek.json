@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-25T02:35:26.244Z",
+ "guncel": "2026-12-25T03:37:41.619Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1x08z4",
+   "kat": "Güney",
+   "b": "Kripto para piyasasında kara para aklama ve dolandırıcılık uyarısı",
+   "s": "Güney Kıbrıs Sermaye Piyasası Kurulu, Avrupa Kara Para Aklama ile Mücadele Kurumu'nun raporuna dayanarak kripto varlık sektöründeki risklere karşı işletmeleri uyardı.",
+   "p": [
+    "Güney Kıbrıs Sermaye Piyasası Kurulu, Avrupa Kara Para Aklama ile Mücadele Kurumu'nun (AMLA) yayımladığı yeni raporu temel alarak, denetimi altındaki işletmeleri kripto para piyasasındaki kara para aklama ve terörizmin finansmanı risklerine karşı dikkatli olmaya çağırdı. Kurul, kripto varlıkların doğasında bulunan tehlikelere karşı kapsamlı bir uyarı yayımladı.",
+    "AMLA tarafından hazırlanan raporda, kripto para piyasasında en baskın tehdidin dolandırıcılık faaliyetleri olduğu vurgulandı. Ayrıca, Avrupa Birliği üye devletleri arasında denetim süreçlerinde yaşanan farklılıklar ve kripto varlık işletmelerinin iç kontrollerindeki zafiyetler raporun öne çıkan bulguları arasında yer aldı.",
+    "Sermaye Piyasası Kurulu, düzenleyici çerçevenin tüm üye ülkelerde tek tip bir şekilde uygulanmasının bir öncelik olduğunu belirtti. Risk odaklı denetim mekanizmalarının güçlendirilmesi, blockchain verilerinin detaylı analizi ve ilgili otoriteler arasındaki iş birliğinin artırılması, sektördeki güvenliğin sağlanması için kritik adımlar olarak tanımlandı.",
+    "Söz konusu risklerle mücadele kapsamında AMLA, 13 Ocak 2027 tarihinde konuya ilişkin çevrim içi bir seminer düzenleyecek. Güney Kıbrıs Sermaye Piyasası Kurulu, denetimindeki tüm işletmelerin bu süreçleri yakından takip etmesi gerektiğini hatırlattı."
+   ],
+   "n": [
+    "Kripto varlık piyasalarındaki dolandırıcılık ve kara para aklama risklerine karşı yatırımcıların ve işletmelerin alması gereken önlemleri ortaya koyuyor.",
+    "Avrupa genelindeki denetim standartlarının uyumlaştırılması ve blockchain verilerinin takibi konusunda sektördeki yeni düzenleyici eğilimleri yansıtıyor."
+   ],
+   "t": "2026-12-25T03:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/579983/crypto_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1x08z4"
+   ]
+  },
   {
    "id": "gn-47iv33",
    "kat": "Güney",
@@ -5164,28 +5186,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-oq31t3"
-   ]
-  },
-  {
-   "id": "gn-1j9uvld",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Noel affı kapsamında 38 mahkum tahliye edildi",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis'in onayıyla, Noel tatili nedeniyle 38 mahkumun cezalarının bir kısmı affedilerek erken tahliye edilmesine karar verildi.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis, Noel tatili dolayısıyla mahkumlara yönelik bir af kararı aldı. Bu karar kapsamında, 16'sı Güney Kıbrıs vatandaşı ve 22'si yabancı uyruklu olmak üzere toplam 38 mahkum erken tahliye edildi.",
-    "Adalet Bakanlığı tarafından yapılan açıklamada, söz konusu kararın Güney Kıbrıs Anayasası'nın 53.4 maddesi uyarınca alındığı belirtildi. Tahliye süreci, Başsavcı Yorgos Savvidis ve Başsavcı Yardımcısı Savvas Angelidis'in onayıyla gerçekleştirildi.",
-    "Uygulanan af tedbiri, Noel gününe kadar cezalarının en az yarısını tamamlamış olan mahkumları kapsıyor. Ayrıca, bu haktan yararlanabilmek için mahkumların planlanan tahliye tarihlerinin 30 Nisan 2027 veya öncesinde olması şartı aranıyor.",
-    "Belirlenen kriterler doğrultusunda, bazı suç grupları bu af kapsamının dışında tutuldu. Müebbet hapis cezası alanlar ile cinayet, cinayete teşebbüs, adam öldürme, uyuşturucu kaçakçılığı, cinsel suçlar, yolsuzluk veya göçmen kaçakçılığı suçlarından hüküm giyenler af kapsamına alınmadı."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki ceza infaz sisteminde uygulanan Noel affı, belirli kriterleri karşılayan mahkumların topluma yeniden kazandırılmasını hedefliyor.",
-    "Anayasal yetkiler çerçevesinde gerçekleştirilen bu tahliyeler, cezaevi yoğunluğunun yönetilmesi ve insani gerekçelerle uygulanan rutin bir prosedür olma özelliği taşıyor."
-   ],
-   "t": "2026-12-23T17:54:03.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/05/imagefull-10.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1j9uvld"
    ]
   }
  ]
