@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-25T11:21:08.793Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-25T11:37:40.757Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
+  {
+   "id": "gn-140np6o",
+   "kat": "Güney",
+   "b": "Hristodulidis'ten Noel Mesajı: Barış, Dayanışma ve Çözüm Vurgusu",
+   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, yayımladığı Noel mesajında barış, sağlık ve dayanışma dileklerini iletti. Mesajda ayrıca Kıbrıs sorununun çözümüne yönelik çabaların süreceği vurgulandı.",
+   "p": [
+    "Rum Yönetimi Başkanı Nikos Hristodulidis ve hükümeti, cuma günü yayımladıkları mesajla Noel vesilesiyle halka iyi dileklerini iletti. Yapılan açıklamada barış, sağlık ve toplumsal dayanışma temennileri öne çıkarıldı.",
+    "Rum Başkanlığı tarafından X platformunda yapılan paylaşımda, \"Noel'in her eve sevgi, dayanışma ve umut getirmesini; her aileye sağlık ve barış bahşetmesini dileriz\" ifadelerine yer verildi. Mesaj, çocukların Noel şarkıları söylediği bir ses kaydı eşliğinde kamuoyuyla paylaşıldı.",
+    "Yayımlanan mesajda, hükümetin ülkedeki kalkınma ve ilerlemenin kazanımlarını doğrudan vatandaşlara, hanelere ve ailelere ulaştırma kararlılığı teyit edildi. Bu doğrultuda halkın günlük yaşam standardının iyileştirilmesi ve genç nesiller için yeni fırsatlar yaratılması hedefinin sürdürüldüğü kaydedildi.",
+    "Rum Başkanlığı açıklamasında Kıbrıs sorununun çözümüne yönelik hedefler de yeniden hatırlatıldı. Paylaşımda, \"Aynı inançla, vatanımızın kurtuluşu ve yeniden birleşmesi yolundaki büyük çabamızı sürdürüyoruz\" denilerek herkesin Noel'i kutlandı."
+   ],
+   "n": [
+    "Rum liderliği Noel mesajında sosyal refahın toplumun tüm kesimlerine yayılması hedefini öne çıkardı.",
+    "Kıbrıs sorununun çözümüne ve adanın yeniden birleşmesine dair kararlılık mesajı yinelendi."
+   ],
+   "t": "2026-12-25T11:24:58.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Presidential-palace-Christmas-carols.gif",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-140np6o"
+   ]
+  },
   {
    "id": "gn-13yuxn",
    "kat": "Güney",
@@ -5136,28 +5158,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-icalhc"
-   ]
-  },
-  {
-   "id": "gn-1rwsyyr",
-   "kat": "Güney",
-   "b": "Strovolos'ta ev yangını: Odun sobası tavanı tutuşturdu",
-   "s": "Güney Kıbrıs'ın Strovolos bölgesindeki bir evde, odun sobasının neden olduğu yangın paniğe yol açtı.",
-   "p": [
-    "Güney Kıbrıs'ın Strovolos bölgesinde bulunan bir konutta, Çarşamba akşam saatlerinde yangın meydana geldi. Olayın bildirilmesi üzerine bölgeye çok sayıda itfaiye ekibi sevk edilerek müdahale başlatıldı.",
-    "İtfaiye Teşkilatı Basın Sözcüsü tarafından yapılan açıklamaya göre, yangın ihbarı saat 19:20 sularında alındı. Ekipler, bir evin ahşap tavanında çıkan yangını kontrol altına almak için hızla harekete geçti.",
-    "Yangın sonucunda, odun sobasının bacasının çevresindeki ahşap tavanın küçük bir bölümü yanarak zarar gördü. Olay sırasında evde bulunan sakinlerin herhangi bir zarar görmediği ve kimsenin tehlikeye girmediği belirtildi.",
-    "İtfaiye Sözcüsü Kettis, yangının çıkış nedenine ilişkin detayları paylaştı. Yapılan incelemeler sonucunda, yangının odun sobasının aşırı ısınması ve hatalı kurulumu nedeniyle meydana geldiği tespit edildi."
-   ],
-   "n": [
-    "Kış aylarında ısınma amaçlı kullanılan sobaların kurulumunda güvenlik standartlarına uyulmasının hayati önem taşıdığını gösterir.",
-    "Hatalı baca ve soba montajlarının ciddi yangın riskleri oluşturabileceği konusunda uyarıcı bir örnektir."
-   ],
-   "t": "2026-12-24T06:20:09.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/pirosvestiki-1.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1rwsyyr"
    ]
   }
  ]
