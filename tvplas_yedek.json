@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-25T08:22:05.715Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2026-12-25T08:40:15.049Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-v7q0y6",
+   "kat": "Güney",
+   "b": "Larnaka'nın Ayia Anna köyünde gece yarısı ev yangını",
+   "s": "Larnaka'ya bağlı Ayia Anna köyünde müstakil bir evde çıkan yangın, itfaiye ekiplerinin müdahalesiyle söndürüldü.",
+   "p": [
+    "Güney Kıbrıs'ın Larnaka kazasına bağlı Ayia Anna köyünde, Perşembe gecesi saat 23.46 sularında bir evde yangın meydana geldi. Müstakil bir konutta başlayan yangın, bölge sakinlerini endişelendirdi.",
+    "İtfaiye ekipleri, ihbarın ardından olay yerine hızla intikal etti. İki tam donanımlı itfaiye aracıyla yangına müdahale eden ekipler, alevlerin kontrol altına alınması için yoğun çaba sarf etti.",
+    "Yapılan ilk incelemelere göre, yangının evin şömine bacasından kaynaklandığı belirlendi. Arızalı olduğu tespit edilen bacadan sıçrayan kıvılcımlar, evin kiremit kaplı ahşap çatısına ulaştı.",
+    "Yangının etkisi ve oluşan yüksek ısı nedeniyle evin ahşap çatısı büyük ölçüde zarar gördü. İtfaiye ekipleri, yangını tamamen söndürmek ve herhangi bir gizli kor kalmadığından emin olmak amacıyla çatının belirli bölümlerini sökerek detaylı bir inceleme gerçekleştirdi."
+   ],
+   "n": [
+    "Kış aylarında şömine ve baca kullanımının artmasıyla birlikte ev yangınlarına karşı dikkatli olunması gerektiğini hatırlatıyor.",
+    "Düzenli baca bakımı ve temizliğinin, olası yangın risklerini önlemedeki hayati önemini vurguluyor."
+   ],
+   "t": "2026-12-25T08:24:48.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/01/pirosvestiki-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-v7q0y6"
+   ]
+  },
   {
    "id": "gn-ec7vyx",
    "kat": "Güney",
@@ -696,28 +718,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-lpe25b"
-   ]
-  },
-  {
-   "id": "gh-wwd65y",
-   "kat": "Kıbrıs",
-   "b": "25 Aralık 2026 Kuzey Kıbrıs hava durumu raporu",
-   "s": "Kuzey Kıbrıs genelinde 25 Aralık 2026 tarihinde parçalı ve az bulutlu bir hava hakim olurken, bölgelere göre sıcaklık değerleri farklılık gösteriyor.",
-   "p": [
-    "25 Aralık 2026 tarihinde Kuzey Kıbrıs genelindeki hava durumu verileri açıklandı. Lefkoşa'da sabah saat 07:00'de ölçülen sıcaklık 8 derece olarak kaydedilirken, hissedilen sıcaklık 7 derece seviyesinde gerçekleşti. Gün içerisinde başkentte sıcaklığın 16 dereceye kadar çıkması, gece saatlerinde ise 14 dereceye düşmesi bekleniyor. Parçalı bulutlu bir havanın etkili olduğu Lefkoşa'da rüzgar hızı saatte 6 kilometre, nem oranı ise yüzde 100 olarak ölçüldü.",
-    "Gazimağusa bölgesinde sabah saatlerinde termometreler 18 dereceyi gösterdi ve hissedilen sıcaklık da aynı seviyede kaldı. Gün boyu 19 dereceye ulaşması beklenen hava sıcaklığının gece saatlerinde 15 dereceye gerileyeceği tahmin ediliyor. Parçalı bulutlu bir havanın görüldüğü bölgede rüzgar saatte 18 kilometre hızla eserken, nem oranı yüzde 81 seviyesinde seyrediyor.",
-    "Girne'de ise sabah saat 07:00 itibarıyla hava sıcaklığı 9 derece olarak ölçülürken, hissedilen sıcaklık 5 dereceye kadar düştü. Gün içerisinde 18 dereceye kadar yükselmesi beklenen sıcaklık, gece saatlerinde 17 derece civarında seyredecek. Az bulutlu bir havanın hakim olduğu Girne'de rüzgar saatte 28 kilometre hızla esiyor ve nem oranı yüzde 83 olarak kaydedildi.",
-    "Güzelyurt bölgesi için yapılan hava durumu değerlendirmelerinde ise parçalı ve az bulutlu bir gökyüzü öngörülüyor. Bölgedeki meteorolojik veriler, günün geri kalanında değişkenlik gösterebilecek hava koşullarına işaret ediyor."
-   ],
-   "n": [
-    "Bölgesel sıcaklık farkları nedeniyle gün içerisinde giyim tercihlerinin güncellenmesi önem taşıyor.",
-    "Rüzgar ve nem oranlarındaki değişimler, özellikle dış mekan faaliyetleri planlayanlar için dikkat edilmesi gereken unsurlar arasında yer alıyor."
-   ],
-   "t": "2026-12-25T05:00:27.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/08/kg-hava-durumu.webp",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "wwd65y"
    ]
   },
   {
