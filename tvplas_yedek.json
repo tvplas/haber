@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-25T21:51:05.772Z",
+ "guncel": "2026-12-25T22:21:40.828Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-zptahe",
+   "kat": "Kıbrıs",
+   "b": "CTP ve TDP koalisyon hükümeti için onay çıktı: Kabine 29 Aralık'ta sunulacak",
+   "s": "Cumhuriyetçi Türk Partisi (CTP) Parti Meclisi, Toplumcu Demokrasi Partisi (TDP) ile kurulacak koalisyon hükümetini onayladı. Yeni kabinenin 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman’a sunulması planlanıyor.",
+   "p": [
+    "Cumhuriyetçi Türk Partisi (CTP) Parti Meclisi, Toplumcu Demokrasi Partisi (TDP) ile koalisyon hükümeti kurulmasına yönelik protokolü ve görev dağılımını onayladı. CTP Genel Başkanı Sıla Usar İncirli, yeni kabinenin 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman’a sunulacağını, 9 Ocak tarihinde ise güvenoylamasına gidilmesinin öngörüldüğünü duyurdu. İncirli, koalisyonun güçlü temeller üzerine inşa edildiğini belirterek, \"Bu uzun soluklu bir hükümet olacak\" ifadesini kullandı.",
+    "Hükümet yapısına ilişkin detayları paylaşan İncirli, başbakanlığın yanı sıra sekiz bakanlığın CTP’de, iki bakanlığın ise TDP’de olacağını kaydetti. TDP ile yürütülen görüşmelerin 32 saatte mutabakatla sonuçlandığını belirten İncirli, hükümeti kurma görevinin alınmasının ardından sekizinci günde yeni hükümetin kurulacağını ifade etti. Kabinenin Cumhurbaşkanı’na sunulmasının ardından aynı gün Cumhuriyet Meclisi’nde okunması ve bakanların görevlerine başlaması bekleniyor. Hükümet programının ise 4 Ocak’ta Meclis’te okunması ve 7 Ocak’ta görüşülmesi planlanıyor.",
+    "6 Aralık seçimlerinde halkın değişim iradesini ortaya koyduğunu vurgulayan İncirli, 25 milletvekiliyle dürüst ve güven veren bir hükümet kurma sorumluluğunu üstlendiklerini belirtti. Ülkenin enerji, trafik ve kamu hizmetleri gibi alanlarda yaşadığı günlük krizlere dikkat çeken İncirli, hükümet kurma sürecini mümkün olduğunca kısa tutmaya özen gösterdiklerini söyledi. İncirli, 21 Aralık’ta görevi teslim almalarının ardından 22 Aralık’ta TDP ile resmi görüşmelere başladıklarını ve 23 Aralık’ta mutabakata vardıklarını hatırlattı.",
+    "Kabinede yer alacak isimlere ilişkin basında çıkan haberlere itibar edilmemesi gerektiğini ifade eden İncirli, olağanüstü bir durum yaşanmadığı sürece CTP’li bakanların milletvekilleri arasından belirleneceğini açıkladı. CTP’nin 25 milletvekilinin de bakanlık görevini üstlenebilecek yetkinliğe sahip olduğunu vurgulayan İncirli, yeni dönemde liyakat, şeffaflık ve ortak akla dayalı bir yönetim anlayışı benimseyeceklerini belirtti. İncirli, \"Bizim kuracağımız hükümet sadece bize oy veren insanların hükümeti değil, bu ülkede yaşayan her bir insanımızın hükümeti olacak\" dedi.",
+    "Siyasi kutuplaşmanın sona ermesi gerektiğini savunan İncirli, ülkenin çatışmaya değil uzlaşıya ihtiyacı olduğunu vurguladı. Sosyal devlet anlayışıyla hizmetlerin sürdürüleceğini ifade eden İncirli, mali durumun şeffaf bir şekilde halkla paylaşılacağını ve kamu yararının her zaman öncelikli tutulacağını kaydetti. İncirli, \"Gece gündüz Kıbrıs Türk halkının hak ve çıkarları için çalışacağız\" diyerek, halkın beklentilerini boşa çıkarmamak için tüm güçleriyle gayret göstereceklerini sözlerine ekledi."
+   ],
+   "n": [
+    "6 Aralık seçimlerinin ardından ülkenin yeni yönetim yapısı ve koalisyon ortakları netleşti.",
+    "Hükümetin kurulmasıyla birlikte enerji, trafik ve kamu hizmetleri gibi kronikleşen sorunlara yönelik çözüm süreci başlayacak.",
+    "Yeni kabinenin takvimi, ülkedeki siyasi belirsizliğin sona ermesi ve istikrarın sağlanması açısından kritik bir önem taşıyor."
+   ],
+   "t": "2026-12-25T21:49:03.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1798227916264-ncirli-PM-1-.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "zptahe"
+   ]
+  },
   {
    "id": "gn-ds9h36",
    "kat": "Güney",
@@ -5124,30 +5148,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1lqo0sl"
-   ]
-  },
-  {
-   "id": "gh-bmbts7",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da çocuğa cinsel saldırı soruşturmasında yeni gelişme",
-   "s": "Lefkoşa'da 16 yaşından küçük kız çocuğuna cinsel saldırıda bulunduğu iddiasıyla tutuklanan G.D. isimli zanlının tutukluluk süresi 5 gün daha uzatıldı.",
-   "p": [
-    "Lefkoşa'da meydana gelen cinsel saldırı olayıyla ilgili yürütülen soruşturma kapsamında mahkeme süreci devam ediyor. Meseleyle ilgili şahadet veren polis memuru Zaliha Karagil, olguları mahkeme huzurunda detaylandırdı.",
-    "Polis memuru Karagil, zanlı G.D.'nin 2026 yılı Eylül ayı içerisinde 16 yaşından küçük kız arkadaşını ikametgahından araçla aldığını belirtti. Zanlının, kız çocuğunu ailesinin izni olmaksızın alıkoyarak Haspolat-Taşkent civarına götürdüğü ifade edildi.",
-    "Zanlının araç içerisinde cinsel tecavüzde bulunduğu ve bu eylem sonucunda mağdurun kızlık zarının yırtılarak vahim zarara uğradığı kaydedildi. Polis ayrıca, zanlının takip eden farklı günlerde de 16 yaşındaki çocukla beraber olduğunu açıkladı.",
-    "Yapılan şikâyet üzerine harekete geçen emniyet güçleri, zanlı G.D.'yi Lefkoşa'da tespit ederek gözaltına aldı. Operasyon kapsamında zanlının kullandığı araç ve cep telefonu incelenmek üzere emare olarak zapt edildi.",
-    "Soruşturmanın henüz tamamlanmadığını vurgulayan Zaliha Karagil, mağdurun doktor kontrollerinin sürdüğünü ve alınması gereken ifadeler ile incelenmesi gereken kamera kayıtlarının bulunduğunu belirtti. Ayrıca zanlının cep telefonunun data incelemesi için gönderildiği ifade edilerek, tahkikatın selameti açısından 5 gün ek tutukluluk süresi talep edildi.",
-    "Mahkeme huzurundaki şahadeti değerlendiren Yargıç Jale Ergüden, soruşturmanın kapsamlı bir şekilde devam ettiğine dikkat çekti. Yargıç Ergüden, zanlının 5 gün daha tutuklu kalmasına emir verdi."
-   ],
-   "n": [
-    "Çocuklara yönelik cinsel istismar suçlarının yargı sürecindeki ilerleyişi hakkında kamuoyunu bilgilendirmek.",
-    "Adli soruşturmaların şeffaf bir şekilde takip edilerek toplumsal duyarlılığın artırılmasını sağlamak."
-   ],
-   "t": "2026-12-24T13:51:30.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/post-1798119982-9861-1.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "bmbts7"
    ]
   }
  ]
