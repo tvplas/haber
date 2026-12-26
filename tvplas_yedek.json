@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-26T08:19:08.349Z",
+ "guncel": "2026-12-26T08:34:27.065Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1mq3u1t",
+   "kat": "Güney",
+   "b": "Baf'ta mahsur kalan at kurtarıldı",
+   "s": "Baf'ın Liso köyünde duvar ile konteyner arasında sıkışan bir at, İtfaiye ekiplerinin müdahalesiyle kurtarıldı.",
+   "p": [
+    "Baf kazasına bağlı Liso köyünde, bir atın duvar ile konteyner arasında sıkıştığı ihbarı üzerine İtfaiye Teşkilatı ekipleri harekete geçti. Olay, 25 Aralık Cuma günü öğle saatlerinde meydana geldi.",
+    "İtfaiye Teşkilatı Basın Sözcüsü Andreas Kettis'in sosyal medya hesabı üzerinden yaptığı açıklamaya göre, kurtarma operasyonu saat 12.08'de başlatıldı. Polis Hrisohus İtfaiye İstasyonu'ndan bir ekip ve kurtarma aracı olay yerine sevk edilerek at sıkıştığı yerden çıkarıldı.",
+    "İtfaiye ekipleri aynı günün akşam saatlerinde ise Baf kazasının Amargeti köyünde bulunan özel bir konutta çıkan yangına müdahale etti. Yangının, şömine bacasında biriken yanma kalıntılarının aşırı ısınması sonucu başladığı tespit edildi.",
+    "Meydana gelen yangında konutta herhangi bir maddi hasar oluşmadığı bildirildi. Baf İtfaiye İstasyonu'ndan iki itfaiye aracının katıldığı operasyonda, ekipler yangını tamamen söndürerek konutta havalandırma ve inceleme çalışmaları gerçekleştirdi.",
+    "İtfaiye Teşkilatı tarafından paylaşılan son 24 saatlik verilere göre, ekipler toplamda 37 olaya müdahale etti. Bu olayların 18'ini yangınlar, 11'ini özel hizmetler ve sekizini ise asılsız ihbarlar oluşturdu."
+   ],
+   "n": [
+    "İtfaiye ekiplerinin hayvan kurtarma operasyonlarındaki hızlı müdahale kapasitesini göstermektedir.",
+    "Kış aylarında şömine bacalarının temizliğinin ihmal edilmemesi gerektiğine dair önemli bir uyarı niteliği taşımaktadır."
+   ],
+   "t": "2026-12-26T08:07:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580211/alogha.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1mq3u1t"
+   ]
+  },
+  {
+   "id": "gn-nci97m",
+   "kat": "Güney",
+   "b": "Baf'ta at kurtarma operasyonu ve ev yangını",
+   "s": "Baf'ın Liso köyünde bir duvar ile konteyner arasında sıkışan at, itfaiye ekipleri tarafından kurtarıldı. Aynı bölgedeki Amargeti köyünde ise bir evde çıkan yangın hasara yol açmadan söndürüldü.",
+   "p": [
+    "Baf kazasına bağlı Liso köyünde, bir duvar ile konteyner arasında sıkışan at, Noel günü olan Cuma öğle saatlerinde Rum İtfaiye Teşkilatı ekipleri tarafından kurtarıldı. İtfaiye Teşkilatı Basın Sözcüsü Andreas Kettis, sosyal medya hesabı üzerinden yaptığı açıklamada, kurtarma operasyonunun saat 12:08'de başladığını belirtti. Operasyona, Poli Hrisohus İtfaiye İstasyonu'ndan bir ekip ve kurtarma aracı katıldı.",
+    "Aynı günün akşam saatlerinde ise Baf kazasının Amargeti köyünde bulunan özel bir konutta yangın meydana geldi. İtfaiye ekiplerinin müdahale ettiği yangının, şömine bacasında biriken yanma kalıntılarının aşırı ısınması sonucu çıktığı tespit edildi. Olayda evde herhangi bir maddi hasar oluşmadığı bildirildi.",
+    "İtfaiye Sözcüsü Kettis, ekiplerin yangını tamamen söndürdüğünü, konutta havalandırma ve gerekli incelemeleri gerçekleştirdiğini ifade etti. Söz konusu operasyona Baf İtfaiye İstasyonu'ndan iki itfaiye aracı destek verdi.",
+    "Rum İtfaiye Teşkilatı'nın paylaştığı verilere göre, son 24 saat içerisinde toplam 37 farklı olaya müdahale edildi. Bu olayların 18'ini yangınlar, 11'ini özel yardım çağrıları ve 8'ini ise asılsız ihbarlar oluşturdu."
+   ],
+   "n": [
+    "Bölgedeki hayvan refahı ve kurtarma operasyonlarının hızı hakkında bilgi verir.",
+    "Kış aylarında şömine kullanımı kaynaklı yangın risklerine karşı uyarıcı niteliktedir.",
+    "İtfaiye teşkilatının günlük operasyonel yoğunluğu ve asılsız ihbarların iş yükü üzerindeki etkisini gösterir."
+   ],
+   "t": "2026-12-26T08:05:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580209/orizontia.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-nci97m"
+   ]
+  },
   {
    "id": "gn-uuqkl3",
    "kat": "Güney",
@@ -47,30 +93,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-xp8rpl"
-   ]
-  },
-  {
-   "id": "gh-p07wtq",
-   "kat": "Kıbrıs",
-   "b": "TDP koalisyon hükümetinde üç bakanlıkla yer alacak",
-   "s": "Toplumcu Demokrasi Partisi, Cumhuriyetçi Türk Partisi ile yürütülen müzakereler sonucunda koalisyon hükümetine katılma kararı aldı.",
-   "p": [
-    "Toplumcu Demokrasi Partisi (TDP) Parti Meclisi, Cumhuriyetçi Türk Partisi (CTP) ile gerçekleştirilen görüşmeleri tamamlayarak koalisyon hükümetinde yer alma kararı verdi. TDP, kurulacak olan yeni hükümette Başbakan Yardımcılığı, Çalışma ve Sosyal Güvenlik Bakanlığı ile Kültür, Çevre ve İklim Bakanlığı görevlerini üstlenecek.",
-    "TDP Genel Başkanı Zeki Çeler, Merkez Lefkoşa’da yaptığı açıklamada, 25 Şubat 2024’te göreve geldiğinde partinin Meclis dışında olduğunu ancak o dönemde dahi sorumluluktan kaçınmadıklarını belirtti. 6 Aralık seçimlerinde üç milletvekiliyle Meclis’e dönen TDP’nin, CTP ile yürüttüğü müzakerelerin mutabakatla sonuçlandığı ifade edildi. Müzakere süreci 16 Aralık’ta CTP Genel Başkanı Sıla Usar İncirli ve Genel Sekreter Mehmet Kale Kişi’nin ziyaretiyle başlamış, 22 Aralık’ta ise hükümet programı ilkeleri üzerinde uzlaşılmıştı.",
-    "TDP’nin sunduğu önerilerin CTP tarafından kabul edildiğini belirten Çeler, hükümette görev alacak isimlerin kendisi tarafından belirlenerek Parti Meclisi’nin onayına sunulacağını açıkladı. Yeni kabinenin 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman’a sunulması planlanıyor. Atamaların gerçekleşmesi durumunda Hükümet Programı’nın 4 Ocak Pazartesi günü Cumhuriyet Meclisi’nde okunması hedefleniyor.",
-    "Çeler, takvimin belirlenmesinde Anayasa’nın öngördüğü bir haftalık süre ile Meclis’in çalışma düzeninin dikkate alındığını vurguladı. TDP’nin 2030 vizyonu doğrultusunda çalışanların alım gücünü korumayı, gençlerin geleceğini güvence altına almayı ve kamuda liyakati esas almayı hedeflediklerini belirtti. “Önce memleketim, sonra partim” anlayışıyla hareket ettiklerini ifade eden Çeler, toplumsal sorumluluk bilinciyle fedakarlık yapmaktan çekinmediklerini dile getirdi.",
-    "TDP’nin İyi Gelecek Sözleşmesi kapsamında verdiği taahhütleri hatırlatan Çeler, 6 Aralık seçimlerinde halkın bu programa destek verdiğini belirtti. Çeler, “Şimdi sözümüzü tutma sırası bizde! Cumhuriyetçi Türk Partisi ile birlikte bu memleketin yeni hükümetini kuruyoruz” ifadeleriyle süreci değerlendirdi. TDP’nin elli yıllık birikimiyle ülke yönetiminde aktif rol alacağı bu yeni dönemde, Kıbrıs Türk toplumunun kendi ayakları üzerinde durması temel hedef olarak belirlendi."
-   ],
-   "n": [
-    "TDP'nin koalisyona katılımıyla hükümetin bakanlık dağılımı ve çalışma alanları netleşti.",
-    "Yeni hükümetin kurulmasıyla birlikte 4 Ocak tarihinde Meclis'te okunacak program, ülkenin 2030 vizyonu ve öncelikleri hakkında yol haritası sunacak.",
-    "Çalışma hayatı, sosyal güvenlik ve çevre gibi kritik alanlarda TDP'nin üstlendiği sorumluluklar, kamu politikalarının yönünü belirleyecek."
-   ],
-   "t": "2026-12-26T07:24:35.000Z",
-   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/OZGUR_GAZETE_KIBRIS_TDP_CTP_yeni_hukumet_2.jpg",
-   "gk": "Fotoğraf: Özgür Gazete",
-   "u": [
-    "p07wtq"
    ]
   },
   {
@@ -264,29 +286,6 @@
    ]
   },
   {
-   "id": "gh-1vbmz0o",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de hava durumu: Yağmur ve sis uyarısı",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti genelinde bugün parçalı ve çok bulutlu bir hava hakim olacak; sabah saatlerinde sis, günün ilerleyen saatlerinde ise yağmur bekleniyor.",
-   "p": [
-    "Meteoroloji Dairesi tarafından paylaşılan güncel verilere göre, KKTC genelinde bugün parçalı ve çok bulutlu bir hava yapısı etkisini gösterecek. Günün erken saatlerinde sisli bir hava beklenirken, ilerleyen saatlerde bazı bölgelerde yağış geçişleri yaşanacak.",
-    "Hafta genelindeki sıcaklık değerlerine ilişkin tahminler de paylaşıldı. İç kesimlerde ve sahil şeridinde en yüksek hava sıcaklıklarının 16 ile 19 derece arasında seyretmesi öngörülüyor. Dağlık bölgelerde ise termometrelerin 13 ile 16 derece civarında ölçülmesi bekleniyor.",
-    "Hafta sonuna doğru hava koşullarında değişim yaşanacak. Pazar ve pazartesi günleri gök gürültülü sağanak yağışların etkili olacağı tahmin ediliyor. Özellikle pazartesi günü rüzgârın yer yer fırtınamsı şekilde esmesi bekleniyor.",
-    "Meteorolojik tahminlere göre, hafta başında etkili olacak yağışlı sistemin salı gününden itibaren bölgeyi terk etmesi öngörülüyor. Yağışların salı günü itibarıyla etkisini kaybetmesiyle birlikte hava durumunun normale dönmesi bekleniyor."
-   ],
-   "n": [
-    "Hafta sonu planlarını etkileyebilecek gök gürültülü sağanak yağış ve fırtınamsı rüzgâr uyarısı hakkında bilgi sağlar.",
-    "Sürücülerin sabah saatlerinde etkili olması beklenen sis nedeniyle trafikte dikkatli olmaları konusunda uyarır.",
-    "Haftalık sıcaklık değişimlerini takip ederek vatandaşların giyim ve günlük planlarını düzenlemelerine yardımcı olur."
-   ],
-   "t": "2026-12-26T06:42:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/kibrista-yagmurlu-kis-havasi.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "1vbmz0o"
-   ]
-  },
-  {
    "id": "gn-eecowm",
    "kat": "Güney",
    "b": "Limasol'da yüksekten düşen kadın ağır yaralandı",
@@ -307,30 +306,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-eecowm"
-   ]
-  },
-  {
-   "id": "gh-12itvam",
-   "kat": "Kıbrıs",
-   "b": "Kuzey Kıbrıs'ta hava durumu: Sisli ve yağışlı bir gün bekleniyor",
-   "s": "Kuzey Kıbrıs genelinde 12 Aralık 2026 Cumartesi günü sisli ve parçalı bulutlu bir hava hakim olurken, günün ilerleyen saatlerinde yağış geçişleri öngörülüyor.",
-   "p": [
-    "Kuzey Kıbrıs genelinde 12 Aralık 2026 Cumartesi günü sisli, parçalı bulutlu ve kapalı bir hava etkisini gösteriyor. Sabah saatlerinde Lefkoşa'da en düşük sıcaklık 8 derece olarak kaydedilirken, gün genelinde sıcaklıkların 15 ile 17 derece arasında değişeceği tahmin ediliyor.",
-    "Başkent Lefkoşa'da saat 07.00 itibarıyla hava sıcaklığı 8 derece, hissedilen sıcaklık ise 7 derece olarak ölçüldü. Nem oranının yüzde 100 seviyesine ulaştığı başkentte, gün içerisindeki en yüksek sıcaklığın 16, gece saatlerinde ise 11 derece olması bekleniyor.",
-    "Gazimağusa ve İskele bölgelerinde sabah saatlerinde hava sıcaklıkları sırasıyla 16 ve 13 derece olarak ölçüldü. Her iki kentte de gün içerisinde sıcaklıkların 17 dereceye kadar yükselmesi, gece saatlerinde ise 12 dereceye gerilemesi öngörülüyor.",
-    "Girne'de sabah saatlerinde hava sıcaklığı 9 derece, hissedilen sıcaklık ise 7 derece olarak kayıtlara geçti. Kentte gündüz sıcaklığının 15 derece civarında seyredeceği, gece saatlerinde ise sıcaklığın 13 dereceye düşeceği tahmin ediliyor.",
-    "Güzelyurt bölgesinde sabah saatlerinde 13 derece olarak ölçülen hava sıcaklığının, gün içerisinde 16 dereceye çıkması bekleniyor. Gece saatlerinde ise bölgedeki sıcaklığın 11 dereceye kadar düşeceği öngörülüyor.",
-    "Meteorolojik tahminlere göre gün içerisinde hava durumu değişkenlik gösterecek. Saat 11.00, 17.00, 20.00 ve 23.00 saatlerinde yağış geçişleri beklenirken, günün diğer saatlerinde havanın bulutlu olması tahmin ediliyor."
-   ],
-   "n": [
-    "Gün boyu sürecek yağış geçişleri nedeniyle dışarıda vakit geçirecek vatandaşların tedbirli olması önem taşıyor.",
-    "Nem oranının yüksek seyretmesi ve sisli hava koşulları, trafikte görüş mesafesini etkileyebileceği için sürücülerin dikkatli olması gerekiyor."
-   ],
-   "t": "2026-12-26T06:31:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/09/havalar-nasil-olacak-meteoroloji-acikladi.webp",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "12itvam"
    ]
   },
   {
@@ -543,28 +518,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1xkrs9"
-   ]
-  },
-  {
-   "id": "gh-19z6tuf",
-   "kat": "Kıbrıs",
-   "b": "26 Aralık 2026 tarihinde Kuzey Kıbrıs genelinde hava durumu",
-   "s": "26 Aralık 2026 tarihinde Kuzey Kıbrıs genelinde beklenen hava koşulları kamuoyu ile paylaşıldı.",
-   "p": [
-    "Kuzey Kıbrıs genelinde 26 Aralık 2026 tarihine ilişkin hava durumu verileri açıklandı. Günün erken saatlerinde paylaşılan bilgiler, bölge genelindeki meteorolojik beklentileri içeriyor.",
-    "Meteorolojik tahminler, 26 Aralık 2026 tarihi itibarıyla Kuzey Kıbrıs'ta yaşanacak hava olaylarını kapsıyor. Vatandaşlar, gün boyu sürecek hava değişimlerini bu veriler ışığında takip edebilecek.",
-    "Hava durumu raporu, 26 Aralık 2026 tarihinde saat 07:00 itibarıyla yayınlandı. Yayınlanan bilgiler, günün geri kalanındaki atmosferik koşullara dair genel bir çerçeve sunuyor.",
-    "Kuzey Kıbrıs'ta yaşayanlar için hazırlanan bu hava durumu bülteni, bölgedeki günlük yaşam planlamaları için temel bir referans niteliği taşıyor. Güncel meteorolojik veriler, bölge genelindeki tüm yerleşim birimlerini kapsayacak şekilde değerlendirildi."
-   ],
-   "n": [
-    "Günlük planlamaların hava koşullarına göre yapılmasına olanak tanır.",
-    "Bölgesel meteorolojik değişimler hakkında bilgi sahibi olunmasını sağlar."
-   ],
-   "t": "2026-12-26T05:00:26.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/08/kg-hava-durumu.webp",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "19z6tuf"
    ]
   },
   {
@@ -952,29 +905,6 @@
    ]
   },
   {
-   "id": "gh-1d52dxs",
-   "kat": "Kıbrıs",
-   "b": "TDP Parti Meclisi koalisyon gündemiyle toplandı",
-   "s": "Toplumcu Demokrasi Partisi (TDP) Parti Meclisi, Cumhuriyetçi Türk Partisi (CTP) ile yürütülen koalisyon görüşmelerini değerlendirmek üzere bir araya geldi.",
-   "p": [
-    "Toplumcu Demokrasi Partisi (TDP) Parti Meclisi, kritik bir gündemle Merkez Lefkoşa’da toplandı. Söz konusu toplantı, 26 Aralık 2026 tarihinde saat 19.15 sıralarında başladı.",
-    "Toplantının ana gündem maddesini, Cumhuriyetçi Türk Partisi (CTP) ile sürdürülen koalisyon hükümeti görüşmeleri oluşturuyor. Parti Meclisi üyeleri, bu süreçte yaşanan gelişmeleri detaylı bir şekilde değerlendirme fırsatı bulacak.",
-    "Cumhurbaşkanı Tufan Erhürman, Milletvekilliği Erken Genel Seçimi'nde birinci parti olarak çıkan CTP’nin Genel Başkanı Sıla Usar İncirli’ye hükümeti kurma görevini pazartesi günü resmen tevdi etmişti. Bu gelişmenin ardından siyasi hareketlilik hız kazandı.",
-    "CTP, görevi devralmasının hemen öncesinde Meclis’te temsil hakkı kazanan siyasi partilerle bir dizi ön görüşme gerçekleştirmişti. Görevin verilmesiyle birlikte CTP, TDP ile yürüttüğü koalisyon müzakerelerini daha yoğun bir aşamaya taşıma kararı aldı.",
-    "TDP Parti Meclisi toplantısının tamamlanmasının ardından basına yönelik resmi bir açıklama yapılması bekleniyor. Sürecin nasıl ilerleyeceği ve koalisyon görüşmelerinin seyri, yapılacak bu açıklamayla netlik kazanacak."
-   ],
-   "n": [
-    "Ülkedeki hükümet kurma sürecinin geleceği ve siyasi istikrarın sağlanması açısından kritik bir aşamayı temsil ediyor.",
-    "TDP ve CTP arasındaki müzakerelerin sonucu, yeni kabinenin yapısını ve ülkenin önümüzdeki dönemdeki yönetim anlayışını belirleyecek."
-   ],
-   "t": "2026-12-26T00:49:03.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1798219373608TDP-AMBLEM.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1d52dxs"
-   ]
-  },
-  {
    "id": "gh-fan4bx",
    "kat": "Kıbrıs",
    "b": "TDP Parti Meclisi'nden CTP ile koalisyon hükümeti kararı",
@@ -1072,30 +1002,6 @@
    ]
   },
   {
-   "id": "gh-zptahe",
-   "kat": "Kıbrıs",
-   "b": "CTP ve TDP koalisyon hükümeti için onay çıktı: Kabine 29 Aralık'ta sunulacak",
-   "s": "Cumhuriyetçi Türk Partisi (CTP) Parti Meclisi, Toplumcu Demokrasi Partisi (TDP) ile kurulacak koalisyon hükümetini onayladı. Yeni kabinenin 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman’a sunulması planlanıyor.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Parti Meclisi, Toplumcu Demokrasi Partisi (TDP) ile koalisyon hükümeti kurulmasına yönelik protokolü ve görev dağılımını onayladı. CTP Genel Başkanı Sıla Usar İncirli, yeni kabinenin 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman’a sunulacağını, 9 Ocak tarihinde ise güvenoylamasına gidilmesinin öngörüldüğünü duyurdu. İncirli, koalisyonun güçlü temeller üzerine inşa edildiğini belirterek, \"Bu uzun soluklu bir hükümet olacak\" ifadesini kullandı.",
-    "Hükümet yapısına ilişkin detayları paylaşan İncirli, başbakanlığın yanı sıra sekiz bakanlığın CTP’de, iki bakanlığın ise TDP’de olacağını kaydetti. TDP ile yürütülen görüşmelerin 32 saatte mutabakatla sonuçlandığını belirten İncirli, hükümeti kurma görevinin alınmasının ardından sekizinci günde yeni hükümetin kurulacağını ifade etti. Kabinenin Cumhurbaşkanı’na sunulmasının ardından aynı gün Cumhuriyet Meclisi’nde okunması ve bakanların görevlerine başlaması bekleniyor. Hükümet programının ise 4 Ocak’ta Meclis’te okunması ve 7 Ocak’ta görüşülmesi planlanıyor.",
-    "6 Aralık seçimlerinde halkın değişim iradesini ortaya koyduğunu vurgulayan İncirli, 25 milletvekiliyle dürüst ve güven veren bir hükümet kurma sorumluluğunu üstlendiklerini belirtti. Ülkenin enerji, trafik ve kamu hizmetleri gibi alanlarda yaşadığı günlük krizlere dikkat çeken İncirli, hükümet kurma sürecini mümkün olduğunca kısa tutmaya özen gösterdiklerini söyledi. İncirli, 21 Aralık’ta görevi teslim almalarının ardından 22 Aralık’ta TDP ile resmi görüşmelere başladıklarını ve 23 Aralık’ta mutabakata vardıklarını hatırlattı.",
-    "Kabinede yer alacak isimlere ilişkin basında çıkan haberlere itibar edilmemesi gerektiğini ifade eden İncirli, olağanüstü bir durum yaşanmadığı sürece CTP’li bakanların milletvekilleri arasından belirleneceğini açıkladı. CTP’nin 25 milletvekilinin de bakanlık görevini üstlenebilecek yetkinliğe sahip olduğunu vurgulayan İncirli, yeni dönemde liyakat, şeffaflık ve ortak akla dayalı bir yönetim anlayışı benimseyeceklerini belirtti. İncirli, \"Bizim kuracağımız hükümet sadece bize oy veren insanların hükümeti değil, bu ülkede yaşayan her bir insanımızın hükümeti olacak\" dedi.",
-    "Siyasi kutuplaşmanın sona ermesi gerektiğini savunan İncirli, ülkenin çatışmaya değil uzlaşıya ihtiyacı olduğunu vurguladı. Sosyal devlet anlayışıyla hizmetlerin sürdürüleceğini ifade eden İncirli, mali durumun şeffaf bir şekilde halkla paylaşılacağını ve kamu yararının her zaman öncelikli tutulacağını kaydetti. İncirli, \"Gece gündüz Kıbrıs Türk halkının hak ve çıkarları için çalışacağız\" diyerek, halkın beklentilerini boşa çıkarmamak için tüm güçleriyle gayret göstereceklerini sözlerine ekledi."
-   ],
-   "n": [
-    "6 Aralık seçimlerinin ardından ülkenin yeni yönetim yapısı ve koalisyon ortakları netleşti.",
-    "Hükümetin kurulmasıyla birlikte enerji, trafik ve kamu hizmetleri gibi kronikleşen sorunlara yönelik çözüm süreci başlayacak.",
-    "Yeni kabinenin takvimi, ülkedeki siyasi belirsizliğin sona ermesi ve istikrarın sağlanması açısından kritik bir önem taşıyor."
-   ],
-   "t": "2026-12-25T21:49:03.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1798227916264-ncirli-PM-1-.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "zptahe"
-   ]
-  },
-  {
    "id": "gn-ds9h36",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta su faturalarına dev zam tehlikesi",
@@ -1141,28 +1047,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-bellc5"
-   ]
-  },
-  {
-   "id": "gh-lu61d7",
-   "kat": "Kıbrıs",
-   "b": "KTSYD üyeleri yeni yıl yemeğinde buluştu: 25. yıl plaketleri sahiplerini buldu",
-   "s": "Kıbrıs Türk Spor Yazarları Derneği, düzenlediği yeni yıl yemeğinde meslekte 25 yılını dolduran üyelerini plaketle onurlandırdı.",
-   "p": [
-    "Kıbrıs Türk Spor Yazarları Derneği (KTSYD) üyeleri, dernek yönetimi tarafından organize edilen geleneksel yeni yıl yemeğinde bir araya geldi. 25 Aralık 2026 tarihinde gerçekleştirilen etkinlik, dernek çatısı altındaki spor yazarlarını aynı sofrada buluşturdu.",
-    "Oldukça samimi ve sıcak bir ortamda gerçekleşen yemekte, mesleki dayanışmanın ön plana çıktığı anlar yaşandı. Etkinliğin en dikkat çeken bölümü ise spor yazarlığında çeyrek asrı geride bırakan isimlere yönelik düzenlenen plaket töreni oldu.",
-    "Spor yazarlığında 25. yılını tamamlayan Levent Tezel, Sedat Kılıç, Salahi Toykan ve Hüseyin Köprülü, dernek yönetimi tarafından hazırlanan plaketlerini teslim aldı. Deneyimli isimlerin başarıları, meslektaşları tarafından alkışlarla kutlandı.",
-    "KTSYD yönetimi, bu tür etkinliklerin hem üyeler arasındaki bağı güçlendirdiğini hem de mesleğe uzun yıllar emek veren isimlerin onurlandırılması açısından büyük önem taşıdığını belirtti. Gece, üyelerin yeni yıl dilekleri ve keyifli sohbetleriyle devam etti."
-   ],
-   "n": [
-    "Spor yazarlığı mesleğinde uzun yıllar emek vermiş isimlerin dernek tarafından onurlandırılması, mesleki aidiyet duygusunu pekiştiriyor.",
-    "KTSYD üyelerinin bir araya geldiği bu tür sosyal etkinlikler, spor basını camiasındaki dayanışma ve iletişim ağının güçlenmesine katkı sağlıyor."
-   ],
-   "t": "2026-12-25T20:37:43.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1798231052-1643-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "lu61d7"
    ]
   },
   {
@@ -1237,77 +1121,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1mmd9qn"
-   ]
-  },
-  {
-   "id": "gh-r089wb",
-   "kat": "Kıbrıs",
-   "b": "Alihan Kuriş suç örgütüne yönelik 14 ilde düzenlenen operasyonlarda 14 tutuklama",
-   "s": "Alihan Kuriş liderliğindeki suç örgütüne yönelik yürütülen soruşturmada, Ankara merkezli 14 ilde gerçekleştirilen son operasyonla birlikte tutuklananların sayısı 144'e ulaştı.",
-   "p": [
-    "Başsavcılık tarafından yapılan resmi açıklamaya göre, elebaşılığını Alihan Kuriş’in üstlendiği çıkar amaçlı suç örgütüne karşı 13 Ağustos tarihinden itibaren kapsamlı operasyonlar yürütülüyor. Söz konusu örgüt; suç örgütü kurma ve yönetme, suç örgütüne üye olma, suçtan kaynaklanan mal varlığı değerlerini aklama, kamu kurum ve kuruluşları zararına dolandırıcılık ve Vergi Usul Kanunu’na muhalefet suçlamalarıyla karşı karşıya bulunuyor.",
-    "Soruşturma süreci kapsamında en son 22 Aralık tarihinde Ankara merkezli olarak 14 ilde eş zamanlı operasyonlar düzenlendi. 38 zanlıya yönelik gerçekleştirilen bu baskınlarda toplam 26 şüpheli gözaltına alındı. Emniyetteki işlemlerinin ardından adliyeye sevk edilen şüphelilerden 14’ü tutuklanarak cezaevine gönderilirken, 12 kişi hakkında ise adli kontrol tedbirleri uygulandı.",
-    "Soruşturmanın genel bilançosuna ilişkin paylaşılan veriler, operasyonların geniş kapsamını gözler önüne serdi. Toplam şüpheli sayısının 284 olduğu soruşturmada, bugüne kadar tutuklanan kişi sayısı 144 olarak açıklandı. Ayrıca 64 şüpheli hakkında adli kontrol şartıyla serbest bırakılma kararı verildiği belirtildi.",
-    "Operasyonların mali ayağında da önemli adımlar atıldı. Suçtan elde edilen gelirlerin aklanmasında kullanıldığına dair kuvvetli şüphe bulunan toplam 106 şirkete, Ceza Muhakemesi Kanunu’nun 133. maddesi uyarınca kayyum atandı. Soruşturma süreci, ilgili makamlar tarafından titizlikle takip edilmeye devam ediyor."
-   ],
-   "n": [
-    "Kamu kurumlarının zarara uğratılması ve vergi kaçakçılığı gibi ekonomik suçların boyutunu gözler önüne seriyor.",
-    "Suçtan elde edilen gelirlere yönelik kayyum atamaları, mali suçlarla mücadeledeki kararlılığı gösteriyor.",
-    "14 ilde eş zamanlı yürütülen operasyon, organize suç örgütlerine karşı yürütülen geniş çaplı mücadelenin bir parçası olma özelliği taşıyor."
-   ],
-   "t": "2026-12-25T20:04:02.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/06/polis-gozalti-stok-2428656.jpg",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "r089wb"
-   ]
-  },
-  {
-   "id": "gh-9vc21k",
-   "kat": "Kıbrıs",
-   "b": "CTP ve TDP koalisyon hükümeti için onay çıktı: Kabine 29 Aralık'ta sunulacak",
-   "s": "Cumhuriyetçi Türk Partisi (CTP) Parti Meclisi, Toplumcu Demokrasi Partisi (TDP) ile kurulacak koalisyon hükümetini onayladı. Başbakanlık CTP'de olacak şekilde planlanan kabine, 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman'a sunulacak.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Parti Meclisi, Toplumcu Demokrasi Partisi (TDP) ile koalisyon hükümeti kurma kararını resmen onayladı. CTP Genel Başkanı Sıla Usar İncirli, yeni kabinenin 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman’a sunulacağını, 9 Ocak tarihinde ise güvenoylamasına gidilmesinin planlandığını duyurdu. İncirli, hükümet programının 4 Ocak’ta Meclis’te okunacağını ve 7 Ocak’ta görüşüleceğini belirtti.",
-    "Koalisyonun güçlü temeller üzerine inşa edildiğini vurgulayan İncirli, hükümetin uzun soluklu olacağını ifade etti. Protokol gereği başbakanlığın yanı sıra sekiz bakanlığın CTP’de, iki bakanlığın ise TDP’de olacağı açıklandı. TDP ile yürütülen görüşmelerin 32 saatte mutabakatla sonuçlandığını belirten İncirli, hükümeti kurma görevinin alınmasından sonraki sekizinci günde yeni hükümetin kurulmuş olacağını kaydetti.",
-    "6 Aralık seçimlerinde halkın değişimden yana irade gösterdiğini belirten İncirli, CTP’nin 25 milletvekiliyle dürüst ve güven veren bir yönetim sorumluluğu üstlendiğini söyledi. Ülkenin enerji, trafik ve kamu hizmetleri gibi alanlarda yaşadığı krizlere dikkat çeken İncirli, hükümet kurma sürecini mümkün olduğunca hızlı tamamlamaya çalıştıklarını dile getirdi. CTP’li bakanların milletvekilleri arasından belirleneceğini açıklayan İncirli, kabinedeki isimlere dair basında çıkan haberlere itibar edilmemesi gerektiğini vurguladı.",
-    "Yeni dönemde liyakat, şeffaflık ve ortak akla dayalı bir yönetim anlayışını benimseyeceklerini belirten İncirli, hükümetin sadece kendilerine oy verenlerin değil, ülkede yaşayan herkesin hükümeti olacağını ifade etti. Sosyal devlet anlayışıyla hizmetlerin sürdürüleceğini belirten İncirli, ülkenin mali durumunun halkla paylaşılacağını ve sorunların teker teker çözüleceğini belirtti. İncirli, \"Bu ülkenin artık çatışma değil, uzlaşıyla ilerlemeye ihtiyacı var\" diyerek kardeşlik vurgusu yaptı.",
-    "Hükümetin kararlı ve insanların halinden anlayan bir yapıda olacağını belirten CTP Genel Başkanı, toplumun kaygı ve endişelerinden arınarak güven içerisinde yaşayacağı bir ortam oluşturmayı hedeflediklerini söyledi. CTP ve TDP’nin parti programlarındaki ortak noktaların uyumlu bir çalışma ortamı sağlayacağına inandığını belirten İncirli, \"Gece gündüz Kıbrıs Türk halkının hak ve çıkarları için çalışacağız\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Ülkenin 6 Aralık seçimleri sonrası yaşadığı hükümet kurma süreci netleşerek siyasi belirsizlik sona erdi.",
-    "Yeni koalisyonun ekonomi, enerji ve kamu hizmetleri gibi temel sorunlara yönelik izleyeceği yol haritası belirlendi.",
-    "Hükümetin güvenoyu takvimi ve kabine yapısı, ülkenin gelecek dönemdeki yönetim modelini ortaya koyuyor."
-   ],
-   "t": "2026-12-25T19:54:17.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.3XyI8NGovGhxICK5mAncWQ&pid=News",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "9vc21k"
-   ]
-  },
-  {
-   "id": "gh-y8ffo2",
-   "kat": "Kıbrıs",
-   "b": "Hasan Tosunoğlu'ndan CTP-TDP koalisyonuna başarı mesajı",
-   "s": "Demokrat Parti Milletvekili Hasan Tosunoğlu, CTP ve TDP'nin hükümet kurma kararını değerlendirerek yeni döneme ilişkin beklentilerini paylaştı.",
-   "p": [
-    "Demokrat Parti (DP) Milletvekili Hasan Tosunoğlu, Cumhuriyetçi Türk Partisi (CTP) ile Toplumcu Demokrasi Partisi'nin (TDP) hükümet kurma kararı almasının ardından yazılı bir açıklama yaptı. Tosunoğlu, bu gelişmenin ülke ve halk için hayırlı olmasını temenni ederek her iki partiye de başarılar diledi.",
-    "Halkın temel beklentisinin daha iyi yönetilen, üreten ve kalkınan bir ülke olduğunu belirten Tosunoğlu, adaletin ve hukukun üstünlüğünün egemen kılınması gerektiğinin altını çizdi. Kamu maliyesinin şeffaf ve sürdürülebilir bir yapıya kavuşturulmasının önemine değinen milletvekili, hayat pahalılığıyla mücadele edilmesi ve halkın alım gücünün artırılması gerektiğini ifade etti.",
-    "Vergi adaletinin sağlanması ve yerel üretimin güçlendirilmesinin kritik öneme sahip olduğunu vurgulayan Tosunoğlu, gençlerin konut ve istihdam sorunlarına çözüm üretilmesi gerektiğini belirtti. Ayrıca eğitim ve sağlık hizmetlerinin iyileştirilmesi, yolsuzluklarla kararlılıkla mücadele edilmesi ve hesap verebilir bir devlet düzeninin kurulması çağrısında bulundu.",
-    "Ülkenin geleceğinin planlanması noktasında nüfus sayımının gerçekleştirilmesinin şart olduğunu kaydeden Tosunoğlu, DP milletvekili olarak halkın yararına atılacak her doğru adımın destekçisi olacağını belirtti. Yanlış uygulamaları eleştirmekten, denetim görevini yerine getirmekten ve çözüm önerileri sunmaktan geri durmayacağını vurguladı.",
-    "Tosunoğlu, açıklamasını \"Bizim için esas olan, kimin iktidarda olduğu değil, ülkemizin hangi yönde ilerlediğidir\" ifadeleriyle noktaladı."
-   ],
-   "n": [
-    "Hükümet kurma sürecine dair muhalefet kanadından gelen ilk değerlendirmeleri yansıtır.",
-    "Ekonomi, eğitim, sağlık ve gençlik politikaları gibi temel sorun alanlarına dair çözüm beklentilerini ortaya koyar.",
-    "Muhalefet milletvekilinin denetim görevini nasıl icra edeceğine dair yaklaşımını açıklar."
-   ],
-   "t": "2026-12-25T19:53:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/tosunoglundan-ataogluna-tepki-secimden-bu-yana-benimle-gorusmedi3.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "y8ffo2"
    ]
   },
   {
@@ -1449,30 +1262,6 @@
    ]
   },
   {
-   "id": "gh-1w3kd6e",
-   "kat": "Kıbrıs",
-   "b": "TDP yeni koalisyon hükümetinde üç kritik görev üstlenecek",
-   "s": "Toplumcu Demokrasi Partisi Genel Başkanı Zeki Çeler, Cumhuriyetçi Türk Partisi ile kurulacak yeni hükümette partisine düşen üç önemli görevi açıkladı.",
-   "p": [
-    "Toplumcu Demokrasi Partisi (TDP) Genel Başkanı Zeki Çeler, Cumhuriyetçi Türk Partisi (CTP) ile oluşturulacak yeni koalisyon hükümetine dair önemli açıklamalarda bulundu. Çeler, partisinin yeni dönemde hükümet içerisinde üç farklı kritik görev üstleneceğini kamuoyuyla paylaştı.",
-    "Hükümetin çalışma takviminin oluşturulması sürecine değinen Zeki Çeler, bu planlamanın yapılırken anayasal sürelerin titizlikle gözetildiğini belirtti. Ayrıca, kamu kaynaklarının verimli kullanılması konusunun da takvim belirlenirken temel kriterlerden biri olduğunu vurguladı.",
-    "Yeni hükümetin temel hedeflerine ilişkin detayları paylaşan Çeler, çalışan kesimin alım gücünün korunmasının en önemli önceliklerden biri olduğunu ifade etti. Ekonomik istikrarın sağlanması adına bu konunun hassasiyetle ele alınacağını belirtti.",
-    "Gençlerin ülkede gelecek kurabilmelerine olanak tanınması da yeni dönemin ana hedefleri arasında yer alıyor. Çeler, genç nesillerin yurt dışına göç etmesini engelleyecek imkânların yaratılması için çalışacaklarını dile getirdi.",
-    "Liyakat konusunun yeni yönetim anlayışında esas alınacağını belirten TDP Genel Başkanı, görevlendirmelerde ve kamu hizmetlerinde yetkinliğin ön planda tutulacağını kaydetti. Bu prensiplerin, yeni koalisyonun temel çalışma disiplinini oluşturacağını ifade etti."
-   ],
-   "n": [
-    "Yeni koalisyon hükümetinin öncelikli hedeflerini ve yönetim anlayışını ortaya koyuyor.",
-    "Çalışanların alım gücü ve gençlerin geleceği gibi toplumsal refahı doğrudan etkileyen konulara dair TDP'nin duruşunu gösteriyor.",
-    "Hükümetin işleyişinde liyakat ve anayasal süreçlerin gözetileceğine dair verilen taahhütleri içeriyor."
-   ],
-   "t": "2026-12-25T19:33:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/t-d-p-uc-onemli-gorev-web-normal-1280x720.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "1w3kd6e"
-   ]
-  },
-  {
    "id": "gh-rzg9d",
    "kat": "Kıbrıs",
    "b": "İncirli: Kuracağımız hükümet bütün halkımızın hükümeti olacaktır",
@@ -1493,53 +1282,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "rzg9d"
-   ]
-  },
-  {
-   "id": "gh-1byrsiw",
-   "kat": "Kıbrıs",
-   "b": "TDP Parti Meclisi'nden CTP ile koalisyon hükümetine onay",
-   "s": "Toplumcu Demokrasi Partisi, Cumhuriyetçi Türk Partisi ile koalisyon kurma kararı aldı. TDP hükümette iki bakanlıkla temsil edilecek.",
-   "p": [
-    "Toplumcu Demokrasi Partisi (TDP) Parti Meclisi, Cumhuriyetçi Türk Partisi (CTP) ile koalisyon hükümeti kurulması yönünde karar aldı. TDP Genel Başkanı Zeki Çeler, Genel Sekreter Redif Ekinci ile milletvekilleri Ayşe Öztabay ve Tacan Reynar ile birlikte düzenlediği basın toplantısında sürece dair detayları paylaştı.",
-    "Parti tüzüğünün 70/A bendi uyarınca alınan karara göre TDP, hükümette Başbakan Yardımcılığı, Çalışma ve Sosyal Güvenlik Bakanlığı ile Kültür, Çevre ve İklim Bakanlığı olmak üzere iki bakanlık üstlenecek. Tüzüğün 70/B bendi gereği bakan isimleri Genel Başkan tarafından belirlenecek ve önümüzdeki günlerde CTP Genel Başkanı Sıla Usar İncirli’ye iletilecek.",
-    "Bakan isimleri 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman’a sunularak kamuoyuna açıklanacak. TDP milletvekilleri Ayşe Öztabay ve Tacan Reynar’ın yasama görevine odaklanmak istediklerini ve bakanlık beklentileri olmadığını belirten Çeler, bu nedenle TDP’nin diğer bakanının teknokrat olacağını duyurdu. Spor Bakanlığı’nın hangi bakanlık altında yer alacağı konusunun ise CTP’nin uhdesinde olduğunu ifade etti.",
-    "Yeni kabinenin 29 Aralık Salı günü Cumhurbaşkanı Erhürman’ın onayına sunulması planlanıyor. Atamaların gerçekleşmesi durumunda hükümet programının 4 Ocak Pazartesi günü Meclis’te okunması hedefleniyor. Çeler, bu takvimin belirlenmesinde bütçe hassasiyeti, Anayasa’nın öngördüğü bir haftalık süre ve Meclis çalışanlarının pazar günü ek mesaiye kalmaması gibi faktörlerin etkili olduğunu vurguladı.",
-    "Çeler, CTP ile iş birliklerinin geçmişe dayandığını, 19 Ekim 2025 Cumhurbaşkanlığı seçimlerinde değişim için adaylarından feragat ettiklerini ve yerel yönetimlerde uzlaşı sağladıklarını hatırlattı. 16 Aralık’ta başlayan temaslar ve 22 Aralık’ta hazırlanan ilke taslağının ardından, ülkenin mali imkanları ve 2030 hedefleri doğrultusunda hazırlanan önerinin CTP tarafından kabul edildiğini belirtti.",
-    "Zeki Çeler konuşmasını, “Çalışanın alım gücünü koruyacağız, gençlerin bu ülkede gelecek kurmasının önünü açacağız ve devlette liyakati esas alacağız” sözleriyle noktaladı. ‘İyi Gelecek Sözleşmesi’ne atıfta bulunan Çeler, 6 Aralık seçimlerinde halkın verdiği desteğin ardından şimdi sözlerini tutma sırasının kendilerinde olduğunu ifade etti."
-   ],
-   "n": [
-    "Ülkedeki ekonomik kriz ortamında yeni hükümetin kurulması ve bakanlık dağılımının netleşmesi siyasi istikrar açısından önem taşıyor.",
-    "TDP'nin teknokrat bakan tercihi ve hükümet programının bütçe hassasiyetiyle planlanması, yeni yönetimin ekonomi politikalarına dair ipuçları veriyor."
-   ],
-   "t": "2026-12-25T19:25:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155686.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1byrsiw"
-   ]
-  },
-  {
-   "id": "gh-tx7v56",
-   "kat": "Kıbrıs",
-   "b": "CTP ve TDP arasında hükümet kurma süreci tamamlandı",
-   "s": "Cumhuriyetçi Türk Partisi ve Toplumcu Demokrasi Partisi arasında yürütülen hükümet kurma görüşmeleri, CTP Parti Meclisi'nin oy birliğiyle aldığı onayla sonuçlandı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Sekreteri ve Milletvekili Mehmet Kale Kişi, Toplumcu Demokrasi Partisi (TDP) ile yürütülen hükümet kurma çalışmalarına dair önemli açıklamalarda bulundu. Sürecin, CTP Genel Başkanı Sıla Usar İncirli’nin hükümeti kurmakla görevlendirilmesinin hemen ardından başlatıldığını belirtti.",
-    "Görüşmelerin toplam 32 saat gibi kısa bir süre içerisinde karşılıklı anlayış ve mutabakatla neticelendiğini ifade eden Kale Kişi, hazırlanan hükümet protokolünün CTP Parti Meclisi tarafından oy birliğiyle onaylandığını duyurdu.",
-    "Uzlaşı sürecinde her iki partinin genel başkanlarının ve Merkez Yönetim Kurullarının sergilediği kararlı irade ile yapıcı tutumun belirleyici olduğunu kaydeden Kale Kişi, toplumun değişim iradesinin ve halktan gelen güvenin bu sürecin en temel motivasyon kaynağı olduğunu vurguladı.",
-    "Karşılıklı güvene ve ortak bir gelecek vizyonuna dayanan bu uzlaşının, önlerindeki engelleri kaldırdığını belirten Kale Kişi, bundan sonraki temel hedeflerinin halkın kendilerine duyduğu güvene layık olmak ve ülke yararına yoğun bir şekilde çalışmak olduğunu ifade etti.",
-    "Kale Kişi, sağlanan bu uzlaşının güçlü bir iş birliğine dönüşeceğine inandığını belirterek, \"İnanıyorum ki bu uzlaşıyı güçlü bir iş birliğine, bu iş birliğini de halkımızın yaşamına dokunan başarılı bir hükümet icraatına dönüştüreceğiz\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Hükümet kurma sürecinin 32 saat gibi kısa bir sürede tamamlanması, siyasi istikrarın sağlanması açısından kritik bir adım olarak görülüyor.",
-    "CTP ve TDP arasındaki bu mutabakat, ülkenin yeni dönemdeki yönetim anlayışını ve icraat önceliklerini belirleyecek olması nedeniyle önem taşıyor."
-   ],
-   "t": "2026-12-25T19:24:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/09/gorsel-2026-09-23-103049957.png",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "tx7v56"
    ]
   },
   {
@@ -1687,54 +1429,6 @@
    ]
   },
   {
-   "id": "gh-yzg6ld",
-   "kat": "Kıbrıs",
-   "b": "CTP-TDP koalisyonunda sona gelindi: Yeni kabine 29 Aralık'ta sunuluyor",
-   "s": "Cumhuriyetçi Türk Partisi ve Toplumcu Demokrasi Partisi arasında yürütülen koalisyon görüşmelerinde anlaşma sağlandı; yeni hükümetin 29 Aralık'ta Cumhurbaşkanı'na sunulması planlanıyor.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) ve Toplumcu Demokrasi Partisi (TDP) arasındaki koalisyon görüşmelerinde kritik bir aşama geride bırakıldı. CTP Parti Meclisi, gerçekleştirdiği toplantıda CTP-TDP Koalisyon Hükümeti'nin kurulmasını ve bakanlık görev dağılımını resmi olarak onayladı.",
-    "Toplantı sonrası Genel Sekreter Mehmet Kale Kişi ile birlikte açıklamalarda bulunan CTP Genel Başkanı Sıla Usar İncirli, 6 Aralık'ta halkın değişim ve dürüst yönetim iradesini ortaya koyduğunu belirtti. İncirli, ülkedeki enerji, trafik ve kamu hizmetleri krizlerini göz önünde bulundurarak hükümet kurma sürecini hızlandırdıklarını ifade etti.",
-    "Resmi görevi 21 Aralık'ta Cumhurbaşkanı'ndan devraldıklarını anımsatan İncirli, 22 Aralık'ta başlayan ve 32 saat süren yoğun müzakerelerin ardından 23 Aralık akşamı mutabakata vardıklarını açıkladı. İncirli, \"Az önce Parti Meclisimiz, CTP-TDP Koalisyon Hükümeti'nin kurulmasını ve görev dağılımını onayladı. Ortak bir koalisyon protokolü hazırladık. Yeni dönemde TDP ile yakın iş birliği, dayanışma, karşılıklı saygı ve güven içerisinde çalışacağız\" ifadelerini kullandı.",
-    "Yeni hükümetin takvimine ilişkin detayları paylaşan İncirli, kabinenin 29 Aralık tarihinde Cumhurbaşkanı'na sunulacağını duyurdu. Aynı gün Cumhuriyet Meclisi'nde kabinenin okunması ve bakanların görevlerine başlaması beklenirken, hükümet programının 4 Ocak'ta Meclis'e sunulacağı, 7 Ocak'ta görüşüleceği ve 9 Ocak'ta güven oylamasına gidileceği belirtildi.",
-    "Bakan isimleri ve kabine yapısı hakkındaki spekülasyonlara yanıt veren İncirli, basında yer alan listelere itibar edilmemesi gerektiğini vurguladı. \"Gerçek ve hakikat 29 Aralık'ta bizim ağzımızdan çıkacak olandır\" diyen İncirli, kabinenin olağanüstü bir durum olmadığı sürece milletvekillerinden oluşacağını ve CTP'nin 25 milletvekilinin de bakanlık yapabilecek tecrübeye sahip olduğunu dile getirdi.",
-    "İncirli, kurulacak hükümetin güçlü temellere dayandığını ve uzun soluklu olacağını belirtti. Ülkenin mali durumunun şeffaf bir şekilde halkla paylaşılacağını ifade eden İncirli, sosyal devlet anlayışı çerçevesinde tüm kamu hizmetlerinin en güçlü şekilde sürdürüleceğini sözlerine ekledi."
-   ],
-   "n": [
-    "Ülkedeki enerji, trafik ve kamu hizmetleri krizlerinin çözümü için yeni hükümetin kurulması kritik bir adım teşkil ediyor.",
-    "Hükümet programı ve güven oylaması takviminin netleşmesi, siyasi belirsizliğin sona ermesi açısından önem taşıyor.",
-    "Yeni kabinenin oluşumu ve izlenecek mali politikalar, ülkenin gelecek dönemdeki ekonomik istikrarı üzerinde belirleyici olacak."
-   ],
-   "t": "2026-12-25T18:32:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155684.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "yzg6ld"
-   ]
-  },
-  {
-   "id": "gh-14xgh6h",
-   "kat": "Kıbrıs",
-   "b": "CTP Parti Meclisi, TDP ile koalisyon hükümeti kurulmasını onayladı",
-   "s": "Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli, TDP ile yürütülen koalisyon görüşmelerinin olumlu sonuçlandığını ve yeni kabinenin 29 Aralık'ta Cumhurbaşkanı'na sunulacağını açıkladı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, Parti Meclisi toplantısının ardından yaptığı açıklamada, Toplumcu Demokrasi Partisi (TDP) ile koalisyon hükümeti kurma konusunda mutabakata varıldığını duyurdu. İncirli, 6 Aralık'ta Kıbrıs Türk halkının değişimden yana irade gösterdiğini belirterek, halkın dürüst bir yönetim ve güvenli bir gelecek arzusunda olduğunu ifade etti. Seçimlerin ardından 25 milletvekiliyle hükümeti kurma görevinin CTP'ye düştüğünü hatırlatan İncirli, süreç boyunca hassasiyetle hareket ettiklerini kaydetti.",
-    "Ülkedeki enerji, trafik ve kamu hizmetleri gibi alanlarda yaşanan krizlere dikkat çeken İncirli, hükümet kurma sürecini mümkün olduğunca kısa tutmaya çalıştıklarını belirtti. 21 Aralık'ta Cumhurbaşkanı'ndan görevi devraldıklarını anımsatan İncirli, TDP ile 22 Aralık'ta başlayan ve 32 saat süren görüşmelerin 23 Aralık akşamı anlaşmayla sonuçlandığını ifade etti. CTP Parti Meclisi'nin koalisyonu onayladığını belirten İncirli, yeni dönemde iki partinin karşılıklı saygı ve güven içerisinde çalışacağını vurguladı.",
-    "Koalisyon protokolünün hazırlandığını ve ortak çalışma ilkelerinin belirlendiğini açıklayan İncirli, görev dağılımının da tamamlandığını bildirdi. Yeni hükümette başbakanlık ve 8 bakanlığın CTP'ye, 2 bakanlığın ise TDP'ye ayrıldığını belirten İncirli, bu yapının güçlü temeller üzerine inşa edildiğini ifade etti. İncirli, \"Bu uzun soluklu bir hükümet olacak. Bu, güçlü temeller üzerine kurulmuş bir hükümettir\" diyerek, ülkenin sorunlarını çözmek için kararlı olduklarını dile getirdi.",
-    "Kabinenin oluşturulması konusunda önemli aşama kaydedildiğini belirten İncirli, takvim sıkışıklığını göz önünde bulundurarak kabinenin 29 Aralık tarihinde Cumhurbaşkanı'na sunulacağını açıkladı. Aynı gün Cumhuriyet Meclisi'nin toplantıya çağrılacağını ve kabinenin okunmasının ardından bakanların görevlerine başlayacağını belirten İncirli, hükümetin görevlendirmeden sonra sekizinci günde kurulmuş olacağını ifade etti. İncirli, süreçteki katkıları nedeniyle TDP yönetimine teşekkür ederek, yeni hükümetin ülkeye hayırlı olmasını diledi."
-   ],
-   "n": [
-    "6 Aralık seçimleri sonrası oluşan yeni hükümet yapısını ve bakanlık dağılımını ortaya koymaktadır.",
-    "Ülke yönetiminde görev alacak CTP-TDP koalisyonunun öncelikli çalışma takvimini ve hedeflerini içermektedir.",
-    "Yeni kabinenin göreve başlama tarihini ve hükümetin temel çalışma prensiplerini açıklamaktadır."
-   ],
-   "t": "2026-12-25T18:31:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/ekran-resmi-2026-12-25-202555.png",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "14xgh6h"
-   ]
-  },
-  {
    "id": "gn-qbrvw",
    "kat": "Güney",
    "b": "1960'ların Yeroskipu köyünde Noel: Yoksulluk, gelenekler ve domuz kesimi ritüeli",
@@ -1759,28 +1453,6 @@
    ]
   },
   {
-   "id": "gh-19e733k",
-   "kat": "Kıbrıs",
-   "b": "Cumhuriyetçi Türk Partisi Parti Meclisi koalisyon gündemiyle toplandı",
-   "s": "Cumhuriyetçi Türk Partisi (CTP) Parti Meclisi, Toplumcu Demokrasi Partisi (TDP) ile sürdürülen koalisyon müzakerelerini ele almak amacıyla bir araya geldi.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) karar organı olan Parti Meclisi, 25 Aralık 2026 tarihinde kritik bir gündemle toplandı. Toplantının ana odağını, Toplumcu Demokrasi Partisi (TDP) ile devam eden koalisyon görüşmelerinin mevcut durumu oluşturdu.",
-    "Söz konusu oturumda, iki parti arasındaki iş birliği süreçleri ve müzakerelerin seyri detaylı bir şekilde değerlendirildi. Parti Meclisi üyeleri, koalisyon seçenekleri ve yürütülen temaslar hakkında kapsamlı bir görüş alışverişinde bulundu.",
-    "Toplantının tamamlanmasının ardından, alınan kararlar ve görüşmelerin sonuçlarına ilişkin kamuoyunu bilgilendirmek amacıyla bir basın açıklaması yapılması planlandı.",
-    "CTP'nin yönetim kadrosu, TDP ile yürütülen bu süreçteki gelişmeleri ve izlenecek yol haritasını bu toplantı vesilesiyle netleştirmeyi hedefliyor."
-   ],
-   "n": [
-    "Ülke siyasetindeki koalisyon arayışlarının geleceği açısından kritik bir öneme sahiptir.",
-    "İki siyasi partinin hükümet kurma sürecindeki uzlaşı noktalarını belirlemesi beklenmektedir."
-   ],
-   "t": "2026-12-25T17:49:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/whatsapp-image-2026-12-25-at-194154.jpeg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "19e733k"
-   ]
-  },
-  {
    "id": "gh-1fcuctr",
    "kat": "Kıbrıs",
    "b": "Cumhuriyetçi Türk Partisi Parti Meclisi koalisyon gündemiyle toplandı",
@@ -1800,30 +1472,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "1fcuctr"
-   ]
-  },
-  {
-   "id": "gh-1bczbs1",
-   "kat": "Kıbrıs",
-   "b": "CTP Genel Başkanı İncirli'den hükümet takvimi açıklaması",
-   "s": "Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli, TDP ile yürütülen hükümet kurma sürecine dair takvimi ve bakanlık dağılımını açıkladı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, Toplumcu Demokrasi Partisi (TDP) ile sürdürülen hükümet kurma çalışmaları, bakanlıkların paylaşımı ve hükümet programı hakkında detaylı bilgiler verdi. İncirli, sürecin oldukça yoğun bir tempoda ilerlediğini ve TDP ile kısa sürede mutabakat sağladıklarını vurguladı.",
-    "Hükümetin güven oylaması takvimini netleştiren İncirli, yılbaşı etkinlikleri nedeniyle Meclis'i pazar günü toplamanın uygun olmayacağını belirtti. Bu doğrultuda hükümet programının 4 Ocak Pazartesi günü Meclis'te okunacağını, 7 Ocak tarihinde görüşmelerin yapılacağını ve 9 Ocak günü güven oylamasına gidileceğini duyurdu.",
-    "Bakanlıkların dağılımı konusunda TDP'nin iki bakanlığa sahip olacağını ifade eden İncirli, bu bakanlıklara bağlı daire, kurum ve kuruluşların da belirlendiğini kaydetti. Bakanlıkların yeniden yapılandırılması ve dairelerin dağıtımı için zamana ihtiyaç duyduklarını belirten İncirli, bir bakanlığın kapatılarak iki bakanlığın birleştirilmesi gerektiğini ifade etti.",
-    "Yeni bir bakanlık vizyonuyla hareket ettiklerini söyleyen CTP Genel Başkanı, ortak hükümet programının yazım çalışmalarının ise halen devam ettiğini belirtti. İncirli, hükümet kurma sürecindeki yoğun çalışma temposuna dikkat çekerek, TDP ile 32 saat gibi kısa bir sürede uzlaşıya vardıklarını ifade etti.",
-    "Sürece dair değerlendirmelerde bulunan İncirli, “Biz 32 saatte el sıkıştık. Bu önemli bir şey” diyerek, varılan uzlaşının önemine vurgu yaptı. Hükümetin kurulmasıyla birlikte hedeflenen yeniden yapılandırma çalışmalarının, belirlenen takvim çerçevesinde hayata geçirilmesi planlanıyor."
-   ],
-   "n": [
-    "Hükümetin güven oylaması tarihi netleşerek siyasi belirsizlik süreci takvime bağlandı.",
-    "TDP'nin hükümetteki rolü ve bakanlık dağılımı konusundaki detaylar kamuoyuyla paylaşıldı.",
-    "Bakanlıkların yeniden yapılandırılmasına yönelik vizyon ve çalışma takvimi açıklandı."
-   ],
-   "t": "2026-12-25T17:39:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/incirli-acikladi-guven-oylamasi-9-ocakta-1.jpeg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "1bczbs1"
    ]
   },
   {
@@ -1872,29 +1520,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1fiqr7k"
-   ]
-  },
-  {
-   "id": "gh-1vdi3jg",
-   "kat": "Kıbrıs",
-   "b": "TDP Parti Meclisi koalisyon gündemiyle toplandı",
-   "s": "Toplumcu Demokrasi Partisi (TDP) Parti Meclisi, Cumhuriyetçi Türk Partisi (CTP) ile yürütülen koalisyon görüşmelerini değerlendirmek üzere bir araya geldi.",
-   "p": [
-    "Toplumcu Demokrasi Partisi (TDP) Parti Meclisi, Merkez Lefkoşa’da kritik bir toplantı gerçekleştirdi. Saat 19.15 sıralarında başlayan oturumda, gündemin ana maddesini koalisyon hükümeti çalışmaları oluşturdu.",
-    "Toplantı kapsamında, Cumhuriyetçi Türk Partisi (CTP) ile sürdürülen koalisyon görüşmelerinin mevcut durumu masaya yatırıldı. Sürece dair yaşanan tüm gelişmeler, Parti Meclisi üyeleriyle detaylı bir şekilde paylaşıldı.",
-    "Cumhurbaşkanı Tufan Erhürman, geçtiğimiz pazartesi günü hükümeti kurma görevini, Milletvekilliği Erken Genel Seçimi'nden birinci parti olarak çıkan CTP’nin Genel Başkanı Sıla Usar İncirli’ye tevdi etmişti. Bu görevlendirme sonrası siyasi hareketlilik hız kazandı.",
-    "CTP, görevi devralmasının hemen ardından Meclis’te yer alan siyasi partilerle bir dizi ön görüşme gerçekleştirmişti. Bu temasların ardından parti yönetimi, TDP ile yürütülen koalisyon müzakerelerini yoğunlaştırma kararı aldı.",
-    "TDP Parti Meclisi'ndeki değerlendirme sürecinin tamamlanmasının ardından, konuyla ilgili basına yönelik bir açıklama yapılması bekleniyor."
-   ],
-   "n": [
-    "Ülkedeki hükümet kurma sürecinin geleceği ve koalisyon ortaklıklarının netleşmesi açısından kritik bir aşamayı temsil ediyor.",
-    "TDP'nin koalisyon görüşmelerine yönelik alacağı karar, yeni hükümetin kurulması veya erken seçim ihtimalleri üzerinde belirleyici rol oynayacak."
-   ],
-   "t": "2026-12-25T17:31:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/07/tdp-3.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1vdi3jg"
    ]
   },
   {
