@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-26T09:10:04.069Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-26T09:26:59.529Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1otq3d1",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın havai fişek ithalatı 2025'te yüzde 60,8 oranında geriledi",
+   "s": "Eurostat verilerine göre Güney Kıbrıs'ın havai fişek ithalat hacmi 2025 yılında bir önceki yıla kıyasla yüzde 60,8 oranında düşüş kaydetti. İthalatın toplam parasal değerinde de yüzde 37,4'lük gerileme görüldü.",
+   "p": [
+    "Avrupa İstatistik Ofisi (Eurostat) tarafından yayımlanan resmi verilere göre, Güney Kıbrıs 2025 yılında havai fişek ithalatında belirgin bir düşüş yaşadı. İthal edilen ürünlerin hacmi 2024 yılına kıyasla yüzde 60,8 oranında azalırken, ithalatın toplam mali değerinde de yüzde 37,4 oranında düşüş gerçekleşti.",
+    "Güney Kıbrıs'ın 2024 yılında 88,8 ton olan havai fişek ithalatı, 2025 yılında 34,8 tona kadar geriledi. Benzer şekilde, söz konusu ithalatın toplam maliyeti de bir önceki yıl kaydedilen 615 bin 129 avro seviyesinden 385 bin 33 avroya indi.",
+    "Avrupa Birliği genelinde ise 2025 yılında AB üyesi olmayan ülkelerden toplam 398,5 milyon avro değerinde 127 bin ton havai fişek ithal edildi. Birlik genelinde ithalat hacmi 2024 yılına kıyasla yüzde 6 artış gösterirken, toplam parasal değerde yüzde 2 oranında bir azalma kaydedildi.",
+    "AB dışından gerçekleştirilen havai fişek ithalatında en büyük payı yüzde 34,8 ile Hollanda alırken, bu ülkeyi yüzde 34,2 ile Almanya ve yüzde 10,1 ile Polonya takip etti. Ancak Eurostat, Hollanda limanları üzerinden birliğe giren ürünlerin nihai varış noktası başka bir üye devlet olsa dahi Hollanda'nın ithalatı gibi kaydedilmesine yol açan 'Rotterdam etkisi' nedeniyle bu ülkeye ait verilerin olduğundan yüksek göründüğüne dikkat çekti.",
+    "Yunanistan da 2025 yılı boyunca havai fişek alımlarında düşüş yaşayan ülkeler arasında yer aldı. Ülkenin ithalat hacmi yüzde 36, ithalatın parasal değeri ise yüzde 22,5 oranında gerileme gösterdi. Bu çerçevede Yunanistan'ın 2024'te 353,5 ton olan ithalatı 226,1 tona inerken, toplam harcama 1,47 milyon avrodan 1,14 milyon avroya düştü."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta havai fişek tüketimi ve talebinde bir önceki yıla oranla ciddi bir daralma yaşandığını gösteriyor.",
+    "Avrupa Birliği genelinde ithalat hacmi artarken Güney Kıbrıs ve Yunanistan gibi ülkelerde belirgin düşüşlerin kaydedildiğini ortaya koyuyor."
+   ],
+   "t": "2026-12-26T09:15:29.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/05/Easter-bonfire-Christos-photo-3.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1otq3d1"
+   ]
+  },
+  {
+   "id": "gn-1nylz5h",
+   "kat": "Güney",
+   "b": "Limasol'daki bir otelde 43 yaşındaki şahıs ölü bulundu",
+   "s": "Limasol'da bir otelde konaklayan 43 yaşındaki yabancı uyruklu bir şahıs, Noel gecesi hayatını kaybetti. Polis ekipleri olayın nedenlerini araştırıyor.",
+   "p": [
+    "Limasol'daki bir otelde 43 yaşındaki bir erkeğin cansız bedeni bulundu. Noel gecesi meydana gelen olayla ilgili olarak Rum Polisi geniş çaplı bir soruşturma başlattı.",
+    "Olayın bildirilmesi üzerine bölgeye intikal eden polis ekipleri, oteldeki olay yerini güvenlik çemberine alarak incelemelerine başladı. İlk bulgular, şahsın yüksekten düşme sonucu hayatını kaybetmiş olabileceğine işaret ediyor ancak olayın detayları henüz netleşmedi.",
+    "Olay yerine çağrılan Adli Tıp Uzmanı Nikolas Haralambus, ceset üzerinde bir otopsi gerçekleştirdi. Cumartesi sabahından itibaren ise Kriminal Araştırma Servisi ekipleri, olay yerinde detaylı incelemelerde bulunmaya devam ediyor.",
+    "Şu ana kadar yapılan incelemelerde herhangi bir suç unsuruna rastlanmadı. Buna rağmen Rum Polisi, tüm ihtimalleri değerlendirmeye devam ettiklerini ve soruşturmanın çok yönlü sürdüğünü belirtti.",
+    "43 yaşındaki şahsın kesin ölüm nedeni, yapılacak olan yasal otopsi işleminin ardından netlik kazanacak. Hayatını kaybeden kişinin otelde konaklayan yabancı uyruklu bir şahıs olduğu bilgisi paylaşıldı.",
+    "Yetkililer, hayatını kaybeden şahsın yakınlarına ulaşmak ve onları bilgilendirmek için çalışmalarını sürdürüyor. Soruşturma süreci, elde edilecek yeni bulgular ışığında ilerleyecek."
+   ],
+   "n": [
+    "Limasol'da bir otelde meydana gelen şüpheli ölüm, bölgedeki güvenlik ve otel denetimleri konusunu gündeme getiriyor.",
+    "Olayın aydınlatılması, bölgede konaklayan turistlerin ve yerel halkın güvenlik endişelerini gidermek açısından önem taşıyor."
+   ],
+   "t": "2026-12-26T09:06:23.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/03/astynomia-17.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1nylz5h"
+   ]
+  },
   {
    "id": "gn-d3eknx",
    "kat": "Güney",
