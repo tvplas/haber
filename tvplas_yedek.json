@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-26T03:05:25.363Z",
+ "guncel": "2026-12-26T03:51:27.639Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-ekzzz4",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de yeni kabine 29 Aralık'ta Cumhurbaşkanı Erhürman'a sunulacak",
+   "s": "Cumhuriyetçi Türk Partisi ile Toplumcu Demokrasi Partisi arasında koalisyon protokolü üzerinde uzlaşı sağlandı. Yeni hükümetin bakanlık dağılımı ve çalışma prensipleri netleşti.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde hükümet kurma çalışmaları kapsamında önemli bir aşama geride bırakıldı. Hükümeti kurmakla görevlendirilen Cumhuriyetçi Türk Partisi Genel Başkanı Sıla Usar İncirli, partisinin Parti Meclisi toplantısında Toplumcu Demokrasi Partisi ile koalisyon kurulması yönündeki kararın kabul edildiğini açıkladı.",
+    "İncirli, toplantının ardından yaptığı değerlendirmede, CTP ve TDP arasında hazırlanan koalisyon protokolünde mutabakat sağlandığını belirtti. Yeni hükümetin temel öncelikleri ve çalışma yöntemleri üzerinde uzlaşıya varıldığını ifade eden İncirli, bakanlıkların iki parti arasındaki dağılımının da Parti Meclisi tarafından onaylandığını kaydetti.",
+    "Sürece ilişkin detayları paylaşan İncirli, yeni kabinenin 29 Aralık Salı günü KKTC Cumhurbaşkanı Tufan Erhürman'a sunulacağını duyurdu. İncirli, bu tarihin hükümetin resmileşmesi adına kritik bir adım olduğunu vurguladı.",
+    "Parti Meclisi toplantısı öncesinde koalisyon görüşmelerine dair bilgiler veren İncirli, TDP'nin kurulacak yeni hükümette iki bakanlık ile temsil edileceğini belirtti. Söz konusu bakanlıklara bağlı kurum ve kuruluşların belirlendiğini ifade eden İncirli, idari yapılanma konusundaki çalışmaların da devam ettiğini dile getirdi.",
+    "Hükümetin yapısında bazı değişikliklere gidileceği de açıklandı. İncirli, mevcut bakanlıklardan birinin kaldırılacağını ve iki bakanlığın tek çatı altında birleştirilmesinin planlandığını bildirdi."
+   ],
+   "n": [
+    "KKTC'deki hükümet krizinin sona ermesi ve yeni yönetim yapısının belirlenmesi açısından kritik bir dönemeçtir.",
+    "İki partinin koalisyon protokolü ve bakanlık dağılımı üzerindeki uzlaşısı, ülkenin yakın dönemdeki idari yapılanmasını şekillendirecektir."
+   ],
+   "t": "2026-12-26T03:08:48.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.F9ZBHrBg65hjddQPpKYbSw&pid=News",
+   "gk": "Fotoğraf: Star Kıbrıs",
+   "u": [
+    "ekzzz4"
+   ]
+  },
   {
    "id": "gn-ztz5sv",
    "kat": "Güney",
@@ -5130,29 +5153,6 @@
    "gk": "Fotoğraf: Gündem Kıbrıs",
    "u": [
     "1hlmrbz"
-   ]
-  },
-  {
-   "id": "gn-1p374yv",
-   "kat": "Güney",
-   "b": "Akrotiri'de hava saldırısı alarmı: Bölge sakinlerine sığınak uyarısı",
-   "s": "Güney Kıbrıs'ın Akrotiri bölgesinde hava saldırısı uyarısı verilmesi üzerine bölge sakinlerine acil durum önlemleri almaları çağrısında bulunuldu.",
-   "p": [
-    "Güney Kıbrıs'ın Akrotiri bölgesinde 24 Aralık 2026 tarihinde hava saldırısı alarmı verildi. Kuri Belediyesi tarafından yapılan resmi açıklamada, bölge sakinlerinin derhal güvenli bir sığınak aramaları ve belirtilen koruma önlemlerini uygulamaları istendi.",
-    "Bölgedeki sirenler yaklaşık 15 dakika boyunca çaldı. Olayla ilgili başlatılan soruşturma devam ederken, ilk gelen bilgiler alarmın radarlarda şüpheli bir nesnenin tespit edilmesi üzerine devreye girdiğini gösteriyor.",
-    "Belediye tarafından yapılan duyuruda, vatandaşların pencerelerden uzak durmaları gerektiği vurgulandı. Bölge sakinlerinin dayanıklı mobilyaların arkasına veya altına, ya da sağlam yapıların içine sığınmaları tavsiye edildi.",
-    "Güvenlik önlemleri kapsamında ayrıca, vatandaşların ayakta durmaktan kaçınmaları istendi. Kişilerin yere yatarak veya oturarak vücutlarını alçak tutmaları gerektiği belirtildi.",
-    "Kuri Belediyesi, bölge sakinlerinin güvenli noktalarda kalmaya devam etmelerini ve yeni talimatları beklemelerini istedi. Olayın detaylarına ilişkin incelemeler yetkililer tarafından sürdürülüyor."
-   ],
-   "n": [
-    "Bölgedeki güvenlik durumu ve olası hava saldırısı riskine karşı halkın bilgilendirilmesi.",
-    "Acil durum anında alınması gereken kişisel koruma önlemlerinin hatırlatılması."
-   ],
-   "t": "2026-12-24T14:28:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/579903/akrotiri_base_akrotiri_baseis.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1p374yv"
    ]
   }
  ]
