@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-26T00:21:07.010Z",
+ "guncel": "2026-12-26T01:21:07.305Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gh-1d52dxs",
+   "kat": "Kıbrıs",
+   "b": "TDP Parti Meclisi koalisyon gündemiyle toplandı",
+   "s": "Toplumcu Demokrasi Partisi (TDP) Parti Meclisi, Cumhuriyetçi Türk Partisi (CTP) ile yürütülen koalisyon görüşmelerini değerlendirmek üzere bir araya geldi.",
+   "p": [
+    "Toplumcu Demokrasi Partisi (TDP) Parti Meclisi, kritik bir gündemle Merkez Lefkoşa’da toplandı. Söz konusu toplantı, 26 Aralık 2026 tarihinde saat 19.15 sıralarında başladı.",
+    "Toplantının ana gündem maddesini, Cumhuriyetçi Türk Partisi (CTP) ile sürdürülen koalisyon hükümeti görüşmeleri oluşturuyor. Parti Meclisi üyeleri, bu süreçte yaşanan gelişmeleri detaylı bir şekilde değerlendirme fırsatı bulacak.",
+    "Cumhurbaşkanı Tufan Erhürman, Milletvekilliği Erken Genel Seçimi'nde birinci parti olarak çıkan CTP’nin Genel Başkanı Sıla Usar İncirli’ye hükümeti kurma görevini pazartesi günü resmen tevdi etmişti. Bu gelişmenin ardından siyasi hareketlilik hız kazandı.",
+    "CTP, görevi devralmasının hemen öncesinde Meclis’te temsil hakkı kazanan siyasi partilerle bir dizi ön görüşme gerçekleştirmişti. Görevin verilmesiyle birlikte CTP, TDP ile yürüttüğü koalisyon müzakerelerini daha yoğun bir aşamaya taşıma kararı aldı.",
+    "TDP Parti Meclisi toplantısının tamamlanmasının ardından basına yönelik resmi bir açıklama yapılması bekleniyor. Sürecin nasıl ilerleyeceği ve koalisyon görüşmelerinin seyri, yapılacak bu açıklamayla netlik kazanacak."
+   ],
+   "n": [
+    "Ülkedeki hükümet kurma sürecinin geleceği ve siyasi istikrarın sağlanması açısından kritik bir aşamayı temsil ediyor.",
+    "TDP ve CTP arasındaki müzakerelerin sonucu, yeni kabinenin yapısını ve ülkenin önümüzdeki dönemdeki yönetim anlayışını belirleyecek."
+   ],
+   "t": "2026-12-26T00:49:03.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1798219373608TDP-AMBLEM.webp",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1d52dxs"
+   ]
+  },
   {
    "id": "gh-fan4bx",
    "kat": "Kıbrıs",
@@ -592,6 +615,31 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1mfmax9"
+   ]
+  },
+  {
+   "id": "gh-2gshro",
+   "kat": "Kıbrıs",
+   "b": "CTP ve TDP koalisyon hükümeti için onay çıktı",
+   "s": "CTP ve TDP Parti Meclisleri, koalisyon hükümeti kurma konusunda mutabakata vardı. Kabinenin 29 Aralık'ta Cumhurbaşkanı'na sunulması planlanıyor.",
+   "p": [
+    "Cumhuriyetçi Türk Partisi (CTP) ve Toplumcu Demokrasi Partisi (TDP) Parti Meclisleri, koalisyon hükümeti kurulmasına yönelik kararlarını onayladı. CTP Genel Başkanı Sıla Usar İncirli, bakanların belirlenmesi sürecinde Parti Meclisi'nden tam yetki aldıklarını açıkladı.",
+    "İncirli, 22 Aralık tarihinde TDP ile başlatılan resmi görüşmelerin 32 saat sürdüğünü ve 23 Aralık akşamı mutabakatla sonuçlandığını belirtti. Hazırlanan koalisyon protokolü kapsamında, yeni hükümetin izleyeceği politikalar ve çalışma ilkeleri üzerinde anlaşmaya varıldı.",
+    "Yeni hükümetin uzun soluklu olacağını vurgulayan Sıla Usar İncirli, ülkenin mevcut sorunlarının çözümüne odaklanacaklarını ve mali durumu halkla şeffaf bir şekilde paylaşacaklarını ifade etti. İncirli, \"Bu, güçlü temeller üzerine kurulmuş bir hükümettir\" değerlendirmesinde bulundu.",
+    "Koalisyonun görev dağılımına ilişkin detayları da paylaşan İncirli, Başbakanlık ve 8 bakanlığın CTP'ye, 2 bakanlığın ise TDP'ye verileceğini duyurdu. Bakanlıklarda yeniden yapılanma çalışmalarının başlatıldığını belirten İncirli, kabine oluşturma sürecinde önemli aşama kaydedildiğini kaydetti.",
+    "Hükümet takvimine göre kabine 29 Aralık tarihinde Cumhurbaşkanı'na sunulacak. Aynı gün Cumhuriyet Meclisi toplantıya çağrılarak kabine okunacak ve bakanlar görevlerine başlayacak.",
+    "Hükümet programı 4 Ocak'ta Cumhuriyet Meclisi'nde okunacak, 7 Ocak'ta genel görüşmeye açılacak. Süreç, 9 Ocak tarihinde yapılacak güven oylaması ile tamamlanacak."
+   ],
+   "n": [
+    "Ülke yönetiminde yeni bir koalisyon döneminin başlamasıyla siyasi istikrarın seyri belirleniyor.",
+    "Hükümet programı ve güven oylaması takvimi, önümüzdeki dönemin icraat planını ortaya koyuyor.",
+    "Bakanlık dağılımı ve yeni yapılanma çalışmaları, kamu yönetimi ve hizmet süreçlerini doğrudan etkileyecek."
+   ],
+   "t": "2026-12-25T19:18:52.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.2bhrj7xuI2nfnvpCLtiXSA&pid=News",
+   "gk": "Fotoğraf: Haber Kıbrıs",
+   "u": [
+    "2gshro"
    ]
   },
   {
@@ -5105,51 +5153,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1jn9qqr"
-   ]
-  },
-  {
-   "id": "gh-n9lsue",
-   "kat": "Kıbrıs",
-   "b": "Mağusa Ticaret Lisesi İstanbul Gastronomi Festivali'nden üç madalya ile döndü",
-   "s": "Mağusa Ticaret Lisesi öğrencileri, 23’üncü Uluslararası İstanbul Gastronomi Festivali'nde bir altın ve iki bronz madalya kazanarak büyük bir başarıya imza attı.",
-   "p": [
-    "Mağusa Ticaret Lisesi öğrencileri, 15-19 Aralık tarihleri arasında Bahçelievler Kongre Merkezi’nde gerçekleştirilen 23’üncü Uluslararası İstanbul Gastronomi Festivali’nde önemli bir başarı elde etti. Genç aşçılar, katıldıkları yarışmalarda toplamda bir altın ve iki bronz madalya kazanarak okullarını ve ülkelerini başarıyla temsil etti.",
-    "Yarışma kapsamında Görkem Mutlu, hazırladığı narenciye soslu somon tabağı ile jüri üyelerinden tam not alarak birincilik kürsüsüne çıktı ve altın madalyanın sahibi oldu. Şener Akan modern kırbaç tatlısı ile, Melisa Yurtseven ise kolakas püreli bonfile tabağı ile üçüncülük derecesini elde ederek bronz madalya kazandı.",
-    "Dünya genelinden 27 farklı ülkenin katılımıyla düzenlenen organizasyon, yaklaşık 2 bin yarışmacıyı bir araya getirdi. 120 jüri üyesinin değerlendirme yaptığı festivalde Mağusa Ticaret Lisesi, Kuzey Kıbrıs Türk Cumhuriyeti’ni lise düzeyinde temsil eden tek okul olma özelliğini taşıdı.",
-    "Öğrencilerin festival hazırlık sürecinde öğretmenleri Şerife Yazar ve Asude Nuri rehberlik görevini üstlendi. Okul Müdürü Zehra Güçlühan’ın da tüm hazırlık aşamalarında öğrencilere destek verdiği ifade edildi.",
-    "Okul yönetimi tarafından yapılan açıklamada, uluslararası arenada gösterdikleri üstün performans ve kazandıkları madalyalar nedeniyle dereceye giren öğrenciler tebrik edildi. Elde edilen bu başarı, okulun gastronomi alanındaki eğitim kalitesini bir kez daha gözler önüne serdi."
-   ],
-   "n": [
-    "Mağusa Ticaret Lisesi'nin uluslararası bir platformda KKTC'yi temsil eden tek lise olması, yerel eğitim kurumlarının başarısını göstermesi açısından önem taşıyor.",
-    "Öğrencilerin gastronomi alanındaki yeteneklerini dünya çapındaki bir festivalde kanıtlamaları, mesleki gelecekleri adına büyük bir motivasyon kaynağı oluşturuyor."
-   ],
-   "t": "2026-12-24T14:15:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155632.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "n9lsue"
-   ]
-  },
-  {
-   "id": "gh-1w1hoba",
-   "kat": "Kıbrıs",
-   "b": "KKTC Cumhurbaşkanı Ersin Tatar Hatay'da konferansa katıldı",
-   "s": "KKTC'nin 5. Cumhurbaşkanı Ersin Tatar, Hatay'da düzenlenen bir konferansta konuşma yaptı.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'nin 5. Cumhurbaşkanı Ersin Tatar, çeşitli temaslarda bulunmak üzere Hatay'a geldi. Tatar, kentte düzenlenen bir konferansa katılarak gündeme dair değerlendirmelerde bulundu.",
-    "Konferans kapsamında katılımcılara hitap eden Cumhurbaşkanı Tatar, bölgedeki gelişmelere ve Kıbrıs meselesine ilişkin önemli mesajlar verdi. Etkinlikte, Türkiye ile KKTC arasındaki tarihi ve kültürel bağların önemi vurgulandı.",
-    "Hatay'daki programı çerçevesinde çeşitli görüşmeler de gerçekleştiren Tatar, bölge halkıyla bir araya geldi. Konferans, katılımcıların yoğun ilgisiyle takip edildi.",
-    "Ersin Tatar'ın Hatay ziyareti, iki taraf arasındaki iş birliğinin güçlendirilmesi ve bölgesel meselelerin ele alınması açısından önem taşıyor. Konferans, güncel siyasi gelişmelerin değerlendirildiği bir platform oldu."
-   ],
-   "n": [
-    "KKTC ile Türkiye arasındaki diplomatik ve sosyal ilişkilerin güncel durumunu yansıtmaktadır.",
-    "Bölgesel gelişmelerin Kıbrıs meselesi üzerindeki etkilerine dair birinci ağızdan değerlendirmeler içermektedir."
-   ],
-   "t": "2026-12-24T14:11:17.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.oNfzfxe5TjnHjGLhlOxr3Q&pid=News",
-   "gk": "Fotoğraf: Habertürk",
-   "u": [
-    "1w1hoba"
    ]
   }
  ]
