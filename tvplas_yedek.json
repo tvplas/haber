@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-26T07:14:52.511Z",
+ "guncel": "2026-12-26T07:20:58.955Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1dg9ohw",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hastanelere sıkı denetim: Veri güvenilirliği ödemeleri etkileyecek",
+   "s": "Güney Kıbrıs'ta 1 Ocak 2027 itibarıyla hastanelerin sunduğu verilerin doğruluğu, alacakları ödemeleri doğrudan etkileyecek. Denetimlerde eksik veya hatalı veri sunan hastaneler puan kaybı yaşayacak.",
+   "p": [
+    "Güney Kıbrıs Sağlık Sigortası Kurumu (OAY), Genel Sağlık Sistemi (GeSY) kapsamındaki hastanelerin sunduğu verilerin güvenilirliğini artırmak amacıyla yeni bir denetim ve puanlama sistemi başlattı. 1 Ocak 2027 tarihinden itibaren geçerli olacak bu düzenlemeyle, hastanelerin hasta güvenliği konusunda sunduğu verilerin doğruluğu, kurumdan alacakları ödeme miktarlarını doğrudan etkileyecek. OAY, sözleşmeli hastaneleri yerinde denetimlerin sonuçlarına göre nasıl puanlanacakları konusunda bilgilendirdi.",
+    "Yeni sistemde, hastanelerin sadece veri sunması artık en yüksek puan olan beş puanı almak için yeterli olmayacak. Bu beş puan, hastanelerin ödeme birim fiyatını belirleyen toplam 100 puanlık kalite kriterlerinin bir parçasını oluşturuyor. Denetimler, OAY adına Kıbrıs Sertifikasyon Şirketi tarafından gerçekleştirilecek ve hem sunulan verilerin doğruluğunu hem de hastanelerin bu verileri toplama ve kaydetme süreçlerini inceleyecek.",
+    "Yeni puanlama metodolojisi, sekiz kategoriye ayrılmış 28 farklı göstergeyi içeriyor. Denetimlerin temel amacı, hastanelerdeki enfeksiyon veya komplikasyon sayısından ziyade, kayıtların güvenilirliğini ölçmek. Her bir gösterge için hastanenin sunduğu veriler ile denetim sırasında ortaya çıkan veriler arasındaki sapma hesaplanacak. Eğer bir göstergenin (örneğin yoğun bakım ünitesi bulunmayan bir hastanede) uygulanabilir olmadığı kanıtlanırsa, o kriter puanlamadan çıkarılacak.",
+    "Denetimler sırasında hastanelerden, kayıt dışı vaka olup olmadığını tespit etmek için ek veri örnekleri sunmaları istenecek. Örneğin, denetim sırasında bildirilmemiş bir bakteriyemi vakası tespit edilirse, bu durum denetim sonuçlarına yansıtılarak sapma oranını artıracak. İstenen ek örneklerin tamamının veya bir kısmının sunulmaması, ilgili kalite kriterinin maksimum puanının yüzde 10'una denk gelen yarım puanın kesilmesine yol açabilecek.",
+    "Sıfır puan uygulaması, hastanelerin denetimlerdeki en büyük riski olacak. Hastaneye yatışla bağlantılı enfeksiyon vakalarını belgeleyemeyen, hasta düşmeleri veya yatak yaralarıyla ilgili veri sunmayan veya denetçilere gerekli birincil kayıtlara erişim izni vermeyen hastaneler, ilgili göstergelerden sıfır puan alacak. Ayrıca, OAY'ye sunulan verilerle denetim bulguları arasında tutarsızlık tespit edilen hastaneler puan kaybedecek, verilerini zamanında sunmayanlar ise ilgili kriterden doğrudan sıfır puan alacak.",
+    "Yeni puanlama sistemi 16 Eylül 2026 tarihinde hastanelere tebliğ edildi ve 2027'nin ilk yarısında yapılması planlanan bir sonraki denetim değerlendirmesine kadar geçerli olacak. Son denetimde değerlendirilmeyen ancak gerekli verileri sunan hastanelere, denetlenen hastanelerin ortalama puanı verilecek. Bir sonraki veri sunum süresi ise 21 Ocak 2027 tarihinde sona erecek."
+   ],
+   "n": [
+    "Hastanelerin sunduğu verilerin doğruluğu, sağlık hizmetlerinin kalitesini ve hasta güvenliğini doğrudan etkiliyor.",
+    "Yeni puanlama sistemi, hastanelerin finansal ödemelerini performans ve şeffaflık kriterlerine bağlayarak denetlenebilirliği artırıyor.",
+    "Sıfır puan uygulaması, hastaneleri kayıt tutma ve raporlama süreçlerinde daha titiz olmaya zorluyor."
+   ],
+   "t": "2026-12-26T07:20:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/epitheorisi-nosokomeion.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1dg9ohw"
+   ]
+  },
   {
    "id": "gn-1rrx3af",
    "kat": "Güney",
@@ -47,6 +72,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1bpikx5"
+   ]
+  },
+  {
+   "id": "gn-11ksk0e",
+   "kat": "Güney",
+   "b": "Baf'ta Noel günü at kurtarma operasyonu",
+   "s": "Baf'ın Lisos köyünde bir duvar ile konteyner arasında sıkışan at, itfaiye ekiplerinin müdahalesiyle kurtarıldı.",
+   "p": [
+    "Güney Kıbrıs'ın Baf bölgesinde bulunan Lisos köyünde, Noel günü yaşanan bir olayda bir at mahsur kaldı. Hayvan, bir duvar ile konteyner arasına sıkışmış bir şekilde bulundu.",
+    "İtfaiye Teşkilatı'ndan yapılan açıklamaya göre, olayla ilgili ihbar 25 Aralık günü saat 12.08'de alındı. Çağrının ardından bölgeye hemen bir ekip ve kurtarma aracı sevk edildi.",
+    "Poli Hrisohus İtfaiye İstasyonu'ndan gelen ekipler, olay yerine ulaşarak vakit kaybetmeden çalışmalara başladı. İtfaiye görevlileri, hayvanı bulunduğu yerden çıkarmak için özel kurtarma ekipmanları kullandı.",
+    "Yapılan başarılı müdahale sonucunda at, sıkıştığı yerden sağ salim çıkarıldı. Kurtarma operasyonu, Noel gününde bölge sakinleri arasında dikkat çeken bir olay oldu."
+   ],
+   "n": [
+    "Hayvan hakları ve refahı konusunda itfaiye ekiplerinin acil durumlara müdahale kapasitesini göstermesi açısından önem taşıyor.",
+    "Bölgedeki kırsal alanlarda yaşayan hayvanların güvenliği ve olası kazalara karşı hızlı müdahale süreçleri hakkında bilgi veriyor."
+   ],
+   "t": "2026-12-26T07:11:06.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/06/horse-mkt.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-11ksk0e"
    ]
   },
   {
@@ -5123,50 +5170,6 @@
    "gk": "Fotoğraf: Bugün Kıbrıs",
    "u": [
     "qyif8n"
-   ]
-  },
-  {
-   "id": "gh-trux10",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Gazisi Ahmet Özçelik Fatsa'da son yolculuğuna uğurlandı",
-   "s": "Ordu'nun Fatsa ilçesinde tedavi gördüğü hastanede hayatını kaybeden 72 yaşındaki Kıbrıs Gazisi Ahmet Özçelik, düzenlenen askeri törenle toprağa verildi.",
-   "p": [
-    "Ordu'nun Fatsa ilçesinde bir süredir tedavi gördüğü hastanede yaşamını yitiren 72 yaşındaki Kıbrıs Gazisi Ahmet Özçelik için veda töreni düzenlendi. Evli ve 4 çocuk babası olan Özçelik, Fatsa'nın Kayaköy Mahallesi'nde ikamet ediyordu.",
-    "Gazi Ahmet Özçelik için Kayaköy Mahallesi Merkez Camisi'nde cenaze töreni gerçekleştirildi. Öğle namazını müteakip kılınan cenaze namazının ardından, Türk bayrağına sarılı naaşı askeri tören kıtası tarafından omuzlarda taşındı.",
-    "Düzenlenen cenaze törenine Ordu Valisi Muammer Erol, Fatsa Kaymakamı Mustafa Ünver Böke ve Ordu Büyükşehir Belediyesi Başkan Vekili Hüseyin İnanır katıldı. Ayrıca Fatsa Belediye Başkanı İbrahim Etem Kibar, Fatsa İlçe Jandarma Bölük Komutanı Jandarma Üsteğmen Mehmet Özbek ve Aile ve Sosyal Hizmetler İl Müdürü Harun Tan da törende hazır bulundu.",
-    "Törene katılanlar arasında merhumun ailesi, yakınları ve çok sayıda vatandaş yer aldı. Kıbrıs Barış Harekatı Gazisi Ahmet Özçelik'in cenazesi, askeri törenin ardından Kayaköy Mahallesi'ndeki aile kabristanlığına defnedildi."
-   ],
-   "n": [
-    "Kıbrıs Barış Harekatı'nda görev almış bir gazinin askeri törenle uğurlanması, toplumsal vefa duygusunun bir yansımasıdır.",
-    "Yerel düzeyde gerçekleştirilen bu tören, bölgedeki gazilere gösterilen saygıyı ve devletin temsilcilerinin katılımıyla verilen önemi vurgulamaktadır."
-   ],
-   "t": "2026-12-24T16:39:14.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.9J2IiGjENvNnPGl7IrxNYg&pid=News",
-   "gk": "Fotoğraf: Çay Haber",
-   "u": [
-    "trux10"
-   ]
-  },
-  {
-   "id": "gh-1ai3k1o",
-   "kat": "Kıbrıs",
-   "b": "Lefke İstiklal İlkokulu öğrencilerine ayakkabı desteği",
-   "s": "Kıbrıs Türk Güzellik Uzmanları ve Tırnak Teknisyenleri Birliği, Lefke İstiklal İlkokulunda öğrenim gören 30 öğrenciye ayakkabı yardımında bulundu.",
-   "p": [
-    "Kıbrıs Türk Güzellik Uzmanları ve Tırnak Teknisyenleri Birliği (KTGUB), yürüttüğü toplumsal dayanışma faaliyetleri çerçevesinde anlamlı bir projeye imza attı. Birlik, Lefke İstiklal İlkokulunda eğitim hayatına devam eden 30 öğrenciye destek olmak amacıyla ayakkabı bağışı gerçekleştirdi.",
-    "Gerçekleştirilen ziyarete Birlik Başkanı Meltem Mahmutoğlu’nun yanı sıra yönetim kurulu üyeleri Seral Sökmen, Sibel Çağatay, Hatice Ulun ve Özge Devecioğlu Mergen katılım sağladı. Heyet, öğrencilere ulaştırılmak üzere hazırlanan ayakkabıları Okul Müdürü Özgür Kolaç’a teslim etti.",
-    "Birlik tarafından yapılan açıklamada, yardımlaşma ve toplumsal dayanışma kültürünün önemine vurgu yapıldı. Açıklamada, “Çünkü güzellik, yalnızca dış görünüşte değil, dokunduğumuz hayatlarda ve paylaştığımız iyiliklerde saklıdır” ifadelerine yer verildi.",
-    "24 Aralık 2026 tarihinde gerçekleşen bu sosyal sorumluluk projesi, bölgedeki öğrencilerin ihtiyaçlarının karşılanmasına yönelik atılan bir adım olarak öne çıktı. KTGUB yetkilileri, toplumsal fayda sağlayan bu tür çalışmaların devam edeceğine dair mesajlar verdi."
-   ],
-   "n": [
-    "Eğitim çağındaki çocukların temel ihtiyaçlarının karşılanması, okul motivasyonlarını doğrudan etkilemektedir.",
-    "Sivil toplum kuruluşlarının yerel okullara yönelik gerçekleştirdiği dayanışma projeleri, toplumsal yardımlaşma bilincini güçlendirmektedir."
-   ],
-   "t": "2026-12-24T16:31:41.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.Rq6J06jpgTOiLw5dBp91Zg&pid=News",
-   "gk": "Fotoğraf: Bugün Kıbrıs",
-   "u": [
-    "1ai3k1o"
    ]
   }
  ]
