@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-26T12:36:01.098Z",
+ "guncel": "2026-12-26T12:54:18.464Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-907xa7",
+   "kat": "Güney",
+   "b": "Rum Savunma Bakanı Palmas'tan Akrotiri'deki alarm durumuyla ilgili açıklama",
+   "s": "Rum Savunma Bakanı Vasilis Palmas, İngiliz Üsleri Akrotiri'de yaşanan alarm durumunun bir meteoroloji balonundan kaynaklandığını ve herhangi bir risk bulunmadığını belirtti.",
+   "p": [
+    "Rum Savunma Bakanı Vasilis Palmas, Noel arifesinde İngiliz Üsleri Akrotiri'de yaşanan alarm durumu hakkında açıklamalarda bulundu. Palmas, Güney Kıbrıs'ın vatandaşlarının güvenliğini artırmak amacıyla gerekli tüm önlemleri aldığını vurguladı.",
+    "Bakan Palmas, yaşanan hareketliliğin İngiliz üsleri tarafından başlatılan bir alarm olduğunu ve aynı zamanda Rum tarafının da teyakkuza geçtiğini ifade etti. Yapılan incelemeler sonucunda herhangi bir tehlike arz eden durumun söz konusu olmadığı tespit edildi.",
+    "Olayın muhtemelen bir meteoroloji balonundan kaynaklandığını belirten Palmas, radar sistemlerinin bu tür nesneleri tespit etme kapasitesine sahip olduğunu söyledi. Balonun Lübnan istikametine doğru hareket ettiği ve Güney Kıbrıs bölgesinden yaklaşık 100 kilometre uzakta olduğu kaydedildi.",
+    "Palmas, olayın tamamen sona erdiğini yineleyerek, bölgedeki güvenlik durumuna dair güvence verdi. Bakan, İran'daki savaş ve düşmanlıklar nedeniyle geçen mart ayından bu yana güvenlik seviyelerinin oldukça yüksek tutulduğunu belirtti.",
+    "Güney Kıbrıs'ın komşu bir ülke olması sebebiyle vatandaşların güvenliğini 'pazarlık konusu edilemez' olarak nitelendiren Palmas, her zaman hazır olduklarını ifade etti. Hava sahasının izlenmesi konusunda gerekli mekanizmaların mevcut olduğunu belirten Bakan, Savunma Bakanlığı'nın ilgili birimlerinin deniz ve hava hareketliliğini takip edebilecek kapasitede olduğunu sözlerine ekledi."
+   ],
+   "n": [
+    "Bölgedeki askeri hareketliliğin ve İngiliz üslerinin güvenlik protokollerinin şeffaflıkla açıklanması.",
+    "Güney Kıbrıs'ın mevcut bölgesel çatışmalar karşısında aldığı güvenlik önlemlerinin ve teyakkuz durumunun kamuoyuyla paylaşılması."
+   ],
+   "t": "2026-12-26T12:37:13.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/palmas.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-907xa7"
+   ]
+  },
   {
    "id": "gn-m08l8",
    "kat": "Güney",
@@ -5146,31 +5169,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "isk602"
-   ]
-  },
-  {
-   "id": "gh-1lhx8ut",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Türk Yazarlar Birliği'nde Şevket Öznur dönemi devam ediyor",
-   "s": "Kıbrıs Türk Yazarlar Birliği’nin 16’ncı Genel Kurulu’nda Prof. Dr. Şevket Öznur yeniden başkanlığa seçildi.",
-   "p": [
-    "Kıbrıs Türk Yazarlar Birliği, 16’ncı Genel Kurulu’nu gerçekleştirerek yeni dönem yönetimini belirledi. Toplantıda divan oluşumunun ardından faaliyet raporları okunarak üyelerin onayına sunuldu.",
-    "Gerçekleştirilen seçim sonucunda Prof. Dr. Şevket Öznur, oy birliğiyle yeniden birlik başkanlığı görevine getirildi. Genel Kurul’da aynı zamanda Yönetim Kurulu ve Denetleme Kurulu’nda görev yapacak isimler de netleşti.",
-    "Yönetim Kurulu listesinde Başkan Prof. Dr. Şevket Öznur’un yanı sıra Genel Sekreter ve Faal Üye olarak Prof. Dr. Turgay Akalın, Basın Yayın sorumlusu olarak Eralp Adanır, Maliye sorumlusu olarak Altay Burağan, Dış İlişkiler Sorumlusu olarak Yrd. Doç. Dr. Çağın Zort ve Faal Üye olarak Zafer Muhtaroğlu yer aldı. Şirin Zaferyıldızı Zaimağaoğlu ise yedek üye olarak belirlendi.",
-    "Denetleme Kurulu’nun başkanlığına M. Kansu getirilirken, Aslı Piro ve Akın Sarıkaya kurul üyesi olarak görevlendirildi. Prof. Dr. Mustafa Yeniasır ise Denetleme Kurulu’nda yedek üye olarak yer aldı.",
-    "Genel Kurul toplantısında kültür, sanat ve edebiyatın sürdürülebilirliğini sağlamak ve toplumsal belleği korumak adına önemli kararlar alındı. Bu kararların ilgili makamlara iletilmesi kararlaştırılırken, Kültür Dairesi bütçesi, derneklere yardım tüzüğü ve yazarlara yönelik desteklerin günün koşullarına uygun, şeffaf ve sürdürülebilir bir yapıya kavuşturulması talep edildi.",
-    "Toplantıda ayrıca kütüphanelerdeki kitap alım politikaları eleştirildi. Devlet ve okul kütüphanelerine bir yazardan yalnızca 10 kitap alınmasının yetersiz olduğu belirtilerek, alım kotalarının şube ve öğrenci sayısına göre düzenli bir standarda bağlanması gerektiği vurgulandı.",
-    "Son olarak, Milli Arşiv dahil Kültür Dairesi’ndeki tüm birikimin dijitalleştirilerek kapsamlı bir dijital kültür arşivi oluşturulması çağrısında bulunuldu. Ülke tanıtımının kalıcı olabilmesi için kültür, sanat ve edebiyatın temel unsur olduğu ifade edildi."
-   ],
-   "n": [
-    "Kıbrıs Türk edebiyat dünyasının çatı kuruluşu olan birliğin yeni dönemdeki stratejik önceliklerini ve yönetim kadrosunu belirler.",
-    "Kültür politikaları, kütüphane alım kotaları ve dijital arşivleşme gibi edebiyat dünyasını doğrudan etkileyen taleplerin kamuoyuyla paylaşılmasını sağlar."
-   ],
-   "t": "2026-12-24T17:37:53.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1798133867-3169-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1lhx8ut"
    ]
   }
  ]
