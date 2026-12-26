@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-26T01:21:07.305Z",
+ "guncel": "2026-12-26T03:05:25.363Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-ztz5sv",
+   "kat": "Güney",
+   "b": "Yorgo Pantelidis Deloitte'ten ayrılıp Hellenic Healthcare Group'a geçiyor",
+   "s": "İşveren ve Sanayiciler Federasyonu (OEB) Başkanı Yorgo Pantelidis, 20 yılı aşkın süredir çalıştığı Deloitte'ten ayrılarak Hellenic Healthcare Group bünyesine katılıyor.",
+   "p": [
+    "İşveren ve Sanayiciler Federasyonu (OEB) Başkanı Yorgo Pantelidis, sosyal medya hesabından yaptığı paylaşımla Deloitte şirketinden ayrıldığını ve kariyerinde yeni bir sayfa açarak Hellenic Healthcare Group (HHG) bünyesine katıldığını duyurdu. Pantelidis, yayımladığı mesajda, \"Teşekkürler Deloitte! Gerçekten bir ayrıcalıktı\" ifadelerini kullanarak uzun yıllar boyunca birlikte çalıştığı şirketine veda etti.",
+    "Pantelidis, yeni profesyonel yolculuğuna ilişkin duyduğu heyecanı dile getirerek, Yunanistan ve Güney Kıbrıs genelinde yeni görevine başlamaya hazırlandığını belirtti. 1 Ocak 2027 tarihi itibarıyla geçerli olacak bu değişiklikle birlikte Pantelidis, Hellenic Healthcare Group CY'nin İcra Kurulu Başkanı (CEO) ve Yunanistan için Grup CEO Vekili (Deputy Group CEO) görevlerini üstlenecek.",
+    "Deloitte bünyesinde 20 yılı aşkın bir geçmişe sahip olan ve özellikle sağlık sektöründeki büyük yatırım anlaşmalarında önemli roller üstlenen Pantelidis, bölgenin en güçlü özel sağlık hizmeti sağlayıcılarından birinin liderliğini devralacak. Söz konusu grup, geniş bir hastane ve tanı merkezi ağına sahip olup PureHealth ve CVC Capital Partners tarafından kontrol ediliyor.",
+    "Yeni görevine rağmen Yorgo Pantelidis, İşveren ve Sanayiciler Federasyonu (OEB) bünyesindeki başkanlık görevini sürdürmeye devam edecek. Böylece Pantelidis, hem özel sektördeki yeni üst düzey yöneticilik sorumluluklarını hem de OEB'deki temsil görevini eş zamanlı olarak yürütecek."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın en büyük işveren örgütü olan OEB'nin başkanının, bölgedeki en büyük özel sağlık gruplarından birinin yönetimine geçmesi iş dünyasında dikkat çekiyor.",
+    "Sağlık sektöründeki büyük yatırımları yöneten bir ismin, OEB başkanlığı görevini koruyarak özel sektörde üst düzey bir pozisyona gelmesi, ekonomi ve sağlık politikaları açısından önem taşıyor."
+   ],
+   "t": "2026-12-26T03:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580190/president_oeb_new_size_16_of_25.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-ztz5sv"
+   ]
+  },
   {
    "id": "gh-1d52dxs",
    "kat": "Kıbrıs",
@@ -5131,28 +5153,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1p374yv"
-   ]
-  },
-  {
-   "id": "gn-1jn9qqr",
-   "kat": "Güney",
-   "b": "Akrotiri'de hava saldırısı alarmı: Bölge sakinlerine sığınak uyarısı yapıldı",
-   "s": "Güney Kıbrıs'ın Akrotiri bölgesinde hava saldırısı uyarısı verildi. İngiliz Üsleri radarlarında tespit edilen şüpheli bir nesne nedeniyle bölge sakinlerine acil durum mesajı gönderildi.",
-   "p": [
-    "Güney Kıbrıs'ın Akrotiri bölgesinde yaşayan vatandaşlar, Kuri Belediyesi tarafından gönderilen hava saldırısı uyarısıyla büyük bir panik yaşadı. Bölgede sirenlerin çalmasıyla birlikte halka acil durum prosedürlerine uymaları çağrısında bulunuldu.",
-    "Söz konusu uyarının, İngiliz Üsleri'ne ait radarlar tarafından tespit edilen şüpheli bir nesnenin ardından yapıldığı bildirildi. Yetkililer, nesnenin niteliğine dair detaylı incelemelerin sürdüğünü belirtti.",
-    "Bölge sakinlerinin cep telefonlarına gönderilen resmi uyarı mesajında, \"Hava saldırısı uyarısı. Derhal en yakın güvenli sığınağı bulun\" ifadeleri yer aldı. Mesajda ayrıca pencerelerden uzak durulması ve dayanıklı mobilyaların arkasına ya da altına sığınılması gerektiği vurgulandı.",
-    "Vatandaşlardan ayakta durmak yerine yere uzanmaları veya oturmaları, vücutlarını mümkün olduğunca alçak tutmaları istendi. Mesajın sonunda, bölge halkından yeni talimatlar gelene kadar beklemeleri talep edildi."
-   ],
-   "n": [
-    "Bölgedeki güvenlik durumu ve İngiliz Üsleri'nin operasyonel hareketliliği hakkında kritik bir gelişmedir.",
-    "Akrotiri ve çevresindeki sivil halkın can güvenliğini doğrudan ilgilendiren acil bir durum uyarısıdır."
-   ],
-   "t": "2026-12-24T14:26:07.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/02/breaking.jpeg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1jn9qqr"
    ]
   }
  ]
