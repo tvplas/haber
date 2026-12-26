@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-26T10:53:45.090Z",
+ "guncel": "2026-12-26T11:13:59.357Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-u3pogu",
+   "kat": "Güney",
+   "b": "Akaki-Peristerona yolunda yoğun trafik uyarısı",
+   "s": "Güney Kıbrıs'ta Akaki-Peristerona yolunda Troodos yönüne doğru yoğun trafik yaşanıyor.",
+   "p": [
+    "Güney Kıbrıs'ta 26 Aralık 2026 tarihinde, Akaki-Peristerona yolunda Troodos istikametine doğru yoğun bir trafik akışı gözlemleniyor. Polis ekipleri tarafından yapılan resmi açıklamada, bölgedeki araç trafiğinin ciddi oranda arttığı belirtildi.",
+    "Polis mensupları, trafik akışını düzenlemek ve olası aksaklıkları önlemek amacıyla olay yerinde görev yapıyor. Ekipler, bölgedeki trafiğin normale dönmesi için çalışmalarını sürdürüyor.",
+    "Saat 12:34'te yayımlanan duyuruda, sürücülerin bölgeden geçerken son derece dikkatli olmaları gerektiği vurgulandı. Yetkililer, trafikteki aksamaların önüne geçmek adına sürücülerin görevli polis memurlarının yönlendirmelerine uymalarını istedi.",
+    "Sürücülerin trafik kurallarına riayet etmeleri ve görevli personelin işaretlerini takip etmeleri, bölgedeki güvenliğin sağlanması açısından büyük önem taşıyor. Trafik yoğunluğunun devam ettiği süre boyunca sürücülerin sabırlı olmaları ve alternatif güzergahları değerlendirmeleri tavsiye ediliyor."
+   ],
+   "n": [
+    "Troodos bölgesine seyahat edecek sürücülerin yaşanabilecek gecikmelere karşı önceden hazırlıklı olmasını sağlar.",
+    "Trafik güvenliğinin sağlanması ve olası kazaların önlenmesi için sürücülerin güncel yol durumu hakkında bilgilendirilmesi hedeflenir."
+   ],
+   "t": "2026-12-26T10:51:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580255/dromos_troodos_orina.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-u3pogu"
+   ]
+  },
   {
    "id": "gn-5udsjp",
    "kat": "Güney",
@@ -25,6 +47,31 @@
    ]
   },
   {
+   "id": "gn-14lvkug",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yılbaşı havası nasıl olacak: Sıcaklık düşüyor, fırtına bekleniyor",
+   "s": "Meteoroloji uzmanı Panayiotis Yeorgiu, Pazar öğleden sonra başlayacak yağışlı havanın Pazartesi öğlene kadar etkili olacağını, yılbaşı günlerinde ise havanın açacağını belirtti.",
+   "p": [
+    "Meteoroloji görevlisi Panayiotis Yeorgiu, Pazar öğleden sonra başlayıp Pazartesi öğle saatlerine kadar sürecek yağış ve fırtınalı bir hava sisteminin beklendiğini açıkladı. Bu sistemin ardından havanın düzeleceğini belirten Yeorgiu, yılbaşı arifesi ve yılbaşı gününde havanın genel olarak açık olacağını ifade etti.",
+    "Cumartesi günü için münferit yağışlar ve düşük bir fırtına ihtimali öngörülüyor. Cumartesi akşam saatlerinde kıyı bölgelerinde yerel yağışların yanı sıra alçak bulutlanma veya sis oluşması bekleniyor.",
+    "Pazar sabah saatlerinde münferit yağışlar görülebilirken, öğleden sonra bölgeye ulaşacak alçak basınç sistemi yerel yağışlara ve münferit fırtınalara yol açacak. Bu hava olaylarının Pazar gecesi boyunca devam edeceği ve Pazartesi öğle saatlerine kadar etkisini sürdüreceği tahmin ediliyor. Pazartesi öğleden sonra ise alçak basınç sisteminin doğuya doğru hareket etmesiyle yağışların kademeli olarak azalması bekleniyor.",
+    "Salı ve Çarşamba günleri için ise artan bulutlanmayla birlikte yerel yağış geçişleri yaşanabileceği kaydedildi. Sıcaklıkların Pazar günü 2 derece düşmesi beklenirken, iç kesimlerde ve kıyılarda termometrelerin 16 ile 18 derece civarında seyredeceği öngörülüyor.",
+    "Pazartesi günü sıcaklıkların aynı seviyede kalması, Salı günü ise 1-2 derecelik küçük bir artış yaşanması bekleniyor. Sıcaklıklarda aşırı bir değişim öngörülmediğini vurgulayan Yeorgiu, değerlerin mevsim normallerinde seyredeceğini belirtti.",
+    "Yılbaşı dönemiyle ilgili ilk verilere göre, yılbaşı arifesi ve yılbaşı gününde herhangi bir yağışlı hava olayı beklenmiyor. Havanın genel olarak açık olması ve sadece geçici bulutlanmaların görülmesi tahmin ediliyor."
+   ],
+   "n": [
+    "Yılbaşı tatili planlayanlar için hava durumu beklentilerini içerir.",
+    "Pazar ve Pazartesi günleri yaşanacak olası fırtınalara karşı uyarı niteliği taşır.",
+    "Mevsim normallerindeki sıcaklık değişimleri hakkında bilgi verir."
+   ],
+   "t": "2026-12-26T10:40:55.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/10/meteorologiki-kataigides-e1791036993983.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-14lvkug"
+   ]
+  },
+  {
    "id": "gn-1fpj70q",
    "kat": "Güney",
    "b": "Akaki - Peristerona yolunda trafik yoğunluğu",
@@ -44,6 +91,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1fpj70q"
+   ]
+  },
+  {
+   "id": "gn-16nmtfz",
+   "kat": "Güney",
+   "b": "Akaki-Peristerona yolunda yoğun trafik uyarısı",
+   "s": "Akaki-Peristerona yolunda Trodos istikametine doğru trafik yoğunluğu yaşanıyor. Polis ekipleri bölgede önlem alıyor.",
+   "p": [
+    "Güney Kıbrıs'ta 26 Aralık 2026 tarihinde, Akaki ile Peristerona arasındaki yolda Trodos istikametine doğru ilerleyen araçlar için yoğun bir trafik akışı gözlemleniyor.",
+    "Trafik yoğunluğunun yaşandığı bölgeye sevk edilen polis ekipleri, araç trafiğini düzenlemek ve akışı sağlamak amacıyla çalışmalarını sürdürüyor.",
+    "Sürücülerin bölgeden geçişleri sırasında son derece dikkatli olmaları gerektiği vurgulanıyor.",
+    "Yetkililer, trafikteki vatandaşların görevli polis memurlarının yönlendirmelerine ve işaretlerine tam olarak uymaları çağrısında bulunuyor."
+   ],
+   "n": [
+    "Trodos bölgesine seyahat edecek sürücülerin yaşanabilecek gecikmelere karşı hazırlıklı olmaları önem taşıyor.",
+    "Trafik güvenliğinin sağlanması adına polis ekiplerinin uyarılarına riayet edilmesi kazaların önlenmesi açısından kritiktir."
+   ],
+   "t": "2026-12-26T10:35:27.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/03/astinomia-dromoi-troxaia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-16nmtfz"
    ]
   },
   {
