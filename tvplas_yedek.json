@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-27T15:51:17.500Z",
+ "guncel": "2026-12-27T16:05:50.254Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-zzj5wm",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta şap hastalığı krizi sona erdi: Sırada hayvancılığın yeniden inşası var",
+   "s": "Güney Kıbrıs'ta 10 aydır süren şap hastalığı nedeniyle gerçekleştirilen itlaf süreci tamamlandı; yaklaşık 84 bin hayvanın kaybedildiği sektörde 8,6 milyon euroluk destek paketi devreye girdi.",
+   "p": [
+    "Güney Kıbrıs'ta şubat ayında başlayan ve hayvancılık sektörüne ağır darbe vuran şap hastalığı krizi, 21 Aralık Pazartesi günü Aradippu'daki bir çiftlikte yapılan son itlaf işlemiyle sona erdi. Oroklini'de başlayan salgın süreci boyunca 127 hastalıklı işletmeden 126'sında itlaf işlemleri tamamlanırken, toplamda yaklaşık 84 bin hayvan telef oldu. Rum Veterinerler Birliği Başkanı Dimitris Epaminondas, Aradippu'daki son tesiste 1 Eylül'den bu yana doğanlarla birlikte 1.600 küçükbaş hayvanın itlaf edildiğini doğruladı.",
+    "Salgının bilançosu oldukça ağır oldu; toplamda 56.461 küçükbaş, 3.061 büyükbaş ve 24.483 domuz itlaf edildi. Bu rakamlar, Güney Kıbrıs'taki küçükbaş hayvan varlığının yüzde 12,8'ine, büyükbaşların yüzde 3,5'ine ve domuzların yüzde 7,8'ine tekabül ediyor. İtlaf edilmeyen tek yer olan Dromolaksia'daki bir tesiste ise 507 koyunun sıkı veteriner gözetimi altında tutulmasına karar verildi.",
+    "Ekonomik toparlanma için Rum Bakanlar Kurulu, faaliyetlerine yeniden başlayacak işletmeler için 8,6 milyon euroluk bir destek paketi onayladı. Bu bütçe, etkilenen işletmelerin gelir kaybını telafi etmeyi ve çalışanların maaşlarını karşılamayı hedefliyor. Başvuruların 30 Aralık'a kadar yapılabileceği bu destek programından yararlanabilmek için işletmenin yeniden faaliyete geçme şartı aranıyor.",
+    "Sektörün uzun vadeli yeniden inşası için Dr. Stavros Malas başkanlığındaki bilimsel komitenin raporu doğrultusunda 12 yıllık bir plan hazırlanıyor. Bu kapsamda 10 milyon euroluk üç ayrı proje üzerinde çalışılıyor; 6 milyon euro yüksek genetik değerli hayvanların temini için, 4 milyon euro ise hayvancılık bölgelerinin seyreltilmesi ve tesislerin modernizasyonu için ayrıldı. Ayrıca, hellim üretiminde kullanılan süt miktarındaki düşüş nedeniyle Rum Tarım Bakanlığı, Şubat 2027'ye kadar yüzde 15, sonrasında ise yüzde 20 oranında süt kullanımı önerisinde bulunuyor; ancak 2029'da zorunlu tutulacak yüzde 51'lik oranın ihracatı olumsuz etkilemesinden endişe ediliyor.",
+    "Yeniden faaliyete geçiş süreci Limasol'un Pakhna köyündeki bir tesiste başlatıldı ve 28 'gözlemci hayvan' ile süreç izleniyor. Dimitris Epaminondas, Aralık sonu itibarıyla numune sonuçlarının negatif çıkması durumunda işletmenin tam kapasite üretime dönebileceğini belirtti. Benzer süreçler Livadia, Oroklini, Trulli, Kiti, Yeri, Paliometoho-Kokkinotrimithia ve Athienou bölgelerindeki toplam 31 tesiste de yürütülüyor."
+   ],
+   "n": [
+    "Salgın, hellim üretiminde kullanılan süt arzını doğrudan etkileyerek sektörün ihracat kapasitesini riske atıyor.",
+    "Hayvancılık sektörünün yeniden inşası, Güney Kıbrıs ekonomisinin gıda güvenliği ve tarımsal istihdamı açısından kritik öneme sahip.",
+    "İtlaf sonrası süreç, hayvancılığın daha modern ve iklim değişikliğine dayanıklı bir yapıya kavuşturulması için bir dönüm noktası olarak görülüyor."
+   ],
+   "t": "2026-12-27T16:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580502/afthodhs.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-zzj5wm"
+   ]
+  },
   {
    "id": "gn-1r059ij",
    "kat": "Güney",
@@ -5163,31 +5187,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-113otxy"
-   ]
-  },
-  {
-   "id": "gh-10yx43h",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de yeni dönem: CTP ve TDP koalisyon hükümeti için anlaştı",
-   "s": "Cumhuriyetçi Türk Partisi ile Toplumcu Demokrasi Partisi arasında kurulan koalisyon hükümeti için onay çıktı. Yeni kabine 29 Aralık'ta Cumhurbaşkanı Tufan Erhürman'a sunulacak.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'nde hükümet kurma çalışmaları kapsamında Cumhuriyetçi Türk Partisi (CTP) Parti Meclisi, Toplumcu Demokrasi Partisi (TDP) ile koalisyon hükümeti kurulmasına onay verdi. CTP Genel Başkanı Sıla Usar İncirli, toplantı sonrasında yaptığı açıklamada, yeni kabinenin 29 Aralık Salı günü KKTC Cumhurbaşkanı Tufan Erhürman’a sunulacağını duyurdu.",
-    "İncirli, iki parti arasında hazırlanan koalisyon protokolünde mutabakata varıldığını ve yeni hükümetin öncelikli politikaları ile çalışma esaslarının belirlendiğini ifade etti. Bakanlıkların paylaşımına ilişkin anlaşmanın CTP Parti Meclisi tarafından kabul edildiğini belirten İncirli, iki partinin iş birliği içerisinde hareket edeceğini vurguladı.",
-    "Toplantı öncesinde detayları paylaşan İncirli, TDP’nin yeni kabinede iki bakanlık üstleneceğini ve bu bakanlıkların sorumluluğundaki kurumların belirlendiğini açıkladı. İdari yapılanma kapsamında mevcut bakanlıklardan birinin kapatılarak iki bakanlığın birleştirilmesinin planlandığını ve bu yöndeki çalışmaların sürdüğünü kaydetti.",
-    "Hükümeti kurma görevini 21 Aralık’ta aldıklarını hatırlatan İncirli, TDP ile 22 Aralık’ta başlayan resmi görüşmelerin 23 Aralık akşamı anlaşmayla sonuçlandığını belirtti. İncirli, \"Biz 32 saatte el sıkıştık. Bu önemli bir şey\" değerlendirmesinde bulundu.",
-    "Ülkedeki enerji, trafik ve kamu hizmetleri gibi alanlardaki sorunlara dikkat çeken İncirli, resmi görevlendirme öncesinde siyasi partilerle yapılan ön görüşmelerin süreci hızlandırdığını ifade etti. Hükümet programının 4 Ocak 2027’de Cumhuriyet Meclisi’nde okunacağını, 7 Ocak’ta görüşüleceğini ve 9 Ocak’ta güven oylamasına gidileceğini açıkladı.",
-    "KKTC’de 6 Aralık’ta gerçekleştirilen milletvekilliği erken genel seçiminde CTP 25, TDP ise 3 milletvekili çıkarmıştı. Koalisyonun kurulmasıyla birlikte iki parti, 50 sandalyeli Cumhuriyet Meclisi’nde toplam 28 milletvekiliyle çoğunluğu sağlamış oldu."
-   ],
-   "n": [
-    "Ülkedeki enerji, trafik ve kamu hizmetleri gibi kronikleşen sorunların çözümü için atılan ilk somut adım olması.",
-    "50 sandalyeli Cumhuriyet Meclisi'nde 28 milletvekiliyle çoğunluğu sağlayan koalisyonun, istikrarlı bir yönetim dönemi başlatma potansiyeli.",
-    "Hükümet programı takviminin netleşmesiyle birlikte kamu yönetimi ve idari yapılanma süreçlerinin hız kazanacak olması."
-   ],
-   "t": "2026-12-25T19:40:58.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.8DeP0bxw-lFxeJoVoZb2ug&pid=News",
-   "gk": "Fotoğraf: Haber 7",
-   "u": [
-    "10yx43h"
    ]
   }
  ]
