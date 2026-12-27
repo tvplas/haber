@@ -1,7 +1,56 @@
 {
- "guncel": "2026-12-27T16:36:12.171Z",
+ "guncel": "2026-12-27T16:51:28.596Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1yr48pz",
+   "kat": "Güney",
+   "b": "Lefkoşa'da hareketli operasyon: 21 yaşındaki şüpheli gözaltına alındı",
+   "s": "Lefkoşa'da polisin dur ihtarına uymayarak kaçmaya çalışan 21 yaşındaki bir genç, silah, patlayıcı ve uyuşturucu madde bulundurma suçlamasıyla tutuklandı.",
+   "p": [
+    "Lefkoşa polisi, yürütülen bir soruşturma kapsamında 21 yaşındaki bir şahsı daha gözaltına aldı. Şüpheli, ağır suç işlemek amacıyla komplo kurmak, ateşli silah ve patlayıcı maddeyi yasa dışı yollarla bulundurmak ve taşımak gibi ciddi suçlamalarla karşı karşıya bulunuyor.",
+    "Olay, bugün sabaha karşı saat 01.00 sularında Lefkoşa'daki Kolokasidis kavşağı yakınlarında meydana geldi. Polis ekipleri, seyir halindeki bir otomobilin sürücüsüne durması için işaret verdi.",
+    "Polisin uyarılarını dikkate almayan sürücü, hızını artırarak kaçmaya başladı ve bu sırada bir dizi trafik kuralını ihlal etti. İlysiou Caddesi üzerinde durdurulan aracın sürücüsünün 21 yaşında olduğu tespit edildi ve şahıs, işlediği trafik suçları nedeniyle olay yerinde gözaltına alındı.",
+    "Şüphelinin üzerinde yapılan aramada küçük miktarda kenevir ele geçirildi. Bu bulgu üzerine şahıs, uyuşturucu madde bulundurma suçundan dolayı yeniden tutuklandı.",
+    "Lefkoşa Polis Müdürlüğü'ne bağlı Adli Şube (TAE) tarafından yürütülen soruşturma kapsamında, şüpheli hakkında daha önce çıkarılmış bir mahkeme tutuklama emri bulunduğu ortaya çıktı. Aynı soruşturma kapsamında daha önce tutuklanan beş kişinin daha cezaevinde tutuklu bulunduğu belirtildi.",
+    "Lefkoşa Bölge Mahkemesi'ne çıkarılan 21 yaşındaki şahıs hakkında beş günlük tutukluluk emri verildi. Lefkoşa Adli Şube ekiplerinin olayla ilgili soruşturması devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki güvenlik zafiyetlerini ve yasa dışı silahlanma eğilimlerini gözler önüne sermektedir.",
+    "Polis operasyonlarının suç örgütlerine yönelik geniş çaplı takibinin sürdüğünü göstermektedir."
+   ],
+   "t": "2026-12-27T16:42:05.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/astynomia-kiprou-pic.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1yr48pz"
+   ]
+  },
+  {
+   "id": "gn-mlyamy",
+   "kat": "Güney",
+   "b": "Baf Genel Hastanesi'nde kritik yoğunluk: Yatak kapasitesi doldu",
+   "s": "Baf Genel Hastanesi, solunum yolu enfeksiyonlarındaki artış nedeniyle kapasitesinin sınırına dayandı; acil serviste uzun bekleme süreleri yaşanıyor.",
+   "p": [
+    "Baf Genel Hastanesi, son günlerde artan hasta başvuruları nedeniyle kritik bir süreçten geçiyor. Özellikle solunum yolu enfeksiyonlarındaki yoğunluk, hastanenin yatak kapasitesini zorlarken, Acil Durum ve Kaza Bölümü'nde (TAEP) saatler süren beklemelere yol açıyor.",
+    "Baf Genel Hastanesi İdari Direktörü Dr. Adonis Elefteriu, yaptığı kamuoyu açıklamasında hastanenin içinde bulunduğu zor durumu dile getirdi. Dr. Elefteriu, yatan hasta kabulü için ayrılan yatakların neredeyse tamamen dolduğunu ve artan hasta trafiğinin hizmet sunumunda ciddi aksamalara neden olduğunu belirtti.",
+    "Hastaneye başvuran vakalarda A tipi grip ve COVID-19 gibi solunum yolu enfeksiyonlarında belirgin bir artış gözlemlendiğini ifade eden Dr. Elefteriu, bu durumun hastane üzerinde boğucu bir baskı yarattığını vurguladı. Vatandaşlara seslenen Direktör, hafif semptomlar, rutin kontroller veya reçete yenileme gibi acil olmayan durumlar için öncelikle kişisel doktorlarına başvurmaları çağrısında bulundu.",
+    "Dr. Elefteriu, acil servislerin bir poliklinik olmadığını ve kişisel doktorların yerini tutamayacağını hatırlattı. Acil olmayan vakaların servise başvurmasının, gerçekten hayati tehlikesi bulunan hastalar için ayrılması gereken tıbbi ve hemşirelik personelinin vaktini kısıtladığını ve bekleme sürelerini uzattığını belirtti. Bununla birlikte, ciddi semptomları olan veya durumunun ciddiyetinden şüphe duyan hastaların acil tıbbi yardım almaktan çekinmemeleri gerektiğini de sözlerine ekledi.",
+    "Kişisel doktorlara da çağrıda bulunan İdari Direktör, doktorların hastalarını muayene etmeleri ve sorumluluk alanlarındaki vakaları üstlenmeleri gerektiğini, acil servise sevklerin yalnızca tıbbi olarak kanıtlanmış bir ihtiyaç durumunda yapılması gerektiğini ifade etti. Ayrıca özel hastane yöneticilerine de seslenen Dr. Elefteriu, A tipi grip ve COVID-19 hastalarının tedavisi konusunda kamu hastanesine destek vererek yükün hafifletilmesine katkı sağlamalarını istedi.",
+    "Artan hastalık yükünün sadece kamu hastanesinin sorumluluğunda olamayacağını belirten Dr. Elefteriu, Genel Sağlık Sistemi (GeSY) bünyesindeki tüm sağlık hizmeti sağlayıcılarının iş birliği yapması gerektiğini vurguladı. Son olarak, tatil dönemlerinde dahi son derece yorucu ve baskılı koşullar altında çalışan Baf Genel Hastanesi personeline destek verilmesi gerektiğini belirterek, gerçek acil vakalara müdahale edilebilmesi için vatandaşların sorumluluk bilinciyle hareket etmelerini istedi."
+   ],
+   "n": [
+    "Baf bölgesindeki sağlık hizmetlerine erişimde yaşanan tıkanıklık, acil durumdaki hastaların tedaviye ulaşımını riske atıyor.",
+    "Vatandaşların acil servis kullanımı konusunda bilinçlendirilmesi, sağlık sistemindeki yığılmanın önlenmesi açısından kritik önem taşıyor.",
+    "Kamu ve özel sağlık kuruluşları arasındaki iş birliği eksikliği, kriz dönemlerinde hastanelerin hizmet kapasitesini doğrudan etkiliyor."
+   ],
+   "t": "2026-12-27T16:39:11.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/11/doc.20241103.7515568.geniko-nosokomeio-pafou-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-mlyamy"
+   ]
+  },
   {
    "id": "gn-1185mlu",
    "kat": "Güney",
@@ -47,6 +96,31 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1jfxga7"
+   ]
+  },
+  {
+   "id": "gn-2f6hi6",
+   "kat": "Güney",
+   "b": "Lefkoşa'da silah ve patlayıcı soruşturmasında altıncı tutuklama",
+   "s": "Lefkoşa'da polisin dur ihtarına uymayarak kaçan 21 yaşındaki bir genç, silah ve patlayıcı madde bulundurma suçlamasıyla gözaltına alındı.",
+   "p": [
+    "Lefkoşa polisi, ağır suç işlemek amacıyla komplo kurmak, ateşli silah ve patlayıcı maddeyi yasa dışı yollardan bulundurmak ve taşımak suçlarıyla ilgili yürüttüğü soruşturma kapsamında 21 yaşındaki bir kişiyi daha tutukladı. Bu operasyonla birlikte söz konusu dosyada tutuklu bulunan kişi sayısı altıya yükseldi.",
+    "Olay, bugün sabaha karşı saat 01.00 sularında Lefkoşa'daki Kolokasidis kavşağı yakınlarında meydana geldi. Polis ekipleri, rutin kontroller sırasında bir araç sürücüsüne durması için işaret verdi.",
+    "Polisin uyarılarını dikkate almayan sürücü, hızını artırarak bölgeden uzaklaşmaya çalıştı ve bu sırada çok sayıda trafik ihlali gerçekleştirdi. İlysion Caddesi üzerinde durdurulan aracın sürücüsünün 21 yaşında olduğu tespit edildi ve şahıs, işlediği trafik suçları nedeniyle olay yerinde gözaltına alındı.",
+    "Yapılan detaylı aramada, şahsın üzerinde az miktarda kenevir ele geçirildi. Bu bulgu üzerine 21 yaşındaki genç, yasa dışı uyuşturucu madde bulundurmak suçundan da yeniden tutuklandı.",
+    "Şüpheli, Lefkoşa Polis Müdürlüğü Adli Şube (TAE) tarafından yürütülen ve ateşli silah ile patlayıcı madde bulundurma suçlarını da içeren soruşturma kapsamında mahkeme emriyle tekrar tutuklandı. Aynı dava kapsamında daha önce gözaltına alınan diğer beş kişinin de tutukluluk halleri devam ediyor.",
+    "Lefkoşa Kaza Mahkemesi'ne çıkarılan 21 yaşındaki şahıs hakkında beş günlük tutukluluk emri verildi. Lefkoşa Polis Müdürlüğü Adli Şube ekiplerinin olayla ilgili soruşturması çok yönlü olarak sürdürülüyor."
+   ],
+   "n": [
+    "Lefkoşa'da silahlı suç örgütlerine yönelik yürütülen operasyonların kapsamının genişlediğini göstermektedir.",
+    "Güvenlik güçlerinin yasa dışı silah ve patlayıcı madde ticaretine karşı yürüttüğü mücadelenin ciddiyetini ortaya koymaktadır.",
+    "Trafik ihlalleri ve uyuşturucu kullanımı gibi suçların, daha büyük organize suç dosyalarıyla bağlantılı olabileceğine dair önemli bir örnektir."
+   ],
+   "t": "2026-12-27T16:20:18.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/astynomia-syllhpseis.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-2f6hi6"
    ]
   },
   {
@@ -5116,76 +5190,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-ds9h36"
-   ]
-  },
-  {
-   "id": "gn-bellc5",
-   "kat": "Güney",
-   "b": "İngiliz Üsleri'nde meteoroloji balonu alarmı",
-   "s": "Noel arifesinde Akrotiri'deki İngiliz Üsleri'nde hareketliliğe neden olan tanımlanamayan cismin meteoroloji balonu olduğu değerlendiriliyor.",
-   "p": [
-    "Noel arifesinde Akrotiri'deki İngiliz Üsleri'nde yaşanan hareketlilik ve sirenlerin önleyici tedbir olarak çalması bölgede kısa süreli bir alarma neden oldu. Yapılan ilk incelemeler ve elde edilen veriler, söz konusu durumun bir insansız hava aracı veya saldırı amaçlı bir nesneden kaynaklanmadığını ortaya koydu.",
-    "Radarlar tarafından tespit edilen nesnenin, 10 bin metre irtifada ve Güney Kıbrıs'tan yaklaşık 100 kilometre uzaklıkta bulunduğu belirlendi. Nesnenin düşük bir hızla Lübnan istikametine doğru ilerlediği kaydedildi.",
-    "İngiliz Üsleri yetkilileri ve Rum Yönetimi, bölgedeki durumun tamamen kontrol altında ve normal olduğunu açıkladı. Yapılan resmi bilgilendirmelerde, halkın endişelenmesini gerektirecek herhangi bir durumun söz konusu olmadığı vurgulandı.",
-    "Elde edilen güncel veriler, tespit edilen cismin herhangi bir tehdit unsuru taşımadığını doğrular nitelikte. Akrotiri bölgesinde hayatın normal seyrinde devam ettiği ve güvenlik önlemlerinin rutin şekilde sürdürüldüğü bildirildi."
-   ],
-   "n": [
-    "Bölgedeki İngiliz Üsleri'nin hava sahası güvenliği ve olası tehditlere karşı aldığı önleyici tedbirlerin işleyişini göstermesi açısından önemlidir.",
-    "Güney Kıbrıs'taki halkın güvenliğini ilgilendiren bir durumda Rum Yönetimi ve İngiliz Üsleri arasındaki koordinasyonun nasıl sağlandığına dair bir örnek teşkil etmektedir."
-   ],
-   "t": "2026-12-25T20:42:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580183/vretanikesvaseis_akrwtiriou.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-bellc5"
-   ]
-  },
-  {
-   "id": "gn-j51s9a",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta hava değişiyor: Yağış, fırtına ve kar yağışı bekleniyor",
-   "s": "Girit'in güneyinden gelen alçak basınç sistemi, hafta sonundan itibaren Güney Kıbrıs genelinde etkili olacak.",
-   "p": [
-    "Girit'in güneyinde bulunan bir alçak basınç sistemi, pazar gününden itibaren Güney Kıbrıs'ı etkisi altına alacak. Bölgede halihazırda etkili olan toz yoğunluğu ise kademeli olarak azalmaya başlayacak. Cumartesi günü yerel yağışlar ve olası fırtınalar beklenirken, hava sıcaklıklarının iç kesimlerde 18, kıyı bölgelerinde ise 20 derece civarında seyretmesi öngörülüyor.",
-    "Bu gece hava genel olarak parçalı bulutlu olacak, yer yer sis oluşumu gözlenebilir. Rüzgarların güneybatıdan kuzeybatıya doğru hafif, 3 Beaufort şiddetinde esmesi bekleniyor. Gece sıcaklıkları iç kesimlerde 14, kıyı kesimlerinde 12 ve yüksek dağlık bölgelerde 6 derece civarına düşecek.",
-    "Cumartesi sabah saatlerinde düşük bulutlar ve sis etkili olacak, gün ilerledikçe hava parçalı bulutluya dönecek. Batı ve kuzey kesimlerden başlayarak ada genelinde yerel yağışlar ve münferit fırtınalar görülebilir. Deniz genel olarak sakin veya hafif dalgalı olacak, sıcaklıklar ise mevsim normallerinde seyretmeye devam edecek.",
-    "Pazar günü hava genel olarak bulutlu olacak ve yerel yağışlarla birlikte fırtınalar görülecek; fırtına anında dolu yağışı ihtimali bulunuyor. Akşam saatlerinde yağışların özellikle batı ve güney bölgelerinde şiddetini artırması bekleniyor. Pazartesi günü de benzer hava koşulları devam ederken, Trodos'un en yüksek zirvelerinde kar veya karla karışık yağmur görülebilir.",
-    "Salı günü hava parçalı bulutlu olacak ve öğleden sonra yerel yağışlar etkisini sürdürecek. Pazar günü sıcaklıklarda küçük bir düşüş yaşanacak, Pazartesi günü ise önemli bir değişim beklenmiyor. Salı günü itibarıyla sıcaklıklarda hafif bir artış öngörülüyor."
-   ],
-   "n": [
-    "Hafta sonu planı yapanlar için yağışlı ve fırtınalı hava uyarısı.",
-    "Trodos bölgesine seyahat edecek sürücüler için kar ve buzlanma riski.",
-    "Toz yoğunluğunun azalmasıyla birlikte hava kalitesinde iyileşme beklentisi."
-   ],
-   "t": "2026-12-25T20:30:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580175/broxh_kakokairia_kairos.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-j51s9a"
-   ]
-  },
-  {
-   "id": "gh-1x5q2wi",
-   "kat": "Kıbrıs",
-   "b": "TDP ve CTP koalisyon hükümeti kurma kararı aldı",
-   "s": "Toplumcu Demokrasi Partisi Genel Başkanı Zeki Çeler, CTP ile koalisyon hükümeti kuracaklarını ve kabinede üç bakanlıkla yer alacaklarını açıkladı.",
-   "p": [
-    "Toplumcu Demokrasi Partisi (TDP) Genel Başkanı Zeki Çeler, Parti Meclisi’nin Cumhuriyetçi Türk Partisi (CTP) ile koalisyon hükümeti kurma kararı aldığını duyurdu. Merkez Lefkoşa’da 1 saat 45 dakika süren toplantının ardından açıklamalarda bulunan Çeler’e, Genel Sekreter Redif Ekinci ile TDP milletvekilleri Tacan Reynar ve Ayşe Öztabay eşlik etti. Çeler, TDP’nin kabinede Başbakan Yardımcılığı, Çalışma ve Sosyal Güvenlik Bakanlığı ile Kültür, Çevre ve İklim Bakanlığı görevlerini üstleneceğini belirtti.",
-    "TDP’nin 25 Şubat 2024’te göreve geldiğinde Meclis’te sandalyesi olmadığını hatırlatan Çeler, sorumluluk almaktan çekinmediklerini ifade etti. CTP ile iş birliklerinin 19 Ekim 2025’teki Cumhurbaşkanlığı seçimlerinde kendi adaylarını çıkarmayarak başladığını belirten Çeler, ardından yerel yönetimlerde de ortak hareket ettiklerini vurguladı. 6 Aralık seçimlerinde halkın TDP’yi üç milletvekiliyle Meclis’e taşıdığını kaydeden Çeler, bu güveni korumak adına verdikleri her sözün takipçisi olacaklarını söyledi.",
-    "Koalisyon sürecine ilişkin takvimi paylaşan Çeler, 16 Aralık’ta CTP Genel Başkanı Sıla Usar İncirli ve Genel Sekreterin kendilerini ziyaret ettiğini, 22 Aralık’ta ise hükümet programı ilkelerinin belirlendiğini açıkladı. CTP’nin teklifini Merkez Yönetim Kurulu’nda değerlendirerek kendi önerilerini sunduklarını ve bu önerinin kabul edildiğini belirten Çeler, hükümet üyelerinin Parti Tüzüğü’nün 70. bendi uyarınca belirlenip Parti Meclisi’nin onayına sunulacağını ifade etti.",
-    "Yeni kabinenin 29 Aralık Salı günü Cumhurbaşkanı Tufan Erhürman’ın onayına sunulmasının planlandığını belirten Çeler, atamaların gerçekleşmesi durumunda Hükümet Programı’nın 4 Ocak Pazartesi günü Meclis’te okunmasını hedeflediklerini dile getirdi. Takvimi oluştururken anayasal süreleri ve Meclis çalışanlarının mesai saatlerini gözettiklerini vurgulayan Çeler, “TDP, 50 yıllık birikimi ve yetkin kadrolarıyla bu ülkeyi yönetmeye hazırdır” dedi.",
-    "Basın mensuplarının sorularını da yanıtlayan Çeler, kabinedeki diğer bakanlık pozisyonunun teknokrat bir isim tarafından doldurulacağını açıkladı. TDP milletvekillerinin Meclis’teki yasama görevlerine odaklanacaklarını belirten Çeler, “Önce memleketim, sonra partim demek, gerektiğinde fedakarlık yapmayı da en zor zamanda sorumluluk üstlenmeyi de bilmektir” ifadelerini kullandı."
-   ],
-   "n": [
-    "TDP ve CTP arasında kurulan koalisyon, ülkenin 2030 hedefleri doğrultusunda yeni bir siyasi dönemi başlatıyor.",
-    "Çalışma hayatı, sosyal güvenlik ve çevre gibi kritik bakanlıkların TDP yönetimine geçmesi, hükümetin önceliklerini doğrudan etkileyecek.",
-    "Hükümet programının 4 Ocak'ta Meclis'e sunulacak olması, yeni yönetimin icraat takviminin netleştiğini gösteriyor."
-   ],
-   "t": "2026-12-25T20:19:03.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/1798229271149WhatsApp-Image-2026-12-25-at-22.49.04.webp",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "1x5q2wi"
    ]
   }
  ]
