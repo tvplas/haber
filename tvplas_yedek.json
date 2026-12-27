@@ -1,7 +1,55 @@
 {
- "guncel": "2026-12-27T13:35:57.216Z",
+ "guncel": "2026-12-27T13:51:23.439Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1d1ret2",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'taki devlet hastanelerinde yoğunluk: Acil servis başvuruları yüzde 50 arttı",
+   "s": "Noel tatili süresince Güney Kıbrıs'taki devlet hastanelerinin acil servislerine yapılan başvurularda yüzde 40 ile 50 arasında artış yaşandı.",
+   "p": [
+    "Güney Kıbrıs Devlet Sağlık Hizmetleri Örgütü (OKYPY) Basın Sözcüsü Haralambos Harilaou, Noel dönemindeki üç günlük süreçte kamu hastanelerinin Acil Durum ve Kaza Bölümlerine (TAEP) hasta akışının ciddi oranda yükseldiğini açıkladı. Harilaou, verilerin acil servislere yapılan başvuruların önceki günlere kıyasla yüzde 40 ile 50 oranında arttığını gösterdiğini belirtti. Bu artışın hem yetişkin hastaları hem de çocukları kapsadığı ifade edildi.",
+    "Acil servislere başvuran vakaların büyük bir kısmının grip, A tipi grip ve koronavirüs gibi enfeksiyonlardan kaynaklandığı gözlemlendi. Harilaou, bu vakaların bir kısmının hastaneye yatırılarak tedavi altına alınması gerektiğini vurguladı. Hastaneye yatış gerektiren vakaların çoğunluğunu ise yaşlılar veya kronik rahatsızlığı olan savunmasız gruplar oluşturuyor.",
+    "Hastaneye yatırılan hastalar arasında özellikle Kronik Obstrüktif Akciğer Hastalığı (KOAH) veya kardiyovasküler hastalıkları bulunan bireylerin ağırlıkta olduğu belirtildi. Harilaou, bu kişilerin kronik sağlık sorunları nedeniyle enfeksiyonlara karşı daha hassas olduklarını ifade etti. Sağlık yetkilileri, bu tür vakaların klinik takibinin titizlikle sürdürüldüğünü kaydetti.",
+    "Harilaou, Avrupa'nın diğer ülkelerinde A tipi grip ve koronavirüsün çok daha geniş bir yayılım gösterdiğini, Güney Kıbrıs'taki sayıların henüz o seviyelerde olmadığını belirtti. Ancak iki virüsün toplum içinde eş zamanlı olarak aktif olması nedeniyle vaka sayılarında artış eğilimi olduğu gözlemleniyor. Bu durum, birçok vatandaşın hastalanmasına ve tedavi için acil servislere başvurmasına neden oluyor.",
+    "Noel tatili boyunca kapalı alanlarda bir araya gelinmesi nedeniyle enfeksiyon vakalarının önümüzdeki günlerde daha da artması bekleniyor. OKYPY'nin bu duruma karşı hazırlıklı olduğunu belirten Harilaou, acil servislerin ve yataklı tedavi birimlerinin ihtiyaçlarının günlük olarak değerlendirildiğini ve yönetildiğini sözlerine ekledi."
+   ],
+   "n": [
+    "Noel tatili sonrası kapalı alanlarda geçirilen vakit nedeniyle enfeksiyon riskinin artması bekleniyor.",
+    "A tipi grip ve koronavirüsün eş zamanlı seyretmesi, sağlık sistemindeki yoğunluğu artırıyor.",
+    "Özellikle yaşlılar ve kronik hastalığı olanlar için enfeksiyonlar ciddi bir risk oluşturmaya devam ediyor."
+   ],
+   "t": "2026-12-27T13:38:27.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/12/gripi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1d1ret2"
+   ]
+  },
+  {
+   "id": "gn-wzjgq2",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Noel tatilinde acil servis başvuruları yüzde 50 arttı",
+   "s": "Devlet Sağlık Hizmetleri Örgütü (Okypy), Noel tatili süresince kamu hastanelerinin acil servislerine yapılan başvuruların önceki günlere kıyasla yaklaşık yüzde 50 oranında yükseldiğini açıkladı.",
+   "p": [
+    "Okypy Sözcüsü Haralambos Harilaou, acil servislere başvuranların hem yetişkinlerden hem de çocuklardan oluştuğunu belirtti. Söz konusu artışın temel nedenleri arasında grip ve koronavirüs gibi viral enfeksiyonlar yer alıyor.",
+    "Mevsimsel enfeksiyonlar nedeniyle hastaneye yatırılan hastaların büyük çoğunluğunu yaşlılar ve kardiyovasküler hastalık gibi altta yatan sağlık sorunları bulunan savunmasız gruplar oluşturuyor. Harilaou, tatil döneminde insanların kapalı alanlarda bir araya gelmesi nedeniyle enfeksiyon vakalarının tatil sonrasında daha da artmasının beklendiğini ifade etti.",
+    "Güney Kıbrıs'ta grip ve koronavirüs vakalarının yükseliş eğiliminde olduğunu belirten Harilaou, ülkedeki oranların diğer Avrupa ülkelerinde kaydedilen seviyelerde olmadığını vurguladı. Okypy'nin beklenen bu artışa karşı hazırlıklı olduğunu dile getiren sözcü, acil servisler ve servislerdeki ihtiyaçların günlük olarak değerlendirildiğini kaydetti.",
+    "Bu artış, örgütün geçen hafta solunum yolu virüslerinin acil servis ziyaretlerini ve hastaneye yatışları artırdığına dair yaptığı uyarının ardından geldi. Harilaou, semptom gösteren kişilerin yaşlı akrabalarını ziyaret etmekten kaçınmaları gerektiğini, semptomu olmayanların ise ziyaret sırasında maske takmalarının tavsiye edildiğini belirtti.",
+    "Sağlık Bakanlığı tarafından çarşamba günü yayımlanan verilere göre, kasım ayının başından bu yana 12'si koronavirüs ve 4'ü grip olmak üzere toplam 16 kişi hayatını kaybetti. Aynı dönemde solunum yolu enfeksiyonları nedeniyle 249 kişi hastaneye yatırıldı ve 23 hasta yoğun bakım tedavisine ihtiyaç duydu. Koronavirüs nedeniyle hayatını kaybeden 12 kişinin tamamının 65 yaş ve üzerinde olduğu bildirildi."
+   ],
+   "n": [
+    "Noel tatili döneminde acil servislerde yaşanan yoğunluk, sağlık sistemindeki kapasiteyi zorlayan bir faktör olarak öne çıkıyor.",
+    "Artan solunum yolu enfeksiyonları, özellikle yaşlılar ve kronik hastalığı olan savunmasız gruplar için ciddi bir risk oluşturuyor.",
+    "Yetkililerin yaptığı uyarılar, tatil sonrası dönemde enfeksiyonların yayılmasını önlemek adına bireysel tedbirlerin önemini vurguluyor."
+   ],
+   "t": "2026-12-27T13:37:42.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/01/Depositphotos_107594498_XL.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-wzjgq2"
+   ]
+  },
   {
    "id": "gn-1lb03e6",
    "kat": "Güney",
@@ -5135,54 +5183,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "1fcuctr"
-   ]
-  },
-  {
-   "id": "gn-1m9pwnn",
-   "kat": "Güney",
-   "b": "Limasol'da Noel sabahı gece kulübüne kundaklama girişimi",
-   "s": "Limasol'da bir gece kulübünün dış kısmında Noel sabahı erken saatlerde yangın çıktı. Polis, olayın kundaklama olduğunu ve işletme sahibinin daha önce tehditler aldığını değerlendiriyor.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol bölgesinde bulunan bir gece kulübünde Noel sabahı kundaklama girişimi yaşandı. Noel günü sabah saat 05:40 sularında işletmenin dış kısmında aniden yangın çıktı.",
-    "Polis ekiplerinin yaptığı ilk incelemelere göre, yangın sonucunda gece kulübünün dış alanında maddi hasar meydana geldi. Neyse ki alevler, mekanın iç kısmına sıçramadan kontrol altına alınabildi.",
-    "Olay yerinde yapılan ön incelemeler, yangının kasıtlı olarak çıkarıldığını ortaya koydu. Ekipler, mekanın dış kısmında yanıcı madde izlerine rastlandığını belirtti.",
-    "Gece kulübünün Noel gecesi boyunca normal faaliyetine devam ettiği öğrenildi. Fail veya faillerin, mekanın kapanışından kısa bir süre sonra harekete geçtiği tahmin ediliyor.",
-    "Soruşturma kapsamında, gece kulübü sahibinin yakın zamanda polis tarafından bilinen bir şahıs tarafından tehdit edildiğine dair bilgiler de mercek altına alındı. Yetkililer, bu tehditlerin olayla bağlantısını araştırıyor.",
-    "Limasol Adli Soruşturma Birimi (TAE) üyeleri, bölgedeki güvenlik kamerası kayıtlarını incelemeye aldı. Fail veya faillerin kimliklerinin tespiti ve saldırının arkasındaki motivasyonun belirlenmesi için tanık ifadelerine başvuruluyor.",
-    "Polisin olayla ilgili yürüttüğü kapsamlı soruşturma süreci tüm hızıyla devam ediyor."
-   ],
-   "n": [
-    "Bölgedeki güvenlik zafiyetine ve işletmelere yönelik tehditlerin ciddiyetine dikkat çekiyor.",
-    "Noel gibi özel günlerde artan asayiş olaylarına karşı yürütülen polis soruşturmasının detaylarını içeriyor."
-   ],
-   "t": "2026-12-25T17:38:22.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/06/astinomia-3.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1m9pwnn"
-   ]
-  },
-  {
-   "id": "gn-1fiqr7k",
-   "kat": "Güney",
-   "b": "Larnaka'da yoğun sis etkili oldu",
-   "s": "Larnaka ve çevresinde etkili olan yoğun sis, görüş mesafesini düşürerek sürücülere zor anlar yaşattı.",
-   "p": [
-    "Cuma günü akşam saatlerinde Larnaka bölgesinde etkili olan yoğun sis, adeta bir gerilim filmi sahnelerini aratmayan görüntüler oluşturdu. Bölge sakinleri tarafından paylaşılan fotoğraf ve videolar, şehrin üzerini kaplayan sis tabakasının boyutlarını gözler önüne serdi.",
-    "Sis sadece şehir merkezinde değil, Ayia Napa ile Larnaka arasındaki otoyolda da etkisini gösterdi. Bölgedeki vatandaşlar, sosyal medya platformu 'Kairofiloi' üzerinden yaptıkları paylaşımlarla sisin yarattığı sıra dışı manzarayı kayıt altına aldı.",
-    "Güney Kıbrıs polisi, saat 18:25 civarında yaptığı resmi açıklamayla sürücüleri uyardı. Özellikle Avdellero ile Athienou arasındaki yolda yoğun sis nedeniyle görüş mesafesinin ciddi oranda azaldığı belirtildi.",
-    "Emniyet yetkilileri, bölgedeki sürücüleri trafikte son derece dikkatli olmaları konusunda uyardı. Sürücülerden düşük hızla seyretmeleri ve önlerindeki araçlarla güvenli takip mesafesini korumaları istendi.",
-    "Haberde kullanılan ana görsel, kullanıcı Frangeskos Kekkou tarafından paylaşıldı."
-   ],
-   "n": [
-    "Yoğun sis nedeniyle görüş mesafesinin düşmesi, trafik kazası riskini artırdığı için sürücülerin dikkatli olması hayati önem taşıyor.",
-    "Bölgedeki hava koşullarının ulaşım üzerindeki olumsuz etkileri, seyahat planlayan vatandaşlar için uyarı niteliği taşıyor."
-   ],
-   "t": "2026-12-25T17:32:24.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/Screenshot-2026-12-25-190750-1.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1fiqr7k"
    ]
   }
  ]
