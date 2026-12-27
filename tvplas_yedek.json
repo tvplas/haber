@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-27T10:20:59.495Z",
+ "guncel": "2026-12-27T10:36:52.281Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-yci792",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta süpermarketler siber saldırılara karşı teyakkuza geçti",
+   "s": "Güney Kıbrıs'taki süpermarketler, siber güvenlik önlemlerini artırmak amacıyla Dijital Güvenlik Kurumu ile görüşme talep etti.",
+   "p": [
+    "Güney Kıbrıs'taki süpermarketler, elektronik sistemlerini siber saldırılardan korumak adına gerekli önlemleri almaya başladı. Kıbrıs Süpermarketler Birliği İcra Sekreteri Andreas Hacıyadamu, konuya ilişkin yaptığı açıklamada, sektörün siber güvenlik konusunda teyakkuzda olduğunu belirtti.",
+    "Hacıyadamu, süpermarketlerin kritik altyapılar arasında yer aldığını ve yüksek teknoloji kullandıklarını ifade etti. Olası tehditlere karşı sürekli bir izleme sürecinde olduklarını belirten Hacıyadamu, ek önlemlerin görüşülmesi amacıyla Dijital Güvenlik Kurumu'ndan (AΨΑ) bir toplantı talep ettiklerini duyurdu.",
+    "Avrupa'daki süpermarketlere yönelik gerçekleşen siber saldırıların ardından Birlik, dijital sistem kullanan tüm büyük ve küçük işletmelerle bir diyalog süreci başlattı. Her süpermarketin farklı teknolojik altyapılara sahip olduğunu vurgulayan Hacıyadamu, tedarikçilerle iş birliği içinde güvenlik protokollerinin güncellendiğini kaydetti.",
+    "Noel ve yılbaşı dönemindeki piyasa hareketliliğine de değinen Hacıyadamu, satışların geçen yılki seviyelerde seyrettiğini belirtti. Önümüzdeki günlerde yoğunluğun artmasını beklediklerini ifade eden Birlik yetkilisi, fiyat indirimlerinin ve kampanyaların daha fazla ürüne yayılacağını öngördüklerini söyledi.",
+    "Ekonomik baskılara rağmen tüketicilerin bayram alışverişlerini en iyi şekilde yapmaya çalıştığını belirten Hacıyadamu, süpermarketlerin fiyat artışlarını sınırlamak için tedarikçiler üzerinde baskı kurduğunu ve aracıları devre dışı bırakarak maliyetleri düşürmeye çalıştıklarını açıkladı. Ayrıca, rekabet ortamı gereği kâr marjlarının düşürüldüğünü ve tüketicilere daha fazla seçenek sunulduğunu ekledi."
+   ],
+   "n": [
+    "Süpermarketlerin kritik altyapı olarak siber saldırı hedefi haline gelmesi, tüketici verilerinin korunması açısından büyük önem taşıyor.",
+    "Sektörün aldığı güvenlik önlemleri ve fiyat politikaları, bayram döneminde alışveriş yapacak vatandaşların bütçesini doğrudan etkiliyor."
+   ],
+   "t": "2026-12-27T10:28:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580433/photo_78.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-yci792"
+   ]
+  },
+  {
+   "id": "gn-15u9r3a",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta şiddetli fırtına uyarısı: Hava durumu kötüleşiyor",
+   "s": "Meteoroloji Dairesi, Güney Kıbrıs genelinde etkili olması beklenen şiddetli yağışlar ve fırtına nedeniyle sarı alarm verdi.",
+   "p": [
+    "Güney Kıbrıs'ta Pazar günü öğle saatlerinden itibaren etkisini gösteren şiddetli yağışlar, Meteoroloji Dairesi tarafından yayınlanan sarı alarm uyarısını beraberinde getirdi. 27 Aralık 2026 saat 12.00'de başlayan uyarının, 28 Aralık 2026 Pazartesi sabahı saat 06.00'ya kadar geçerli olacağı duyuruldu. 74 numaralı uyarı seviyesi, adanın genelinde olumsuz hava koşullarının yaşanabileceğine işaret ediyor.",
+    "Meteoroloji Dairesi'nin verilerine göre, Girit'in güneyinde merkezlenen alçak basınç sistemi doğuya doğru ilerleyerek bölgeyi etkisi altına almaya başladı. Bu sistemin etkisiyle adanın genelinde aralıklarla güçlü fırtınaların yaşanması bekleniyor. Özellikle adanın batı ve güney kesimlerinin bu hava olaylarından daha yoğun bir şekilde etkileneceği tahmin ediliyor.",
+    "Fırtınalar sırasında dolu yağışı ihtimali göz ardı edilmezken, rüzgarların da yön değiştirerek şiddetini artırabileceği belirtildi. Vatandaşlar tarafından sosyal medya platformlarında paylaşılan görüntüler, adanın çeşitli bölgelerinde yaşanan hava muhalefetini gözler önüne seriyor. Trodos Dağları'nın en yüksek zirvelerinde ise kar veya karla karışık yağmur yağışı olasılığı bulunuyor.",
+    "Pazar akşamı hava genel olarak bulutlu seyredecek; yerel yağışlar ve münferit fırtınalar görülecek. Rüzgarlar güneydoğudan güneybatıya doğru 4-5 Beaufort şiddetinde esecek, batı ve güney kıyılarında ise zaman zaman 5-6 Beaufort'a kadar çıkacak. Sıcaklıklar iç kesimlerde 8, kıyılarda 13, yüksek dağlık kesimlerde ise 4 derece civarına düşecek ve yükseklerde yer yer don olayı görülebilecek.",
+    "Pazartesi günü hava durumu bulutlu ve yağışlı seyrini sürdürecek, rüzgarlar batıdan kuzeybatıya dönerek 5-6 Beaufort şiddetinde esecek. Salı günü hava parçalı bulutlu olacak, batı ve kuzey kesimlerde münferit yağışlar bekleniyor. Çarşamba ve Perşembe günleri ise hava genel olarak açık ve parçalı bulutlu olacak, sıcaklıklarda ise önemli bir değişiklik beklenmiyor."
+   ],
+   "n": [
+    "Sarı alarm uyarısı, bölgedeki vatandaşların sel ve fırtına gibi olumsuz hava olaylarına karşı tedbirli olmasını gerektiriyor.",
+    "Özellikle batı ve güney kıyılarında beklenen şiddetli rüzgarlar ve dolu yağışı, ulaşım ve günlük yaşam üzerinde aksamalara neden olabilir.",
+    "Trodos Dağları'nda beklenen don ve kar yağışı, yüksek kesimlerdeki trafik akışını etkileyebileceği için sürücülerin dikkatli olması önem taşıyor."
+   ],
+   "t": "2026-12-27T10:07:58.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/ipiccy_image-40.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-15u9r3a"
+   ]
+  },
   {
    "id": "gn-11i5euz",
    "kat": "Güney",
@@ -5130,55 +5177,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1aq1v7f"
-   ]
-  },
-  {
-   "id": "gh-135pdt2",
-   "kat": "Kıbrıs",
-   "b": "Münür Rahvancıoğlu: Genel Sağlık Sigortası yarı özelleştirmedir",
-   "s": "Bağımsızlık Yolu Genel Sekreter Yardımcısı Münür Rahvancıoğlu, elektrik kesintileri ve sağlık politikaları üzerine açıklamalarda bulunarak AKSA ile olan sözleşmenin feshedilmesi gerektiğini savundu.",
-   "p": [
-    "Bağımsızlık Yolu Genel Sekreter Yardımcısı Münür Rahvancıoğlu, Kuzey Kıbrıs TV’de Ahmet Kaptan’ın konuğu olarak seçim vaatleri, kamu maliyesi, enerji ve sağlık politikalarına dair değerlendirmelerde bulundu. Rahvancıoğlu, 13’üncü maaşın ödenmesi için dahi borçlanmaya gidilmesinin, seçim döneminde verilen stajyer maaşı ve çocuklu kadınlara destek gibi vaatlerin gerçekçi olmadığını ortaya koyduğunu belirtti.",
-    "Kamu maliyesindeki sorunların halkın haklarından kesinti yapılarak çözülemeyeceğini vurgulayan Rahvancıoğlu, Bağımsızlık Yolu’nun genişlemeci bütçe politikasını savunduğunu ifade etti. Gelirlerin artırılması gerektiğini belirten Rahvancıoğlu, çok kazanandan daha fazla, az kazanandan daha az vergi alınması gerektiğini ve devletin kooperatifçilik ile kamu iktisadi teşebbüslerini geliştirerek yeniden üretime dönmesi gerektiğini söyledi.",
-    "Elektrik kesintilerinin tıbbi cihaz kullanan hastalardan çocuklu ailelere kadar herkesi etkilediğini belirten Rahvancıoğlu, elektriğin temel bir yaşam hakkı olduğunu vurguladı. KIB-TEK’e yatırım yapılması, modern santrallerin kurulması ve doğa dostu enerji kaynaklarına yönelinmesi gerektiğini savunan Rahvancıoğlu, kurumun günlük siyasi müdahalelerden arındırılarak özerk bir yapıya kavuşturulması gerektiğini kaydetti.",
-    "AKSA ile imzalanan alım garantili sözleşmeyi sert bir dille eleştiren Rahvancıoğlu, şirketin yükümlülüklerini yerine getirmediğini belirterek, \"Bugün devletin içindeki en büyük israf kalemi AKSA’dır. Bir ödeme yapıyorsun, yaptığın ödemenin karşılığını alamıyorsun. İsrafın bundan daha net bir tanımı olabilir mi?\" ifadelerini kullandı. Rahvancıoğlu, sözleşmenin feshedilmesi ve AKSA’nın kamulaştırılması gerektiğini yineledi.",
-    "Sağlık politikalarına da değinen Rahvancıoğlu, devlet hastanelerindeki doktor, tıbbi cihaz ve altyapı eksikliklerinin giderilmesinin devletin sorumluluğu olduğunu belirtti. Genel Sağlık Sigortası’nı bir finansman sistemi olarak tanımlayan Rahvancıoğlu, \"Bizim savunmadığımız bir finansman sistemidir. Yarı özelleştirmedir bize göre\" dedi.",
-    "Bağımsızlık Yolu’nun sağlık hizmetlerinin kamusal biçimde örgütlenmesini savunduğunu ifade eden Rahvancıoğlu, yurttaşların mahalle ve bölge düzeyinde sağlık hizmetine erişebileceği kademeli bakım modelinin önemine dikkat çekti. Geçmişte devlet hastanelerinde sunulan ücretsiz ve nitelikli sağlık hizmetinin bugün de mümkün olduğunu sözlerine ekledi."
-   ],
-   "n": [
-    "Elektrik kesintilerinin toplumun tüm kesimlerini etkileyen bir yaşam hakkı sorunu olduğu vurgulanmaktadır.",
-    "Genel Sağlık Sigortası'nın sağlık sistemindeki finansman yapısı ve özelleştirme tartışmaları açısından kritik bir değerlendirme sunulmaktadır.",
-    "Kamu maliyesinin yönetimi ve AKSA ile yapılan sözleşmenin feshedilmesi talebi, devlet bütçesi ve israf tartışmaları açısından önem taşımaktadır."
-   ],
-   "t": "2026-12-25T14:43:36.000Z",
-   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/OZGUR_GAZETE_KIBRIS_bagimsizlik_yolu_aksa_.jpg",
-   "gk": "Fotoğraf: Özgür Gazete",
-   "u": [
-    "135pdt2"
-   ]
-  },
-  {
-   "id": "gh-nwda57",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da yılbaşı gecesi için güvenlik önlemleri belirlendi",
-   "s": "Lefkoşa İlçe Emniyet Kurulu, yeni yıl kutlamaları sırasında kamu düzenini sağlamak ve olası riskleri önlemek amacıyla kapsamlı güvenlik tedbirleri aldı.",
-   "p": [
-    "Lefkoşa İlçe Emniyet Kurulu, yaklaşan yeni yıl kutlamaları öncesinde güvenlik stratejilerini belirlemek ve kurumlar arası koordinasyonu güçlendirmek amacıyla bir araya geldi. Lefkoşa Kaymakamlığı ev sahipliğinde düzenlenen toplantıya, Kaymakam Cemal Kuyucu başkanlık etti.",
-    "Toplantıya Sivil Savunma, Değirmenlik-Akıncılar Belediyesi, Lefkoşa Polis Müdürlüğü, Güvenlik Kuvvetleri Komutanlığı, Çevre Koruma Dairesi ve Lefkoşa Türk Belediyesi temsilcileri katılım sağladı. Kurul, yılbaşı gecesinin huzur içinde geçmesi için atılacak adımları detaylandırdı.",
-    "Alınan kararlar doğrultusunda, taşkınlık yaşanması veya kamu düzeninin bozulması ihtimali bulunan bölgelerde yılbaşı etkinliklerine izin verilmeyecek. Ayrıca, tüm müzik etkinliklerinin gece yarısı saat 00.00 itibarıyla sona erdirilmesi hükme bağlandı.",
-    "Güvenlik tedbirleri kapsamında Lefkoşa Polis Müdürlüğü ve Lefkoşa Türk Belediyesi tarafından özel nöbetçi ekipler görevlendirilecek. Kent merkezinin yanı sıra ilçenin giriş ve çıkış noktalarında güvenlik önlemleri sıkılaştırılacak ve polis devriyelerinin sayısı artırılacak.",
-    "Alkollü içki satışı yapan off-licence işletmelerinin, sahip oldukları izin belgelerinde yer alan çalışma saatlerine harfiyen uymaları gerektiği vurgulandı. Havaya ateş açılması ve silah kullanımı gibi yasa dışı eylemlerin önlenmesi amacıyla Polis Genel Müdürlüğü tarafından hazırlanan uyarı metinleri, ilgili kurumların sosyal medya hesapları üzerinden kamuoyuyla paylaşılacak.",
-    "Kurul ayrıca, yılbaşı gecesi yaşanabilecek olumsuz durumlara karşı vatandaşların hızlıca destek alabileceği iletişim numaralarının duyurulmasına karar verdi."
-   ],
-   "n": [
-    "Yılbaşı gecesi düzenlenecek etkinliklerin saat kısıtlamaları ve güvenlik kuralları hakkında bilgi sahibi olunmasını sağlar.",
-    "Olası acil durumlarda başvurulacak merciler ve uyulması gereken yasal düzenlemeler konusunda vatandaşları bilgilendirir."
-   ],
-   "t": "2026-12-25T14:39:00.000Z",
-   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/lefkosa-yilbasi-guvenlik-tedbirleri-web-normal-1280x720.png",
-   "gk": "Fotoğraf: Topuz Gazetesi",
-   "u": [
-    "nwda57"
    ]
   }
  ]
