@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-27T12:39:04.841Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-27T13:06:15.637Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1vmf97q",
+   "kat": "Güney",
+   "b": "Evkaf, Ağrotur İngiliz Üssü'ndeki araziler için Osmanlı tapularını gerekçe göstererek harekete geçti",
+   "s": "Kıbrıs Türk Vakıflar İdaresi (Evkaf), Ağrotur İngiliz Üssü sınırları içerisinde kalan 3 bin 300 dönümden fazla arazi üzerinde hak iddia ederek yasal süreç başlatmaya hazırlanıyor.",
+   "p": [
+    "Kuzey Kıbrıs'ta faaliyet gösteren Kıbrıs Türk Vakıflar İdaresi (Evkaf), 16. yüzyıla kadar uzanan bir geçmişe sahip olan ve Ağrotur'daki İngiliz üssü içerisinde yer alan yaklaşık 440 hektarlık (3 bin 300 dönümden fazla) arazi için hukuki girişimde bulunacağını duyurdu. Kurum, söz konusu arazilerin Osmanlı döneminden kalma vakıf malları olduğunu savunarak, tarihi kayıtları güncel tapu verileri ve mevcut kullanım bilgileriyle karşılaştırarak haritalandırdığını belirtti.",
+    "Evkaf Genel Müdürü Mustafa Tümer, bu arazilerin yönetiminin Evkaf yerine Kıbrıs Türk mallarından sorumlu olan Rum İçişleri Bakanlığı'na devredilmiş olmasına tepki gösterdi. Tümer, bu durumun üslerin İngiliz toprağı statüsüyle çeliştiğini ifade ederek, İngiliz yetkililerin yapılan görüşmelerde arazilerin Türk vakıflarına ait olduğunu kabul ettiklerini öne sürdü. Tümer, \"Görüşmeye gittiğimizde, bu özel alanların Türk vakıflarının mülkü olduğunu kabul ediyorlar. Ancak yönetimini Rum tarafına devrettiler ve bizim onlarla muhatap olmamızı istiyorlar\" şeklinde konuştu.",
+    "Mustafa Tümer, büyük çoğunluğu tarla, bahçe ve çiftliklerden oluşan bu araziler için Evkaf'ın bugüne kadar hiçbir kira geliri elde edemediğinden yakındı. Kurumun verilerine göre, arazilerin bir kısmı halen tarımsal faaliyetlerde kullanılırken, diğer bölümlerinde konutlar, depolar, seralar, ticari işletmeler, bir futbol sahası ve su tedarik tesisleri bulunuyor. Evkaf, hak iddiasını 1579 ile 1850 yılları arasına tarihlenen ve Episkopi, Kolossi, Asomatos, Trachoni ile Ağrotur bölgelerindeki mülkleri kapsayan belgelere dayandırıyor.",
+    "Söz konusu arazilerin Lala Mustafa Paşa, Perviz Bey, Mazhar Efendi ve Hacı Ömer Efendi gibi çeşitli Osmanlı vakıflarına ait olduğu belirtiliyor. Evkaf'ın hukuki argümanı, İngiltere'nin 1878 yılında Kıbrıs'ın yönetimini devraldığında, dini vakıfları yöneten Osmanlı kurallarını kabul etmiş olmasına dayanıyor. Yaklaşık 150 yıl öncesine dayanan bu kabulün, mülkiyet haklarının temelini oluşturduğu savunuluyor.",
+    "Evkaf Genel Müdürü Tümer, ellerinde davalarını destekleyecek tapu senetleri ve diğer kayıtların bulunduğunu vurguladı. Tümer, \"Elimizdeki tüm belgeler, buranın atalarımızdan miras kalan topraklar olduğunu kanıtlıyor. Hak iddialarımızdan vazgeçmemiz mümkün değil\" ifadelerini kullandı. Evkaf, kuruluşunu 1571 yılındaki Osmanlı fethinden hemen sonraki döneme dayandırıyor.",
+    "İngiltere, 1878'den sonra kurum üzerinde bir ölçüde kontrol sahibi olmuş, 1914'te adayı ilhak etmesiyle bu düzenleme değişmiş ve Evkaf 1956 yılında yeniden Kıbrıs Türk kontrolüne geçmişti. 1974 yılından bu yana ise kurum, Güney Kıbrıs'ta kalan mülkleri üzerinde herhangi bir denetim yetkisine sahip bulunmuyor."
+   ],
+   "n": [
+    "İngiliz üsleri içerisindeki mülkiyet haklarının, Osmanlı dönemine ait tapular üzerinden yeniden gündeme gelmesi bölgedeki hukuki statüyü etkileyebilir.",
+    "Evkaf'ın başlattığı yasal süreç, Güney Kıbrıs'taki Türk vakıf mallarının yönetimi konusunda Rum yönetimi ile yaşanan anlaşmazlıkları derinleştirebilir.",
+    "Tarihi tapuların günümüzdeki kullanım alanları üzerindeki hak iddiaları, bölgedeki mülk sahipleri ve yerel yönetimler için yeni bir hukuki belirsizlik süreci yaratabilir."
+   ],
+   "t": "2026-12-27T12:57:13.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/agglikes_basis_aksiosis_ebkaf-large_thumbnail.webp",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1vmf97q"
+   ]
+  },
   {
    "id": "gn-1yd2hyw",
    "kat": "Güney",
@@ -5157,28 +5182,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-uo6281"
-   ]
-  },
-  {
-   "id": "gh-1lwserm",
-   "kat": "Kıbrıs",
-   "b": "Basketbol hakemleri için gelişim sınavı düzenlendi",
-   "s": "2026-2027 sezonu eğitim faaliyetleri kapsamında, hakemlerin gelişim alanlarını tespit etmek amacıyla özel bir sınav gerçekleştirildi.",
-   "p": [
-    "Basketbol hakemlerine yönelik düzenlenen sınav, 2026-2027 sezonu eğitim ve gelişim faaliyetleri takvimi çerçevesinde hayata geçirildi. Söz konusu değerlendirme süreci, Attila Topaloğlu Basketbol Hakem Akademisi çatısı altında organize edildi.",
-    "Federasyon tarafından yapılan açıklamaya göre, sınavın temel amacı hakemlerin bireysel gelişim alanlarını net bir şekilde belirlemek olarak tanımlandı. Bu sayede hakemlerin eksik yönlerinin tespit edilmesi hedeflendi.",
-    "Elde edilen veriler ışığında, önümüzdeki dönemde uygulanacak olan eğitim programlarının içeriği ve yapısı yeniden şekillendirilecek. Bu stratejik planlama ile hakemlerin performans seviyelerinin yükseltilmesi amaçlanıyor.",
-    "Sınav, federasyonun sezonluk eğitim stratejisinin önemli bir parçası olarak değerlendiriliyor. Hakemlerin profesyonel gelişimine katkı sağlaması beklenen bu uygulama, eğitim faaliyetlerinin verimliliğini artırmayı hedefliyor."
-   ],
-   "n": [
-    "Hakemlerin performans standartlarının yükseltilmesine katkı sağlar.",
-    "Gelecek dönemdeki eğitim programlarının hakem ihtiyaçlarına göre güncellenmesini sağlar."
-   ],
-   "t": "2026-12-25T16:17:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/yeni-proje-1-55.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1lwserm"
    ]
   }
  ]
