@@ -1,7 +1,100 @@
 {
- "guncel": "2026-12-27T07:51:23.159Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-27T08:26:36.016Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-io7hcq",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs’ta Grip ve Kovid-19 Patlaması: Hastaneler Doldu, Acillerde Yoğunluk Üç Katına Çıktı",
+   "s": "Güney Kıbrıs’ta grip ve Kovid-19 vakalarındaki hızlı tırmanış devlet hastanelerindeki doluluk oranlarını kritik seviyeye taşırken, çocuk acil servislerine başvurular tatil günlerinde üçe katlandı.",
+   "p": [
+    "Grip ve Kovid-19 vakalarındaki belirgin tırmanış Güney Kıbrıs genelinde kamu sağlık kuruluşlarını zorlamaya başladı; kimi kliniklerde yatak doluluk oranları yüzde 100 sınırına dayandı. Lefkoşa'nın güneyindeki genel hastanenin acil servislerinde yoğunluk zirve yaparken, özellikle çocuk acil biriminde tatil günlerinde günlük ortalama 30 olan vaka sayısı 90'a çıkarak üçe katlandı. Yetişkin acil servisinde ise normal koşullarda 24 saatte ortalama 120 olan başvuru sayısı 160'ın üzerine çıktı.",
+    "Rum Devlet Sağlık Hizmetleri Örgütü Sözcüsü Haralambos Harilau, en yoğun doluluğun dahiliye ve göğüs hastalıkları servislerinde yaşandığını bildirdi. Grip ve Kovid-19 hastalarının aynı odada tedavi edilememesi nedeniyle yatak yönetiminde ciddi güçlük çekildiğini ve özel düzenlemelere gidildiğini belirten Harilau, yaşlı hastalar başta olmak üzere servislerde onlarca kişinin yattığını, yoğun bakım ünitelerine de hasta kabullerinin sürdüğünü aktardı.",
+    "Uzmanlar, bu yıl Kovid-19 etkinliğinin geçen seneye kıyasla belirgin şekilde arttığına dikkat çekerek yılbaşı ve Teofanya kutlamaları öncesinde uyarılarda bulundu. Avrupa Üniversitesi Tıp Fakültesi Dekanı Konstantinos Tsiutis, hastalığın hafif belirtilerle geçirilmesinin virüsün bulaştırılamayacağı anlamına gelmediğini vurgulayarak hafif semptomu olanların savunmasız kişilere hastalığı taşımaması gerektiğini hatırlattı. Doktorlar Panayiotis Dimosthenus ve Nikolaos Spernovasilis ise Noel toplantılarının ardından hastalık belirtisi gösterenlerin sayısının hızla çoğaldığını, bu nedenle kalabalık aile buluşmalarından kaçınılması gerektiğini belirtti.",
+    "Salgın dalgası özel eczanelerdeki hareketliliği de artırdı. Tüm Kıbrıs Eczacılar Birliği Başkanı Plutarhos Yeoryiadis, en büyük talep artışının ilaçlardan ziyade süratle sonuç veren antijen test kitlerinde görüldüğünü, bunun yanında ateş düşürücü ve dekonjestan ilaç satışlarının da yükseldiğini ifade etti. Yeoryiadis, vatandaşların eczane ziyaretlerinde diğer virüslere maruz kalmamak için daha temkinli davrandığını kaydetti.",
+    "Bölgesel ölçekte Yunanistan'da da benzer bir artış grafiği kaydedildi; 14-20 Aralık haftasında grip nedeniyle hastaneye yatanların sayısı 474'ten 796'ya, Kovid-19 kaynaklı yatışlar ise 393'ten 544'e yükseldi. Komşu ülkede yoğun bakıma alınan 24 ağır grip vakasının yanı sıra gripten 10, Kovid-19'dan ise 23 kişi yaşamını yitirdi. Avrupa genelinde A(H1N1)pdm09 alt tipinin baskın olduğunu bildiren Avrupa Hastalık Önleme ve Kontrol Merkezi, grip, Kovid-19 ve RSV virüslerinin aynı anda dolaşımda bulunmasının önümüzdeki haftalarda sağlık sistemleri üzerindeki baskıyı artırabileceği uyarısında bulundu."
+   ],
+   "n": [
+    "Hastanelerdeki yüksek doluluk oranları, kış aylarında sağlık hizmetlerine acil erişimde ciddi gecikmelere yol açabilir.",
+    "Yılbaşı kutlamaları ve kalabalık ev ortamları, virüslerin yaşlı ve kronik rahatsızlığı bulunan bireylere bulaşma riskini yükseltmektedir.",
+    "Grip, Kovid-19 ve RSV virüslerinin eşzamanlı yayılımı bölgesel çapta sağlık altyapıları üzerinde ağır bir yük oluşturmaktadır."
+   ],
+   "t": "2026-12-27T08:04:24.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Gripi-COVID-TAEP.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-io7hcq"
+   ]
+  },
+  {
+   "id": "gn-1qeyb4j",
+   "kat": "Güney",
+   "b": "Limasol - Baf otoyolunda kaya düşmesi uyarısı",
+   "s": "Güney Kıbrıs'ta etkili olan yağışlar nedeniyle Limasol - Baf otoyolunun bazı kesimlerinde yola taş ve kaya parçaları düştü.",
+   "p": [
+    "Güney Kıbrıs'ta son saatlerde etkili olan yağışlar, şehirler arası ana ulaşım güzergahlarında aksamalara yol açtı. Yağışın ardından Limasol ile Baf'ı bağlayan otoyolda kaya kaymaları ve taş düşmeleri kaydedildi.",
+    "Kaya düşmelerinin otoyolun belirli bölgelerinde meydana geldiği bildirildi. Yol güvenliğini tehdit eden söz konusu olumsuzluğun Sotira, Paramali ve Petra tu Romiu mevkilerinde yaşandığı belirtildi.",
+    "Yola savrulan taşlar nedeniyle sürücülere yönelik güvenlik çağrısı yapıldı. Güzergahı kullanan araç sahiplerinin yoldaki olası engellere karşı son derece dikkatli seyretmeleri istendi.",
+    "Sürücülerden araç hızlarını düşük seviyede tutmaları ve takip mesafesini korumaları talep edildi. Ayrıca trafik güvenliğinin temini için polisin vereceği yönlendirme ve uyarılara titizlikle uyulması gerektiği vurgulandı."
+   ],
+   "n": [
+    "Limasol - Baf otoyolunda yağışlar nedeniyle Sotira, Paramali ve Petra tu Romiu mevkilerinde kaya düşmeleri yaşandı.",
+    "Güzergahtaki sürücülerin hızlarını düşürmeleri ve polisin yönlendirmelerine uymaları çağrısı yapıldı."
+   ],
+   "t": "2026-12-27T08:01:31.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/10/astinomia-new-autokinitodromos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1qeyb4j"
+   ]
+  },
+  {
+   "id": "gn-gi3hcj",
+   "kat": "Güney",
+   "b": "Yapay zeka Güney Kıbrıs'ın enerji merkezi olma hedefini destekleyebilir",
+   "s": "Enerji sistemleri uzmanı Andreas Pullikkas, yapay zekanın Güney Kıbrıs'ın elektrik sistemindeki kısıtlamaları aşarak bölgesel bir enerji merkezine dönüşmesinde kritik rol oynayabileceğini belirtti.",
+   "p": [
+    "Güney Kıbrıs Enerji Düzenleme Kurumu (CERA) eski başkanı ve enerji sistemleri uzmanı Andreas Pullikkas, yapay zekanın ülkenin enerji sektörünü dönüştürme potansiyeline ilişkin kapsamlı bir analiz sundu. Pullikkas, yapay zeka ile enerji geçişinin birbirine giderek daha fazla bağlandığını ve bu teknolojinin elektrik üretimi, dağıtımı, depolanması ve tüketimi süreçlerini temelden değiştirebileceğini ifade etti. Enerji geçişinin yenilenebilir kaynaklar, elektrikli ulaşım, depolama ve hidrojen gibi unsurlarla yeni bir evreye girdiğini belirten uzman, yapay zekanın bu süreçte en önemli katalizörlerden biri olabileceğini vurguladı.",
+    "Yapay zekanın özellikle güneş ve rüzgar enerjisinin sisteme dahil edilmesiyle oluşan dalgalanmaların yönetilmesinde büyük avantaj sağladığını belirten Pullikkas, sistemin arz ve talep tahminlerinin daha doğru yapılabilmesine olanak tanıdığını kaydetti. Büyük veri analizi sayesinde elektrik üretim birimlerinin, iletim ağlarının ve depolama tesislerinin optimize edilebileceğini belirten Pullikkas, bu durumun kayıpları azaltarak işletme maliyetlerini düşüreceğini ifade etti. Ayrıca, batarya yönetimi ve yeşil hidrojen üretimi süreçlerinde de yapay zekanın en uygun zamanlama kararlarını alabileceği belirtildi.",
+    "Güney Kıbrıs'ın elektrik sisteminin izole yapısının yenilenebilir enerji kaynaklarının kullanımını kısıtladığına dikkat çeken Pullikkas, güneş enerjisi üretiminin talebi aştığı durumlarda enerjinin boşa gittiğini hatırlattı. Great Sea Interconnector projesi ile Yunanistan'a yapılacak elektrik bağlantısının bu izolasyonu sona erdireceğini belirten uzman, yapay zekanın bu bağlantı üzerinden ne zaman elektrik ithal veya ihraç edileceğine karar vermede belirleyici olacağını söyledi. Bu teknoloji, yerel üretimin daha etkin kullanılması ve şebeke koşullarının yönetilmesi için kritik bir araç olarak görülüyor.",
+    "Pullikkas, Güney Kıbrıs'ın sadece Avrupa elektrik sisteminin ucunda bir tüketici olmaktan çıkıp, bölgesel bir enerji ticaret merkezine dönüşebileceğini savundu. İsrail ve daha geniş Doğu Akdeniz iş birliklerinin yanı sıra Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru (IMEC) gibi projelerin, Güney Kıbrıs'ı Asya, Orta Doğu ve Avrupa arasında bir enerji köprüsü haline getirebileceği öngörülüyor. Uzman, yapay zekanın bu karmaşık ağdaki elektrik akışlarını koordine ederek iletim maliyetlerini düşürebileceğinin altını çizdi.",
+    "Yapay zekanın enerji verimliliği üzerindeki etkisinin sadece şebekelerle sınırlı kalmaması gerektiğini belirten Pullikkas, binalarda ısıtma ve soğutma, endüstride üretim süreçleri ve ulaşımda elektrikli araç yönetimi gibi alanlarda da bu teknolojinin kullanılması gerektiğini ifade etti. Öte yandan, yapay zeka uygulamaları için gerekli olan veri merkezlerinin yüksek elektrik ihtiyacının sistem üzerinde baskı oluşturabileceği uyarısında bulundu. Güney Kıbrıs'ın bu durumu bir yatırım fırsatına dönüştürebileceğini belirten Pullikkas, güneş enerjisi kaynakları, elektrik bağlantıları ve gelecekte küçük modüler nükleer reaktörler (SMR) ile dijital altyapı yatırımlarının çekilebileceğini belirtti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın elektrik sistemindeki izolasyonun yapay zeka ve yeni bağlantı projeleriyle nasıl aşılabileceğine dair stratejik bir bakış sunuyor.",
+    "Yapay zekanın enerji verimliliği ve yenilenebilir enerji yönetimi üzerindeki dönüştürücü etkisini teknik bir çerçevede açıklıyor.",
+    "Ülkenin bölgesel bir enerji merkezi olma vizyonu için dijitalleşme ve altyapı entegrasyonunun önemini vurguluyor."
+   ],
+   "t": "2026-12-27T08:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/08/energy-grid-electricity-electric-EAC.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-gi3hcj"
+   ]
+  },
+  {
+   "id": "gn-1l3pc50",
+   "kat": "Güney",
+   "b": "Zigi'de yapı malzemeleri dükkanında büyük yangın: İtfaiye gece boyu nöbet tuttu",
+   "s": "Güney Kıbrıs'ın Zigi köyünde bir yapı malzemeleri mağazasında çıkan yangın kontrol altına alındı. İş yerinde büyük çapta hasar meydana gelirken, ekipler gece boyunca soğutma nöbeti tuttu.",
+   "p": [
+    "Zigi köyünde cumartesi akşamı bir yapı malzemeleri mağazasında çıkan yangın, itfaiye ekiplerinin yoğun müdahalesi sonucu kontrol altına alındı. Alevlerin sardığı binada ve içeride bulunan inşaat malzemeleri, aletler, ekipmanlar ile boyalarda çok büyük çapta maddi hasar meydana geldi.",
+    "İtfaiye Sözcüsü Andreas Kettis, ekiplerin cumartesi günü saat 18.35 sıralarında Stavrodromiu Caddesi'ndeki yangın ihbarına hızla karşılık verdiğini bildirdi. Yangının kısa süre içinde mağazanın tüm kapalı alanlarına yayıldığı kaydedildi.",
+    "Olay yerine ilk aşamada sevk edilen personelli altı itfaiye aracına ek olarak takviye yapıldı. Vasiliko, Larnaka ve Limasol itfaiye istasyonlarının yanı sıra Afet Müdahale Özel Birimi EMAK'tan yönlendirilenlerle birlikte müdahaleye toplam sekiz itfaiye aracı katıldı.",
+    "İtfaiye ekipleri, solunum cihazları, yoğun köpük ve su kullanarak yangını iş yerinin iç kısmında sınırlandırmayı başardı ve alevlerin çevre binalara sıçramasını engelledi. Ekipler aynı zamanda işletmenin etrafı çevrili avlusunda bulunan malzeme ve teçhizatları da yanmaktan kurtardı.",
+    "Yangının tamamen kontrol altına alınmasının ardından araçlar kademeli olarak bölgeden ayrılmaya başladı. Yeniden alevlenme ihtimaline karşı bir itfaiye aracı ve mürettebatı gece boyunca olay yerinde kalarak nöbet tuttu. Polis ekiplerinin güvenlik kordonuna aldığı iş yerinde yangının çıkış nedenine ilişkin incelemelerin pazar günü yürütüleceği açıklandı."
+   ],
+   "n": [
+    "Yanıcı boya ve inşaat kimyasallarının bulunduğu işletmedeki alevlerin çevre binalara yayılması son anda önlendi.",
+    "Bölgedeki farklı istasyonlardan ve EMAK biriminden çok sayıda ekibin koordineli müdahalesi faciayı engelledi."
+   ],
+   "t": "2026-12-27T07:50:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580382/pyrosbestikh_kypros.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1l3pc50"
+   ]
+  },
   {
    "id": "gn-1gmpdqd",
    "kat": "Güney",
@@ -141,28 +234,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-hqvk82"
-   ]
-  },
-  {
-   "id": "gh-1xo9t1a",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da uyuşturucu operasyonu: Araçta yakalandı",
-   "s": "Lefkoşa Polis Müdürlüğü'ne bağlı Adli Şube ekipleri, Alayköy Çemberi'nde gerçekleştirdikleri denetim sırasında uyuşturucu madde ele geçirdi.",
-   "p": [
-    "Lefkoşa Polis Müdürlüğü bünyesinde görev yapan Adli Şube ekipleri, uyuşturucuyla mücadele çalışmaları kapsamında yeni bir operasyona imza attı. Ekipler, 26 Aralık 2026 akşam saatlerinde rutin kontrollerini sürdürürken dikkat çeken bir duruma müdahale etti.",
-    "Alayköy Çemberi mevkiinde kontrol amacıyla durdurulan bir araç, polis ekiplerinin detaylı incelemesine tabi tutuldu. Yapılan arama neticesinde, araç içerisinde uyuşturucu madde ve Hint keneviri olduğu değerlendirilen maddeler tespit edilerek emare olarak alındı.",
-    "Adli Şube ekiplerinin gerçekleştirdiği bu başarılı operasyon, bölgedeki uyuşturucu trafiğine karşı yürütülen denetimlerin ne kadar kritik bir öneme sahip olduğunu bir kez daha kanıtladı. Polis ekiplerinin dikkati sayesinde uyuşturucu maddelerin piyasaya sürülmeden ele geçirilmesi sağlandı.",
-    "Olayla ilgili soruşturma süreci devam ederken, emniyet güçlerinin uyuşturucuyla mücadele konusundaki kararlı tutumunun süreceği belirtildi. Yapılan kontrollerin, bölge güvenliğini sağlamak adına düzenli bir şekilde devam edeceği vurgulandı."
-   ],
-   "n": [
-    "Uyuşturucuyla mücadelede polis denetimlerinin caydırıcılığını ve önemini göstermektedir.",
-    "Bölge güvenliğinin sağlanması adına yapılan rutin kontrollerin suç unsurlarını tespit etmedeki başarısını ortaya koymaktadır."
-   ],
-   "t": "2026-12-27T07:29:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2023/09/polis-2-1.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1xo9t1a"
    ]
   },
   {
@@ -5119,73 +5190,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-13yuxn"
-   ]
-  },
-  {
-   "id": "gn-15pvq2v",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Başkanı Hristodulidis'ten Noel mesajı",
-   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis ve hükûmet, Noel vesilesiyle yayımladıkları mesajda barış, sağlık ve ülkenin yeniden birleşmesi temennisinde bulundu.",
-   "p": [
-    "Rum Yönetimi Başkanı Nikos Hristodulidis ve hükûmet, 25 Aralık 2026 tarihinde Noel dolayısıyla ortak bir mesaj yayımladı. Yayımlanan mesajda tüm aileler için sevgi, dayanışma, umut, sağlık ve barış dilekleri iletildi.",
-    "Resmi sosyal medya hesabı üzerinden paylaşılan mesajda, çocukların Noel ilahileri söylediği bir video eşliğinde hükûmetin çalışmaları hakkında bilgiler verildi. Hükûmet, ülkenin kaydettiği ilerlemenin sağladığı faydaların doğrudan vatandaşlara, hanelere ve ailelere yansıması için sorumluluk bilinciyle çalışmaya devam ettiklerini belirtti.",
-    "Yapılan açıklamada, bu çalışmaların temel amacının vatandaşların günlük yaşamlarını somut bir şekilde iyileştirmek ve yeni nesil için daha iyi perspektifler yaratmak olduğu vurgulandı. Hükûmet, bu hedefler doğrultusunda kararlılıkla hareket ettiklerini ifade etti.",
-    "Mesajın devamında, Kıbrıs'ın geleceğine dair en önemli gündem maddelerinden birine de değinildi. Rum Yönetimi Başkanı ve hükûmet, ülkenin özgürleşmesi ve yeniden birleşmesi için yürütülen büyük çabanın aynı inançla sürdürüldüğünü kaydetti.",
-    "Noel'in her eve sevgi, dayanışma ve umut getirmesi temenni edilen açıklamada, tüm halka iyi bir Noel geçirmeleri dileğinde bulunuldu."
-   ],
-   "n": [
-    "Rum Yönetimi'nin önümüzdeki dönemdeki siyasi ve ekonomik önceliklerine dair bir perspektif sunmaktadır.",
-    "Kıbrıs sorununun çözümüne yönelik Rum tarafının resmi söylemini ve güncel tutumunu yansıtmaktadır."
-   ],
-   "t": "2026-12-25T11:01:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580061/proedros_xristodulidhs.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-15pvq2v"
-   ]
-  },
-  {
-   "id": "gn-g8y63p",
-   "kat": "Güney",
-   "b": "Strovolos'taki Ayios Dimitrios Parkı'nda köpek sürüsü görüldü",
-   "s": "Güney Kıbrıs'ın Strovolos bölgesindeki Ayios Dimitrios Parkı'nda başıboş dolaşan köpek sürüsü, bölge sakinlerinde güvenlik endişesi yarattı.",
-   "p": [
-    "Güney Kıbrıs'ın Strovolos bölgesinde bulunan Ayios Dimitrios Parkı'nda, en az beş köpekten oluşan bir sürü görüntülendi. Park içerisinde ağaçların arasında ve spor tesislerinin çevresinde başıboş şekilde dolaşan köpeklerin yanında herhangi bir refakatçinin bulunmadığı gözlemlendi.",
-    "Söz konusu köpek sürüsünün parkta serbestçe hareket etmesi, bölgeyi ziyaret eden aileler, yürüyüş yapan vatandaşlar ve evcil hayvan sahipleri arasında güvenlik kaygılarına yol açtı. Parkın yoğun olarak kullanılan bir kamusal alan olması, hem ziyaretçilerin güvenliği hem de hayvanların korunması açısından soru işaretleri doğurdu.",
-    "Görüntülerde köpeklerin herhangi bir saldırı girişiminde bulunmadığı tespit edildi. Ancak köpeklerin sahipsiz olup olmadıkları veya bölgedeki yetkili birimlere konuyla ilgili bir bildirim yapılıp yapılmadığı henüz netlik kazanmadı.",
-    "Strovolos Belediye Başkanı, yaşanan olayla ilgili olarak Noel günü bir operasyon düzenlendiğini açıkladı. Söz konusu operasyonun, Hayvan Polisi ile iş birliği içerisinde yürütüldüğü bilgisi paylaşıldı."
-   ],
-   "n": [
-    "Park gibi kamusal alanlarda başıboş hayvanların varlığı, vatandaşların güvenli kullanım hakkını doğrudan etkilemektedir.",
-    "Belediye ve Hayvan Polisi gibi yetkili kurumların koordineli müdahalesi, benzer olayların önlenmesi adına kritik önem taşımaktadır."
-   ],
-   "t": "2026-12-25T10:49:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580060/skyloi_epithesh1.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-g8y63p"
-   ]
-  },
-  {
-   "id": "gn-edrmfs",
-   "kat": "Güney",
-   "b": "Akaki-Peristerona yolunda yoğun trafik",
-   "s": "Akaki ile Peristerona arasındaki yolda Troodos yönüne doğru yoğun trafik kaydedilirken, polis sürücülere dikkatli olmaları çağrısında bulundu.",
-   "p": [
-    "Akaki ile Peristerona'yı birbirine bağlayan yolda, Troodos istikametine doğru ilerleyen güzergahta yoğun bir trafik akışı yaşanmaktadır.",
-    "Yaşanan bu yoğunluk nedeniyle polis teşkilatına bağlı ekipler, bölgede sevk ve idareyi sağlamak ile trafiği düzenlemek amacıyla olay yerinde hazır bulunmaktadır.",
-    "Yetkililer tarafından yapılan açıklamada, sürücülerin trafikte seyir halindeyken son derece dikkatli ve sabırlı olmaları gerektiği vurgulandı.",
-    "Ayrıca sürücülerden araçlarını düşük hızda kullanmaları ve önlerinde ilerleyen taşıtlarla aralarındaki güvenli takip mesafesini korumaları önemle istenmektedir."
-   ],
-   "n": [
-    "Yolculuk yapacak sürücülerin güzergahtaki yoğunluk konusunda bilgilendirilmesi.",
-    "Trafik güvenliğinin sağlanması için resmi uyarıların dikkate alınması."
-   ],
-   "t": "2026-12-25T10:34:02.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/10/astinomia-new-autokinitodromos.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-edrmfs"
    ]
   }
  ]
