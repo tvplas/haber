@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-27T05:36:14.400Z",
+ "guncel": "2026-12-27T06:19:45.554Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1s6lzoe",
+   "kat": "Güney",
+   "b": "Loş ışıkta kitap okumak gözlere zarar verir mi?",
+   "s": "Uzmanlar, loş ortamda kitap okumanın gözlerde kalıcı bir hasara yol açmadığını, ancak göz yorgunluğunu artırabileceğini belirtiyor.",
+   "p": [
+    "Koltukta battaniye altında, loş bir ışıkta kitap okumak pek çok kişi için rahatlatıcı bir etkinliktir. Çocukluk döneminde ebeveynlerden sıkça duyulan 'ışığı aç, gözlerini bozacaksın' uyarısının bilimsel bir temeli olup olmadığı ise merak konusu olmaya devam ediyor.",
+    "Amerikan Oftalmoloji Akademisi'nin verilerine göre, düşük ışıkta kitap okumak göz sağlığı üzerinde kalıcı bir hasara neden olmamaktadır. Ancak bu durum, gözlerin daha hızlı yorulmasına yol açarak okuma deneyiminin konforunu azaltabilir.",
+    "Mayo Clinic'in sunduğu rehberliğe göre, basılı bir kitap okunurken ışık kaynağının okuyucunun arkasında konumlandırılması en doğru yöntemdir. Işığın doğrudan sayfalara yansıması ve gözlere doğrudan gelmemesi, okuma sürecini daha verimli hale getirir.",
+    "Odanın tüm ışıklarını açarak ortamın huzurlu atmosferini bozmaya gerek yoktur; koltuğun yanına doğru şekilde yerleştirilmiş bir aydınlatma, göz yorgunluğunu önlemek için yeterlidir. Kitabın sürükleyici temposuna rağmen, ara sıra gözleri sayfadan ayırıp uzak bir noktaya odaklanmak göz sağlığı açısından faydalıdır.",
+    "Okuma gözlüğü kullanan kişilerin bu gözlükleri ihmal etmemeleri büyük önem taşır, çünkü doğru düzeltme olmadan odaklanmaya çalışmak göz yorgunluğunu tetikleyebilir. Yeterli aydınlatmaya ve dinlenmeye rağmen okuma güçlüğü veya göz rahatsızlığı devam ediyorsa, bir göz doktoruna başvurulması tavsiye edilir."
+   ],
+   "n": [
+    "Loş ışıkta okumanın göz sağlığı üzerindeki etkilerine dair doğru bilinen yanlışları düzeltir.",
+    "Göz yorgunluğunu azaltmak için evde uygulanabilecek pratik aydınlatma ve dinlenme yöntemlerini açıklar.",
+    "Göz sağlığı sorunlarında ne zaman profesyonel bir uzmana başvurulması gerektiği konusunda rehberlik eder."
+   ],
+   "t": "2026-12-27T06:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/diavasma.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1s6lzoe"
+   ]
+  },
   {
    "id": "gn-8ssy8x",
    "kat": "Güney",
@@ -5153,32 +5177,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-cl956q"
-   ]
-  },
-  {
-   "id": "gn-m04zyz",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta elektrik fiyatları 2040'a kadar yüzde 56 oranında düşebilir",
-   "s": "Enerji sistemleri uzmanı Andreas Poullikkas, Avrupa elektrik şebekelerine bağlanmanın Güney Kıbrıs'ın enerji maliyetlerini ciddi oranda düşürebileceğini belirtti.",
-   "p": [
-    "Enerji sistemleri uzmanı ve eski Rum Enerji Düzenleme Kurumu (CERA) Başkanı Andreas Poullikkas, planlanan Avrupa elektrik ara bağlantılarının hayata geçirilmesi durumunda Güney Kıbrıs'taki elektrik fiyatlarının 2040 yılına kadar yaklaşık yüzde 56 oranında düşebileceğini açıkladı. Frederick Üniversitesi'nde enerji sistemleri profesörü ve rektör yardımcısı olan Poullikkas, adanın süregelen elektrik izolasyonunun ekonomik maliyetine dikkat çekti. Uluslararası Para Fonu'nun (IMF) küçük ve izole elektrik piyasalarının daha geniş Avrupa ağlarına bağlanmasının potansiyel faydalarına ilişkin yakın tarihli çalışmasının önemli nicel kanıtlar sunduğunu ifade etti.",
-    "IMF'nin 'Enerji Fiyatları, Piyasa Parçalanması ve Avrupa'da Elektrik Piyasası Entegrasyonunun Makroekonomisi' başlıklı çalışması, Avrupa elektrik piyasalarındaki parçalanmanın fiyatları ve genel ekonomik performansı nasıl etkilediğini inceliyor. Poullikkas, bu raporun IMF'nin Avrupa ve Araştırma departmanlarındaki ekonomistler tarafından hazırlanan genel bir araştırma olduğunu ve Güney Kıbrıs'a özel bir değerlendirme içermediğini belirtti. Araştırma, operasyonel elektrik ara bağlantılarından elde edilen ampirik verileri, 2040 yılına kadar Avrupa'nın enerji sisteminin gelişimini inceleyen simülasyonlarla birleştiriyor.",
-    "Araştırma bulgularına göre, ulusal elektrik piyasaları arasındaki güçlü bağlantılar, mevcut üretimin daha verimli kullanılmasını sağlıyor, fiyat farklılıklarını azaltıyor ve düşük emisyonlu üretime geçişi kolaylaştırıyor. Son 15 yılda Avrupa elektrik sistemine dahil edilen ara bağlantılar, toptan elektrik fiyatlarında ortalama yüzde 5, fiyatların başlangıçta özellikle yüksek olduğu pazarlarda ise yüzde 8 civarında düşüş sağladı. Çalışma, elektriğin zaten daha ucuz olduğu pazarlarda sistematik bir fiyat artışı tespit etmedi.",
-    "Modelleme bileşeni, 2040 yılına kadar planlanan 31 Avrupa ara bağlantısının uygulanmasını inceledi. Bu projelerin, ortalama bir AB ülkesinde elektrik fiyatlarını yaklaşık yüzde 9 ila 12 oranında düşüreceği tahmin edilirken, en büyük düşüşlerin daha küçük ve izole pazarlarda olması bekleniyor. Güney Kıbrıs için öngörülen sonucun ise çok daha belirgin olduğunu vurgulayan Poullikkas, 'Planlanan ara bağlantıların uygulanmasını içeren senaryoda, bileşik elektrik fiyatının 2040 yılında, ek elektrik ara bağlantısı olmayan referans senaryoya kıyasla yaklaşık yüzde 56 oranında düşeceği tahmin ediliyor' dedi.",
-    "Poullikkas, bu rakamın dikkatli yorumlanması gerektiğini belirterek, ara bağlantı devreye girdiğinde bugünkü hane halkı elektrik faturasının otomatik olarak yüzde 56 düşeceği anlamına gelmediğini açıkladı. Toptan elektrik fiyatlarındaki düşüşlerin, ağ ücretleri, vergiler ve diğer maliyetleri içeren tüketici faturalarına yansımasının piyasanın işleyişine ve altyapı maliyetlerinin nasıl finanse edildiğine bağlı olduğunu ifade etti. Ayrıca, elektrik ara bağlantısının arz risklerini ortadan kaldırmayacağını, ancak bu risklerin yönetilme biçimini değiştireceğini ve yeterli yedekleme mekanizmalarının gerekliliğini vurguladı.",
-    "Ekonomik tasarrufların mantığını açıklayan Poullikkas, izole bir sistemin ihtiyaçlarını yalnızca yerel üretimle karşılamak zorunda olduğunu, düşük maliyetli üretim yetersiz kaldığında ise daha pahalı yöntemlere başvurulduğunu belirtti. Ara bağlantının, elektriğin daha ucuz olduğu durumlarda ithalat, yerel üretimin talebi aştığı durumlarda ise ihracat imkanı sağlayarak çift yönlü bir değer yarattığını ifade etti. IMF modellemesinde Güney Kıbrıs'ın 2040 yılına kadar ağırlıklı olarak dizel yakıtlı üretime dayandığı varsayımı, tahmin edilen faydanın ölçeğini etkileyen bir faktör olarak değerlendirildi.",
-    "Bu bulgular, Güney Kıbrıs'ı Yunanistan ve İsrail'e bağlaması planlanan Büyük Deniz Ara Bağlantısı (GSI) tartışmalarıyla doğrudan ilişkilendiriliyor. Poullikkas, IMF'nin proje kataloğunda 1.000 megavat iletim kapasitesine sahip ve 2030 yılında faaliyete geçmesi planlanan Kıbrıs-Yunanistan-İsrail ara bağlantısının da yer aldığını belirtti. Araştırmanın bu projeyi bağımsız bir yatırım olarak değil, daha geniş bir altyapı kataloğunun bir parçası olarak ele aldığını ifade eden Poullikkas, yine de çalışmanın elektrik ara bağlantısının stratejik değerine dair güçlü bir gösterge sunduğunu sözlerine ekledi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın enerji maliyetlerini düşürme potansiyeli taşıyan Avrupa elektrik şebekelerine entegrasyon sürecine dair bilimsel bir projeksiyon sunmaktadır.",
-    "Elektrik arz güvenliği ve maliyet yönetimi konusunda adanın gelecekteki enerji stratejisi için kritik veriler içermektedir.",
-    "Büyük Deniz Ara Bağlantısı (GSI) gibi büyük ölçekli altyapı projelerinin ekonomik değerini anlamak açısından önemli bir referans oluşturmaktadır."
-   ],
-   "t": "2026-12-25T07:30:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/05/GSI-great-sea-interconnector-subsea-cable-underwater-admie.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-m04zyz"
    ]
   }
  ]
