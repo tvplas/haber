@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-28T14:36:57.380Z",
+ "guncel": "2026-12-28T14:51:05.355Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -22,6 +22,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-11b8dl4"
+   ]
+  },
+  {
+   "id": "gn-38kk0k",
+   "kat": "Güney",
+   "b": "Peristerona'da taşkın nedeniyle yol trafiğe kapatıldı",
+   "s": "Lefkoşa bölgesindeki Peristerona köyünde bir nehrin taşması sonucu Dimokratias Caddesi'nin bir bölümü araç trafiğine kapatıldı.",
+   "p": [
+    "Güney Kıbrıs'ın Lefkoşa bölgesinde bulunan Peristerona köyünde, şiddetli yağışların etkisiyle bir nehrin taşması bölgedeki ulaşımı olumsuz etkiledi. Nehrin taşması nedeniyle Dimokratias Caddesi'nin bir bölümü güvenlik gerekçesiyle araç trafiğine kapatıldı.",
+    "Polis ekipleri, taşkın yaşanan bölgeye ilişkin sürücüleri dikkatli olmaları konusunda uyardı. Yetkililer, vatandaşların söz konusu güzergahı kullanmaktan kaçınmaları gerektiğini belirtti.",
+    "Sürücülerin mağduriyet yaşamaması ve güvenliğin sağlanması adına bölgedeki trafik işaretlerine ve yönlendirmelere harfiyen uymaları istendi. Polis, yolun tekrar trafiğe açılması için gerekli çalışmaların takip edildiğini bildirdi.",
+    "28 Aralık 2026 tarihinde gerçekleşen bu olayla ilgili olarak, bölgedeki trafik akışının normale dönmesi için sürücülerin alternatif yolları tercih etmeleri tavsiye ediliyor."
+   ],
+   "n": [
+    "Bölgedeki sürücülerin taşkın riski nedeniyle can ve mal güvenliğini koruması.",
+    "Trafik akışının aksamaması için alternatif güzergahların kullanılması gerekliliği."
+   ],
+   "t": "2026-12-28T14:31:52.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/03/astinomia-dromoi-troxaia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-38kk0k"
    ]
   },
   {
@@ -5225,28 +5247,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-da9lpg"
-   ]
-  },
-  {
-   "id": "gn-13xshmz",
-   "kat": "Güney",
-   "b": "Limasol'da yüksekten düşen 39 yaşındaki kadının hayati tehlikesi bulunmuyor",
-   "s": "Limasol'un Episkopi köyünde Noel gecesi iki katlı bir evin ikinci katından düşerek ağır yaralanan 39 yaşındaki kadın, yoğun bakımda tedavi görüyor.",
-   "p": [
-    "Limasol'un Episkopi bölgesinde meydana gelen olayda, 39 yaşındaki bir kadın iki katlı bir konutun ikinci katından düşerek ağır yaralandı. Noel gecesi yaşanan talihsiz olayın ardından yaralı kadın, bölgedeki özel bir hastaneye kaldırıldı.",
-    "Polis Basın Ofisi temsilcisi tarafından yapılan açıklamaya göre, 39 yaşındaki kadının hastanede geçirdiği cerrahi müdahalenin ardından tedavisi devam ediyor. Hastanın şu an entübe durumda olduğu ve yoğun bakım ünitesinde tutulduğu belirtildi.",
-    "Olayın Noel gecesi saat 21.15 sularında gerçekleştiği ifade edildi. Yetkililer, kadının düşmesine neden olan koşulların henüz netleşmediğini ve konuya ilişkin soruşturmanın sürdüğünü bildirdi.",
-    "Hastaneden gelen son bilgilere göre, kadının hayati tehlikesinin bulunmadığı açıklandı. Ancak entübe haldeki tedavisinin özel bir hastanede devam ettiği bilgisi yinelendi."
-   ],
-   "n": [
-    "Bölgede yaşanan ev kazalarının ciddiyetini ve güvenlik önlemlerinin önemini hatırlatıyor.",
-    "Olayın soruşturma aşamasında olması, benzer kazaların önlenmesi adına kamuoyunun bilgilendirilmesi açısından önem taşıyor."
-   ],
-   "t": "2026-12-27T08:36:17.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/09/nosokomeio-hospital-asthenis.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-13xshmz"
    ]
   }
  ]
