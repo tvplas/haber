@@ -1,5 +1,5 @@
 {
- "guncel": "2026-12-28T19:05:53.782Z",
+ "guncel": "2026-12-28T19:19:45.339Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
@@ -23,6 +23,28 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1eq9ac5"
+   ]
+  },
+  {
+   "id": "gh-1r8uw0v",
+   "kat": "Kıbrıs",
+   "b": "Girne-Değirmenlik ana yolunda sis uyarısı",
+   "s": "Girne-Değirmenlik ana yolunun Dağyolu kısmında etkili olan yoğun sis, görüş mesafesini düşürerek sürücüler için risk oluşturuyor.",
+   "p": [
+    "Girne-Değirmenlik ana yolunun Dağyolu olarak bilinen güzergâhında hava koşulları olumsuz yönde değişti. Bölgede etkisini gösteren yoğun sis, özellikle yolun zirve kesimlerinde görüş mesafesinin ciddi oranda azalmasına yol açtı.",
+    "Sürücülerin güvenliğini sağlamak amacıyla polis ekipleri harekete geçti. Yetkililer, söz konusu güzergâhı kullanacak olan tüm sürücülere yönelik acil bir uyarı yayınladı.",
+    "Yapılan çağrıda, görüş mesafesinin kısıtlı olması nedeniyle sürücülerin hızlarını düşürmeleri gerektiği vurgulandı. Ayrıca trafikte seyir halindeyken her zamankinden daha dikkatli olunması istendi.",
+    "28 Aralık 2026 tarihinde saat 18.59 itibarıyla geçerli olan bu uyarı, bölgedeki trafik güvenliğinin korunması adına önem taşıyor. Sürücülerin sisli hava koşullarında takip mesafesini korumaları ve trafik işaretlerine uymaları hayati önem arz ediyor."
+   ],
+   "n": [
+    "Dağyolu güzergâhında görüş mesafesinin düşmesi, trafik kazası riskini artırmaktadır.",
+    "Polisin hız uyarısı, sürücülerin olası tehlikelere karşı hazırlıklı olmasını sağlamayı amaçlamaktadır."
+   ],
+   "t": "2026-12-28T18:59:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/girne-degirmenlik-sis-uyarisi-web-normal-1280x720-1.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "1r8uw0v"
    ]
   },
   {
@@ -5231,29 +5253,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-wzjgq2"
-   ]
-  },
-  {
-   "id": "gn-oexepv",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta olumsuz hava koşulları: Yollarda son durum",
-   "s": "Güney Kıbrıs'ta etkili olan şiddetli yağışlar nedeniyle kapanan Limasol-Baf otoyolu temizlenirken, Lefkoşa-Larnaka yolunda görüş mesafesi normale döndü.",
-   "p": [
-    "Güney Kıbrıs genelinde etkisini gösteren olumsuz hava koşulları ulaşımı olumsuz etkiledi. Limasol-Baf otoyolunun Sotira, Paramali ve Petra tu Romiu bölgelerinde, şiddetli yağışlar nedeniyle yola taş ve kaya parçaları düşmüştü.",
-    "Yetkililerin yürüttüğü çalışmalar neticesinde, Limasol-Baf otoyolu üzerindeki taş parçaları temizlendi ve yol yeniden güvenli hale getirildi. Ekiplerin müdahalesiyle birlikte bölgedeki ulaşım akışı normale döndü.",
-    "Aynı zamanda Lefkoşa-Larnaka otoyolunda da yağış kaynaklı sorunlar yaşandı. Özellikle Limbia ve Aradippu bölgelerinde etkili olan sağanak yağış nedeniyle görüş mesafesi ciddi oranda düşmüştü.",
-    "Yapılan çalışmalar sonucunda Lefkoşa-Larnaka otoyolundaki görüş mesafesi yeniden sağlandı. Bölgedeki trafik akışı, yağışın etkisini yitirmesiyle birlikte normale dönmüş durumda.",
-    "Polis ekipleri, sürücüleri dikkatli olmaları konusunda uyarmaya devam ediyor. Sürücülerin araç hızlarını yol ve hava koşullarına göre ayarlamaları, ayrıca önlerindeki araçlarla güvenli takip mesafesini korumaları önemle vurgulanıyor."
-   ],
-   "n": [
-    "Olumsuz hava koşullarının ana arterlerde yarattığı riskler hakkında sürücüleri bilgilendirir.",
-    "Güney Kıbrıs'taki ulaşım güvenliği ve yol durumu hakkında güncel veriler sunar."
-   ],
-   "t": "2026-12-27T13:34:17.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/10/vroxes-kairos-aftokinita.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-oexepv"
    ]
   }
  ]
