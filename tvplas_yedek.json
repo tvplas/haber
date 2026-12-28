@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-28T05:20:56.683Z",
+ "guncel": "2026-12-28T05:36:13.077Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-18k38fi",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs genelinde gece operasyonu: 5 gözaltı ve 59 trafik cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen gece operasyonlarında, çeşitli suçlardan 5 kişi gözaltına alındı ve 59 trafik ihlali tespit edildi.",
+   "p": [
+    "Güney Kıbrıs genelinde gece saatlerinde düzenlenen kapsamlı polis operasyonlarında, suçla mücadele ve kamu düzeninin sağlanması hedeflendi. Şehir merkezlerindeki kritik noktalarda gerçekleştirilen hedefli devriyelerle, suç teşkil edebilecek eylemlerin önlenmesi amaçlandı.",
+    "Operasyonlar kapsamında toplam 5 kişi çeşitli suçlardan gözaltına alındı. Gözaltına alınan kişilerin işlediği suçlar arasında kimlik sahteciliği ve Güney Kıbrıs topraklarında yasa dışı ikamet etme gibi ihlaller yer alıyor.",
+    "Polis ekipleri gece boyunca 182 aracı durdurarak kontrol etti ve araçlardaki toplam 259 kişiyi denetledi. Ayrıca 37 farklı iş yeri ve mekanda yapılan kontrollerde, iki ayrı ihlal rapor edildi.",
+    "Trafik denetimleri sırasında toplam 59 sürücüye ceza kesildi. Bu cezaların 38'i hız sınırının aşılması nedeniyle uygulanırken, 10 farklı trafik ihlaliyle ilgili soruşturma süreci devam ediyor. Denetimler sırasında 5 araca ise el konuldu.",
+    "Trafik kontrolleri kapsamında 39 alkol testi de gerçekleştirildi; yapılan bu testlerde herhangi bir yasal ihlale rastlanmadı. Polis ekipleri, vatandaşların güvenliğini sağlamak ve suç oranlarını düşürmek amacıyla benzer operasyonların günlük olarak devam edeceğini belirtti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta trafik güvenliği ve yasal ikamet kurallarına yönelik denetimlerin arttığını gösterir.",
+    "Polisin suçla mücadele kapsamında şehir merkezlerinde daha görünür ve aktif bir strateji izlediğini ortaya koyar."
+   ],
+   "t": "2026-12-28T05:27:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580628/peripoliko.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-18k38fi"
+   ]
+  },
   {
    "id": "gn-io9yk3",
    "kat": "Güney",
@@ -5155,31 +5178,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1ga6nek"
-   ]
-  },
-  {
-   "id": "gn-1tqs1xd",
-   "kat": "Güney",
-   "b": "Yeni Avrupa Birliği mevzuatı ile ilaçlara erişim hızlanıyor",
-   "s": "Avrupa Birliği'nin yürürlüğe giren yeni ilaç mevzuatı, Güney Kıbrıs gibi küçük pazarlardaki ilaç eksikliklerini gidermeyi ve hastaların tedaviye daha hızlı ulaşmasını hedefliyor.",
-   "p": [
-    "Avrupa Birliği'nde onaylanmış ve diğer üye ülkelerde piyasaya sürülmüş birçok ilacın Güney Kıbrıs'a ulaşmaması sorunu, yürürlüğe giren yeni Avrupa ilaç mevzuatı ile çözülmeye çalışılıyor. 23 Aralık'ta yürürlüğe giren düzenleme, üye devletlere, nüfus büyüklüğüne bakılmaksızın ilaç şirketlerinden ürünlerini kendi pazarlarında satışa sunmalarını talep etme yetkisi veriyor. Ayrıca, ilaç eksikliklerinin önlenmesi, yeni tedavilerin değerlendirme süreçlerinin hızlandırılması ve karşılanmamış hasta ihtiyaçlarına yönelik geliştirme süreçlerinde önemli değişiklikler öngörülüyor.",
-    "Güney Kıbrıs gibi küçük ilaç pazarına sahip ülkeler için en kritik düzenleme, şirketlerin yükümlülüklerini yerine getirmemeleri durumunda ticari ayrıcalıklarını kaybetme riskiyle karşı karşıya kalmalarıdır. Güney Kıbrıs makamları, ruhsatlı bir ilacın piyasaya sürülmemesi durumunda şirketlerden resmi talepte bulunabilecek. Eğer şirket üç yıl içinde bu talebe yanıt vermezse, ilacın piyasadaki özel pazarlama hakları erken sona erebilecek. Bu durum patentin kaybedilmesi anlamına gelmese de, jenerik veya biyobenzer ilaçların piyasaya girişini engelleyen ek koruma süresinin kaybına yol açacak.",
-    "Avrupa İlaç Ajansı (EMA) bünyesindeki bilimsel değerlendirme süreleri de kısalıyor. Merkezi onay sürecindeki değerlendirme süresi, kural olarak 210 günden 180 güne indiriliyor. Bu süreçte bilimsel komiteler yeniden düzenlenirken, hasta temsilcileri ve sağlık profesyonellerinin katılımı artırılıyor. Ayrıca, nadir hastalıklar ve çocuklar için geliştirilen ilaçlara yönelik teşvikler de gözden geçiriliyor.",
-    "İlaç tedarik güvenliğini sağlamak amacıyla 24 Haziran 2027'den itibaren eksikliklerin izlenmesi ve yönetimiyle ilgili yeni hükümler devreye girecek. Reçeteli ilaçlar için zorunlu önleme planları, şirketlerin yetkili makamları zamanında bilgilendirmesi ve üye devletler ile EMA arasında daha sıkı koordinasyon sağlanması hedefleniyor. Ayrıca, antimikrobiyal dirençle mücadele için yeni teşvikler de mevzuata dahil edildi.",
-    "Güney Kıbrıs ilaç endüstrisi için de yeni fırsatlar doğuyor. 2025 yılında 356,2 milyon avro değerinde ihracat gerçekleştiren yerel ilaç üreticileri, yeni mevzuat sayesinde jenerik ve biyobenzer ürünlerin piyasaya giriş süreçlerini, orijinal ilacın koruma süresi dolmadan önce başlatabilecek. Fiyatlandırma, geri ödeme ve kamu ihalelerine katılım gibi süreçlerin hızlandırılması, Güney Kıbrıs merkezli firmaların Avrupa pazarlarındaki rekabet gücünü artırmayı hedefliyor.",
-    "Yeni mevzuatın genel uygulaması 24 Aralık 2028 olarak belirlendi. Bu tarihe kadar Güney Kıbrıs, ulusal mevzuatını uyumlu hale getirmekle yükümlü olacak. Avrupa Komisyonu, EMA ve ulusal yetkili makamlar ise gerekli kılavuzları ve prosedürleri hazırlayacak. Öte yandan, bir ilacın piyasaya sürülmesi, onun otomatik olarak Genel Sağlık Sistemi (GeSY) kapsamına alınacağı anlamına gelmiyor; fiyatlandırma ve geri ödeme kararları üye devletlerin yetkisinde kalmaya devam ediyor."
-   ],
-   "n": [
-    "İlaç şirketlerinin küçük pazarlara ürün gönderme zorunluluğu, Güney Kıbrıs'taki ilaç tedarik sorunlarını azaltacaktır.",
-    "Jenerik ilaçların piyasaya daha hızlı girmesi, sağlık sistemindeki maliyetlerin düşmesine ve rekabetin artmasına katkı sağlayacaktır.",
-    "Değerlendirme sürelerinin kısalması, hastaların yenilikçi tedavilere daha erken erişimini mümkün kılacaktır."
-   ],
-   "t": "2026-12-26T06:52:37.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/farmaka-EU.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1tqs1xd"
    ]
   }
  ]
