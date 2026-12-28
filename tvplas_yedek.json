@@ -1,7 +1,53 @@
 {
- "guncel": "2026-12-28T15:21:57.109Z",
+ "guncel": "2026-12-28T15:35:27.873Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-18prdm2",
+   "kat": "Güney",
+   "b": "Bulaşıcı ensefalit için tanı ve tedavi rehberi yayımlandı",
+   "s": "Avrupa Nöroloji Akademisi ve Avrupa Klinik Mikrobiyoloji ve Enfeksiyon Hastalıkları Derneği, bulaşıcı ensefalit vakalarında hızlı tedavi ve tanı süreçlerine yönelik yeni ortak kılavuz yayımladı.",
+   "p": [
+    "Avrupa Nöroloji Akademisi (EAN) ve Avrupa Klinik Mikrobiyoloji ve Enfeksiyon Hastalıkları Derneği (ESCMID), bulaşıcı ensefalit şüphesi taşıyan yetişkin hastalarda intravenöz antiviral tedaviye mümkün olan en kısa sürede başlanması gerektiğini vurgulayan ortak kılavuz ilkelerini yayımladı. Ekim ayında çevrim içi olarak paylaşılan ve Clinical Microbiology and Infection dergisinin Aralık 2026 sayısında yer alan bu rehber, tanısal incelemeler, tedavi yöntemleri ve hastaların uzun vadeli rehabilitasyon süreçlerini kapsıyor.",
+    "Bilimsel ekip, ensefalit klinik şüphesi durumunda intravenöz asiklovir tedavisinin, hastanın hastaneye başvurusundan itibaren ideal olarak altı saat içinde uygulanmasını öneriyor. Uzmanlar, tanısal testlerin tamamlanmasının tedaviye başlanmasında önemli bir gecikmeye neden olmaması gerektiğinin altını çiziyor.",
+    "Kılavuzda, beyin omurilik sıvısındaki birden fazla patojeni aynı anda tespit etmeye olanak tanıyan moleküler testlerin kullanımıyla ilgili kritik uyarılara yer veriliyor. Uzmanlar, belirli patojenlere yönelik hedefe yönelik PCR testlerinin, çoklu PCR panelleriyle değiştirilmemesi gerektiğini belirtiyor. Özellikle klinik şüphenin güçlü olduğu durumlarda, çoklu moleküler testlerden alınan negatif bir sonucun, herpes simpleks virüsüne bağlı ensefaliti güvenli bir şekilde dışlamak için her zaman yeterli olmadığı ifade ediliyor.",
+    "Görüntüleme yöntemleri konusunda ise beyin MR'ı tercih edilen yöntem olarak öne çıkıyor. Kılavuz, MR çekiminin mümkünse hastaneye yatıştan sonraki 24 saat içinde, en geç ise 48 saat içinde gerçekleştirilmesini öneriyor. HSV kaynaklı ensefaliti doğrulanmış yetişkin hastalarda kortikosteroid kullanımı konusunda ise mevcut bilimsel verilerin, bu ilaçların kullanımını destekleyen veya reddeden bir öneride bulunmak için yeterli olmadığı belirtiliyor.",
+    "Rehber, yoğun bakım ihtiyacı olan hastaların belirlenmesi ve nörolojik rehabilitasyonun erken başlatılmasına dair tavsiyeleri de içeriyor. Uzmanlar, rehabilitasyon ihtiyaçlarının değerlendirilmesinin sadece ağır vakalarla sınırlı kalmaması gerektiğini, hastaneden taburcu olurken tamamen iyileşmiş görünen hastaların bile bu değerlendirmeye dahil edilmesi gerektiğini vurguluyor."
+   ],
+   "n": [
+    "Ensefalit vakalarında ilk 6 saat içinde antiviral tedaviye başlamanın hayati önem taşıdığına dikkat çekiyor.",
+    "Moleküler testlerin sonuçlarını yorumlarken dikkat edilmesi gereken klinik riskleri ve tanısal sınırlamaları açıklıyor.",
+    "Hastalık sonrası iyileşme sürecinde rehabilitasyonun, tam iyileşmiş görünen hastalar için bile gerekli olduğunu hatırlatıyor."
+   ],
+   "t": "2026-12-28T15:30:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/nevrodadiologia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-18prdm2"
+   ]
+  },
+  {
+   "id": "gn-5g978x",
+   "kat": "Güney",
+   "b": "Baf Metropolitliği Başrahibi Kiriakos Papapanayotu hayatını kaybetti",
+   "s": "Baf Metropolitliği'ne bağlı Başrahip Kiriakos Papapanayotu, 75 yaşında yaşamını yitirdi.",
+   "p": [
+    "Baf Metropolitliği'nde görevli Başrahip Kiriakos Papapanayotu, 75 yaşında hayatını kaybetti. Aslen Holi köyünden olan ve Baf'ta ikamet eden Papapanayotu'nun vefatı bölgede üzüntüyle karşılandı.",
+    "Merhum Başrahip için cenaze töreni 30 Aralık Çarşamba günü gerçekleştirilecek. Tören, saat 10.00'da Baf'taki Ayios Teodoros Katedrali'nde düzenlenecek.",
+    "Cenaze merasimine Kıbrıs Başpiskoposu Yeoryios başkanlık edecek. Dini törenin ardından Papapanayotu'nun naaşı, doğum yeri olan Holi köyündeki mezarlıkta toprağa verilecek.",
+    "Ailesi tarafından yapılan açıklamada, cenazeye çelenk gönderilmemesi istendi. Bunun yerine Margarita Liasidu Vakfı'na bağışta bulunulması çağrısı yapıldı."
+   ],
+   "n": [
+    "Baf bölgesindeki dini camianın önemli bir isminin kaybını duyurur.",
+    "Cenaze töreni ve bağış süreciyle ilgili toplumsal bilgilendirme sağlar."
+   ],
+   "t": "2026-12-28T15:24:52.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/pater-kyriakos.gif",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-5g978x"
+   ]
+  },
   {
    "id": "gn-1p5han3",
    "kat": "Güney",
@@ -5196,53 +5242,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-o0jzv4"
-   ]
-  },
-  {
-   "id": "gn-1u9jsu0",
-   "kat": "Güney",
-   "b": "Limasol'daki gece kulübüne yönelik kundaklama girişimiyle ilgili bir kişi tutuklandı",
-   "s": "Limasol'da bir gece kulübünün dış kısmında meydana gelen kundaklama girişimiyle ilgili 55 yaşındaki Yorgos Yeorgiu, mahkeme kararıyla beş gün süreyle tutuklandı.",
-   "p": [
-    "Limasol bölgesindeki bir gece kulübüne yönelik gerçekleştirilen kundaklama girişimiyle ilgili soruşturmada yeni bir gelişme yaşandı. Polis ekipleri, olayla bağlantılı olduğu gerekçesiyle 55 yaşındaki bir şahsı gözaltına aldı.",
-    "Söz konusu işletmenin sahibi, polise verdiği ifadede 55 yaşındaki şahsın ismini vererek kendisinin daha önce tehdit edildiğini belirtti. İşletme sahibinin verdiği bu ifade doğrultusunda, şüpheli şahıs hakkında mahkeme tarafından tutuklama emri çıkarıldı.",
-    "Gözaltına alınan şahsın 'Ksiuruppas' lakabıyla tanınan Yorgos Yeorgiu olduğu açıklandı. Yeorgiu, 27 Aralık Pazar günü Limasol Bölge Mahkemesi'ne çıkarıldı ve soruşturmanın selameti açısından hakkında beş günlük tutukluluk kararı verildi.",
-    "Olayın geçmişine bakıldığında, kundaklama girişiminin Noel sabahı saat 05:40 sularında meydana geldiği hatırlatıldı. Gece kulübünün dış kısmında başlayan yangın, ekiplerin müdahalesiyle kontrol altına alındı.",
-    "Yangın sonucunda işletmenin dış bölümünde maddi hasar meydana gelirken, alevlerin iç kısma sıçraması önlendi. Yapılan ilk incelemelerde yangının kundaklama sonucu çıkarıldığı tespit edilirken, olay yerinde yanıcı madde izlerine rastlandı."
-   ],
-   "n": [
-    "Bölgedeki ticari işletmelere yönelik tehdit ve kundaklama olaylarının güvenlik endişelerini artırması.",
-    "Yargı sürecinin, işletme sahibinin şikayeti ve elde edilen deliller ışığında hızla ilerlemesi."
-   ],
-   "t": "2026-12-27T09:19:15.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astynomia-ksiourouppas-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1u9jsu0"
-   ]
-  },
-  {
-   "id": "gn-1tar8ov",
-   "kat": "Güney",
-   "b": "Kıbrıs Bankası siber saldırı şüphesiyle bazı dijital hizmetlerini askıya aldı",
-   "s": "Kıbrıs Bankası, siber saldırı şüphesi taşıyan olağan dışı bir hareketliliğin tespit edilmesinin ardından çevrim içi bankacılık ve bazı dijital hizmetlerini geçici olarak durdurdu.",
-   "p": [
-    "Güney Kıbrıs'ın en büyük finans kuruluşlarından Kıbrıs Bankası (Bank of Cyprus), bir siber saldırıyla bağlantılı olabilecek şüpheli bir hareketlilik tespit etmesi üzerine çevrim içi bankacılık ve diğer bazı hizmetlerini geçici olarak askıya aldı. Bankadan yapılan açıklamada, kurumun siber güvenlik ekibinin olaya anında müdahale ettiği ve yaşanan gelişmeyi \"başarıyla kontrol altına aldığı\" bildirildi.",
-    "Banka tarafından yürütülen ilk incelemelerde güvenlik ihlalinin boyutları araştırıldı. Açıklamada, şu ana kadar gerçekleştirilen denetim ve incelemeler sonucunda \"kişisel veri sızıntısına veya yetkisiz bir işleme dair herhangi bir belirti bulunmadığı\" kamuoyuna duyuruldu.",
-    "Güvenlik önlemleri kapsamında internet bankacılığı (Web Banking), Joey uygulaması ve belirli sigorta hizmetleri geçici süreyle devre dışı bırakıldı. Bu çerçevede myGenikes uygulaması, myEurolife uygulaması ve myEurolife internet portalı gibi platformlara erişim önlem amaçlı olarak durduruldu.",
-    "Banka yönetimi, mobil bankacılık uygulamasının \"normal şekilde çalışmaya devam ettiğini\" kaydetti. Ayrıca müşterilerin hem banka kartlarını hem de Joey kartlarını herhangi bir kesinti olmadan olağan biçimde kullanmayı sürdürebileceği belirtildi.",
-    "Askıya alınan tüm hizmetlerin, yürütülen gerekli güvenlik kontrollerinin eksiksiz tamamlanmasının ardından yeniden kullanıma sunulacağı ifade edildi. Bu sürecin biraz zaman alabileceği uyarısında bulunan banka, sistemlerin, verilerin ve müşteri işlemlerinin güvenliğini sağlamanın kendi \"mutlak önceliği\" olduğunu vurguladı. Durumu yakından izlemeyi sürdüren banka, yeni bilgiler elde edildikçe kamuoyuna güncel açıklamalar yapılacağını bildirdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta yaygın kullanılan internet bankacılığı ve Joey gibi dijital servisler siber saldırı şüphesiyle geçici olarak erişime kapatıldı.",
-    "İlk incelemelere göre müşterilerin kişisel verilerinde bir sızıntı veya yetkisiz işlem tespit edilmedi.",
-    "Mobil bankacılık ve banka kartları normal şekilde çalışmaya devam ediyor."
-   ],
-   "t": "2026-12-27T09:18:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1tar8ov"
    ]
   }
  ]
