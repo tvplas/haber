@@ -1,7 +1,104 @@
 {
- "guncel": "2026-12-28T15:35:27.873Z",
+ "guncel": "2026-12-28T15:50:09.888Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-cq4aqi",
+   "kat": "Güney",
+   "b": "Kuzey Kıbrıs yönetimi ile BM arasında helikopter krizi",
+   "s": "Kuzey Kıbrıs yönetimi, bir BM helikopterinin hava sahasını ihlal ettiğini savunurken, BM iddiaları reddederek helikopterin tampon bölgede kaldığını belirtti.",
+   "p": [
+    "Kuzey Kıbrıs yönetimi, Pazartesi günü yaptığı açıklamada, Birleşmiş Milletler'e ait bir helikopterin hava sahasına girdiğinde ısrar etti. Söz konusu iddia, helikopterin uçuşu boyunca sadece iki taraf arasındaki tampon bölgede kaldığını savunan BM'nin açıklamasıyla çelişti.",
+    "Kuzey Kıbrıs Dışişleri Bakanlığı, Birleşmiş Milletler Kıbrıs Barış Gücü'nün (UNFICYP) helikopterin hava sahasına girmediğine dair açıklamasının 'yanıltıcı' olduğunu ve 'gerçeği yansıtmayan iddialar içerdiğini' öne sürdü. Bakanlık, kamuoyunu şeffaf bir şekilde bilgilendirmek amacıyla 'somut görsel kanıtlar ve ilgili yetkili makamlardan elde edilen uçuş koordinatlarını' içeren bir video yayınladı.",
+    "Yayınlanan videoda, bir radar ekranı ve Ercan Havalimanı'ndan kalkan uçakların rotasına doğru, Yeşil Hat'tın kuzeyine hafifçe sapan beyaz bir işaret görülüyor. UNFICYP ise konuyla ilgili pozisyonunun değişmediğini belirterek, helikopterin uçuş boyunca tampon bölge içerisinde kaldığını ve aksini iddia eden raporların yanlış olduğunu yineledi.",
+    "Kuzey Kıbrıs Dışişleri Bakanlığı, helikopterin hava sahasını ihlal ederek Ercan Havalimanı pistinin batısında uçuş güvenliğini tehlikeye attığını savundu. Bakanlık, UNFICYP yetkililerine yıllardır tüm uçuş operasyonlarının Ercan Hava Trafik Kontrol Merkezi ile koordine edilmesi gerektiği konusunda uyarılarda bulunduklarını, ancak helikopterin acil durum telsiz çağrılarına yanıt vermediğini belirtti.",
+    "Bakanlık, helikopterin eylemlerini 'sorumsuz ve kabul edilemez' olarak nitelendirerek, bu durumun sivil havacılık güvenliğini ve yolcuların hayatını doğrudan tehlikeye attığını ifade etti. Açıklamada, UNFICYP'in ihlali reddetmesinin havacılık kurallarını hiçe saydığını gösterdiği ve egemenlik haklarına yönelik bu tür ihlallerin hiçbir koşulda kabul edilemeyeceği vurgulandı.",
+    "Kuzey Kıbrıs Bayındırlık ve Ulaştırma Bakanlığı ise helikopterin saat 08.00'de pistin batısında tespit edildiğini ve bu nedenle Antalya'ya gidecek bir AJet uçağının kalkışının gecikerek saat 10.00'dan sonra gerçekleştiğini açıkladı. Ancak, İstanbul'dan gelen bir Türk Hava Yolları uçağının saat 08.11'de aynı piste iniş yapmış olması, AJet uçağındaki gecikmenin helikopterden kaynaklanmadığı ihtimalini güçlendirdi.",
+    "Hava Trafik Kontrolörleri Sendikası Başkanı Kürşad Hüdaverdioglu, olayın saat 09.00 civarında gerçekleştiğini ve AJet uçağının yaklaşık 15 dakika pistte bekletildikten sonra aprona geri döndüğünü belirtti. Ercan Havalimanı'nda konuşlu altı F-16 savaş uçağından birinin kısa süre sonra kalkış yapması ise Hüdaverdioglu tarafından 'tamamen zamanlama meselesi' olarak değerlendirildi ve bunun bir eğitim uçuşu olduğu ifade edildi.",
+    "Ulusal Birlik Partisi (UBP) ve Demokrat Parti (DP) koalisyonundan oluşan mevcut Kuzey Kıbrıs yönetimi, Salı günü görevi bırakarak yerini Cumhuriyetçi Türk Partisi (CTP) ve Toplumcu Demokrasi Partisi (TDP) koalisyonuna devredecek."
+   ],
+   "n": [
+    "Kuzey Kıbrıs hava sahası üzerindeki uçuş güvenliği ve egemenlik tartışmalarının diplomatik gerilimi artırması.",
+    "BM Barış Gücü ile yerel yönetim arasındaki koordinasyon eksikliğinin sivil havacılık operasyonlarına etkisi.",
+    "Siyasi geçiş döneminde yaşanan bu tür olayların taraflar arasındaki güven ilişkisine yansıması."
+   ],
+   "t": "2026-12-28T15:46:20.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/07/IMG_8270.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-cq4aqi"
+   ]
+  },
+  {
+   "id": "gn-1si2qs",
+   "kat": "Güney",
+   "b": "Polisten dolandırıcılık uyarısı: Cihaz ve banka hesaplarına erişim tehlikesi",
+   "s": "Güney Kıbrıs polisi, vatandaşları telefon ve internet üzerinden gerçekleştirilen dolandırıcılık girişimlerine karşı uyardı.",
+   "p": [
+    "Güney Kıbrıs Polisi, vatandaşları hedef alan yeni bir telefon ve elektronik dolandırıcılık yöntemi konusunda acil bir uyarı yayınladı. Dolandırıcıların, uzaktan erişim uygulamalarını kullanarak vatandaşların elektronik cihazlarına ve banka hesaplarına sızmaya çalıştığı belirtildi.",
+    "Söz konusu şahıslar, kurbanlarını telefonla arayarak çeşitli bahaneler öne sürüyor veya gerçek durumları istismar ederek güven kazanmaya çalışıyor. Bu yöntemle kurbanlarını ikna eden dolandırıcılar, bilgisayarlarına veya mobil cihazlarına belirli uzaktan erişim uygulamalarını yüklemeleri için yönlendiriyor.",
+    "Uygulamaların yüklenmesiyle birlikte dolandırıcılar, kurbanın cihazını uzaktan kontrol etme imkanı elde ediyor. Bu erişim sayesinde kişisel verilere ve bankacılık uygulamalarına ulaşan şahıslar, yetkisiz işlemler gerçekleştirerek vatandaşların paralarını çalıyor.",
+    "Polis, vatandaşların bu tür durumlara karşı dikkatli olmaları gerektiğini vurgulayarak bazı kritik tavsiyelerde bulundu. Tanımadığınız kişilerin talimatıyla uzaktan erişim uygulaması yüklemeyin ve üçüncü şahısların cihazlarınızın kontrolünü ele geçirmesine izin vermeyin.",
+    "Şifrelerinizi, tek kullanımlık şifreleri (OTP), banka hesap bilgilerinizi veya ödeme kartı detaylarınızı kimseyle paylaşmayın. Arayan kişinin kimliğinden ve güvenilirliğinden emin değilseniz, para transferi veya bankacılık işlemi yapma talimatlarını kesinlikle yerine getirmeyin.",
+    "Şüpheli bir arama aldığınızda görüşmeyi sonlandırın ve arayan kişinin temsil ettiğini iddia ettiği kurumla, yalnızca resmi iletişim kanallarını kullanarak doğrudan iletişime geçin. Eğer bir uygulama yüklediyseniz veya cihazınıza erişildiğinden şüpheleniyorsanız, internet bağlantınızı derhal kesin, bankanızla irtibata geçin ve durumu polise bildirin."
+   ],
+   "n": [
+    "Dolandırıcıların uzaktan erişim yazılımlarını kullanarak banka hesaplarını boşaltması ciddi bir finansal güvenlik riski oluşturuyor.",
+    "Resmi kurumların uyarılarını dikkate almak, kişisel verilerin korunması ve maddi kayıpların önlenmesi açısından hayati önem taşıyor."
+   ],
+   "t": "2026-12-28T15:42:39.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/11/diadiktiaki-apati-e1793891214687.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1si2qs"
+   ]
+  },
+  {
+   "id": "gn-m49mn0",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta telefon dolandırıcılığı uyarısı: Banka hesaplarınıza erişebilirler",
+   "s": "Polis, telefonla ulaşıp uzaktan erişim uygulamaları yükleten dolandırıcılara karşı vatandaşları uyardı.",
+   "p": [
+    "Güney Kıbrıs polisi, son dönemde artış gösteren telefon ve internet dolandırıcılığı vakalarına karşı halkı dikkatli olmaya çağırdı. Dolandırıcıların, vatandaşların elektronik cihazlarına ve banka hesaplarına sızmak için uzaktan erişim uygulamalarını kullandığı belirtildi.",
+    "Dolandırıcılar, kurbanlarıyla telefon üzerinden iletişime geçerek çeşitli bahanelerle veya gerçekçi görünen sorunlardan bahsederek güven kazanmaya çalışıyor. Bu aşamadan sonra kurbanları, bilgisayarlarına veya mobil cihazlarına belirli uzaktan erişim uygulamalarını yüklemeye ikna ediyorlar.",
+    "Uygulamaların kurulumuyla birlikte dolandırıcılar, kurbanın cihazını uzaktan kontrol etme yetkisi kazanıyor. Bu sayede kişisel verilere ve bankacılık uygulamalarına erişen şahıslar, yetkisiz işlemler gerçekleştirerek para çalıyor.",
+    "Polis, vatandaşların tanımadıkları kişilerin yönlendirmesiyle uzaktan erişim uygulaması yüklememeleri gerektiğini vurguladı. Ayrıca, üçüncü şahısların cihazlara uzaktan erişim sağlamasına izin verilmemesi ve şifreler, tek kullanımlık kodlar (OTP) veya kart bilgilerinin kimseyle paylaşılmaması gerektiği hatırlatıldı.",
+    "Şüpheli bir arama durumunda görüşmenin hemen sonlandırılması ve ilgili kurumla resmi iletişim kanalları üzerinden irtibata geçilmesi tavsiye ediliyor. Hiçbir yasal kurumun veya bankanın, hizmet vermek amacıyla cihazınıza uzaktan erişim sağlamaya ihtiyaç duymadığı özellikle belirtildi.",
+    "Eğer bir uygulama yüklendiğinden şüpheleniliyorsa veya cihazın kontrolünün başkasına geçtiği düşünülüyorsa, cihazın internet bağlantısının derhal kesilmesi gerekiyor. Bu durumda vakit kaybetmeden banka ile iletişime geçilmeli ve polise bilgi verilmelidir."
+   ],
+   "n": [
+    "Dolandırıcıların uzaktan erişim uygulamalarıyla banka hesaplarını boşaltma yöntemine karşı korunma yollarını öğrenmek.",
+    "Resmi kurumların hiçbir zaman uzaktan erişim talep etmeyeceği bilgisini edinerek güvenliğinizi sağlamak."
+   ],
+   "t": "2026-12-28T15:38:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580910/apati_pliromes.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-m49mn0"
+   ]
+  },
+  {
+   "id": "gn-upfyzz",
+   "kat": "Güney",
+   "b": "Limasol-Baf otoyolunda trafik normale döndü",
+   "s": "Limasol-Baf otoyolunun Tsirio çıkışında meydana gelen trafik kazasının ardından kapanan şerit yeniden trafiğe açıldı.",
+   "p": [
+    "Limasol-Baf otoyolunun Tsirio çıkışında meydana gelen trafik kazası nedeniyle bir süreliğine trafiğe kapatılan sol şerit, yapılan çalışmaların ardından yeniden ulaşıma açıldı. Bölgedeki araç trafiğinin artık normal seyrinde ilerlediği bildirildi.",
+    "Kazanın, bir beton mikseri ile başka bir aracın çarpışması sonucu meydana geldiği belirtildi. Olayın ardından güvenlik önlemleri kapsamında otoyolun ilgili şeridi geçici olarak trafiğe kapatılmıştı.",
+    "Yetkililerden yapılan açıklamada, söz konusu trafik kazasında herhangi bir yaralanma olayının yaşanmadığı ifade edildi. Kazanın maddi hasarla atlatılması bölgedeki trafik akışının kısa sürede normale dönmesine olanak sağladı.",
+    "Polis ekipleri, trafiğin yeniden açılmasının ardından sürücülere yönelik uyarılarda bulundu. Sürücülerin dikkatli olmaları ve güvenli takip mesafesini korumaları gerektiği önemle hatırlatıldı."
+   ],
+   "n": [
+    "Limasol-Baf otoyolunu kullanan sürücülerin trafik akışının normale döndüğü konusunda bilgilendirilmesi.",
+    "Bölgedeki trafik güvenliği ve kaza sonrası alınması gereken önlemlerin hatırlatılması."
+   ],
+   "t": "2026-12-28T15:30:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580909/highway_resized.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-upfyzz"
+   ]
+  },
   {
    "id": "gn-18prdm2",
    "kat": "Güney",
@@ -5147,101 +5244,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1ekisxy"
-   ]
-  },
-  {
-   "id": "gn-1ygg8gq",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'taki Merkez Cezaevi'nde yeni dönem: Ziyaret ve iletişim hakları genişletildi",
-   "s": "Rum Yönetimi Adalet Bakanlığı, cezaevlerindeki yaşam koşullarını iyileştirmek ve mahkumların topluma kazandırılmasını sağlamak amacıyla bir dizi yeni düzenlemeyi hayata geçirdi.",
-   "p": [
-    "Rum Yönetimi Adalet Bakanlığı, Merkez Cezaevi'nin işleyişinde modern, güvenli ve insani bir sistem oluşturmak amacıyla önemli değişikliklere gittiğini duyurdu. Bakanlık, cezaevinin sadece bir tutukevi değil, gerçek anlamda bir ıslah merkezi olması gerektiğini vurgulayarak, kurumun isminin 'Islah Kurumu' olarak değiştirilmesini önerdi. Yeni yönetim, Bakan ile yakın iş birliği içinde haftalık toplantılar ve sürekli denetimlerle bu dönüşüm sürecini koordine ediyor.",
-    "14 Aralık itibarıyla mahkumların yaşam koşullarında iyileştirmeler yapıldı. Aylık ziyaret hakkı altıdan sekize çıkarılırken, ziyaret saatleri ve telefonla görüşme süreleri genişletildi; ayrıca aile etkinliklerine yeniden başlanması kararlaştırıldı. Güvenlik prosedürlerine uygun olarak, mahkumların hücre dışında geçirdikleri günlük süre deneme amaçlı olarak iki saat artırıldı.",
-    "Sağlık hizmetlerine erişim de güçlendirildi. Mahkumların hastanelere sevki için yapılan refakat işlemleri artırılırken, cezaevi revirinin olanaklarının geliştirilmesi hedefleniyor. Cezaevindeki aşırı yoğunluğu azaltmak amacıyla denetimli serbestlik kurumunun daha etkin çalışması için gözetim hizmetleri güçlendiriliyor; yasal şartları taşıyan mahkumların tahliyesi için süreçler hızlandırılıyor.",
-    "Yeni yıl ile birlikte mahkumların tahliye sonrası iş bulmalarına yardımcı olacak mesleki eğitim atölyelerinin faaliyete geçmesi planlanıyor. Güvenlik tarafında ise yasaklı maddelerin tespitine yönelik ani baskınlar sıklaştırıldı ve yasa dışı faaliyetlerle mücadele kapsamında Rum Polisi ile iş birliği artırıldı. 18 Aralık'ta, Rum Yönetimi Adalet Bakanlığı'nın girişimi ve Kıbrıs Üniversitesi iş birliğiyle hazırlanan eğitim programını tamamlayan 44 yeni gardiyan mezun oldu; ayrıca 60 yeni gardiyan pozisyonu için ilan açıldı.",
-    "Bakanlık, cezaevindeki aşırı kalabalık ve altyapının eskimiş olmasının hala ciddi sorunlar teşkil ettiğini kabul ediyor. Yeni bir ıslah kurumu inşa edilmesinin hükümetin öncelikleri arasında yer aldığı belirtilse de, mevcut tesislerin işleyişindeki iyileştirmelerin yeni binaların tamamlanmasını beklemeden devam edeceği vurgulandı."
-   ],
-   "n": [
-    "Mahkumların topluma yeniden kazandırılması için eğitim ve sosyal hakların artırılması, cezaevi içi güvenliği ve rehabilitasyon sürecini doğrudan etkiliyor.",
-    "Aşırı kalabalık ve altyapı sorunlarına rağmen, cezaevi yönetimindeki bu yapısal değişiklikler insan hakları standartlarını yükseltmeyi hedefliyor.",
-    "Gardiyan kadrosunun güçlendirilmesi ve yeni eğitim programları, cezaevi güvenliğinin ve disiplininin profesyonelleşmesi açısından kritik önem taşıyor."
-   ],
-   "t": "2026-12-27T09:31:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580415/kentrikes_filakes.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1ygg8gq"
-   ]
-  },
-  {
-   "id": "gn-rfb67b",
-   "kat": "Güney",
-   "b": "Polis Hrisohus'taki Noel köyüne saldırı",
-   "s": "Güney Kıbrıs'ın Polis Hrisohus bölgesinde kurulan Noel köyü vandalların hedefi oldu. Belediye Başkan Yardımcısı Yorgos Yorgiu, kamu malına verilen zarara tepki göstererek halkı duyarlı olmaya çağırdı.",
-   "p": [
-    "Polis Hrisohus'ta kurulan Noel köyü, kimliği belirsiz kişi veya kişilerin saldırısına uğradı. Bölgedeki Noel süslemelerine ve alana zarar veren vandallar, yerel halkın tepkisini çekti.",
-    "Olayın ardından açıklamalarda bulunan Belediye Başkan Yardımcısı Yorgos Yorgiu, pazar günü yaptığı çağrıda kamu mallarına karşı daha fazla saygı gösterilmesi gerektiğini vurguladı. Yorgiu, yaşanan bu durumun ilk olmadığını belirterek, artık bunun \"münferit bir mesele olarak ele alınamayacağını\" ifade etti.",
-    "Belediye Başkan Yardımcısı, bölge halkının toplum için \"güzel bir şey\" yaratmak adına büyük bir emek ve zaman harcadığını hatırlattı. Yorgiu, \"Bazı insanların kimseyi düşünmeden bu çabayı yok etmesi gerçekten çok üzücü\" şeklinde konuştu.",
-    "Söz konusu eylemlerin bölgeye, orada yaşayan sakinlere ve ortak fayda için yapılan çalışmalara karşı \"saygısızlık\" göstergesi olduğunu belirten Yorgiu, bu tür davranışlara karşı halkın tavır alması gerektiğini dile getirdi. Yorgiu, \"Vatandaşlar, korumaya istekli olmadıkları bir kasabanın çekici ve canlı olmasını talep edemezler\" dedi.",
-    "Açıklamasının sonunda sorumluluk vurgusu yapan Yorgos Yorgiu, \"Topraklarımıza saygı duymak hepimizin ortak sorumluluğudur\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Kamu malına verilen zararın toplumsal huzuru ve ortak yaşam alanlarını nasıl olumsuz etkilediğini gözler önüne seriyor.",
-    "Yerel yönetimlerin halkın emeğiyle oluşturduğu projelerin korunması konusunda toplumsal farkındalık ihtiyacını ortaya koyuyor."
-   ],
-   "t": "2026-12-27T09:23:51.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/untitled_design_42.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-rfb67b"
-   ]
-  },
-  {
-   "id": "gn-da43jn",
-   "kat": "Güney",
-   "b": "Limasol'da müzikli eğlence merkezine kundaklama: 55 yaşındaki şüpheli tutuklandı",
-   "s": "Limasol'da bir müzikli eğlence merkezinin dış kısmında meydana gelen kundaklama olayıyla ilgili 55 yaşındaki bir kişi gözaltına alındı.",
-   "p": [
-    "Limasol'da gerçekleşen kundaklama olayıyla bağlantılı olarak 55 yaşındaki bir şahıs, bugün sabahın erken saatlerinde çıkarılan mahkeme emri doğrultusunda tutuklanarak gözaltına alındı. Şüphelinin, olayla ilgili yürütülen soruşturmayı kolaylaştırmak amacıyla tutuklu kalacağı belirtildi.",
-    "Olay, 25 Aralık tarihinde sabah saat 05.30 sularında meydana geldi. Limasol'daki bir müzikli eğlence merkezinin dış kısmında yangın çıktığına dair yetkililere ihbar ulaştı.",
-    "İhbar üzerine olay yerine intikal eden polis ve itfaiye ekipleri, yangının yanıcı madde kullanılarak kasıtlı bir şekilde çıkarıldığını tespit etti. Yapılan incelemeler sonucunda, eğlence merkezinin dış cephesinde maddi hasar oluştuğu belirlendi.",
-    "Soruşturma kapsamında elde edilen tanık ifadeleri ve deliller, 55 yaşındaki şüpheliyi işaret etti. Bu ifadeler ve kanıtlar doğrultusunda şahıs hakkında mahkeme tarafından tutuklama emri çıkarıldı.",
-    "Gözaltına alınan 55 yaşındaki şüpheli, bugün sabah saatlerinde Limasol Bölge Mahkemesi'ne çıkarıldı. Mahkeme, şüphelinin beş gün süreyle tutuklu kalmasına karar verdi.",
-    "Limasol Polis Müdürlüğü'ne bağlı Adli Soruşturma Birimi (TAE) tarafından olayla ilgili yürütülen geniş çaplı incelemeler devam ediyor."
-   ],
-   "n": [
-    "Bölgedeki işletmelere yönelik güvenlik tehditlerinin ve kundaklama olaylarının artış göstermesi, kamu güvenliği açısından endişe yaratıyor.",
-    "Yargı sürecinin başlamasıyla birlikte, işletme sahiplerinin daha önce aldığı tehditlerin olayla bağlantısının olup olmadığı netleşecek."
-   ],
-   "t": "2026-12-27T09:21:11.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/06/astinomia-peripolika-arxeio.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-da43jn"
-   ]
-  },
-  {
-   "id": "gn-o0jzv4",
-   "kat": "Güney",
-   "b": "Limasol'da bir eğlence merkezinde kundaklama: 55 yaşındaki şüpheliye 5 gün tutukluluk",
-   "s": "Limasol'da bir müzik ve dans merkezinin dış kısmında meydana gelen kundaklama olayıyla ilgili 55 yaşındaki bir şahıs gözaltına alındı.",
-   "p": [
-    "Limasol'da bulunan bir müzik ve dans merkezinde meydana gelen kundaklama olayıyla ilgili yürütülen soruşturma kapsamında 55 yaşındaki bir erkek şahıs tutuklandı. Söz konusu şahıs, polisin yürüttüğü soruşturmayı kolaylaştırmak amacıyla gözaltına alındı.",
-    "Olay, 25 Aralık günü sabah saat 05.30 sularında meydana geldi. Müzik ve dans merkezinin dışında bir yangın çıktığına dair ihbar alınması üzerine bölgeye polis ve itfaiye ekipleri sevk edildi.",
-    "Yapılan incelemeler sonucunda yangının yanıcı madde kullanılarak kasten çıkarıldığı tespit edildi. Olayın ardından mekanın dış kısmında maddi hasar meydana geldiği belirlendi.",
-    "Soruşturma sürecinde 55 yaşındaki şahıs aleyhine tanıklıklar ortaya çıktı. Bu kanıtlar doğrultusunda şüpheli hakkında mahkeme tarafından tutuklama emri çıkarıldı.",
-    "Sabahın erken saatlerinde tutuklanan şüpheli, Limasol Kaza Mahkemesi'ne çıkarıldı. Mahkeme, şahsın beş gün süreyle tutuklu kalmasına hükmetti.",
-    "Limasol Polis Müdürlüğü'ne bağlı ekipler, kundaklama olayıyla ilgili soruşturmayı derinleştirerek sürdürüyor."
-   ],
-   "n": [
-    "Eğlence merkezlerine yönelik düzenlenen bu tür saldırılar, bölgedeki ticari işletmelerin güvenliği açısından endişe yaratıyor.",
-    "Kasten yangın çıkarma suçunun yargı süreci, benzer suçların önlenmesi adına kamuoyu tarafından yakından takip ediliyor."
-   ],
-   "t": "2026-12-27T09:21:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580412/fylakh_syllhpsh_keli.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-o0jzv4"
    ]
   }
  ]
