@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-28T11:08:48.271Z",
+ "guncel": "2026-12-28T11:20:56.211Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-yx04z4",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta barajlarda doluluk oranı arttı",
+   "s": "Son günlerde etkili olan yağışlar Güney Kıbrıs'taki barajlara can suyu oldu. İki baraj taşarken, toplam doluluk oranı yüzde 38,1'e yükseldi.",
+   "p": [
+    "Güney Kıbrıs'ta son günlerde etkili olan yağışlar, barajlardaki su seviyelerini önemli ölçüde artırdı. 28 Aralık Pazartesi günü itibarıyla barajların toplam doluluk oranı yüzde 38,1 seviyesine ulaştı. Şu ana kadar iki baraj taşarken, bir barajın daha taşma noktasına geldiği ve önümüzdeki saatlerde daha fazla su girişi beklendiği bildirildi.",
+    "Son beş gün içerisinde barajlara 1,77 milyon metreküp su girişi oldu ve toplam stok 114,4 milyon metreküpe çıktı. Geçtiğimiz Çarşamba günü yüzde 37,4 olan doluluk oranı, 1 Ekim'den bu yana toplam 12,062 milyon metreküplük bir artış kaydetti. Geçen yılın aynı döneminde doluluk oranı sadece yüzde 10,2 iken, stok miktarı 30,6 milyon metreküpte kalmıştı.",
+    "Su İşleri Dairesi İdari Mühendisi Aleksios Frangeskou, Aralık ayı toplam su girişinin şu ana kadar 7,9 milyon metreküp olduğunu belirtti. Aralık ayı için tarihsel ortalamanın 10 milyon metreküp civarında olduğunu ifade eden Frangeskou, hafta sonuna kadar bu rakama ulaşılacağını veya aşılacağını öngördüklerini dile getirdi. Son 24 saatte tüm baraj havzalarında kayda değer yağışlar ölçüldü; en yüksek yağış miktarı Kouris Barajı havzasında kaydedildi.",
+    "Pazar sabahı itibarıyla iki milyon metreküp kapasiteli Klirou Barajı taşarken, Kalopanayiotis Barajı'nda da taşma süreci devam ediyor. Frangeskou, şu ana kadar sadece bu iki barajın taştığını, Pomos Barajı'nın ise taşmaya çok yakın olduğunu açıkladı. Ancak bu barajların küçük kapasiteli olduğunu belirten yetkili, büyük barajlardaki durumun farklı olduğunu vurguladı.",
+    "Lefkara, Dipotamos ve Kalavasos barajlarında doluluk oranı yaklaşık yüzde 20 seviyesindeyken, Kouris, Asprokremmos ve Evretou barajlarında bu oran yüzde 40'a yaklaşıyor. Büyük barajlarda taşma gerçekleşmesi için hala önemli bir mesafe olduğunu belirten Frangeskou, Ocak, Şubat ve Mart aylarında benzer yağış düzeni devam ederse toplam doluluk oranının yüzde 50'yi aşabileceğini ifade etti.",
+    "Frangeskou, yüzde 50'lik bir doluluk oranının gelecek yılın su ihtiyaçlarını karşılamak adına bir güvenlik sağlayacağını ancak su yönetiminde gevşemeye gidilmesine veya tarıma ek su tahsisine izin vermeyeceğini belirtti. Yetkili, \"Bu oran, sadece gelecek yılın ihtiyaçlarını karşılama güvenliğine sahip olduğumuz bir seviyedir\" değerlendirmesinde bulundu."
+   ],
+   "n": [
+    "Barajlardaki doluluk oranlarının geçen yıla göre ciddi artış göstermesi, bölgenin su güvenliği açısından kritik bir gelişme olarak öne çıkıyor.",
+    "Su İşleri Dairesi'nin açıklamaları, tarımsal sulama ve genel su tüketimi planlamaları konusunda halkın ve üreticilerin beklentilerini netleştiriyor."
+   ],
+   "t": "2026-12-28T11:18:36.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/fragmata-me-nero-768x576-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-yx04z4"
+   ]
+  },
+  {
+   "id": "gn-ug00s8",
+   "kat": "Güney",
+   "b": "Farkında olmadan parasetamol alıyor olabilir misiniz?",
+   "s": "Solunum yolu enfeksiyonlarının arttığı bu dönemde, farklı ilaçların aynı etken maddeyi içermesi ciddi sağlık risklerine yol açabiliyor.",
+   "p": [
+    "Baş ağrısı için bir ağrı kesici, soğuk algınlığı için bir toz ilaç ve ateş düşürmek için başka bir ürün. Bu üç farklı ürün, aslında aynı etken madde olan parasetamolden oluşuyor olabilir.",
+    "Solunum yolu enfeksiyonlarının yaygınlaştığı bu günlerde, semptomları hafifletmek amacıyla kullanılan ilaçların eş zamanlı tüketimi konusunda dikkatli olunması gerekiyor. Uzmanlar, bilinçsiz ilaç kullanımının sağlık üzerinde yaratabileceği olumsuz etkilere karşı uyarıyor.",
+    "Amerikan Gıda ve İlaç Dairesi (FDA) tarafından yapılan açıklamaya göre, parasetamol yüzlerce farklı ilaçta ya tek başına ya da başka maddelerle kombine edilmiş şekilde yer alıyor. Bu durum, hastaların farkında olmadan yüksek dozda parasetamol almasına neden olabiliyor.",
+    "İçerisinde parasetamol bulunan farklı ilaçların aynı anda kullanılması, kazara aşırı doz alımına ve bunun sonucunda ciddi karaciğer hasarına yol açabiliyor. İngilizce ambalajlarda bu madde 'acetaminophen' veya 'APAP' olarak da belirtilebiliyor.",
+    "Karaciğer hastalığı olan bireylerin bu konuda çok daha dikkatli olması gerektiği vurgulanıyor. Çocuklarda ise dozaj; yaşa, vücut ağırlığına ve kullanılan ilacın özel talimatlarına göre belirlenmelidir.",
+    "Eğer tavsiye edilenden daha fazla miktarda parasetamol alındıysa, kişi kendini iyi hissetse dahi derhal tıbbi yardım almalıdır. Aşırı dozun belirtileri hemen ortaya çıkmayabilir ve gecikmeli olarak görülebilir."
+   ],
+   "n": [
+    "Farklı ilaçların aynı etken maddeyi içermesi sonucu oluşabilecek aşırı doz riskini önlemek.",
+    "Karaciğer hasarı gibi ciddi sağlık sorunlarına karşı bilinçli ilaç kullanımını teşvik etmek.",
+    "İlaç ambalajlarındaki farklı terminolojileri (acetaminophen/APAP) tanıyarak yanlış kullanımı engellemek."
+   ],
+   "t": "2026-12-28T11:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/xapia-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-ug00s8"
+   ]
+  },
+  {
+   "id": "gn-1xo94le",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta elektrik faturaları mayıs ayından bu yana yüzde 28 oranında arttı",
+   "s": "Kıbrıs Elektrik Kurumu (EAC), elektrik faturalarındaki artışın nedenini İran'daki savaş kaynaklı uluslararası yakıt fiyatlarındaki yükseliş olarak açıkladı.",
+   "p": [
+    "Kıbrıs Elektrik Kurumu (EAC) tarafından pazartesi günü yapılan açıklamada, Güney Kıbrıs'taki elektrik faturalarının mayıs ayından bu yana yüzde 28,1 oranında artış gösterdiği duyuruldu. Kurum, bu fiyat artışının temel sebebinin İran'daki savaşın etkisiyle küresel piyasalarda yükselen yakıt fiyatları olduğunu belirtti.",
+    "Tüketicilere şeffaf ve kapsamlı bilgi sunmayı amaçlayan kurum, mayıs ve aralık 2026 dönemlerini kapsayan detaylı bir maliyet karşılaştırması paylaştı. Bu çalışma, uluslararası enerji krizinin hanehalkı bütçeleri üzerindeki doğrudan etkisini gözler önüne serdi.",
+    "EAC verilerine göre, yakıt maliyetlerinde yüzde 40 oranında bir artış yaşanmasına rağmen, elektrik faturalarına yansıyan artış yüzde 28,1 seviyesinde kaldı. Kurum, faturalardaki bu değişimin tamamen uluslararası yakıt maliyetlerindeki yükselişten kaynaklandığını vurguladı.",
+    "İki aylık dönemde 800 kilovat saat (kWh) elektrik tüketen bir hane üzerinden yapılan hesaplamaya göre, vergiler ve harçlar dahil toplam maliyet mayıs ayında kWh başına yaklaşık 27 sent iken, aralık ayında 35 sente yükseldi. Bu durum, aynı miktarda elektrik tüketen bir hanenin faturasının 217,10 Euro'dan 278,01 Euro'ya çıkmasına neden oldu.",
+    "Kurum, elektrik üretimi için satın alınan yakıtın ton fiyatının 702 Euro'dan 983 Euro'ya çıktığını ve bunun yüzde 40'lık bir artışa denk geldiğini belirtti. Bu maliyet artışının bir sonucu olarak, faturalardaki yakıt ayarlama ücreti mayıs ayında kWh başına 2,38 sent iken, aralık ayında 9,63 sente ulaşarak dört katından fazla artış gösterdi.",
+    "EAC ayrıca, Güney Kıbrıs'ın diğer ülkelerin elektrik şebekeleriyle herhangi bir bağlantısı bulunmayan, tamamen izole bir elektrik sistemine sahip tek Avrupa Birliği üyesi ülke olmaya devam ettiğini hatırlattı."
+   ],
+   "n": [
+    "İran'daki savaşın küresel enerji piyasaları ve Güney Kıbrıs'taki hanehalkı ekonomisi üzerindeki doğrudan etkisini ortaya koymaktadır.",
+    "Güney Kıbrıs'ın enerji alanındaki dışa bağımlılığı ve izole elektrik şebekesinin maliyetler üzerindeki kırılganlığını göstermektedir."
+   ],
+   "t": "2026-12-28T11:08:19.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/electricity-bill.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1xo94le"
+   ]
+  },
   {
    "id": "gn-1wq6r81",
    "kat": "Güney",
@@ -5149,78 +5222,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1ci6kl5"
-   ]
-  },
-  {
-   "id": "gn-1p6s096",
-   "kat": "Güney",
-   "b": "Otomotiv sektörü büyük bir hızla değişiyor",
-   "s": "Elektrikli araçlara geçiş, yapay zeka entegrasyonu ve yeni düzenlemeler otomotiv sektöründe köklü bir dönüşümü beraberinde getiriyor.",
-   "p": [
-    "Otomotiv dünyası; temiz enerjiye geçiş, yapay zekanın entegrasyonu, araç fonksiyonlarının dijitalleşmesi ve yeni iş modellerinin gelişimiyle birlikte değer zincirinde büyük bir değişim yaşıyor. İçten yanmalı motorların hakimiyetinden bir asır sonra otomobil; bir ulaşım aracı olmanın ötesine geçerek teknolojik bir platforma ve ekonomik faaliyetin merkezindeki bir ürüne dönüşüyor. Güney Kıbrıs'ta da özel araçların günlük ulaşımda temel araç olması nedeniyle bu gelişmeler hem ekonomik hem de sosyal açıdan büyük önem taşıyor.",
-    "Avrupa Birliği'nin çevre hedefleri ve emisyon sınırlama politikaları, otomotiv sektörünün geleceğini doğrudan şekillendiriyor. 29 Kasım 2026 tarihinde binek otomobiller ve hafif ticari araçlar için yürürlüğe giren yeni Euro 7 standardı, düzenleyici çerçeveyi genişletti. Bu yeni standart; frenlerden kaynaklanan partikül emisyonları, lastik aşınması ve batarya dayanıklılığı gibi kriterleri de kapsayarak aracın çevresel değerlendirmesini egzoz emisyonlarının ötesine taşıdı.",
-    "Güney Kıbrıs için sürdürülebilir mobiliteye geçiş süreci, sadece geleneksel araçların elektrikli olanlarla değiştirilmesinden ibaret değil. Bu süreç; toplu taşımanın daha verimli kullanılması, akıllı altyapıların geliştirilmesi, yol güvenliğinin artırılması ve trafik yönetiminin iyileştirilmesini gerektiriyor. Ayrıca şarj istasyonlarının kurulumu, yenilenebilir enerji kaynakları, batarya geri dönüşümü, yazılım geliştirme, teknik eğitim ve filo yönetimi gibi alanlarda yeni iş fırsatları doğuyor.",
-    "Güney Kıbrıs pazarındaki en dikkat çekici değişim, hibrit araçların yükselişi olarak öne çıkıyor. 2026 yılının ilk on bir ayında hibrit araçların binek otomobil kayıtları içerisindeki payı yüzde 54,2 seviyesine ulaştı. Aynı dönemde benzinli araçların payı 2025 yılındaki yüzde 42,3 seviyesinden yüzde 33,8'e gerilerken, dizel araçların payı ise yüzde 7,9'a düştü.",
-    "Bu veriler, Güney Kıbrıs'ta elektrifikasyona geçişin öncelikli olarak tam elektrikli araçlar üzerinden gerçekleşmediğini gösteriyor. Birçok tüketici için geleneksel hibrit araçlar, dışarıdan şarj gerektirmeyen yapıları ve yakıt tüketimini azaltma avantajlarıyla pratik bir ara çözüm sunuyor. Şarj edilebilir hibrit araçlar (plug-in hybrids) ise günlük kısa mesafelerde elektrikli sürüş imkanı sağlarken, uzun yollarda geleneksel motoru kullanarak esneklik sunuyor; ancak bu araçların çevresel ve ekonomik faydaları, kullanım alışkanlıklarına ve düzenli şarj edilmelerine bağlı kalmaya devam ediyor."
-   ],
-   "n": [
-    "Euro 7 standartlarının yürürlüğe girmesiyle araç sahiplerini ve sektörü bekleyen yeni teknik zorunluluklar hakkında bilgi verir.",
-    "Güney Kıbrıs otomobil pazarındaki hibrit araç hakimiyetini ve tüketici tercihlerindeki değişimi güncel verilerle ortaya koyar.",
-    "Sürdürülebilir ulaşım dönüşümünün sadece araç değişimi değil, altyapı ve yeni iş kolları açısından sunduğu fırsatları açıklar."
-   ],
-   "t": "2026-12-27T04:13:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/07/ilektrika-aytokinita-ilektrokinisi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1p6s096"
-   ]
-  },
-  {
-   "id": "gn-dgmip1",
-   "kat": "Güney",
-   "b": "Başpiskopos Yeoryios: Sınır kapılarını açarak Türkiye'nin oyununa geliyoruz",
-   "s": "Kıbrıs Kilisesi Başpiskoposu Yeoryios, yeni sınır kapılarının açılmasının Türkiye'nin stratejik hedeflerine hizmet ettiğini belirterek, Kıbrıs sorununda izlenen rotanın değişmesi gerektiğini savundu.",
-   "p": [
-    "Kıbrıs Kilisesi Başpiskoposu Yeoryios, Türkiye'nin Kıbrıs üzerindeki kalıcı hedeflerine karşı uyarılarda bulunarak, Rum liderliğine ve halkına bu tehlikeyi bertaraf etmek için gerekli önlemleri alma çağrısında bulundu. Başpiskopos, Ankara'nın yönetimde kimin olduğundan bağımsız olarak adayı geri alma hedefinden vazgeçmediğini öne sürdü.",
-    "Sınır kapılarının açılmasına yönelik eleştirilerde bulunan Yeoryios, işgal altındaki bölgelerde Noel günü dahi ayin yapılmasına izin verilmediği bir ortamda, kapıların açılmasının Türkiye'nin oyununa hizmet ettiğini belirtti. Atienu (Athienou) bölgesindeki yeni sınır kapısı açılışına da karşı çıkan Başpiskopos, kendisinin bu kapıyı asla kullanmayacağını ifade etti. Atienu halkının bu yolla günlük olarak işgali kabullenmeye zorlandığını savunan Yeoryios, bu durumun Türkiye'nin çıkarlarına hizmet ettiğini vurguladı.",
-    "İşgal altındaki bölgelerde yaşanan siyasi gelişmeleri de değerlendiren Başpiskopos, oradaki politikanın tamamen Türkiye tarafından belirlendiğini ve hiçbir değişiklik olmadığını iddia etti. İşgal altındaki bölgelerde yaşayan Kıbrıslı Türklerin sayısının 1974'te 120 bin olduğunu hatırlatan Yeoryios, bugün seçmen listelerinde 230 bin kişi bulunmasını eleştirerek, buradaki nüfus yapısının ve seçimlerin meşruiyetini sorguladı.",
-    "İşgal altındaki bölgelerdeki dini liderlerle diyalog konusuna da değinen Yeoryios, mevcut İmam'ın bir yerleşik (Türkiye'den gelen göçmen) olduğunu ve işgal rejiminin İmam'ın Kıbrıs'taki dini liderlerin toplantılarına katılmasına izin vermediğini belirtti. Önceki dönemlerde bu tür görüşmelerin yapıldığını ancak kendi göreve gelmeden önce bu sürecin kesildiğini ifade etti.",
-    "Ortodoks dünyasındaki gelişmelere de değinen Başpiskopos Yeoryios, Kıbrıs Kilisesi'nin açıkça Ekümenik Patrikhanesi'nin yanında olduğunu belirtti. Moskova'nın Patrikhanenin otoritesini sarsmaya yönelik girişimlerini eleştiren Yeoryios, 'Üçüncü Roma' iddialarının dini değil, siyasi ve yayılmacı hedefler taşıdığını savundu."
-   ],
-   "n": [
-    "Kıbrıs Kilisesi'nin sınır kapıları ve Kıbrıs sorununun çözümüne dair resmi tutumunu yansıtması açısından önemlidir.",
-    "Başpiskoposun, Türkiye'nin bölgedeki stratejik hedeflerine dair iddiaları ve nüfus yapısına yönelik eleştirileri, Rum tarafındaki siyasi tartışmaların dini boyutu hakkında bilgi vermektedir.",
-    "Ortodoks dünyasındaki güç mücadelesinde Kıbrıs Kilisesi'nin Ekümenik Patrikhane'ye verdiği desteği net bir şekilde ortaya koymaktadır."
-   ],
-   "t": "2026-12-27T04:10:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/arxiepiskopos-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-dgmip1"
-   ]
-  },
-  {
-   "id": "gn-4jntjx",
-   "kat": "Güney",
-   "b": "Stefanos Stefanu: Cumhurbaşkanlığı seçimlerini bir isim pazarına dönüştürmeyeceğiz",
-   "s": "AKEL Genel Sekreteri Stefanos Stefanu, partisinin cumhurbaşkanlığı seçimleri için isimler üzerinden bir pazarlığa girmeyeceğini, önceliklerinin siyasi bir ajanda oluşturmak olduğunu vurguladı.",
-   "p": [
-    "AKEL Genel Sekreteri Stefanos Stefanu, Güney Kıbrıs'ta yaklaşan cumhurbaşkanlığı seçimlerine ilişkin yaptığı değerlendirmede, partisinin izleyeceği yol haritasına dair önemli açıklamalarda bulundu. Stefanu, AKEL'in iktidara dönerek toplumda ve ülkede köklü değişiklikler yapmayı hedeflediğini ancak bu hedefe ulaşmak için izlenecek aday belirleme sürecini bir 'isim pazarı' haline getirmeyeceklerini belirtti.",
-    "Partisinin kolektif süreçlere büyük önem verdiğini ifade eden Stefanu, aday belirleme konusunda aceleci olmadıklarını ve belirlenen takvime sadık kaldıklarını vurguladı. Stefanu, 'Kolektif süreçler bir zayıflık değil, demokrasi ve siyasi sorumluluğun bir göstergesidir' diyerek, öncelikle diğer siyasi güçlerle belirli bir siyasi ajanda üzerinde uzlaşı sağlamayı amaçladıklarını dile getirdi.",
-    "AKEL'in ideolojik saflık üzerinden siyaset yapmadığını savunan Stefanu, geçmişte de birçok kez sol dışından adayları desteklediklerini hatırlattı. Adayın kim olacağından ziyade, hangi politikaların uygulanacağının önemli olduğunu belirten Stefanu, 'Bizim için pusula, üzerinde anlaşılan belirli bir siyasi ajandadır' ifadelerini kullandı.",
-    "Kıbrıs sorununun iş birlikleri için en temel kriter olduğunu belirten Stefanu, müzakerelerin kaldığı yerden devam etmesi ve Guterres Çerçevesi'nin kullanılması gerektiğini yineledi. Bu konuda ALMA ve Volt gibi siyasi oluşumlarla görüşmeler yaptıklarını belirten Stefanu, bu güçlerle temel konularda ortak bir zemine sahip olduklarını ifade etti.",
-    "Demokratik Seferberlik Partisi (DİSİ) ile aralarında büyük uçurumlar olduğunu vurgulayan Stefanu, özellikle iç yönetim ve Kıbrıs sorununun bazı boyutlarında ciddi görüş ayrılıkları bulunduğunu kaydetti. Stefanu, Averof Neofitu ile bazı noktalarda yakın görüşlere sahip olsalar da, NATO üyeliği gibi konularda aralarında temel farklılıklar olduğunu belirtti."
-   ],
-   "n": [
-    "AKEL'in cumhurbaşkanlığı seçimlerinde izleyeceği strateji, Güney Kıbrıs'taki siyasi dengelerin değişimi açısından belirleyici olacak.",
-    "Kıbrıs sorunu ve iç yönetim politikaları üzerindeki uzlaşı arayışları, seçimin ana gündem maddelerini oluşturuyor.",
-    "Sol bir partinin aday belirleme sürecindeki yöntemleri, siyasi iş birliği kültürünün geleceği hakkında ipuçları veriyor."
-   ],
-   "t": "2026-12-27T04:05:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/stefanos-stefanou-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-4jntjx"
    ]
   }
  ]
