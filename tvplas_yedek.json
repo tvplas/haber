@@ -1,7 +1,79 @@
 {
- "guncel": "2026-12-28T16:07:26.216Z",
+ "guncel": "2026-12-28T16:23:23.330Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-14lg8nd",
+   "kat": "Güney",
+   "b": "Kıbrıs Menkul Kıymetler Borsası haftaya düşüşle başladı",
+   "s": "Kıbrıs Menkul Kıymetler Borsası'nda haftanın ilk işlem günü, Genel Endeks'in yüzde 0,38 oranında değer kaybetmesiyle tamamlandı.",
+   "p": [
+    "Kıbrıs Menkul Kıymetler Borsası'nda (KSK) haftanın ilk işlem günü, endekslerdeki sınırlı düşüşlerle kapandı. Genel Endeks günü yüzde 0,38 oranında bir kayıpla 307,46 puandan tamamlarken, FTSE/CySE 20 endeksi de yüzde 0,39 düşüşle 180,61 puana geriledi.",
+    "Borsadaki toplam işlem hacmi 75.678,52 Euro seviyesinde gerçekleşti ve toplamda 70 işlem yapıldı. Sektörel bazda bakıldığında, Yatırım şirketleri yüzde 3,39, Ana Pazar ise yüzde 0,81 oranında değer kaybetti. Alternatif Pazar yüzde 0,06 oranında sınırlı bir artış gösterirken, Otelcilik endeksi ise günü değişmeden kapattı.",
+    "Günün en yüksek yatırımcı ilgisini çeken hisse senedi, 26.782,84 Euro'luk işlem hacmiyle Bank of Cyprus oldu. Bank of Cyprus hisseleri yüzde 0,49 artışla 10,30 Euro seviyesinden kapandı.",
+    "Bank of Cyprus'u 15.658 Euro işlem hacmi ve yüzde 3,47 düşüşle 1,25 Euro'dan kapanan Demetra Holdings takip etti. Petrolina (Holdings) 13.006,81 Euro hacimle yüzde 0,82 artış kaydederek 1,23 Euro'dan, The Cyprus Cement 8.653,26 Euro hacimle yüzde 1,88 düşüşle 1,30 Euro'dan ve Atlantic Insurance ise 3.735,80 Euro hacimle yüzde 0,84 artışla 2,40 Euro'dan işlem gördü.",
+    "İşlem gören hisse senetlerinin genel performansına bakıldığında, beş hisse değer kazanırken dört hisse değer kaybetti. Üç hisse senedinin fiyatı ise gün sonunda sabit kaldı."
+   ],
+   "n": [
+    "Borsa verileri, Güney Kıbrıs'taki genel ekonomik eğilimlerin ve yatırımcı güveninin haftalık seyrini göstermesi açısından önem taşıyor.",
+    "Bank of Cyprus gibi büyük ölçekli kurumların hisse hareketleri, piyasanın genel yönü hakkında belirleyici bir gösterge niteliği taşıyor."
+   ],
+   "t": "2026-12-28T16:14:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/580923/xak_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-14lg8nd"
+   ]
+  },
+  {
+   "id": "gn-1jdhclj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta kuraklık nedeniyle ormanlarda toplu ağaç ölümleri yaşanıyor",
+   "s": "Rum Yönetimi Orman Dairesi, 2024-2025 yıllarındaki aşırı kuraklığın ormanlık alanlarda ciddi tahribata yol açtığını açıkladı.",
+   "p": [
+    "Rum Yönetimi Orman Dairesi, Pazartesi günü yaptığı açıklamada 2024-2025 yılları arasında yaşanan uzun süreli kuraklığın ada genelinde toplu ağaç ölümlerine neden olduğunu duyurdu. Daire, bu açıklamayı Şubat ve Mayıs ayları arasında gerçekleştirdiği iki ayrı çalışmanın sonuçlarına dayandırdı.",
+    "İlk çalışma, ada genelindeki devlet ormanlarında bulunan ağaç ve çalılarda görülen nekroz (doku ölümü) ve çevresel stres faktörlerini inceledi. İkinci çalışma ise özel olarak Baf ormanlık bölgesindeki sedir ağaçlarının kuruması üzerine yoğunlaştı. Ağaç nekrozu; çevresel stres, patojenler veya böcekler nedeniyle ağaç hücrelerinin lokal veya yaygın bir şekilde ölmesi, yaprakların, kabukların, köklerin veya odun dokusunun kahverengiye ya da siyaha dönmesi olarak tanımlandı.",
+    "Orman Dairesi tarafından yapılan ilk çalışmada, incelenen 3 bin 768 bölgenin 446'sında ağaç nekrozu vakaları tespit edildi. Basın açıklamasında, \"Etkilenen alanın 4 bin 122 hektar (41,2 kilometrekare) olduğu tahmin ediliyor ve bu da devlet ormanlarının toplam yüzölçümünün yüzde 3,29'una tekabül ediyor\" ifadelerine yer verildi. Yapılan incelemeler sonucunda en fazla etkilenen bölgelerin Lefkoşa, Larnaka ve Gazimağusa olduğu belirlendi.",
+    "Sedir ağaçları özelinde yapılan araştırmada ise yaklaşık 1.300 ağacın nekrozdan etkilendiği saptandı. Orman Dairesi, Life-Kedros programı kapsamında Baf'ın Tripylos bölgesinde sedirlerin canlılığını artırmak için çeşitli eylemler gerçekleştireceğini belirtti. Life-Kedros, Avrupa Birliği tarafından finanse edilen ve Kıbrıs sedirinin öncelikli yaşam alanlarının korunması ve yönetilmesine odaklanan bir koruma projesi olma özelliği taşıyor.",
+    "Dairenin verilerine göre, her iki çalışmadan elde edilen verilerin değerlendirilmesi, orman bitki örtüsü üzerindeki stresin ana nedeninin uzun süreli kuraklık olduğunu gösterdi. Söz konusu dönemdeki sınırlı yağış ve yüksek sıcaklıkların toplu ölümlere yol açtığı vurgulanırken, halihazırda stres altında olan ağaçlarda böcek istilalarının da kaydedildiği bildirildi."
+   ],
+   "n": [
+    "Kuraklığın orman ekosistemi üzerindeki yıkıcı etkisi ve orman varlığının ne kadarının risk altında olduğu ortaya kondu.",
+    "Bölgesel bazda en çok etkilenen yerlerin belirlenmesi, gelecekteki ağaçlandırma ve koruma stratejileri için kritik veriler sunuyor.",
+    "Avrupa Birliği destekli projelerin, yerel orman türlerinin korunmasındaki önemi bir kez daha vurgulanmış oldu."
+   ],
+   "t": "2026-12-28T16:12:37.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2019/06/comment-ayten-Cedrus-brevifolia-Cyprus-cedar-forest.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1jdhclj"
+   ]
+  },
+  {
+   "id": "gn-bnr8fv",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta okul otobüsü yangını sonrası güvenlik önlemleri artırıldı",
+   "s": "Lefkoşa'da bir okul otobüsünde çıkan yangının ardından, Rum Ulaştırma Bakanlığı belirli model otobüslerin yangın güvenliği güçlendirilene kadar trafikten çekilmesine karar verdi.",
+   "p": [
+    "Lefkoşa'da öğrencileri taşıyan bir okul otobüsünün alev almasının ardından, Rum Ulaştırma Bakanlığı harekete geçti. Bakanlık, daha güçlü yangın koruma sistemlerine ihtiyaç duyan belirli marka ve modeldeki otobüslerin, gerekli teknik takviyeler yapılana kadar seferlerden çekileceğini duyurdu.",
+    "Pazartesi günü yapılan açıklamada, üretici firma tarafından halihazırda yangın söndürme sistemleri takılmış olan otobüslerin bu uygulamadan muaf tutulacağı belirtildi. Bakanlık ayrıca, mevcut düzenlemelerin kapsamına girmeyen aynı tipteki daha eski model otobüsler için de benzer güvenlik şartlarının aranacağını bildirdi.",
+    "Ulaştırma Bakanı Evi Tsolaki, yangın olayının ardından 21 Aralık'ta acil bir toplantı düzenledi. Bu toplantının ardından Karayolu Taşımacılığı Dairesi, 23 Aralık tarihinde tüm toplu taşıma operatörlerine alınan önlemleri yazılı olarak tebliğ etti.",
+    "Elektrik ve Mekanik Hizmetler Dairesi, tüm operatörlere ait otobüslerin denetlenmesi ve araçların bakım durumlarının değerlendirilmesi için uzman bir isim görevlendirecek. Otobüs sahipleri araçların bakımından sorumlu tutulurken, operatörlerin de araçların güvenli bir şekilde işletilmesini sağlama yükümlülüğü bulunuyor.",
+    "Bakanlık, bakımların eksik yapıldığı durumlarda operatörlerin sözleşmeleri kapsamında ciddi yaptırımlarla karşılaşabileceğini vurguladı. Yetkililer, yolcuların ve özellikle öğrencilerin güvenliğinin \"tartışmaya kapalı\" olduğunu ifade etti.",
+    "Olay, 18 Aralık günü saat 14.00 sularında Kallithea bölgesinde meydana geldi. Pera Chorio-Nisou Ortaokulu öğrencilerini taşıyan otobüsün sürücüsü, alevleri fark etmesi üzerine aracı kenara çekti ve tüm öğrenciler yara almadan tahliye edildi. İtfaiye ekipleri, yangının çıkış nedenini elektriksel bir arıza olarak belirledi."
+   ],
+   "n": [
+    "Öğrenci taşımacılığında kullanılan araçların yangın güvenliği standartlarının yeniden gözden geçirilmesini sağlar.",
+    "Toplu taşıma operatörlerinin bakım sorumluluklarını yerine getirmeleri konusunda denetimlerin sıkılaştırılmasını zorunlu kılar.",
+    "Olası bir elektrik arızasının yol açabileceği can kayıplarının önüne geçilmesi adına teknik inceleme süreçlerini başlatır."
+   ],
+   "t": "2026-12-28T16:06:54.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/09/IMG_20250923_083151.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-bnr8fv"
+   ]
+  },
   {
    "id": "gn-4bxt6f",
    "kat": "Güney",
@@ -127,6 +199,31 @@
    ]
   },
   {
+   "id": "gh-ouv2b",
+   "kat": "Kıbrıs",
+   "b": "Küba Dışişleri Bakanı Rodriguez'den ABD'nin hava saldırısına sert tepki",
+   "s": "ABD'nin Küba'ya yönelik askeri saldırısını değerlendiren Dışişleri Bakanı Rodriguez, liderlerinin ülkeyi terk etmeyeceğini ve mücadeleyi sürdüreceklerini belirtti.",
+   "p": [
+    "Başkent Havana'da basın mensuplarının karşısına çıkan Küba Dışişleri Bakanı Rodriguez, ABD'nin ülkesine yönelik gerçekleştirdiği hava saldırısına ilişkin açıklamalarda bulundu. Rodriguez, ABD tarafından başlatılan bu askeri operasyonu 'tamamen haksız bir askeri saldırı' olarak nitelendirdi.",
+    "Liderlerin durumuna ilişkin net mesajlar veren Rodriguez, Castro ve Diaz-Canel'in Küba'da bulunduğunu ve ülkede kalmaya devam edeceklerini vurguladı. Bakan, kararlı duruşlarını ifade etmek için 'Castro ve Diaz-Canel gerekirse burada ölecek' ifadesini kullandı.",
+    "Küba'nın egemenlik haklarına vurgu yapan Rodriguez, ülkesinin kendini savunma hakkından asla vazgeçmeyeceğini belirtti. Bakan, 'Küba'nın meşru müdafaa ve gerekli meşru savunma araçlarını temin etme hakkı bütünüyle mevcuttur' diyerek diplomatik adımların saldırı karşısında bir tırmanış olarak değerlendirilemeyeceğini savundu.",
+    "Barış yanlısı bir tutum sergilediklerini belirten Rodriguez, ABD ile diplomatik ilişkilerin kesilmesinin bir tırmanış değil, saldırıya karşı verilmiş bir tepki olduğunu ifade etti. Ülkesinin gerilimi artıracak bahanelerden kaçınmaya özen gösterdiğini kaydeden Rodriguez, barıştan yana olduklarını yineledi.",
+    "ABD Başkanı Donald Trump ise yaptığı açıklamada, Küba'nın füze ve insansız hava aracı programlarını hedef aldıklarını duyurmuştu. Havana'daki askeri tesisleri imha ettiklerini iddia eden Trump, Küba'nın misilleme yapması durumunda daha şiddetli saldırılarla karşılaşacağı tehdidinde bulundu.",
+    "Küba Dışişleri Bakanlığı da ayrı bir açıklama yaparak ABD'nin gerçekleştirdiği saldırıyı kınadı. Bakanlık, bu askeri müdahalenin uluslararası hukukun ve Birleşmiş Milletler Şartı'nın açık bir ihlali olduğunu dünyaya duyurdu."
+   ],
+   "n": [
+    "ABD ve Küba arasındaki diplomatik ilişkilerin kesilmesi, bölgedeki jeopolitik dengelerin değişebileceğini gösteriyor.",
+    "Küba'ya yönelik askeri saldırı, uluslararası hukuk ve Birleşmiş Milletler Şartı'nın uygulanabilirliği konusunda yeni tartışmaları beraberinde getiriyor.",
+    "Liderlerin ülkede kalma kararı, Küba'nın mevcut yönetim anlayışının ve direniş stratejisinin bir göstergesi olarak önem taşıyor."
+   ],
+   "t": "2026-12-28T15:44:24.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/33249ef4-f0d4-4a6b-9efe-8c07c074432d.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "ouv2b"
+   ]
+  },
+  {
    "id": "gn-1si2qs",
    "kat": "Güney",
    "b": "Polisten dolandırıcılık uyarısı: Cihaz ve banka hesaplarına erişim tehlikesi",
@@ -172,6 +269,29 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-m49mn0"
+   ]
+  },
+  {
+   "id": "gh-oy5ju9",
+   "kat": "Kıbrıs",
+   "b": "DAÜ'de Kıbrıs çözüm sürecinde teknik komitelerin rolü ve işleyişi ele alındı",
+   "s": "Doğu Akdeniz Üniversitesi'nde düzenlenen seminerde, Kıbrıs'taki teknik komitelerin tarihsel gelişimi, işleyiş biçimleri ve çözüm sürecine katkıları masaya yatırıldı.",
+   "p": [
+    "Doğu Akdeniz Üniversitesi'nde (DAÜ) gerçekleştirilen etkinlikte, Birand Çınar teknik komitelerin siyaset bilimiyle doğrudan ilişkili görünmese de çatışma çözümünde kritik bir araç olduğunu vurguladı. Komitelerin tarihsel gelişimine değinen Çınar, 21 Mart 2008 tarihinde Mehmet Ali Talat ve Dimitris Hristofyas’ın temsilcilerine verdiği talimatla sürecin başladığını ve ilk yedi komitenin 18 Nisan 2008'de faaliyete geçtiğini belirtti. Zamanla genişleyen bu yapıya en son Mayıs 2025'te Gençlik Teknik Komitesi eklendi.",
+    "Teknik komitelerin kurumsal bir yapıya sahip olduğunu ifade eden Birand Çınar, bu birimlerin liderlere bağlı çalıştığını ve gönüllülük esasına dayalı sivil toplum kuruluşlarından ayrıldığını kaydetti. Her iki tarafın kendi eş başkanlarını ve üyelerini belirlediği bu sistemde, sağlık, güvenlik, kültürel miras, çevre, eğitim, ekonomik iş birliği ve gençlik gibi alanlarda ortak sorunlara çözüm aranıyor. Çınar, bu komitelerin taraflar arasında önemli bir diyalog ve diplomasi kanalı görevi gördüğünü ifade etti.",
+    "Çalışmalardan somut örnekler veren Birand Çınar, geçiş noktalarındaki sorunların çözümünü, şap aşılarının transferini ve 2 milyon euro değerindeki yıpranmış kâğıt paraların değişimini iş birliği başarıları olarak sıraladı. Ayrıca, Kültürel Miras Teknik Komitesi'nin Birleşmiş Milletler Kalkınma Programı (UNDP) ve Avrupa Birliği ile yürüttüğü projelerin önemine dikkat çekti. Gazimağusa’daki Othello Kulesi’nin restorasyon sonrası Temmuz 2015’te ziyarete açılmasının, ortak çalışmaların somut bir kazanımı olduğunu belirtti.",
+    "Komitelerin karşılaştığı zorluklara da değinen Çınar, özellikle Kıbrıs Rum tarafının 'tanıma' konusundaki tutumunun komitelerin potansiyelini kısıtladığını dile getirdi. Birleşmiş Milletler Genel Sekreteri’nin iş birliği çağrısını hatırlatan Çınar, çalışmaların daha görünür kılınması, anlamlı projelere odaklanılması ve halkın katılımının artırılması gerektiğini vurguladı. Seminer, katılımcıların sorularının yanıtlanması ve görüş alışverişiyle sona erdi.",
+    "1999 yılından beri kariyer diplomatı olan Birand Çınar; Paris, Ankara, Strazburg ve İstanbul gibi merkezlerde çeşitli görevlerde bulundu. KKTC Dışişleri Bakanlığı'nda Siyasi İşler, AB İlişkileri ve İslam İşbirliği Teşkilatı ile İlişkiler birimlerinde müdürlük yapan Çınar, Annan Planı ve Bürgenstock görüşmeleri gibi kritik müzakere süreçlerinde yer aldı. Etkinliğin sonunda DAÜ-SAM Başkanı ve Yrd. Doç. Dr. Gülay Umaner Duba tarafından Çınar'a teşekkür belgesi takdim edildi."
+   ],
+   "n": [
+    "Teknik komitelerin Kıbrıs'taki iki toplum arasındaki günlük sorunların çözümünde oynadığı diplomatik rolü anlamak açısından önem taşımaktadır.",
+    "Komitelerin karşılaştığı siyasi engeller ve bu engellerin aşılmasına yönelik çözüm önerileri, adadaki barış sürecinin geleceği hakkında fikir vermektedir."
+   ],
+   "t": "2026-12-28T15:30:57.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/b03c7ef2-6e07-4790-8dba-be6c14978f33.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "oy5ju9"
    ]
   },
   {
@@ -240,6 +360,31 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-5g978x"
+   ]
+  },
+  {
+   "id": "gh-1gxnjl1",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs Türk sanayicilerinden elektrik muafiyeti ve finansman desteği çağrısı",
+   "s": "Kıbrıs Türk Sanayi Odası tarafından düzenlenen sektör toplantılarında sanayiciler, üretim maliyetlerini düşürecek teşvikler ve uzun vadeli kredi imkanları talep etti.",
+   "p": [
+    "Kıbrıs Türk Sanayi Odası (KTSO), sanayi sektörünün mevcut durumunu değerlendirmek, karşılaşılan sorunları tespit etmek ve çözüm yolları geliştirmek amacıyla bir dizi sektör toplantısı gerçekleştirdi. Son iki hafta içerisinde sekiz farklı sektörün temsilcileriyle bir araya gelen KTSO yetkilileri, sanayicilerin taleplerini ve beklentilerini kayıt altına aldı.",
+    "Ocak ayında da devam etmesi planlanan bu toplantılar sonucunda elde edilen veriler, kapsamlı bir çalışma raporu haline getirilecek. Hazırlanacak bu rapor, yeni hükümet temsilcilerine sunularak sanayinin yaşadığı sorunlara yönelik somut çözüm adımlarının atılması talep edilecek.",
+    "Toplantılarda öne çıkan temel sorunlar arasında üretim maliyetlerindeki hızlı artış, elektrik giderlerinin sanayici üzerindeki baskısı ve finansmana erişimdeki zorluklar yer aldı. Ayrıca sanayi bölgelerindeki altyapı eksiklikleri, kayıt dışı işletmelerin yarattığı haksız rekabet ortamı ve asgari ücret düzenlemelerinden kaynaklanan sıkıntılar detaylıca ele alındı.",
+    "Üretim maliyetlerinin sürekli yükseldiğine dikkat çeken sektör temsilcileri, mevcut elektrik muafiyetinin değerini yitirdiğini ve artık yetersiz kaldığını vurguladı. Sanayiciler, elektrik muafiyetinin artırılmasını ve enerji maliyetlerini kalıcı olarak düşürebilmek adına yenilenebilir enerji yatırımlarının teşvik edilmesini istedi.",
+    "Yatırım yapabilmek, üretim kapasitelerini genişletmek ve rekabet güçlerini koruyabilmek için finansman desteğine ihtiyaç duyduklarını belirten temsilciler, uzun vadeli ve düşük faizli kredi olanaklarının sağlanması gerektiğini ifade etti. Sanayi bölgelerindeki altyapı sorunlarının bir an önce giderilmesi ve kayıt dışı faaliyet gösteren işletmelerin denetlenmesi de öncelikli talepler arasında yer aldı.",
+    "Asgari ücret belirleme süreçlerine de değinen temsilciler, bu konuda popülist yaklaşımlardan kaçınılması gerektiğini savundu. 2024 yılında olduğu gibi yıl içerisinde üç kez asgari ücret belirlenmesinin, işletmelerin personel maaşlarını planlamasını ve bütçe yönetimini ciddi şekilde zorlaştırdığı dile getirildi."
+   ],
+   "n": [
+    "Sanayi sektörünün üretim maliyetlerini düşürecek olası devlet teşviklerinin yol haritasını belirler.",
+    "İş dünyasının finansmana erişim ve asgari ücret politikaları konusundaki beklentilerini ortaya koyar.",
+    "Yeni hükümetin sanayi politikalarına yön verecek temel sorun alanlarını özetler."
+   ],
+   "t": "2026-12-28T15:22:06.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/8cf5ce98-4efd-4eed-85d7-d00730cf5ecc.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "1gxnjl1"
    ]
   },
   {
@@ -353,6 +498,77 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1yfb0c1"
+   ]
+  },
+  {
+   "id": "gh-zcq7yn",
+   "kat": "Kıbrıs",
+   "b": "Küba, ABD ile diplomatik ilişkileri kestiğini açıkladı",
+   "s": "Küba Dışişleri Bakanı Bruno Rodriguez, ABD ordusunun gerçekleştirdiği hava saldırısı sonrası Washington ile tüm diplomatik bağların koparıldığını duyurdu.",
+   "p": [
+    "Küba Dışişleri Bakanı Bruno Rodriguez, ülkesine yönelik düzenlenen hava saldırısının ardından başkentte bir basın toplantısı düzenledi. Rodriguez, yaptığı açıklamada, \"Küba Cumhuriyeti adına, Amerika Birleşik Devletleri hükümetiyle diplomatik ilişkilerin kesildiğini ilan ediyorum\" ifadelerini kullandı.",
+    "Bakan Rodriguez, Küba'nın egemenliğini, toprak bütünlüğünü ve bağımsızlığını koruma konusunda her türlü yasal hakka sahip olduğunu vurguladı. Bu kapsamda uluslararası barış ve güvenliğin korunması adına Birleşmiş Milletler (BM) Genel Kurulu ile BM Güvenlik Konseyi'ni (BMGK) acilen toplanmaya davet etti.",
+    "Toplantıda ABD Dışişleri Bakanlığı'nın iddialarına da yanıt veren Rodriguez, saldırı süreciyle ilgili herhangi bir görüşme trafiğinin yaşanmadığını belirtti. Bakan, saldırı öncesinde, sırasında veya sonrasında ABD hükümetiyle temas kurulduğu yönündeki iddiaları kesin bir dille reddetti.",
+    "ABD Başkanı Donald Trump ise günün erken saatlerinde yaptığı açıklamada, Küba'nın füze ve insansız hava aracı programlarını hedef aldıklarını duyurmuştu. Havana'daki askeri tesisleri imha ettiklerini öne süren Trump, Küba'nın olası bir karşı saldırısında çok daha sert karşılık verecekleri tehdidinde bulundu.",
+    "Küba Dışişleri Bakanlığı da saldırıya ilişkin ayrı bir açıklama yaparak durumu sert bir dille kınadı. Bakanlık, gerçekleştirilen askeri müdahalenin uluslararası hukukun ve BM Şartı'nın açık bir ihlali olduğunu belirtti."
+   ],
+   "n": [
+    "İki ülke arasındaki diplomatik bağların tamamen kopması, bölgedeki jeopolitik gerilimin ciddi oranda tırmandığını gösteriyor.",
+    "ABD'nin askeri müdahalesi ve Küba'nın buna karşılık ilişkileri kesmesi, uluslararası güvenlik dengelerini doğrudan etkileyebilecek bir gelişme olarak öne çıkıyor."
+   ],
+   "t": "2026-12-28T14:59:18.000Z",
+   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/kuba-abd-ile-diplomatik-iliskilerin-kesildigini-duyurdu.webp",
+   "gk": "Fotoğraf: Havadis",
+   "u": [
+    "zcq7yn"
+   ]
+  },
+  {
+   "id": "gh-7mf0ih",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs Barış Konseyi'nden Küba'ya yönelik saldırıya protesto çağrısı",
+   "s": "Kıbrıs Barış Konseyi, ABD'nin Küba'ya düzenlediği füze saldırısını protesto etmek için 29 Aralık'ta Lefkoşa'da eylem yapacak.",
+   "p": [
+    "Kıbrıs Barış Konseyi, ABD'nin Küba'ya gerçekleştirdiği füze saldırısını en sert şekilde kınadığını duyurdu. Bu gelişme üzerine Konsey, 29 Aralık 2026 Salı günü saat 18.00'de Lefkoşa'nın güneyinde bulunan ABD Büyükelçiliği önünde bir protesto eylemi düzenleme kararı aldı.",
+    "AKEL tarafından paylaşılan çağrı metninde, eylemin temel sloganları olarak \"Küba'ya Karşı Savaşa Hayır\" ve \"Kıbrıs-Küba Dayanışma (Solidaridad)\" ifadeleri öne çıkarıldı. Konsey, tüm barış yanlısı kesimleri bu protestoya katılmaya ve ortak bir ses yükseltmeye davet etti.",
+    "Yapılan resmi açıklamada, ABD'nin Karayipler bölgesindeki askerî varlığını artırması ve yürüttüğü askerî planlamalar, Küba halkına yönelik saldırgan politikaların bir yansıması olarak nitelendirildi. Konsey, bu saldırının Birleşmiş Milletler Antlaşması'nın temel ilkeleriyle bağdaşmadığını ve Küba'nın bağımsızlığı ile egemenliğini doğrudan ihlal ettiğini savundu.",
+    "Uluslararası hukukun temel ilkelerine dikkat çeken Kıbrıs Barış Konseyi, her devletin toprak bütünlüğü ve egemenlik haklarının korunması gerektiğini vurguladı. Açıklamada, Küba halkının kendi siyasi, toplumsal ve ekonomik geleceğini dışarıdan gelen herhangi bir baskı olmaksızın belirleme hakkına sahip olduğu ifade edildi.",
+    "Konsey ayrıca, Dünya Barış Konseyi tarafından 1-7 Ocak 2027 tarihleri arasında organize edilecek olan uluslararası dayanışma kampanyasına aktif destek vereceğini açıkladı. Bu kampanya, Küba ile dayanışmayı güçlendirmeyi hedefleyen küresel bir girişim olarak planlandı.",
+    "Açıklamanın sonunda, \"Küba'dan ellerinizi çekin. Barış, bağımsızlık ve halkların kendi kaderini tayin hakkı pazarlık konusu olamaz\" ifadelerine yer verildi. Uluslararası toplum ve barış hareketleri, savaşa karşı durmaya ve dayanışma göstermeye çağrıldı."
+   ],
+   "n": [
+    "ABD ve Küba arasındaki gerilimin bölgesel ve uluslararası yansımalarını gözler önüne seriyor.",
+    "Kıbrıs'taki sivil toplum örgütlerinin dış politikaya yönelik tepkilerini ve dayanışma ağlarını gösteriyor.",
+    "Uluslararası hukuk ve halkların kendi kaderini tayin hakkı gibi temel ilkelerin güncel çatışmalardaki yerini tartışmaya açıyor."
+   ],
+   "t": "2026-12-28T14:58:00.000Z",
+   "g": "https://d.yeniduzen.com/news/155757.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "7mf0ih"
+   ]
+  },
+  {
+   "id": "gh-hf01ms",
+   "kat": "Kıbrıs",
+   "b": "Dışişleri Bakanlığı BMBG helikopterinin hava sahası ihlaline dair verileri paylaştı",
+   "s": "Dışişleri Bakanlığı, BMBG'nin helikopterin KKTC hava sahasına girmediği yönündeki iddialarını yalanlayarak uçuş koordinatlarını ve görsel verileri kamuoyuna sundu.",
+   "p": [
+    "Dışişleri Bakanlığı, Birleşmiş Milletler Barış Gücü'ne (BMBG) ait bir helikopterin Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) hava sahasını ihlal ettiği yönündeki tartışmalara ilişkin yeni bir açıklama yaptı. Bakanlık, BMBG'nin helikopterin ara bölge sınırları içerisinde kaldığı ve KKTC hava sahasına girmediği yönündeki beyanlarının gerçeği yansıtmadığını vurguladı.",
+    "Bakanlık, BMBG tarafından yapılan açıklamaların kamuoyunu yanıltıcı nitelikte olduğunu belirtti. Bu mesnetsiz iddialar karşısında, halkın doğru ve şeffaf bir şekilde bilgilendirilmesi amacıyla somut adımlar atılmasına karar verildiği ifade edildi.",
+    "Bu kapsamda, ilgili yetkili kurumlar tarafından temin edilen helikoptere ait görsel veriler ve uçuş koordinatları kamuoyuyla paylaşıldı. Söz konusu verilerin, ihlalin gerçekleştiğini kanıtlar nitelikte olduğu kaydedildi.",
+    "Dışişleri Bakanlığı, BMBG'ye yönelik uyarılarını yineleyerek, gerçeği yansıtmayan açıklamalardan imtina edilmesi gerektiğini belirtti. Bölgedeki tüm uçuş faaliyetleri için Ercan Hava Trafik Kontrol Merkezi dahil olmak üzere yetkili KKTC makamlarıyla koordinasyon sağlanmasının bir yükümlülük olduğu hatırlatıldı.",
+    "Bakanlık açıklamasında, daha önce yayımlanan basın bildirisindeki ifadelerin arkasında durulduğu vurgulandı. BMBG'nin bölgedeki faaliyetlerinde KKTC makamlarıyla önceden koordinasyon sağlama zorunluluğuna dikkat çekildi."
+   ],
+   "n": [
+    "KKTC hava sahasının egemenlik hakları çerçevesinde korunması ve uluslararası kuruluşların bu sınırlara saygı göstermesi açısından önem taşımaktadır.",
+    "BMBG'nin bölgedeki faaliyetlerinin şeffaflığı ve KKTC makamlarıyla olan koordinasyon süreci, bölgedeki güvenlik dengeleri bakımından kritik bir konudur."
+   ],
+   "t": "2026-12-28T14:57:46.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.dvVsnE9RgWK6_u303ypZvA&pid=News",
+   "gk": "Fotoğraf: Giynik Gazetesi",
+   "u": [
+    "hf01ms"
    ]
   },
   {
@@ -5037,216 +5253,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-ga7r33"
-   ]
-  },
-  {
-   "id": "gn-any1wo",
-   "kat": "Güney",
-   "b": "Limasol'da gece kulübüne kundaklama girişimi: 'Xiuruppas' lakaplı şahıs tutuklandı",
-   "s": "Limasol'da Noel sabahı bir gece kulübüne yönelik kundaklama girişiminde bulunduğu iddia edilen 55 yaşındaki Yorgos Yeoryiu tutuklandı.",
-   "p": [
-    "Güney Kıbrıs'ın Limasol kentinde Noel sabahı meydana gelen kundaklama girişimiyle ilgili olarak 55 yaşındaki Yorgos Yeoryiu gözaltına alındı. 'Xiuruppas' lakabıyla tanınan şahsın, Noel gecesi faaliyet gösteren bir gece kulübünü hedef aldığı belirtildi.",
-    "Soruşturmayı yürüten Limasol Polis Müdürlüğü (TAE) ekipleri, gece kulübü sahibinin verdiği ifade doğrultusunda harekete geçti. İş yeri sahibi, ifadesinde 'Xiuruppas' lakaplı şahsın ismini vererek, daha önce kendisinden tehditler aldığını belirtti. Bu tanıklık üzerine polis, şüpheli hakkında mahkeme kararıyla tutuklama emri çıkardı.",
-    "Pazar sabahı Limasol Bölge Mahkemesi'ne çıkarılan 55 yaşındaki Yorgos Yeoryiu hakkında, soruşturmanın selameti açısından beş günlük tutukluluk kararı verildi. Polis ekipleri, olayın tüm boyutlarını aydınlatmak için çalışmalarını sürdürüyor.",
-    "Kundaklama girişimi, Noel sabahı saat 05:40 sularında gerçekleşti. Gece kulübünün Noel arifesinde normal şekilde hizmet verdiği ve saldırının işletme kapandıktan hemen sonra düzenlendiği tahmin ediliyor.",
-    "Olay yerinde yapılan incelemelerde, yangının kasıtlı olarak çıkarıldığı ve yanıcı madde izlerine rastlandığı tespit edildi. Yangın, işletmenin sadece dış kısmında hasara yol açarken, iç mekanın zarar görmediği bildirildi.",
-    "Polis ekipleri, saldırının hemen ardından işletme sahibine yönelik tehditlerle ilgili bilgileri değerlendirmeye aldı. Ayrıca, bölgedeki güvenlik kamerası kayıtları incelenerek, yangını çıkaran kişilerin kimliklerinin ve motivasyonlarının belirlenmesi hedefleniyor."
-   ],
-   "n": [
-    "Bölgedeki işletmelere yönelik tehdit ve kundaklama olaylarının güvenlik endişelerini artırması.",
-    "Yargı sürecinin, kamu güvenliğini tehdit eden bu tür suçların aydınlatılmasındaki rolü."
-   ],
-   "t": "2026-12-27T11:03:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580440/astynomia_lemesu.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-any1wo"
-   ]
-  },
-  {
-   "id": "gn-1bbdjgt",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'taki süpermarketlerde siber saldırı alarmı",
-   "s": "Süpermarketler, siber saldırı riskine karşı güvenlik önlemlerini artırırken Dijital Güvenlik Kurumu ile görüşme talep etti.",
-   "p": [
-    "Güney Kıbrıs'taki süpermarketler, elektronik sistemlerini siber saldırılara karşı korumak amacıyla teyakkuza geçti. Kıbrıs Süpermarketler Birliği İcra Sekreteri Andreas Hacıyadamu, sektörün gerekli tüm önlemleri aldığını belirterek, görüş alışverişinde bulunmak üzere Dijital Güvenlik Kurumu (AŞA) ile bir toplantı talep ettiklerini açıkladı.",
-    "Hacıyadamu, süpermarketlerin kritik altyapılar arasında yer aldığını ve yüksek teknolojiye sahip olduklarını vurguladı. Olası tehditlere karşı hazırlıklı olmak adına gelişmeleri sürekli takip ettiklerini belirten Hacıyadamu, her süpermarketin kendi teknolojik sistemlerine göre tedarikçileriyle iş birliği içinde özel güvenlik önlemleri uyguladığını ifade etti. Avrupa'daki süpermarketlere yönelik saldırıların ardından, Birlik bünyesindeki tüm küçük ve büyük ölçekli işletmelerle dijital sistemlerin korunması üzerine bir diyalog süreci başlatıldı.",
-    "Tatil dönemi piyasa hareketliliğine de değinen Hacıyadamu, süpermarketlerin satışlarının oldukça iyi gittiğini ve önümüzdeki günlerde yoğunluğun artmasının beklendiğini belirtti. Pazar günü itibarıyla tüketici ihtiyaçlarının yüksek olduğunu gözlemlediklerini ifade eden Hacıyadamu, tüketicilerin ekonomik baskılara rağmen bayram sofralarını en iyi şekilde hazırlamaya çalıştıklarını söyledi. Ayrıca, süpermarketlerin çok daha fazla üründe fiyat indirimlerine gitmesinin beklendiğini ekledi.",
-    "Fiyat artışları konusundaki tartışmalara da değinen Hacıyadamu, süpermarketlerin fiyat yükselişlerini sınırlamak için tedarikçilere baskı yaptığını, aracıları devre dışı bıraktığını veya mümkün olan durumlarda maliyet artışlarını kendi bünyelerinde absorbe ettiklerini açıkladı. Rekabetin gereği olarak kâr marjlarını düşürdüklerini belirten Hacıyadamu, piyasadaki rekabet ortamının tüketicinin lehine işlediğini vurguladı.",
-    "Küçük süpermarketlerin de ticari gruplar altında birleşerek büyük zincirlerle eşit şartlarda rekabet ettiğini belirten Hacıyadamu, tüketicilerin bu sayede daha fazla seçeneğe sahip olduğunu ifade etti. Zor dönemlerde tüketicilerin alışveriş yapmadan önce fiyat araştırması yapma eğiliminde olduklarını kaydeden Hacıyadamu, gıda satışlarının geçen yılla aynı seviyelerde seyrettiğini ve kesin sonuçların tatil sonrası netleşeceğini belirtti."
-   ],
-   "n": [
-    "Süpermarketlerin siber güvenlik önlemlerini artırması, kişisel verilerin korunması açısından kritik önem taşıyor.",
-    "Sektör temsilcisinin açıklamaları, tüketicilerin bayram alışverişi ve gıda fiyatlarındaki rekabet ortamı hakkında güncel veriler sunuyor."
-   ],
-   "t": "2026-12-27T10:42:30.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/04/yperagores_ID_1167357.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1bbdjgt"
-   ]
-  },
-  {
-   "id": "gn-pqr39",
-   "kat": "Güney",
-   "b": "Baf Belediyesi otobüs duraklarını yenileme çalışmalarına devam ediyor",
-   "s": "Baf Belediyesi, şehir genelindeki eski ve kullanışsız otobüs duraklarını modern, güvenli ve işlevsel yapılarla değiştirmek için kapsamlı bir çalışma başlattı.",
-   "p": [
-    "Baf Belediye Başkan Vekili Angelos Onisiforu, belediye yönetiminin şehir sınırları içerisindeki tüm eski ve uygunsuz otobüs duraklarını kademeli olarak yenileme kararı aldığını açıkladı. Onisiforu, bu projenin şehrin genelindeki ulaşım altyapısını iyileştirmeyi hedeflediğini belirtti.",
-    "Çalışmaların halihazırda her gün binlerce ziyaretçiyi ağırlayan turistik bölgeden başlatıldığını ifade eden Onisiforu, hedeflerinin modern bir şehrin ihtiyaçlarına yanıt verebilecek nitelikte, güvenli ve işlevsel duraklar inşa etmek olduğunu vurguladı.",
-    "Belediye Meclisi ve Baf Belediyesi birimlerinin koordineli bir şekilde hareket ettiğini belirten Angelos Onisiforu, yerel yönetimin vatandaşların yaşam kalitesini artırmak ve altyapıyı geliştirmek için her gün yatırım yaptığını dile getirdi.",
-    "Onisiforu, yürütülen bu projelerle birlikte Baf'ın herkes için daha dost canlısı, daha işlevsel ve daha modern bir şehir haline getirilmesinin amaçlandığını sözlerine ekledi."
-   ],
-   "n": [
-    "Şehirdeki toplu taşıma kullanıcıları için daha güvenli ve modern bekleme alanları oluşturuluyor.",
-    "Turistik bölgelerdeki altyapı iyileştirmeleri, şehrin genel estetiğine ve ziyaretçi deneyimine katkı sağlıyor.",
-    "Belediyenin ulaşım altyapısına yaptığı yatırımlar, kentsel yaşam kalitesini yükseltmeyi hedefliyor."
-   ],
-   "t": "2026-12-27T10:38:09.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/pafos-nees-staseis-leoforeion.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-pqr39"
-   ]
-  },
-  {
-   "id": "gn-yci792",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta süpermarketler siber saldırılara karşı teyakkuza geçti",
-   "s": "Güney Kıbrıs'taki süpermarketler, siber güvenlik önlemlerini artırmak amacıyla Dijital Güvenlik Kurumu ile görüşme talep etti.",
-   "p": [
-    "Güney Kıbrıs'taki süpermarketler, elektronik sistemlerini siber saldırılardan korumak adına gerekli önlemleri almaya başladı. Kıbrıs Süpermarketler Birliği İcra Sekreteri Andreas Hacıyadamu, konuya ilişkin yaptığı açıklamada, sektörün siber güvenlik konusunda teyakkuzda olduğunu belirtti.",
-    "Hacıyadamu, süpermarketlerin kritik altyapılar arasında yer aldığını ve yüksek teknoloji kullandıklarını ifade etti. Olası tehditlere karşı sürekli bir izleme sürecinde olduklarını belirten Hacıyadamu, ek önlemlerin görüşülmesi amacıyla Dijital Güvenlik Kurumu'ndan (AΨΑ) bir toplantı talep ettiklerini duyurdu.",
-    "Avrupa'daki süpermarketlere yönelik gerçekleşen siber saldırıların ardından Birlik, dijital sistem kullanan tüm büyük ve küçük işletmelerle bir diyalog süreci başlattı. Her süpermarketin farklı teknolojik altyapılara sahip olduğunu vurgulayan Hacıyadamu, tedarikçilerle iş birliği içinde güvenlik protokollerinin güncellendiğini kaydetti.",
-    "Noel ve yılbaşı dönemindeki piyasa hareketliliğine de değinen Hacıyadamu, satışların geçen yılki seviyelerde seyrettiğini belirtti. Önümüzdeki günlerde yoğunluğun artmasını beklediklerini ifade eden Birlik yetkilisi, fiyat indirimlerinin ve kampanyaların daha fazla ürüne yayılacağını öngördüklerini söyledi.",
-    "Ekonomik baskılara rağmen tüketicilerin bayram alışverişlerini en iyi şekilde yapmaya çalıştığını belirten Hacıyadamu, süpermarketlerin fiyat artışlarını sınırlamak için tedarikçiler üzerinde baskı kurduğunu ve aracıları devre dışı bırakarak maliyetleri düşürmeye çalıştıklarını açıkladı. Ayrıca, rekabet ortamı gereği kâr marjlarının düşürüldüğünü ve tüketicilere daha fazla seçenek sunulduğunu ekledi."
-   ],
-   "n": [
-    "Süpermarketlerin kritik altyapı olarak siber saldırı hedefi haline gelmesi, tüketici verilerinin korunması açısından büyük önem taşıyor.",
-    "Sektörün aldığı güvenlik önlemleri ve fiyat politikaları, bayram döneminde alışveriş yapacak vatandaşların bütçesini doğrudan etkiliyor."
-   ],
-   "t": "2026-12-27T10:28:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580433/photo_78.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-yci792"
-   ]
-  },
-  {
-   "id": "gn-15u9r3a",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta şiddetli fırtına uyarısı: Hava durumu kötüleşiyor",
-   "s": "Meteoroloji Dairesi, Güney Kıbrıs genelinde etkili olması beklenen şiddetli yağışlar ve fırtına nedeniyle sarı alarm verdi.",
-   "p": [
-    "Güney Kıbrıs'ta Pazar günü öğle saatlerinden itibaren etkisini gösteren şiddetli yağışlar, Meteoroloji Dairesi tarafından yayınlanan sarı alarm uyarısını beraberinde getirdi. 27 Aralık 2026 saat 12.00'de başlayan uyarının, 28 Aralık 2026 Pazartesi sabahı saat 06.00'ya kadar geçerli olacağı duyuruldu. 74 numaralı uyarı seviyesi, adanın genelinde olumsuz hava koşullarının yaşanabileceğine işaret ediyor.",
-    "Meteoroloji Dairesi'nin verilerine göre, Girit'in güneyinde merkezlenen alçak basınç sistemi doğuya doğru ilerleyerek bölgeyi etkisi altına almaya başladı. Bu sistemin etkisiyle adanın genelinde aralıklarla güçlü fırtınaların yaşanması bekleniyor. Özellikle adanın batı ve güney kesimlerinin bu hava olaylarından daha yoğun bir şekilde etkileneceği tahmin ediliyor.",
-    "Fırtınalar sırasında dolu yağışı ihtimali göz ardı edilmezken, rüzgarların da yön değiştirerek şiddetini artırabileceği belirtildi. Vatandaşlar tarafından sosyal medya platformlarında paylaşılan görüntüler, adanın çeşitli bölgelerinde yaşanan hava muhalefetini gözler önüne seriyor. Trodos Dağları'nın en yüksek zirvelerinde ise kar veya karla karışık yağmur yağışı olasılığı bulunuyor.",
-    "Pazar akşamı hava genel olarak bulutlu seyredecek; yerel yağışlar ve münferit fırtınalar görülecek. Rüzgarlar güneydoğudan güneybatıya doğru 4-5 Beaufort şiddetinde esecek, batı ve güney kıyılarında ise zaman zaman 5-6 Beaufort'a kadar çıkacak. Sıcaklıklar iç kesimlerde 8, kıyılarda 13, yüksek dağlık kesimlerde ise 4 derece civarına düşecek ve yükseklerde yer yer don olayı görülebilecek.",
-    "Pazartesi günü hava durumu bulutlu ve yağışlı seyrini sürdürecek, rüzgarlar batıdan kuzeybatıya dönerek 5-6 Beaufort şiddetinde esecek. Salı günü hava parçalı bulutlu olacak, batı ve kuzey kesimlerde münferit yağışlar bekleniyor. Çarşamba ve Perşembe günleri ise hava genel olarak açık ve parçalı bulutlu olacak, sıcaklıklarda ise önemli bir değişiklik beklenmiyor."
-   ],
-   "n": [
-    "Sarı alarm uyarısı, bölgedeki vatandaşların sel ve fırtına gibi olumsuz hava olaylarına karşı tedbirli olmasını gerektiriyor.",
-    "Özellikle batı ve güney kıyılarında beklenen şiddetli rüzgarlar ve dolu yağışı, ulaşım ve günlük yaşam üzerinde aksamalara neden olabilir.",
-    "Trodos Dağları'nda beklenen don ve kar yağışı, yüksek kesimlerdeki trafik akışını etkileyebileceği için sürücülerin dikkatli olması önem taşıyor."
-   ],
-   "t": "2026-12-27T10:07:58.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/ipiccy_image-40.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-15u9r3a"
-   ]
-  },
-  {
-   "id": "gn-11i5euz",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta dört yeni geçiş kapısı için yerel yönetimlerin beklentileri ve çekinceleri",
-   "s": "Güney Kıbrıs'ta açılması planlanan dört yeni geçiş kapısı, yerel yönetimlerin farklı öncelikleri ve altyapı endişeleriyle gündeme geldi.",
-   "p": [
-    "Güney Kıbrıs'ta açılması kararlaştırılan dört yeni geçiş kapısı, yerel yönetimlerin farklı beklentilerini ve çözüm bekleyen teknik sorunlarını beraberinde getirdi. Limasol, Mia Milia (Haspolat), Kambos ve Athienou (Kiracıköy) bölgelerindeki yerel yetkililer, geçişlerin bölge halkı için taşıdığı önemi vurgularken, altyapı ve finansman gibi konularda somut adımlar atılmasını talep ediyor.",
-    "Limasol yerel yönetimi, Lurucina'ya açılacak geçiş kapısı için bir çevre yolu yapılmasını şart koşuyor. Limasol Belediye Başkan Yardımcısı Pantelis Ksinisteris, mevcut dar yolların artacak trafik yükünü kaldıramayacağını belirterek, bu yol inşa edilmeden geçiş kapısının açılmasını kabul etmeyeceklerini ifade etti. Ksinisteris ayrıca, bölgedeki kaçakçılık faaliyetlerinin artabileceği endişesini dile getirirken, Rum Yönetimi Başkanı'nın bölgeye 30'dan fazla polis ve gümrük memuru görevlendirileceği yönündeki güvencesini aktardı.",
-    "Mia Milia (Haspolat) bölgesinde ise muhtar, geçiş kapısı yakınında olduğu düşünülen bir toplu mezar alanında, kayıp subay Tasos Marku'nun bulunması için araştırma yapılmasını talep ediyor. Ayrıca bölgedeki kilisenin yeniden ibadete açılması ve köy mezarlığına erişim sağlanması da öncelikli beklentiler arasında yer alıyor. Sadece 160 sakini bulunan Kambos köyünde ise geçiş kapısı, köyün terk edilmesini önleyecek bir hayatta kalma meselesi olarak görülüyor.",
-    "Athienou (Kiracıköy) halkı, 52 yıl aradan sonra Lefkoşa ile karayolu bağlantısının yeniden kurulmasını bekliyor ve bu amaçla özel bir hızlı geçiş şeridi oluşturulmasını istiyor. İki Toplumlu Geçiş Kapıları Teknik Komitesi Eş Başkanı Yorgos Kasulidis, projelerin detaylı planlama aşamasında olduğunu ve finansman arayışlarının sürdüğünü belirtti. Kasulidis, Rum tarafındaki çalışmaların Rum Yönetimi tarafından, kuzeydeki çalışmaların ise işgal makamları tarafından finanse edileceğini, ara bölgedeki projeler için ise Avrupa Birliği dahil farklı kaynaklara başvurulacağını açıkladı.",
-    "Teknik Komite Eş Başkanı Kasulidis, her geçiş kapısının kendine has mülkiyet ve altyapı sorunları olduğunu belirterek, şu an için kesin bir takvim vermenin erken olduğunu ifade etti. Projelerin maliyetlendirme çalışmalarının devam ettiğini vurgulayan Kasulidis, önemli olanın siyasi kararın alınmış olması olduğunu ve süreçleri mümkün olan en kısa sürede ilerletmeyi hedeflediklerini belirtti."
-   ],
-   "n": [
-    "Bölge halkının günlük ulaşım ve ekonomik faaliyetlerini doğrudan etkileyecek olan geçiş noktalarının altyapı eksiklikleri, güvenlik ve kaçakçılık gibi konulardaki riskleri ortaya koyuyor.",
-    "Yerel yönetimlerin projeler üzerindeki şartlı onayları, merkezi hükümet ile yerel otoriteler arasındaki koordinasyonun önemini ve halkın beklentilerinin karşılanması gerekliliğini gösteriyor."
-   ],
-   "t": "2026-12-27T10:02:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580430/kampos.jpeg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-11i5euz"
-   ]
-  },
-  {
-   "id": "gn-pobeac",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yaşlıların zorlu kış mücadelesi: Kapalı kapılar ardında yalnızlık",
-   "s": "Güney Kıbrıs'taki yaşlılar, ekonomik sıkıntılar ve sosyal izolasyon nedeniyle kış aylarını ısınma sorunu ve yalnızlık içinde geçiriyor.",
-   "p": [
-    "Güney Kıbrıs'ta birçok yaşlı, yüksek elektrik faturaları korkusuyla evlerinde palto ve battaniyelerle oturarak kışı geçirmeye çalışıyor. Bayram dönemlerinde bile televizyon dışında bir arkadaşı olmayan bu kişiler, ilaç takibi veya temel ihtiyaçlarını karşılama konusunda büyük zorluklar yaşıyor. Özellikle dağ köylerinde yaşayanlar, komşularının veya yakınlarının yardımına muhtaç bir şekilde hayatlarını sürdürüyor.",
-    "Kıbrıs Üçüncü Yaş Gözlemevi'nden Sosyal Hizmet Uzmanı Maria Piter, Aralık ayının iki farklı yüzü olduğunu belirtiyor. Şehirlerin ışıklı caddelerinin aksine, kapalı kapılar ardında eski apartman dairelerinde veya taş evlerde yalnız yaşayan yaşlıların gerçek bir dram yaşadığını ifade ediyor. Gözlemevi, bu durumu bağımsız yaşam, sağlık hizmetlerine erişim ve ekonomik onur gibi temel haklar üzerinden devletin gündemine taşıyor.",
-    "Dünya Sağlık Örgütü'nün 2025 raporuna göre, yaşlılarda sosyal izolasyon küresel çapta üç kişiden birini etkileyen ciddi bir halk sağlığı sorunu olarak kabul ediliyor. Güney Kıbrıs'ta ise geleneksel aile yapısının değişmesi, çocukların yoğun çalışma saatleri veya yurt dışında yaşaması bu izolasyonu derinleştiriyor. Tatil dönemlerinde birçok yaşlının ilaçlarını alıp almadığını kontrol edecek kimsenin bulunmaması, ihmal ve terk edilme vakalarını artırıyor.",
-    "Ekonomik zorluklar, yalnızlıkla birleştiğinde durumu daha da ağırlaştırıyor. Yaklaşık 700 Euro aylık geliri olan düşük maaşlı emekliler, gıda enflasyonu ve sağlık harcamaları nedeniyle ısınma masraflarından kısmak zorunda kalıyor. Eurostat'ın 2024 verilerine göre, Güney Kıbrıs nüfusunun %14,6'sı evini yeterince ısıtamıyor; bu oran %9,2 olan Avrupa Birliği ortalamasının oldukça üzerinde seyrediyor.",
-    "Dağlık bölgelerde yaşayan yaşlılar için kış koşulları, fiziksel riskleri de beraberinde getiriyor. Buzlanma ve yoğun sis, dış mekan merdivenlerini tehlikeli hale getirirken, toplu taşıma ve yerel hizmetlerin yetersizliği yaşlıların özerkliğini kısıtlıyor. Ayrıca, hizmetlerin dijitalleşmesi, teknolojiye aşina olmayan yaşlılar için bürokratik engeller yaratarak onları devlet yardımlarından mahrum bırakıyor.",
-    "Maria Piter, belediyelerin ve gönüllülerin sağladığı gıda paketlerinin değerli olduğunu ancak yaşlıların onurunun mevsimlik yardımlarla korunamayacağını vurguluyor. Gözlemevi, devletin yaşlıların haklarına saygı duyan planlı bir sosyal politika izlemesi gerektiğini savunuyor. Piter, bu insanların geçmişte ülkeye büyük katkılar sağladığını hatırlatarak, toplumun onları sadece bayramlarda değil, her zaman hatırlaması gerektiğini belirtiyor."
-   ],
-   "n": [
-    "Yaşlı nüfusun yaşadığı ekonomik ve sosyal izolasyonun, halk sağlığı üzerinde yarattığı uzun vadeli riskleri ortaya koymaktadır.",
-    "Dijitalleşen hizmetlerin, teknolojiye erişimi olmayan yaşlılar için yarattığı dışlanma ve eşitsizlik sorununa dikkat çekmektedir.",
-    "Sosyal devlet anlayışının, geçici yardımların ötesinde kalıcı ve yapısal çözümler üretmesi gerekliliğini vurgulamaktadır."
-   ],
-   "t": "2026-12-27T10:01:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/christougenna-ilikiomenoi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-pobeac"
-   ]
-  },
-  {
-   "id": "gn-q16833",
-   "kat": "Güney",
-   "b": "Limasol-Baf karayolunda şiddetli yağış nedeniyle kaya düşmesi yaşandı",
-   "s": "Pazar günü etkili olan şiddetli yağışlar, Limasol ile Baf arasındaki karayolunda kaya ve toprak kaymalarına yol açtı. Yetkililer, sürücüleri bölgedeki tehlikeli koşullara karşı dikkatli olmaları konusunda uyardı.",
-   "p": [
-    "Güney Kıbrıs'ta Pazar günü etkisini gösteren şiddetli yağışlar, ulaşımda aksamalara neden oldu. Limasol ile Baf arasındaki karayolunun Sotira ve Petra tou Romiou mevkilerinde meydana gelen kaya düşmeleri, yol güvenliğini tehlikeye attı.",
-    "Polis ekipleri, söz konusu güzergahı kullanan sürücüleri hızlarını düşük tutmaları konusunda uyardı. Sürücülerden, tehlikeli koşullar devam ettiği sürece bölgedeki polis memurlarının yönlendirmelerine harfiyen uymaları istendi.",
-    "Olumsuz hava koşullarının etkileri sadece ana yollarla sınırlı kalmadı. Limasol ile Agros arasındaki yolun bazı bölümlerinde de yoğun yağışın etkisiyle taş ve toprak birikintileri oluştuğu bildirildi.",
-    "Yaşanan bu kaya düşmeleri, bölge için geçerli olan sarı hava uyarısı ile aynı zamana denk geldi. Pazar günü öğle saatlerinde başlayan ve Pazartesi sabahı saat 06.00'ya kadar sürmesi beklenen fırtına uyarısı kapsamında, Baf ve Limasol'un en çok etkilenen bölgeler arasında yer alacağı tahmin ediliyor."
-   ],
-   "n": [
-    "Limasol-Baf karayolunu kullanan sürücülerin kaza riskine karşı uyarılması.",
-    "Bölgedeki şiddetli fırtına ve yağışların ulaşım üzerindeki olumsuz etkilerinin takibi.",
-    "Yetkililerin güvenlik uyarılarına uyulmasının hayati önem taşıması."
-   ],
-   "t": "2026-12-27T09:59:47.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/rock.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-q16833"
-   ]
-  },
-  {
-   "id": "gn-zs33n6",
-   "kat": "Güney",
-   "b": "Lefkoşa-Larnaka otoyolunda şiddetli yağış uyarısı",
-   "s": "Lefkoşa ile Larnaka arasındaki otoyolda etkili olan sağanak yağış nedeniyle görüş mesafesi düştü, sürücülere dikkatli olmaları çağrısı yapıldı.",
-   "p": [
-    "Güney Kıbrıs'ta etkisini gösteren olumsuz hava koşulları ulaşımı olumsuz etkilemeye devam ediyor. Lefkoşa-Larnaka otoyolunun Lympia ve Aradippu bölgeleri arasındaki kesiminde şiddetli sağanak yağış yaşanıyor.",
-    "Yağışın yoğunluğu nedeniyle bölgedeki görüş mesafesi ciddi oranda kısıtlanmış durumda. Sürücülerin seyir halindeyken zor anlar yaşamaması adına yetkililer tarafından uyarılar yapıldı.",
-    "Sürücülerden araçlarını düşük hızda kullanmaları, önlerindeki araçlarla güvenli takip mesafesini korumaları ve araçlarının kısa farlarını açık tutmaları istendi. Trafik güvenliğinin sağlanması adına bu önlemlerin hayati önem taşıdığı vurgulandı.",
-    "Öte yandan, dağlık bölgelerdeki yollarda da benzer risklerin bulunduğu belirtildi. Dağ yollarında toprak ve taş birikintilerinin oluştuğu ifade edilerek, sürücülerin bu bölgelerde de ekstra dikkatli olmaları gerektiği hatırlatıldı."
-   ],
-   "n": [
-    "Şiddetli yağışın görüş mesafesini düşürmesi nedeniyle kaza riskinin artması.",
-    "Dağlık bölgelerde oluşabilecek heyelan ve yol kapanmalarına karşı sürücülerin önceden uyarılması."
-   ],
-   "t": "2026-12-27T09:58:00.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/10/vroxes-1024x532-1.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-zs33n6"
    ]
   }
  ]
