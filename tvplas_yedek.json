@@ -1,7 +1,103 @@
 {
- "guncel": "2026-12-29T11:21:03.686Z",
+ "guncel": "2026-12-29T11:37:06.055Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-afitxf",
+   "kat": "Güney",
+   "b": "Ksilofagu'da bir evde yangın paniği",
+   "s": "Güney Kıbrıs'ın Ksilofagu köyünde bulunan müstakil bir evde akşam saatlerinde çıkan yangın, büyük çaplı maddi hasara yol açtı.",
+   "p": [
+    "Güney Kıbrıs'ın Ksilofagu bölgesinde bulunan zemin katlı bir evde, Pazartesi akşamı saatlerinde yangın meydana geldi. İtfaiye ekipleri, Salı günü yaptıkları açıklamada olayın detaylarını kamuoyu ile paylaştı.",
+    "Mağusa bölgesi itfaiye ekipleri, saat 18.09'da gelen ihbar üzerine olay yerine intikal etti. Yangına müdahale etmek üzere bölgeye iki adet itfaiye aracı sevk edildi.",
+    "Ekiplerin yoğun çabaları sonucunda yangın, saat 18.38 itibarıyla kontrol altına alınarak söndürüldü. Olayın kısa sürede kontrol altına alınması, alevlerin çevredeki diğer yapılara sıçramasını engelledi.",
+    "Yapılan ilk incelemelere göre, evin oturma odası ve içerisinde bulunan eşyalar yangın ve yoğun ısı nedeniyle ciddi şekilde zarar gördü. Ayrıca, evdeki iki yatak odasının da yoğun dumandan etkilendiği belirtildi.",
+    "Yangın başladığı sırada ev sakinlerinin içeride bulunmaması, olası bir can kaybı veya yaralanmanın önüne geçti. Yetkililer, olay anında kimsenin tehlike altında olmadığını teyit etti.",
+    "Yangının çıkış nedenini belirlemek amacıyla başlatılan soruşturma süreci devam ediyor. İtfaiye ve polis ekipleri, olayın kesin sebebini ortaya çıkarmak için çalışmalarını sürdürüyor."
+   ],
+   "n": [
+    "Evlerdeki elektrik tesisatı veya ısıtıcıların kontrolü, yangın riskini azaltmak için hayati önem taşımaktadır.",
+    "Yangın anında evde kimsenin bulunmaması büyük bir faciayı önlemiş olsa da, maddi hasarın boyutu konut güvenliğinin önemini bir kez daha hatırlatmaktadır."
+   ],
+   "t": "2026-12-29T11:25:59.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/01/Arson.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-afitxf"
+   ]
+  },
+  {
+   "id": "gn-cpj4tz",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta son altı ayda 30'dan fazla siber saldırı gerçekleşti",
+   "s": "Dijital Güvenlik Kurumu yetkilileri, yapay zekanın saldırıları hızlandırdığını belirterek kurumları ve vatandaşları siber tehditlere karşı sürekli teyakkuzda olmaya çağırdı.",
+   "p": [
+    "Güney Kıbrıs'ta Dijital Güvenlik Kurumu'nun (DSA) denetimi altındaki kuruluşlara yönelik son altı ay içerisinde 30'dan fazla siber saldırı gerçekleştirildi. İletişim ve Dijital Güvenlik Komiseri Marios Pieris, bu durumun ciddiyetini vurgulayarak siber güvenliğin bir 'takım sporu' olduğunu ve saldırı anında rekabetin yerini dayanışmaya bırakması gerektiğini ifade etti. Pieris, bugün bir işletmeyi etkileyen durumun yarın bir başkasını etkileyebileceğine dikkat çekti.",
+    "Siber saldırıların her zaman var olduğunu ancak yapay zekanın bu saldırıları daha hızlı ve karmaşık hale getirdiğini belirten Pieris, artık profesyonel saldırganların yanı sıra yapay zeka araçlarını kullanan amatörlerin de tehdit oluşturduğunu kaydetti. Kurumun denetim alanı dışındaki kuruluşların da saldırılara maruz kaldığını ve yardım talebinde bulunduğunu aktaran Pieris, halkın korkuya kapılmaması gerektiğini, siber güvenliğin artık hayatın bir parçası olduğunu vurguladı.",
+    "Dijital Güvenlik Kurumu, devlet daireleri, bağımsız otoriteler, yerel yönetimler ve özel şirketlerden oluşan 500'den fazla kuruluşu denetliyor. NIS2 mevzuat çerçevesi uyarınca bu kuruluşların siber direnç ve risk yönetimi konusunda belirli önlemler alması zorunlu tutuluyor. Pieris, denetimlerin cezalandırma amacı taşımadığını, temel hedefin siber direnci güçlendirmek olduğunu belirtti.",
+    "Kurum, sadece denetim yapmakla kalmayıp, Avrupa genelindeki tehditleri takip ederek kuruluşları bilgilendiriyor. Denizcilik sektörünü etkileyen bir saldırının ilaç sektörüne sıçrayabileceğini ifade eden Pieris, her şeyin birbirine bağlı olduğunu hatırlattı. Şirketlerin sistemlere yatırım yapmasına rağmen yeterli tatbikat yapmadıklarını ve yedekleme kontrollerini ihmal ettiklerini belirten Pieris, bu noktada bir güvenlik kültürü oluşturmaya çalıştıklarını söyledi.",
+    "Vatandaşları 'ilk savunma hattı' olarak tanımlayan Pieris, şüpheli telefon aramalarına karşı dikkatli olunması gerektiğini belirtti. Bankaların asla para veya şifre talep etmeyeceğini vurgulayan Pieris, şüpheli durumlarda doğrudan banka ile iletişime geçilmesini önerdi. Kurumun 7 gün 24 saat esasıyla çalıştığını ifade eden Pieris, vatandaşların yardım almak veya ihbarda bulunmak için 1490 numaralı ulusal CSIRT-CY yardım hattını arayabileceklerini duyurdu."
+   ],
+   "n": [
+    "Siber saldırıların artan hızı ve yapay zeka kullanımı, bireysel ve kurumsal güvenlik önlemlerinin aciliyetini artırıyor.",
+    "Kurumların ve vatandaşların siber tehditlere karşı proaktif bir savunma kültürü geliştirmesi, olası veri ve maddi kayıpları önlemek için kritik önem taşıyor."
+   ],
+   "t": "2026-12-29T11:24:56.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Healthcare-Cyberattack-Alert.png",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-cpj4tz"
+   ]
+  },
+  {
+   "id": "gn-za0up4",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs ekonomisinde büyüme sürerken yapısal zorluklar devam ediyor",
+   "s": "Güney Kıbrıs'ta 2025 yılı verileri iş gücü, kamu maliyesi ve ihracatta önemli kazanımlara işaret ederken, enerji bağımlılığı ve inovasyon eksikliği gibi yapısal sorunlar dikkat çekiyor.",
+   "p": [
+    "Güney Kıbrıs İstatistik Servisi'nin (Cystat) yayımladığı 'Rakamlarla Kıbrıs' başlıklı rapora göre, Güney Kıbrıs 2026 yılına daha geniş bir iş gücü, düşük işsizlik oranları ve güçlenen kamu maliyesiyle girdi. 2020 yılından bu yana süregelen ekonomik genişleme; turizm, inşaat ve teknoloji sektörlerinde belirginleşti. Ancak rapor, ekonominin enerji ithalatına olan bağımlılığı ve araştırma-geliştirme harcamalarının düşüklüğü gibi yapısal zorlukların sürdüğünü ortaya koyuyor.",
+    "İş gücü piyasasındaki veriler, 2020 yılında 464 bin 800 olan toplam iş gücünün 2025 yılında 527 bin 600'e yükseldiğini gösteriyor. Aynı dönemde işsizlik oranı yüzde 7,6'dan yüzde 4,4'e gerilerken, işsiz sayısı 35 bin 200'den 23 bine düştü. Genç işsizliği ise 2020'deki yüzde 17,6 seviyesinden 2025'te yüzde 13,5'e gerilemesine rağmen yüksek kalmaya devam etti.",
+    "Kamu maliyesinde 2020 yılında 1,24 milyar avro açık veren Güney Kıbrıs, 2025 yılında 1,36 milyar avro bütçe fazlası vererek önemli bir toparlanma kaydetti. Genel devlet geliri 15,89 milyar avroya ulaşırken, kamu borcu 2020'de GSYH'nin yüzde 113,6'sını oluştururken 2025'te yüzde 52,3'e kadar indi. Enflasyon ise 2023'teki sert artışların ardından 2025 yılında yüzde 0,1 seviyesine kadar yavaşladı.",
+    "Dış ticaret verilerine göre toplam ihracat 2025 yılında 5,58 milyar avroya yükseldi. Süt ürünleri 368,50 milyon avro ve ilaç ürünleri 356 milyon avro ile yerli ihracatın önemli kalemleri arasında yer aldı. Endüstriyel üretim endeksi 2020'deki 93,5 seviyesinden 2025'te 113,3'e çıkarken, endüstriyel ciro 7,68 milyar avroya ulaştı.",
+    "İş gücünün yapısında da değişim gözlemleniyor; 2020 yılında çalışanların yüzde 76,9'u Kıbrıslı iken bu oran 2025'te yüzde 72,4'e geriledi. AB dışı ülkelerden gelen çalışanların oranı yüzde 11,4'ten yüzde 16,1'e yükseldi. Hizmet sektörü ekonomik faaliyetlerdeki payını korurken, imalat sektörünün istihdamdaki payı yüzde 7,6'dan yüzde 6'ya düştü."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın kamu borcundaki hızlı düşüş ve bütçe fazlası, bölge ekonomisinin finansal istikrarı açısından kritik bir gösterge sunuyor.",
+    "İhracat kalemlerindeki çeşitlenme ve endüstriyel üretimdeki artış, ekonominin turizm dışındaki alanlarda da güçlendiğini kanıtlıyor.",
+    "Enerji bağımlılığı ve inovasyon eksikliği gibi yapısal sorunlar, uzun vadeli sürdürülebilir büyüme için aşılması gereken temel engeller olarak öne çıkıyor."
+   ],
+   "t": "2026-12-29T11:21:44.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2023/11/cyprus.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-za0up4"
+   ]
+  },
+  {
+   "id": "gn-5xs3kn",
+   "kat": "Güney",
+   "b": "Lefkoşa Genel Hastanesi acil servisinde hasta rekoru",
+   "s": "Mevsimsel hastalıkların artmasıyla Lefkoşa Genel Hastanesi acil servisine başvuran hasta sayısında rekor kırıldı; yetkililer acil servislerin sadece ciddi vakalar için kullanılması çağrısında bulundu.",
+   "p": [
+    "Güney Kıbrıs'ta mevsimsel enfeksiyonların, özellikle grip ve koronavirüsün yaygınlaşması, kamu hastanelerindeki acil servislerde yoğunluğa neden oldu. Lefkoşa Genel Hastanesi Acil Servisi'nde 26 Aralık günü 288 hasta ile rekor bir başvuru kaydedildi; bu hastaların 108'ini çocuklar oluşturdu.",
+    "Acil Servis Müdürü Savvas Savva, normal şartlarda günlük hasta sayısının 190 ile 200 arasında değiştiğini, çocuk hasta sayısının ise 40 ile 55 civarında olduğunu belirtti. Noel tatili döneminde bu rakamların ciddi oranda arttığını ifade eden Savva, artışın temel nedeninin mevsimsel enfeksiyonlar ve tatil günlerinde kişisel doktorların çalışmaması nedeniyle vatandaşların acil servislere yönelmesi olduğunu açıkladı.",
+    "Lefkoşa Genel Hastanesi Acil Servisi'nde 21 yatak kapasitesi bulunduğunu belirten Savva, servise yatışı gereken hastaların yatak beklediği durumlarda kapasitenin yarı yarıya düştüğünü ifade etti. Ortalama 10-12 hastanın servislerde yatak beklediği durumlarda, yeni gelen hastaların hizmet alımında gecikmeler yaşandığını vurguladı. Hızlı servis (fast track) uygulamalarının devreye alındığını belirten Savva, buna rağmen ciddi vakalara öncelik verildiğini ve yatak olmasa dahi gerekli müdahalenin yapıldığını kaydetti.",
+    "Savva, acil servislerde önceliğin geliş sırasına göre değil, vakanın ciddiyetine göre belirlendiğini vurgulayarak, \"İhtiyaçları ve riskleri derecelendirmek zorundayız. Daha önce geldiği için birine öncelik veremeyiz. En ciddi vaka önce muayene edilir. Bu tartışılamaz\" dedi. Yaşanan yoğunluk ve bekleme süreleri nedeniyle halktan özür dileyen Savva, hafif semptomları olanların acil servislere başvurmak yerine evde tedavi yöntemlerini tercih etmeleri çağrısında bulundu.",
+    "Genç ve sağlıklı bireylerin grip veya COVID gibi hafif seyreden hastalıklar için acil servise gelmesinin gereksiz olduğunu belirten Savva, bu durumun hastane içi enfeksiyon riskini artırdığını ifade etti. Ancak yaşlılar, kronik hastalığı olanlar ve bağışıklığı baskılanmış bireylerin tıbbi değerlendirmesinin kritik olduğunu vurguladı. Hastanede enfeksiyon şüphesi olan hastaların izole edildiğini ve maske kullanımının zorunlu olduğunu hatırlattı.",
+    "Savva, vatandaşlara grip semptomları gösterdiklerinde aile toplantılarından kaçınmaları uyarısında bulundu. \"Bir kişinin Noel yemeğini kaçırması, yaşlı birinin hayatını kaybetmesinden daha iyidir\" diyen Savva, özellikle yaşlıların ve savunmasız kişilerin bulunduğu ortamlarda virüsün yayılmaması için daha dikkatli olunması gerektiğini belirtti."
+   ],
+   "n": [
+    "Acil servislerdeki yoğunluğun nedenleri ve hasta kabul süreçleri hakkında bilgilendirme sağlar.",
+    "Hangi durumlarda acil servise başvurulması gerektiği konusunda uzman görüşü sunar.",
+    "Mevsimsel hastalıkların yayılmasını önlemek için bireysel sorumlulukların önemini vurgular."
+   ],
+   "t": "2026-12-29T11:20:14.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/SAVVAS-SAVVA-TAEP-LEFKOSIA-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-5xs3kn"
+   ]
+  },
   {
    "id": "gn-besfhy",
    "kat": "Güney",
@@ -5167,101 +5263,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-928t8"
-   ]
-  },
-  {
-   "id": "gn-e2iksm",
-   "kat": "Güney",
-   "b": "Odisseas Mihailidis: 2028 seçimleri için AKEL ve Volt ile ortak aday arayışı sürüyor",
-   "s": "Alma Partisi Başkanı Odisseas Mihailidis, 2028 başkanlık seçimleri için AKEL ve Volt ile ortak bir aday üzerinde uzlaşmaya çalıştıklarını belirterek, desteklenmesi halinde kendisinin de seçilebilir bir aday olduğunu ifade etti.",
-   "p": [
-    "Alma Partisi Başkanı Odisseas Mihailidis, 2028 yılında yapılması planlanan başkanlık seçimlerine yönelik yürüttükleri çalışmaları değerlendirdi. Mihailidis, hedeflerinin ülkede değişim yaratacak bir ismi ortak aday olarak belirlemek olduğunu vurgulayarak, bu süreçte AKEL ve Volt ile derin ve samimi bir diyalog geliştirdiklerini belirtti.",
-    "Mihailidis, AKEL Genel Sekreteri Stefanos Stefanu ile yeni yılın başında bir araya geleceklerini ifade etti. Volt eş başkanları Lisia Dimitriou ve Pieros Karullas ile de iyi bir ilişki içinde olduklarını belirten Mihailidis, henüz kesin bir isim üzerinde uzlaşmadıklarını ancak görüşmelerin sürdüğünü açıkladı.",
-    "Görüşme trafiğine dair detaylar veren Mihailidis, Çevreciler Hareketi Başkanı Kiriakos Tsimillis ile bir araya geldiğini, yarın ise EDEK Başkanı Sofia Hristodulu ile görüşeceğini duyurdu. EDEK'in mevcut hükümet ortaklığı içinde yer alması nedeniyle durumun farklı olduğunu belirten Mihailidis, diğer partilere de kapılarının açık olduğunu ifade etti.",
-    "Averof Neofitu'nun adaylığı hakkındaki bir soru üzerine Mihailidis, son 14 yıldır süren yönetim anlayışının değişmesi gerektiğini savundu. Ne DİSİ'nin ne de mevcut Rum Yönetimi Başkanı Nikos Hristodulidis'in bir değişim temsil etmediğini belirten Mihailidis, kendi partilerinin bu değişimi hedeflediğini vurguladı.",
-    "Kendi adaylığı konusuna da değinen Mihailidis, partilerin ortak kabul edeceği bir isim aradıklarını ancak tarafların kendisini desteklemesi durumunda aday olmaya hazır olduğunu belirtti. Mihailidis, \"Eğer bana 'Odisseas, sen seçilebilirsin ve seni istiyoruz' derlerse, elbette emrindeyim. Desteklerini alırsam seçilebileceğime inanıyorum\" dedi.",
-    "Mihailidis, masadaki isimlere ilişkin olarak Alma Partisi'nin Stavros Zenios'u, Volt'un ise Lito Kariolu'yu önerdiğini açıkladı. AKEL'in bu isimlere vereceği yanıtı beklediklerini belirten Mihailidis, \"AKEL bu isimleri istemeyebilir, biz onların argümanlarını duymaya hazırız\" şeklinde konuştu."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta 2028 başkanlık seçimleri için muhalefet kanadındaki ittifak arayışlarını ve olası aday profillerini yansıtıyor.",
-    "Alma Partisi'nin seçim stratejisini ve AKEL ile Volt gibi ana aktörlerle olan ilişkisini ortaya koyuyor.",
-    "Odisseas Mihailidis'in kendi adaylığına dair ilk kez bu kadar net bir mesaj vermesi, seçim sürecindeki dengeleri değiştirebilecek bir gelişme olarak öne çıkıyor."
-   ],
-   "t": "2026-12-28T09:36:07.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/proedrikes_odysseas_stefan.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-e2iksm"
-   ]
-  },
-  {
-   "id": "gn-1jximwv",
-   "kat": "Güney",
-   "b": "BM helikopteri Ercan Havalimanı'nda uçuşların gecikmesine neden oldu",
-   "s": "Birleşmiş Milletler Barış Gücü'ne ait bir helikopterin devriye uçuşu sırasında kalkış rotasını kesmesi nedeniyle Ercan Havalimanı'nda seferler yaklaşık bir saat durduruldu.",
-   "p": [
-    "Ercan Havalimanı'nda pazartesi günü gerçekleştirilen uçuşlarda, Birleşmiş Milletler Barış Gücü'ne ait bir helikopterin bölgede yürüttüğü devriye faaliyeti sebebiyle yaklaşık bir saatlik bir aksama yaşandı.",
-    "Uçak kalkışlarının, söz konusu helikopterin pistin kalkış rotasını kesmesi üzerine geçici olarak askıya alındığı bildirildi. Helikopterin ilgili sahadan ayrılmasının ardından havalimanındaki uçuş trafiği yeniden normale döndü.",
-    "Aynı saatlerde, rutin bir uçuş icra etmek üzere bir Türk F-16 savaş uçağının da Ercan Havalimanı'ndan kalkış yaptığı kaydedildi. Yaşanan aksamaya dair Birleşmiş Milletler Kıbrıs Barış Gücü'nden (UNFICYP) açıklama talep edilirken henüz resmi bir yanıt verilmediği belirtildi.",
-    "UNFICYP, ateşkes hatlarını denetlemek ve taraflar arasında gerginliğin tırmanmasını engellemek amacıyla yaklaşık 180 kilometre uzunluğundaki ara bölge boyunca düzenli olarak hava ve kara devriyeleri icra ediyor.",
-    "Misyonun resmi verilerine göre, 'UN Flight' isimli havacılık birimi Arjantin Hava Kuvvetleri personeli tarafından görevlendiriliyor ve eski Lefkoşa Uluslararası Havalimanı merkezli üç helikopterle faaliyet gösteriyor. Bu birimin görev tanımı içerisinde hava gözetimi, lojistik destek ve tıbbi tahliyeleri de kapsayan acil durum yardımları bulunuyor."
-   ],
-   "n": [
-    "Ercan Havalimanı'ndaki sivil hava trafiği, ara bölgede devriye gezen BM helikopterinin rotası nedeniyle geçici süreyle durdu.",
-    "BM Barış Gücü'nün hava devriyeleri ile sivil uçuş koridorları arasındaki hava sahası koordinasyonu yeniden gündeme geldi."
-   ],
-   "t": "2026-12-28T09:34:41.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/un.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1jximwv"
-   ]
-  },
-  {
-   "id": "gn-tlj8go",
-   "kat": "Güney",
-   "b": "Eurobank yıl sonu öncesinde hisse geri alım programını tamamladı",
-   "s": "Eurobank, Atina Borsası'nda gerçekleştirdiği üç günlük işlemle hisse geri alım programı kapsamında yeni alımlar yaptığını duyurdu.",
-   "p": [
-    "Eurobank SA, 21 Aralık ile 23 Aralık 2026 tarihleri arasında Atina Borsası'nda kendi hisselerinden 36 bin 671 adet geri alım gerçekleştirdiğini açıkladı. Pazartesi günü yapılan duyuruya göre, bu işlemlerin toplam maliyeti 172 bin 319,79 Euro olarak kaydedildi.",
-    "Söz konusu hisse alımları, bankanın 28 Nisan 2026 tarihinde düzenlenen yıllık genel kurul toplantısında hissedarlar tarafından onaylanan mevcut hisse geri alım programı çerçevesinde yürütüldü. Banka, hisselerin Euronext Atina üyesi olan Eurobank Equities Single Member Investment Firm SA aracılığıyla alındığını belirtti.",
-    "Yapılan açıklamada, geri alınan hisselerin ortalama fiyatının hisse başına 4,6991 Euro olduğu ifade edildi. Bu son işlemlerle birlikte bankanın elinde bulundurduğu toplam kendi hissesi sayısı 52 milyon 185 bin 102 adede ulaştı.",
-    "Üç işlem gününe yayılan alımların detaylarına göre, 21 Aralık tarihinde 56 bin 989,70 Euro karşılığında 12 bin 141 adet hisse, ortalama 4,6940 Euro fiyattan satın alındı. 22 Aralık tarihinde ise 57 bin 433,97 Euro bedelle 12 bin 121 adet hisse, ortalama 4,7384 Euro fiyattan portföye eklendi.",
-    "Programın son aşaması olan 23 Aralık tarihindeki işlemde ise 12 bin 409 adet hisse, ortalama 4,6657 Euro fiyatla ve 57 bin 896,12 Euro toplam maliyetle geri alındı. Üç günlük süreçteki en yüksek alım fiyatı 22 Aralık'ta 4,8250 Euro, en düşük alım fiyatı ise 23 Aralık'ta 4,6130 Euro olarak gerçekleşti.",
-    "Banka, geri alım programının 29 Nisan 2026 tarihli yönetim kurulu kararı sonrasında 10 Haziran 2026 tarihinde duyurulduğunu hatırlattı. İşlemlerin, şirketlerin hisse geri alımlarını düzenleyen 4548/2018 sayılı Yunan yasasının 49. maddesine uygun olarak gerçekleştirildiği vurgulandı."
-   ],
-   "n": [
-    "Hisse geri alımları, şirketin kendi değerine olan güvenini gösteren ve genellikle hisse başına kazancı destekleyen bir finansal stratejidir.",
-    "Bankanın toplam geri alım hacmi, piyasadaki dolaşımdaki hisse miktarını ve sermaye yapısını doğrudan etkileyen önemli bir göstergedir."
-   ],
-   "t": "2026-12-28T09:32:46.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/5-Eurobank-Ltd_Headquarters_Meeting-Room.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-tlj8go"
-   ]
-  },
-  {
-   "id": "gn-ukp71x",
-   "kat": "Güney",
-   "b": "Lefkoşa'nın güneyindeki ABD Elçiliği önünde Küba'ya saldırı protesto edilecek",
-   "s": "Tüm Kıbrıs Barış Konseyi, ABD'nin Küba'ya yönelik askeri saldırısını protesto etmek amacıyla Lefkoşa'nın güneyindeki ABD Büyükelçiliği önünde eylem düzenleyeceğini duyurdu.",
-   "p": [
-    "Tüm Kıbrıs Barış Konseyi (PSE), ABD'nin Küba'ya yönelik askeri müdahalesine ve füze saldırısına karşı bir protesto gösterisi organize ettiğini açıkladı. Yapılan duyuruda, eylemin 29 Aralık Salı günü saat 18.00'de Lefkoşa'nın güneyinde bulunan ABD Büyükelçiliği önünde gerçekleştirileceği ve tüm halkın bu protestoya davet edildiği bildirildi.",
-    "Açıklamada, son dönemde Küba halkına karşı tırmandırılan tehlikeli gerilimin bir parçası olarak nitelendirilen ABD füze saldırısı en sert ifadelerle kınandı. PSE, ABD'nin Karayipler bölgesinde askeri güçlerini her gün takviye etmesini ve askeri tatbikatlar gerçekleştirmesini içeren askeri planlarının, bölgedeki barış ve güvenlik üzerinde ciddi tehditler oluşturan tehlikeli bir tırmanış olduğunu vurguladı.",
-    "Küba'ya yönelik bu askeri saldırının Birleşmiş Milletler Şartı ilkelerinin yanı sıra Küba'nın bağımsızlığının, egemenliğinin ve Küba halkının kendi geleceğini özgürce belirleme hakkının açık bir ihlali olduğu kaydedildi. Latin Amerika tarihinin müdahaleler, darbeler, ablukalar ve güçlü devletlerin iradesini diğer halkların bağımsızlığı aleyhine dayatma politikalarıyla dolu olduğuna dikkat çekilerek, Küba'nın hiçbir tehdit, şantaj ve dış müdahale olmaksızın kendi siyasi, sosyal ve ekonomik sistemine karar verme konusunda devredilemez bir hakka sahip olduğu ifade edildi.",
-    "Her devletin bağımsızlığının, toprak bütünlüğünün ve egemenliğinin uluslararası hukukun temel ilkeleri olduğu ve bunların komşu ülkelerin veya büyük güçlerin askeri, ekonomik veya siyasi gücüne bağlı olamayacağı belirtildi. PSE, Dünya Barış Konseyi'nin çağrısına yanıt vererek 1-7 Ocak 2027 tarihleri arasında gerçekleştirilecek Küba ile Uluslararası Dayanışma Kampanyası'na aktif biçimde katıldığını aktardı.",
-    "Açıklamanın sonunda, Küba halkıyla tam bir dayanışma içinde olunduğu yinelenirken uluslararası topluma, barış yanlısı hareketlere ve dünya halklarına savaşa ve emperyalizme karşı seslerini yükseltme çağrısında bulunuldu. Bildiri, 'Küba'dan elinizi çekin! Barış, bağımsızlık ve halkların kendi kaderini tayin hakkı pazarlık konusu yapılamaz' ifadeleriyle noktalandı."
-   ],
-   "n": [
-    "Bölgesel gerilimin uluslararası yansımaları kapsamında Güney Kıbrıs'taki sivil toplum örgütlerinin Küba'ya yönelik askeri hamlelere tepkisini göstermektedir.",
-    "Lefkoşa'nın güneyindeki diplomatik temsilcilikler çevresinde planlanan kitlesel protestolar ve güvenlik hareketliliği hakkında bilgi sağlamaktadır."
-   ],
-   "t": "2026-12-28T09:28:21.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/image-414.png",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-ukp71x"
    ]
   }
  ]
