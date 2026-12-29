@@ -1,7 +1,32 @@
 {
- "guncel": "2026-12-28T23:19:57.554Z",
+ "guncel": "2026-12-29T02:49:56.564Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1nzlu2j",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta deniz kirliliği ve atık su krizi",
+   "s": "Güney Kıbrıs'ta atık suların denize boşaltılması hem halk sağlığını hem de deniz ekosistemini ciddi şekilde tehdit ediyor.",
+   "p": [
+    "Güney Kıbrıs'ta elli yıl önce yol kenarlarına evsel atıkların bırakılması normal karşılanırken, günümüzde bu durum yasaklanmıştır. Ancak yetkililerin onayıyla, tankerlerin boşaltacak başka yer bulamadığı durumlarda atık suların denize dökülmesine izin verildiği görülmektedir. Bu uygulama, atık su arıtma tesislerinin işleyişinin bir parçası haline gelmiş durumdadır.",
+    "Atık suyla kirlenmiş sularda yüzmek; gastroenterit, göz, kulak, burun, boğaz, cilt ve solunum yolu enfeksiyonlarına yol açan bakteri, virüs ve parazitlere maruz kalmaya neden olur. Daha nadir görülen hepatit A, dizanteri ve leptospiroz gibi hastalıklar ise böbrek ve karaciğer yetmezliği gibi hayati riskler taşır. Özellikle çocuklar, yaşlılar ve bağışıklık sistemi zayıf olan bireyler bu kirlilikten en çok etkilenen gruplardır.",
+    "Ağustos ayında Moni bölgesinde denize taşan atık sular gündeme gelmişti. Aynı dönemde komşu Monagroulli'de, Limasol'daki hanelere günde 60 bin metreküp su sağlayacak bir deniz suyu arıtma tesisi planları devam ediyordu. Moni halkının tepkisi üzerine yetkililer yıl sonuna kadar bir çözüm sözü vermiş olsa da, henüz somut bir adım atılmadı.",
+    "Atık sular sadece insan sağlığını değil, deniz ekosistemini ve kıyı ekonomisini de olumsuz etkilemektedir. Azot ve fosfor seviyelerindeki artış, alg patlamalarına neden olarak güneş ışığını engellemekte ve sudaki oksijeni tüketerek balık ölümlerine yol açmaktadır. Çevreci aktivist Efi Xanthou, kirliliğin turistleri uzaklaştırdığını ve yetkililerin bu durumu gemilerden kaynaklanan bir sorun gibi göstermeye çalıştığını belirtmektedir.",
+    "Dünya Sağlık Örgütü (WHO), kıyı sularında dışkı kirliliğinin bir göstergesi olan E.coli bakterisinin varlığının, norovirüs ve Salmonella gibi tehlikeli patojenlerin de mevcut olabileceğine işaret ettiğini vurgulamaktadır. E.coli, uygun koşullarda kıyı sularında ve kumda haftalarca kalabilmektedir. Kan dolaşımı enfeksiyonlarına yol açtığında ise ölüm oranı yüzde 20'lere kadar çıkabilmektedir.",
+    "Moni bölgesi muhtarı Yorgos Evripidou, Monagroulli'deki arıtma tesisinin, yıllardır atık suların boşaltıldığı aynı denizden su çekeceğini ifade etmiştir. Çevre Komiserliği ofisi, bölgedeki deniz tabanının yeşil renge döndüğünü ve atık suların kıyıya vurduğunu tespit etmiştir. Su Geliştirme Dairesi yetkilisi Mihalis Mihail ise, bölgedeki kanalizasyon bacalarına yasa dışı yollarla endüstriyel atık döküldüğünden şüphelenildiğini, ancak bunun kanıtlanmasının zor olduğunu belirtmiştir."
+   ],
+   "n": [
+    "Deniz kirliliği, halk sağlığı üzerinde ciddi enfeksiyon ve hayati organ yetmezliği riski oluşturmaktadır.",
+    "Kıyı ekosisteminin bozulması, balık popülasyonlarını ve bölge turizmini doğrudan olumsuz etkilemektedir.",
+    "Arıtma tesislerinin verimliliği ve yasa dışı atık dökümleri, içme suyu güvenliği konusunda endişeleri artırmaktadır."
+   ],
+   "t": "2026-12-29T02:25:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/Swimming-in-water-contaminated-with-sewage-exposes-humans-to-bacteria-viruses-parasites-and-pollutants-that-cause-gastroenteritis-and-respiratory-infections.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1nzlu2j"
+   ]
+  },
   {
    "id": "gh-1sh4uew",
    "kat": "Kıbrıs",
@@ -5221,28 +5246,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-9yazfl"
-   ]
-  },
-  {
-   "id": "gn-qa0y3t",
-   "kat": "Güney",
-   "b": "Kiperunda – Agros yolunda dolu yağışı uyarısı",
-   "s": "Güney Kıbrıs'ta Kiperunda ile Agros arasındaki yolda etkili olan dolu yağışı ve görüş mesafesindeki düşüş nedeniyle sürücülere dikkatli olmaları çağrısı yapıldı.",
-   "p": [
-    "Güney Kıbrıs'ta olumsuz hava koşulları ulaşımı etkilemeye devam ediyor. Kiperunda ile Agros arasındaki karayolunda dolu yağışı meydana geldiği bildirildi.",
-    "Bölgedeki dolu yağışı nedeniyle görüş mesafesinin önemli ölçüde azaldığı belirtildi. Sürücülerin bu güzergahta seyrederken ekstra dikkatli olmaları gerektiği vurgulandı.",
-    "Yetkililer, sürücülerin düşük hızla ilerlemeleri ve önlerindeki araçlarla güvenli takip mesafesini korumaları konusunda uyarıda bulundu. Ayrıca, görüşün kısıtlı olması nedeniyle araçların kısa farlarının açık tutulması istendi.",
-    "Paylaşılan bu bilgiler, duyurunun yapıldığı an itibarıyla yol ağındaki mevcut durumu yansıtmaktadır. Hava koşullarının değişken yapısı nedeniyle yol durumunun her an değişebileceği hatırlatıldı."
-   ],
-   "n": [
-    "Bölgedeki sürücülerin kaza riskine karşı önlem almasını sağlar.",
-    "Değişken hava koşullarında güvenli sürüş tekniklerinin hatırlatılmasına yardımcı olur."
-   ],
-   "t": "2026-12-27T15:25:12.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/02/XALAZI-DROMOI.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-qa0y3t"
    ]
   }
  ]
