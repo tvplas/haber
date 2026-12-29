@@ -1,7 +1,81 @@
 {
- "guncel": "2026-12-29T04:46:57.335Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-29T04:54:38.318Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-jiqnal",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta polis denetimleri: Üç gözaltı ve 93 hız cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen gece denetimlerinde üç kişi gözaltına alınırken, 151 trafik ihlali kaydedildi ve binlerce kişi ile araç kontrol edildi.",
+   "p": [
+    "Güney Kıbrıs genelinde güvenlik güçleri tarafından gece boyunca kapsamlı operasyonlar gerçekleştirildi. Yapılan denetimlerde toplam üç kişi gözaltına alındı.",
+    "Polis birimlerinin yaptığı açıklamaya göre, kentsel bölgelerin kritik noktalarında organize devriyeler düzenlendi. Bu operasyonların temel amacının ciddi suç eylemlerini önlemek, kamu düzenini korumak ve vatandaşların güvenlik hissini artırmak olduğu belirtildi.",
+    "Operasyonlar sırasında gözaltına alınan üç kişinin mahkemeye çıkmamak ve kimlik tespiti gibi gerekçelerle yakalandığı ifade edildi. Gece boyunca toplam 387 araç durdurularak kontrol edildi.",
+    "Durdurulan araçlarda bulunan 545 kişi denetimden geçirildi. Ayrıca polis ekipleri tarafından 22 iş yeri de incelendi, ancak bu mekanlarla ilgili herhangi bir yasal işlem yapılmadı.",
+    "Toplam 151 trafik kuralı ihlali tespit edilirken, bunlardan 93'ünün aşırı hızdan kaynaklandığı bildirildi. Hız ihlalleri, toplam trafik cezalarının yüzde 60'ından fazlasını oluşturdu."
+   ],
+   "n": [
+    "Trafikte aşırı hızın önlenmesi ve sürüş güvenliğinin sağlanması açısından denetimlerin yoğunluğu önem taşımaktadır.",
+    "Kamu düzeni ve vatandaş güvenliğinin artırılması amacıyla yapılan bu tür operasyonlar suç oranlarının azaltılmasına katkı sağlamaktadır."
+   ],
+   "t": "2026-12-29T04:46:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581045/peripoliko.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-jiqnal"
+   ]
+  },
+  {
+   "id": "gn-1xyip6k",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Balık Stokları Azalıyor: Baf'lı Balıkçılardan Gelecek Kaygısı",
+   "s": "Güney Kıbrıs'ın Baf kentindeki profesyonel balıkçılar, balık stoklarının azalması ve bazı türlerin yok olma tehlikesiyle karşı karşıya olduğu konusunda uyardı. Sektör temsilcileri, geleneksel balıkçılık mesleğinin tamamen ortadan kalkma riski taşıdığını vurguluyor.",
+   "p": [
+    "Baf'ta faaliyet gösteren profesyonel balıkçılar, denizlerdeki balık rezervlerinin hızla azaldığını bildirdi. Bazı balık türlerinin yok olma eşiğine geldiğini belirten balıkçılar, bu durumun geleneksel balıkçılık mesleğini ciddi bir tehlikeye attığını ifade etti.",
+    "Balık stoklarındaki bu düşüşün arkasında yatan temel nedenler arasında yeni teknolojilerin kullanımı, aşırı avlanma ve deniz kirliliği yer alıyor. Ayrıca yasa dışı avcılık faaliyetlerinin de ekosistemi ve sektörün geleceğini olumsuz etkilediği vurgulanıyor.",
+    "Baf'taki profesyonel balıkçıların karşılaştığı zorlukların, Güney Kıbrıs'ın diğer bölgelerine kıyasla daha şiddetli olduğu kaydedildi. Özellikle balıkçılık faaliyetleri için Aşağı Baf limanına erişimde uygulanan kısıtlı çalışma saatleri, bölgedeki balıkçılar için büyük bir sorun teşkil ediyor.",
+    "Sektör çalışanları, liman bölgesindeki park yeri yetersizliğinden ve bağlı bulundukları birliğin ihtiyaç duyduğu bina ve barınma alanlarının eksikliğinden şikayetçi. Bu fiziksel yetersizliklerin günlük işleyişi zorlaştırdığı belirtiliyor.",
+    "Liman ağzındaki teknelerin giriş ve çıkış noktalarının modernize edilmesi gerektiği ifade ediliyor. Ayrıca, taze balıkların doğrudan tüketiciye satılabileceği özel bir satış alanının oluşturulması talep ediliyor.",
+    "Sektör temsilcileri, tüm bu taleplerini yıllar önce ilgili resmi makamlara ilettiklerini belirtti. Ancak geçen süreye rağmen, sorunların çözümü noktasında bugüne kadar herhangi bir adım atılmadığına dikkat çekildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki deniz ekosisteminin ve balık türlerinin yok olma riski altında olması.",
+    "Geleneksel balıkçılık mesleğinin ekonomik ve kültürel olarak sürdürülebilirliğinin tehlikeye girmesi.",
+    "Baf bölgesindeki altyapı yetersizliklerinin ve bürokratik engellerin yerel üreticiyi zor durumda bırakması."
+   ],
+   "t": "2026-12-29T04:42:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/epaggelmaties-psarades-pafou.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1xyip6k"
+   ]
+  },
+  {
+   "id": "gn-1v1rwdl",
+   "kat": "Güney",
+   "b": "HELLENiQ ENERGY, Girit açıklarındaki ExxonMobil hisselerini devraldı",
+   "s": "HELLENiQ ENERGY, Girit'in güneybatısındaki hidrokarbon arama sahasında ExxonMobil'in yüzde 70'lik hissesini satın alarak bölgenin tek hakimi oldu.",
+   "p": [
+    "HELLENiQ ENERGY, Girit'in güneybatısındaki açık deniz arama imtiyazında bulunan ExxonMobil'e ait yüzde 70'lik hisseyi satın almak üzere anlaşmaya vardı. Bu hamleyle birlikte Yunan enerji grubu, söz konusu arama sahasının tüm mülkiyetini eline geçirmiş oldu. Şirket, bu anlaşmanın Yunanistan'daki hidrokarbon arama portföyü üzerindeki kontrolünü güçlendirdiğini ve bölgenin potansiyelini değerlendirerek gelecekteki yatırım fırsatlarını gözden geçirmelerine olanak tanıdığını belirtti.",
+    "HELLENiQ ENERGY, bu satın almanın Yunanistan'daki arama ve üretim faaliyetlerini geliştirme konusundaki kararlılıklarını yansıttığını ifade etti. Şirket, mevcut jeolojik ve sismik verileri kullanarak bölgeyi daha detaylı incelemeyi planlıyor. Bu süreçte, stratejik öncelikleri doğrultusunda potansiyel ortaklıklar ve yatırım fırsatları da değerlendirilecek. Anlaşmanın finansal detayları ise kamuoyuyla paylaşılmadı.",
+    "Söz konusu satın alma, HELLENiQ ENERGY'nin geleneksel enerji faaliyetlerini yenilenebilir enerji ve depolama yatırımlarıyla birleştirerek Güneydoğu Avrupa'daki genişleme stratejisinin bir parçası olarak öne çıkıyor. Şirket, Kasım ayında Romanya'da 2030 yılına kadar 1 milyar avroyu aşkın yatırım yapacağını duyurmuştu. Bu kapsamda, 1,3 gigavata kadar kapasiteye sahip yenilenebilir enerji ve batarya depolama projelerinden oluşan bir portföy geliştirilmesi hedefleniyor.",
+    "9 Kasım'da Bükreş'te düzenlenen HELLENiQ Renewables Romania'nın resmi açılış etkinliğinde sunulan bu yatırım programı, Romanya'yı Yunanistan'dan sonra grubun en önemli yenilenebilir enerji pazarı haline getirdi. Şirketin Romanya'daki portföyü, 800 megavatın üzerinde yenilenebilir enerji projesi ve 500 megavatlık batarya depolama kapasitesini içeriyor. Bu varlıklar arasında halihazırda faaliyette olanlar, inşaat halindeki projeler ve ileri aşamadaki geliştirmeler bulunuyor.",
+    "HELLENiQ ENERGY Üst Yöneticisi Andreas Siamisis, Romanya'nın grup için stratejik bir yenilenebilir enerji pazarı olduğunu ve Güneydoğu Avrupa'daki uzun vadeli büyüme planlarının temel direklerinden birini oluşturduğunu vurguladı. Siamisis, 1 milyar avroyu aşan yatırım taahhütlerinin, grubun gelecekte daha temiz enerji biçimlerine yatırım yapma ve uluslararası varlığını artırma konusundaki stratejik kararını yansıttığını belirtti.",
+    "Şirket ayrıca, Ekim ayında duyurduğu yerel yakıt şirketi Staroil'i satın alma anlaşmasıyla Güney Kıbrıs'taki varlığını genişletmeyi hedefliyor. HELLENiQ ENERGY Cyprus Holdings Ltd aracılığıyla imzalanan bu işlem, Güney Kıbrıs Rekabeti Koruma Komisyonu'nun onayına tabi bulunuyor. Bu satın alma, grubun EKO Cyprus aracılığıyla mevcut olduğu Güney Kıbrıs yakıt perakende ve dağıtım pazarındaki konumunu güçlendirecek.",
+    "EKO, Güney Kıbrıs'ta yaklaşık 100 benzin istasyonu işletiyor ve ticari müşterilere yakıt, madeni yağ ve sıvılaştırılmış petrol gazı tedarik ediyor. 2006 yılından bu yana piyasada aktif olan Staroil ise 13 adet özel benzin istasyonundan oluşan bir ağ işletiyor. Şirket, ısıtma yağı faaliyetlerinin yanı sıra doğrudan işletmelere ve tüketicilere yakıt ithalatı ve dağıtımı da gerçekleştiriyor."
+   ],
+   "n": [
+    "HELLENiQ ENERGY'nin Girit'teki tam kontrolü, bölgedeki hidrokarbon arama faaliyetlerinin stratejik yönünü belirleyecek.",
+    "Şirketin Romanya ve Güney Kıbrıs'taki genişleme hamleleri, Güneydoğu Avrupa enerji piyasasındaki rekabet dengelerini değiştiriyor.",
+    "Yenilenebilir enerji ve batarya depolama yatırımları, grubun geleneksel enerjiden temiz enerjiye geçiş stratejisinin hız kazandığını gösteriyor."
+   ],
+   "t": "2026-12-29T04:30:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/HELLENiQ-ENERGY_2011_HEADQUARTERS.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1v1rwdl"
+   ]
+  },
   {
    "id": "gn-qfbhb2",
    "kat": "Güney",
@@ -5178,73 +5252,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1rdc9sp"
-   ]
-  },
-  {
-   "id": "gn-1bnk1k4",
-   "kat": "Güney",
-   "b": "Mia Milia'da Tasos Markou'nun kalıntıları için yeniden arama başlatıldı",
-   "s": "1974'teki Türk müdahalesinden bu yana kayıp olan Tümgeneral Tasos Markou'nun kalıntılarını bulmak amacıyla Mia Milia'daki askeri bir bölgede yeni bir arama çalışması yürütülüyor.",
-   "p": [
-    "1974 yılındaki Türk müdahalesinden bu yana kayıp olan Tümgeneral Tasos Markou'nun kalıntılarını bulmak için Mia Milia'daki askeri bir bölgede yeni bir arama faaliyeti başlatıldı. Kayıp Şahıslar Komitesi'nin Rum üyesi Leonidas Pantelidis, bölgede planlanan yeni geçiş noktasındaki çalışmaların aramaya engel olmayacağını bildirdi. Pantelidis, komitenin ilgilendiği yerlerin yakınında yürütülen hafriyat çalışmalarının arkeologlar tarafından denetlendiğini ifade etti. Rüzgâr veya güzergâhın önceden kontrol edildiğini ve çalışmayı yürüten şirketle istişarede bulunulduğunu da sözlerine ekledi.",
-    "Mia Milia muhtarı Andreas Demosthenous, Politis gazetesine yaptığı açıklamada, yeni geçişe hizmet edecek yolun yakınındaki sanayi bölgesinin çiti yakınlarında olası bir mezar alanına işaret eden bilgilerin bulunduğunu söyledi. Demosthenous, bu bilginin yaklaşık üç yıl önce Kayıp Şahıslar Komitesi'ne iletildiğini ve yaklaşık bir yıl önce gerçekleştirilen aramanın kendi görüşüne göre yeterince geniş bir alanı kapsamadığını belirtti. Muhtar, gelecekteki soruşturmaları zorlaştırabilecek Türk askeri tesislerinin buraya taşınabileceği veya inşa edilebileceği yönündeki endişesini dile getirerek bilginin hâlâ doğrulanmayı beklediğini vurguladı. Demosthenous ayrıca yerel makamlara geçiş konusunda danışılmadığından şikayetçi olurken, yeni noktanın yaklaşık 400 metre uzağındaki köy kilisesinin yeniden açılmasını ve dileyenlerin kendi köken yerlerine defnedilme hakkını talep ediyor.",
-    "Öte yandan Kayıp Şahıslar Komitesi ekipleri Kalopsida, Lapithos, Neo Chorio Kythrea, Kazafani, Lakatamia ve Lefkoşa'daki askeri bir bölgede çalışmalarını sürdürüyor. Neo Chorio'daki iki ekipten biri, son dönemdeki şiddetli yağışların yol açtığı çamur nedeniyle çalışmalarına geçici olarak ara verdi. 1936 yılında Paralimni'de dünyaya gelen Markou, 1955-1959 yılları arasında Eoka safğında savaşmış ve 1958'in sonlarında örgütün Kythrea sektörünün sorumluluğunu üstlenmişti.",
-    "1974 yılına geldiğinde Millî Muhafız Ordusu'nda binbaşı rütbesinde olan Markou, Başpiskopos Makarios'a karşı 15 Temmuz darbesine karşı çıkmış ve müdahale başladıktan sonra Lefkoşa'nın kuzeyindeki Mia Milia cephesinde savunma organize etmeye koyulmuştu. Kayıtlarda onun askerleriyle birlikte siper kazdığı anlatılmaktadır. Atilla Harekâtı'nın ikinci aşaması 14 Ağustos'ta başlatıldığında birlikleriyle birlikte siperlerde bulunuyordu. Askerlerine geri çekilmelerini örtmek için geride kalacağını söylediği bildirilirken, son telsiz temasını 15 Ağustos öğleden sonra gerçekleştirdiği ve o tarihten bu yana kayıp listesinde yer aldığı kaydedildi. Markou daha sonra gıyaben terfi ettirildi ve pozisyonunu terk etmeyi reddettiği için Rumlar tarafından ulusal bir kahraman olarak görülmektedir."
-   ],
-   "n": [
-    "1974 yılındaki kayıpların akıbetinin belirlenmesi ve kalıntılara ulaşılmasına yönelik yürütülen güncel saha çalışmalarını göstermesi açısından önem taşıyor.",
-    "Mia Milia bölgesinde planlanan yeni geçiş noktası ile kayıp şahıslar aramalarının aynı bölgedeki koordinasyonuna ışık tutuyor.",
-    "Tümgeneral Tasos Markou'nun askeri geçmişi ve 1974 olaylarındaki rolüne dair tarihi ve güncel bilgileri bir arada sunuyor."
-   ],
-   "t": "2026-12-28T02:20:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/08/Tasos-Markou-left.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1bnk1k4"
-   ]
-  },
-  {
-   "id": "gn-10h9573",
-   "kat": "Güney",
-   "b": "Joker çekilişi sonuçlandı: 6.200.000 Euro kazandıran numaralar belli oldu",
-   "s": "Güney Kıbrıs'ta merakla beklenen Joker çekilişi 27 Aralık 2026 akşamı gerçekleştirildi. Büyük ikramiye olan 6.200.000 Euro'yu kazandıran şanslı numaralar açıklandı.",
-   "p": [
-    "Güney Kıbrıs'ta şans oyunu tutkunlarının yakından takip ettiği Joker çekilişi, 27 Aralık 2026 Pazar akşamı yapıldı. Birinci kategoride 6.200.000 Euro'luk büyük bir ikramiyenin dağıtıldığı çekiliş, geniş bir kesim tarafından heyecanla beklendi.",
-    "Yapılan resmi açıklamaya göre, çekilişte belirlenen şanslı numaralar 42, 13, 35, 28 ve 34 olarak kaydedildi. Joker numarası ise 13 olarak belirlendi.",
-    "Çekiliş sonuçlarının açıklanmasıyla birlikte, büyük ikramiyenin talihli veya talihlilerinin belirlenmesi süreci de başlamış oldu. Katılımcılar, kendi kuponlarını açıklanan bu numaralarla karşılaştırarak ikramiye kazanıp kazanmadıklarını kontrol edebilecekler.",
-    "Güney Kıbrıs genelinde düzenlenen bu tür şans oyunları, yüksek ikramiye tutarlarıyla her hafta çok sayıda kişinin katılımını çekmeye devam ediyor. 27 Aralık tarihli bu özel çekiliş, 6.200.000 Euro'luk ödül miktarıyla yılın dikkat çeken etkinliklerinden biri oldu."
-   ],
-   "n": [
-    "Büyük ikramiye kazanan numaraların belirlenmesi, çekilişe katılan binlerce kişi için sonuçların netleşmesi anlamına geliyor.",
-    "Yüksek tutarlı ikramiyeler, Güney Kıbrıs'taki şans oyunu piyasasında önemli bir ekonomik hareketlilik yaratıyor."
-   ],
-   "t": "2026-12-27T20:05:59.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/04/tzoker-klirosi-34934.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-10h9573"
-   ]
-  },
-  {
-   "id": "gn-1dkh0km",
-   "kat": "Güney",
-   "b": "Joker çekilişinde 6.200.000 Euro kazandıran numaralar belli oldu",
-   "s": "Allwyn OPAP tarafından düzenlenen Joker çekilişinde 6.200.000 Euro'luk büyük ikramiyeyi kazandıran şanslı numaralar açıklandı.",
-   "p": [
-    "Güney Kıbrıs'ta büyük bir heyecanla beklenen Joker çekilişi, 24 Aralık 2026 Perşembe akşamı gerçekleştirildi. Allwyn OPAP tarafından düzenlenen bu özel çekilişte, bir veya birden fazla talihlinin paylaşacağı toplam ikramiye tutarı 6.200.000 Euro olarak belirlendi.",
-    "Yapılan çekiliş sonucunda kazanan şanslı numaralar 42, 13, 35, 28 ve 34 olarak belirlendi. Bu numaraları doğru tahmin eden kişi ya da kişiler, milyonlarca Euro'luk büyük ödülün sahibi olma hakkı kazandı.",
-    "Allwyn OPAP bünyesinde gerçekleştirilen Joker çekilişleri, düzenli bir takvim çerçevesinde yürütülmektedir. Şans oyunu tutkunları için bu çekilişler her hafta Salı, Perşembe ve Pazar günleri olmak üzere haftada üç kez düzenlenmektedir.",
-    "Çekilişler, belirlenen takvime uygun olarak her çekiliş günü saat 22.00'de yapılmaktadır. Katılımcılar, belirlenen numaraları takip ederek ikramiye kazanma şanslarını değerlendirmektedir."
-   ],
-   "n": [
-    "Büyük ikramiye tutarının 6.200.000 Euro seviyesine ulaşması, şans oyunu takipçileri için önemli bir ekonomik beklenti oluşturmaktadır.",
-    "Düzenli çekiliş takvimi, katılımcıların oyun stratejilerini planlamalarına ve şanslarını denemelerine olanak tanımaktadır."
-   ],
-   "t": "2026-12-27T20:05:52.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/tzoker-2.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1dkh0km"
    ]
   }
  ]
