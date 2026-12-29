@@ -1,7 +1,127 @@
 {
- "guncel": "2026-12-29T14:37:18.046Z",
+ "guncel": "2026-12-29T15:04:27.307Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1ctgh91",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Hapishaneler Dolup Taşıyor ve Ağır Suçlar Artıyor",
+   "s": "Güney Kıbrıs'ta ağır suç oranlarının yükselmesiyle birlikte cezaevlerindeki doluluk oranları kritik seviyelere ulaştı; ayrıca nüfus, çevre ve sağlık verilerinde dikkat çekici değişimler yaşandı.",
+   "p": [
+    "Güney Kıbrıs'taki cezaevlerinde tutulan kişi sayısı son beş yılda önemli ölçüde arttı. 2020 yılında aynı tarihte 632 kişi bulunurken, geçen yıl 1 Eylül itibarıyla bu sayı 1.167'ye yükseldi. Denetim raporlarına göre, 6 Temmuz'da merkezi hapishanelerde 927 kişilik kapasiteye karşılık 1.169 kişi barındırıldı.",
+    "Ağustos ayında yapılan ani bir denetimde, mahkumların yerde şiltelerde veya plastik kasalardan yapılmış derme çatma yataklarda uyuduğu tespit edildi. Eurostat verileri Güney Kıbrıs'ın AB'deki en kalabalık hapishanelere sahip olduğunu gösterirken, Avrupa Konseyi İşkenceyi Önleme Komitesi mahkumlar arasındaki şiddet konusunda \"ciddi endişeler\" dile getirdi. Tutukluların yaklaşık onda yedisi hükümlü, geri kalanı ise yargılanmayı bekleyen kişilerden oluşuyor ve mahkumların yarısından azı Güney Kıbrıs vatandaşı.",
+    "Geçen yıl kaydedilen 6.212 ağır suç, 2024 yılına göre yaklaşık 200 artış gösterirken, 2020'deki 4.302 rakamının çok üzerine çıktı. En yaygın suç türü vakaların üçte birinden biraz azını oluşturan mal hırsızlığı olurken, bunu 7.400'den fazla mağdurun bulunduğu kişilere karşı işlenen suçlar izledi. Mağdurların çoğu bireylerden, geri kalanı ise şirketler veya diğer organizasyonlardan oluşuyor.",
+    "Ağır suçlara karışanların büyük çoğunluğu erkeklerden oluşurken, kadınların oranı \"nispeten düşük\" kalarak yüzde 13,5 olarak kaydedildi. Suç işleyen çocukların sayısı 465'ten 402'ye düşse de kız çocuklarının sayısı 23'ten 33'e yükseldi. Hapishaneye gönderilenler genellikle 11 ayın altında ceza alırken, tahliye olanlar ortalama beş aydan az süre yattı; sık verilen aflar nedeniyle içeride geçirilen sürenin genellikle cezadan daha kısa olduğu belirtildi.",
+    "Çevresel verilerde, hane halkı ve işletmelerin daha fazla atık ürettiği, kişi başına düşen ortalama atığın dört yıl önceki 615 kilogramdan 686 kilograma çıktığı görüldü. Atıkların yaklaşık onda sekizi doğrudan çöplüklere giderken, geri dönüşüm miktarı 90 bin tondan 81 bin tona geriledi. Su ihtiyacını karşılamak için deniz suyu arıtımına olan bağımlılık artarak, tesislerin sağladığı su miktarı 2020'nin iki buçuk katından fazlasına ulaşarak 77,2 milyon metreküp oldu; aynı dönemde yüzey kaynaklarından çekilen tatlı su miktarı yaklaşık dörtte bir oranında azaldı.",
+    "2025 yılı sonunda nüfus, beş yıl öncesine göre yaklaşık 83 bin artarak 997 bine ulaştı. Bu büyümenin çoğu göç kaynaklı olup, geçen yıl gelenlerin sayısı gidenlerden yaklaşık 12 bin daha fazlaydı ve AB içinde nüfusu Malta'dan daha hızlı büyüyen tek yer oldu. Doğumlar 2020'deki 9.930 rakamından geçen yıl 9.257'ye düşerken, kadın başına düşen ortalama çocuk sayısı 1,3 oldu.",
+    "Yaşam süresi arttı; bugün doğan bir erkek çocuğun 82, bir kız çocuğunun ise yaklaşık 86 yaşına ulaşması beklenirken, her beş kişiden biri 65 yaş ve üzerindedir. Gini katsayısına göre gelir dağılımı 2020'den bu yana daha adaletsiz hale geldi ve geçen yıl her altı kişiden biri yoksulluk veya sosyal dışlanma riskiyle karşı karşıyaydı; ancak kira veya faturalarını ödeyemeyenlerin oranı yüzde 15,4'ten yüzde 12'ye düştü. Sağlıkta, Gesy kapsamındaki hastanelerden gece konaklamasız taburcu edilenlerin sayısı 2021'deki 231 bin seviyesinden 2024'te yaklaşık 356 bine yükseldi. Kamu hastanelerinde yatak doluluk oranı dörtte üçe yakınken, özel kurumlarda bu oran yarının altındaydı. Geçen yıl 668 bin araç tescil edildi ve trafik güvenliği verileri kötüleşerek 2025'te 100 bin kişi başına düşen ölüm sayısı iki yıl önceki 3,6'dan 4,5'e yükseldi, ancak bu oran 2020 seviyesinin altında kaldı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta suç oranlarının ve hapishane doluluğunun kritik seviyelere ulaşması güvenlik ve insan hakları sorunlarını beraberinde getiriyor.",
+    "Nüfus artışının göçle sağlanması ve doğum oranlarının düşmesi, bölgenin demografik yapısındaki değişimi gösteriyor.",
+    "Su kaynaklarının azalması ve atık yönetimindeki sorunlar, çevresel sürdürülebilirlik risklerini ortaya koyuyor."
+   ],
+   "t": "2026-12-29T14:43:12.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/09/police.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1ctgh91"
+   ]
+  },
+  {
+   "id": "gh-u6sczp",
+   "kat": "Kıbrıs",
+   "b": "CTP-TDP koalisyon hükümeti ilk Bakanlar Kurulu toplantısını gerçekleştirdi",
+   "s": "Başbakan Sıla Usar İncirli başkanlığında kurulan yeni kabine, ilk resmi toplantısını bugün saat 16.00 itibarıyla başlattı.",
+   "p": [
+    "Başbakan Sıla Usar İncirli’nin liderliğinde oluşturulan CTP-TDP koalisyon hükümeti, görevine hızlı bir başlangıç yaparak ilk Bakanlar Kurulu toplantısını gerçekleştirdi. Toplantı, bugün saat 16.00 itibarıyla başladı.",
+    "Yeni kabinede görev alan isimler arasında Başbakan Yardımcısı, Çalışma ve Sosyal Güvenlik Bakanı Zeki Çeler, Dışişleri Bakanı Erkut Şahali ve İçişleri Bakanı Ürün Solyalı yer alıyor. Maliye ve Ekonomi Bakanlığı görevini Teberrüken Uluçay üstlenirken, Bayındırlık ve Ulaştırma Bakanlığı koltuğuna Ongun Talat oturdu.",
+    "Kabinenin diğer üyeleri ise şu şekilde belirlendi: Milli Eğitim ve Spor Bakanı Devrim Barçın, Tarım Bakanı Fide Kürşat, Sağlık Bakanı Filiz Besim, Turizm Bakanı Fazilet Özdenefe ve Çevre, İklim ve Kültür Bakanı Mürüde Çelikağ. Bu isimler, yeni dönemde ilgili bakanlıkların faaliyetlerini yürütecek.",
+    "Kurulan yeni hükümetin kabine listesi, Cumhurbaşkanı tarafından yapılan atamanın hemen ardından Meclis’in bilgisine sunulmuştu. Sürecin resmi prosedürleri bu şekilde tamamlanmış oldu.",
+    "Hükümetin yol haritasını belirleyecek olan CTP-TDP hükümet programı ise önümüzdeki günlerde kamuoyuyla paylaşılacak. Programın 4 Ocak Pazartesi günü Meclis’te okunması planlanıyor."
+   ],
+   "n": [
+    "Yeni kurulan koalisyon hükümetinin bakanlar kurulu yapısı ve görev dağılımı netleşti.",
+    "Hükümet programının Meclis'e sunulacağı tarih belli oldu.",
+    "Ülke yönetiminde görev alacak isimler ve sorumluluk alanları resmiyet kazandı."
+   ],
+   "t": "2026-12-29T14:38:28.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/0af0c883-01d9-491a-8c3e-8e3580b2905f.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "u6sczp"
+   ]
+  },
+  {
+   "id": "gh-178rz9r",
+   "kat": "Kıbrıs",
+   "b": "Sağlık Bakanlığı'nda devir teslim: Besim görevi devraldı",
+   "s": "Sağlık Bakanlığı'nda gerçekleşen devir teslim töreninde Hakan Dinçyürek görevini Filiz Besim'e devretti. Yeni dönemde sağlıkta ortak akıl ve bilim vurgusu öne çıktı.",
+   "p": [
+    "Sağlık Bakanlığı'nda düzenlenen devir teslim töreniyle görev değişimi gerçekleşti. Hakan Dinçyürek, üç yılı aşkın süredir yürüttüğü görevini Filiz Besim'e devrederken, devlette sürekliliğin esas olduğunu ve görevlerin geçici olduğunu vurguladı. Dinçyürek, görev süresi boyunca KKTC tarihinde sağlık alanında en fazla icraatın yapıldığı dönemi yaşamanın gururunu taşıdığını ifade etti.",
+    "Dinçyürek, görev süresince hastane yatırımları, teknolojik altyapı, tıbbi cihaz ve ambulans alımları gibi pek çok projenin tamamlandığını belirtti. Karpaz Hastanesi'nin tamamlanma aşamasında olduğunu aktaran Dinçyürek, kaba inşaatı biten Lefkoşa Hastanesi'nin ise 2027 yılı sonunda hizmete girmesinin öngörüldüğünü açıkladı. Ayrıca bakanlığı 1 milyar TL nakit kullanılabilir kaynakla devrettiklerini belirten Dinçyürek, bu kaynağın Karpaz ve Güzelyurt hastaneleri ile yeni kurulacak üç sağlık merkezi için kullanılacağını ifade etti.",
+    "Görevi devralan Sağlık Bakanı Filiz Besim, daha önce de yürüttüğü bu görevi yeniden üstlenmenin sorumluluğunu taşıdığını dile getirdi. \"Sağlık hep dediğimiz gibi siyaset üstüdür\" diyen Besim, önceliklerinin hastaların kaliteli, eşit, hızlı ve güvenli sağlık hizmetine erişimini sağlamak olduğunu belirtti. Besim, sağlık alanındaki sorunların çözümü için meslek örgütleri, sendikalar ve tüm paydaşlarla ortak akıl ve bilim temelinde çalışacaklarını vurguladı.",
+    "Besim, devletin ve sağlığın devamlılığına dikkat çekerek, \"Bizim ne kaybedecek zamanımız ne de mağdur edecek tek bir insanımız dahi yoktur\" ifadelerini kullandı. Geçmiş dönemlerde görev yapan ekiplerin bilgi ve deneyimlerinden yararlanacaklarını belirten Besim, ülkenin kaynaklarının halka ait olduğunu hatırlattı. Mevcut hastanelerin iyileştirilmesi ve çalışan memnuniyetinin artırılması için ellerinden geleni yapacaklarını söyleyen Besim, sağlıkta yaşanan sıkıntıların bilincinde olduklarını ve bu sorumlulukla hareket edeceklerini sözlerine ekledi."
+   ],
+   "n": [
+    "Sağlık Bakanlığı'ndaki yönetim değişikliği, devam eden büyük hastane projelerinin geleceği açısından kritik önem taşıyor.",
+    "Bakanlığa devredilen 1 milyar TL'lik nakit kaynağın, sağlık altyapısındaki eksikliklerin giderilmesinde nasıl kullanılacağı merak konusu.",
+    "Yeni yönetimin paydaşlarla ortak akıl vurgusu, sağlık sektöründeki sendikal ve mesleki ilişkilerin seyri açısından belirleyici olacak."
+   ],
+   "t": "2026-12-29T14:33:30.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/e0806659-81d3-499b-aed1-3597a13b84ca.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "178rz9r"
+   ]
+  },
+  {
+   "id": "gh-1a8uqi3",
+   "kat": "Kıbrıs",
+   "b": "Yakın Doğu Üniversitesi'nden Esin Leman Lisesi öğrencilerine sürdürülebilirlik ve STEM eğitimi",
+   "s": "Yakın Doğu Üniversitesi, Esin Leman Lisesi öğrencilerine yönelik düzenlediği etkinlikte sürdürülebilir kalkınma amaçları ve STEM alanlarında kapsamlı eğitimler verdi.",
+   "p": [
+    "Yakın Doğu Üniversitesi, Esin Leman Lisesi 11’inci ve 12’nci sınıf öğrencilerine yönelik toplumsal hizmet projesi kapsamında iki aşamalı bir eğitim programı düzenledi. Etkinlik, öğrencilerin küresel sorunlara dair farkındalıklarını artırmayı ve bilimsel alanlara olan ilgilerini desteklemeyi hedefledi.",
+    "Programın ilk oturumunda, Yakın Doğu Üniversitesi Sağlık Bilimleri Fakültesi Dekanı Prof. Dr. Adile Öniz Özgören, kız ve erkek öğrencilere yönelik bir eğitim gerçekleştirdi. Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları’nın küresel öneminin ele alındığı oturumda, sürdürülebilirliğin temel ilkeleri ve bu hedeflerin günlük yaşam alışkanlıklarına nasıl entegre edilebileceği anlatıldı. Prof. Dr. Özgören, gençlerin bu süreçteki sorumluluklarına dikkat çekerek öğrencilerle etkileşimli bir değerlendirme yaptı.",
+    "İkinci oturumda ise yalnızca kız öğrencilere yönelik bir STEM söyleşisi düzenlendi. Prof. Dr. Ayşe Arıkan Sarıoğlu’nun moderatörlüğünü yaptığı söyleşiye; Prof. Dr. Beyza Hatice Ulusoy, Prof. Dr. Gülsüm Aşıksoy ve Doç. Dr. Berna Uzun katıldı. Akademisyenler, veteriner hekimliği, mikrobiyoloji, matematik ve yapay zeka gibi disiplinlerin kariyer olanaklarını kendi deneyimleriyle aktardı.",
+    "Veteriner Hekimliği Fakültesi Öğretim Üyesi Prof. Dr. Beyza Hatice Ulusoy, veteriner hekimliğin tarihsel dönüşümünü ve kadınların bu alandaki artan etkinliğini vurguladı. İnsan, hayvan ve çevre sağlığını bütünleştiren 'Tek Sağlık' yaklaşımına değinen Ulusoy, veteriner hekimlerin zoonotik hastalıklar ve gıda güvenliği gibi konulardaki kritik rollerini açıkladı.",
+    "Uygulamalı Matematikçi Doç. Dr. Berna Uzun, matematiğin bilimsel gelişmelerdeki belirleyici rolünü anlatırken, günümüzdeki interaktif eğitim olanaklarına ve kadınların bilim tarihindeki başarılarına dikkat çekti. Yapay Zeka Mühendisliği Bölüm Başkanı Prof. Dr. Gülsüm Aşıksoy ise yapay zekanın sağlık, tarım ve ulaşım gibi alanlardaki uygulamalarından örnekler verdi. Aşıksoy, adil teknolojiler geliştirmek için kadınların farklı bakış açılarının önemini vurgulayarak, öğrencilere “Merak ettiği problemin peşinden giden her kız öğrenci, geleceğin teknolojilerini yalnızca kullanan değil tasarlayan kişi olabilir” tavsiyesinde bulundu."
+   ],
+   "n": [
+    "Öğrencilerin sürdürülebilir kalkınma hedefleri konusunda bilinçlenmesini sağlar.",
+    "Kız öğrencilerin STEM alanlarına olan ilgisini artırarak kariyer tercihlerine rehberlik eder.",
+    "Akademik uzmanların deneyimleri aracılığıyla bilim ve teknoloji dünyasına dair vizyon kazandırır."
+   ],
+   "t": "2026-12-29T14:33:00.000Z",
+   "g": "https://d.yeniduzen.com/news/155792.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "1a8uqi3"
+   ]
+  },
+  {
+   "id": "gh-1xq42aq",
+   "kat": "Kıbrıs",
+   "b": "Yeni kabine ilk toplantısını gerçekleştiriyor",
+   "s": "Cumhuriyetçi Türk Partisi ve Toplumcu Demokrasi Partisi koalisyonuyla kurulan yeni hükümet, Başbakan Sıla Usar İncirli başkanlığında ilk kez bir araya geldi.",
+   "p": [
+    "Cumhuriyetçi Türk Partisi (CTP) ile Toplumcu Demokrasi Partisi (TDP) ortaklığında oluşturulan koalisyon hükümetinin yeni kabinesi, mesaisine başladı. Bakanlar Kurulu, bugün saat 16.00 itibarıyla Başbakan Sıla Usar İncirli’nin başkanlığında ilk toplantısını gerçekleştiriyor.",
+    "Yeni hükümetin kabine listesinde görev dağılımı netleşti. Buna göre Başbakan Yardımcısı, Çalışma ve Sosyal Güvenlik Bakanı görevine Zeki Çeler getirildi. Maliye ve Ekonomi Bakanlığı koltuğuna ise Teberrüken Uluçay oturdu.",
+    "Kabinedeki diğer isimler arasında Bayındırlık ve Ulaştırma Bakanı olarak Ongun Talat yer alıyor. Milli Eğitim ve Spor Bakanlığı görevini Devrim Barçın üstlenirken, Çevre, İklim ve Kültür Bakanı olarak ise Mürüde Çelikağ görev yapacak.",
+    "Yeni kabinenin oluşum süreci, Cumhurbaşkanı Tufan Erhürman tarafından yapılan atamalarla tamamlanmıştı. Atamaların ardından hazırlanan Bakanlar Kurulu listesi, resmi prosedür gereği Cumhuriyet Meclisi’nin bilgisine sunulmuştu.",
+    "Hükümetin önümüzdeki dönem izleyeceği yol haritasını belirleyen programın takvimi de belli oldu. CTP-TDP koalisyon hükümetinin programı, 4 Ocak 2027 Pazartesi günü Cumhuriyet Meclisi’nde okunacak."
+   ],
+   "n": [
+    "Yeni hükümetin görev dağılımının netleşmesi ve ilk toplantının başlamasıyla ülkedeki yönetim süreci resmen devreye girdi.",
+    "Hükümet programının Meclis'te okunacak olması, önümüzdeki dönemde izlenecek politikaların kamuoyu tarafından takip edilmesi açısından kritik bir aşamayı temsil ediyor."
+   ],
+   "t": "2026-12-29T14:30:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/yeni-bakanlar-kurulu-ilk-toplanti-web-normal-1280x720.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "1xq42aq"
+   ]
+  },
   {
    "id": "gn-xhg8uy",
    "kat": "Güney",
@@ -97,6 +217,28 @@
    ]
   },
   {
+   "id": "gh-w3igqz",
+   "kat": "Kıbrıs",
+   "b": "Zeki Çeler Çalışma ve Sosyal Güvenlik Bakanlığı görevini devraldı",
+   "s": "Çalışma ve Sosyal Güvenlik Bakanlığı'nda devir teslim töreni gerçekleşti. Zeki Çeler, görevi Oğuzhan Hasipoğlu'ndan resmen devraldı.",
+   "p": [
+    "Çalışma ve Sosyal Güvenlik Bakanlığı görevine atanan Zeki Çeler, bakanlık binasında düzenlenen törenle yeni görevini teslim aldı. Devir teslim töreni, görevi devreden Oğuzhan Hasipoğlu ve yeni Bakan Zeki Çeler'in katılımıyla gerçekleştirildi.",
+    "Bakanlık görevini devralan Zeki Çeler, yeni dönemdeki çalışma prensiplerine dair önemli açıklamalarda bulundu. Çeler, önümüzdeki süreçte liyakati esas alan bir yönetim anlayışı sergileyeceklerini ifade etti.",
+    "Yeni Bakan Zeki Çeler, görev süresi boyunca partizanlıktan uzak bir çalışma disiplini izleyeceklerini vurguladı. Bu yaklaşımın, bakanlığın hizmet kalitesini artırması hedefleniyor.",
+    "Gerçekleşen devir teslim töreni ile birlikte Çalışma ve Sosyal Güvenlik Bakanlığı'nda yeni dönem resmen başlamış oldu. Oğuzhan Hasipoğlu, görevi Zeki Çeler'e devrederek bakanlıktaki mesaisini tamamladı."
+   ],
+   "n": [
+    "Bakanlık düzeyindeki görev değişimi, çalışma hayatını ilgilendiren yeni politikaların belirlenmesi açısından kritik önem taşıyor.",
+    "Liyakat ve tarafsızlık vurgusu, bakanlığın gelecekteki idari yapısı ve personel politikaları hakkında ipuçları veriyor."
+   ],
+   "t": "2026-12-29T14:23:31.000Z",
+   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/9fd5c27a-bd15-4d6c-a0b4-d1751bb4e426.png",
+   "gk": "Fotoğraf: Kıbrıs Haberci",
+   "u": [
+    "w3igqz"
+   ]
+  },
+  {
    "id": "gn-q6e2bs",
    "kat": "Güney",
    "b": "Noel Bulvarı'nda yılbaşı coşkusu müzik ve tiyatro ile devam ediyor",
@@ -118,6 +260,75 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-q6e2bs"
+   ]
+  },
+  {
+   "id": "gh-cnjci",
+   "kat": "Kıbrıs",
+   "b": "Gönyeli'deki trafik kazasında ağır yaralanan Hüseyin Kiraz hayatını kaybetti",
+   "s": "Gönyeli'de meydana gelen trafik kazasında ağır yaralanan Hüseyin Kiraz, tedavi gördüğü hastanede yaşamını yitirdi.",
+   "p": [
+    "Gönyeli'de Kurakçıl Çemberi ile Dünya Oto Çemberi arasında meydana gelen trafik kazasında ağır yaralanan Hüseyin Kiraz, yapılan tüm müdahalelere rağmen kurtarılamadı. Kazanın, 59 yaşındaki sürücü Remzi Ermeç'in yönetimindeki LY 011 plakalı araçla seyrettiği sırada meydana geldiği bildirildi.",
+    "Polis ekiplerinin verdiği bilgilere göre, Remzi Ermeç yönetimindeki araçla dikkatsizce seyrettiği esnada virajda direksiyon hakimiyetini kaybetti. Kontrolden çıkan araç, diğer şeride geçerek karşı istikametten gelen Hüseyin Kiraz yönetimindeki KY 373 plakalı aracın önünü tıkadı ve iki araç çarpıştı.",
+    "Kazanın ardından ağır şekilde yaralanan KY 373 plakalı araç sürücüsü Hüseyin Kiraz, olay yerine gelen ekipler tarafından Lefkoşa Dr. Burhan Nalbantoğlu Devlet Hastanesi'ne kaldırıldı. Hastanede ilk müdahalesi yapılan Kiraz, cerrahi yoğun bakım servisinde tedavi altına alınmıştı.",
+    "Hüseyin Kiraz, hastanede sürdürülen tüm tıbbi çabalara rağmen bugün hayatını kaybetti. Bu acı olayla birlikte, KKTC genelinde bu yıl içerisinde meydana gelen 40 kazada yaşamını yitirenlerin toplam sayısı 49'a yükseldi."
+   ],
+   "n": [
+    "Trafik kazalarının ölümcül sonuçları konusunda sürücülerin dikkatli olması gerektiğini hatırlatıyor.",
+    "KKTC'deki yıllık trafik kazası ve can kaybı istatistiklerinin güncel durumunu ortaya koyuyor."
+   ],
+   "t": "2026-12-29T14:22:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/trafik-kazasi-2-21.jpg",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "cnjci"
+   ]
+  },
+  {
+   "id": "gn-169hzj",
+   "kat": "Güney",
+   "b": "Kuzey Kıbrıs'ta yeni hükümet kuruldu: Başbakan İncirli ve Dışişleri Bakanı Şahali",
+   "s": "Cumhuriyetçi Türk Partisi (CTP) ve Toplumcu Demokrasi Partisi (TDP) koalisyonuyla kurulan yeni hükümette Sılâ Usar İncirli, Kuzey Kıbrıs'ın ilk kadın başbakanı oldu.",
+   "p": [
+    "Kuzey Kıbrıs'ta CTP ve TDP koalisyonuyla kurulan 11 üyeli yeni kabinede beş kadın bakan yer alıyor. Sılâ Usar İncirli, görevine başlarken Kıbrıslı Türk kadınları temsil etmenin kendisi için büyük bir onur olduğunu ifade etti. İncirli, yeni hükümetin siyasi deneyim, teknik bilgi ve yenilikçi bir anlayışı birleştirmeyi hedeflediğini vurguladı.",
+    "Hükümetin Kıbrıs sorunundaki tutumuna değinen İncirli, Rum Yönetimi lideri Tufan Erhürman ile tam bir koordinasyon içinde hareket edeceklerini belirtti. Siyasi eşitlik temelinde kalıcı bir çözüm arayışında olduklarını kaydeden İncirli, yeni geçiş kapılarının açılmasını iki toplumun yakınlaşması adına önemli bir güven artırıcı önlem olarak nitelendirdi. Bu politikanın Kıbrıslı Türklerin dünyaya açılmasını sağlayacağını ifade etti.",
+    "Dışişleri Bakanlığı görevine, CTP eski genel sekreteri ve 2025 Kasım ayında parti liderliği için İncirli ile yarışan 53 yaşındaki Erkut Şahali getirildi. Şahali, geçmişte Tahsin Ertuğruloğlu ile girdiği tartışmalarla ve iki bölgeli, iki toplumlu federasyon ile BM parametreleri temelinde müzakerelerin yeniden başlamasını savunan tutumuyla biliniyor. Şahali ayrıca, Türkiye ile ilişkilerin karşılıklı saygı ve ortak çıkar temelinde yürütülmesi gerektiğini savunuyor.",
+    "İncirli, hükümetin öncelikleri arasında nüfus sayımı çalışmalarının başlatılması ve yolsuzlukla mücadelenin yoğunlaştırılmasının yer aldığını duyurdu. Ülkede değişimin başladığını belirten İncirli, kaybedecek vakitleri olmadığını vurguladı. Hükümet programının 4 Ocak Pazartesi günü sunulması, yeni Meclis Başkanı seçiminin ise 11 Ocak'ta yapılması planlanıyor.",
+    "Yeni kabinede görev dağılımı şu şekilde gerçekleşti: Başbakan Yardımcısı ve Çalışma ve Sosyal Güvenlik Bakanı Zeki Çeler, Maliye ve Ekonomi Bakanı Teberrüken Uluçay, İçişleri Bakanı Ürün Solyalı, Eğitim ve Spor Bakanı Devrim Barçın, Bayındırlık ve Ulaştırma Bakanı Ongun Talat oldu. Kadın bakanlar ise Turizm Bakanı Fazilet Özdenefe, Tarım Bakanı Fide Kürşat, Sağlık Bakanı Filiz Besim ve Çevre Bakanı Murunde Çelikag olarak belirlendi."
+   ],
+   "n": [
+    "Kuzey Kıbrıs tarihinde ilk kez bir kadın başbakan göreve gelerek kabinede kadın temsilini artırdı.",
+    "Yeni hükümetin Kıbrıs sorununda Tufan Erhürman ile tam uyum içinde hareket etme kararı, müzakere süreci ve geçiş kapıları açısından kritik bir döneme işaret ediyor.",
+    "Dışişleri Bakanlığına getirilen Erkut Şahali'nin Türkiye ile ilişkiler ve çözüm modeli konusundaki net duruşu, bölge siyasetinde yeni bir yaklaşımın habercisi olarak görülüyor."
+   ],
+   "t": "2026-12-29T14:20:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581361/ypurgiko_symbulio_katexomena.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-169hzj"
+   ]
+  },
+  {
+   "id": "gn-7h57jr",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta suç istatistikleri açıklandı: Mülkiyet suçları ilk sırada",
+   "s": "Güney Kıbrıs'ta 2025 yılı suç verilerine göre mülkiyet suçları zirvede yer alırken, mahkumiyetlerin büyük çoğunluğunu trafik suçları oluşturdu.",
+   "p": [
+    "Güney Kıbrıs İstatistik Dairesi tarafından yayımlanan 2025 yılı suç istatistiklerine göre, en fazla işlenen suçlar mülkiyete karşı işlenen suçlar oldu. Bunu kişilere karşı işlenen suçlar takip etti. 2025 yılında polise 6 bin 275 ciddi suç ihbarı yapıldı ve bunların 6 bin 212'si gerçek vaka olarak kaydedildi. 2024 yılında ise 6 bin 81 ihbarın 6 bin 14'ü gerçek vaka olarak kayıtlara geçmişti.",
+    "İstatistiklere göre, 2025 yılında ciddi suçların yüzde 30,9'unu mülkiyet suçları, yüzde 28,3'ünü ise kişilere karşı işlenen suçlar oluşturdu. 2024 yılında bu oranlar sırasıyla yüzde 32,6 ve yüzde 27,0 seviyesindeydi. 100 bin kişi başına düşen ciddi suç oranı 2025 yılında 628 olarak hesaplanırken, bu sayı 2024'te 617, 2023'te ise 590 olarak kaydedilmişti.",
+    "2025 yılındaki 6 bin 212 vakada 5 bin 593'ü gerçek kişi, bin 836'sı tüzel kişi olmak üzere toplam 7 bin 429 mağdur belirlendi. Gerçek kişi mağdurların yüzde 63,7'sini Kıbrıslılar, yüzde 13,1'ini diğer AB vatandaşları ve yüzde 18,2'sini üçüncü ülke vatandaşları oluşturdu. Suç faillerine bakıldığında ise 2025 yılında 7 bin 108 kişinin suça karıştığı, bunların yüzde 13,5'inin kadın olduğu görüldü.",
+    "2025 yılında 18 yaş altı 402 çocuk suçlu ciddi suçlara karışırken, bunların yüzde 8,2'sini kız çocukları oluşturdu. Mahkemeye sevk edilen kişi sayısı 2025'te 56 bin 883'e gerileyerek bir önceki yıla göre yüzde 8,4'lük bir düşüş gösterdi. Mahkumiyetlerin büyük çoğunluğu trafik suçlarından kaynaklanırken, en yaygın ceza türü yüzde 92,1 ile para cezası oldu.",
+    "1 Eylül 2025 itibarıyla cezaevi nüfusu bin 167 kişiye ulaştı; bunların bin 82'si erkek, 85'i kadındı. Mahkumların yüzde 70,4'ü hükümlü, yüzde 29,6'sı ise tutukluydu. 2025 yılında cezaevine bin 63 hükümlü girişi gerçekleşirken, 100 bin kişi başına düşen hükümlü girişi oranı 127 olarak kaydedildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki suç oranlarının ve türlerinin yıllara göre değişimini ortaya koyarak güvenlik politikalarına dair veriler sunmaktadır.",
+    "Toplumdaki suç eğilimleri, mağdur profilleri ve ceza infaz sisteminin güncel durumuna dair kapsamlı bir tablo çizmektedir."
+   ],
+   "t": "2026-12-29T14:03:49.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/05/ASTYNOMIA-CRIME.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-7h57jr"
    ]
   },
   {
@@ -5028,222 +5239,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1jncpfr"
-   ]
-  },
-  {
-   "id": "gn-1imxavu",
-   "kat": "Güney",
-   "b": "Limasol'da 78 yaşındaki kadını dolandırdılar",
-   "s": "Limasol'da 78 yaşındaki bir kadın, altınlarının sigortalanacağı yalanıyla kandırılarak büyük değerdeki mücevherlerinden oldu.",
-   "p": [
-    "Limasol Polis Müdürlüğü'ne bağlı Adli Soruşturma Birimi (TAE), 78 yaşındaki bir kadının dolandırılmasıyla ilgili geniş çaplı bir soruşturma başlattı. Olay, yaşlı kadının evinde gerçekleşen ve büyük maddi kayıpla sonuçlanan bir hırsızlık vakası olarak kayıtlara geçti.",
-    "Yapılan şikayete göre olay, 27 Aralık günü saat 12.30 sularında meydana geldi. 78 yaşındaki kadını ev telefonundan arayan kimliği belirsiz bir erkek şahıs, kadının oğlunun mücevherlerini sigortalatmak için başvuruda bulunduğunu öne sürerek güven kazanmaya çalıştı.",
-    "Dolandırıcı, yaşlı kadından cep telefonu üzerinden görüntülü arama yaparak altınlarını kendisine göstermesini istedi. Ardından, mücevherleri bir poşete koymasını söyleyen şahıs, bir görevlinin gelerek altınları fotoğraflayacağını ve teslim alacağını ifade etti.",
-    "Görüntülü görüşme devam ederken, şüpheli şahıs yaşlı kadından evinin dışına çıkmasını talep etti. Evinin önünde bekleyen başka bir kişiye poşet içindeki değerli eşyaları teslim eden kadın, dolandırıcılarla olan görüntülü görüşmesini tüm bu süreç boyunca sürdürdü.",
-    "Polis ekipleri, olayla ilgili olarak 'komplo kurma' ve 'yalan beyanla mal elde etme' suçlamaları kapsamında soruşturma yürütüyor. Limasol Adli Soruşturma Birimi, şüphelilerin yakalanması için çalışmalarına devam ediyor.",
-    "Güney Kıbrıs polisi, halkı bu tür telefon aramalarına karşı dikkatli olmaları konusunda uyardı. Yetkililer, tanımadıkları kişilere para veya değerli eşya teslim edilmemesi gerektiğini, şüpheli durumlarda derhal polise haber verilmesi gerektiğini vurguladı."
-   ],
-   "n": [
-    "Dolandırıcıların, kurbanlarını ikna etmek için aile bağlarını ve sigorta gibi güven verici yöntemleri kullandığını gösteriyor.",
-    "Yaşlı vatandaşların dijital yöntemlerle (görüntülü arama gibi) manipüle edilerek nasıl hedef alındığına dair önemli bir örnek teşkil ediyor.",
-    "Polisin, benzer yöntemlerle yapılan dolandırıcılık girişimlerine karşı halkı tetikte olmaya çağırması açısından önem taşıyor."
-   ],
-   "t": "2026-12-28T12:39:45.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/08/astynomia-1536x864-1.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1imxavu"
-   ]
-  },
-  {
-   "id": "gn-jdvki3",
-   "kat": "Güney",
-   "b": "Limasol'da gece kulübü kundaklaması: Koruma parası ve ölüm tehdidi iddiası",
-   "s": "Limasol'da bir gece kulübünün kundaklanmasıyla ilgili soruşturmada, 55 yaşındaki Yorgos Yeoryiu adlı şüpheli, işletme sahibinden koruma parası talep etmek ve ölümle tehdit etmekle suçlanıyor.",
-   "p": [
-    "Limasol'da kundaklama hedefi olan bir gece kulübünün sahibi, 55 yaşındaki Yorgos Yeoryiu'nun (namıdiğer Ksiurupas) kendisini görüntülü aramalarla tehdit ettiğini ve iş yerini koruma karşılığında aylık 800 Euro talep ettiğini öne sürdü. İşletme sahibi, şüphelinin kendisine \"seni iyi benzetirim\" diyerek dükkanını bir daha açamayacağını ve nerede görürse görsün onu yoğun bakıma göndereceğini söylediğini iddia etti.",
-    "İşletme sahibinin ifadesine göre, Kasım ayı başında başlayan bu tehditler, ortak tanıdıklar aracılığıyla da devam etti. Şikayetçi, şüphelinin iş yerini kapatmaya kararlı olduğunu ve koruma parası ödemediği takdirde işletmesini açmasına izin vermeyeceğini çevresine yaydığını belirtti. Ayrıca, Kasım ayı sonlarında gece kulübü faaliyete geçtiğinde, şüphelinin aracının sabah saatlerinde iki koruma aracı eşliğinde mekanın önünden geçtiği iddia edildi.",
-    "Suçlamaları reddeden 55 yaşındaki Yorgos Yeoryiu ise işletme sahibiyle geçmişte arkadaş olduklarını savundu. Şüpheli, yaklaşık iki ay önce işletme sahibinin kendisinden kişisel bir mesele için yardım istediğini ancak bunu reddettiğini belirtti. Ayrıca, çalışanların maaşlarını ödemediği yönündeki iddiaları kendisinin dile getirdiği suçlamasını reddederek, tarafların yaklaşık on gün önce bir gece kulübünde buluşup aralarındaki anlaşmazlığı çözdüklerini iddia etti.",
-    "Limasol Polis Müdürlüğü (TAE) ekipleri tarafından yürütülen soruşturma kapsamında, şüphelinin el konulan cep telefonları inceleniyor ve çevredeki güvenlik kamerası görüntüleri değerlendiriliyor. Kundaklanan gece kulübünün kendi güvenlik sisteminin bulunmaması nedeniyle, dedektifler bölgedeki diğer kamera kayıtlarına odaklanmış durumda. Şüpheli, kundaklama ve tehdit suçlamalarıyla beş gün süreyle gözaltına alındı.",
-    "Yorgos Yeoryiu'nun daha önce de başka bir suçtan dolayı gözaltına alındığı biliniyor. Şüpheli, Limasol Polis Müdürlüğü nezarethanesinde 36 yaşındaki bir Bulgar vatandaşının üzerinde bulunan cep telefonuyla ilgili bir davada da sanık konumunda bulunuyor. Söz konusu 36 yaşındaki şahsın, Yeoryiu'ya yönelik planlanan bir suikast girişimi nedeniyle tutuklu olduğu belirtiliyor."
-   ],
-   "n": [
-    "İşletmelere yönelik haraç ve koruma parası talebi gibi organize suç faaliyetlerinin bölgedeki ticari hayatı nasıl tehdit ettiğini gözler önüne seriyor.",
-    "Kundaklama ve tehdit suçlamalarının, bölgedeki suç örgütleri arasındaki husumetlerle bağlantılı olabileceğine dair önemli ipuçları sunuyor."
-   ],
-   "t": "2026-12-28T12:35:03.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astynomia-ksiourouppas.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-jdvki3"
-   ]
-  },
-  {
-   "id": "gn-33gb25",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'taki cezaevinde mahkumlar çocuklarıyla bir araya geldi",
-   "s": "Güney Kıbrıs Merkezi Cezaevi'nde düzenlenen özel etkinlikte, mahkumlar çocuklarıyla birlikte film izleyerek Noel dönemini aile ortamında geçirme fırsatı buldu.",
-   "p": [
-    "Güney Kıbrıs Merkezi Cezaevi, bugün alışılmışın dışında ve oldukça insani anlara sahne oldu. Mahkumlar, cezaevinin günlük rutininden uzaklaşarak çocuklarıyla birlikte Noel dönemine özel anlar yaşama imkanı elde etti.",
-    "Cezaevi yönetiminin girişimiyle ilk kez düzenlenen üç günlük etkinlik kapsamında, çocuklar anne veya babalarını ziyaret ederek daha sıcak ve samimi bir ortamda vakit geçirdi. Bugün gerçekleştirilen buluşmada, mahkumlar ve çocukları birlikte Noel temalı bir film izledi.",
-    "Etkinlik sırasında cezaevi yönetimi tarafından sağlanan yemek ve tatlılar ikram edildi. Ebeveynlerinin tutukluluğu nedeniyle ayrı kalan çocuklar için bu kısa süreli aile buluşmaları büyük bir anlam taşıdı.",
-    "Söz konusu uygulama sadece bugünle sınırlı kalmayacak. Noel buluşmaları yarın ve bir sonraki gün de devam edecek; böylece cezaevinde bulunan tüm mahkumların ve çocuklarının bu etkinliğe katılması hedefleniyor.",
-    "Rum Adalet ve Kamu Düzeni Bakanlığı tarafından yapılan açıklamada, bir ebeveynin özgürlüğünden mahrum bırakılmasının, çocuğu için bir cezaya dönüşmemesi gerektiği vurgulandı. Aile bağlarının korunmasının, çocuğun ruh sağlığı ve mahkumların topluma yeniden kazandırılması için kritik bir faktör olduğu belirtildi.",
-    "Bakanlık ile cezaevi yönetimi arasındaki iş birliği çerçevesinde, kurumun ıslah edici karakterinin insan onuruna saygıyla birleştirilmesi amaçlanıyor. Bakanlık açıklamasında, \"Güvenlik, disiplin ve insanlık birbiriyle çelişen kavramlar değildir\" ifadelerine yer verilerek, modern bir infaz sisteminde bu unsurların bir arada bulunması gerektiği kaydedildi."
-   ],
-   "n": [
-    "Mahkumların aile bağlarını koruyarak topluma yeniden kazandırılmalarına katkı sağlar.",
-    "Ebeveynleri cezaevinde olan çocukların psikolojik gelişimini ve aile içi iletişimi destekler.",
-    "Cezaevi sisteminde güvenlik ile insani değerlerin bir arada yürütülebileceğini gösteren bir model sunar."
-   ],
-   "t": "2026-12-28T12:26:17.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/tainia-kentrikes-fylakes-goneis-paidia-e1798460758850.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-33gb25"
-   ]
-  },
-  {
-   "id": "gn-v2t97w",
-   "kat": "Güney",
-   "b": "Πολιτική Άμυνα'dan Πολιτική Προστασία'ya geçiş ve 2027 hedefi",
-   "s": "Rum İçişleri Bakanı Konstantinos İoannou, Πολιτική Άμυνα'nın Πολιτική Προστασία'ya dönüştürülmesi sürecini ve 2027 hedeflerini açıkladı.",
-   "p": [
-    "Rum İçişleri Bakanı Konstantinos İoannou, iklim değişikliğinin getirdiği zorluklarla başa çıkabilecek modern ve etkili bir sivil koruma sisteminin önemine dikkat çekti. İoannou, bu açıklamaları pazartesi günü Lefkoşa'daki Πολιτική Άμυνα merkez bünyesini Noel ve Yılbaşı bayramları vesilesiyle gerçekleştirdiği ziyarette yaptı.",
-    "Personele hitaben iyi yıllar ve mutlu bir yıl dileyen İoannou, 2027 yılının kritik bir dönemeç olacağını ifade etti. Teşkilat üyelerine çalışmalarından dolayı teşekkür eden Bakan, Πολιτική Άμυνα'nın kendine has özelliklerini ve aralarında personel eksikliğinin de bulunduğu sorunları bildiklerini kaydetti.",
-    "Bakan, Πολιτική Άμυνα'nın kamunun korunmasını ve ülkenin operasyonel hazırlığını artırmak amacıyla bir modernizasyon sürecinden geçdiğini belirtti. İoannou'nun aktardığına göre, 2026 yılında erken uyarı sistemi devreye sokuldu, \"Polivios\" gibi planlar güncellendi ve ilk kez altı tahliye tatbikatı gerçekleştirildi.",
-    "Teşkilatın Πολιτική Προστασία'ya dönüştürülmesi amacıyla yasa tasarörlerinin meclise sunulmasını önemli bir adım olarak nitelendiren İoannou, bu süreçte Ulusal Sivil Koruma Mekanizması ile Ulusal Koordinatör'ün esaslı bir rol üstleneceğini ekledi. Bu değişimin, hizmetin işleyiş biçimine ve modernizasyonuna çok yönlü katkılar sunacağını ifade etti.",
-    "2027 yılı için çabaların sürdürüleceğini belirten İoannou, 34 milyon euro maliyetli 112 sisteminin hayata geçirileceğini duyurdu. Bu kapsamda ofis temini, personel alımı ve eğitimi gibi çalışmalar yürütülerek sistemin Mart 2028'de faaliyete geçmesi planlanıyor. Ayrıca donanım ve altyapıların yükseltilmesi, bir operasyon kontrol merkezi ile diğer teçhizatların satın alınması, 581 gönüllünün eğitiminin güçlendirilmesi ve ek planların güncellenmesi de hedefleniyor.",
-    "Bakanlık olarak Πολιτική Άμυνα'ya inandıklarını ve yatırım yaptıklarını vurgulayan Bakan, geçmiş yıllarda bu alanın ihmal edildiğini belirtti. Orman yangınları ve iklim değişikliğiyle bağlantılı diğer hususların modern bir sivil koruma sistemini zorunlu kıldığını sözlerine ekledi.",
-    "Kurumun Müdür Yardımcısı Theodoros Lemoniatis ise Πολιτική Άμυνα personelinin 2027 için belirlenen hedeflere ulaşmak adına azami gayret gösterdiğini ifade etti. Lemoniatis, Avrupa acil durum numarası 112 üzerinden yürütülecek uyarı sisteminin önümüzdeki yıllarda Kıbrıs Cumhuriyeti için en önemli projelerden biri olduğunu belirterek, 2028 yılında faaliyete geçmesinin öncelikli hedefleri olduğunu kaydetti."
-   ],
-   "n": [
-    "Πολιτική Άμυνα'nın Πολιτική Προστασία'ya dönüştürülmesiyle iklim değişikliği ve yangın risklerine karşı etkin bir kurumsal yapı hedefleniyor.",
-    "34 milyon euro bütçeli 112 acil durum sisteminin 2028 Mart ayında faaliyete geçecek olması operasyonel kapasiteyi artıracak.",
-    "Gönüllü eğitimin güçlendirilmesi, altyapı yatırımları ve güncellenen planlar adanın krizlere karşı direncini yükseltecek."
-   ],
-   "t": "2026-12-28T12:26:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580835/ypurgos_esoterikon.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-v2t97w"
-   ]
-  },
-  {
-   "id": "gn-1xdc8so",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta petrol ürünleri satışlarında artış",
-   "s": "Kasım 2026'da petrol ürünleri satışları yıllık bazda yüzde 5,7 oranında artarken, gemilere yakıt ikmalinde yüzde 41,1'lik dikkat çekici bir yükseliş kaydedildi.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi tarafından açıklanan verilere göre, Kasım 2026 döneminde toplam petrol ürünleri satışları 126 bin 797 tona ulaştı. Yıllık bazda yüzde 5,7 oranında artış gösteren bu veriler, gemilere sağlanan yakıt ikmallerindeki ve ağır fuel-oil satışlarındaki önemli yükselişten kaynaklandı. Buna karşılık, uçaklara yapılan yakıt ikmallerinde ve ısınma amaçlı petrol satışlarında düşüş gözlemlendi.",
-    "Kasım 2025 ile kıyaslandığında, en yüksek oransal artış ağır fuel-oil satışlarında yaşandı. Denizcilik sektörüne yönelik yakıt ikmallerinde de ciddi bir ivme kaydedildi. Akaryakıt istasyonları üzerinden gerçekleştirilen satışlar ise yıllık bazda yüzde 2,1 oranında artarak 56 bin 841 tona yükseldi.",
-    "Ekim 2026 verileriyle karşılaştırıldığında ise farklı bir tablo ortaya çıktı. Toplam petrol ürünleri satışları bir önceki aya göre yüzde 9,4 oranında geriledi. İstatistik Servisi'nin verilerine göre, kategoriler bazında en büyük düşüş yüzde 40,2 ile uçaklara yapılan yakıt ikmallerinde gerçekleşti.",
-    "Aynı dönemde benzin satışları yüzde 8, motorin satışları ise yüzde 3,2 oranında düşüş gösterdi. Buna karşın, gemilere yönelik yakıt ikmalleri yükseliş trendini sürdürerek aylık bazda yüzde 10,5 oranında artış kaydetti. Toplam petrol ürünleri stoklarında da önemli bir azalma yaşandı ve stoklar Kasım ayı sonunda, Ekim 2026 sonuna göre yüzde 16 oranında düştü.",
-    "2026 yılının ilk on bir ayına bakıldığında, petrol ürünleri satışlarının sınırlı bir yükseliş eğilimini koruduğu görülüyor. Ocak-Kasım 2026 dönemindeki toplam satışlar, 2025 yılının aynı dönemine kıyasla yüzde 0,9 oranında artış gösterdi."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki enerji piyasasının genel eğilimini ve denizcilik sektöründeki hareketliliği yansıtması açısından önem taşıyor.",
-    "Petrol stoklarındaki yüzde 16'lık düşüş, ülkenin enerji arz güvenliği ve piyasa dengeleri açısından kritik bir gösterge niteliğinde.",
-    "Uçak yakıtı ve ısınma petrolündeki düşüş, mevsimsel ve sektörel talep değişimlerini anlamak için temel veriler sunuyor."
-   ],
-   "t": "2026-12-28T12:25:14.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/08/kavsima1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1xdc8so"
-   ]
-  },
-  {
-   "id": "gn-16iza0t",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta eğitimciler arasında atama sistemi krizi",
-   "s": "Güney Kıbrıs'ta yeni öğretmen atama sistemi ve mevcut eğitimcilerin kadroya alınması talebi, sendikalar ile hükümet arasında gerilime yol açtı.",
-   "p": [
-    "Güney Kıbrıs'ta eğitim sendikaları, yeni atama sistemi ve halihazırda görev yapan öğretmenlerin sınava tabi tutulmadan kadroya alınması talebiyle karşı karşıya geldi. OELMEK ve POED sendikaları grev kararı alırken, OLTEK bu eylemlere katılmayacağını açıkladı. Tartışmaların merkezinde ise sendikaların elde ettiği hukuki görüşlerin içeriği ve yöntemi yer alıyor.",
-    "Orta Eğitim Atanabilir Öğretmenler Derneği Başkanı Mihalis Polikarpou, sendikaların mevcut atama listelerini korumaya çalıştığını öne sürdü. Rum Yönetimi Başkanı'nın sendikalara Hukuk Dairesi'nin görüşlerini ilettiğini ve anayasal bir çözüm önerisi beklediğini belirten Polikarpou, hükümetin yasa tasarısını Meclis'e sunmasına rağmen sendikaların greve gitmesini eleştirdi. Polikarpou, OELMEK yönetiminin 12 Aralık'ta aldığı ilk hukuki görüşü göz ardı ederek 16 Aralık'ta ikinci bir görüşü gündeme getirmesini 'sipariş üzerine görüş' olarak nitelendirdi.",
-    "OELMEK Başkan Yardımcısı Kiriakos Matthaiou ise hukuki görüşlerin anayasal bir çözüm bulmak için birer araç olduğunu savundu. Farklı hukukçuların farklı yöntemler önerebileceğini belirten Matthaiou, amaçlarının öğretmenlerin iş güvencesini korumak olduğunu ifade etti. OELMEK'in talebinin, 5-6 yıl içinde kademeli olarak yüzde 50-50 oranıyla hem yeni sistemden hem de kapalı listeden daimi atamalar yapılması olduğunu açıkladı.",
-    "OLTEK Genel Sekreteri Panayiotis Lisandrou ise sendikalarının greve katılmayacağını duyurdu. Lisandrou, hiçbir sözleşmeli öğretmenin işini kaybetmemesi gerektiğini vurgularken, belirsiz süreli çalışan öğretmenlerin rekabetçi sınavlara girmek zorunda bırakılmasının yarattığı mağduriyete dikkat çekti. Ayrıca yeni sistemin, mevcut yapıda değişiklik yapılmadığı sürece gelecekte de yeni 'belirsiz süreli' öğretmenler yaratmaya devam edeceği uyarısında bulundu."
-   ],
-   "n": [
-    "Eğitim sistemindeki atama belirsizliği, binlerce öğretmenin iş güvencesini ve kamu okullarındaki eğitim kalitesini doğrudan etkiliyor.",
-    "Sendikalar ve hükümet arasındaki hukuki görüş ayrılıkları, çözüm sürecini tıkayarak okullarda grev ve kaos riskini artırıyor."
-   ],
-   "t": "2026-12-28T12:17:48.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/10/diamartiria-ekpaideftikoi-diorismoi.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-16iza0t"
-   ]
-  },
-  {
-   "id": "gn-vbjd4l",
-   "kat": "Güney",
-   "b": "BM helikopteri ve Türk F-16'ları ile ilgili yaşanan hareketliliğin perde arkası",
-   "s": "Birleşmiş Milletler Barış Gücü, helikopterlerinin ara bölge dışına çıkmadığını belirterek hava sahası ihlali iddialarını reddetti.",
-   "p": [
-    "Birleşmiş Milletler Barış Gücü (UNFICYP), sabah saatlerinde gerçekleştirdiği rutin devriye uçuşu sırasında helikopterlerinin tamamen ara bölge içerisinde kaldığını açıkladı. Bu açıklama, Kıbrıs Türk basınında yer alan ve helikopterin kuzeydeki hava sahasını ihlal ettiğine dair iddiaları yalanlamak amacıyla yapıldı.",
-    "UNFICYP Sözcüsü Alim Sıddık, Kıbrıs Haber Ajansı'na (KİPE) yaptığı açıklamada, helikopterin kuzey Kıbrıs hava sahasına hiçbir noktada girmediğini vurguladı. Sıddık, aksi yöndeki tüm raporların gerçeği yansıtmadığını belirterek, \"UNFICYP, BM helikopterinin uçuşu boyunca ara bölge içerisinde kaldığını ve kuzey Kıbrıs hava sahasına girmediğini teyit eder\" ifadelerini kullandı.",
-    "Yaşanan gerginlik, Kıbrıs Türk basınında yer alan ve BM helikopterinin Ercan Havalimanı yakınındaki uçuşunun sivil uçuşları olumsuz etkilediği yönündeki haberlerin ardından tırmandı. Kıbrıs Türk Hava Trafik Kontrolörleri Sendikası Başkanı Kürşat Hüdaverdioğlu, helikopterin sözde sınırları ihlal ettiğini ve telsiz çağrılarına yanıt vermediğini öne sürdü. Hüdaverdioğlu, bu durumun Ercan Havalimanı'ndan kalkacak bir yolcu uçağının kısa süreliğine gecikmesine neden olduğunu iddia etti.",
-    "Aynı saatlerde bölgede iki adet F-16 savaş uçağının havalanması dikkat çekti. Hüdaverdioğlu, savaş uçaklarının kalkışının BM helikopteriyle bir ilgisi olmadığını, bu uçuşların tamamen eğitim amaçlı gerçekleştirildiğini belirtti. Yeni Düzen gazetesi de benzer bir tablo çizerek, helikopterin uçuş yolunun sivil havacılıkta kısa süreli bir aksamaya yol açtığını ancak herhangi bir askeri acil durum yaşanmadığını aktardı.",
-    "Askeri kaynaklar, iki F-16'nın havalanmasının ne uçuşlardaki gecikmelerle ne de BM helikopterinin geçişiyle bağlantılı olduğunu vurguladı. Kaynaklar, bu uçuşların rutin askeri faaliyetler kapsamında gerçekleştirildiğini ve herhangi bir olumsuz gelişme yaşanmadığını kaydetti."
-   ],
-   "n": [
-    "BM helikopterinin uçuş rotası ve hava sahası ihlali iddiaları, taraflar arasındaki diplomatik gerilimi yansıtıyor.",
-    "Sivil havacılık güvenliği ve askeri uçuşların koordinasyonu konusundaki iddialar, bölgedeki uçuş trafiğinin hassasiyetini ortaya koyuyor."
-   ],
-   "t": "2026-12-28T12:17:04.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/elikoptero-nekri-zoni-ounfikyp-scaled-e1798460194371.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-vbjd4l"
-   ]
-  },
-  {
-   "id": "gn-9aanzc",
-   "kat": "Güney",
-   "b": "Rum İçişleri Bakanı İoannu: 2027 yılında sivil koruma sisteminde modernleşme sürecek",
-   "s": "Rum İçişleri Bakanı Konstantinos İoannu, iklim değişikliğiyle mücadele kapsamında sivil koruma sisteminin modernizasyonu için 2027 yılında atılacak adımları açıkladı.",
-   "p": [
-    "Rum İçişleri Bakanı Konstantinos İoannu, yeni yıl vesilesiyle Lefkoşa'daki Sivil Savunma merkezini ziyaret ederek personelle bir araya geldi. İoannu, hükümetin temel hedefinin iklim değişikliğinin yarattığı zorluklara yanıt verebilecek modern ve etkili bir sivil koruma sistemi oluşturmak olduğunu belirtti. Bakan, Sivil Savunma teşkilatının personel eksikliği gibi sorunlarının farkında olduklarını ve kurumun bir modernleşme sürecinden geçtiğini vurguladı.",
-    "2026 yılının bu çabalar için temel oluşturduğunu ifade eden İoannu, erken uyarı sisteminin başarıyla hayata geçirildiğini kaydetti. 'Polivios' gibi acil durum planlarının güncellendiğini ve ilk kez tahliye odaklı altı ayrı hazırlık tatbikatı yapıldığını belirten Bakan, Sivil Savunma'nın sivil korumaya dönüşümünü sağlayacak yasa tasarılarının meclise sunulduğunu hatırlattı. Bu dönüşümün merkezinde ise Ulusal Sivil Koruma Mekanizması ve Ulusal Koordinatörlük makamının kurulması yer alıyor.",
-    "Bakan İoannu, 2027 yılı için planlanan hedefleri ise 34 milyon Euro maliyetli 112 acil çağrı sisteminin kurulumu, yeni ofislerin bulunması ve personel eğitimi olarak sıraladı. 112 sisteminin Mart 2028'de faaliyete geçmesinin hedeflendiğini belirten İoannu, operasyonel kontrol merkezinin güçlendirileceğini ve 581 gönüllünün eğitiminin iyileştirileceğini ifade etti. İoannu, geçmiş yıllarda ihmal edilen bu alana yatırım yapmaya devam edeceklerini dile getirdi.",
-    "Konuşmasında Sivil Savunma personelinin özverili çalışmalarına teşekkür eden İoannu, özellikle orman yangınları gibi iklim değişikliğinin getirdiği tehditlere karşı hazırlıklı olmanın önemine dikkat çekti. Bakan, 'Sonuçta hepimizin istediği, iklim değişikliğinin yarattığı modern zorluklara yanıt veren çağdaş ve etkili bir sivil koruma sistemidir' değerlendirmesinde bulundu.",
-    "Sivil Savunma Kuvveti Komutan Vekili Theodoros Lemoniatis ise personelin 2027 hedeflerine ulaşmak için elinden gelenin en iyisini yaptığını belirtti. Özellikle 112 sisteminin Güney Kıbrıs için önümüzdeki yılların en önemli projesi olduğunu vurgulayan Lemoniatis, İçişleri Bakanlığı'nın desteğini sürekli hissettiklerini ve hedeflenen takvime uyum sağlamak için hazır olduklarını ifade etti."
-   ],
-   "n": [
-    "İklim değişikliği kaynaklı afetlere karşı Güney Kıbrıs'ın müdahale kapasitesinin artırılması hedefleniyor.",
-    "112 acil çağrı sisteminin devreye girmesiyle vatandaşların acil durumlara erişiminin hızlandırılması planlanıyor.",
-    "Sivil Savunma teşkilatının yapısal reformlarla daha profesyonel ve koordineli bir yapıya kavuşturulması amaçlanıyor."
-   ],
-   "t": "2026-12-28T12:16:07.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/06/stegasi-ioannou.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-9aanzc"
-   ]
-  },
-  {
-   "id": "gn-12o1d6l",
-   "kat": "Güney",
-   "b": "Hemodiyaliz tedavisinde yeni veriler: Ölüm riskinde azalma ve klinik öneriler",
-   "s": "İtalyan Nefroloji Derneği'nin yayımladığı yeni veriler, yüksek hacimli hemodiyaliz yönteminin ölüm riskini önemli ölçüde düşürdüğünü ortaya koyuyor.",
-   "p": [
-    "İtalyan Nefroloji Derneği tarafından hazırlanan ve Aralık 2026 tarihli Journal of Nephrology dergisinde yayımlanan yeni klinik öneriler, yüksek hacimli hemodiyaliz uygulamalarının sağladığı avantajları gözler önüne seriyor. Bilimsel veriler, bu yöntemin yüksek akışlı (high-flux) hemodiyalize kıyasla tüm nedenlere bağlı ölüm riskini yüzde 16, kardiyovasküler ölüm riskini ise yüzde 22 oranında azalttığını gösteriyor. Söz konusu bulgular, randomize klinik çalışmaların ve hasta düzeyindeki verilerin meta-analizlerinin değerlendirilmesi sonucunda elde edildi.",
-    "Çevrimiçi hemodiyaliz yöntemi, difüzyon ve konveksiyon mekanizmalarını birleştirerek orta moleküler ağırlıklı maddelerin vücuttan çok daha etkin bir şekilde uzaklaştırılmasına olanak tanıyor. Bilimsel ekip, post-dilüsyon (işlem sonrası seyreltme) yöntemiyle uygulanan yüksek hacimli hemodiyalizin, hastaların yaşam süresi üzerinde olumlu etkileri olduğunu belirtiyor. Bu sonuçlara ilişkin bilimsel kanıtların kesinlik derecesi orta düzeyde olarak tanımlanırken, belirtilen oranların mutlak değil, göreceli risk azalmalarını ifade ettiği vurgulanıyor.",
-    "Araştırmalar, bu tedavi yönteminin fiziksel ve bilişsel fonksiyonların bozulma hızını yavaşlatabileceğine, ayrıca ağrı yönetimi ve sosyal katılım gibi alanlarda iyileşme sağlayabileceğine dair işaretler sunuyor. Ancak bu spesifik verilerin kesinlik derecesinin henüz düşük seviyede olduğu ifade ediliyor. Tedavinin başarısı için ise uygulanan yöntemin dozu kritik bir rol oynuyor.",
-    "Önerileri hazırlayan uzmanlar, beklenen klinik faydanın seans sırasında ulaşılan konveksiyon hacmine bağlı olduğunu özellikle belirtiyor. Mümkün olan durumlarda, her hastanın bireysel ihtiyaçları ve özellikleri göz önünde bulundurularak, seans başına en az 23 litrelik toplam konveksiyon hacmi hedeflenmesi öneriliyor. Ayrıca seans süresince elde edilen gerçek hacmin takibi, damar yolu erişiminin yeterliliği ve uygun teknik altyapının sağlanması büyük önem taşıyor.",
-    "Bilimsel ekip, tedavi yöntemi seçilirken klinik parametrelerin yanı sıra hastaların kişisel tercihlerinin de dikkate alınması gerektiğini hatırlatıyor. Yöntemin bireyselleştirilmesi, tedavi sürecinin başarısı ve hastaların yaşam kalitesinin artırılması açısından temel bir gereklilik olarak görülüyor."
-   ],
-   "n": [
-    "Yüksek hacimli hemodiyaliz yönteminin kardiyovasküler ölüm riskini %22 oranında azaltması, diyaliz hastalarının yaşam beklentisi için kritik bir gelişmedir.",
-    "Tedavide 23 litrelik konveksiyon hacmi hedefi, klinik uygulamalarda standart bir başarı kriteri oluşturmaktadır.",
-    "Kişiselleştirilmiş tedavi yaklaşımı, hastaların bilişsel ve fiziksel fonksiyonlarının korunmasına katkı sağlamaktadır."
-   ],
-   "t": "2026-12-28T12:10:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/aimodialysi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-12o1d6l"
    ]
   }
  ]
