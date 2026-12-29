@@ -1,7 +1,75 @@
 {
- "guncel": "2026-12-29T05:08:13.809Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-29T05:24:13.986Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gh-1gro03n",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de banka kredi borçları 261 milyar TL'yi aştı",
+   "s": "KKTC Merkez Bankası verilerine göre, bankalardaki toplam kredi miktarı son bir yılda yüzde 48 oranında artış gösterdi.",
+   "p": [
+    "KKTC Merkez Bankası tarafından paylaşılan güncel verilere göre, 2026 yılı Eylül ayı sonu itibarıyla bankalardaki toplam kredi hacmi 261 milyar 661 milyon TL seviyesine ulaştı. 2025 yılının aynı döneminde 176 milyar 660 milyon TL olan bu tutar, son bir yıllık süreçte yüzde 48 oranında bir artışa işaret ediyor.",
+    "Kredi dağılımı incelendiğinde, işletme kredilerinin 183 milyar 156 milyon TL ile en büyük payı aldığı görülüyor. Yurttaşların bireysel ihtiyaçları için kullandığı tüketici kredileri ise 50 milyar 107 milyon TL seviyesinde kaydedildi. Geçtiğimiz yılın aynı döneminde işletme kredileri 128 milyar 796 milyon TL, tüketici kredileri ise 31 milyar 55 milyon TL düzeyindeydi.",
+    "2026 yılının üçüncü çeyreğine ait veriler, kredilerin para birimi bazındaki dağılımını da ortaya koyuyor. Bu dönemde kredilerin 62 milyar 948,1 milyon TL'si Türk Lirası cinsinden, 198 milyar 713,5 milyon TL'si ise döviz cinsinden kullanıldı. Bir önceki çeyreğe kıyasla TL cinsinden kredilerde yüzde 4,64, döviz cinsinden kredilerde ise yüzde 11,93 oranında artış yaşandı.",
+    "Vade yapılarına bakıldığında, Eylül 2025 ile Eylül 2026 dönemini kapsayan bir yıllık süreçte kısa vadeli kredilerde yüzde 50,51 oranında bir artış gözlemlendi. Orta ve uzun vadeli kredilerde ise aynı dönem içerisinde yüzde 46,88'lik bir yükseliş kaydedildi.",
+    "Bankacılık sektöründeki tahsili gecikmiş alacaklar da artış eğilimini sürdürdü. 2026 yılının Haziran ayı sonunda 6 milyar 249,5 milyon TL olan tahsili gecikmiş alacak miktarı, Eylül ayı sonu itibarıyla yüzde 4,39 artarak 6 milyar 524 milyon TL'ye çıktı. Bu rakam, bir önceki yılın aynı dönemine göre yüzde 25,86'lık bir artış anlamına geliyor."
+   ],
+   "n": [
+    "Toplam kredi miktarındaki hızlı artış, ekonomik borçluluk düzeyinin yükseldiğini gösteriyor.",
+    "Tahsili gecikmiş alacaklardaki artış, bankacılık sektöründeki kredi geri ödeme risklerinin yükseldiğine işaret ediyor.",
+    "Döviz cinsinden kredilerin ağırlığı, kur dalgalanmalarının borç yükü üzerindeki etkisini artırıyor."
+   ],
+   "t": "2026-12-29T06:00:00.000Z",
+   "g": "https://d.yeniduzen.com/news/155761.jpg",
+   "gk": "Fotoğraf: Yenidüzen",
+   "u": [
+    "1gro03n"
+   ]
+  },
+  {
+   "id": "gn-1ktiaxc",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yılbaşı öncesi hava durumu: Yağışlar bekleniyor",
+   "s": "Güney Kıbrıs'ta bölgeyi etkisi altına alan alçak basınç sistemi nedeniyle bugün yer yer yağışlar görülürken, yarından itibaren yüksek basınç etkili olacak.",
+   "p": [
+    "Güney Kıbrıs'ta bugün etkili olan zayıf alçak basınç sistemi, özellikle batı ve kuzey kesimlerde yerel yağışları beraberinde getiriyor. Trodos Dağları'nın en yüksek zirvelerinde ise kar veya karla karışık yağmur yağması ihtimali bulunuyor.",
+    "Bölgede rüzgarlar güneybatıdan kuzeybatıya doğru, orta kuvvette ve zaman zaman kuvvetli, 4 ila 5 Beaufort şiddetinde esecek. Rüzgarın etkisiyle rüzgara açık bölgelerde şiddet 5 Beaufort'a kadar çıkarken, denizlerde dalgalı bir yapı gözlemlenecek.",
+    "Hava sıcaklıkları iç kesimlerde 16, kıyı şeridinde 18 ve yüksek dağlık bölgelerde 7 derece civarında seyredecek. Gece saatlerinde hava genel olarak açık olsa da yer yer bulutlanmalar görülecek; sıcaklıklar iç kesimlerde 7, güney ve doğu kıyılarında 11, batı ve kuzey kıyılarında 13, yüksek dağlık kesimlerde ise 3 dereceye kadar düşecek ve yerel don olayları yaşanabilecek.",
+    "Yarın itibarıyla bölgede yüksek basınç sisteminin etkili olması bekleniyor. Çarşamba günü hava genel olarak açık geçecek, ancak öğleden sonra güney kesimlerde yerel bulutlanmalarla birlikte münferit yağışlar görülebilir.",
+    "Perşembe ve Cuma günleri ise hava büyük oranda açık olacak, zaman zaman parçalı bulutlu bir gökyüzü hakimiyetini sürdürecek. Üç günlük süreçte sıcaklıklarda önemli bir değişim beklenmiyor ve değerlerin mevsim normalleri civarında seyretmesi öngörülüyor."
+   ],
+   "n": [
+    "Yılbaşı tatili öncesinde bölgedeki hava koşullarının planlamalara etkisi.",
+    "Trodos Dağları ve yüksek kesimlerdeki don riski ile ulaşım güvenliği.",
+    "Mevsim normallerindeki sıcaklıkların günlük yaşam üzerindeki etkileri."
+   ],
+   "t": "2026-12-29T05:10:08.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/08/vroxes-1.webp",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1ktiaxc"
+   ]
+  },
+  {
+   "id": "gh-e6jqwq",
+   "kat": "Kıbrıs",
+   "b": "29 Aralık 2026 Kuzey Kıbrıs genelinde hava durumu raporu",
+   "s": "29 Aralık 2026 tarihinde Kuzey Kıbrıs genelindeki hava durumu koşulları ve bölgeye dair detaylar yayınlandı.",
+   "p": [
+    "29 Aralık 2026 tarihinde Kuzey Kıbrıs genelinde etkili olan hava durumu koşulları kamuoyu ile paylaşıldı. 29 Aralık 2026, saat 07:00'de yayınlanan bilgilendirmede ülkenin genel meteorolojik durumu ele alındı.",
+    "Yayınlanan hava durumu raporu ile birlikte vatandaşlar gün içindeki hava tahminleri hakkında bilgilendirildi. Rapor kapsamında Kuzey Kıbrıs genelindeki bölgelerin hava koşullarına yer verildi."
+   ],
+   "n": [
+    "29 Aralık 2026 tarihindeki güncel hava koşullarını öğrenmek isteyenler için temel bir kılavuzdur.",
+    "Günlük planlamaların hava durumuna göre yapılabilmesi açısından önem taşır."
+   ],
+   "t": "2026-12-29T05:00:26.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/08/kg-hava-durumu.webp",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "e6jqwq"
+   ]
+  },
   {
    "id": "gn-jiqnal",
    "kat": "Güney",
@@ -365,6 +433,30 @@
    ]
   },
   {
+   "id": "gh-pcmd23",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de BM helikopteri hava sahası ihlali yaptı",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde Birleşmiş Milletler'e ait bir helikopterin sınır devriyesi sırasında Ercan Havalimanı'nda uçuş güvenliğini tehlikeye düşürmesi üzerine Türk F-16 savaş uçakları havalandı.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) 29 Aralık 2026 tarihinde dikkat çekici bir havacılık olayı meydana geldi.",
+    "Birleşmiş Milletler'e (BM) ait bir helikopter, sınır devriyesi icra ettiği sırada ihlalde bulunarak piste yaklaştı.",
+    "BM helikopterinin bu hareketi, Ercan Havalimanı'nda uçuş güvenliğini tehlikeye düşürdü.",
+    "Yaşanan güvenlik riskinin ardından Ercan Havalimanı'nda konuşlu bulunan 2 Türk F-16 savaş uçağı hızla kalkış yaptı.",
+    "Türk F-16 uçaklarının havalanmasının hemen ardından BM helikopteri hızla önce ara bölgeye doğru hareket etti.",
+    "Helikopter ara bölgeden sonra Güney Kıbrıs Rum Yönetimi hava sahasına doğru yönelerek bölgeden uzaklaştı."
+   ],
+   "n": [
+    "Uçuş güvenliğini tehdit eden hava sahası ihlallerine karşı güvenlik güçlerinin ve savaş uçaklarının mühim reaksiyon süresini göstermektedir.",
+    "Kuzey Kıbrıs Türk Cumhuriyeti'ndeki hava sahası güvenliği ve askeri hareketlilik açısından kritik bir gelişmedir."
+   ],
+   "t": "2026-12-29T04:01:55.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.A-zC9iBxmuF41QzANUOrTA&pid=News",
+   "gk": "Fotoğraf: Sabah",
+   "u": [
+    "pcmd23"
+   ]
+  },
+  {
    "id": "gn-1qmv5m3",
    "kat": "Güney",
    "b": "Aegean Airlines'tan hisse geri alım hamlesi",
@@ -504,6 +596,26 @@
    ]
   },
   {
+   "id": "gh-1q0lxxh",
+   "kat": "Kıbrıs",
+   "b": "BM’nin helikopteri Ercan’da kriz yarattı",
+   "s": "BM’ye ait bir helikopterin Ercan Havalimanı’nda yaşanan olayla kriz yarattığı bildirildi.",
+   "p": [
+    "Birleşmiş Milletler’e (BM) ait bir helikopterin Ercan Havalimanı’nda kriz yarattığı aktarıldı. Yaşanan bu olay havacılık ve güvenlik alanında dikkat çeken gelişmeler arasında yer aldı. Konuyla ilgili olarak yetkililerin yapacağı incelemeler bekleniyor. Olayın detaylarına ilişkin resmi makamların açıklamaları yakından takip ediliyor."
+   ],
+   "n": [
+    "Uluslararası kurumların ve havacılık otoritelerinin operasyonlarını yakından ilgilendirir.",
+    "Bölgedeki diplomatik ve idari ilişkilerin seyrine dair ipuçları barındırır.",
+    "Ercan Havalimanı’ndaki güvenlik ve trafik prosedürlerinin işleyişini gösterir."
+   ],
+   "t": "2026-12-29T03:03:08.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.VWD9Ghawc1teLZ7BwmKoBA&pid=News",
+   "gk": "Fotoğraf: Star Kıbrıs",
+   "u": [
+    "1q0lxxh"
+   ]
+  },
+  {
    "id": "gn-1nzlu2j",
    "kat": "Güney",
    "b": "Güney Kıbrıs'ta deniz kirliliği ve atık su krizi",
@@ -526,6 +638,27 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1nzlu2j"
+   ]
+  },
+  {
+   "id": "gh-1v8fy38",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de helikopter krizi ve F-16'ların havalanması",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yaşanan helikopter krizi neticesinde F-16 savaş uçakları havalandı.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) bir helikopter krizi meydana geldi.",
+    "Yaşanan bu kriz sonrasında F-16 savaş uçakları havalandırıldı.",
+    "Gelişmeler bölgede yakından takip edilirken, olayla ilgili detaylar bekleniyor."
+   ],
+   "n": [
+    "KKTC'de yaşanan hareketliliğin askeri ve stratejik yansımalarını gösterir.",
+    "Bölgedeki güvenlik ve hava sahası faaliyetleri açısından önem taşır."
+   ],
+   "t": "2026-12-29T00:10:18.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.DCOpwTEViOgPKeFmj69A7w&pid=News",
+   "gk": "Fotoğraf: Nefes Gazetesi",
+   "u": [
+    "1v8fy38"
    ]
   },
   {
@@ -5107,150 +5240,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-x6liwd"
-   ]
-  },
-  {
-   "id": "gn-1dbaha7",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta konut fiyatları: 2010'dan bugüne şehir şehir değişim",
-   "s": "Güney Kıbrıs Merkez Bankası'nın 2026 yılı üçüncü çeyrek verileri, konut piyasasındaki büyük fiyat değişimlerini ve şehirler arasındaki ekonomik uçurumu gözler önüne seriyor.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası'nın 2026 yılı üçüncü çeyrek verilerine göre, konut piyasasında 2010 yılından bu yana büyük bir değişim yaşandı. Genel Endeks, 2010 yılı baz alındığında 112,4 puana ulaşarak yıllık bazda yüzde 9,9'luk bir artış kaydetti. 2010 ile 2016 yılları arasında fiyatlar kesintisiz düşerek toplamda yüzde 25'in üzerinde değer kaybetti, ancak 2017'den itibaren başlayan toparlanma süreciyle piyasa yeniden hareketlendi.",
-    "Limasol, konut piyasasının en pahalı şehri olarak öne çıkıyor. Şehirdeki dairelerin değeri 2010 yılına göre yüzde 60 artışla 156,5 puana ulaşırken, evlerin değeri yüzde 12 yükseldi. Limasol'daki alıcıların yüzde 61'ini yerel halk, yüzde 39'unu ise yabancılar oluşturuyor.",
-    "Baf, yabancı yatırımcıların gözdesi olmaya devam ediyor. Şehirdeki daire fiyatları yıllık yüzde 17 artışla 140,4 puana yükseldi. Baf'taki evler, 2010 yılına kıyasla yüzde 15'lik artışla 116,8 puana ulaşarak Güney Kıbrıs genelindeki en yüksek endekse sahip oldu; bölgedeki alıcıların yüzde 71'i yabancılardan oluşuyor.",
-    "Larnaka'da daireler 2010 yılına göre yüzde 28 değer kazanarak 123,8 puana ulaştı. 2026 yılında ise ev fiyatları yıllık yüzde 10,2 oranında artış göstererek 97,6 puana çıktı. Larnaka piyasasında alıcıların yüzde 52'si Kıbrıslı, yüzde 48'i ise yabancı yatırımcılardan oluşuyor.",
-    "Gazimağusa'nın güneyi, 2026 yılında büyük bir sürpriz yaparak dikkat çekti. Kriz döneminde daire değerlerinin yüzde 40'ından fazlasını kaybeden bölgede, ev fiyatları bir yıl içinde yüzde 16,9 artışla 107,5 puana ulaştı. Bu oran, tüm Güney Kıbrıs'taki en büyük yıllık artış olarak kaydedildi.",
-    "Lefkoşa'nın güneyi ise genel piyasa eğiliminin dışında kalarak 2010 yılına göre yüzde 8,3 daha düşük fiyat seviyelerinde seyrediyor. Şehirdeki evler 2010'a göre yüzde 15,4 daha ucuz olmasına rağmen, 2026'da yüzde 6,4'lük bir artış yaşandı. Lefkoşa'daki alıcıların yüzde 86'sının yerel halk olması, fiyatların yerel maaşlar ve konut kredileriyle doğrudan bağlantılı kalmasına neden oluyor."
-   ],
-   "n": [
-    "Konut piyasasındaki bölgesel fiyat farklılıklarını ve yatırım potansiyelini anlamaya yardımcı olur.",
-    "Yabancı yatırımcıların ve yerel alıcıların piyasa üzerindeki etkisini ortaya koyar.",
-    "2010'dan bu yana süregelen ekonomik toparlanma ve kriz sonrası fiyat değişimlerini özetler."
-   ],
-   "t": "2026-12-28T04:05:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/06/stegastiko.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1dbaha7"
-   ]
-  },
-  {
-   "id": "gn-jjjmnr",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kış koşulları: Yağış, fırtına ve Troodos'ta kar kalınlığı 13 santimetre",
-   "s": "Bölgeyi etkisi altına alan alçak basınç sistemi nedeniyle Güney Kıbrıs genelinde yağışlı ve fırtınalı bir hava hakim olurken, Troodos Dağları'nda kar kalınlığı 13 santimetreye ulaştı.",
-   "p": [
-    "Güney Kıbrıs genelinde etkili olan alçak basınç sistemi, hava koşullarının kış şartlarına dönmesine neden oldu. Bugün hava genel olarak çok bulutlu geçerken, yerel yağışlar ve münferit fırtınalar bekleniyor. Fırtınalı bölgelerde dolu yağışı ihtimali bulunurken, Troodos'un en yüksek zirvelerinde kar veya karla karışık yağmur görüleceği tahmin ediliyor.",
-    "Rüzgarların başlangıçta güneybatıdan kuzeybatıya doğru orta ile kuvvetli şiddette, yani 4 ile 5 Beaufort hızında esmesi bekleniyor. Yerel olarak rüzgarın şiddeti 5 ile 6 Beaufort'a kadar çıkabilir ve akşam saatlerine doğru batı ile kuzeybatı yönlerine dönebilir. Fırtına anlarında rüzgarın yön değiştirebileceği ve şiddetlenebileceği uyarısı yapılırken, denizlerin çalkantılı ve dalgalı olacağı belirtildi.",
-    "Sıcaklık değerleri iç kesimlerde 16, kıyı şeridinde 18, yüksek dağlık kesimlerde ise 5 derece civarında seyredecek. Gece saatlerinde ise hava çok bulutlu olmaya devam edecek; özellikle batı ve kuzey bölgelerinde münferit yağışlar veya fırtınalar görülebilir. Troodos'un zirvelerinde kar yağışı devam ederken, gece sıcaklıkları iç kesimlerde 7, güney ve doğu kıyılarında 10, batı ve kuzey kıyılarında 13, yüksek kesimlerde ise 3 dereceye kadar düşecek; yükseklerde yerel don olayı bekleniyor.",
-    "Salı günü havanın parçalı bulutlu ve yer yer çok bulutlu olması, özellikle batı ve kuzey kesimlerde münferit yağışların ve fırtınaların görülmesi öngörülüyor. Çarşamba ve Perşembe günleri ise hava genel olarak açık geçecek, ancak zaman zaman yerel bulutlanmalar gözlemlenecek. Üç günlük süreçte sıcaklıklarda önemli bir değişiklik beklenmiyor ve değerlerin mevsim normallerinde kalacağı tahmin ediliyor.",
-    "Meteorolojik bültenin yayınlandığı saat itibarıyla Troodos'un en yüksek zirvelerindeki kar kalınlığı 13 santimetre olarak ölçüldü. Bölgedeki kış şartlarının etkisiyle vatandaşların tedbirli olması gerektiği vurgulanıyor."
-   ],
-   "n": [
-    "Bölge genelinde etkili olan fırtına ve şiddetli rüzgarlar, ulaşım ve denizcilik faaliyetleri için risk oluşturuyor.",
-    "Troodos bölgesindeki kar yağışı ve don riski, yüksek kesimlerdeki trafik akışını ve yol güvenliğini doğrudan etkiliyor."
-   ],
-   "t": "2026-12-28T04:04:44.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/04/xionia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-jjjmnr"
-   ]
-  },
-  {
-   "id": "gn-4m26jr",
-   "kat": "Güney",
-   "b": "Platania kamp alanındaki kaçak yapılar için yıkım kararı",
-   "s": "Güney Kıbrıs'taki Platania kamp alanında bulunan kaçak yapılar, bölgedeki yenileme çalışmalarının önünü açmak amacıyla 10 Ocak'tan sonra yıkılacak.",
-   "p": [
-    "Güney Kıbrıs'taki Platania kamp alanında uzun süredir devam eden kaçak yapı sorunu için Rum Orman Dairesi nihai kararını verdi. 10 Ocak tarihinden itibaren, bölgedeki yenileme projelerinin hayata geçirilmesi amacıyla iş makineleriyle yıkım işlemlerine başlanacağı duyuruldu.",
-    "Bölgedeki kaçak yapıların boşaltılması için yaklaşık bir yıldır uyarılar yapılıyordu. Bu süreç, kamp alanının modernizasyonuna yönelik planlanan çalışmaların gecikmesine neden olmuştu. Gelinen noktada, Orman Dairesi'nin kararlı bir şekilde müdahale ederek alanı tamamen temizlemeyi hedeflediği belirtildi.",
-    "Yapılan incelemelere göre, kamp alanındaki mülk sahiplerinin büyük bir kısmı uyarıları dikkate alarak yapılarını kaldırdı. Şu an sahada iki grup bulunuyor; bir grup kişisel eşyalarını almasına rağmen maliyet nedeniyle yapılarını kaldıramayanlardan, diğer grup ise alanı terk etmeyi reddeden 6-7 kişilik bir topluluktan oluşuyor.",
-    "Orman Dairesi, yapılarını kaldıramayan vatandaşlar için bizzat yıkım operasyonu gerçekleştirmeyi planlıyor. Alanı terk etmemekte direnen 6-7 kişilik grup için ise Rum Hukuk Dairesi ile istişare süreci devam ediyor.",
-    "Yetkililer, bölgedeki kaçak yapıların varlığının yangın riskini artırdığına dikkat çekiyor. Yenileme projesinin takvimi, alanın tamamen boşaltılmasına ve yapılacak değerlendirmelere bağlı olarak ilerleyecek."
-   ],
-   "n": [
-    "Bölgedeki yangın güvenliğinin sağlanması ve kamp alanının kamu kullanımına uygun hale getirilmesi hedefleniyor.",
-    "Kaçak yapıların kaldırılması, uzun süredir beklenen yenileme projelerinin başlaması için kritik bir adım teşkil ediyor."
-   ],
-   "t": "2026-12-28T04:03:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580616/platania_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-4m26jr"
-   ]
-  },
-  {
-   "id": "gn-1c1tvlf",
-   "kat": "Güney",
-   "b": "Limasol otelleri kış sezonunda da açık: Turizmde 12 ay hedefi",
-   "s": "Limasol'daki otellerin yüzde 90'ından fazlası kış döneminde hizmet vermeye devam ederken, dağlık bölgelerdeki turizm hareketliliği yüzde 15'e varan artış gösterdi.",
-   "p": [
-    "Limasol otelcilik sektörü, bayram döneminde geçen yılla aynı seviyede bir doluluk oranı yakaladı. Son dakika rezervasyonlarında gözlenen artış, sektör temsilcileri için oldukça umut verici bir gelişme olarak değerlendiriliyor. Şehirdeki otellerin yüzde 90'ından fazlası kış sezonunda da faaliyetlerini sürdürüyor.",
-    "PASYXE Limasol Başkanı ve Limasol Bölgesi Turizm Geliştirme ve Tanıtım Şirketi (ETAP) Pazarlama Komitesi Başkanı Hristos G. Çanos, sektörün durumunu değerlendirdi. Çanos, tüm otel kategorilerinde son dakika taleplerinin arttığını ve bu durumun yıllık turizm hedeflerine ulaşılmasına katkı sağladığını belirtti. Yerel pazarın yanı sıra Birleşik Krallık, İsrail, Polonya, Almanya ve Yunanistan gibi geleneksel pazarlardan gelen ilginin kış döneminde de devam ettiği ifade edildi.",
-    "Limasol'un dağlık bölgeleri, geçen yıla kıyasla yüzde 10 ile yüzde 15 arasında değişen bir talep artışı kaydetti. Çanos, bu artışın daha rekabetçi fiyatlar ve hava koşullarıyla bağlantılı olduğunu vurguladı. Kış aylarında doğanın sunduğu şelaleler, nehirler ve orman parkları, ziyaretçiler için bölgeyi daha cazip hale getiriyor.",
-    "Turizm stratejisi kapsamında sahil turizmi ile dağ turizminin birbirine entegre edilmesi hedefleniyor. Çanos, şarap imalathaneleri, gastronomi durakları ve kültürel aktivitelerin bir bütün olarak sunulmasının, bölgenin turizm ürününü zenginleştireceğini belirtti. Bu hedefe ulaşmak için altyapı iyileştirmeleri ve ulaşım bağlantılarının güçlendirilmesi gerektiği vurgulandı.",
-    "2027 yılına dair beklentiler ise temkinli bir iyimserlikle karşılanıyor. Yılın ilk çeyreğinde fiyatlandırma politikasının sabit tutulması planlanırken, Ocak ayındaki bayram etkisinin ardından Şubat'ta Sevgililer Günü, Mart ayında ise Limasol Karnavalı ile turizm hareketliliğinin devam etmesi öngörülüyor. Sektör, sürdürülebilir bir büyüme için Turizm Bakanlığı ve Trodos Turizm Geliştirme Şirketi ile stratejik iş birliğinin önemine dikkat çekiyor."
-   ],
-   "n": [
-    "Limasol'un kış turizminde sunduğu alternatifler ve dağlık bölgelerin cazibesi hakkında güncel veriler sunar.",
-    "Bölgesel turizm stratejilerinin sahil ve dağ turizmini birleştirme hedefini ortaya koyar.",
-    "2027 yılı turizm beklentileri ve sektörün fiyatlandırma stratejileri hakkında bilgi verir."
-   ],
-   "t": "2026-12-28T04:02:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/1457237-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1c1tvlf"
-   ]
-  },
-  {
-   "id": "gn-1hm72n4",
-   "kat": "Güney",
-   "b": "Meneou'da 200 milyon euroyu aşan yatırımlar: 740 konutluk dev projeye onay",
-   "s": "Güney Kıbrıs'ın Dromolaxia-Meneou Belediyesi sınırlarında 200 milyon euroyu aşan yatırımlar planlanırken, 740 lüks konut ve daire içeren The Ring Cyprus projesi için imar izni çıktı.",
-   "p": [
-    "Dromolaxia-Meneou Belediyesi sınırları içerisinde, 200 milyon euroyu aşan yatırımların planlanmasıyla birlikte önemli bir gelişim potansiyeli yaratılıyor. Yatırımlardan aslan payını şu ana kadar Meneou belediye birimi alırken, Pervolia sahil bölgesindeki turistik yatırımlara ve Kiti'deki konut projelerine de ilgi gösteriliyor.",
-    "Yerel makamlar, bölgeye hareketlilik getirecek büyük ticari şirketlerin faaliyet göstermesinden duydukları memnuniyeti dile getiriyor. Bunlardan biri, 20 Aralık tarihinde Meneou'da bölgedeki ilk restoranını açan McDonald's Cyprus oldu. Larnaka kazasında ikincisi olacak yeni bir JUMBO mağazasının yine Meneou'da, havaalanı yakınındaki bir parselde kurulması niyeti de son derece önemli görülüyor. Maliyetinin 30 milyon euroyu aşması beklenen ve iki aşamada tamamlanacak olan bu yatırıma ilişkin şirketin Larnaka İlçe Yerel Yönetim Örgütü'ne (EOAL) büyük gelişme için başvurularda bulunduğu ve başvuruların değerlendirme aşamasında olduğu belirtildi.",
-    "Bununla birlikte en büyük yatırım, 180 milyon euroyu aşması beklenen konut projesi olarak öne çıkıyor. Aroundtown Property Holdings PLC şirketinin, Kıbrıslı Prosperity Group ve Astrea International Properties ile iş birliği içinde ilerlettiği The Ring Cyprus projesi, Meneou'daki geniş bir parsel üzerinde hayata geçirilecek. Proje tamamlandığında 740 lüks konut ve dairenin yanı sıra parklar, dinlenme alanları ve spor tesisleriyle birlikte 16 bin metrekarelik yeşil alan barındıracak. Ayrıca iş toplantıları için alanlar, yeme-içme mekanları, sahalar ile kapalı ve açık yüzme havuzlarının inşası da planlanıyor. EOAL'dan edinilen bilgiye göre proje halihazırda imar iznini aldı ve KOPG'ye (Kıbrıs Cumhuriyeti Ev İdaresi Kurumu) 250 bin euro ile yerel makama 250 bin euro telafi ödemesi yapıldı.",
-    "Batı Larnaka, eski akaryakıt dolum tesisleri bölgesindeki benzeri görülmemiş yatırımların ve talebin yıllardır çok yüksek seviyelerde seyrettiği Aradippou'nun ardından, kazada kalkınma hızında üçüncü sırada yer alıyor. Larnaka EOAL Başkanı Angelos Hatziharalambous, \"Dromolaxia-Meneou Belediyesi'nde Meneou ve Pervolia'da sahil otellerine yönelik başvuruları incelemede olan talep var ancak esas olarak konut birimlerine talep bulunuyor\" dedi. Hatziharalambous, Larnaka şehir ve kazasındaki kalkınma hızının çok hızlı olduğuna dikkat çekerek, \"Başlangıçta sadece konut yatırımları içersindeydi ancak artık ticari gayrimenkul, turistik altyapı, tema parkları, tıp merkezleri vb. alanlarda yatırımlarımız var\" diye ekledi.",
-    "Dromolaxia-Meneou Belediyesi belediye birimlerinden bu yıl 22 Aralık'a kadar EOAL'a çoğunluğu Kiti ve Pervolia'daki konut gelişmelerini ilgilendiren 167 başvuru yapıldığı kaydedildi. Örgüt, aynı dönemde Kiti, Pervolia, Meneou, Dromolaxia ve Tersefanou'daki projeler için 216 ruhsat çıkardı. Bu arada Dromolaxia-Meneou Belediyesi, Pervolia'da büyük otel birimlerinin inşa edilebilmesi için büyük bir imar bölgesinin oluşturulmasını önerdi. Belediye Başkanı Kypros Andronίκου, \"Önerilerimiz büyük sahil otel birimlerinin kurulması için alanlar yaratıyor\" diyerek konut yatırımlarına artan bir talep olduğunu belirtti.",
-    "Dromolaxia-Meneou Belediyesi, ikisi Pervolia sahil şeridini önemli ölçüde yenileyecek olan 10 milyon euroyu aşan projeleri hayata geçiriyor. Şehircilik ve İskan Dairesi, yaşanan büyük gecikmelerin ardından 15 Aralık'ta Pervolia sahil yaya yolunun KDV hariç 5,6 milyon euroya mal olacak ikinci aşaması için ihaleye çıktı. Proje, 2017 yılında tamamlanan birinci aşamanın devamı niteliğinde olup yaya yolunu Meneou tarafına doğru 1.300 metre uzatacak.",
-    "Meneou'da ise maliyeti 2 milyon euroyu aşan Çok Amaçlı Merkez 2027 yılının ilk yarısında tamamlanacak. 18. yüzyılda Ebubekir Paşa tarafından inşa edilen tarihi su kemerinin (Kamares) öne çıkarılması projesi ise inceleme aşamasında olup inşaat çalışmaları 1,2 milyon euro olarak tahmin edildi. Kiti belediye biriminde, yaklaşık 2,5 milyon euroya mal olacak Tremmithos Doğrusal Parkı'nın oluşturulması izin aşamasında bulunurken, Tersefanou'da ise 2 milyon eurodan fazla maliyeti olan merkez bölgenin yenilenmesi için yakın zamanda ihale açılacak."
-   ],
-   "n": [
-    "Meneou bölgesinde planlanan 200 milyon euroyu aşan yatırımlar, bölgenin ekonomik ve turistik cazibesini artıracaktır.",
-    "The Ring Cyprus projesi ve yeni ticari yatırımlar, yerel istihdama ve bölgedeki altyapı gelişimine doğrudan katkı sağlayacaktır.",
-    "Pervolia sahili ve çevresinde hayata geçirilen yenileme projeleri, bölgenin turizm potansiyelini yükseltecektir."
-   ],
-   "t": "2026-12-28T04:01:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/957929862_1771926524304086_83132.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1hm72n4"
-   ]
-  },
-  {
-   "id": "gn-1hkz27r",
-   "kat": "Güney",
-   "b": "Avrupa Yatırım Bankası Güney Kıbrıs ekonomisinin önündeki engelleri raporladı",
-   "s": "Güney Kıbrıs ekonomisi 2026 yılında yüzde 3,4 büyüme kaydederken, kalifiye personel eksikliği ve yüksek enerji maliyetleri yatırımcıların önündeki temel zorluklar olarak öne çıkıyor.",
-   "p": [
-    "Avrupa Yatırım Bankası (AYB) Güney Kıbrıs Grubu Ofisi Başkanı Emilia Pistrika, ülke ekonomisinin 2026 yılı itibarıyla yüzde 3,4 oranında büyüme göstererek olumlu bir seyir izlediğini belirtti. Buna karşın, işletmelerin yatırım yapma iştahının arttığı bir dönemde, yapısal bazı engellerin ekonomik gelişimi kısıtladığına dikkat çekildi.",
-    "Yapılan araştırmalara göre, Güney Kıbrıs'taki işletmelerin yüzde 87'si, ihtiyaç duydukları nitelikli ve uzman personele ulaşmakta ciddi zorluklar yaşıyor. Kalifiye iş gücü eksikliğinin yanı sıra, yüksek enerji maliyetleri ve küçük ölçekli işletmelerin finansmana erişimindeki kısıtlamalar, ekonominin önündeki en büyük bariyerler olarak tanımlanıyor.",
-    "Olumlu bir gelişme olarak, üretim kapasitesini artırmayı hedefleyen işletmelerin oranı 2025 yılında yüzde 13 seviyesindeyken, 2026 yılında bu oran yüzde 31'e yükselerek iki katından fazla artış gösterdi. Bu durum, yerel piyasadaki yatırımcıların genişleme eğiliminde olduğunu ancak operasyonel maliyetlerin baskısı altında kaldıklarını ortaya koyuyor.",
-    "Emilia Pistrika, Güney Kıbrıs'ın ekonomik modelinin daha fazla çeşitlendirilmesi gerektiğini vurguladı. Bu bağlamda, araştırma ve geliştirme faaliyetlerine ağırlık verilmesinin yanı sıra, ihracat odaklı yeni girişimlerin (start-up) desteklenmesinin kritik önem taşıdığı ifade edildi.",
-    "AYB, Güney Kıbrıs'ta enerji ağları, enerji depolama sistemleri, su yönetimi ve uygun fiyatlı konut projeleri gibi alanlarda ciddi yatırım boşlukları tespit etti. Banka, bu ihtiyaçları karşılamak amacıyla garantiler, krediler ve çeşitli yatırım sermayesi araçları aracılığıyla özel sektörün finansmana erişimini desteklemeye devam ediyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki işletmelerin yaşadığı personel ve finansman sorunları, bölgedeki iş yapma ortamının geleceği hakkında önemli veriler sunuyor.",
-    "AYB'nin enerji ve altyapı yatırımlarına yönelik stratejik öncelikleri, Güney Kıbrıs'ın ekonomik dönüşüm sürecini doğrudan etkileyecek nitelikte."
-   ],
-   "t": "2026-12-28T04:00:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580604/etep_new_size_281229.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1hkz27r"
    ]
   }
  ]
