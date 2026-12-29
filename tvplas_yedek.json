@@ -1,7 +1,82 @@
 {
- "guncel": "2026-12-29T07:05:10.860Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-29T07:32:02.270Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-ieqxki",
+   "kat": "Güney",
+   "b": "Boyun Tutulmasıyla Uyananlar İçin Öneriler ve Dikkat Edilmesi Gerekenler",
+   "s": "Uyku sırasında yanlış pozisyonda kalmak veya uygun olmayan yastık kullanımı boyun tutulmasına yol açabiliyor. İngiliz Ulusal Sağlık Sistemi (NHS), bu durumla başa çıkmak için bazı yöntemler ve dikkat edilmesi gereken kritik uyarılar paylaştı.",
+   "p": [
+    "Uyku sırasında alınan rahatsız bir pozisyon, alışılmadık bir yastık kullanımı ya da kanepede geçirilen uzun saatler boyun ağrısına neden olabilir. Bu durum, kişinin uyandığında boyun bölgesinde ağrı hissetmesine ve başını çevirmekte zorluk yaşamasına yol açmaktadır.",
+    "İngiliz Ulusal Sağlık Sistemi (NHS) tarafından paylaşılan bilgilere göre, boyun ağrısı çoğu durumda birkaç hafta içerisinde kendiliğinden geçmektedir. Bu süreçte uygulanabilecek bazı basit yöntemler, ağrının giderilmesine ve iyileşme sürecinin desteklenmesine yardımcı olabilmektedir.",
+    "Basit kas ağrıları söz konusu olduğunda, boyun bölgesinin tamamen hareketsiz tutulması genellikle tavsiye edilmemektedir. Bunun yerine, ağrının izin verdiği sınırlar içerisinde kalmak kaydıyla hafif hareketlerin yapılması daha uygun görülmektedir.",
+    "Boyunluk kullanımı konusunda ise dikkatli olunması gerektiği vurgulanmaktadır. Tıbbi bir tavsiye veya doktor yönlendirmesi olmadığı sürece boyunluk kullanılması uygun bir yöntem olarak değerlendirilmemektedir.",
+    "Güvenlik açısından, başın rahatça ve güvenli bir şekilde çevrilemediği durumlarda araç kullanmaktan kaçınılması gerektiği belirtilmektedir. Bu önlem, trafik güvenliği ve kaza riskini önlemek adına kritik önem taşımaktadır.",
+    "Bazı durumlarda ise mutlaka bir doktora başvurulması gerekmektedir. Ağrının uzun süre devam etmesi, şiddetinin artması veya beraberinde elde uyuşma gibi belirtilerin görülmesi durumunda tıbbi değerlendirme yapılması şarttır.",
+    "Acil müdahale gerektiren durumlar arasında ani kas güçsüzlüğü ve ciddi bir yaralanma sonrası ortaya çıkan ağrılar yer almaktadır. Ayrıca, şiddetli baş ağrısı ve ateşle birlikte seyreden yoğun bir boyun sertliği görüldüğünde vakit kaybetmeden sağlık kuruluşuna başvurulmalıdır."
+   ],
+   "n": [
+    "Boyun tutulması durumunda yapılabilecek yanlış uygulamaların ağrıyı nasıl artırabileceğini açıklar.",
+    "Hangi belirtilerin normal olduğunu, hangilerinin ise acil tıbbi müdahale gerektirdiğini öğretir.",
+    "Günlük yaşamda boyun sağlığını korumak ve iyileşme sürecini yönetmek için temel rehberlik sunar."
+   ],
+   "t": "2026-12-29T07:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/piasmenos-auxenas.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-ieqxki"
+   ]
+  },
+  {
+   "id": "gn-11oa63p",
+   "kat": "Güney",
+   "b": "Limasol-Saita Otoyolunda Yol Çalışmaları Nedeniyle Şerit Kapatılacak",
+   "s": "Güney Kıbrıs'ta Limasol-Saita otoyolunun belirli bir kesiminde yapılacak yol çizgi çalışmaları nedeniyle trafik akışında geçici düzenlemelere gidilecek.",
+   "p": [
+    "Limasol-Saita otoyolunun, \"Spiros Kiprianu\" Spor Merkezi çıkışı ile Palodia kavşağı çıkışı arasında kalan kısmında yol çalışmaları gerçekleştirilecek. Bu çalışmalar aynı zamanda bölgedeki komşu yol ağını da kapsayacak.",
+    "Yol yüzeyine yatay işaretleme uygulamalarının yapılacağı bu çalışmalar, bugün sabah saat 09:00 ile 11:00 saatleri arasında yürütülecek. Ekipler, belirtilen zaman dilimi içerisinde belirlenen güzergahlarda faaliyet gösterecek.",
+    "Otoyol üzerindeki uygulama sırasında, Saita istikametine giden araçların kullandığı şeritlerden biri yaklaşık 400 metre boyunca trafiğe kapatılacak. Trafik akışı, yerleştirilen uygun yol işaretlemeleri aracılığıyla yan şeride aktarılacak.",
+    "Bölgedeki ikincil yol ağında ise ihtiyaca göre geçici trafik düzenlemeleri hayata geçirilecek. Bu süreçte sürücülerin doğru şekilde yönlendirilmesi için uygun yol işaretlemeleri kullanılacak.",
+    "Söz konusu trafik düzenlemelerinin, Palodia kavşağından Limasol yönüne doğru otoyola giriş yapan şeritteki trafik akışını geçici olarak etkilemesi öngörülüyor. Sürücülerin bu bölgedeki geçici kısıtlamalara karşı dikkatli olması bekleniyor."
+   ],
+   "n": [
+    "Sürücülerin trafik yoğunluğundan etkilenmemek için güzergah planlaması yapması gerekiyor.",
+    "Palodia kavşağı üzerinden Limasol yönüne giriş yapacak araçların geçici gecikmelerle karşılaşabileceği öngörülüyor."
+   ],
+   "t": "2026-12-29T07:08:15.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/autokinitodromos-peripoliko-1-4.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-11oa63p"
+   ]
+  },
+  {
+   "id": "gn-1op5zii",
+   "kat": "Güney",
+   "b": "Yunanistan Ulusal Bankası 14,87 milyon euro değerinde kendi hissesini geri satın aldı",
+   "s": "Yunanistan Ulusal Bankası, devam eden hisse geri alım programı kapsamında Aralık ayında toplam 959 bin adet kendi hissesini satın aldığını duyurdu.",
+   "p": [
+    "Yunanistan Ulusal Bankası, 17 Aralık ile 22 Aralık 2026 tarihleri arasında kendi hisselerinden 959 bin adedini geri satın aldı. Banka tarafından bu hafta yapılan açıklamada, söz konusu işlemler için toplam 14,87 milyon euro ödendiği belirtildi.",
+    "Euronext Atina borsasında gerçekleştirilen bu alımlarda, hisse başına ağırlıklı ortalama fiyat 15,5084 euro olarak belirlendi. Bu işlemler, bankanın yürütmekte olduğu kapsamlı hisse geri alım programının bir parçası olarak gerçekleştirildi.",
+    "Söz konusu alımlar, bankanın hisse geri alım programının ikinci dilimini oluşturuyor. Bu süreç, 30 Nisan 2026 tarihinde yapılan yıllık genel kurul toplantısında alınan karar ve ardından 12 Haziran'da yapılan duyuru ile başlatılmıştı.",
+    "Programın resmi onay süreci ise Avrupa Merkez Bankası'nın Tek Denetim Mekanizması tarafından yürütüldü. İlgili kurum, hisse geri alım programına 6 Temmuz 2026 tarihinde onay verdi.",
+    "Günlük işlem detaylarına bakıldığında, 17 Aralık'ta ortalama 15,2793 euro fiyatla 304 bin adet hisse alınarak toplam 4,64 milyon euro harcandı. 18 Aralık tarihinde ise hisse başına 15,6994 euro ödenerek 300 bin adet daha hisse satın alındı ve bu işlem 4,70 milyon euroya mal oldu.",
+    "Alımların devamında 21 Aralık'ta ortalama 15,5486 euro fiyatla 275 bin adet hisse 4,27 milyon euro karşılığında alındı. Son olarak 22 Aralık'ta, hisse başına 15,5249 euro bedelle 80 bin adet hisse daha satın alınarak 1,24 milyon euro harcandı.",
+    "Gerçekleştirilen bu son işlemlerin ardından Yunanistan Ulusal Bankası'nın elinde doğrudan sahip olduğu kendi hisse sayısı 26 milyon 883 bin 124 adede yükseldi. Bu miktar, bankanın toplam sermaye payının yüzde 2,98'ine tekabül ediyor."
+   ],
+   "n": [
+    "Bankanın sermaye yapısını ve hisse değerini optimize etme stratejisini göstermesi.",
+    "Avrupa Merkez Bankası onaylı bir programla finansal yönetimin sürdürülmesi.",
+    "Bankanın kendi hisselerine yönelik piyasa güvenini artırma çabası."
+   ],
+   "t": "2026-12-29T07:02:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/11/ethinki-trapeza-national-bank-of-greece-cyprus-nbg-2.jpeg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1op5zii"
+   ]
+  },
   {
    "id": "gn-isoal7",
    "kat": "Güney",
@@ -5175,77 +5250,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1azcnav"
-   ]
-  },
-  {
-   "id": "gn-1v4u4qs",
-   "kat": "Güney",
-   "b": "Yeni ayakkabıların vurduğu ayaklar için çözüm önerileri",
-   "s": "Yılbaşı kutlamalarında şıklık uğruna giyilen yeni ayakkabıların neden olduğu ayak kabarcıklarıyla başa çıkmanın yolları ve dikkat edilmesi gerekenler.",
-   "p": [
-    "Yılbaşı kutlamaları için satın alınan yeni ayakkabılar ilk bakışta harika görünse de, birkaç saatlik ayakta kalma veya dans etme sürecinin ardından oldukça rahatsız edici bir hal alabilir. Ayakkabının deriyle uzun süreli teması ve yarattığı sürtünme, genellikle topuk veya ayak parmaklarında ağrılı kabarcıkların oluşmasına yol açar.",
-    "Ayak üzerinde oluşan bu kabarcıklar aslında cildin bir koruma mekanizmasıdır. Cilt yüzeyinin altında toplanan sıvı, alttaki hassas dokuları dış etkenlerden koruma görevini üstlenir.",
-    "İngiliz Ulusal Sağlık Sistemi'ne (NHS) göre, sürtünmeye bağlı oluşan kabarcıkların büyük bir kısmı herhangi bir özel tedaviye ihtiyaç duymadan genellikle bir hafta içerisinde kendiliğinden iyileşir. Bu noktada kabarcığı patlatmamak büyük önem taşır, çünkü delinmesi enfeksiyon riskini ciddi oranda artırır.",
-    "Sürtünmeyi azaltmak, ağrıyı hafifletmek ve iyileşme sürecini desteklemek için özel hidrokolloid bantlar kullanılabilir. Yeni ayakkabıları giymeden önce, önceki günlerde kısa süreliğine denemek ayakların alışması açısından daha sağlıklı bir yöntemdir. Ayrıca uzun saatler ayakta kalınacak durumlarda, yedek olarak rahat bir ayakkabı bulundurmak oldukça değerlidir.",
-    "Kabarcık bölgesinde iltihap, yoğun kızarıklık veya giderek artan bir ağrı gözlemlenmesi durumunda mutlaka tıbbi değerlendirme alınmalıdır. Özellikle diyabet hastaları veya ayaklarında dolaşım sorunu bulunan kişilerin, bu tür durumlarda vakit kaybetmeden bir sağlık profesyoneline danışmaları hayati önem taşır."
-   ],
-   "n": [
-    "Yeni ayakkabıların neden olduğu ağrılı kabarcıkların doğru tedavi yöntemlerini öğrenmek.",
-    "Enfeksiyon riskini önlemek için kabarcıklara müdahale ederken dikkat edilmesi gerekenleri anlamak.",
-    "Diyabet gibi kronik rahatsızlığı olan bireylerin ayak sağlığı konusunda alması gereken önlemler hakkında bilgi sahibi olmak."
-   ],
-   "t": "2026-12-28T05:45:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/papoutsia-pliges.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1v4u4qs"
-   ]
-  },
-  {
-   "id": "gn-1r9pzhx",
-   "kat": "Güney",
-   "b": "Baf'ta şiddetli yağışlar hayatı olumsuz etkiledi",
-   "s": "Baf Belediyesi ekipleri, şiddetli yağışlar nedeniyle tıkanan mazgalları ve su biriken bölgeleri temizlemek için çalışmalarını sürdürüyor.",
-   "p": [
-    "Baf Belediyesi temizlik ve teknik hizmetler birimi personeli, dün geceden bu yana şehir genelinde ortaya çıkan sorunları gidermek için yoğun bir çalışma yürütüyor. Ekipler, aşırı yağışlar sonucu biriken büyük miktardaki su ve beraberinde getirdiği atıkların temizlenmesi için sahada görev yapıyor.",
-    "Bölgede etkili olan şiddetli hava koşulları nedeniyle acil durum ilan edildi ve belediye personeli bu duruma müdahale etmek üzere seferber edildi. Baf Belediye Başkan Vekili Angelos Onisiforu, yoğun su akışının beraberinde getirdiği çöp ve yabancı maddelerin yağmur suyu mazgallarını tıkadığını belirtti.",
-    "Belediye ekiplerinin, suyun akışını normale döndürmek ve şehir içi trafiği yeniden düzenli hale getirmek amacıyla tıkanan mazgalları açma çalışmalarına hızla devam ettiğini ifade eden Onisiforu, sürecin titizlikle yürütüldüğünü vurguladı.",
-    "Öte yandan, dün gece Baf-Limasol otoyolunda şiddetli yağışlar nedeniyle ciddi trafik sorunları yaşandı. Avdimu ve Petra tu Romiu bölgelerinden başlayarak Konia'daki otoyol kavşağına kadar olan güzergahta yolda su birikintileri oluştuğu ve sis nedeniyle görüş mesafesinin kısıtlandığı bildirildi.",
-    "Karayolu ağındaki durumun dün geceye kıyasla şu an daha iyi olduğu belirtilse de, yağışların devam etmesi nedeniyle risklerin sürdüğü kaydedildi. Yetkililer, sürücüleri yollardaki olumsuz koşullara karşı dikkatli olmaları konusunda uyardı."
-   ],
-   "n": [
-    "Şiddetli yağışların Baf ve çevresindeki ulaşım üzerindeki olumsuz etkileri hakkında güncel bilgi sağlar.",
-    "Belediye ekiplerinin acil durum müdahale süreçleri ve alınan önlemler hakkında bilgilendirme yapar.",
-    "Baf-Limasol otoyolunu kullanacak sürücüler için güvenlik uyarıları içerir."
-   ],
-   "t": "2026-12-28T05:44:18.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kakokairia-1-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1r9pzhx"
-   ]
-  },
-  {
-   "id": "gn-1x8ppqd",
-   "kat": "Güney",
-   "b": "Paralimni'de Giorki Papadopulu Caddesi için ihale süreci başladı",
-   "s": "Paralimni-Derinya Belediyesi sınırları içerisinde yer alan Giorki Papadopulu Caddesi'nin yenilenmesi için 4,77 milyon Euro değerindeki yapım ihalesi resmen başlatıldı.",
-   "p": [
-    "Paralimni-Derinya Belediyesi'nde, mahkeme binası ile Kappari bölgesi arasında kalan Giorki Papadopulu Caddesi'nin iyileştirilmesi için düğmeye basıldı. Belediye tarafından yapılan açıklamada, bölgedeki en önemli yol projelerinden biri olarak görülen çalışma için yapım ihalesinin açıldığı duyuruldu. Projenin tahmini maliyetinin KDV hariç 4,77 milyon Euro olduğu belirtildi.",
-    "Toplam 1,65 kilometre uzunluğundaki güzergahı kapsayan yenileme projesi, kapsamlı bir altyapı düzenlemesini içeriyor. Plan dahilinde yeni bir döner kavşak inşası, yeni kaldırımlar, bisiklet yolu, şebeke hatlarının yer altına alınması, aydınlatma sistemlerinin modernizasyonu ve yan yolların iyileştirilmesi yer alıyor. Ayrıca, yayaların ve sürücülerin daha güvenli ve kolay ulaşım sağlaması amacıyla modern yaya geçitleri ve altyapı unsurları oluşturulacak.",
-    "Belediye yönetimi, bu projenin hayata geçirilmesiyle birlikte çevredeki tüm yol altyapısının önemli ölçüde gelişeceğini vurguladı. Çalışmaların hem bölge sakinlerine hem de ziyaretçilere daha iyi hizmet sunacağı, günlük yaşam kalitesini artıracağı ve trafik güvenliğine katkı sağlayacağı öngörülüyor. Projenin ihale aşamasına gelmesi, belediyenin teknik servisi ile Dion Toumazis and Associates Ltd adlı planlama ofisinin ortak çalışmaları sonucunda mümkün oldu.",
-    "Paralimni-Derinya Belediyesi, ihale belgelerinin hazırlanması sürecindeki iş birliği ve katkıları nedeniyle Rum Ulaştırma, İletişim ve Bayındırlık Bakanlığı'na bağlı Kamu İşleri Dairesi ile Rum İçişleri Bakanlığı'na bağlı Şehir Planlama ve İskan Dairesi'ne teşekkürlerini iletti. İlgilenen yüklenici firmalar, ihale belgelerine e-ihale platformu üzerinden erişim sağlayabiliyor.",
-    "İhale sürecine katılmak isteyen yükleniciler için teklif sunma süresi 29 Ocak 2027 saat 11.00'de sona erecek. İlgili tüm tarafların bu tarihe kadar tekliflerini resmi platform üzerinden iletmeleri gerekiyor."
-   ],
-   "n": [
-    "Paralimni-Derinya bölgesindeki trafik güvenliğini ve ulaşım altyapısını modernize etmeyi hedefleyen kritik bir yatırım.",
-    "Bölge sakinlerinin ve turistlerin günlük ulaşımını kolaylaştıracak kapsamlı bir kentsel dönüşüm projesi."
-   ],
-   "t": "2026-12-28T05:40:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580634/paralimni_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1x8ppqd"
    ]
   }
  ]
