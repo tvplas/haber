@@ -1,7 +1,102 @@
 {
- "guncel": "2026-12-29T06:56:11.214Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-29T07:05:10.860Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-isoal7",
+   "kat": "Güney",
+   "b": "WhatsApp üzerinden yeni dolandırıcılık uyarısı: Polis kimliğine bürünüyorlar",
+   "s": "Dolandırıcılar, WhatsApp üzerinden polis kimliğine bürünerek vatandaşları hedef alıyor. Yetkililer, kişisel bilgilerin paylaşılmaması konusunda uyarıda bulunuyor.",
+   "p": [
+    "Güney Kıbrıs'ta dolandırıcıların yeni bir yöntemle WhatsApp üzerinden vatandaşları hedef aldığı tespit edildi. Kötü niyetli kişiler, polis kimliğine bürünerek ve polis teşkilatına ait görselleri kullanarak insanları kandırmaya çalışıyor.",
+    "Dolandırıcıların farklı telefon numaraları üzerinden iletişime geçtiği ve görüşmelerin İngilizce dilinde gerçekleştirildiği belirtiliyor. Bu kişiler, kendilerini polis olarak tanıtarak vatandaşlardan çeşitli taleplerde bulunuyor.",
+    "Polis teşkilatı, halkın bu tür aramalara karşı son derece dikkatli olması gerektiğini vurguladı. Vatandaşların, dolandırıcılar tarafından gelen çağrılara veya verilen talimatlara kesinlikle yanıt vermemeleri gerektiği ifade edildi.",
+    "Güvenlik güçleri, dolandırıcılar tarafından gönderilen bağlantılara (link) tıklanmaması konusunda uyarılarda bulundu. Ayrıca şifreler, banka hesap bilgileri, tek kullanımlık şifreler (OTP) veya diğer kişisel verilerin hiçbir şekilde paylaşılmaması gerektiği hatırlatıldı.",
+    "Eğer bir vatandaş bu tür bir iletişim sırasında banka veya diğer hassas bilgilerini ifşa ettiyse, derhal ilgili banka kuruluşuyla iletişime geçmelidir. Bu sayede gerekli koruma önlemlerinin alınması sağlanabilir.",
+    "Dolandırıcıların kullandığı bazı telefon numaraları kamuoyuyla paylaşıldı ancak bu numaraların sürekli değişebileceği vurgulandı. Bu nedenle halkın, ekranda görünen numara ne olursa olsun, benzer tüm iletişimlere karşı temkinli yaklaşması gerektiği belirtildi."
+   ],
+   "n": [
+    "Kişisel verilerin ve banka bilgilerinin korunması için dolandırıcılık yöntemleri hakkında bilgi sahibi olmak hayati önem taşır.",
+    "Resmi kurumların WhatsApp üzerinden bu tür taleplerde bulunmayacağını bilmek, maddi kayıpların önüne geçebilir."
+   ],
+   "t": "2026-12-29T06:57:02.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Untitled-720x780-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-isoal7"
+   ]
+  },
+  {
+   "id": "gn-13vrwt3",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yeni dolandırıcılık yöntemi: Byron'ın fotoğrafını kullanıyorlar",
+   "s": "Dolandırıcılar, Byron isimli bir şahsın fotoğrafını kullanarak vatandaşları kandırmaya çalışıyor. Polis, halkı şüpheli aramalara karşı dikkatli olmaları konusunda uyardı.",
+   "p": [
+    "Güney Kıbrıs'ta dolandırıcılar, vatandaşları tuzağa düşürmek amacıyla yeni bir yöntem geliştirdi. Söz konusu şahısların, Byron isimli bir kişinin fotoğrafını kullanarak insanları kandırmaya çalıştığı tespit edildi.",
+    "Dolandırıcıların farklı telefon numaraları üzerinden iletişim kurduğu ve görüşmelerini İngilizce dilinde gerçekleştirdiği belirlendi. Yetkililer, bu numaraların sürekli değişebileceğine dikkat çekerek, ekranda görünen numaradan bağımsız olarak her türlü şüpheli iletişime karşı temkinli olunması gerektiğini vurguladı.",
+    "Polis teşkilatı, halkı bu tür girişimlere karşı uyararak kesinlikle yanıt verilmemesi gerektiğini bildirdi. Dolandırıcıların verdiği talimatlara uyulmaması ve gönderilen bağlantıların (link) tıklanmaması gerektiği önemle hatırlatıldı.",
+    "Vatandaşların şifrelerini, banka hesap bilgilerini, tek kullanımlık şifreleri (OTP) veya diğer kişisel verilerini asla paylaşmamaları istendi. Bu tür bir iletişim sırasında hassas bilgilerini ifşa eden kişilerin, gerekli koruma önlemlerinin alınabilmesi için vakit kaybetmeden bankalarıyla irtibata geçmeleri gerektiği belirtildi.",
+    "Polis tarafından yapılan açıklamada, dolandırıcıların kullandığı bazı telefon numaralarına dair görseller de paylaşıldı. Ancak numaraların değişkenlik gösterebileceği uyarısı yinelenerek, vatandaşların her zaman dikkatli olması gerektiği ifade edildi."
+   ],
+   "n": [
+    "Kişisel verilerin ve banka hesap bilgilerinin korunması açısından kritik öneme sahiptir.",
+    "Dolandırıcılık yöntemlerinin güncel takibi, maddi kayıpların önlenmesi için gereklidir.",
+    "Şüpheli iletişim kanallarına karşı bilinçli olmak, siber güvenlik risklerini azaltır."
+   ],
+   "t": "2026-12-29T06:52:42.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/06/tilefoniki-apati.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-13vrwt3"
+   ]
+  },
+  {
+   "id": "gn-1b9t6kf",
+   "kat": "Güney",
+   "b": "WhatsApp'ta yeni dolandırıcılık: Polis sözcüsünün fotoğrafını kullandılar",
+   "s": "Güney Kıbrıs'ta dolandırıcılar, vatandaşları kandırmak için WhatsApp'ta polis sözcüsünün profil fotoğrafını kullanmaya başladı. Polis, İngilizce yapılan bu aramalara ve iletilen bağlantılara karşı halkı uyardı.",
+   "p": [
+    "Güney Kıbrıs'ta emniyet birimleri, vatandaşları hedef alan yeni bir dolandırıcılık yöntemi hakkında tekrar uyarıda bulundu. Yapılan açıklamada, dolandırıcıların farklı telefon numaraları üzerinden vatandaşlarla İngilizce dilinde iletişim kurduğu belirtildi. Suçluların daha ikna edici görünmek amacıyla profil fotoğrafı olarak Polis Sözcüsü'nün fotoğrafını kullandığı tespit edildi.",
+    "Yetkililer, vatandaşların bu tür çağrılara kesinlikle yanıt vermemesini istedi. Dolandırıcıların talimatlarının takip edilmemesi ve gönderilebilecek bağlantıların açılmaması gerektiği vurgulandı. Özellikle banka hesap bilgileri, şifreler ve tek kullanımlık şifrelerin (OTP) paylaşılmaması konusunda azami dikkat gösterilmesi tavsiye edildi.",
+    "Banka bilgilerini veya diğer hassas verilerini dolandırıcılarla halihazırda paylaşmış olan kişilere de çağrıda bulunuldu. Bu durumdaki mağdurların, gerekli koruma önlemlerinin alınabilmesi için derhal kendi bankacılık kurumlarıyla iletişime geçmesi gerektiği ifade edildi.",
+    "Emniyet, dolandırıcıların kullandığı telefon numaralarından ikisinin yer aldığı bir fotoğrafı kamuoyuyla paylaştı. Bununla birlikte, bu numaraların sürekli değiştirilebileceğine dikkat çekildi. Bu nedenle vatandaşların, ekranlarında hangi numara belerse belirtsin, benzer nitelikteki tüm iletişim girişimlerine karşı son derece şüpheli yaklaşmaları istendi."
+   ],
+   "n": [
+    "Dolandırıcıların polis sözcüsünün fotoğrafını kullanarak güven kazanmaya çalışması, güvenlik açıklarının boyutunu gösterir.",
+    "Bankacılık bilgileri ve şifrelerin ele geçirilmesi büyük maddi kayıplara yol açabilir.",
+    "Resmi kurumların uyarılarını dikkate almak ve şüpheli aramalarda kişisel bilgileri paylaşmamak hayati önem taşır."
+   ],
+   "t": "2026-12-29T06:47:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581081/apati.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1b9t6kf"
+   ]
+  },
+  {
+   "id": "gn-1a77wbs",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece operasyonları: 93 sürücüye hız cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen koordineli gece denetimlerinde, trafik kurallarını ihlal eden çok sayıda sürücüye işlem yapıldı ve çeşitli suçlardan üç kişi tutuklandı.",
+   "p": [
+    "Güney Kıbrıs'ta polis ekipleri, rutin olarak sürdürdükleri koordineli gece devriyeleri kapsamında kapsamlı bir denetim gerçekleştirdi. Yapılan operasyonlar sonucunda, hız sınırını aşan 93 sürücüye para cezası kesilirken, kurallara uymayan dokuz araca da el konuldu.",
+    "Trafik denetimleri sırasında toplamda 130 alkol testi uygulandı. Bu testler neticesinde alkollü araç kullandığı tespit edilen dört sürücü hakkında yasal işlem başlatıldı. Ayrıca gerçekleştirilen iki uyuşturucu testinde ise herhangi bir suç unsuruna rastlanmadı.",
+    "Operasyonlar dahilinde polis ekipleri toplam 387 aracı durdurarak kontrol etti. Denetimler sırasında araçlarda bulunan 545 kişinin kimlik ve kayıt bilgileri detaylı bir şekilde incelendi.",
+    "Güvenlik güçleri, suç oranlarını düşürmek ve kamu düzenini sağlamak amacıyla 22 farklı iş yerinde de denetimlerde bulundu. Yapılan bu kontrollerde herhangi bir suç kaydına rastlanmadığı bildirildi.",
+    "Genel trafik denetimlerinin bilançosu ise oldukça yoğun oldu. Farklı trafik suçları nedeniyle toplam 151 sürücüye ceza kesilirken, şüpheli görülen iki trafik ihlali vakasıyla ilgili soruşturma süreci devam ediyor.",
+    "Denetimler sırasında ayrıca mahkemeye çıkmadığı belirlenen ve kimlik doğrulaması gereken kişilerle bağlantılı olarak toplam üç kişi tutuklandı. Polis yetkilileri, bu tür operasyonların trafik güvenliğini artırmak ve suçla mücadele etmek amacıyla düzenli olarak devam edeceğini belirtti."
+   ],
+   "n": [
+    "Trafik denetimlerinin sıklaştırılması, yollardaki kaza riskini azaltmayı ve sürücülerin kurallara uyumunu artırmayı hedefliyor.",
+    "Gece saatlerinde yapılan operasyonlar, alkollü ve süratli araç kullanımı gibi ciddi ihlallerin önlenmesi açısından kritik öneme sahip."
+   ],
+   "t": "2026-12-29T06:34:57.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/police1.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1a77wbs"
+   ]
+  },
   {
    "id": "gn-19mrqb2",
    "kat": "Güney",
@@ -122,6 +217,26 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1iawc1r"
+   ]
+  },
+  {
+   "id": "gn-1eqbvmt",
+   "kat": "Güney",
+   "b": "Ksylofagou'da bir evde yangın çıktı, büyük çaplı hasar oluştu",
+   "s": "Ksylofagou'daki müstakil bir evde Pazartesi öğleden sonra çıkan yangın itfaiye ekiplerini harekete geçirdi; olayda kimse yaralanmadı.",
+   "p": [
+    "Pazartesi öğleden sonra Ksylofagou'daki bir evde çıkan yangın, itfaiye teşkilatının hızlı müdahalesini gerektirdi. İtfaiye birimlerinden edinilen bilgilere göre, tek katlı bir konutta yangın çıktığına dair ihbar saat 18:10 civarında ulaştı. Olay yerine hızla intikal eden söndürme ekipleri, alevleri saat 18:40 itibarıyla kontrol altına almayı başardı.",
+    "Yaşanan yangın ve yüksek ısı nedeniyle oturma odası ile bu alandaki eşyalar büyük çaplı zarara uğradı. Yoğun duman ise konut içerisindeki iki yatak odasını olumsuz yönde etkiledi. Yangının çıktığı esnada ev sakinlerinin dışarıda bulunması olası bir faciayı önledi ve kimse tehlikeyle karşı karşıya kalmadı. Yangının çıkış nedenlerinin belirlenmesi amacıyla ilgili makamlarla koordinasyon içinde soruşturma başlatılacağı bildirildi."
+   ],
+   "n": [
+    "Evlerde alınabilecek yangın tedbirlerinin hayati önem taşıdığını hatırlatması",
+    "Boş evlerde dahi elektrik ve ısı kaynaklı risklerin büyük zararlara yol açabileceğini göstermesi"
+   ],
+   "t": "2026-12-29T06:05:44.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/06/pirosvestiki-ipiresia.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1eqbvmt"
    ]
   },
   {
@@ -5131,124 +5246,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1x8ppqd"
-   ]
-  },
-  {
-   "id": "gn-1y7yw9b",
-   "kat": "Güney",
-   "b": "Limasol Belediyesi bütçesinde borçlanma miktarı düşürüldü",
-   "s": "Limasol Belediyesi, belediye meclis üyelerinin tepkileri ve iç denetim biriminin uyarıları üzerine 2027 bütçesindeki öngörülen borçlanma miktarını 39 milyon Euro'dan 21 milyon Euro'ya çekti.",
-   "p": [
-    "Limasol Belediyesi, belediye meclis üyelerinden gelen yoğun tepkiler ve İç Denetim Birimi'nin yaptığı teknik incelemeler neticesinde mali planlamasında değişikliğe gitti. Belediye yönetimi, başlangıçta 39 milyon Euro olarak öngörülen borçlanma miktarını 21 milyon Euro seviyesine indirme kararı aldı.",
-    "Bu revizyonla birlikte, 2027-2029 yıllarını kapsayan üç yıllık kalkınma programı da yeniden düzenlendi. Toplamda 128 milyon Euro olarak planlanan kalkınma bütçesi, projelerin olgunluk seviyelerine göre yeniden programlanmasıyla 101 milyon Euro'ya düşürüldü.",
-    "Belediye meclisi tarafından görüşülmeye devam edilen 2027 yılı bütçesi, belediye vergilerinde herhangi bir artışa gidilmeden 88,1 milyon Euro gelir elde edilmesini hedefliyor. Bu rakam, önceki döneme kıyasla 7,4 milyon Euro'luk bir gelir artışına işaret ediyor.",
-    "Mali disiplin önlemleri kapsamında belediyenin işletme giderlerinde de yüzde 1,9 oranında bir kesintiye gidilmesi planlanıyor. Pazartesi günü belediye meclisi gündemine gelen revize edilmiş bütçe tasarısı, hem 2027 mali yılını hem de orta vadeli mali çerçeveyi kapsıyor.",
-    "Belediye meclis üyelerinin ilk sunum sırasında dile getirdiği itirazlar, harcama kalemlerinde önemli değişikliklerin yapılmasına yol açtı. Projelerin önceliklendirilmesi ve borçlanma ihtiyacının neredeyse yarı yarıya azaltılması, belediyenin önümüzdeki dönemdeki temel mali stratejisi olarak öne çıkıyor."
-   ],
-   "n": [
-    "Belediyenin borçlanma yükünün azaltılması, yerel yönetim bütçesinin sürdürülebilirliği açısından kritik bir adım olarak değerlendiriliyor.",
-    "Vergi artışı yapılmadan gelirlerin yükseltilmesi hedefi, bölge sakinlerinin ekonomik yükünün korunması adına önem taşıyor.",
-    "Kalkınma projelerinin yeniden programlanması, kaynakların daha verimli ve olgun projeler için kullanılmasını sağlayacak."
-   ],
-   "t": "2026-12-28T05:31:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580630/dimos_lemesoy_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1y7yw9b"
-   ]
-  },
-  {
-   "id": "gn-18k38fi",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs genelinde gece operasyonu: 5 gözaltı ve 59 trafik cezası",
-   "s": "Güney Kıbrıs genelinde gerçekleştirilen gece operasyonlarında, çeşitli suçlardan 5 kişi gözaltına alındı ve 59 trafik ihlali tespit edildi.",
-   "p": [
-    "Güney Kıbrıs genelinde gece saatlerinde düzenlenen kapsamlı polis operasyonlarında, suçla mücadele ve kamu düzeninin sağlanması hedeflendi. Şehir merkezlerindeki kritik noktalarda gerçekleştirilen hedefli devriyelerle, suç teşkil edebilecek eylemlerin önlenmesi amaçlandı.",
-    "Operasyonlar kapsamında toplam 5 kişi çeşitli suçlardan gözaltına alındı. Gözaltına alınan kişilerin işlediği suçlar arasında kimlik sahteciliği ve Güney Kıbrıs topraklarında yasa dışı ikamet etme gibi ihlaller yer alıyor.",
-    "Polis ekipleri gece boyunca 182 aracı durdurarak kontrol etti ve araçlardaki toplam 259 kişiyi denetledi. Ayrıca 37 farklı iş yeri ve mekanda yapılan kontrollerde, iki ayrı ihlal rapor edildi.",
-    "Trafik denetimleri sırasında toplam 59 sürücüye ceza kesildi. Bu cezaların 38'i hız sınırının aşılması nedeniyle uygulanırken, 10 farklı trafik ihlaliyle ilgili soruşturma süreci devam ediyor. Denetimler sırasında 5 araca ise el konuldu.",
-    "Trafik kontrolleri kapsamında 39 alkol testi de gerçekleştirildi; yapılan bu testlerde herhangi bir yasal ihlale rastlanmadı. Polis ekipleri, vatandaşların güvenliğini sağlamak ve suç oranlarını düşürmek amacıyla benzer operasyonların günlük olarak devam edeceğini belirtti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta trafik güvenliği ve yasal ikamet kurallarına yönelik denetimlerin arttığını gösterir.",
-    "Polisin suçla mücadele kapsamında şehir merkezlerinde daha görünür ve aktif bir strateji izlediğini ortaya koyar."
-   ],
-   "t": "2026-12-28T05:27:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580628/peripoliko.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-18k38fi"
-   ]
-  },
-  {
-   "id": "gn-lw0q2c",
-   "kat": "Güney",
-   "b": "Sürücülere uyarı: Güney Kıbrıs'ta yoğun sis görüş mesafesini düşürdü",
-   "s": "Güney Kıbrıs genelinde etkili olan yoğun sis, ulaşımı olumsuz etkiliyor. Yetkililer, sürücüleri dikkatli olmaları konusunda uyardı.",
-   "p": [
-    "Güney Kıbrıs'taki yol ağının çeşitli noktalarında etkili olan yoğun sis, görüş mesafesinin ciddi oranda azalmasına neden oldu. Olumsuz hava koşulları nedeniyle trafikte seyreden sürücülerin zor anlar yaşadığı belirtiliyor.",
-    "Yapılan gözlemlere göre, özellikle Kokkinotrimithia, Astromeritis, Askas ve Akaki bölgelerinde sisin yoğunluğu dikkat çekici seviyelere ulaştı. Bu bölgeleri kullanan sürücülerin görüş açısının oldukça kısıtlı olduğu ifade ediliyor.",
-    "Yetkililer, trafikteki sürücüleri tedbirli olmaya davet etti. Sürücülerin düşük hızla seyretmeleri, önlerindeki araçlarla güvenli takip mesafesini korumaları ve araçlarının kısa farlarını açık tutmaları önemle vurgulandı.",
-    "Paylaşılan bu bilgiler, haberin yayımlandığı an itibarıyla yol ağındaki mevcut durumu yansıtmaktadır. Hava koşullarının değişken yapısı nedeniyle, yol durumunun ilerleyen saatlerde farklılık gösterebileceği hatırlatıldı."
-   ],
-   "n": [
-    "Yoğun sis nedeniyle görüş mesafesinin düşmesi, trafik kazası riskini artırdığı için hayati önem taşımaktadır.",
-    "Sürücülerin belirtilen bölgelerde hızlarını düşürmeleri ve farlarını yakmaları, olası kazaların önlenmesi adına kritik bir tedbirdir."
-   ],
-   "t": "2026-12-28T05:24:14.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/02/omixli-troodos.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-lw0q2c"
-   ]
-  },
-  {
-   "id": "gn-io9yk3",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs genelinde gece operasyonu: Beş gözaltı ve yüzlerce denetim",
-   "s": "Güney Kıbrıs'ta kamu düzenini sağlamak ve suçları önlemek amacıyla gece boyunca gerçekleştirilen kapsamlı polis denetimlerinde beş kişi tutuklandı.",
-   "p": [
-    "Güney Kıbrıs genelinde gece boyunca düzenlenen organize devriyeler kapsamında polis ekipleri kritik noktalarda görev aldı. Operasyonların temel amacının ciddi suç eylemlerini önlemek, kamu düzenini korumak ve halkın güvenlik duygusunu artırmak olduğu belirtildi.",
-    "Polis tarafından yapılan resmi açıklamaya göre, gece boyunca gerçekleştirilen operasyonlarda toplam beş kişi gözaltına alındı. Söz konusu şahısların, kimlik sahteciliği ve Güney Kıbrıs topraklarında yasa dışı ikamet etme gibi çeşitli suçlardan tutuklandığı ifade edildi.",
-    "Operasyonlar sırasında güvenlik güçleri tarafından 182 araç durdurularak kontrol edildi ve bu araçlarda bulunan 259 kişinin kimlik sorgulaması yapıldı. Ayrıca, suç teşkil eden faaliyetlerle mücadele kapsamında 37 farklı iş yeri denetlendi ve bu denetimler sonucunda iki ayrı şikayet kayda geçirildi.",
-    "Trafik denetimleri sırasında ise çeşitli kural ihlalleri nedeniyle 59 kişiye ceza kesilirken, 10 farklı trafik suçuyla ilgili soruşturma başlatıldı. Yapılan incelemelerde 38 sürücünün hız sınırını aştığı tespit edildi ve polis soruşturmaları çerçevesinde beş araca el konuldu.",
-    "Gece boyunca yürütülen denetimlerde alkol kontrolleri de ihmal edilmedi. Polis ekipleri tarafından gerçekleştirilen 39 alkol testinde herhangi bir kural ihlaline rastlanmadığı ve ceza kesilmediği açıklandı."
-   ],
-   "n": [
-    "Güney Kıbrıs genelinde güvenlik önlemlerinin artırıldığı ve suçla mücadelenin gece saatlerinde de yoğun bir şekilde devam ettiği görülüyor.",
-    "Trafik denetimlerinin sıkılaştırılması, özellikle hız ihlalleri konusunda sürücülerin daha dikkatli olmaları gerektiğini ortaya koyuyor.",
-    "Yasa dışı ikamet ve kimlik sahteciliği gibi suçlara yönelik operasyonlar, bölgedeki denetimlerin kapsamını gözler önüne seriyor."
-   ],
-   "t": "2026-12-28T05:16:31.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/astynomia-syllhpseis.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-io9yk3"
-   ]
-  },
-  {
-   "id": "gn-1tji15q",
-   "kat": "Güney",
-   "b": "Baf'ta şiddetli fırtına etkili oldu: Dağlık bölgelerde heyelan ve sis uyarısı",
-   "s": "Güney Kıbrıs'ta son 24 saatte etkili olan şiddetli hava koşulları Baf'ta su baskınlarına, dağlık kesimlerde ise heyelanlara yol açtı.",
-   "p": [
-    "Güney Kıbrıs genelinde son 24 saat içerisinde etkili olan kötü hava koşulları hayatı olumsuz etkiledi. Özellikle Baf bölgesi şiddetli yağış ve fırtınanın merkezinde yer alırken, belediye ekipleri sabahın erken saatlerinden itibaren müdahale çalışmalarına başladı. Dağlık bölgelerde ise heyelanlar, kaygan yollar ve yoğun sis ulaşımı zorlaştırdı.",
-    "Pazar günü öğleden sonra ve akşam saatlerinde Baf'ta etkili olan şiddetli yağış ve fırtına, yol ağında büyük miktarda su birikmesine neden oldu. Baf Belediye Başkan Vekili Angelos Onisiforu, belediye hizmetlerinin teyakkuza geçtiğini ve sorunları çözmek için ekiplerin takviye edildiğini açıkladı. Onisiforu, 'Bir ekibimiz vardı ve sorunları anında çözebilmek için hemen iki ekip daha kurduk' ifadelerini kullandı.",
-    "Belediye ve Bölgesel Yönetim Örgütü tarafından yağmur suyu kanallarının önceden temizlenmesine rağmen, yoğun su akışı nedeniyle kanalların tekrar tıkandığı belirtildi. Boş arazilerde biriken suların da yollara çöp ve atık sürüklemesi durumu daha da kötüleştirdi. Onisiforu, vatandaşları evlerinin dış alanlarını ve kaldırımları temiz tutarak benzer olayların önlenmesine katkıda bulunmaya çağırdı.",
-    "Pazartesi sabahı saat 05:00 itibarıyla belediye ekipleri şehir sokaklarında temizlik çalışmalarına devam ediyor. Meydanlarda ve kaldırımlarda biriken yaprak ve diğer atıkların temizlenmesiyle, olası yeni yağışlarda yaşanabilecek sorunların önüne geçilmesi hedefleniyor. Belediye Başkan Vekili, şiddetli hava koşullarına rağmen ciddi bir hasar yaşanmadığını, sadece çöp konteynerlerinin sürüklendiğini belirterek, 'En olumlu tarafı, daha ciddi bir şey yaşamamış olmamızdır' dedi.",
-    "Pazar akşamı Baf bölgesindeki birçok yerleşim yerinde elektrik kesintileri yaşandı. Kıbrıs Elektrik Kurumu (AHK) verilerine göre; Emba, Tala, Strumbi, Koili, Kissonerga, Mesogi ve Tsada bölgeleri kesintilerden etkilendi. Vatandaşlara, şiddetli hava olayları sırasında gereksiz seyahatlerden kaçınmaları yönünde uyarı yapıldı.",
-    "Dağlık bölgelerin yol ağında da ciddi sorunlar kaydedildi. Polis, Pazartesi sabahı yaptığı açıklamada yolların kaygan olduğunu, taş ve toprak kaymaları yaşandığını ve görüş mesafesinin düştüğünü duyurdu. Özellikle Troodos ve Platres bölgelerinde yoğun sisin etkili olduğu bildirildi."
-   ],
-   "n": [
-    "Baf ve çevresinde ulaşımı etkileyen su baskınları ve elektrik kesintileri hakkında güncel bilgi sağlar.",
-    "Dağlık bölgelerde seyahat edecek sürücüleri heyelan ve görüş mesafesinin düşmesi risklerine karşı uyarır.",
-    "Belediye yetkililerinin temizlik çalışmaları ve vatandaşlara yönelik tedbir çağrılarını aktarır."
-   ],
-   "t": "2026-12-28T05:11:08.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/kairos-pafos.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1tji15q"
    ]
   }
  ]
