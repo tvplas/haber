@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-29T04:26:33.425Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-29T04:46:57.335Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-qfbhb2",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Yağışlar ve Rüzgar Devam Ediyor: Yılbaşı Arifesinde Hava Değişiyor",
+   "s": "Güney Kıbrıs'ta bugün etkili olan yağışlı ve rüzgarlı hava, yerini yılbaşı arifesine doğru daha açık bir gökyüzüne bırakacak.",
+   "p": [
+    "Bugün Güney Kıbrıs'ın özellikle batı ve kuzey bölgelerinde artan bulutlulukla birlikte yer yer yağmurlar bekleniyor. Troodos Dağları'nın en yüksek zirvelerinde ise kar veya sulu kar yağışı ihtimali bulunuyor. Rüzgarların güneybatıdan kuzeybatıya doğru, 4 ile 5 bofor şiddetinde orta ve kuvvetli esmesi, denizlerin ise dalgalı olması öngörülüyor.",
+    "Hava sıcaklıklarının bugün iç kesimlerde 16 derece, kıyı bölgelerinde 18 derece civarında seyretmesi bekleniyor. Yüksek dağlık bölgelerde ise sıcaklığın 7 dereceye kadar düşeceği tahmin ediliyor.",
+    "Gece saatlerinde gökyüzünün genel olarak açık olması beklenirken, yerel olarak bulutlanmalar görülebilir. Kuzeybatı yönlerden 3 ile 4 bofor hızında hafif ve orta şiddette esecek rüzgarlarla birlikte denizlerin dalgalı olması bekleniyor.",
+    "Gece sıcaklıklarının iç kesimlerde 7 dereceye, güney ve doğu kıyılarında 11 dereceye, batı ve kuzey kıyılarında ise 13 dereceye düşeceği öngörülüyor. Yüksek dağlık bölgelerde sıcaklığın 3 dereceye kadar gerilemesiyle birlikte yer yer don olaylarının yaşanması bekleniyor.",
+    "Çarşamba günü hava genel olarak açık olacak ancak öğleden sonra güney bölgelerde artan bulutlulukla birlikte yer yer yağmurlar görülebilir. Bölgeyi etkileyen zayıf alçak basınç sisteminin ardından, yarından itibaren yüksek basınç etkisini göstermeye başlayacak.",
+    "Perşembe günü gökyüzünün ağırlıklı olarak açık olması beklenirken, Cuma günü de benzer hava koşullarının süreceği tahmin ediliyor. Cuma günü zaman zaman yerel bulutlanmalar yaşanabileceği belirtiliyor.",
+    "Önümüzdeki üç günlük süreçte hava sıcaklıklarında belirgin bir değişim beklenmiyor. Sıcaklıkların mevsim normallerine yakın seyretmeye devam edeceği öngörülüyor."
+   ],
+   "n": [
+    "Troodos Dağları'ndaki kar ve don riski ulaşımı etkileyebilir.",
+    "Yılbaşı arifesi öncesi hava durumundaki değişim tatil planlarını etkileyebilir.",
+    "Denizlerdeki dalgalanma ve rüzgar şiddeti denizcilik faaliyetleri için önem taşıyor."
+   ],
+   "t": "2026-12-29T04:19:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581039/broxh_kypros.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-qfbhb2"
+   ]
+  },
   {
    "id": "gn-yf7vbt",
    "kat": "Güney",
@@ -141,6 +167,31 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-xdsden"
+   ]
+  },
+  {
+   "id": "gn-r31hh8",
+   "kat": "Güney",
+   "b": "Mağusa Bölge Yerel Yönetim Kuruluşu Hizmetlerinde Yapay Zekayı Kullanmaya Başlıyor",
+   "s": "Güney Kıbrıs'taki Mağusa Bölge Yerel Yönetim Kuruluşu, vatandaşlara sunulan hizmetlerin kalitesini artırmak amacıyla yapay zeka araçlarını kademeli olarak devreye alıyor.",
+   "p": [
+    "Mağusa Bölge Yerel Yönetim Kuruluşu, hizmetlerini modernize etmek adına önemli bir adım atarak yapay zeka araçlarının kademeli kullanımını duyurdu. Bu girişimin temel hedefi, vatandaşlara sunulan hizmetlerin daha etkili ve verimli hale getirilmesidir.",
+    "Kurum, yapay zeka araçlarının çalışanlar tarafından etkin bir şekilde kullanılabilmesi için personel eğitimlerine başladı. Bu eğitimler sayesinde personelin yeni teknolojilere uyum sağlaması ve araçları verimli kullanması hedefleniyor.",
+    "Mağusa Bölge Yerel Yönetim Kuruluşu tarafından yapılan açıklamada, yapay zekanın sunduğu imkanların olumlu karşılandığı belirtildi. Süreçlerin iyileştirilmesi, personelin desteklenmesi ve vatandaşlara daha etkili hizmet sunulması amacıyla bu teknolojinin kademeli olarak hayata geçirileceği ifade edildi.",
+    "Bu kapsamda, kurumun tüm personeline yönelik olarak farklı aşamalarda eğitimler düzenlendi. Eğitimlerde, yapay zeka araçlarının günlük iş akışındaki kullanım alanları ve sunduğu olanaklar üzerinde duruldu. Kurum, \"personelin yeni teknolojiyi etkili ve sorumlu bir şekilde kullanabilmesi için pratik becerilerin geliştirilmesine önem verildiğini\" kaydetti.",
+    "Aynı zamanda kurum, yapay zeka araçlarının hizmetlerine entegrasyon sürecini sürdürürken, bu teknolojinin uygulanabileceği ek yöntemleri de değerlendiriyor. Temel amaç, \"teknolojinin önemli destek sağlayabileceği iş ve işlemlerin belirlenmesi, tekrarlayan faaliyetlerin sınırlandırılması, bilgi organizasyonu ve yönetiminin kolaylaştırılması\" olarak açıklandı.",
+    "Kurumun benimsediği yaklaşım, teknoloji kullanımını insan kaynağının güçlendirilmesiyle birleştiriyor. Modernizasyon çalışmalarının devam edeceği belirtilirken, \"her teknolojik imkanın daha iyi süreçlere ve vatandaş için daha kaliteli hizmete dönüştürülmesi\" hedefleniyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki yerel yönetimlerin dijital dönüşüm sürecini göstermesi.",
+    "Yapay zekanın kamu hizmetlerinde verimliliği artırma ve bürokrasiyi azaltma potansiyeli.",
+    "Kamu çalışanlarının yeni nesil teknolojilerle yetkinliklerinin artırılması."
+   ],
+   "t": "2026-12-29T04:06:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/eoa-amoxostou.png",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-r31hh8"
    ]
   },
   {
@@ -5194,52 +5245,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1dkh0km"
-   ]
-  },
-  {
-   "id": "gn-1l4qadq",
-   "kat": "Güney",
-   "b": "Dr. İosif Mutiris: Baf'ta kalp pili nakli duraklaması önlenebilirdi",
-   "s": "Baf Devlet Hastanesi Kardiyoloji Kliniği eski direktörü Dr. İosif Mutiris, hastanede üç yıla yakın süren kalp pili nakli kesintisinin idari ihmaller nedeniyle yaşandığını savundu.",
-   "p": [
-    "Baf Devlet Hastanesi Kardiyoloji Kliniği eski direktörü Dr. İosif Mutiris, Devlet Sağlık Hizmetleri Örgütü'nün (OKYpY) Baf'ta kalp pili nakli hizmetlerinin yeniden başladığını duyurmasının ardından yazılı bir açıklama yaptı. Dr. Mutiris, hizmetin yeniden başlamasından duyduğu memnuniyeti dile getirerek meslektaşlarını tebrik etti, ancak nakillerin neden üç yıl boyunca durdurulduğuna dair açıklamalara ihtiyaç duyulduğunu belirtti.",
-    "Dr. Mutiris, Baf Devlet Hastanesi'nde kalıcı kalp pili nakillerini Ekim 2004'te başlattığını ve 1 Şubat 2024'te emekli olana kadar yaklaşık 900 operasyon gerçekleştirdiğini ifade etti. 2012-2017 yılları arasında Lefkoşa Devlet Hastanesi'ne tayin edilmesine rağmen haftada bir gün Baf'a gelerek kalp pili polikliniğini yönetmeye ve operasyonlara devam etmeye gayret ettiğini vurguladı.",
-    "Emekliliği öncesinde, hizmetin devamlılığını sağlamak için 2021 yılından itibaren hazırlıklara başladığını belirten Mutiris, yaklaşık üç yıl boyunca bir meslektaşını bu konuda eğittiğini açıkladı. Emeklilik sürecinde OKYpY'ye, meslektaşının gerekli eğitimi ve özerkliği kazanana kadar denetim ve eğitim desteğini sürdürmeye hazır olduğunu bildirdiğini, ancak bu teklifin kurum tarafından kabul edilmediğini iddia etti.",
-    "Bu gelişmenin ardından Baf'taki 'Evangelismos' Özel Hastanesi'nde çalışmaya başlayan Mutiris, Genel Sağlık Sistemi (GeSY) kapsamında kalp pili nakillerine burada devam etti. Bu süreçte Baf Devlet Hastanesi'ndeki hizmetlerin yaklaşık üç yıl boyunca durması nedeniyle, kamu hastanesindeki hastaların nakil için Limasol'a sevk edilmek zorunda kaldığını hatırlattı.",
-    "Dr. Mutiris, bir doktorun emekliliğinin öngörülebilir bir durum olduğunu belirterek, sağlık kurumlarının bu tür geçiş süreçlerini zamanında planlaması gerektiğini vurguladı. Neredeyse yirmi yıl boyunca kesintisiz işleyen bir hizmetin neden bu kadar uzun süre durdurulduğunu sorgulayan Mutiris, açıklamasının amacının tarihi gerçekleri ortaya koymak ve hizmetin devamı için yaptığı girişimleri netleştirmek olduğunu ifade etti."
-   ],
-   "n": [
-    "Sağlık hizmetlerinde sürekliliğin sağlanması için personel planlamasının kritik önemi.",
-    "Kamu hastanelerindeki uzmanlık gerektiren hizmetlerin idari kararlardan nasıl etkilendiği.",
-    "Hastaların tedaviye erişiminde yaşanan aksaklıkların yerel sağlık sistemine etkileri."
-   ],
-   "t": "2026-12-27T19:15:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580568/moutirishospitalpafos_1_768x480.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1l4qadq"
-   ]
-  },
-  {
-   "id": "gn-1ii6uy4",
-   "kat": "Güney",
-   "b": "Baf Belediyesi ekipleri şiddetli yağışların ardından harekete geçti",
-   "s": "Baf'ta pazar akşamı etkili olan şiddetli yağışlar nedeniyle tıkanan mazgallar, belediye ekiplerinin müdahalesiyle temizlendi.",
-   "p": [
-    "Baf şehrinde pazar akşamı etkili olan şiddetli yağışlar, kentin çeşitli noktalarında birtakım olumsuzluklara yol açtı. Yaşanan bu durumun ardından Baf Belediyesi personeli, sorunları gidermek amacıyla derhal harekete geçti.",
-    "Baf Belediye Başkan Vekili Angelos Onisiforu, sosyal medya üzerinden yaptığı paylaşımda yaşanan aksaklıkların nedenlerini açıkladı. Onisiforu, yoğun yağış nedeniyle oluşan sel sularının beraberinde getirdiği atıkların ve çeşitli maddelerin yağmur suyu mazgallarını tıkadığını belirtti.",
-    "Belediye ekipleri, tıkanan mazgalların temizlenmesi ve açılması için vakit kaybetmeden çalışma başlattı. Bu müdahalelerle birlikte yağmur sularının tahliyesinin normale döndürülmesi ve şehirdeki trafik akışının güvenli bir şekilde devam etmesi hedeflendi.",
-    "Belediye Başkan Vekili Angelos Onisiforu, belediye personelinin yürüttüğü çalışmaları kamuoyuyla paylaşarak hizmetlerin hızına dikkat çekti. Onisiforu, belediye birimlerinin olumsuz hava koşulları nedeniyle ortaya çıkan sorunlara karşı gösterdiği hızlı tepkiyi vurguladı."
-   ],
-   "n": [
-    "Şiddetli yağışların altyapı üzerindeki etkileri ve belediyenin müdahale kapasitesi hakkında bilgi sağlar.",
-    "Baf şehrindeki trafik güvenliği ve altyapı yönetimi süreçlerinin işleyişini gösterir."
-   ],
-   "t": "2026-12-27T18:36:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/580560/autokinhto_katherpths_bregmenos_broxes.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1ii6uy4"
    ]
   }
  ]
