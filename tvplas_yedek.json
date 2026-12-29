@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-29T04:54:38.318Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-29T05:08:13.809Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
   {
    "id": "gn-jiqnal",
@@ -48,6 +48,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1xyip6k"
+   ]
+  },
+  {
+   "id": "gn-1ap6mre",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta gece operasyonu: 3 gözaltı ve 151 trafik cezası",
+   "s": "Güney Kıbrıs genelinde düzenlenen kapsamlı polis denetimlerinde, çeşitli suçlardan 3 kişi gözaltına alınırken, trafik kurallarını ihlal eden 151 sürücüye ceza kesildi.",
+   "p": [
+    "Güney Kıbrıs genelinde polis ekipleri, kamu düzenini sağlamak, ciddi suçları önlemek ve halkın güvenlik duygusunu artırmak amacıyla şehir merkezlerindeki kritik noktalarda yoğun denetimler gerçekleştirdi. Gece boyunca süren operasyonlar kapsamında, suçla mücadele ve önleyici polislik faaliyetleri ön planda tutuldu.",
+    "Yapılan denetimler sonucunda, mahkemeye çıkmama ve kimlik tespiti gibi çeşitli suçlardan dolayı 3 kişi gözaltına alındı. Operasyonlar sırasında toplam 387 araç durdurularak kontrol edildi ve bu araçlarda bulunan 545 kişinin kimlik bilgileri sorgulandı.",
+    "Polis ekipleri, suç ve düzensizlikle mücadele kapsamında 22 farklı iş yerinde de denetim gerçekleştirdi. Yapılan bu kontrollerde herhangi bir olumsuzluğa veya yasal ihlale rastlanmadığı bildirildi.",
+    "Trafik denetimleri ise oldukça yoğun geçti; ekipler toplam 151 sürücüye çeşitli trafik ihlalleri nedeniyle ceza kesti. Ayrıca, trafik kurallarını ihlal ettikleri gerekçesiyle 2 ayrı olay hakkında soruşturma başlatıldı.",
+    "Kesilen cezaların 93'ü hız sınırının aşılmasıyla ilgili olurken, denetimler sırasında 9 araç polis tarafından alıkonuldu. Bunun yanı sıra, 130 alkol testi yapıldı ve 4 sürücünün alkollü olduğu tespit edilerek haklarında işlem başlatıldı. Ayrıca gerçekleştirilen 2 uyuşturucu testinde ise herhangi bir olumsuzluğa rastlanmadı.",
+    "Güney Kıbrıs polisi, suçun önlenmesi ve kamu düzeninin korunması amacıyla bu tür operasyonların günlük olarak devam edeceğini açıkladı. Artırılmış polis varlığı ve hedefe yönelik denetimlerle vatandaşların güvenliğinin sağlanması hedefleniyor."
+   ],
+   "n": [
+    "Güney Kıbrıs genelindeki trafik güvenliği ve suç oranlarına dair güncel verileri sunmaktadır.",
+    "Polisin gece operasyonlarıyla kamu düzenini sağlama konusundaki aktif denetim stratejisini ortaya koymaktadır."
+   ],
+   "t": "2026-12-29T04:39:16.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/astynomia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ap6mre"
    ]
   },
   {
@@ -241,6 +265,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-xdsden"
+   ]
+  },
+  {
+   "id": "gn-1dnpp7k",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'taki geçiş noktalarında yeni denetim protokolleri devreye girdi",
+   "s": "Rum polisi, geçiş noktalarındaki denetimlerini sıkılaştırarak özellikle reşit olmayanların geçişi, kaçakçılık ve yasa dışı göçle mücadele konusunda yeni kurallar belirledi.",
+   "p": [
+    "Rum Yönetimi polisi, geçiş noktalarındaki operasyonel protokollerini güncelledi. Yeni düzenlemeler; yasa dışı göç, reşit olmayanların kaçırılması, ürün kaçakçılığı ve Yeşil Hat Tüzüğü'nün ihlaliyle mücadeleye odaklanıyor. Geçişler Kıbrıslı Rumlar, Avrupalılar ve Güney Kıbrıs'ta yasal ikamet izni olan yabancılar için mümkün kılınırken, Türkiye ve Azerbaycan vatandaşlarının geçişine izin verilmiyor.",
+    "Yeni protokoller kapsamında görevli personel, Yeşil Hat Tüzüğü'nün uygulanmasından ve araç ile şahısların düzenli geçişinden sorumlu tutuluyor. Geçiş yapan herkesin kimlik veya pasaport ile kimlik tespiti yapılması, bilgilerin polis veya Nüfus ve Göç Dairesi sistemlerine kaydedilmesi zorunlu kılındı. Şüpheli görülen kişi ve araçlar üzerinde detaylı arama yapılması, ANPR sistemlerinin aktif kullanımı ve aranan şahısların tespiti için gerekli önlemlerin alınması kararlaştırıldı.",
+    "Reşit olmayanların geçişleri konusunda ise oldukça katı kurallar getirildi. Ebeveynleri yanında olmayan çocukların geçişine, her iki ebeveynin de yazılı onayının noter veya muhtar tarafından tasdik edilmesi şartıyla izin veriliyor. Polis, bu onayın doğruluğunu teyit etmek için ebeveynlerle telefon görüşmesi yapma yetkisine sahip. Ayrıca Aile Mahkemesi tarafından verilmiş herhangi bir kısıtlama veya karar varsa, bu kararlara titizlikle uyulması isteniyor.",
+    "Kıbrıslı Türklerin geçişlerinde ise kimlik tespiti ve araç kontrolleri Nüfus Dairesi görevlileri tarafından gerçekleştiriliyor. Araçlarda sigorta belgesi ve sürücünün geçerli bir ehliyete sahip olup olmadığı kontrol ediliyor. Özellikle taksiler ve yasa dışı göçmen taşıma şüphesi uyandıran araçlar üzerinde detaylı incelemeler yapılıyor; kaçak ürün tespit edilmesi durumunda ise Gümrük Dairesi derhal bilgilendiriliyor.",
+    "Protokol ayrıca, geçiş noktalarındaki gümrük ve nüfus dairesi çalışanlarının güvenliğinin polis tarafından sağlanmasını öngörüyor. Görevlilere yönelik olası bir saldırı veya direnç durumunda polisin müdahale etmesi talimatı verildi. Öte yandan, Metehan geçiş noktasında, kuzeyde yaşayan ve güneydeki okullara devam eden öğrencilerin aileleri için yardımcı bir yol üzerinden özel bir düzenleme yapıldı."
+   ],
+   "n": [
+    "Geçiş noktalarındaki bürokratik süreçlerin ve güvenlik kontrollerinin artması, günlük geçiş yapan vatandaşların bekleme sürelerini etkileyebilir.",
+    "Reşit olmayanların geçişiyle ilgili yeni zorunluluklar, ebeveynlerin seyahat öncesinde gerekli belgeleri tamamlamasını zorunlu kılıyor.",
+    "Kaçakçılık ve yasa dışı göçle ilgili denetimlerin sıkılaşması, sınır geçişlerinde daha detaylı araç ve kimlik kontrollerinin standart hale geleceğini gösteriyor."
+   ],
+   "t": "2026-12-29T04:08:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/odofragma-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1dnpp7k"
    ]
   },
   {
@@ -5203,55 +5251,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1hkz27r"
-   ]
-  },
-  {
-   "id": "gn-194b4ye",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta spor müsabakalarındaki şikeye karşı yeni yetkiler",
-   "s": "Güney Kıbrıs'ta Spor Etik ve Koruma Komisyonu'nun yetkileri genişletilerek şike ve usulsüzlüklerle mücadele için yeni düzenlemeler hazırlandı.",
-   "p": [
-    "Güney Kıbrıs'ta Spor Etik ve Koruma Komisyonu'nun yetkileri, spor müsabakalarındaki şike ve usulsüzlüklerle daha etkin mücadele edebilmesi amacıyla genişletiliyor. Adalet ve Kamu Düzeni Bakanlığı tarafından hazırlanan yeni yasa tasarısı, Komisyon'un şüpheli bahis faaliyetlerini resen inceleyebilmesine, spor federasyonlarının tüzüklerini denetleyebilmesine ve daha ağır idari para cezaları uygulayabilmesine olanak tanıyor.",
-    "Komisyon, kendi iç işleyişini düzenleyen yönetmelikleri hazırlama ve şikayetlerin değerlendirilmesi sürecini belirleme yetkisine sahip olacak. Bu kapsamda, özel bir şikayet hattı ve internet sitesi üzerinden gelen ihbarlar da değerlendirilecek. Ayrıca, spor müsabakalarının manipüle edildiğine dair şüphe durumlarında Komisyon, herhangi bir şikayete gerek kalmaksızın resen soruşturma başlatabilecek.",
-    "Yeni düzenleme ile Komisyon, spor federasyonlarının tüzüklerinin ve aldıkları kararların yasallığını da inceleyebilecek. Tespit edilen usulsüzlükler için Kıbrıs Spor Organizasyonu'na (KOA) tavsiyelerde bulunulacak ve Eğitim, Spor ve Gençlik Bakanlığı'nın bu tavsiyeler doğrultusunda alacağı önlemler bağlayıcı olacak. Ayrıca, 'spor etkinliği' tanımı kapsamı genişletilerek, federasyon kararlarından devletin spor varlıklarına kadar birçok alan denetim kapsamına alındı.",
-    "Tasarı, Komisyon üyelerinin ve görevli personelin görevlerini yerine getirirken yaptıkları işlemler nedeniyle kişisel sorumluluk taşımamalarını güvence altına alıyor. İfade özgürlüğü ve görev icrası, karalama davalarına karşı özel bir savunma olarak kabul edilecek. Komisyon, suç teşkil edebilecek durumlarda bulgularını Başsavcılığa iletecek, disiplin suçu içeren durumlarda ise ilgili federasyonlara veya KOA'ya sevk işlemleri yapacak.",
-    "Düzenleme, sporcular ve spor yöneticileri için 'bağdaşmazlık' kurallarını da netleştiriyor. Sporla bağlantılı ticari faaliyetlerde bulunan kişilerle doğrudan veya dolaylı ilişkisi olan sporcu ve yöneticilere 200 bin Euro'ya kadar idari para cezası verilebilecek. Ayrıca, bu kişilere spor faaliyetlerinden men cezası da uygulanabilecek ve ödenmeyen cezalar için yasal yollara başvurulacak."
-   ],
-   "n": [
-    "Spor müsabakalarında şike ve manipülasyonla mücadele için denetim mekanizmaları güçlendiriliyor.",
-    "Federasyonların ve spor yöneticilerinin şeffaflığı artırılarak, çıkar çatışmalarına karşı ağır yaptırımlar getiriliyor.",
-    "Komisyon'a tanınan resen soruşturma yetkisi, usulsüzlüklerin daha hızlı tespit edilmesini hedefliyor."
-   ],
-   "t": "2026-12-28T04:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/podosfairo-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-194b4ye"
-   ]
-  },
-  {
-   "id": "gn-1rdc9sp",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta siber güvenlik alarmı: Banka hizmetlerinde geçici kısıtlama",
-   "s": "Güney Kıbrıs'ta bir bankaya yönelik siber saldırı şüphesi üzerine bazı dijital hizmetler önlem amaçlı durduruldu. Yetkililer, vatandaşları ve kurumları tetikte olmaya çağırdı.",
-   "p": [
-    "Güney Kıbrıs'ta faaliyet gösteren Bank of Cyprus, siber saldırı şüphesi nedeniyle bazı hizmetlerini geçici olarak askıya aldı. Banka tarafından yapılan açıklamada, güvenlik sistemlerinin şüpheli bir hareketlilik tespit ettiği ve müşteri verilerinin sızmasını önlemek amacıyla bu önleyici tedbirin alındığı belirtildi. Söz konusu kısıtlamalar kapsamında Web Banking, Joey uygulaması ve bazı sigorta hizmetleri geçici süreyle devre dışı bırakıldı.",
-    "İletişim Komiseri Marios Pieris, olayın ardından yaptığı açıklamada, bankanın aldığı kararın tamamen önleyici bir tedbir olduğunu vurguladı. Pieris, siber saldırıların günümüzde çok sık yaşandığını belirterek, bu tür durumların paniğe yol açmaması gerektiğini ifade etti. Bankanın ve Merkez Bankası'nın kendilerini anında bilgilendirdiğini aktaran Pieris, siber güvenlik ekiplerinin teyakkuz halinde olduğunu ve ihtiyaç duyulması durumunda müdahale edeceklerini kaydetti.",
-    "Pieris, özel sektör yöneticilerine seslenerek tatil dönemlerinde dahi yedekleme sistemlerini, erişim yetkilerini ve güvenlik güncellemelerini kontrol etmeleri çağrısında bulundu. Vatandaşları da uyaran İletişim Komiseri, bankadan geliyormuş gibi görünen şüpheli bağlantılara tıklanmaması, şifrelerin kimseyle paylaşılmaması ve sadece resmi kanalların takip edilmesi gerektiğini hatırlattı. Siber güvenlik olayları için 1490 numaralı Ulusal CSIRT hattının kullanılabileceğini belirtti.",
-    "Banka, Mobile Banking uygulamasının ve kartlı işlemlerin normal şekilde çalıştığını, kısıtlamaların sadece myGenikes, myEurolife uygulamaları ve myEurolife portalı gibi belirli alanları kapsadığını duyurdu. Bankanın siber güvenlik ekibinin olaya hızla müdahale ettiği ve herhangi bir veri sızıntısı veya yetkisiz işlem tespit edilmediği açıklandı. Hizmetlerin, gerekli güvenlik kontrollerinin tamamlanmasının ardından kademeli olarak normale döneceği bildirildi.",
-    "Öte yandan, Güney Kıbrıs'taki süpermarketler de siber saldırı riskine karşı önlemlerini artırdı. Kıbrıs Süpermarketler Birliği Genel Sekreteri Andreas Hacıadamu, süpermarketlerin kritik altyapı kategorisinde değerlendirildiğini ve yüksek teknolojiyle korunduklarını ifade etti. Hacıadamu, Dijital Güvenlik Kurumu (ADSA) ile görüşme talep ettiklerini ve olası tehditlere karşı sürekli izleme yaptıklarını belirtti.",
-    "İletişim Komiseri Marios Pieris, \"Sakin olunmalı ancak rehavete kapılmamalıyız. Siber güvenlik hepimizin sorumluluğudur\" diyerek uyarılarını yineledi. Edinilen bilgilere göre, dün gün içerisinde Güney Kıbrıs genelinde en az üç farklı siber saldırı girişimi daha yaşandığı kaydedildi."
-   ],
-   "n": [
-    "Dijital bankacılık ve sigorta hizmetlerinde yaşanan kesintiler, kişisel verilerin korunması konusundaki hassasiyeti artırıyor.",
-    "İletişim Komiseri'nin uyarıları, hem kurumların hem de bireylerin siber saldırılara karşı alması gereken temel güvenlik önlemlerini hatırlatıyor.",
-    "Kritik altyapıların siber saldırı hedefi haline gelmesi, genel güvenlik protokollerinin güncellenmesinin önemini ortaya koyuyor."
-   ],
-   "t": "2026-12-28T04:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/pierirs.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1rdc9sp"
    ]
   }
  ]
