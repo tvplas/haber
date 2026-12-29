@@ -1,7 +1,55 @@
 {
- "guncel": "2026-12-29T12:05:31.965Z",
+ "guncel": "2026-12-29T12:22:33.100Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-17215rb",
+   "kat": "Güney",
+   "b": "Gazeteci Sabahattin İsmail hakkında Ankara'da ifade süreci",
+   "s": "Kıbrıslı Türk gazeteci Sabahattin İsmail, Ünal Üstel'in şikayeti üzerine başlatılan soruşturma kapsamında Ankara'da savcılığa ifade verdi.",
+   "p": [
+    "Kıbrıslı Türk gazeteci Sabahattin İsmail, Ulusal Birlik Partisi (UBP) Başkanı Ünal Üstel tarafından yapılan şikayet üzerine başlatılan soruşturma çerçevesinde Ankara'da savcıya ifade verdi. İsmail hakkındaki soruşturma süreci, Üstel'in yaptığı resmi şikayet başvurusuyla yürütülüyor.",
+    "İsmail, kendisine yöneltilen suçlamaları reddederek, sosyal medya platformu Facebook üzerinden yaptığı paylaşımların belgelere dayandığını ve tamamen siyasi eleştiri niteliği taşıdığını savundu. Gazeteci ayrıca, söz konusu paylaşımlarını yeniden yayımlayan gazetelerle herhangi bir ilişkisi olmadığını da belirtti.",
+    "Gazetecinin avukatı Mehmet Evren Batur, müvekkilinin yazdıklarının belgeler ve tanıklarla desteklendiğini ifade etti. Batur, bu paylaşımların sonucunda 'Başbakanlık Müsteşarı' Berhan Ongan ve diğer bazı isimlerin yargılandığı bir soruşturma sürecinin tetiklendiğine dikkat çekti.",
+    "Avukat Batur, Türk yargısının bu davayı görme yetkisi olmadığını savunarak müvekkili hakkında kovuşturmaya yer olmadığına dair karar verilmesini talep etti. Ancak mahkeme, davanın kendi yargı yetkisi dahilinde olduğuna hükmederek, daha önce verilen kovuşturmama kararını iptal etti.",
+    "Geçmişte Rauf Denktaş'ın danışmanlığını da yapmış olan Sabahattin İsmail, hakkındaki iddialara karşı hukuki mücadelesini sürdürüyor. Yargı süreci, mahkemenin yetki kararı doğrultusunda devam edecek."
+   ],
+   "n": [
+    "Siyasi figürlerin gazetecilere yönelik şikayetlerinin yargı süreçlerine etkisi.",
+    "İfade özgürlüğü ve siyasi eleştiri sınırlarının hukuki boyutu.",
+    "Kıbrıs Türk siyasetindeki tartışmaların Türkiye yargısına taşınması."
+   ],
+   "t": "2026-12-29T12:14:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581283/sampakhatin_ismail_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-17215rb"
+   ]
+  },
+  {
+   "id": "gn-1phon2s",
+   "kat": "Güney",
+   "b": "Evcil hayvan ısırıklarında ne zaman tıbbi destek alınmalı?",
+   "s": "Evcil hayvanların beklenmedik tepkileri sonucu oluşan ısırık ve tırmalamalar basit bir yaralanma olarak görülmemeli; enfeksiyon riskine karşı dikkatli olunmalıdır.",
+   "p": [
+    "En sakin evcil hayvanlar bile korktuklarında, acı çektiklerinde veya yemek yerken ya da uyurken rahatsız edildiklerinde beklenmedik tepkiler verebilirler. Köpek veya kedi tarafından gerçekleştirilen bir ısırık ya da tırmalama, her zaman önemsiz bir yaralanma olarak değerlendirilmemelidir. ABD Hastalık Kontrol ve Önleme Merkezleri (CDC), kedilerin neden olduğu yüzeysel tırmalamaların bile mikrop bulaşmasına yol açabileceği konusunda uyarıyor.",
+    "Ellerde, parmaklarda, yüzde ve ayaklarda meydana gelen ısırıklar özel bir dikkat gerektirir. Ayrıca, başıboş hayvanlardan veya sağlık durumu ve aşı geçmişi bilinmeyen hayvanlardan kaynaklanan yaralanmalar da riskli kabul edilir. Derin yaralar veya kontrol altına alınamayan kanamalar, acil tıbbi müdahale gerektiren durumlar arasındadır.",
+    "Yaralanma sonrası bölgede ağrının artması, şişlik, yerel sıcaklık artışı, kızarıklık, sıvı akıntısı veya ateş görülmesi enfeksiyon belirtisi olabilir. Bu tür durumlarda bir hekime başvurulması hayati önem taşır. Hekim, yaralanmanın türüne ve hayvanın durumuna göre tetanos korumasının güçlendirilmesi, antibiyotik tedavisi veya diğer tıbbi önlemlerin gerekli olup olmadığını değerlendirecektir.",
+    "Özellikle aile toplantıları gibi kalabalık ortamlarda, küçük çocukların evcil hayvanlarla oynarken gözetimsiz bırakılmaması büyük önem arz eder. Hayvanlar çocuklara aşina olsa bile, beklenmedik anlarda tepki gösterebilecekleri unutulmamalıdır. Çocukların güvenliği için bu tür etkileşimlerin her zaman bir yetişkin denetiminde gerçekleşmesi tavsiye edilir.",
+    "Köpek veya kedi ısırığı sonrası hekim, hastanın tetanos aşı geçmişini kontrol eder. CDC'nin yönergelerine göre, temel aşılarını tamamlamış kişilerde son tetanos aşısının üzerinden en az beş yıl geçmişse, hatırlatma dozu yapılması önerilir. Bazı özel durumlarda ise hekim, tetanos immünoglobulini uygulanmasına veya antibiyotik tedavisine karar verebilir."
+   ],
+   "n": [
+    "Evcil hayvan ısırıklarının enfeksiyon riski taşıdığını ve basit bir yara olarak görülmemesi gerektiğini hatırlatır.",
+    "Tetanos aşısının güncelliğinin önemini ve tıbbi müdahale gerektiren durumları açıklar.",
+    "Çocukların hayvanlarla etkileşiminde gözetim altında tutulması gerektiği konusunda uyarıda bulunur."
+   ],
+   "t": "2026-12-29T12:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/dagkoma-katoikidia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1phon2s"
+   ]
+  },
   {
    "id": "gn-1oc1psd",
    "kat": "Güney",
@@ -5210,56 +5258,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1jkvbte"
-   ]
-  },
-  {
-   "id": "gn-yflfnz",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yağışlar etkisini yitiriyor: Yeni yıla güneşli bir başlangıç bekleniyor",
-   "s": "Güney Kıbrıs genelinde etkili olan yağışlı havanın salı gününden itibaren yerini güneşli bir gökyüzüne bırakması öngörülüyor.",
-   "p": [
-    "Meteoroloji yetkilisi Andreas Hacigeorgiu, yağışların pazartesi günü ağırlıklı olarak adanın batı kesimini etkileyeceğini, öğleden sonra ise diğer bölgelere yayılacağını belirtti. Hacigeorgiu, yağışlı sistemin etkisiyle gece saatlerinde batı ve kuzey bölgelerinde sağanak ve yerel fırtınaların görülebileceğini ifade etti.",
-    "Troodos Dağları'nın en yüksek zirvelerinde ise kar veya karla karışık yağmur yağışı ihtimali bulunuyor. Hava koşulları salı günü itibarıyla kademeli olarak iyileşme gösterecek olsa da, batı ve kuzey kesimlerinde yerel sağanak geçişleri devam edebilir.",
-    "Dağlık bölgelerde salı günü de kar veya karla karışık yağmur yağışı olasılığı sürüyor. Çarşamba günü ise hava durumu genel olarak güneşli bir seyir izleyecek, öğleden sonra yer yer bulutlanma ve güney kesimlerde hafif yağış ihtimali bulunuyor.",
-    "Perşembe ve cuma günlerinin ise büyük ölçüde açık bir havayla geçmesi bekleniyor. Hava sıcaklıklarının sabit kalacağı tahmin edilirken, iç kesimlerde 16 derece, kıyı şeridinde 18 derece ve yüksek dağlık bölgelerde 6 derece civarında seyretmesi öngörülüyor.",
-    "Meteoroloji yetkilisi Andreas Hacigeorgiu, hava durumuna ilişkin yaptığı değerlendirmede, \"Yeni yılı güneş ve açık bir gökyüzü ile karşılıyoruz\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Yeni yıl tatili planlayan vatandaşlar için hava durumu beklentilerini netleştiriyor.",
-    "Dağlık bölgelerde seyahat edecek sürücüleri kar ve karla karışık yağmur riskine karşı uyarıyor.",
-    "Haftalık hava değişimi hakkında güncel veriler sunarak dış mekan etkinliklerinin planlanmasına yardımcı oluyor."
-   ],
-   "t": "2026-12-28T10:03:05.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/winter-sun.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-yflfnz"
-   ]
-  },
-  {
-   "id": "gn-1cuj48q",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta grip ve Covid vakalarında artış yaşanıyor",
-   "s": "Güney Kıbrıs genelinde mevsimsel virüslerin etkisi artarken, hastanelerin acil servislerine başvurularda yoğunluk gözlemleniyor.",
-   "p": [
-    "Güney Kıbrıs genelinde grip ve Covid gibi mevsimsel virüslerin aktivitesinde artış yaşanıyor. Devlet Sağlık Hizmetleri Örgütü (Okypy) sözcüsü Haralambos Harilaou, pazartesi günü yaptığı açıklamada, kamu hastanelerinin acil servis birimlerinde hasta sayısında yükseliş kaydedildiğini belirtti.",
-    "Harilaou, mevcut durumun Birleşik Krallık gibi diğer ülkelerdeki kadar ağır olmadığını vurguladı. Mevsimsel virüslerin toplum içindeki hareketliliğinin önceki yıllarla benzer seviyelerde seyrettiğini ifade eden Harilaou, bazı hastaların muayene için acil servislere sevk edildiğini ve bir kısmının hastaneye yatışının gerekli olduğunu kaydetti.",
-    "Aşıların ve önleyici tedbirlerin hastaneye yatış oranlarını kontrol altında tutmaya yardımcı olup olmadığı sorusuna yanıt veren Harilaou, aşıların bu tür durumlarda faydalı olduğunu belirtti. Aşılanan bireylerin hastalığa yakalandıklarında daha hafif semptomlar gösterdiğini ve hastane tedavisine ihtiyaç duyma olasılıklarının daha düşük olduğunu dile getirdi.",
-    "Özellikle yaşlılar ve kronik hastalığı olan savunmasız gruplara odaklandıklarını belirten Harilaou, semptom gösteren kişilerin temaslarını sınırlaması ve huzurevi gibi yerleri ziyaret etmekten kaçınması gerektiğini hatırlattı. Sağlıklı bireylerin ise başkalarını korumak için cerrahi maske takabileceğini ifade etti.",
-    "Yeni yıl kutlamalarıyla birlikte insanların kapalı ve havalandırması zayıf alanlarda bir araya gelmesi nedeniyle enfeksiyonlarda daha fazla artış beklendiğini belirten Harilaou, önleyici tedbirlerin önemini yineledi. Okypy, pazar günü yaptığı açıklamada, Noel tatili süresince kamu hastanelerinin acil servislerine yapılan başvuruların önceki günlere kıyasla yaklaşık yüzde 50 oranında arttığını bildirdi.",
-    "Sağlık Bakanlığı'nın geçen çarşamba yayımladığı verilere göre, kasım ayının başından bu yana 12'si Covid-19 ve 4'ü grip kaynaklı olmak üzere toplam 16 kişi hayatını kaybetti. Aynı dönemde 249 hasta solunum yolu enfeksiyonu nedeniyle hastaneye yatırıldı ve bunlardan 23'ü yoğun bakım gerektirdi; Covid-19 kaynaklı 119, grip kaynaklı 117 ve RSV kaynaklı 13 yatış gerçekleşti.",
-    "Covid-19 kaynaklı 12 ölümün tamamı 65 yaş ve üzerindeki hastalardan oluştu. Grip vakalarında ise geçen yılın aynı dönemine göre hastaneye yatışlarda en keskin artış kaydedildi ve sadece raporlama döneminin son haftasında 48 yatış gerçekleşti. Okypy, Noel arifesinde hastane yatak kapasitesinin ve personel seviyelerinin yeterli olduğunu, artan talebi karşılamak için acil durum planlarının hazır olduğunu duyurdu."
-   ],
-   "n": [
-    "Mevsimsel virüslerin yayılımı ve hastane yoğunluğu hakkında güncel verileri sunar.",
-    "Halkı, özellikle savunmasız grupları korumak için alınması gereken önlemler konusunda bilgilendirir.",
-    "Sağlık sisteminin mevcut kapasitesi ve salgın yönetimi hakkında resmi açıklamaları içerir."
-   ],
-   "t": "2026-12-28T09:56:08.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/11/covid-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1cuj48q"
    ]
   }
  ]
