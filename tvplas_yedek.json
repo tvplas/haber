@@ -1,7 +1,81 @@
 {
- "guncel": "2026-12-30T08:46:15.316Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-30T09:06:09.816Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1ncvvb1",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 141 yeni polis göreve başladı",
+   "s": "Güney Kıbrıs Polis Akademisi'nden mezun olan 141 yeni polis memuru, düzenlenen törenle görevlerine resmen adım attı.",
+   "p": [
+    "Güney Kıbrıs Polis Akademisi'nin 162. ve 163. dönemlerinden mezun olan 141 yeni polis memuru, eğitim programlarını başarıyla tamamlayarak teşkilatın çeşitli birimlerinde görev almak üzere yemin etti. Mezuniyet töreni, dün Strovolos Belediye Tiyatrosu'nda gerçekleştirildi.",
+    "Törene Rum Adalet ve Kamu Düzeni Bakanı Kostas Fitiris ile Rum Polis Genel Müdürü Temistoklis Arnaoutis katıldı. Bakan Fitiris, yeni mezunlara hitaben yaptığı konuşmada, \"Yasanın size verdiği yetki bir ayrıcalık değil, bir sorumluluktur\" ifadelerini kullandı. Fitiris, yeni polislere Kıbrıs'a hizmet etmekten gurur duymaları gerektiğini hatırlatarak, devletin her zaman yanlarında olacağını belirtti.",
+    "Polis Genel Müdürü Temistoklis Arnaoutis ise yeni polislere duyduğu güveni dile getirerek, görevlerini dürüstlük ve insani bir yaklaşımla yerine getirmeleri çağrısında bulundu. Arnaoutis, \"Polis Kıbrıs 2030\" vizyonu doğrultusunda modern, etkili ve güvenilir bir kurum oluşturmayı hedeflediklerini vurgulayarak, yeni mezunların bu süreçteki rolünün belirleyici olduğunu ifade etti.",
+    "Arnaoutis, polislik mesleğinin profesyonellik, kararlılık ve disiplin gerektirdiğini, ancak her şeyden önce ahlak, dürüstlük ve saygıya dayandığını belirtti. Yeni polislere üniformalarını onurlandırmalarını ve zor durumlarda bile doğru olanı yapma cesaretini göstermelerini tavsiye etti.",
+    "Polis Akademisi Müdürü ve Kıdemli Polis Müdürü Andreas Angelidis ise eğitim sürecinin tamamlanmasıyla birlikte bilginin sorumluluğa, eğitimin ise eyleme dönüştüğü yeni bir dönemin başladığını belirtti. Angelidis, \"Polis 2030\" vizyonu çerçevesinde eğitim sistemini dijital ve modern bir öğrenme modeliyle güncellediklerini, bu modelin operasyonel gereklilikler ve teknolojik gelişmelerle tam uyumlu olduğunu vurguladı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki güvenlik teşkilatının personel kapasitesinin 141 yeni memurla güçlendirilmesi.",
+    "Rum polis teşkilatının \"Polis 2030\" vizyonu kapsamında dijitalleşme ve modernizasyon hedeflerinin kamuoyuyla paylaşılması."
+   ],
+   "t": "2026-12-30T09:05:16.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/astynimikoi_141.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1ncvvb1"
+   ]
+  },
+  {
+   "id": "gn-1e11zcd",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'taki devlet hastanelerinde mevsimsel virüs artışı kontrol altında",
+   "s": "Devlet Sağlık Hizmetleri Örgütü (Okypy), mevsimsel virüs kaynaklı hasta sayısındaki artışın yönetilebilir düzeyde olduğunu ve hastanelerin kapasitelerini koruduğunu açıkladı.",
+   "p": [
+    "Güney Kıbrıs'taki devlet hastanelerinin, mevsimsel virüslerin neden olduğu hasta sayısındaki artışı yönetmeye devam ettiği bildirildi. Devlete bağlı Sağlık Hizmetleri Örgütü (Okypy) tarafından yapılan açıklamada, mevcut durumun kontrol altında tutulduğu belirtildi.",
+    "Okypy Sözcüsü Haralambos Harilaou, CyBC radyosuna verdiği demeçte, hastanelere başvuran hasta sayısının önceki yıllarda kaydedilen verilerle benzerlik gösterdiğini ifade etti. Güncel rakamlara göre, hastanelerde 89 grip, 47 Covid ve dört RSV vakasının tedavi altında olduğu bilgisi paylaşıldı.",
+    "Kış mevsiminin başlangıcından bu yana toplam 22 ölüm vakası kaydedildi. Bu ölümlerin yedi tanesinin influenza, 15 tanesinin ise koronavirüs kaynaklı olduğu açıklandı.",
+    "Harilaou, daha önce yaptığı uyarılarda özellikle influenza A ve Covid-19 vakalarının hastane yatakları üzerinde baskı oluşturduğuna dikkat çekmişti. Artan talebi karşılamak amacıyla yedek yatakların kullanıma sunulduğu belirtildi.",
+    "Yetkililer, halkı tatil döneminde dikkatli olmaları konusunda uyardı. Aile toplantıları ve havalandırması yetersiz kapalı alanların enfeksiyon oranlarında yeni bir artışa yol açabileceği vurgulandı.",
+    "Hastaneler, tesis içindeki enfeksiyon yayılımını sınırlamak amacıyla koruyucu önlemlerini gözden geçiriyor. Baf Genel Hastanesi, Salı akşamı itibarıyla zorunlu maske kullanımına geçti ve ziyaretçi kısıtlaması getirerek hasta başına sadece bir kişinin 10 dakika süreyle ziyaret yapmasına izin verdi.",
+    "Harilaou, hastanelerdeki durumun seyrine göre tüm kamu hastanelerinde daha sıkı tedbirlerin alınması ihtimalini dışlamadı."
+   ],
+   "n": [
+    "Mevsimsel hastalıkların hastane kapasiteleri üzerindeki etkisini anlamak.",
+    "Hastanelerde uygulanan yeni ziyaretçi ve maske kuralları hakkında bilgi sahibi olmak.",
+    "Kış aylarında enfeksiyon riskine karşı alınması gereken kişisel önlemlerin önemini kavramak."
+   ],
+   "t": "2026-12-30T09:00:06.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2021/11/nicosia-hospital.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1e11zcd"
+   ]
+  },
+  {
+   "id": "gn-2kiovd",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs Gençlik Kurulu, sahte diploma nedeniyle Yiannakis'in işine son verdi",
+   "s": "Sahte üniversite diploması ve tahrif edilmiş belgeler nedeniyle hapis cezası alan eski Gönüllülük Komiseri Yiannakis Yiannakis, Güney Kıbrıs Gençlik Kurulu'ndaki görevinden ihraç edildi.",
+   "p": [
+    "Eski Gönüllülük Komiseri Yiannakis Yiannakis, sahte üniversite diploması da dahil olmak üzere tahrif edilmiş belgeleri dolaşıma soktuğu gerekçesiyle hapis cezasına çarptırılmasından bir yıldan fazla süre sonra Güney Kıbrıs Gençlik Kurulu (Onek) tarafından görevden alındı. Onek'in yeni yönetim kurulu, DİSİ üyesinin de desteğiyle oybirliğiyle bu kararı aldı. Kurul, kurumun hukuk danışmanının mahkeme kararını ve Yiannakis'in avukatı aracılığıyla sunduğu yazılı beyanları değerlendirmesinin ardından bu sonuca vardı.",
+    "Bu ihraç kararı, emeklilik yaşına yaklaşan Yiannakis'in Onek'teki hizmetine bağlı emeklilik haklarını ve diğer yan haklarını kaybetmesine neden oluyor. Disiplin süreci, önceki kurulun başkan yardımcısı dahil üç üyesinin Şubat ayında istifa etmesiyle sekteye uğramıştı. Denetim Ofisi, 2 Aralık tarihli raporunda, kurulun mahkumiyetin ardından harekete geçtiğini ancak disiplin cezasını uygulamakta geciktiğini ve bunun haksız bir gecikme riski yarattığını belirtmişti.",
+    "Lefkoşa Bölge Mahkemesi, 11 Eylül 2025 tarihinde, sahte resmi belgeleri dolaşıma sokmakla ilgili üç suçlamayı kabul eden Yiannakis'i üç yıl hapis cezasına çarptırmıştı. Dava, San Diego Eyalet Üniversitesi'nden alınmış gibi gösterilen sahte bir inşaat mühendisliği diploması ve tahrif edilmiş bir lise bitirme belgesi etrafında şekillenmişti; her iki belge de Onek'e gerçekmiş gibi sunulmuştu. Yiannakis, 1996 yılında kurumda işe başlamış ve 2008 yılında daimi gençlik memuru olmuştu.",
+    "Dönemin Rum Yönetimi Başkanı Nikos Anastasiadis, 2013 yılında Yiannakis'i Gönüllülük Komiseri olarak atamış, bu sırada Yiannakis Onek'teki görevini de sürdürmüştü. 2021 yılında olayın basına yansımasının ardından komiserlik görevinden istifa eden Yiannakis, hapse girene kadar Onek'teki görevinden yarım maaşla uzaklaştırılmıştı. Avukatı Petros Stavrou, suçların üzerinden yaklaşık 30 yıl geçtiğini ve müvekkilinin sicilinin temiz olduğunu savunmuştu.",
+    "Avukat Stavrou ayrıca, Yiannakis'in \"belgeleri kendisinin tahrif etmediğini\" ve lise bitirme belgesinin işe alımı için gerekli olmadığını öne sürmüştü. Mahkeme, Yiannakis'in \"görevlerini kusursuz bir şekilde yerine getirdiğini\" kabul etse ve suçunu itiraf etmesini ile aradan geçen zamanı dikkate alsa da, itirafın hemen yapılmadığına dikkat çekti. Yargıç Nicole Gregoriou, tekrarlanan suçların ve elde edilen mali kazancın ağırlaştırıcı nedenler olduğunu vurguladı.",
+    "Yargıç Gregoriou, davanın uzun yıllar boyunca denetim eksikliğini ortaya koyduğunu ancak bunun Yiannakis'in eylemlerini haklı çıkarmadığını belirtti. Ayrıca 2022'de başlayan yargılama sürecinde savunma avukatlarının değişmesi nedeniyle yaşanan ertelemelere de değinildi. Genel caydırıcılık ihtiyacını vurgulayan mahkeme, toplamda üç yıl olmak üzere ardışık 18'er aylık hapis cezalarına hükmetti ve suçların ciddiyeti nedeniyle cezayı ertelemeyi reddetti."
+   ],
+   "n": [
+    "Kamu görevlilerinin liyakat ve dürüstlük standartlarına uyumunun denetlenmesi açısından emsal teşkil ediyor.",
+    "Sahte belge kullanımı ve kamu kaynaklarının kötüye kullanımıyla ilgili hukuki süreçlerin işleyişini gösteriyor.",
+    "Kurumsal yönetimde denetim mekanizmalarının ve disiplin süreçlerinin önemini vurguluyor."
+   ],
+   "t": "2026-12-30T08:53:26.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2022/06/Former-volunteerism-commissioner-Yiannis-Yiannaki.webp",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-2kiovd"
+   ]
+  },
   {
    "id": "gn-1im2shq",
    "kat": "Güney",
@@ -1390,31 +1464,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1jh6f3y"
-   ]
-  },
-  {
-   "id": "gh-1l3jgfl",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'da uyuşturucu operasyonu: İki şüpheliye iki gün tutukluluk",
-   "s": "Lefkoşa'da uyuşturucu ithali, tasarrufu ve dağıtımı suçlamasıyla gözaltına alınan iki kişi mahkemeye çıkarıldı. Zanlıların Güney Kıbrıs'tan 1,5 kilo uyuşturucu getirdiği belirlendi.",
-   "p": [
-    "Lefkoşa'da uyuşturucu ithali, tasarrufu ve verme suçlamalarıyla tutuklanan K.M.O. ve M.J.J. isimli şahıslar, haklarındaki iddialarla ilgili olarak mahkeme huzuruna çıkarıldı. Meseleyle ilgili şahadet veren polis memuru Hacı Durdu Özer, olayla ilgili detayları mahkemeye aktardı.",
-    "Polis memuru Özer, 28 Aralık 2026 tarihinde Lefkoşa Surlariçi bölgesinde araçla seyir halinde olan K.M.O. ve M.J.J.'nin şüpheli hareketleri üzerine narkotik ekipleri tarafından takibe alındığını belirtti. Zanlıların araçtan indikten sonra polis ekiplerini fark edince kaçmaya çalıştıklarını ifade eden Özer, şahısların makul güç kullanılarak yakalandığını kaydetti.",
-    "Yapılan aramalarda araç içerisinde ve bagaj kısmında yarım gram hintkeneviri türü uyuşturucu madde ele geçirildi. Ayrıca araçta uyuşturucu madde kalıntısı olduğu değerlendirilen bir hassas terazi ile vakum aleti de polis tarafından bulundu.",
-    "Zanlıların sorgu ve gönüllü ifadelerinde, bir şahsın yönlendirmesiyle 19 Aralık 2026 tarihinde Güney Kıbrıs'tan teslim aldıkları 1 kilo 500 gram hintkeneviri türü uyuşturucuyu Kuzey Kıbrıs'a ithal ettikleri ortaya çıktı. Şahısların bu uyuşturucuyu Lefkoşa'da iki farklı noktaya bıraktıkları tespit edildi.",
-    "Polis, zanlıların operasyon günü Güney Kıbrıs'tan 2 gram uyuşturucu daha aldıklarını ve bir kısmını tükettiklerini belirtti. Araçta bulunan yarım gram maddenin ise bu 2 gramdan geriye kalan kısım olduğu belirlendi.",
-    "Tahkikatın henüz yeni başladığını ve aranan şahısların bulunduğunu vurgulayan polis, ele geçirilen maddelerin Devlet Kimya Laboratuvarı'na gönderileceğini ifade etti. Polis, zanlıların 2 gün süreyle tutuklu kalmasını talep etti.",
-    "Mahkeme huzurundaki şahadeti değerlendiren Yargıç Gizem Erciyas, zanlıların soruşturma kapsamında 2 gün süreyle poliste tutuklu kalmasına karar verdi."
-   ],
-   "n": [
-    "Bölgedeki uyuşturucu trafiğinin boyutlarını ve sınır geçişlerindeki riskleri gözler önüne sermektedir.",
-    "Soruşturmanın devam etmesi ve aranan şahısların bulunması, olayın geniş kapsamlı bir ağa işaret ettiğini göstermektedir."
-   ],
-   "t": "2026-12-29T22:01:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/mahkeme-narkotik-1-14.JPG",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "1l3jgfl"
    ]
   },
   {
@@ -5160,54 +5209,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-xkisl2"
-   ]
-  },
-  {
-   "id": "gn-1f6hi3h",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta dört banka sistemik öneme sahip kurum olarak belirlendi",
-   "s": "Güney Kıbrıs Merkez Bankası, 2026 yılı için dört bankayı sistemik öneme sahip kurumlar listesine aldı ve bu kurumlar için sermaye tamponu zorunluluğu getirdi.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası, yıllık değerlendirme sürecinin ardından 2026 yılı için dört kredi kuruluşunu 'Diğer Sistemik Öneme Sahip Kurumlar' (O-SII) olarak tanımladı. Bu kapsamda belirlenen kurumlar; Bank of Cyprus (Kıbrıs Bankası), Eurobank Limited, Alpha Bank Cyprus Ltd ve National Bank of Greece (Cyprus) Limited oldu.",
-    "Merkez Bankası, söz konusu kurumların sistemik önemlerinden kaynaklanan risklere karşı dayanıklılıklarını artırmak amacıyla, her bir kuruluşun bulundurması gereken sermaye tamponu miktarını da belirledi. Bu düzenleme, bankaların sistemik önemlerinin finansal piyasalar üzerindeki etkilerini dengelemeyi hedefliyor.",
-    "Yapılan açıklamada, belirlenen sermaye tamponunun, bankaların kârlılıklarının bir kısmının kurumların dayanıklılığını güçlendirmek için kullanılmasını sağladığı vurgulandı. Bu strateji, kurumların olası bir zafiyet durumunda yerel finansal sistem üzerindeki risklerini minimize etmeyi amaçlıyor.",
-    "Güney Kıbrıs Merkez Bankası, ulusal makro ihtiyati denetim otoritesi olarak finansal sistemdeki gelişmeleri sürekli olarak izlediğini belirtti. Kurum, potansiyel sistemik riskleri tespit etmek ve değerlendirmek için çalışmalarını sürdürüyor.",
-    "Merkez Bankası, gerekli görüldüğü durumlarda elindeki makro ihtiyati araçları devreye sokabileceğini ifade etti. Konuyla ilgili daha detaylı bilgilere ise Güney Kıbrıs Merkez Bankası'nın resmi internet sitesi üzerinden ulaşılabileceği kaydedildi."
-   ],
-   "n": [
-    "Bankaların sistemik öneminin belirlenmesi, olası bir ekonomik krizde finansal istikrarın korunması açısından kritik bir rol oynar.",
-    "Belirlenen sermaye tamponları, bankaların beklenmedik şoklara karşı daha dirençli olmasını sağlayarak mevduat sahiplerinin korunmasına katkıda bulunur."
-   ],
-   "t": "2026-12-29T09:18:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581156/central_bank_resized.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1f6hi3h"
-   ]
-  },
-  {
-   "id": "gn-1g7cb5w",
-   "kat": "Güney",
-   "b": "Lefkoşa Turizm Kurulu'nda bayrak değişimi: Yeni başkan Akis Kelepeşis oldu",
-   "s": "Lefkoşa Bölgesel Turizm Geliştirme Şirketi (Etap) Başkanlığına, sektörün deneyimli isimlerinden Akis Kelepeşis getirildi.",
-   "p": [
-    "Lefkoşa Bölgesel Turizm Geliştirme Şirketi (Etap) Yönetim Kurulu Başkanlığı görevine Akis Kelepeşis atandı. Kelepeşis, Kasım 2020 tarihinden bu yana söz konusu görevi yürüten Teodoros Kringu'nun yerini aldı.",
-    "Kurul tarafından yapılan açıklamada, Kinisis Travel'ın kurucu ortaklarından olan ve Top Kinisis Travel'ın icra kurulu başkanlığını yürüten Kelepeşis'in, turizm sektöründeki geniş tecrübesine dikkat çekildi. Yeni başkanın Güney Kıbrıs genelinde ve Avrupa çapındaki sektörel örgütlerde son derece aktif bir geçmişe sahip olduğu belirtildi.",
-    "Lefkoşa Etap, Kelepeşis'in bilgi birikimi ve uzmanlığının, kurumun çalışmalarını sürdürmesi açısından büyük bir değer taşıyacağını kaydetti. Açıklamada, bu tecrübenin Lefkoşa'nın güneyinde ve çevre bölgelerde turizmin daha da geliştirilmesine önemli katkılar sağlayacağı ifade edildi.",
-    "Kurum ayrıca, Infocredit Group'un kurucusu ve icra kurulu başkanı olan eski başkan Teodoros Kringu'ya görevde bulunduğu son altı yıllık süreçteki katkılarından ötürü teşekkür etti. Kringu'nun kurumun modernizasyonunda, dijital dönüşümünde ve sunduğu hizmetlerin kalitesinin yükseltilmesinde kritik bir rol oynadığı vurgulandı.",
-    "Kringu'nun görev süresi boyunca yürütülen çalışmalarla başkentin dört mevsime yayılan kaliteli bir turizm destinasyonu haline getirilmesi hedeflendi. Bu dönemde özellikle kentin sunduğu turizm olanaklarının çeşitlendirilmesine ve başta iş turizmi ile toplantı, teşvik gezisi, konferans ve sergi (MICE) turizmi olmak üzere özel turizm türlerinin geliştirilmesine özel bir ağırlık verildi.",
-    "Etap yönetimi, hem Güney Kıbrıs'ta hem de uluslararası alanda kamu ve özel sektör kuruluşlarıyla gerçekleştirilen işbirlikleri sayesinde kentin uluslararası tanıtımının ve profilinin güçlendirildiğinin altını çizdi. Kurum, sunduğu değerli katkılar için Kringu'ya şükranlarını sunarken, yeni başkan Kelepeşis'i tebrik ederek görevinde başarılar diledi."
-   ],
-   "n": [
-    "Lefkoşa bölgesinin turizm yönetimi ve pazarlama stratejilerinde yeni dönem başladı.",
-    "Kentin iş turizmi ve kongre organizasyonları (MICE) alanındaki uluslararası rekabet gücünün artırılması hedefleniyor.",
-    "Turizm sektöründe uzun yıllara dayanan özel sektör deneyimi bölgesel kalkınma kurulunun yönetimine taşındı."
-   ],
-   "t": "2026-12-29T09:14:53.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/cache_737x400_Crop_high_11405396_201338_28122026121033.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1g7cb5w"
    ]
   }
  ]
