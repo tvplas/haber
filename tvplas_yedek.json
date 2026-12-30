@@ -1,7 +1,148 @@
 {
- "guncel": "2026-12-30T06:36:39.447Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-30T06:59:10.760Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-t7orqk",
+   "kat": "Güney",
+   "b": "Larnaka'da turist çifte saldırı ve soygun",
+   "s": "Larnaka'da gece saatlerinde yürüyüş yapan 24 yaşındaki turist çift, kimliği belirsiz iki kişinin saldırısına uğradı.",
+   "p": [
+    "Güney Kıbrıs'ın Larnaka kentinde, çarşamba günü erken saatlerde genç bir turist çift soygun mağduru oldu. Kimliği henüz belirlenemeyen iki şüpheli, gece yarısından sonra turistlere yönelik bir saldırı gerçekleştirdi.",
+    "Polis tarafından yapılan açıklamaya göre, olay çarşamba günü saat 01.20 sularında meydana geldi. 24 yaşındaki turist çift, Larnaka'da bir sokakta yürüdükleri sırada saldırganların hedefi haline geldi.",
+    "Saldırganlar, yürüyüş halindeki çifte yaklaşarak fiziksel müdahalede bulundu. Şüpheliler, genç adamı darp ederek cüzdanını ve cep telefonunu zorla elinden aldı.",
+    "Olay sırasında erkek arkadaşına yardım etmeye çalışan genç kadın da yaralandı. Kadının, yaşanan arbede sırasında dizinden hafif şekilde yaralandığı bildirildi."
+   ],
+   "n": [
+    "Turistik bölgelerde gece saatlerinde yaşanan güvenlik zafiyetlerini gözler önüne seriyor.",
+    "Bölgeyi ziyaret eden turistlerin kişisel güvenlikleri konusunda dikkatli olmaları gerektiğini hatırlatıyor."
+   ],
+   "t": "2026-12-30T06:45:48.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/police2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-t7orqk"
+   ]
+  },
+  {
+   "id": "gn-1cvxn0s",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava durumu: Parçalı bulutlu ve ılıman bir gün bekleniyor",
+   "s": "Meteoroloji Dairesi, çarşamba günü hava sıcaklıklarının mevsim normallerinde seyredeceğini ve yüksek kesimlerde buzlanma riski bulunduğunu duyurdu.",
+   "p": [
+    "Çarşamba günü hava genel olarak açık geçecek, ancak yer yer artan bulutlanma ile birlikte bazı bölgelerde kısa süreli sağanak yağışlar görülebilecek. Gün içerisinde sıcaklıklar iç kesimlerde 16, kıyı şeridinde 18 ve yüksek dağlık bölgelerde 7 dereceye kadar yükselecek.",
+    "Rüzgarların kuzeybatı ve kuzey yönlerden hafif ile orta şiddette, 4 Beaufort gücünde esmesi bekleniyor. Doğuda ise rüzgarın şiddeti 5 Beaufort'a kadar çıkabilir; deniz durumu ise hafif dalgalı ile dalgalı arasında seyredecek.",
+    "Gece saatlerinde hava büyük ölçüde açık olacak. Sıcaklıklar iç kesimlerde 4, kıyı bölgelerinde 6 ve yüksek dağlık alanlarda 1 dereceye kadar düşecek; yüksek kesimlerde yerel buzlanma ile sabah saatlerinde hafif sis veya pus oluşumu tahmin ediliyor.",
+    "Gece rüzgarın şiddeti 3 Beaufort'a kadar azalacak ve deniz kademeli olarak sakin ile hafif dalgalı bir görünüme bürünecek. Perşembe günü hava genel olarak açık kalırken, cuma ve cumartesi günleri parçalı bulutlu bir hava bekleniyor.",
+    "Cumartesi gününe kadar sıcaklıklarda önemli bir değişiklik öngörülmüyor. Çarşamba sabahı itibarıyla Trodos Dağları'nın en yüksek zirvelerinde kar kalınlığı 11 santimetre olarak ölçüldü.",
+    "Platres – Trodos meydanı ve Olympos'a giden yollara ulaşım şu an için sadece dört tekerlekten çekişli araçlara izin veriliyor. Polis, yolların kaygan olması nedeniyle sürücüleri dikkatli olmaları ve düşük hızla seyretmeleri konusunda uyarıyor."
+   ],
+   "n": [
+    "Trodos bölgesine seyahat edecek sürücülerin araç donanımları konusunda dikkatli olması gerekiyor.",
+    "Yüksek kesimlerdeki buzlanma ve sis riski, trafik güvenliği açısından önem arz ediyor.",
+    "Hafta sonuna kadar sürecek olan hava koşulları, açık hava planları yapacak vatandaşlar için belirleyici olacak."
+   ],
+   "t": "2026-12-30T06:32:59.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/01/Snow-Troodos.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1cvxn0s"
+   ]
+  },
+  {
+   "id": "gn-1egcx0o",
+   "kat": "Güney",
+   "b": "Strovolos'ta bir konutta çıkan yangın itfaiyeyi harekete geçirdi",
+   "s": "Lefkoşa'nın Strovolos bölgesindeki bir evde, çalışır durumdaki çamaşır kurutma makinesinden kaynaklanan yangın maddi hasara yol açtı.",
+   "p": [
+    "Lefkoşa bölgesine bağlı Strovolos'ta bulunan bir konutta, dün öğle saatlerinde yangın meydana geldi. İtfaiye ekipleri, yangının çalışır durumdaki bir çamaşır kurutma makinesindeki elektrik arızasından kaynaklandığını belirtti.",
+    "İtfaiye Teşkilatı'na yangın ihbarı saat 13.30'da ulaştı. İhbarın ardından Lakatamya İtfaiye İstasyonu'ndan iki itfaiye aracı hızla olay yerine sevk edildi.",
+    "Ekiplerin müdahalesi sonucunda yangın saat 13.57 itibarıyla kontrol altına alındı. Yangın, cihazın bulunduğu konutun birinci katında etkili oldu.",
+    "Ev sakinleri yangını zamanında fark ederek konuttan güvenli bir şekilde tahliye oldu. Olayda herhangi bir yaralanma veya can kaybı yaşanmadı.",
+    "Yangın ve yüksek ısı nedeniyle çamaşır kurutma makinesi, bulunduğu oda ve evdeki bazı eşyalar ciddi şekilde zarar gördü. Yoğun duman ise katın tamamını etkisi altına alarak hasara yol açtı."
+   ],
+   "n": [
+    "Elektrikli ev aletlerinin bakımının ve güvenli kullanımının hayati önem taşıdığını hatırlatır.",
+    "Yangın anında hızlı tahliyenin olası can kayıplarını nasıl önlediğini gösterir."
+   ],
+   "t": "2026-12-30T06:32:30.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/PIROSVESTIKI-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1egcx0o"
+   ]
+  },
+  {
+   "id": "gh-qs709f",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de Yeni Yıla Soğuk ve Yağışsız Hava ile Girilecek",
+   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yüksek basınç sisteminin etkisiyle yeni yılın ilk günlerinde soğuk ve nemli bir hava hakim olacak. Meteoroloji Dairesi, önümüzdeki günlerde yağış beklenmediğini ancak sıcaklıkların düşeceğini bildirdi.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti genelinde bugün itibarıyla yüksek basınç sisteminin etkili olması bekleniyor. Bu sistemin beraberinde soğuk ve nemli hava kütlesini getireceği öngörülüyor.",
+    "Meteoroloji Dairesi tarafından hazırlanan ve 29 Aralık 2026 ile 4 Ocak 2027 tarihleri arasını kapsayan haftalık tahmin raporu yayımlandı. Söz konusu rapor uyarınca bugünün hava durumunun parçalı ve az bulutlu geçeceği belirtildi.",
+    "Hafta boyunca gerçekleşecek en yüksek hava sıcaklıkları için farklı bölgeler için tahminler yapıldı. İç kesimlerde ve sahil şeritlerinde sıcaklıkların 16 ile 19 derece arasında seyretmesi bekleniyor.",
+    "Dağlık bölgelerde ise en yüksek sıcaklıkların 12 ile 15 derece arasında olacağı tahmin ediliyor. Gece saatlerinde sıcaklıkların düşmesiyle birlikte iç kesimlerde 5 derece, dağlık bölgelerde ise 4 derece seviyelerine inileceği öngörülüyor.",
+    "Rüzgâr durumuna ilişkin yapılan açıklamalarda, rüzgârın kuzey ve batı yönlerinden orta kuvvette eseceği ifade edildi. Ayrıca rüzgârın zaman zaman kuvvetli şekilde eseceği uyarısı yapıldı.",
+    "31 Aralık Perşembe günü için hava durumunun parçalı ve az bulutlu olması bekleniyor. Yeni yılın ilk iki gününde ise gökyüzünün parçalı ve çok bulutlu bir görünüme sahip olacağı tahmin ediliyor."
+   ],
+   "n": [
+    "Yeni yıl planları yapan vatandaşların hava durumuna göre önlem alması gerekiyor.",
+    "Sıcaklıkların özellikle gece saatlerinde 4 dereceye kadar düşecek olması dikkat çekiyor.",
+    "Rüzgârın zaman zaman kuvvetli esecek olması günlük aktiviteleri etkileyebilir."
+   ],
+   "t": "2026-12-30T06:31:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/03/hava-durumu-kktc-lefkosa-girne-gazimagusa.webp",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "qs709f"
+   ]
+  },
+  {
+   "id": "gn-rh7f0z",
+   "kat": "Güney",
+   "b": "Baf Gençlik Belediye Meclisi 2026 yılı etkinliklerini klasik otomobil geçidiyle noktaladı",
+   "s": "Baf Gençlik Belediye Meclisi, 2026 yılı faaliyetlerini şehir genelinde düzenlenen renkli bir klasik otomobil geçidiyle tamamladı.",
+   "p": [
+    "Baf Gençlik Belediye Meclisi, 2026 yılına yönelik planladığı etkinlik takvimini, şehrin sokaklarında gerçekleştirilen özel bir klasik otomobil geçidiyle sona erdirdi. Bu etkinlik, Noel ruhunu ve bayram coşkusunu şehrin dört bir yanına taşıyarak hem bölge sakinlerine hem de ziyaretçilere görsel bir şölen sundu.",
+    "Baf Gençlik Belediye Meclisi Başkanı Andonis Hristodulu, etkinliğin ardından yaptığı açıklamada, 2026 yılını en güzel şekilde uğurladıklarını ifade etti. Hristodulu, geride bırakılan yılın yaratıcılık, yeni girişimler ve gençlerin şehrin sosyal yaşamına aktif katılımı açısından oldukça verimli geçtiğini vurguladı.",
+    "Etkinliğin başarılı bir şekilde gerçekleşmesinde emeği geçenlere teşekkürlerini ileten Hristodulu, Baf Belediyesi Trafik Birimi'ne özel bir parantez açtı. Trafik biriminin güzergah üzerindeki koordinasyonu ve sağladığı destek sayesinde etkinliğin sorunsuz bir şekilde tamamlandığı belirtildi.",
+    "Hristodulu, Baf Gençlik Belediye Meclisi'nin vizyonu doğrultusunda çalışmalarına kararlılıkla devam edeceğini belirtti. Yeni fikirlerle gençliğin ve Baf şehrinin yararına daha fazla inisiyatif almayı hedeflediklerini dile getiren Hristodulu, gelecek dönem için umutlu mesajlar verdi.",
+    "Bu yılki etkinliklerin tamamlanması, aynı zamanda yeni bir dönemin başlangıcını simgeliyor. Gençlerin şehrin gündemine daha aktif katılım göstermesi beklentisiyle, 2027 yılı için hazırlıkların ve yeni projelerin temellerinin atılması hedefleniyor."
+   ],
+   "n": [
+    "Gençlerin yerel yönetim süreçlerine ve sosyal hayata katılımının teşvik edilmesi.",
+    "Baf şehrindeki kültürel ve sosyal etkinliklerin toplumsal birlikteliğe katkısı.",
+    "Yerel yönetim birimleri ile gençlik örgütleri arasındaki iş birliğinin önemi."
+   ],
+   "t": "2026-12-30T06:29:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581565/d8363834_2f86_4d0f_af69_11fcb0d82b84.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-rh7f0z"
+   ]
+  },
+  {
+   "id": "gn-fx7wc5",
+   "kat": "Güney",
+   "b": "Zigi yolundaki kazada iki sürücü hastaneye kaldırıldı",
+   "s": "Alamini'den Zigi'ye giden yolda meydana gelen trafik kazasında yaralanan iki sürücü hastaneye kaldırıldı; sürücülerden birinin sıkıştığı yerden çıkarılması için kurtarma operasyonu düzenlendi.",
+   "p": [
+    "Güney Kıbrıs'ta Alamini'den Zigi'ye giden yolda meydana gelen trafik kazasında iki araç sürücüsü yaralanarak hastaneye kaldırıldı. Olayda araçlardan birinde sıkışan sürücünün kurtarılması için ekiplerin müdahalesi gerekti.",
+    "İtfaiye Teşkilatından edinilen bilgiye göre, kaza ihbarı saat 12:39'da alındı. İhbar üzerine olay yerine İtfaiye Özel Kurtarma Birimi (EMAK) ile Vasilikos İtfaiye İstasyonu ekipleri araçları ve kurtarma timleriyle sevk edildi.",
+    "Araçlardan birinin sürücüsü, ekiplerin kullandığı kurtarma ekipmanları vasıtasıyla sıkıştığı yerden çıkarıldı. Çıkarılan sürücü, olay yerinde bekleyen ambulans ekibine teslim edildi.",
+    "Yaralı sürücü, ambulansla Larnaka Genel Hastanesinin Acil Servis bölümüne kaldırıldı. Kazaya karışan ikinci aracın sürücüsü de tedbir amacıyla ambulansla hastaneye sevk edildi."
+   ],
+   "n": [
+    "Trafik güvenliği ve sürücülerin dikkatli olması açısından yol kazalarının risklerini hatırlatır.",
+    "Acil durum ekiplerinin ve itfaiyenin kaza mahallindeki müdahale kapasitesini gösterir."
+   ],
+   "t": "2026-12-30T06:27:08.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/asthenoforo-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-fx7wc5"
+   ]
+  },
   {
    "id": "gn-w2em44",
    "kat": "Güney",
@@ -1293,6 +1434,32 @@
    "gk": "Fotoğraf: Havadis",
    "u": [
     "ws3h8o"
+   ]
+  },
+  {
+   "id": "gh-1k0dpd9",
+   "kat": "Kıbrıs",
+   "b": "MHP Lideri Bahçeli'den Kıbrıs ve Doğu Akdeniz'e İlişkin Stratejik Açıklamalar",
+   "s": "MHP lideri Bahçeli, Kıbrıs meselesinin Türk milletinin Doğu Akdeniz'deki güvenliği için stratejik bir önem taşıdığını belirterek iki devletli çözüm vurgusu yaptı.",
+   "p": [
+    "Yunanistan'ın adalara yönelik deniz yetki alanları konusundaki maksimalist yaklaşımlarının, uluslararası deniz hukukundaki orantılılık ve hakkaniyet ilkeleriyle çeliştiğini ve ciddi uyuşmazlıklara yol açtığını belirten Bahçeli, \"Avrupa Birliği’nin Kıbrıs meselesi çözüme kavuşturulmadan GKRY tam üyeliğe kabul etmesi, Türkiye ile Yunanistan arasındaki uyuşmazlıkların AB dayanışması üzerinden çok taraflı bir baskı mekanizmasına dönüşmesine zemin hazırlamıştır\" dedi.",
+    "Ege Denizi'ndeki hava sahası, kıta sahanlığı ve kara suları ile gayri askeri statüdeki adaların silahlandırılması konularının Doğu Akdeniz'deki rekabetle birleştiğini ifade eden Bahçeli, bu durumun Türkiye'nin güney ve batı güvenlik kuşağında birbirini tetikleyen gerilim alanları oluşturduğunu vurguladı.",
+    "Fransa'nın \"Avrupa'nın stratejik özerkliği\" söylemiyle Doğu Akdeniz'deki nüfuzunu artırmaya çalıştığını söyleyen Bahçeli, Fransa'nın Yunanistan ve GKRY ile kurduğu askeri iş birliklerinin bölgedeki silahlanma süreçlerini desteklediğine dikkat çekti. İsrail'in ise Yunanistan ve GKRY ile geliştirdiği güvenlik ve enerji ortaklıkları sayesinde bölgedeki stratejik hareket alanını genişlettiğini belirtti.",
+    "Türkiye'nin dışında bırakıldığı Doğu Akdeniz Gaz Forumu gibi bölgesel oluşumlara değinen Bahçeli, \"enerji iş birliğinin jeopolitik kamplaşmanın bir aracına dönüşmesi riskini beraberinde getirmektedir\" değerlendirmesinde bulundu.",
+    "Kıbrıs meselesinin sadece siyasi bir statü ihtilafı olmadığını, aynı zamanda Türk milletinin Doğu Akdeniz'deki güvenliği ve tarihi varlığı açısından stratejik bir konu olduğunu dile getiren Bahçeli, \"Türkiye’nin 1974 Kıbrıs Barış Harekatı ile Kıbrıs Türkleri’nin güvenliğini teminat altına alan tarihi müdahalesi, Ada’nın mevcut siyasi ve güvenlik mimarisinin temel dönüm noktasını oluşturmuştur\" şeklinde konuştu.",
+    "Kalıcı çözümün önündeki engellerin, Kıbrıs Türk halkının egemen eşitliğinin, uluslararası statüsünün ve doğal kaynaklar üzerindeki haklarının görmezden gelinmesi olduğunu ifade eden Bahçeli, BM'nin federasyon temelli yaklaşımı ile Türkiye'nin iki devletli çözüm perspektifi arasındaki farka işaret etti. Ayrıca Ada'daki yabancı taşınmaz edinimlerinin demografik dengeler ve mülkiyet üzerindeki uzun vadeli etkilerinin stratejik açıdan takip edilmesi gerektiğini ekledi.",
+    "Kıbrıs'ta en gerçekçi ve uygulanabilir çözüm yolunun, Kıbrıs Türklüğünün egemen eşitliğine dayanan KKTC üzerindeki izolasyonların kaldırılması olduğunu savunan Bahçeli, iki devletli yapının uluslararası platformlarda da kabul görmesi gerektiğini belirtti."
+   ],
+   "n": [
+    "Türkiye'nin Doğu Akdeniz ve Ege'deki güvenlik stratejilerini anlamak.",
+    "Kıbrıs'ta önerilen iki devletli çözüm modelinin detaylarını görmek.",
+    "Bölgedeki uluslararası askeri ve enerji ortaklıklarının etkilerini değerlendirmek."
+   ],
+   "t": "2026-12-29T18:25:02.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.QhRK8kbkedyJhUT3mt4qeQ&pid=News",
+   "gk": "Fotoğraf: Hürriyet",
+   "u": [
+    "1k0dpd9"
    ]
   },
   {
@@ -5042,170 +5209,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-14t7n33"
-   ]
-  },
-  {
-   "id": "gn-yiy5kw",
-   "kat": "Güney",
-   "b": "2027 yılı araç seyrüsefer ruhsatları için yenileme süreci başlıyor",
-   "s": "Güney Kıbrıs'ta 2027 yılı araç seyrüsefer ruhsatlarının yenilenme süreciyle ilgili detaylar, Ulaştırma, İletişim ve Bayındırlık Bakanlığı tarafından açıklandı.",
-   "p": [
-    "Güney Kıbrıs Ulaştırma, İletişim ve Bayındırlık Bakanlığı'na bağlı Karayolu Taşımacılığı Dairesi, 2027 yılı araç seyrüsefer ruhsatlarının yenilenmesiyle ilgili resmi bir duyuru yayımladı. Yapılan açıklamada, araç sahiplerinin ruhsatlarını yenilemeleri için izlemeleri gereken prosedürler ve dikkat etmeleri gereken hususlar detaylandırıldı.",
-    "Karayolu Taşımacılığı Dairesi, ödeme sistemlerinde teknik iyileştirmelere gittiğini belirtti. Bu kapsamda, gerçekleştirilen ödemelere dayalı olarak ruhsatların düzenlenmesi sürecinde ek bir kontrol seviyesi oluşturulduğu ifade edildi.",
-    "Bazı özel araç grupları içinse ödeme işlemleri farklılık gösteriyor. Çok çocuklu ailelere ait özel otobüsler, taş ocaklarına ait araçlar ve özel ruhsata sahip antika araçlar bu kategoride yer alıyor. Antika araç sahiplerinin 25 Euro tutarındaki harcı ödemeleri gerektiği hatırlatıldı.",
-    "Birleşmiş Milletler'e ait araçlar ve Daire'nin sistemine erişim kodları bulunmayan, 04 istisna koduna sahip diğer kuruluşlara ait araçlar da özel statüde değerlendiriliyor. Bu araçların sahiplerinin, seyrüsefer harçlarını ödemek için Karayolu Taşımacılığı Dairesi'nin bölge ofislerine bizzat başvurmaları gerekiyor."
-   ],
-   "n": [
-    "2027 yılı için araç seyrüsefer ruhsatı yenileme işlemlerinin zamanında yapılması, yasal yaptırımlardan kaçınmak adına önem taşıyor.",
-    "Ödeme sistemindeki yeni kontrol mekanizması, işlemlerin güvenliğini artırmayı hedefliyor.",
-    "Özel statüdeki araç sahiplerinin, işlemlerini internet üzerinden değil, ilgili bölge ofislerinden gerçekleştirmeleri gerekiyor."
-   ],
-   "t": "2026-12-29T08:29:23.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/02/oximata.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-yiy5kw"
-   ]
-  },
-  {
-   "id": "gn-15fvqs8",
-   "kat": "Güney",
-   "b": "Platanya kamp alanında kaçak yapılara yıkım kararı",
-   "s": "Güney Kıbrıs'taki Platanya kamp alanında bulunan kaçak yapıların yıkımı için geri sayım başladı. 10 Ocak sonrasında iş makineleri alana girerek bölgeyi tahliye edecek.",
-   "p": [
-    "Platanya kamp alanında bulunan kaçak yapıların yıkım süreci 10 Ocak tarihinden itibaren başlıyor. Bölgedeki yasa dışı yapıların tahliyesi için uyarılar Kasım 2025'ten bu yana devam ederken, kamp alanının modernizasyon çalışmaları bu süreç nedeniyle aksamıştı. Buna rağmen, az sayıda kişinin bölgede inşa ettikleri kalıcı yapıları kullanmaya devam ettiği belirtiliyor.",
-    "Orman Dairesi Basın Sözcüsü Glavkos Kiriaku, daha önce yaptığı açıklamada tahliye için son tarihin 15 Ekim olduğunu belirtmişti. Daire, mülk sahiplerine eşyalarını ve tesislerini kaldırmaları için bir ay ek süre tanımıştı. Normal şartlarda 12-15 Aralık tarihleri arasında tamamlanması beklenen tahliye süreci, Noel tatili döneminde huzursuzluk yaşanmaması adına ertelendi.",
-    "Ekim ayı sonunda bölgede yapılan incelemelerde, kamp alanının adeta bir çöp yığınına dönüştüğü gözlemlendi. Alanda aşırı dolmuş çöp torbaları, atılmış koltuklar, tahta parçaları ve sökülüp yarım bırakılmış metal yapı iskeletleri dikkat çekiyor. 42. madde uyarınca, son uyarıyı alan tüm kişilerin alanı terk etmesi zorunlu tutuluyor.",
-    "Bölgenin modernizasyonu ve geliştirilmesi için planlanan çalışmalar ise hız kesmeden devam ediyor. Projenin etüt ve tasarım aşaması için açılan ihale süreci tamamlanmış olup, Orman Dairesi şu anda tekliflerin değerlendirilmesi aşamasında bulunuyor. Tahliye süreci ve değerlendirme sonuçlarına bağlı olarak, çalışmaların toplam takvimi henüz netleşmiş değil.",
-    "Orman Dairesi, Hukuk Dairesi'nin desteğiyle kendi yetki alanındaki kamp alanlarının işleyişine dair yeni düzenlemeler üzerinde çalışıyor. Hazırlanan bu yeni yönetmelik taslağı, onaylanıp yürürlüğe girmesi amacıyla Rum Temsilciler Meclisi'ne sunulacak."
-   ],
-   "n": [
-    "Platanya kamp alanının yasa dışı yapılardan temizlenerek yeniden halkın kullanımına uygun hale getirilmesi hedefleniyor.",
-    "Bölgedeki çevre kirliliğinin giderilmesi ve modern bir altyapı oluşturulması için atılan adımlar, kamu arazilerinin korunması açısından önem taşıyor."
-   ],
-   "t": "2026-12-29T08:16:00.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/08/PLATANIA-KATASKINOSI-260704-002.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-15fvqs8"
-   ]
-  },
-  {
-   "id": "gn-1jiqk2f",
-   "kat": "Güney",
-   "b": "Okul otobüsündeki yangın sonrası 110 araç incelemeye alındı",
-   "s": "Lefkoşa'da bir okul otobüsünde çıkan yangının ardından Rum Ulaştırma Bakanlığı, belirli marka ve modeldeki 110 otobüs için ek yangın güvenliği önlemleri zorunluluğu getirdi.",
-   "p": [
-    "Rum Yönetimi Ulaştırma Bakanlığı, 18 Aralık tarihinde Lefkoşa'nın Kallithea bölgesinde bir okul otobüsünde meydana gelen yangın sonrasında, belirli bir marka ve modeldeki otobüslerin geçici olarak trafikten men edilmesine karar verdi. Kamu Yolcu Taşımacılığı Bölümü Müdürü Andreas Nikiforu, yapılan incelemeler sonucunda yanan aracın, daha önce benzer bir olayda yer alan araçtan farklı bir model olduğunu belirtti. Kararın, aracın yaşına bakılmaksızın söz konusu marka ve modeldeki tüm otobüsleri kapsadığı ve gerekli müdahaleler tamamlanana kadar bu araçların uygunsuz kabul edileceği ifade edildi.",
-    "Otobüslerin yeniden trafiğe çıkabilmesi için yüklenici firmaların motor bölmesindeki yangın söndürme önlemlerini acilen güçlendirmeleri gerekiyor. Nikiforu, araçlara mevcut iki söndürücüye ek olarak beş adet daha yangın söndürme tüpü yerleştirilmesi gerektiğini açıkladı. Ayrıca, araç sahiplerine ve yüklenici firmalara, Avrupa Birliği'nin UNECE R107 yönetmeliği uyarınca en kapsamlı otomatik yangın söndürme sistemini kurmaları için altı aylık bir süre tanındı.",
-    "Güney Kıbrıs genelinde bu modelden yaklaşık 110 otobüs bulunuyor; ancak bunların yüzde 40 ila 50'sinin ya trafik kaydı bulunmuyor ya da aktif olarak kullanılmıyor. Şu an öğrenci taşımacılığında kullanılan 50 ila 55 otobüs için yedek araçların hazır olduğunu belirten Nikiforu, 7 Ocak'ta derslerin başlamasıyla birlikte öğrenci taşımacılığında herhangi bir aksama yaşanmayacağını vurguladı. Şu ana kadar 11 otobüste ek yangın söndürme önlemlerinin tamamlandığı ve Karayolu Taşımacılığı Dairesi'nin fotoğraflı belgelerle yerinde denetimler yapacağı bildirildi.",
-    "Yangınların yapısal bir sorundan kaynaklanıp kaynaklanmadığına ilişkin soruya yanıt veren Nikiforu, bu otobüslerin Avrupa standartlarına uygun üretildiğini ve Avrupa genelinde yaygın olarak kullanıldığını belirtti. Üretici firmalar tarafından henüz bir geri çağırma kararı alınmadığını ifade eden Nikiforu, sorunların üreticilere iletildiğini ve değerlendirme sürecinin devam ettiğini kaydetti. Ayrıca, yangın çıkan otobüsün bakım süreçlerinin usulüne uygun yapılıp yapılmadığı da yürütülen soruşturma kapsamında inceleniyor.",
-    "Yasalara göre aracın bakım ve uygunluğundan araç sahibi sorumlu olsa da, devletle yapılan sözleşmeler gereği bu sorumluluk yüklenici firmalara devrediliyor. Nikiforu, sözleşmelerde ihmal durumunda alt yüklenicinin veya ana firmanın sözleşmesinin feshedilmesine kadar varan yaptırımlar bulunduğunu hatırlattı. Okul dönemi başında tüm araçların denetlendiğini ve teknisyenlerden uygunluk belgeleri alındığını belirten yetkili, yangının nedenlerine ilişkin raporun önümüzdeki günlerde ilgili birimlere sunulacağını açıkladı.",
-    "Bakanlık, sadece bu modelle sınırlı kalmayarak, Elektromekanik Hizmetler Dairesi aracılığıyla bağımsız bir uzman görevlendirerek tüm otobüs işletmecilerinin araçlarında olağanüstü teknik kontroller gerçekleştirmeyi planlıyor."
-   ],
-   "n": [
-    "Öğrenci taşımacılığında kullanılan araçların güvenlik standartlarının güncellenmesi ve denetimlerin sıkılaştırılması.",
-    "Toplu taşıma araçlarında yangın güvenliği konusunda Avrupa Birliği yönetmeliklerine uyum sürecinin hızlandırılması.",
-    "Okul servislerinde yaşanabilecek olası kazaların önlenmesi için bakım ve teknik uygunluk süreçlerinin takibi."
-   ],
-   "t": "2026-12-29T08:15:06.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/leoforeio-akinitopoiisi-meta-ti-fotia-e1798531836531.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1jiqk2f"
-   ]
-  },
-  {
-   "id": "gn-4dpxj",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta öğretmen atama sistemi için meclis mesaisi 20 Ocak'ta başlıyor",
-   "s": "Güney Kıbrıs'ta yeni öğretmen atama sistemiyle ilgili yasa tasarısı 20 Ocak'ta Rum Temsilciler Meclisi Eğitim Komitesi'nde görüşülmeye başlanacak. Eğitim sendikaları POED ve OELMEK ise tasarıya tepki olarak 13 Ocak'ta greve gidiyor.",
-   "p": [
-    "Rum Yönetimi hükümeti tarafından Noel öncesinde meclise sunulan yeni öğretmen atama sistemine ilişkin yasa tasarısı, Rum Temsilciler Meclisi Eğitim Komitesi'nin gündemine alınıyor. Komite Başkanı Hristantos Savvidis, tasarının temelden görüşülmeye başlanacağı ilk oturumun 20 Ocak tarihinde gerçekleştirileceğini duyurdu.",
-    "Hristantos Savvidis, komitenin 13 Ocak'ta özel eğitimle ilgili başka bir tasarıyı görüşeceğini, bu nedenle atama sistemiyle ilgili tartışmaların 20 Ocak'a ertelendiğini belirtti. Söz konusu oturuma Rum Eğitim Bakanlığı yetkilileri, eğitim sendikaları ve Veli Birliği temsilcileri davet edilerek görüş ve önerilerinin alınması planlanıyor.",
-    "Öte yandan, POED ve OELMEK sendikaları, ortak aldıkları bir kararla 13 Ocak 2027 Çarşamba günü 07.30 ile 09.00 saatleri arasında grev yapacaklarını açıkladı. Sendikaların temel itiraz noktası, atama listesinde kayıtlı bulunan adayların herhangi bir sınava tabi tutulmadan atanıp atanamayacağı konusu üzerinde yoğunlaşıyor.",
-    "Hristantos Savvidis, POED ve OELMEK tarafından talep edilen hukuki görüşlerin kendilerine ulaştığını ve bu durumun önemli bir fırsat yarattığını ifade etti. Savvidis, oturumda sendikaların sunduğu görüşlerin yanı sıra Rum Hukuk Dairesi'nin pozisyonunun da detaylı bir şekilde değerlendirileceğini kaydetti.",
-    "Komite Başkanı, Rum Yönetimi Başkanı'nın gündeme gelen sorunlar ışığında yasa tasarısında değişiklik yapılması ihtimalini değerlendirme sözü verdiğini hatırlattı. Tartışmaların merkezinde, kapalı kayıt sisteminde yer alan öğretmenlerin sınavsız atanma haklarının korunup korunmayacağı sorusu yer almaya devam ediyor."
-   ],
-   "n": [
-    "Eğitim sistemindeki atama prosedürlerini kökten değiştirebilecek yasal düzenlemenin detayları, binlerce öğretmen adayını doğrudan etkiliyor.",
-    "Sendikaların grev kararı, 13 Ocak günü okullarda eğitim faaliyetlerinin aksayacağına işaret ediyor.",
-    "Hukuki görüşlerin ve hükümetin olası değişiklik taahhüdünün, tasarının nihai şeklini nasıl etkileyeceği merakla bekleniyor."
-   ],
-   "t": "2026-12-29T08:15:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581143/ekpaideftiki2.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-4dpxj"
-   ]
-  },
-  {
-   "id": "gn-1ivd6xu",
-   "kat": "Güney",
-   "b": "Baf'ta engelli bireylerin istihdamı için sosyal kafe projesi hayata geçiriliyor",
-   "s": "Baf Belediyesi, engelli bireylerin iş gücü piyasasına katılımını ve toplumsal uyumunu sağlamak amacıyla özel bir sosyal işletme kafeteryası açmaya hazırlanıyor.",
-   "p": [
-    "Baf Belediyesi, Güney Kıbrıs genelindeki diğer işletmeler gibi ticari faaliyet gösterecek ancak temel hedefi özel gereksinimli bireylerin toplumsal entegrasyonunu sağlamak ve bu kişilerin iş gücü piyasasından dışlanmasını önlemek olan yeni bir sosyal uyum projesini devreye sokuyor. Proje, Baf Belediyesi Sosyal Bakım ve Uyum Komitesi Başkanı Mariella Teofanus'un önerisiyle gündeme geldi.",
-    "AKEL partisine mensup belediye meclis üyesi Teofanus'un sunduğu öneri, Baf Belediye Meclisi Genel Kurulu tarafından resmen onaylandı. Kararın ardından, Güney Kıbrıs genelinde sosyal dayanışma ve uyum alanında öncü nitelik taşıyan bu planın hayata geçirilmesi için ön hazırlık ve fizibilite çalışmalarına başlandı.",
-    "Sunduğu öneriyi ve uygulama sürecine dair planlamaları aktaran Mariella Teofanus, hedeflerinin özel bir şirket yerine sosyal bir işletme şeklinde faaliyet gösterecek ve özel gereksinimli bireyleri düzenli ve standart bir maaşla istihdam edecek bir kafeterya kurmak olduğunu açıkladı.",
-    "Önerinin Belediye Meclisi Genel Kurulu'nda kabul edildiğini vurgulayan Teofanus, bu aşamadan sonra gerekli etüt ve incelemelere geçildiğini belirtti. Teofanus, kafeteryanın açılması için hangi bölgelerin uygun olduğunun inceleneceğini, söz konusu bireyler için tam olarak hangi pozisyonların oluşturulacağının belirleneceğini ve bu sosyal işletmenin günlük işleyişinin nasıl organize edileceğinin netleştirileceğini ifade etti.",
-    "Toplumsal entegrasyonun önemine değinen Teofanus, \"Sosyal uyum; çalışma, kendi gelirini kazanma ve kent yaşamına eşit bir şekilde katılma konusunda eşit fırsatlara sahip olmak anlamına gelir. Baf'ta başarmak istediğim şey tam olarak budur\" ifadelerini kullandı."
-   ],
-   "n": [
-    "Özel gereksinimli bireylere standart ücretli istihdam olanağı sağlayarak toplumsal yaşamda bağımsızlaşmalarına zemin hazırlıyor.",
-    "Yerel yönetim düzeyinde sosyal işletme modelinin Güney Kıbrıs genelinde yaygınlaşması adına emsal bir adım teşkil ediyor."
-   ],
-   "t": "2026-12-29T08:01:20.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/mariella-theofanous-ena-cafe-gia-tin-koinoniki-entaxi-anthropon-me-eidikes-anages.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1ivd6xu"
-   ]
-  },
-  {
-   "id": "gn-1pd9yrm",
-   "kat": "Güney",
-   "b": "Kuzey Kıbrıs'ta yeni hükümet kabinesi belli oldu",
-   "s": "CTP ve TDP koalisyonuyla kurulan yeni hükümet, 5 kadın ve 6 erkek bakandan oluşuyor. Hükümet programının 4 Ocak'ta sunulması, güven oylamasının ise 9 Ocak'ta yapılması planlanıyor.",
-   "p": [
-    "Kuzey Kıbrıs'ta Cumhuriyetçi Türk Partisi (CTP) ve Toplumcu Demokrasi Partisi (TDP) koalisyonuyla oluşturulan yeni hükümet kabinesi şekillendi. Sıla Usar İncirli başkanlığında kurulan hükümet, toplamda 5 kadın ve 6 erkek üyeden oluşuyor.",
-    "Yeni kabinede TDP Genel Başkanı Zeki Çeler, 'Başbakan Yardımcısı' ve Çalışma ve Sosyal Güvenlik Bakanı olarak görev alacak. Dışişleri Bakanlığı görevine Erkut Şahali getirilirken, Ekonomi ve Enerji Bakanlığı koltuğuna ise Teberrüken Uluçay oturdu.",
-    "Kabinenin diğer isimleri arasında Eğitim ve Spor Bakanı olarak Devrim Barçın, Bayındırlık ve Ulaştırma Bakanı olarak Ongun Talat ve Çevre, İklim ve Kültür Bakanı olarak Murude Çelikag yer alıyor. CTP'nin 25, TDP'nin ise 3 milletvekili ile toplam 28 sandalyeye sahip olan koalisyon, 50 üyeli mecliste çoğunluğu elinde bulunduruyor.",
-    "Hükümetin kurulmasıyla ilgili süreç devam ederken, Sıla Usar İncirli'nin kabine listesini bugün saat 10.00'da Tufan Erhürman'a sunması bekleniyor. Ancak kabinenin resmi onayı henüz teyit edilmiş değil.",
-    "Belirlenen takvime göre, yeni hükümet programının 4 Ocak tarihinde meclise sunulması öngörülüyor. Program üzerindeki görüşmelerin 7 Ocak'ta yapılması, güven oylamasının ise 9 Ocak tarihinde gerçekleştirilmesi planlanıyor."
-   ],
-   "n": [
-    "Kuzey Kıbrıs'taki siyasi dengeleri değiştiren yeni koalisyon hükümetinin kurulma süreci, ülkenin gelecek dönemdeki icraatlarını belirleyecek.",
-    "Güven oylaması takvimi, hükümetin meşruiyet kazanması ve yasama faaliyetlerine başlaması açısından kritik bir öneme sahip."
-   ],
-   "t": "2026-12-29T07:58:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581112/sila_intsirli_zeki_tsiler.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1pd9yrm"
-   ]
-  },
-  {
-   "id": "gn-16qcx57",
-   "kat": "Güney",
-   "b": "Troodos bölgesinde buzlanma ve sis uyarısı",
-   "s": "Güney Kıbrıs'ın Troodos bölgesinde etkili olan buzlanma ve yoğun sis, ulaşımı olumsuz etkiliyor. Bölgedeki yollarda dikkatli olunması çağrısı yapıldı.",
-   "p": [
-    "Güney Kıbrıs'ın yüksek kesimlerinde yer alan Troodos bölgesinde, 29 Aralık 2026 sabahı itibarıyla zorlu hava koşulları etkisini gösteriyor. Bölgede meydana gelen buzlanma ve yoğun sis, sürücülerin güvenli bir şekilde seyahat etmesini güçleştiriyor.",
-    "Polis tarafından yapılan bilgilendirmeye göre, Troodos bölgesindeki yollar genel itibarıyla açık durumda olsa da, buzlanma nedeniyle yüzeylerin oldukça kaygan olduğu belirtiliyor. Sürücülerin bu kesimlerde seyir halindeyken ekstra dikkatli olmaları gerektiği vurgulanıyor.",
-    "Özellikle Troodos Meydanı'ndan Olympos'a giden güzergahta ulaşım kısıtlanmış durumda. Yetkililer, bu bölgeye geçişlerin yalnızca dört çeker (4x4) araçlarla yapılabileceğini duyurdu.",
-    "Bölgedeki görüş mesafesinin yoğun sis nedeniyle ciddi oranda düştüğü ifade ediliyor. Bu durum, sürücülerin yolda ilerlemesini zorlaştıran en önemli etkenlerden biri olarak öne çıkıyor.",
-    "Polis ekipleri, sürücülere düşük hızla seyretmeleri, önlerindeki araçlarla güvenli takip mesafesini korumaları ve araçlarının farlarını açık tutmaları yönünde uyarılarda bulundu. Hava koşullarının değişken yapısı nedeniyle yol durumunun her an değişebileceği hatırlatıldı."
-   ],
-   "n": [
-    "Troodos bölgesine seyahat edecek sürücülerin kış koşullarına uygun araçlarla yola çıkması hayati önem taşıyor.",
-    "Bölgedeki ani hava değişimleri, trafik güvenliğini doğrudan etkilediği için güncel yol durumunun takip edilmesi gerekiyor."
-   ],
-   "t": "2026-12-29T07:55:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581108/xionia_troodos_kitasweather.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-16qcx57"
    ]
   }
  ]
