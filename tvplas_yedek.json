@@ -1,7 +1,56 @@
 {
- "guncel": "2026-12-30T14:06:11.991Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-30T14:25:02.667Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1qsv69p",
+   "kat": "Güney",
+   "b": "Akel'den Rum Yönetimi'ne 'videogate' tepkisi: Sorumluluklar örtbas ediliyor",
+   "s": "Akel, Rum Yönetimi Başkanı Nikos Hristodulidis hükümetini, seçim finansmanı iddialarını içeren video skandalıyla ilgili süreci baltalamak ve suçları örtbas etmekle suçladı.",
+   "p": [
+    "Akel, Rum Yönetimi Başkanı Nikos Hristodulidis hükümetinin, seçim kampanyası finansman yasalarının ihlal edildiğini öne süren bir videonun ardından yürütülen soruşturmada 'süreci baltalamaya çalıştığını' ve 'siyasi ve cezai sorumlulukları örtbas etmeyi hedeflediğini' açıkladı. Bu tepki, Hukuk Dairesi'nin, İsrail merkezli bir özel istihbarat ajansının yayınladığı videonun arkasındaki motivasyonları ve müşterileri araştıran müfettişe altı aylık ek süre tanımasının ardından geldi.",
+    "Akel, söz konusu videoyu 'utanç videosu' olarak nitelendirerek, içeriğin 'kurumsal gizli anlaşma ve siyasi yolsuzluğu somutlaştıran ifadeler içerdiğini' belirtti. Partiye göre, Hristodulidis'in videonun içeriğinden ziyade sadece 'kimin tarafından sipariş edildiğiyle' ilgilenmesi dikkat çekici bir durum. İsrail çıkarlarıyla bağlantılı Black Cube şirketinin sorumluluğu üstlendiğini ve sızıntının arkasında belirli çıkarlar olduğunu açıkladığını hatırlatan Akel, hükümetin gerçek niyetini sorguladı.",
+    "Hukuk Dairesi sözcüsü Maria Lantidu, eski Yüksek Mahkeme yargıcı Andreas Paschalides'in sözleşmesinin, Black Cube şirketini daha detaylı incelemek üzere altı ay uzatıldığını doğruladı. Paschalides, ocak ayında videoda yer alan kamu görevlilerinin eylemlerini araştırmak üzere atanmış, temmuz ayında ise ne Hristodulidis'in ne de çalışma arkadaşlarının herhangi bir cezai suç işlemediğini duyurmuştu. Müfettiş, videonun 'otantik olmadığını', 'düzenleme ürünü olduğunu' ve 'anayasaya aykırı eylemlerin ürünü olduğu için kabul edilemez bir kanıt' niteliği taşıdığını savunmuştu.",
+    "Paschalides, videoda yer alan Hristodulidis'in o dönemki özel kalem müdürü Haralambos Haralambus, eski bakan Yorgos Lakkotripis ve Cyfield CEO'su Yorgos Hrisohos'un, yatırım senaryoları konusunda farklı bilgilendirildiklerini ifade etti. Müfettiş, bu durumun videonun 'Kıbrıs devletine zarar vermeyi amaçlayan bir hibrit saldırı biçimi' olduğu sonucunu doğurduğunu belirtti. Başsavcı Yorgos Savvidis ise soruşturmanın odağını videodakilerden, videonun arkasındaki güçlere kaydırmak amacıyla Paschalides'in görev süresini uzatma kararı aldı.",
+    "Black Cube, nisan ayında videonun arkasında olduğunu açıklamış, Paschalides ise temmuz ayında ajansın videoyu üretmek için 'büyük miktarda para' aldığını belirtmişti. Müfettiş, videoyu hazırlayanların Kıbrıslı değil, şirketin farklı ülkelerdeki ajanları olduğunu ifade etti. 8 Ocak'ta sosyal medyada 'EmilyTanalyst' kullanıcı adıyla paylaşılan videoda, Haralambus ve Lakkotripis'in seçim finansman yasalarını aşmak için nakit bağışları nasıl kullandıklarını anlattıkları iddia ediliyordu.",
+    "Videoda ayrıca, uluslararası yaptırım listelerine girme tehlikesi olan oligarkların Hristodulidis'e yaptıkları bağışlar karşılığında Avrupa Birliği yaptırımlarından korunacakları öne sürülüyordu. Cyfield CEO'su Hrisohos'un ise hükümete erişim sağlamak için yıllık 250 bin euro ödediği iddialar arasında yer aldı. Ayrıca, First Lady tarafından yönetilen sosyal destek fonunun, bağışçılar tarafından Hristodulidis'ten ayrıcalık koparmak için kullanıldığı iddiaları üzerine, First Lady Filippa Karsera Hristodulidis ve özel kalem müdürü Haralambus görevlerinden istifa etmişti."
+   ],
+   "n": [
+    "Hükümetin üst düzey yetkililerinin seçim finansmanı ve yolsuzluk iddialarıyla ilişkilendirilmesi, Rum yönetimindeki şeffaflık tartışmalarını derinleştiriyor.",
+    "Soruşturmanın odağının değiştirilmesi, siyasi sorumluluğun üstlenilmesi yerine dış odaklı bir 'hibrit saldırı' söylemiyle durumun geçiştirilmeye çalışıldığı endişesini doğuruyor."
+   ],
+   "t": "2026-12-30T14:16:47.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2020/02/halloumi.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1qsv69p"
+   ]
+  },
+  {
+   "id": "gn-1g4zrhs",
+   "kat": "Güney",
+   "b": "Limasol'de Bağımsızlık Caddesi'ndeki Toplum Polisi Karakolu Yeniden Açıldı",
+   "s": "Güney Kıbrıs polis teşkilatı, Limasol şehir merkezinde bulunan Bağımsızlık Caddesi'ndeki toplum polisi karakolunun yeniden hizmete girdiğini duyurdu.",
+   "p": [
+    "Rum polis teşkilatı, Limasol'un merkezinde yer alan Bağımsızlık Caddesi üzerindeki toplum polisi karakolunun yeniden faaliyete geçtiğini açıkladı. Bu adımın temel amacı, bölgedeki polis varlığını artırmak ve vatandaşlara sunulan hizmet kalitesini yükseltmek olarak belirlendi.",
+    "Karakolun yeniden açılması, Rum polis teşkilatının önleyici polislik faaliyetlerini güçlendirme stratejisinin bir parçası olarak hayata geçirildi. Bu kapsamda, vatandaşlarla daha doğrudan bir iletişim kurulması hedefleniyor.",
+    "Yeni dönemde, bölgedeki esnaflar, çalışanlar ve ziyaretçilerle daha yakın bir iş birliği yapılması planlanıyor. Toplum polisi üyelerinin sahada aktif olmasıyla, yerel halkla olan etkileşimin artırılması amaçlanıyor.",
+    "Söz konusu uygulama ile kural dışı ve suç teşkil eden davranışların önlenmesi hedefleniyor. Ayrıca, yerel toplumun karşılaştığı sorunların erkenden tespit edilerek hızlıca çözüme kavuşturulması bekleniyor.",
+    "Bölgedeki güvenlik önlemlerinin artırılmasıyla birlikte, vatandaşların kendilerini daha güvende hissetmelerinin sağlanması öncelikler arasında yer alıyor. Bu sayede şehir merkezindeki huzur ve güven ortamının pekiştirilmesi isteniyor.",
+    "İlgili karakolla iletişime geçmek isteyen vatandaşlar için bir telefon hattı belirlendi. Vatandaşlar, 25 - 805935 numaralı telefon üzerinden karakola ulaşabilecekler."
+   ],
+   "n": [
+    "Limasol şehir merkezindeki güvenlik önlemlerinin artırılması hedefleniyor.",
+    "Önleyici polislik yöntemleriyle suç oranlarının düşürülmesi amaçlanıyor.",
+    "Yerel esnaf ve ziyaretçiler için daha erişilebilir bir güvenlik hizmeti sunuluyor."
+   ],
+   "t": "2026-12-30T14:13:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581759/astinomia_kiproy.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1g4zrhs"
+   ]
+  },
   {
    "id": "gn-12zy0oa",
    "kat": "Güney",
@@ -5175,54 +5224,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-xhg8uy"
-   ]
-  },
-  {
-   "id": "gn-14hh4qr",
-   "kat": "Güney",
-   "b": "ELAM Başkanı Hristos Hristu'dan 2028 başkanlık seçimleri için strateji açıklaması",
-   "s": "ELAM Başkanı Hristos Hristu, 2028 başkanlık seçimlerinde yürütme organında yer almayı hedeflediklerini belirterek, adaylık konusunda şubat sonu veya mart başında karar vereceklerini açıkladı.",
-   "p": [
-    "ELAM Başkanı Hristos Hristu, 2028 başkanlık seçimlerine yönelik stratejilerini değerlendirerek, partinin bağımsız bir aday çıkarma veya başka bir adayı destekleme seçeneklerini masada tuttuğunu belirtti. Hristu, nihai kararın şubat ayı sonu veya mart ayı başında alınacağını, ancak bu tarihin değişebileceğini ifade etti. Partisinin Siyasi Konseyi ve Merkez Komitesi'nin henüz seçenekleri derinlemesine görüşmediğini kaydeden Hristu, bağımsız bir adaylık durumunda büyük olasılıkla kendisinin aday olacağını doğruladı.",
-    "Hristu, yeni yılın ardından DİSİ Başkanı Averof Neofitu ile bir görüşme gerçekleştireceğini açıkladı. Görüşme talebinin Neofitu'dan geldiğini belirten Hristu, Rum Yönetimi Başkanı Nikos Hristodulidis ile ise henüz bir görüşme yapmadıklarını ifade etti. Hristodulidis ile bir görüşme arayıp aramayacağı sorusuna ise \"Bunu onun talep etmesi gerekir\" yanıtını verdi. Hristu, diğer siyasi partilerin ELAM ile olası bir iş birliğine karşı çıkmalarına ilişkin olarak, bir diyalog kurulması halinde bunun diğer partilerle değil, doğrudan Hristodulidis ile yürütüleceğini vurguladı.",
-    "DİSİ ile ilişkilerine değinen Hristu, toplumun sorunlarına ilişkin ortak görüşlere sahip olduklarını ancak Kıbrıs sorununda ciddi fikir ayrılıkları bulunduğunu belirtti. Averof Neofitu'yu destekleme ihtimalini \"zor\" olarak nitelendiren Hristu, buna karşın Güney Kıbrıs'ın batı yönelimli jeopolitik duruşunun korunması noktasında bir yakınlaşma olduğunu savundu. Hristu, \"Kıbrıs artık yeni deneyleri kaldıramaz\" diyerek, ülkenin batı ile ilişkilerini bozmaya çalışan siyasi güçlere karşı duracaklarını ifade etti.",
-    "ELAM'ın önümüzdeki seçimlerde kilit bir rol oynayabileceğine inandığını belirten Hristu, hedeflerinin yürütme organına katılmak olduğunu ancak bunun bir \"amaç uğruna amaç\" olmadığını dile getirdi. Bakanlık koltukları gibi siyasi pazarlıklardan ziyade, kendi politikalarının bir kısmının aday tarafından benimsenmesini önemsediklerini kaydetti. Bağımsız adaylık durumunda, ikinci tura kalan adaylara bir anket göndererek tutumlarını değerlendireceklerini belirtti.",
-    "Hristu ayrıca, ABD'nin Küba'ya yönelik askeri saldırısını değerlendirerek, Rum Yönetimi'nin uluslararası hukuku savunmak adına Avrupa'nın kınama kararına katılmasını doğru bulduğunu söyledi. Küba'nın 2022'de Rusya'nın Ukrayna'ya yönelik işgalini kınamadığını hatırlatan Hristu, diplomasinin yerini güce bıraktığı bir dönemde olduklarını belirtti. Hristu, bu bağlamda Güney Kıbrıs'ın Türkiye'den gelen askeri tehditlere karşı hazırlıklı olması gerektiğini vurguladı."
-   ],
-   "n": [
-    "ELAM'ın 2028 seçimlerinde kilit rol oynama hedefi, Güney Kıbrıs'taki siyasi dengelerin değişebileceğine işaret ediyor.",
-    "Hristu'nun yürütme organında yer alma arzusu, partinin marjinal konumdan merkezi siyasete geçiş stratejisini ortaya koyuyor.",
-    "DİSİ ve Rum Yönetimi Başkanı ile kurulacak olası temaslar, seçim öncesi ittifak senaryolarını belirleyecek."
-   ],
-   "t": "2026-12-29T14:29:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581367/khristos_khristoy_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-14hh4qr"
-   ]
-  },
-  {
-   "id": "gn-9og1t9",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta uzun süreli işsizlere yönelik eğitim programı yüksek istihdam sağladı",
-   "s": "Güney Kıbrıs'ta 2022-2024 yılları arasında uygulanan Uzun Süreli İşsizler Eğitim Planı, katılımcıların büyük çoğunluğunun iş hayatına kalıcı olarak dönmesini sağladı.",
-   "p": [
-    "Güney Kıbrıs'ta İnsan Kaynağını Geliştirme Kurumu (AnAD) tarafından 2022-2024 yılları arasında yürütülen 'Uzun Süreli İşsizler için İşletme/Kurum İçi Eğitim Planı'nın sonuçları açıklandı. Programın temel amacı, uzun süreli işsizlere belirli pozisyonlar için gerekli bilgi ve becerileri kazandırarak iş gücü piyasasına yeniden kazandırılmalarını sağlamaktır. Aynı zamanda işletmelere, kişiselleştirilmiş programlar aracılığıyla uzun süreli işsizleri istihdam etmeleri ve kurum içi eğitim vermeleri için teşvikler sunulmaktadır.",
-    "Üç yıllık süreçte toplam 202 uzun süreli işsiz, işletmelerde istihdam edilerek eğitim programını başarıyla tamamladı. Programın tamamlanmasından yaklaşık 10 ay sonra yapılan değerlendirmelerde, katılımcıların yüzde 90,6'sının çalışmaya devam ettiği belirlendi. Bu kişilerin yüzde 79,9'u eğitim aldıkları işletmede çalışmayı sürdürürken, katılımcıların yüzde 90,2'sinin tam zamanlı ve kalıcı statüde istihdam edildiği kaydedildi.",
-    "İstihdam verileri cinsiyet bazında incelendiğinde, erkeklerde istihdam oranı yüzde 90,2, kadınlarda ise yüzde 90,7 olarak gerçekleşti. Eğitim aldıkları işletmede çalışmaya devam edenlerin oranı erkeklerde yüzde 78,3, kadınlarda ise yüzde 80,6 seviyesinde ölçüldü. Genel toplamda ise katılımcıların büyük çoğunluğunun iş piyasasında tutunmayı başardığı görüldü.",
-    "Katılımcıların memnuniyet oranı yüzde 96,9 gibi yüksek bir seviyeye ulaştı. Katılımcıların yüzde 91,3'ü programın bilgi ve becerilerini geliştirdiğini, yüzde 91,5'i ise istihdam olanaklarını artırdığını belirtti. Ayrıca katılımcıların yüzde 98,8'i, başkalarına da bu programa katılmalarını tavsiye edeceklerini ifade etti.",
-    "İşletmelerin programa yönelik memnuniyeti de oldukça yüksek seyretti; işletmelerin yüzde 97,9'u süreçten memnun kaldığını belirtti. İşletmelerin yüzde 98,6'sı gelecekte benzer bir programa tekrar katılacaklarını, yüzde 97,8'i ise diğer işletmeleri de bu sürece dahil olmaları için teşvik edeceklerini bildirdi. Çalışma, organize kurum içi eğitimin ve iş deneyimi kazanmanın uzun süreli işsizlerin istihdamını güvence altına almada kritik bir rol oynadığını ortaya koydu."
-   ],
-   "n": [
-    "Uzun süreli işsizlerin iş gücü piyasasına entegrasyonunda kurum içi eğitimin başarısını kanıtlıyor.",
-    "İşletmelerin yeni personel alımında ve eğitiminde devlet teşviklerinin etkisini gösteriyor.",
-    "Programın yüksek kalıcılık oranı, işsizlik sorunuyla mücadelede sürdürülebilir modellerin önemini vurguluyor."
-   ],
-   "t": "2026-12-29T14:28:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581366/anergia_2_large_thumbnail.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-9og1t9"
    ]
   }
  ]
