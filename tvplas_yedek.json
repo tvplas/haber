@@ -1,7 +1,31 @@
 {
- "guncel": "2026-12-30T11:54:04.160Z",
+ "guncel": "2026-12-30T12:06:55.665Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1j4q8fv",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta bayram alışverişi son anda hareketlendi",
+   "s": "Maaş ve ikramiyelerin ödenmesiyle canlanan piyasada, tüketici harcamalarının büyük kısmını büyük zincir mağazalar alıyor.",
+   "p": [
+    "Güney Kıbrıs'ta Noel öncesindeki durgun hava, maaşların, emekli maaşlarının ve ödeneklerin hesaplara yatırılmasıyla yerini hareketliliğe bıraktı. Aralık ayının başı ve ortasında gözlemlenen hayal kırıklığı yaratan tablonun ardından, son günlerde ticari hareketlilik tatmin edici seviyelere ulaştı.",
+    "POVEK Genel Sekreteri Stefanos Kursaris, tüketicilerin bayram sofrası için temel ihtiyaç maddelerine öncelik verdiğini belirtti. Yüksek fiyatların aile bütçesinin önemli bir kısmını tükettiğini ifade eden Kursaris, hane halkının Aralık ayında vergi yükümlülükleri, enerji ve yakıt giderleri nedeniyle ciddi mali baskı altında olduğunu vurguladı.",
+    "Giyim ve ayakkabı gibi kategorilerde de ticari hareketlilik gözlemlenirken, mevsimsel hava koşulları bu ürünlere olan talebi artırdı. Ancak Kursaris, tüketimdeki dağılımın dengesiz olduğuna dikkat çekerek, harcamaların büyük bir kısmının büyük ticari zincirlerde toplandığını ve bunun küçük ve orta ölçekli işletmeler üzerindeki baskıyı artırdığını dile getirdi.",
+    "POVEK, tüketicilere mahalle esnafını ve küçük işletmeleri desteklemeleri çağrısında bulunarak, satın alma gücünün daha dengeli dağıtılmasının ekonomiyi genel olarak güçlendireceğini belirtti. 2027 yılına girilmesiyle birlikte bazı işletmelerin indirimlere gitmesi bekleniyor.",
+    "Kursaris, birçok küçük işletmenin zaten oldukça rekabetçi fiyatlar sunduğunu ve diğer ürün kategorilerindeki fiyat artışlarının hane halkının gelirini kısıtladığı bu dönemde müşteri çekmeye çalıştığını açıkladı. Hatta bazı kaliteli giyim ve ayakkabı ürünlerinin 1990'lı yılların fiyatlarını anımsatan seviyelerde bulunabildiğini örnek olarak gösterdi."
+   ],
+   "n": [
+    "Maaş ödemelerinin Güney Kıbrıs piyasasındaki tüketici davranışları ve perakende sektörü üzerindeki doğrudan etkisi görülmektedir.",
+    "Büyük zincir mağazalar ile küçük esnaf arasındaki rekabet dengesizliği, yerel ekonominin sürdürülebilirliği açısından önem taşımaktadır.",
+    "Yüksek enflasyon ve yaşam maliyeti artışlarının, hane halkının bayram alışverişi tercihlerini nasıl şekillendirdiği ortaya konmaktadır."
+   ],
+   "t": "2026-12-30T11:59:44.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/04/katastimata-emporika-empori-psonia-agora_ID_919131.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1j4q8fv"
+   ]
+  },
   {
    "id": "gn-eeqnhr",
    "kat": "Güney",
@@ -187,6 +211,30 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1m0vspo"
+   ]
+  },
+  {
+   "id": "gn-1qmiu5g",
+   "kat": "Güney",
+   "b": "Baf limanındaki balıkçılardan sert hava koşullarına karşı eylem uyarısı",
+   "s": "Baf'taki profesyonel balıkçılar, sert hava koşullarında teknelerinin zarar görmesi nedeniyle limanı kapatma tehdidinde bulundu.",
+   "p": [
+    "Baf'taki profesyonel balıkçılar, teknelerini sert hava koşullarından korumak için acil önlemler alınmadığı takdirde limanı kapatabilecekleri uyarısında bulundu. Son dönemde yaşanan kötü hava şartlarının balıkçı teknelerinde hasara yol açtığını belirten balıkçılar, bu sorunun sürekli tekrarlandığını ve kayıpları önlemek adına somut bir adım atılmadığını ifade etti.",
+    "Baf Kıyı Balıkçılığı Derneği Başkanı Leonidas Leonidou, devletin sorumluluk alması gerektiğini vurgulayarak, teknelerin ve balıkçıların geçim kaynaklarının korunması çağrısında bulundu. Leonidou, yaşanan mağduriyetin boyutlarına dikkat çekerek yetkililerin bir an önce harekete geçmesini talep etti.",
+    "Baf Belediye Başkan Yardımcısı Angelos Onisiforou ise yaşanan gecikmeden Eski Eserler Dairesi'ni sorumlu tuttu. Onisiforou, dairenin arkeolojik kalıntıların korunmasından ziyade, önerilen koruma çalışmalarına 'görsel kirlilik' yaratacağı endişesiyle karşı çıktığını iddia etti.",
+    "Belediye Başkan Yardımcısı, dalgaların halihazırda orta çağ kalesini aşındırdığını belirterek, yapılacak müdahalelerin aciliyetine dikkat çekti. Diğer yetkililer ise limanda yapılacak değişikliklerin bölgenin UNESCO Dünya Mirası statüsünü tehlikeye atabileceği konusunda uyarılarda bulundu.",
+    "Yetkililer ayrıca, özellikle Potima'da yapılması planlanan marina projesi ilerledikçe, limana yaklaşan yolcu gemilerinin yarattığı çevresel risklere de dikkat çekti. Balıkçılar için limanın hem bir iş yeri hem de Kato Baf'taki köklü balıkçılık geleneğinin merkezi olduğunu belirten yetkililer, temel zorluğun bölgenin kültürel ve çevresel mirasını korurken balıkçıların geçim kaynaklarını güvence altına almak olduğunu ifade etti."
+   ],
+   "n": [
+    "Bölgedeki balıkçıların ekonomik faaliyetlerinin ve teknelerinin güvenliğinin sağlanması.",
+    "Baf limanındaki tarihi dokunun korunması ile modern ihtiyaçların dengelenmesi süreci.",
+    "UNESCO Dünya Mirası statüsündeki alanlarda yapılacak altyapı çalışmalarının çevresel ve kültürel etkileri."
+   ],
+   "t": "2026-12-30T11:23:36.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/08/rubbish-paphos-harbour.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1qmiu5g"
    ]
   },
   {
@@ -5155,54 +5203,6 @@
    "gk": "Fotoğraf: Kıbrıs Gazetesi",
    "u": [
     "1emwfs2"
-   ]
-  },
-  {
-   "id": "gn-uf11im",
-   "kat": "Güney",
-   "b": "Lefkoşa'da Küba protestosu: ABD Büyükelçiliği önünde geniş güvenlik önlemleri",
-   "s": "Lefkoşa'da düzenlenecek Küba karşıtı askeri saldırı protestosu nedeniyle polis alarma geçti. 500'den fazla kişinin katılması beklenen eylemde trafik düzenlemeleri yapılacak.",
-   "p": [
-    "Lefkoşa'daki ABD Büyükelçiliği çevresinde, 29 Aralık Salı günü düzenlenecek protesto gösterisi nedeniyle polis ekipleri yüksek alarm durumuna geçti. ABD'nin Küba'ya yönelik askeri saldırısını protesto etmek amacıyla gerçekleştirilecek eyleme, organizatörlerin tahminlerine göre 500'den fazla kişinin katılması bekleniyor.",
-    "Pankıbrıs Barış Konseyi (PSE) tarafından organize edilen gösteri, 29 Aralık Salı günü saat 18.00'de başlayacak. Eylemin ana sloganı ise \"Küba'ya karşı savaşa hayır - Kıbrıs Küba dayanışması\" olarak belirlendi.",
-    "Polis tarafından yapılan açıklamada, protestoya Pankıbrıs Barış Konseyi üyeleri, AKEL destekçileri ve çeşitli örgütlerin katılacağı belirtildi. Ayrıca THYRA 9 grubu da kendi üyelerine, yöneticilerine ve destekçilerine eyleme katılım çağrısında bulundu.",
-    "Göstericiler, ABD Büyükelçiliği yakınındaki Rusya Büyükelçiliği tarafında bulunan yaya yolunda toplanacak. Burada çeşitli konuşmalar yapılacak ve kısa bir sanatsal program gerçekleştirilecek. THYRA 9 üyeleri ise saat 17.30'da Engomi 1. İlkokulu'nda ön toplanma yaparak eylem alanına doğru yürüyüşe geçecek.",
-    "Katılımın yoğun olması ve göstericilerin Metohiu Caddesi'ne taşma ihtimali nedeniyle bölgedeki araç trafiğinde aksamalar yaşanması bekleniyor. Polis, saat 17.30 ile 19.30 arasında katılımcı sayısına ve duruma bağlı olarak geçici trafik düzenlemeleri veya yol kapatma uygulamaları yapılabileceğini duyurdu.",
-    "Bölgede güvenlik önlemleri almak ve trafik akışını düzenlemek için çok sayıda polis memuru görev yapacak. Polis, vatandaşlara mümkünse bu saatlerde ABD Büyükelçiliği bölgesinden araçla geçiş yapmamalarını ve seyahatlerini buna göre planlamalarını tavsiye etti.",
-    "Sürücülerin polis memurlarının yönlendirmelerine ve geçici trafik işaretlerine uyması gerektiği vurgulandı. Ayrıca, ek trafik düzenlemelerinin gerekli olması durumunda kamuoyunun yeniden bilgilendirileceği ifade edildi."
-   ],
-   "n": [
-    "Lefkoşa'da gerçekleşecek protesto nedeniyle bölgedeki trafik akışının 17.30-19.30 saatleri arasında ciddi şekilde etkilenecek olması.",
-    "ABD Büyükelçiliği çevresinde alınacak yoğun güvenlik önlemleri ve olası yol kapatmaları nedeniyle sürücülerin alternatif güzergahları kullanma zorunluluğu."
-   ],
-   "t": "2026-12-29T13:16:02.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/venezoueladiamartyria.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-uf11im"
-   ]
-  },
-  {
-   "id": "gn-irgvkz",
-   "kat": "Güney",
-   "b": "Lefkoşa'da Küba protestosu: Polis güvenlik önlemlerini artırdı",
-   "s": "Lefkoşa'daki ABD Büyükelçiliği önünde düzenlenecek protesto nedeniyle polis, bölgede trafik düzenlemeleri ve güvenlik önlemleri alıyor.",
-   "p": [
-    "Lefkoşa'da bugün saat 18:00'de, ABD'nin Küba'ya yönelik askeri saldırısını protesto etmek amacıyla bir gösteri düzenlenecek. ABD Büyükelçiliği önünde gerçekleşecek olan eylem için polis ekipleri geniş güvenlik önlemleri aldı.",
-    "Etkinliğin organizasyonunu üstlenen Kıbrıs Barış Konseyi, protestoyu 'Küba'ya karşı savaşa hayır, Kıbrıs-Küba dayanışması' sloganıyla gerçekleştiriyor. Gösteriye Kıbrıs Barış Konseyi üyelerinin yanı sıra AKEL destekçileri ve çeşitli sivil toplum kuruluşu temsilcilerinin de katılması bekleniyor.",
-    "Polis tarafından yapılan açıklamaya göre, protestoya 500'den fazla kişinin katılımı öngörülüyor. Ayrıca Thira 9 grubu da destekçilerine çağrıda bulunarak, saat 17:30'da Engomi 1. İlkokulu'nda bir ön toplanma gerçekleştireceklerini duyurdu.",
-    "Protesto kapsamında çeşitli konuşmaların yapılması ve kısa bir sanatsal programın icra edilmesi planlanıyor. Katılımın yüksek olması ve göstericilerin Metohiu Caddesi'ne taşma ihtimali nedeniyle bölgedeki trafik akışının etkilenmesi bekleniyor.",
-    "Saat 17:30 ile 19:30 arasında bölgede geçici trafik düzenlemeleri yapılacak ve bazı yollar trafiğe kapatılabilecek. Polis, sürücüleri mümkünse bu bölgeden uzak durmaları, seyahatlerini önceden planlamaları ve görevli memurların yönlendirmelerine uymaları konusunda uyardı."
-   ],
-   "n": [
-    "ABD Büyükelçiliği çevresindeki trafik akışının 17:30-19:30 saatleri arasında ciddi şekilde aksayabileceği öngörülmektedir.",
-    "Protesto nedeniyle bölgede güvenlik önlemleri en üst seviyeye çıkarılmış durumdadır."
-   ],
-   "t": "2026-12-29T13:14:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581318/sygkentrosh_kuba.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-irgvkz"
    ]
   }
  ]
