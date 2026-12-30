@@ -1,7 +1,105 @@
 {
- "guncel": "2026-12-30T05:02:18.911Z",
- "model": "gemini-flash-lite-latest",
+ "guncel": "2026-12-30T05:16:12.186Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1f6age6",
+   "kat": "Güney",
+   "b": "Larnaka'da Turist Çifte Saldırı: Cüzdan ve Telefon Gasp Edildi",
+   "s": "Güney Kıbrıs'ın Larnaka kentinde 24 yaşındaki iki genç turistin saldırıya uğradığı gasp olayıyla ilgili polis soruşturma başlattı.",
+   "p": [
+    "Larnaka'da polis ekipleri, 24 yaşındaki iki genç turistin hedef alındığı bir gasp vakasını derinlemesine incelemeye aldı. Yaşanan olayla ilgili olarak resmi soruşturma süreci başlatıldı.",
+    "Soruşturma kapsamında elde edilen verilere göre olay, gece saat 01.20 sularında gerçekleşti. Genç çift, şehrin bir caddesinde yürürken kimliği henüz belirlenemeyen iki şahsın saldırısına uğradı.",
+    "Saldırganların, çiftteki 24 yaşındaki erkeğe fiziksel saldırıda bulunduğu belirtildi. Şahıslar, darp ettikleri gencin cep telefonunu ve cüzdanını zorla gasp ederek olay yerinden kaçtı.",
+    "Olay anında partnerine yardım etmeye çalışan 24 yaşındaki kadın turist ise saldırı sırasında yaralandı. Kadının diz bölgesinde hafif düzeyde yaralanmalar meydana geldiği bildirildi.",
+    "Larnaka'da meydana gelen bu gasp ve saldırı olayıyla ilgili olarak polis tarafından yürütülen tahkikat sürüyor. Emniyet güçleri saldırganların kimliğini belirlemek için çalışmalarını devam ettiriyor."
+   ],
+   "n": [
+    "Turistlerin güvenliğinin tehlikeye girmesi.",
+    "Gece saatlerinde şehir merkezinde yaşanan şiddet olayları.",
+    "Güney Kıbrıs'taki asayiş durumuna dair endişeler."
+   ],
+   "t": "2026-12-30T05:03:00.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/04/astynomia-vradi-e1781783787964.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1f6age6"
+   ]
+  },
+  {
+   "id": "gn-v62ozt",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Bir Gecede 7 Gözaltı ve 179 Trafik Cezası",
+   "s": "Güney Kıbrıs genelinde gerçekleştirilen polis operasyonlarında yedi kişi gözaltına alınırken, çok sayıda araç ve şahıs kontrol edildi.",
+   "p": [
+    "Güney Kıbrıs genelinde yürütülen polislik faaliyetleri kapsamında, şehir merkezlerinin kritik noktalarında organize devriyeler gerçekleştirildi. Bu operasyonların temel amacı, ciddi suç eylemlerini önlemek, kamu düzenini sağlamak ve vatandaşların güvenlik hissini artırmaktı.",
+    "Yürütülen önleyici polislik çalışmaları sonucunda toplam yedi kişi gözaltına alındı. Gözaltına alınan şahısların bıçak taşıma ve yasa dışı ikamet gibi çeşitli suçlarla ilişkilendirildiği belirtildi.",
+    "Gece boyunca gerçekleştirilen denetimlerde toplam 466 araç durdurularak kontrol edildi. Bu kontroller sırasında 595 sürücü ve yolcuya yönelik kimlik ve güvenlik incelemeleri yapıldı.",
+    "Polis ekipleri araç kontrollerinin yanı sıra 27 farklı işletme ve konutta da arama faaliyetleri yürüttü. Yapılan bu mekan kontrolleri sonucunda herhangi bir suç unsuru tespit edilmedi ve herhangi bir ceza kesilmedi.",
+    "Trafik denetimleri sırasında toplam 179 trafik cezası uygulandı. Bu cezaların 90 tanesinin aşırı hız nedeniyle kesildiği kaydedildi.",
+    "Alkol kontrolleri kapsamında 141 sürücüye test yapıldı ve bu testlerin sekizi pozitif sonuç verdi. Ayrıca yürütülen polis incelemeleri neticesinde altı araç trafikten men edilerek muhafaza altına alındı.",
+    "Suçların önlenmesi ve bastırılmasına yönelik polis operasyonlarının, artırılmış polis varlığı ve hedef odaklı kontrollerle her gün devam edeceği açıklandı. Bu çalışmaların temel hedefi, vatandaşların korunması ve kamu düzeninin eksiksiz şekilde sağlanmasıdır."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki güvenlik önlemlerinin ve polis denetimlerinin sıkılaştırıldığını gösteriyor.",
+    "Trafik güvenliği ve özellikle aşırı hız ile alkollü araç kullanımına karşı yürütülen mücadeleyi ortaya koyuyor.",
+    "Yasa dışı ikamet ve silah taşıma gibi suçlarla mücadele kapsamında operasyonların sürdüğünü kanıtlıyor."
+   ],
+   "t": "2026-12-30T05:02:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581521/peripoliko.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-v62ozt"
+   ]
+  },
+  {
+   "id": "gn-89f0lq",
+   "kat": "Güney",
+   "b": "Antonis Liakos: İlerlemeye olan inancımızı kaybettik ve gelecekten korkuyoruz",
+   "s": "Atina Üniversitesi'nden emekli tarih profesörü Antonis Liakos, Batı'nın tarih üzerindeki belirleyici gücünü yitirdiğini ve dünyanın yeni bir belirsizlik dönemine girdiğini savunuyor.",
+   "p": [
+    "İki yüzyıl boyunca Batı, sadece jeopolitik bir güç merkezi olmakla kalmadı, aynı zamanda dünyanın geri kalanı için ilerleme, modernite ve uygarlık kavramlarının ölçütü oldu. Ancak bugün, Batı'nın bu tartışmasız üstünlüğü sorgulanıyor ve dünya çok merkezli bir yapıya doğru evriliyor. Bu yeni dönem, dünyanın daha adil veya demokratik olacağını garanti etmiyor; aksine, ortak bir tarihsel ufkun sarsıldığı ve geleceğin yönünün belirsizleştiği bir süreci işaret ediyor.",
+    "Atina Üniversitesi'nde modern tarih alanında emekli profesör olan Antonis Liakos, yeni yayımlanan 'Batı Tarih Kanonunun Yükselişi ve Düşüşü' adlı kitabında bu değişimi bir tarihsel bilinç krizi olarak ele alıyor. Liakos, eserde gelecek korkusu, hafıza politikaları, milliyetçiliklerin geri dönüşü ve yapay zeka gibi konuları inceleyerek, kolektif bir vizyon arayışını irdeliyor. Yazar, Batı'nın diğer halkların tarihini kendi aynasında yansıtma gücünün artık çöktüğünü belirtiyor.",
+    "Liakos, Batı'nın evrensel değerler iddiasının artık küresel bir geçerliliğinin kalmadığını ifade ediyor. 'Örneğin Rubio Atina'ya geldiğinde Akropolis'in önünde tam anlamıyla bir kanondan bahsetti. Benzer şekilde, Le Pen ve Meloni İtalya'da buluştuklarında, Akdeniz kökenli bir Batı kanonundan söz ettiler' diyen Liakos, bu kanonların artık tüm ülkeler tarafından paylaşılan evrensel bir nitelik taşımadığını vurguluyor.",
+    "Geleceğe dair umudun yerini neden korkunun aldığı sorusuna yanıt veren Liakos, ütopyaların tarih boyunca bir itici güç olduğunu ancak uygulamaya konulduklarında distopyalara dönüştüklerini belirtiyor. Sadece komünist distopyalardan değil, aynı zamanda klonlama ve DNA müdahaleleri gibi teknolojilerle şekillenen refah ve uzun yaşam ütopyalarının da olumsuz sonuçlarına dikkat çekiyor. Çevresel krizler ve ekonomik çatışmaların, tüketim toplumunun vaatlerini çürüttüğünü ifade ediyor.",
+    "Modernitenin artık Batı'dan bağımsızlaştığını savunan Liakos, ilerleme kavramının tarihsel gelişimi anlamlandırmadaki gücünü yitirdiğini belirtiyor. Günümüzde tarihsel anlatıların yerini gelecek korkuları ve çevresel ya da demografik krizler gibi acil sorunların aldığını ifade eden yazar, Avrupa tarihinin tüm insanlığın geleceğinin bir öncüsü olduğu fikrinin artık geçerli olmadığını savunuyor. Yeni ortaya çıkan kültür-devletlerin kendi kurallarını oluşturduğunu ancak bu durumun her zaman özgürleşme anlamına gelmediğini, aksine otoriter yapıları besleyebileceğini ekliyor.",
+    "Liakos, Batı hegemonyasının zayıflamasının otomatik olarak demokrasiyi güçlendirmediğini, ancak Batı'nın kendi hegemonyası döneminde de demokrasi ve insan hakları kavramlarını defalarca ihlal ettiğini hatırlatıyor. Batı karşıtı görünen rejimlerin, Batı'nın modernleşme ve teknolojik gelişim modellerini benimsemesinin, modernitenin Batı'dan kopuşunun bir kanıtı olduğunu vurguluyor. Yazar, her kültürün kendi özgünlüklerini dikkate alan bir tarihsel bakış açısına ihtiyaç duyulduğunu belirtiyor."
+   ],
+   "n": [
+    "Batı merkezli dünya düzeninin sona ermesinin küresel siyasi dengeler üzerindeki etkilerini anlamak için önemlidir.",
+    "Modernite ve ilerleme kavramlarının yeniden tanımlandığı bir dönemde, toplumsal gelecek algısının nasıl değiştiğini kavramaya yardımcı olur.",
+    "Farklı kültür-devletlerin yükselişiyle şekillenen yeni çok merkezli dünyanın, demokrasi ve insan hakları üzerindeki olası risklerini analiz eder."
+   ],
+   "t": "2026-12-30T05:00:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Antonis-Liakos-2.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-89f0lq"
+   ]
+  },
+  {
+   "id": "gn-1koe2cu",
+   "kat": "Güney",
+   "b": "Lefkoşa'nın güneyinde 51 yaşındaki bir kadının otomobili tamamen yandı",
+   "s": "Lefkoşa'nın güneyinde Çarşamba günü sabaha karşı meydana gelen yangında, 51 yaşındaki bir kadına ait otomobil tamamen küle döndü.",
+   "p": [
+    "Lefkoşa'nın güneyinde, Çarşamba günü sabaha karşı bir otomobilde yangın meydana geldi. Bu yangın sonucunda 51 yaşındaki bir kadına ait olan araç tamamen yanarak küle döndü.",
+    "Yangının çıkış saatiyle ilgili olarak, alevlerin gece saat 00.40 sularında yükselmeye başladığı kaydedildi. Olay anında söz konusu araç, Lefkoşa'nın güneyinde yer alan bir yol üzerinde bulunuyordu.",
+    "Yangının nasıl başladığına dair yürütülen çalışmalar henüz bir sonuç vermedi. Yangının çıkış nedenleri şu an itibarıyla bilinmiyor ve gizemini koruyor.",
+    "Olayın ardından bölgeye gelen ekipler tarafından yangın mahalline giriş çıkışlar engellendi. Sahne tamamen kapatılarak güvenlik şeridiyle çevrelendi.",
+    "Yangının kesin sebebinin belirlenmesi amacıyla başlatılan teknik incelemeler devam ediyor. Yetkililer, olay yerindeki ekspertiz ve araştırmaların sabah saatlerinde sürdürüleceğini açıkladı."
+   ],
+   "n": [
+    "Lefkoşa'nın güneyinde meydana gelen maddi hasarlı yangın olayı.",
+    "Yangının çıkış sebebinin belirlenmesi için başlatılan resmi soruşturma."
+   ],
+   "t": "2026-12-30T04:58:56.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/05/fotia-oxima.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1koe2cu"
+   ]
+  },
   {
    "id": "gn-1dumsn4",
    "kat": "Güney",
@@ -5106,102 +5204,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1gzjyq8"
-   ]
-  },
-  {
-   "id": "gn-ieqxki",
-   "kat": "Güney",
-   "b": "Boyun Tutulmasıyla Uyananlar İçin Öneriler ve Dikkat Edilmesi Gerekenler",
-   "s": "Uyku sırasında yanlış pozisyonda kalmak veya uygun olmayan yastık kullanımı boyun tutulmasına yol açabiliyor. İngiliz Ulusal Sağlık Sistemi (NHS), bu durumla başa çıkmak için bazı yöntemler ve dikkat edilmesi gereken kritik uyarılar paylaştı.",
-   "p": [
-    "Uyku sırasında alınan rahatsız bir pozisyon, alışılmadık bir yastık kullanımı ya da kanepede geçirilen uzun saatler boyun ağrısına neden olabilir. Bu durum, kişinin uyandığında boyun bölgesinde ağrı hissetmesine ve başını çevirmekte zorluk yaşamasına yol açmaktadır.",
-    "İngiliz Ulusal Sağlık Sistemi (NHS) tarafından paylaşılan bilgilere göre, boyun ağrısı çoğu durumda birkaç hafta içerisinde kendiliğinden geçmektedir. Bu süreçte uygulanabilecek bazı basit yöntemler, ağrının giderilmesine ve iyileşme sürecinin desteklenmesine yardımcı olabilmektedir.",
-    "Basit kas ağrıları söz konusu olduğunda, boyun bölgesinin tamamen hareketsiz tutulması genellikle tavsiye edilmemektedir. Bunun yerine, ağrının izin verdiği sınırlar içerisinde kalmak kaydıyla hafif hareketlerin yapılması daha uygun görülmektedir.",
-    "Boyunluk kullanımı konusunda ise dikkatli olunması gerektiği vurgulanmaktadır. Tıbbi bir tavsiye veya doktor yönlendirmesi olmadığı sürece boyunluk kullanılması uygun bir yöntem olarak değerlendirilmemektedir.",
-    "Güvenlik açısından, başın rahatça ve güvenli bir şekilde çevrilemediği durumlarda araç kullanmaktan kaçınılması gerektiği belirtilmektedir. Bu önlem, trafik güvenliği ve kaza riskini önlemek adına kritik önem taşımaktadır.",
-    "Bazı durumlarda ise mutlaka bir doktora başvurulması gerekmektedir. Ağrının uzun süre devam etmesi, şiddetinin artması veya beraberinde elde uyuşma gibi belirtilerin görülmesi durumunda tıbbi değerlendirme yapılması şarttır.",
-    "Acil müdahale gerektiren durumlar arasında ani kas güçsüzlüğü ve ciddi bir yaralanma sonrası ortaya çıkan ağrılar yer almaktadır. Ayrıca, şiddetli baş ağrısı ve ateşle birlikte seyreden yoğun bir boyun sertliği görüldüğünde vakit kaybetmeden sağlık kuruluşuna başvurulmalıdır."
-   ],
-   "n": [
-    "Boyun tutulması durumunda yapılabilecek yanlış uygulamaların ağrıyı nasıl artırabileceğini açıklar.",
-    "Hangi belirtilerin normal olduğunu, hangilerinin ise acil tıbbi müdahale gerektirdiğini öğretir.",
-    "Günlük yaşamda boyun sağlığını korumak ve iyileşme sürecini yönetmek için temel rehberlik sunar."
-   ],
-   "t": "2026-12-29T07:10:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/piasmenos-auxenas.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-ieqxki"
-   ]
-  },
-  {
-   "id": "gn-1hddj9",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta solunum yolu virüslerine karşı uyarı: Maske ve aşı hatırlatması",
-   "s": "Güney Kıbrıs'ta artış gösteren grip, koronavirüs ve RSV vakalarına karşı Rum Sağlık Bakanlığı, maske kullanımı ve aşılanmanın önemine dikkat çekiyor.",
-   "p": [
-    "Güney Kıbrıs genelinde solunum yolu virüslerinin dolaşımında gözlemlenen artış nedeniyle Rum Sağlık Bakanlığı, halka yönelik koruyucu önlemleri hatırlattı. Bakanlık, özellikle yaşlı vatandaşların ve toplumdaki kırılgan grupların korunmasına yönelik tedbirlerin öncelikli olduğunu vurguladı.",
-    "Rum Sağlık Bakanlığı, virüslerin yayılımını kontrol altına almak amacıyla maske kullanımının kritik önem taşıdığı durumları yeniden gündeme getirdi. Vatandaşların bu önlemlere uyum sağlaması, hem bireysel sağlık hem de toplum sağlığının korunması açısından temel bir gereklilik olarak değerlendiriliyor.",
-    "Solunum yolu enfeksiyonu belirtileri gösteren kişilerin izlemesi gereken yollar hakkında da bilgilendirme yapıldı. Bakanlık, özellikle yüksek risk grubunda yer alan bireylerin vakit kaybetmeden tıbbi değerlendirmeden geçmesinin hayati önem taşıdığını belirtti. Bu kişilerin, durumlarının ciddiyetine göre derhal antiviral tedaviye başlamaları gerekebileceği ifade edildi.",
-    "Aşılanma sürecinin hala devam ettiğini belirten yetkililer, geç kalınmadığının altını çizdi. Grip, COVID-19 ve RSV'ye karşı yapılan aşıların, ciddi hastalık tabloları ve komplikasyonlara karşı en etkili koruma yöntemi olduğu hatırlatıldı. Mevcut yönergeler doğrultusunda, virüslerin yoğun olarak dolaşımda olduğu bu dönemde dahi aşı yaptırılması tavsiye ediliyor."
-   ],
-   "n": [
-    "Artan solunum yolu enfeksiyonlarına karşı alınması gereken güncel koruyucu önlemleri içerir.",
-    "Yüksek risk grubundaki bireylerin tıbbi süreçlerde izlemesi gereken adımları açıklar.",
-    "Aşılanmanın hastalıkların ağır seyretmesini önlemedeki kritik rolünü vurgular."
-   ],
-   "t": "2026-12-29T07:09:23.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/loimoxis-xeimonas.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1hddj9"
-   ]
-  },
-  {
-   "id": "gn-11oa63p",
-   "kat": "Güney",
-   "b": "Limasol-Saita Otoyolunda Yol Çalışmaları Nedeniyle Şerit Kapatılacak",
-   "s": "Güney Kıbrıs'ta Limasol-Saita otoyolunun belirli bir kesiminde yapılacak yol çizgi çalışmaları nedeniyle trafik akışında geçici düzenlemelere gidilecek.",
-   "p": [
-    "Limasol-Saita otoyolunun, \"Spiros Kiprianu\" Spor Merkezi çıkışı ile Palodia kavşağı çıkışı arasında kalan kısmında yol çalışmaları gerçekleştirilecek. Bu çalışmalar aynı zamanda bölgedeki komşu yol ağını da kapsayacak.",
-    "Yol yüzeyine yatay işaretleme uygulamalarının yapılacağı bu çalışmalar, bugün sabah saat 09:00 ile 11:00 saatleri arasında yürütülecek. Ekipler, belirtilen zaman dilimi içerisinde belirlenen güzergahlarda faaliyet gösterecek.",
-    "Otoyol üzerindeki uygulama sırasında, Saita istikametine giden araçların kullandığı şeritlerden biri yaklaşık 400 metre boyunca trafiğe kapatılacak. Trafik akışı, yerleştirilen uygun yol işaretlemeleri aracılığıyla yan şeride aktarılacak.",
-    "Bölgedeki ikincil yol ağında ise ihtiyaca göre geçici trafik düzenlemeleri hayata geçirilecek. Bu süreçte sürücülerin doğru şekilde yönlendirilmesi için uygun yol işaretlemeleri kullanılacak.",
-    "Söz konusu trafik düzenlemelerinin, Palodia kavşağından Limasol yönüne doğru otoyola giriş yapan şeritteki trafik akışını geçici olarak etkilemesi öngörülüyor. Sürücülerin bu bölgedeki geçici kısıtlamalara karşı dikkatli olması bekleniyor."
-   ],
-   "n": [
-    "Sürücülerin trafik yoğunluğundan etkilenmemek için güzergah planlaması yapması gerekiyor.",
-    "Palodia kavşağı üzerinden Limasol yönüne giriş yapacak araçların geçici gecikmelerle karşılaşabileceği öngörülüyor."
-   ],
-   "t": "2026-12-29T07:08:15.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/autokinitodromos-peripoliko-1-4.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-11oa63p"
-   ]
-  },
-  {
-   "id": "gn-fl85nt",
-   "kat": "Güney",
-   "b": "Limasol-Saitta Otoyolunda Yol Çalışması Nedeniyle Şerit Kapatılacak",
-   "s": "Güney Kıbrıs'ta Limasol-Saitta otoyolunun belirli bir bölümünde gerçekleştirilecek yol çizgisi çalışmaları nedeniyle trafik akışında düzenlemelere gidilecek.",
-   "p": [
-    "Limasol ile Saitta arasındaki otoyolda bugün yol çalışması gerçekleştirilecek. Çalışmalar, \"Spyros Kyprianou\" Spor Merkezi çıkışından Palodia kavşağı çıkışına kadar olan bölümde ve çevredeki yol ağında yapılacak.",
-    "Söz konusu yol çizgisi uygulama çalışmaları, sabah saat 09:00 ile 11:00 arasında yürütülecek. Ekipler bu süre zarfında yol yüzeyine yatay işaretlemeler yapacak.",
-    "Otoyol üzerindeki çalışmalar sırasında, Saitta yönündeki trafik akışında yaklaşık 400 metre uzunluğundaki bir şerit trafiğe kapatılacak. Sürücüler bu bölümde uygun trafik işaretlemeleri kullanılarak yan şeride yönlendirilecek.",
-    "Ana yolun yanı sıra, çevredeki ikincil yol ağında da duruma göre geçici trafik düzenlemeleri uygulanacak. Bu düzenlemeler sırasında gerekli trafik işaretlemeleri kullanılmaya devam edilecek.",
-    "Yapılan düzenlemelerin, Palodia kavşağından otoyola giriş yapan ve Limasol yönüne ilerleyen araçların trafiğini geçici olarak etkilemesi bekleniyor. Sürücülerin bu bölgelerde dikkatli olması isteniyor."
-   ],
-   "n": [
-    "Limasol-Saitta güzergahını kullanan sürücülerin trafik yoğunluğuna karşı önlem alması gerekiyor.",
-    "Belirli saatler arasında şerit kapatılması nedeniyle alternatif güzergahlar veya dikkatli sürüş önem taşıyor.",
-    "Palodia kavşağındaki girişlerin etkilenmesi, bölgedeki ulaşım planlamasını değiştirebilir."
-   ],
-   "t": "2026-12-29T07:06:29.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/07/astinomia.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-fl85nt"
    ]
   }
  ]
