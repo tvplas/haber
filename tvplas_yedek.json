@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-30T19:05:44.343Z",
+ "guncel": "2026-12-30T19:28:20.736Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-16mz196",
+   "kat": "Güney",
+   "b": "Lefkoşa Üniversitesi'ne siber saldırı: Şifrelerin ele geçirilmiş olma ihtimali var",
+   "s": "Lefkoşa Üniversitesi'ne düzenlenen siber saldırı sonucunda eğitim platformu Blackboard'daki şifrelerin dijital izlerinin çalındığı doğrulandı.",
+   "p": [
+    "Lefkoşa Üniversitesi, son günlerde devam eden yoğun bir siber saldırı ile karşı karşıya kaldı. Üniversite sistemlerine ve verilerine yetkisiz erişim sağlandığı resmi olarak doğrulanırken, bu veriler arasında eğitim platformu Blackboard'a ait şifrelerin dijital izlerinin (password hashes) bulunduğu belirtildi.",
+    "Öğrenci grubu Protoporia, sosyal medya üzerinden yaptığı açıklamada öğrencileri kişisel hesaplarının güvenliği konusunda uyardı. Üniversite sistemlerinde kullanılan şifrelerin başka platformlarda da kullanılması durumunda, bu hesapların büyük risk altında olduğu vurgulandı.",
+    "Yapılan açıklamada, \"Eğer üniversite dışında bir hesapta, Lefkoşa Üniversitesi'nde kullandığınız veya kullandığınız aynı şifreyi kullanıyorsanız, diğer hesaptaki şifrenizi derhal değiştirin\" ifadelerine yer verildi. Öğrencilere özellikle kişisel e-posta adresleri, bankacılık ve finansal hizmetler ile işveren veya diğer kurumlardaki hesaplarına öncelik vermeleri çağrısında bulunuldu.",
+    "Üniversite yönetimi, olayın boyutunun araştırılmaya devam ettiğini bildirdi. Aynı şifrenin birden fazla serviste kullanılmasının, yetkisiz erişim riskini ciddi oranda artırdığına dikkat çekildi. Ayrıca öğrencilerin, üniversite temsilcisi veya tanıdıkları gibi davranan kişilerden gelen ikna edici mesajlara karşı dikkatli olmaları gerektiği belirtildi.",
+    "Üniversite hesaplarına ilişkin özel talimatların ilerleyen günlerde paylaşılacağı açıklandı. Sistemleri korumak ve saldırıyı sınırlamak amacıyla alınan önlemler nedeniyle bazı hizmetlerde kesintiler yaşanabileceği ifade edildi. Sınav dönemine denk gelen bu durumun yarattığı huzursuzluğun anlaşıldığı ve öğrencilerin sonraki adımlar konusunda bilgilendirilmeye devam edileceği kaydedildi."
+   ],
+   "n": [
+    "Öğrencilerin kişisel verilerinin ve finansal hesaplarının korunması için acil şifre değişikliği yapılması hayati önem taşıyor.",
+    "Siber saldırıların üniversite gibi eğitim kurumlarında sınav dönemine denk gelmesi, akademik süreçlerin aksama riskini beraberinde getiriyor.",
+    "Aynı şifrelerin farklı platformlarda kullanılması, tek bir siber saldırının zincirleme bir güvenlik ihlaline dönüşmesine neden oluyor."
+   ],
+   "t": "2026-12-30T19:09:25.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/04/hackers_ID_837685-1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-16mz196"
+   ]
+  },
+  {
+   "id": "gn-1nldmx4",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Oturma İzni Yenileme Süreçlerinde Değişikliğe Gidildi",
+   "s": "Rum Yönetimi Göç Dairesi, üçüncü ülke vatandaşlarının belirli oturma izni kategorileri için yenileme başvurularının artık iznin son gününe kadar elektronik ortamda yapılabileceğini duyurdu.",
+   "p": [
+    "Rum Yönetimi Göç Dairesi, üçüncü ülke vatandaşlarına yönelik belirli oturma izni kategorilerinin yenilenme süreçlerinde önemli değişiklikler yaptı. İşverenler ve Sanayiciler Federasyonu (OEB) tarafından paylaşılan bilgilere göre, elektronik ön kontrol başvuruları artık iznin geçerlilik süresinin son gününe kadar yapılabilecek.",
+    "Bu yeni düzenleme ile birlikte, daha önce uygulanan ve başvuruların iznin sona ermesinden önceki 30 gün içinde yapılması gerektiğini öngören kısıtlama tamamen kaldırıldı. Böylece ilgililer, başvuru süreci için daha geniş bir zaman dilimine sahip oldu.",
+    "Belirlenen oturma izni kategorileri için şahsen başvuru imkanı ise artık tamamen sona erdi. Yenileme işlemleri için fiziksel olarak müracaat etme seçeneği kaldırıldı ve süreç tamamen dijital ortama taşınmış oldu.",
+    "Ancak bazı istisnai durumlar için şahsen başvuruya izin verilmeye devam edilecek. İzin süresi dolmadan önce elektronik başvuru yapmaya çalışan ancak sistemde teknik sorunlarla karşılaşanlar veya diğer hükümet birimlerindeki gecikmeler nedeniyle dijital başvuru yapamayanlar bu istisnadan yararlanabilecek.",
+    "Yenileme başvurusunun zamanında yapılmaması, mevcut iznin sona ermesinin ardından yasal ikamet hakkının kaybedilmesi anlamına gelecek. Bu nedenle ilgililerin, elektronik süreçte yaşanabilecek olası sorunların önüne geçebilmek adına başvurularını erkenden tamamlamaları istendi.",
+    "Elektronik hizmetlerin kullanımıyla ilgili rehberlik ve destek almak isteyenler, Göç Dairesi ile 22308699 ve 22308697 numaralı telefonlar üzerinden iletişime geçebilecek. Ayrıca marestis@md.mip.gov.cy ve eachilleos@md.mip.gov.cy e-posta adresleri üzerinden de destek sağlanacak.",
+    "Göç Dairesi tarafından hazırlanan ve yayımlanan resmi duyurunun hem Yunanca hem de İngilizce dillerinde hazır bulunduğu ve ilgililerin erişimine sunulduğu belirtildi."
+   ],
+   "n": [
+    "Yabancı uyrukluların oturma izni yenileme süresi genişletilerek başvuru kolaylığı sağlandı.",
+    "Başvuru sürecinin dijitalleşmesiyle birlikte şahsen müracaat zorunluluğu belirli kategoriler için kaldırıldı.",
+    "Zamanında başvuru yapmayan kişilerin yasal ikamet haklarını kaybetme riski olduğu hatırlatıldı."
+   ],
+   "t": "2026-12-30T19:05:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581714/oeb_19426.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1nldmx4"
+   ]
+  },
+  {
+   "id": "gh-xmkx12",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs Dışişleri Bakanı Kombos'tan ABD'nin Doğu Akdeniz yasasına destek",
+   "s": "Kıbrıs Dışişleri Bakanı Constantinos Kombos, ABD'de yürürlüğe giren Doğu Akdeniz Geçit Yasası'nı iki ülke arasındaki stratejik ilişkilerde önemli bir dönüm noktası olarak nitelendirdi.",
+   "p": [
+    "Kıbrıs Dışişleri Bakanı Constantinos Kombos, Amerika Birleşik Devletleri'nde Doğu Akdeniz Geçit Yasası'nın resmen yürürlüğe girmesini memnuniyetle karşıladığını açıkladı. Kombos, sosyal medya platformu X üzerinden yaptığı paylaşımda, bu gelişmenin Kıbrıs ile ABD arasındaki stratejik ilişkiler açısından kritik bir aşama olduğunu vurguladı.",
+    "Bakan Kombos, söz konusu yasal düzenlemenin temelinin 2019 yılında kabul edilen Doğu Akdeniz Güvenlik ve Enerji Ortaklığı Yasası'na dayandığını belirtti. Yeni yasanın, Doğu Akdeniz bölgesinin ABD'nin stratejik öncelikleri arasındaki yerini daha da güçlendirdiğine dikkat çekti.",
+    "Yeni yasanın 3+1 iş birliği formatına yeni bir ivme kazandıracağını ifade eden Kombos, bu gelişmenin enerji ve bağlantısallık alanlarında yeni fırsatlar doğuracağını belirtti. Bu kapsamda, Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru'nun yanı sıra savunma ve güvenlik alanlarında da iş birliği olanaklarının genişleyeceğini kaydetti.",
+    "Kombos, yasayı Kıbrıs Cumhuriyeti'ne duyulan güçlü bir iki partili güvenin ifadesi olarak tanımladı. Ülkesinin artan jeopolitik önemine ve Doğu Akdeniz'deki rolüne vurgu yapan Bakan, bu yasal düzenlemenin bölgede barış, istikrar ve refahın tesis edilmesine katkı sağlamasını beklediğini ifade etti."
+   ],
+   "n": [
+    "ABD'nin bölgedeki stratejik önceliklerini yeniden tanımlayarak Kıbrıs'ın jeopolitik konumuna verdiği önemi teyit ediyor.",
+    "Enerji, savunma ve ekonomik koridor projeleri üzerinden Kıbrıs'ın uluslararası iş birliği ağındaki rolünü güçlendiriyor.",
+    "3+1 formatındaki bölgesel diplomasiyi destekleyerek Doğu Akdeniz'de istikrar arayışlarına yeni bir yasal zemin kazandırıyor."
+   ],
+   "t": "2026-12-30T18:57:30.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.THbWbVW59pebS1m4iLpovQ&pid=News",
+   "gk": "Fotoğraf: UA.NEWS",
+   "u": [
+    "xmkx12"
+   ]
+  },
   {
    "id": "gn-1jks1kx",
    "kat": "Güney",
@@ -143,6 +216,28 @@
    ]
   },
   {
+   "id": "gh-1dz6wgj",
+   "kat": "Kıbrıs",
+   "b": "Kıbrıs Türk Yelken, Motor ve Kürek Federasyonu'nda yeni dönem",
+   "s": "Kıbrıs Türk Yelken, Motor ve Kürek Federasyonu'nun Olağan Genel Kurulu'nda yeni yönetim kurulu ve diğer kurullar belirlendi.",
+   "p": [
+    "Kıbrıs Türk Yelken, Motor ve Kürek Federasyonu, 30 Aralık 2026 tarihinde Olağan Genel Kurul toplantısını gerçekleştirdi. Söz konusu toplantıda federasyonun önümüzdeki iki yıllık sürecini yönetecek olan yeni yönetim ve kurulların seçimi yapıldı.",
+    "Federasyon Başkanı Mehmet Salih Havalı, genel kurul sürecine ilişkin detayları paylaştı. Havalı, toplantı kapsamında öncelikle federasyonun geçmiş dönemine ait faaliyet raporlarının ve mali raporların görüşüldüğünü belirtti.",
+    "Yapılan görüşmelerin ardından her iki raporun da genel kurul üyeleri tarafından aklanmasıyla birlikte seçim aşamasına geçildi. Mehmet Salih Havalı, bu süreçle birlikte iki yıllık yeni çalışma döneminin resmi olarak başladığını ifade etti.",
+    "Gerçekleştirilen seçimler sonucunda federasyonun yeni yönetim kurulu ve diğer kurulları belirlenerek görev dağılımı yapıldı. Federasyon yönetimi, önümüzdeki iki yıl boyunca yelken, motor ve kürek sporlarının geliştirilmesi için çalışmalarını sürdürecek."
+   ],
+   "n": [
+    "Federasyonun önümüzdeki iki yıllık stratejik planlaması ve yönetim kadrosu netleşmiş oldu.",
+    "Mali ve idari raporların aklanmasıyla federasyonun yeni dönem faaliyetleri için hukuki ve idari süreç tamamlandı."
+   ],
+   "t": "2026-12-30T18:10:38.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.YYGzLK1WgtO-_FWi8f5lPw&pid=News",
+   "gk": "Fotoğraf: BRT",
+   "u": [
+    "1dz6wgj"
+   ]
+  },
+  {
    "id": "gn-1nehztp",
    "kat": "Güney",
    "b": "Baf'ta Barajlar Doluyor: Pomos'un Ardından Argaka Barajı'nın Taşması Bekleniyor",
@@ -213,6 +308,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1ri4tbz"
+   ]
+  },
+  {
+   "id": "gh-n7aqxf",
+   "kat": "Kıbrıs",
+   "b": "Doğa Koleji Öğrenci Meclisi'nden ihtiyaç sahiplerine yeni yıl desteği",
+   "s": "Doğu Akdeniz Doğa Koleji Öğrenci Meclisi, yeni yıl öncesinde düzenlediği sosyal sorumluluk projesiyle ihtiyaç sahiplerine yardım eli uzattı.",
+   "p": [
+    "Doğu Akdeniz Doğa Koleji Öğrenci Meclisi, yeni yıl öncesinde anlamlı bir sosyal sorumluluk projesine imza attı. Öğrenciler, ihtiyaç sahibi vatandaşlara destek olmak amacıyla kapsamlı bir yardım çalışması gerçekleştirdi.",
+    "Proje kapsamında öğrenciler tarafından özenle hazırlanan yardım paketleri ve çocuk kıyafetleri bir araya getirildi. Hazırlanan tüm malzemeler, ihtiyaç sahiplerine ulaştırılmak üzere Sosyal Hizmetler Dairesi’ne teslim edildi.",
+    "Doğa Koleji tarafından yapılan açıklamada, bu çalışmanın temel amacının paylaşma, dayanışma ve yardımlaşma bilincini güçlendirmek olduğu vurgulandı. Öğrencilerin bu süreçte toplumsal sorumluluk bilincine önemli katkılar sağladığı belirtildi.",
+    "Yeni yıl öncesinde gerçekleştirilen bu girişim, toplumda dayanışma duygusunu pekiştiren örnek bir davranış olarak öne çıktı. Öğrencilerin hazırladığı yardımların ihtiyaç sahiplerine ulaştırılmasıyla anlamlı bir dayanışma örneği sergilenmiş oldu."
+   ],
+   "n": [
+    "Gençlerin toplumsal sorumluluk bilincinin gelişmesine katkı sağlar.",
+    "İhtiyaç sahibi ailelere ve çocuklara yeni yıl öncesinde destek olunmasını sağlar.",
+    "Toplumda dayanışma ve yardımlaşma kültürünün yaygınlaşmasına öncülük eder."
+   ],
+   "t": "2026-12-30T17:36:23.000Z",
+   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/tak-doga-koleji-ogrenci-meclisinden-ihtiyac-sahiplerine-destek-3-01.jpeg",
+   "gk": "Fotoğraf: Kıbrıs Gazetesi",
+   "u": [
+    "n7aqxf"
    ]
   },
   {
@@ -353,6 +471,30 @@
    ]
   },
   {
+   "id": "gh-1evz93",
+   "kat": "Kıbrıs",
+   "b": "KKTC'de kurulan yeni hükümet Rum basınında geniş yer buldu",
+   "s": "KKTC'de göreve başlayan yeni CTP-TDP hükümeti, Rum basınında Kıbrıs sorunu ve yeni geçiş kapıları üzerinden değerlendiriliyor.",
+   "p": [
+    "KKTC'de kurulan yeni CTP-TDP hükümeti, Rum basınında geniş yankı uyandırdı. Alithia gazetesi, gelişmeyi “İncirli’den Erhürman ile Kıbrıs Sorununda Ortak Çizgi… İşgal Bölgelerinde Yeni CTP-TDP Hükümeti Göreve Başladı” başlığıyla okuyucularına duyurdu.",
+    "Haberde, Başbakan Sıla Usar İncirli’nin, Cumhurbaşkanı Tufan Erhürman ile Kıbrıs sorununda ortak bir çizgide hareket ettiği vurgulandı. İncirli’nin yeni geçiş kapılarının açılmasına yönelik verdiği destek, Rum tarafının dikkatini çeken temel unsurlar arasında yer aldı.",
+    "CTP’nin iktidara dönüşünün Kıbrıs Türk toplumunda yeni oluşumları beraberinde getireceği ifade edilirken, İncirli ve Erhürman arasındaki koordinasyonun Rum hükümeti tarafından yakından takip edildiği belirtildi. Yeni hükümette yer alan her iki partinin de federal çözümü desteklemesi, Güven Yaratıcı Önlemler’in (GYÖ) uygulanabilirliği açısından kritik bir nokta olarak değerlendirildi.",
+    "Yeni hükümetin Türkiye ile ekonomik iş birliği çerçevesini belirlemek amacıyla ön görüşmelere başladığı bilgisi de haberde paylaşıldı. Bu süreç, hükümetin hem iç hem de dış politikadaki önceliklerini şekillendirme çabası olarak görüldü.",
+    "Diğer Rum gazeteleri de yeni hükümete geniş yer ayırdı. Fileleftheros “Geçiş Kapılarıyla İlgili Memnuniyet… Sıla Usar İncirli’den Erhürman ile Tam Koordinasyon” başlığını kullanırken, Haravgi “İncirli ile Erhürman’dan Kıbrıs Sorununda Tam Koordinasyon” ifadesine yer verdi. Politis gazetesi ise hükümetin kabine yapısına odaklanarak “İncirli’nin ‘Bakanlar Kurulu’nda 5 Kadın” başlığını tercih etti."
+   ],
+   "n": [
+    "Yeni hükümetin Kıbrıs sorununa bakış açısının bölgedeki diplomatik süreçleri etkileme potansiyeli taşıması.",
+    "İki taraf arasındaki geçiş kapıları ve Güven Yaratıcı Önlemler konusundaki olası gelişmelerin günlük yaşama etkisi.",
+    "Türkiye ile yürütülecek ekonomik iş birliği görüşmelerinin KKTC'nin gelecek dönem politikalarına yansımaları."
+   ],
+   "t": "2026-12-30T17:18:00.000Z",
+   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/4988e71f-885f-4c9d-ae00-b82d359cc2a5.png",
+   "gk": "Fotoğraf: Kıbrıs Manşet",
+   "u": [
+    "1evz93"
+   ]
+  },
+  {
    "id": "gn-1vjab00",
    "kat": "Güney",
    "b": "Guterres’in veda raporu Kıbrıs müzakerelerindeki yakınlaşmaları güvence altına alıyor",
@@ -489,6 +631,28 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1f4mzyo"
+   ]
+  },
+  {
+   "id": "gh-wo8yff",
+   "kat": "Kıbrıs",
+   "b": "İzmir Kiraz'da Kıbrıs gazisi İsmail Yılmazoğlu son yolculuğuna uğurlandı",
+   "s": "İzmir'in Kiraz ilçesinde yaşayan Kıbrıs gazisi İsmail Yılmazoğlu, düzenlenen törenin ardından toprağa verildi.",
+   "p": [
+    "İzmir'in Kiraz ilçesinde ikamet eden Kıbrıs gazisi İsmail Yılmazoğlu hayatını kaybetti. Yılmazoğlu'nun vefatı, ailesi ve sevenleri arasında büyük bir üzüntüye neden oldu.",
+    "Merhum gazi için Kiraz ilçesinde bir cenaze töreni düzenlendi. Törene katılanlar, Yılmazoğlu'nu son yolculuğunda yalnız bırakmadı.",
+    "Düzenlenen askeri ve dini törenin ardından İsmail Yılmazoğlu'nun naaşı, dualar eşliğinde toprağa verildi. Sevenleri, gaziye karşı son görevlerini yerine getirmenin hüznünü yaşadı.",
+    "Kıbrıs Barış Harekâtı'nda gösterdiği kahramanlıkla bilinen Yılmazoğlu, ilçedeki gaziler camiasının önemli isimlerinden biriydi. Yılmazoğlu'nun vefatı, bölgedeki gazi dernekleri ve vatandaşlar tarafından derin bir teessürle karşılandı."
+   ],
+   "n": [
+    "Kıbrıs Barış Harekâtı'na katılmış bir gazinin vefatı, toplumsal hafızanın korunması açısından önem taşımaktadır.",
+    "Yerel düzeyde düzenlenen cenaze törenleri, şehit ve gazi ailelerine gösterilen vefa duygusunun bir yansımasıdır."
+   ],
+   "t": "2026-12-30T16:32:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.HvFakgHJMLWbzAhU7dnr7g&pid=News",
+   "gk": "Fotoğraf: N Haber İzmir",
+   "u": [
+    "wo8yff"
    ]
   },
   {
@@ -5051,173 +5215,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-brmaru"
-   ]
-  },
-  {
-   "id": "gh-yejay4",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de CTP-TDP Koalisyon Kabinesi Cumhurbaşkanı Erhürman'a Sunuldu",
-   "s": "KKTC'de hükümeti kurmakla görevlendirilen CTP Genel Başkanı Sıla Usar İncirli, TDP ile kurulan koalisyonun kabinesini Cumhurbaşkanı Tufan Erhürman'a sundu.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'nde yürütülen hükümet kurma çalışmalarında kritik aşamaya gelindi. Hükümeti kurma görevini üstlenen Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, yeni kabine listesini Cumhurbaşkanı Tufan Erhürman'a takdim etti.",
-    "Yeni hükümet yapısı CTP ile Toplumcu Demokrasi Partisi (TDP) ortaklığıyla oluşturuldu. Başbakan Sıla Usar İncirli tarafından sunulan liste, iki partinin uzlaştığı koalisyon kabinesini kapsıyor.",
-    "Kabinenin Cumhurbaşkanlığına sunulmasının ardından bakanlıklarda devir teslim törenlerinin yapılması bekleniyor. Devir teslim süreçlerinin tamamlanmasıyla birlikte hükümet programının 4 Ocak'ta Meclis kürsüsünden okunması hedefleniyor.",
-    "Meclis sürecinin ardından yeni koalisyon hükümeti için oylama aşamasına geçilecek. Planlanan takvime göre, hükümet programının okunmasını takiben 9 Ocak tarihinde güven oylaması gerçekleştirilecek."
-   ],
-   "n": [
-    "KKTC'de CTP ve TDP ortaklığıyla yeni bir koalisyon hükümeti kurulması için kabine oluşturuldu.",
-    "Yeni hükümet programının 4 Ocak'ta Meclis'te okunması, güven oylamasının ise 9 Ocak'ta yapılması planlanıyor."
-   ],
-   "t": "2026-12-29T20:07:48.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.uV9K4fTjq2Sxd1DnF9NSog&pid=News",
-   "gk": "Fotoğraf: Takvim",
-   "u": [
-    "yejay4"
-   ]
-  },
-  {
-   "id": "gn-1ibma0w",
-   "kat": "Güney",
-   "b": "Joker çekilişinde 6.600.000 euroluk büyük ikramiye için şanslı numaralar belli oldu",
-   "s": "Güney Kıbrıs'ta düzenlenen Joker çekilişinde 6.600.000 euroluk büyük ödül için kazanan numaralar açıklandı.",
-   "p": [
-    "Allwyn OPAP tarafından düzenlenen Joker şans oyununun 29 Aralık 2026 Salı tarihli çekilişi bu akşam gerçekleştirildi. Yapılan çekiliş sonucunda, bir veya birden fazla talihlinin paylaşacağı toplam 6.600.000 euroluk büyük ikramiye tutarı belirlendi.",
-    "Çekiliş kapsamında belirlenen şanslı numaralar 9, 20, 29, 41 ve 43 olarak açıklandı. Şans oyunu tutkunları tarafından merakla beklenen bu numaralar, büyük ödülün sahibi olup olmadığını öğrenmek isteyen katılımcılar için duyuruldu.",
-    "Joker çekilişleri, Güney Kıbrıs genelinde geniş bir katılımcı kitlesi tarafından takip ediliyor. Büyük ikramiyenin devretmesi veya kazanılması durumunda, bir sonraki çekilişin ödül miktarı da oyunun kuralları çerçevesinde yeniden güncelleniyor.",
-    "Daha önceki çekilişlerde, Güney Kıbrıs'ta bir talihlinin 100.000 euro kazandığı ve çekilişin büyük ikramiyesinin bir sonraki aşamaya devrettiği kaydedilmişti. 29 Aralık tarihli bu çekilişle birlikte, 6.600.000 euroluk ödül havuzu için süreç tamamlanmış oldu."
-   ],
-   "n": [
-    "Büyük ikramiye kazanan numaraların açıklanması, şans oyunu katılımcıları için bilet kontrolü yapma imkanı sağlıyor.",
-    "Çekiliş sonuçları, Güney Kıbrıs'taki oyunseverlerin ikramiye takibi açısından önem taşıyor."
-   ],
-   "t": "2026-12-29T20:05:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/tzoker-2.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1ibma0w"
-   ]
-  },
-  {
-   "id": "gn-11izi4n",
-   "kat": "Güney",
-   "b": "Yannakis Yannaki'nin ONEK'teki görevine son verildi: Emeklilik haklarını kaybetti",
-   "s": "Kıbrıs Gençlik Teşkilatı (ONEK), sahte belge kullanımı nedeniyle hapis cezası alan eski Gönüllülük Komiseri Yannakis Yannaki'nin işine son verdi.",
-   "p": [
-    "Kıbrıs Gençlik Teşkilatı'nın (ONEK) yeni Yönetim Kurulu, eski Gönüllülük Komiseri Yannakis Yannaki'nin iş akdinin feshedilmesine oybirliğiyle karar verdi. Bu karar, Yannaki'nin hapis cezası almasının ardından yürütülen disiplin sürecinin resmi olarak tamamlandığı anlamına geliyor. Söz konusu karar, Kasım ayı sonunda yapılan Yönetim Kurulu toplantısında, kurumun hukuk danışmanının değerlendirmelerinin ardından alındı ve Yannaki'nin avukatına tebliğ edildi.",
-    "Yannaki'nin işine son verilmesi, kurumdaki hizmetiyle bağlantılı tüm emeklilik haklarının ve yan hakların kaybını da beraberinde getiriyor. Kararın, Demokratik Seferberlik Partisi'nden (DISY) gelen Yönetim Kurulu üyesinin de desteğiyle oybirliğiyle alınması dikkat çekti. Disiplin süreci, Yannaki'nin cezai hüküm giymesinin ardından başlatılmış, ancak önceki Yönetim Kurulu'ndaki istifalar nedeniyle yaşanan idari boşluk süreci geciktirmişti.",
-    "Lefkoşa Bölge Mahkemesi, 11 Eylül 2025 tarihinde Yannakis Yannaki'yi, işe alım sürecinde sunduğu sahte resmi belgeler nedeniyle üç yıl hapis cezasına çarptırmıştı. Yannaki, İnşaat Mühendisliği alanında sahte bir üniversite diploması ve tahrif edilmiş bir lise diploması kullanmaktan suçlu bulunmuştu. 1996 yılında ONEK'te çalışmaya başlayan Yannaki, 2008 yılında Gençlik Memuru olarak kadroya alınmış, 2013 yılında ise dönemin Rum Yönetimi Başkanı Nikos Anastasiadis tarafından Gönüllülük ve Sivil Toplum Kuruluşları Komiseri olarak atanmıştı.",
-    "Olayın 2021 yılında ortaya çıkmasının ardından Yannaki, Komiserlik görevinden istifa etmiş ve ONEK'teki görevinden uzaklaştırılarak maaşının yüzde 50'sini almaya başlamıştı. Bu ödeme, Eylül 2025'te hapis cezasının kesinleşmesine kadar devam etti. Denetim Dairesi de daha önce bir rapor hazırlayarak sürecin uzamasına dikkat çekmiş ve yeni Yönetim Kurulu'nu işlemleri tamamlamaya çağırmıştı.",
-    "Halen cezasını çeken Yannaki, şu anda kapalı ve açık cezaevinden sonraki üçüncü aşama olan Mahkumlar İçin Rehberlik ve Kurum Dışı İstihdam Merkezi'nde bulunuyor. Yannaki'nin 2027 yılının başlarından itibaren elektronik izleme yöntemiyle şartlı tahliye talebinde bulunma hakkı kazanması bekleniyor."
-   ],
-   "n": [
-    "Kamu görevlilerinin sahte belgelerle istihdam edilmesi ve bu durumun yarattığı hukuki sonuçların kamuoyuyla paylaşılması.",
-    "Disiplin süreçlerinin ve emeklilik haklarının, işlenen suçlar karşısındaki hukuki yaptırım gücünün örneklendirilmesi."
-   ],
-   "t": "2026-12-29T19:38:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581480/ghiannakis_ghiannaki_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-11izi4n"
-   ]
-  },
-  {
-   "id": "gn-16si6tg",
-   "kat": "Güney",
-   "b": "Kayıp subay Tasos Markou'nun oğlu infaz iddiasının araştırılmasını istedi",
-   "s": "Kayıp subay Tasos Markou'nun oğlu Paris Markou, babasının bir Türk askeri tarafından infaz edildiği iddiasının soruşturulması için Kayıp Şahıslar Komitesi'ne çağrıda bulundu.",
-   "p": [
-    "Kayıp subay Tasos Markou'nun oğlu Paris Markou, Salı günü yaptığı açıklamada, bir Kıbrıslı Türk gazetecinin babasının bir Türk askeri tarafından infaz edildiğine dair öne sürdüğü iddianın araştırılmasını talep etti. Paris Markou, aynı zamanda babasının 1963 yılında bir Türk ordu doktorunun ailesinin öldürülmesinden sorumlu olduğu yönündeki suçlamaları kesin bir dille reddetti.",
-    "Paris Markou, Kayıp Şahıslar Komitesi'nden (CMP) ve Kıbrıslı Türk yetkililerden, söz konusu gazetecinin kaynaklarını açıklamasını ve elindeki kanıtları sunmasını sağlamalarını istedi. Gazeteci, X platformunda yaptığı paylaşımda Tasos Markou'nun 'suçlarının bedelini bir Türk askeri tarafından infaz edilerek ödediğini' iddia etmişti. Paris Markou, bu iddianın babasının infaz edildiğini kanıtlamadığını ancak mutlaka araştırılması gereken bir bilgi olduğunu vurguladı.",
-    "Gazeteci ayrıca Tasos Markou'nun Aralık 1963'te Lefkoşa'da Türk askeri doktor Nihat İlhan'ın eşi ve üç çocuğunun öldürülmesine karıştığını öne sürdü. Paris Markou, bu suçlamanın tamamen asılsız olduğunu belirterek, '1963 ile 1974 yılları arasındaki dönemden Tasos Markou'yu sorumlu gösteren tek bir birincil tarihi belge nerede?' sorusunu yöneltti.",
-    "Markou, Kıbrıslı Türk lider Rauf Denktaş'ın Mart 1964'te Birleşmiş Milletler Güvenlik Konseyi'ne gönderdiği mektupta cinayetlerden bahsedildiğini ancak babasının isminin geçmediğini hatırlattı. Ayrıca Nihat İlhan'ın 2007 yılındaki bir basın toplantısında EOKA'yı genel ifadelerle suçladığını ancak yine babasının adını anmadığını ifade etti. Paris Markou'ya göre, babasını hedef alan suçlamalar olaydan 43 yıl sonra, Mart 2007'de Kıbrıs Türk basınında, ismi açıklanmayan eski bir TMT komutanının iddialarına dayandırılarak ortaya atıldı.",
-    "Paris Markou, 2007 yılında Politis gazetesinde yayımlanan ve Tuğgeneral Savvas Sielis'in Tasos Markou'nun olaylarla hiçbir ilgisi olmadığını belirttiği makaleye atıfta bulundu. Aynı makalede, eski Başsavcı Mihalakis Triantafillidis'in, Markou'nun Kıbrıslı Türk sivilleri nasıl koruduğunu anlattığına dikkat çekti. Ayrıca 2024 yılında Kıbrıslı Türk gazeteci Şener Levent'in, Markou'nun Kıbrıslı Türk esirleri zarar görmeden serbest bıraktığını ve 'Ben kasap değilim, ben askerim' dediğini aktardığı yazısını hatırlattı.",
-    "Benzer suçlamaların geçen yılın Eylül ayında da gündeme geldiğini belirten Paris Markou, babasının Mia Milia'daki (Haspolat) yeni arama çalışmaları sürerken bu iddiaların neden tekrar ortaya atıldığını sorguladı. Kayıp Şahıslar Komitesi'nin Rum üyesi Leonidas Pantelides ise bölgedeki geçiş noktası çalışmalarının arama faaliyetlerini engellemeyeceğini açıkladı.",
-    "Tasos Markou, Ağustos 1974'teki Türk harekatının ikinci aşamasında Mia Milia cephesinde görev yapan bir Milli Muhafız Ordusu binbaşısıydı. Askerlerinin geri çekilmesini sağlamak için geride kalacağını söylediği ve genelkurmay ile son temasını 15 Ağustos öğleden sonra kurduğu biliniyor. O dönemde altı yaşında olan ve daha sonra babasının izinden giderek orduya katılan Paris Markou, 'İntikam peşinde değiliz, tüm kayıpların akıbetine dair gerçeğin tamamını talep ediyoruz' dedi."
-   ],
-   "n": [
-    "Kayıp şahıslar dosyalarının, geçmişe dair asılsız suçlamalarla manipüle edilme riskini gözler önüne seriyor.",
-    "1963-1974 dönemi olaylarına dair tarihsel gerçeklerin, tarafların iddiaları yerine belgelere dayandırılmasının önemini vurguluyor.",
-    "Kayıp yakınlarının, sevdiklerinin akıbetini öğrenme mücadelesinde karşılaştıkları dezenformasyon süreçlerine ışık tutuyor."
-   ],
-   "t": "2026-12-29T19:05:50.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/b_tasos_markou.png",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-16si6tg"
-   ]
-  },
-  {
-   "id": "gn-skcjc1",
-   "kat": "Güney",
-   "b": "Elam 2028 başkanlık seçimleri için kararını mart ayına kadar verecek",
-   "s": "Elam lideri Hristos Hristu, 2028 başkanlık seçimlerinde kendi adaylarını çıkarma veya başka bir adayı destekleme seçeneklerini mart ayına kadar netleştireceklerini açıkladı.",
-   "p": [
-    "Elam lideri Hristos Hristu, katıldığı bir televizyon programında 2028 başkanlık seçimlerine yönelik stratejilerini değerlendirdi. Hristu, partinin seçimlerde kendi adayını mı çıkaracağı yoksa dışarıdan bir ismi mi destekleyeceği konusundaki nihai kararın şubat sonu veya mart ayı başında verileceğini belirtti. Kendi adaylarını çıkarmaları durumunda, bu ismin muhtemelen kendisi olacağını ifade etti.",
-    "Hristu, Rum Yönetimi Başkanı Nikos Hristodulidis ile seçimlere dair henüz herhangi bir görüşme yapmadıklarını açıkladı. Yeniden aday olması beklenen Hristodulidis ile bir temas kurulup kurulmayacağı sorusuna ise Hristu, girişimin kendilerinden değil, doğrudan Hristodulidis'ten gelmesi gerektiğini söyleyerek yanıt verdi. Olası bir güç paylaşımı senaryosunda diğer partilerin tepkisiyle ilgili olarak ise Hristu, tüm görüşmelerin yalnızca mevcut başkanla yürütüleceğini vurguladı.",
-    "DİSİ ile seçimlerde bir iş birliği yapılıp yapılmayacağı sorusuna ise Hristu, bir 'modus vivendi' yani birlikte yaşama veya anlaşma ihtimalini dışlamadı. İki partinin sosyal konularda benzer görüşlere sahip olduğunu belirten Hristu, Kıbrıs sorunu konusunda ise görüş ayrılıkları bulunduğunu kabul etti. Buna rağmen, her iki partinin de Güney Kıbrıs'ın Batı'ya yönelimi konusunda ortak bir vizyon paylaştığına dikkat çekti.",
-    "Hristu, 'Kıbrıs'ın deney yapma lüksü yoktur' ifadesini kullanarak, bazı siyasi güçlerin Güney Kıbrıs'ın Batı ile olan bağlarını koparmak istediğini iddia etti. Elam için temel hedefin yeni hükümette yer almak olduğunu ancak bunun tek başına bir amaç olmadığını belirten Hristu, destekleyecekleri adayın kendi siyasi görüşleriyle en azından kısmen örtüşmesinin öncelikleri olduğunu kaydetti.",
-    "Elam'ın seçimlerde kilit bir rol oynayacağına dair güvenini dile getiren Hristu, partinin gücünün arttığına işaret etti. Mayıs 2026'daki parlamento seçimlerinde Elam, yüzde 10,9 oy oranıyla DİSİ ve AKEL'in ardından üçüncü sırada yer alarak 2021'deki yüzde 6,78'lik oy oranını önemli ölçüde yükseltti. Güncel anketler ise Rum Yönetimi Başkanı Nikos Hristodulidis'in, Averof Neofitu veya AKEL destekli bir adaya karşı ikinci turda seçimi kazanacağını gösteriyor."
-   ],
-   "n": [
-    "Elam'ın seçim stratejisi, Rum Yönetimi'ndeki olası koalisyon dengelerini doğrudan etkileyebilir.",
-    "Partinin oy oranındaki artış, milliyetçi kanadın siyasi arenadaki ağırlığını güçlendiriyor.",
-    "DİSİ ve Elam arasındaki olası bir yakınlaşma, Güney Kıbrıs'taki siyasi ittifakların yeniden şekillenmesine neden olabilir."
-   ],
-   "t": "2026-12-29T18:58:15.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/02/christou-pio.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-skcjc1"
-   ]
-  },
-  {
-   "id": "gn-525s9h",
-   "kat": "Güney",
-   "b": "Gazeteci Sabahattin İsmail'in Türkiye'de tutuklanmasına tepkiler",
-   "s": "Gazeteci ve yazar Sabahattin İsmail'in Türkiye'de tutuklanması, Kıbrıs'ın kuzeyinde basın özgürlüğü tartışmalarını beraberinde getirerek geniş yankı uyandırdı.",
-   "p": [
-    "Gazeteci ve yazar Sabahattin İsmail'in Türkiye'de tutuklanması, Kıbrıs'ın kuzeyinde geniş çaplı tepkilere yol açtı. Tufan Erhürman, konuyu ilk andan itibaren yakından takip ettiğini belirterek, İsmail'in avukatıyla iletişim halinde olduklarını ve süreci izlemeye devam edeceklerini açıkladı.",
-    "Söz konusu tutuklama, eski Başbakan Ünal Üstel'in yaptığı bir şikayet üzerine Türkiye'de başlatılan soruşturma kapsamında gerçekleşti. Kıbrıs Türk Gazeteciler Birliği (KTGB) ve Basın-Sen, yaptıkları ayrı ayrı açıklamalarla İsmail'in derhal serbest bırakılması çağrısında bulundu.",
-    "KTGB, basın ve ifade özgürlüğünün korunmasının temel bir sorumluluk olduğunu vurgulayarak, kişilerin siyasi görüşleri veya geçmişteki tutumlarından bağımsız olarak bu hakların savunulması gerektiğini belirtti. Birlik, gazetecilik faaliyetleri nedeniyle tutuklamaların basın üzerinde baskı ve otosansür riski yarattığına dikkat çekti.",
-    "KTGB açıklamasında, Sabahattin İsmail'in Kuzey Kıbrıs'ta yayınlanan makaleleri ve sosyal medya paylaşımları nedeniyle Türkiye'de yargılanıp hapsedilmesinin endişe verici olduğunu ifade etti. Kurum, hukuki sürecin uluslararası standartlara uygun yürütülmesi gerektiğini yineledi.",
-    "Basın-Sen ise geçmişte İsmail ile fikir ayrılıkları yaşamış olmalarına ve İsmail'in bazı gazetecilere yönelik suçlamalarına rağmen, düşünce ve ifade özgürlüğünü savunmaya devam edeceklerini belirtti. Sendika, Ünal Üstel'in şikayetiyle başlayan bu süreci temel insan haklarının ciddi bir ihlali olarak nitelendirdi.",
-    "Basın-Sen, Türk yargı makamlarına İsmail'i serbest bırakmaları çağrısında bulunurken, Kuzey Kıbrıs'taki yetkililerin de acilen müdahale etmesi gerektiğini vurguladı. Sendika, hiçbir makale, düşünce veya açıklamanın hapis cezası ile sonuçlanmaması gerektiğini ifade etti."
-   ],
-   "n": [
-    "Gazetecilik faaliyetleri nedeniyle bir yazarın tutuklanmasının basın özgürlüğü üzerindeki olası baskılayıcı etkileri.",
-    "Siyasi şikayetlerin yargı süreçlerine etkisi ve ifade özgürlüğü sınırlarının tartışılması.",
-    "Kıbrıs'ın kuzeyi ile Türkiye arasındaki hukuki ve siyasi ilişkilerin medya üzerindeki yansımaları."
-   ],
-   "t": "2026-12-29T18:47:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581469/sampakhatin_ismail_resized.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-525s9h"
-   ]
-  },
-  {
-   "id": "gh-1sb9awz",
-   "kat": "Kıbrıs",
-   "b": "Bahçeli'den Doğu Akdeniz ve Kıbrıs mesajı",
-   "s": "MHP Genel Başkanı Devlet Bahçeli, Doğu Akdeniz'deki gerilimin jeoekonomik bir kuşatma mücadelesi olduğunu belirterek, Kıbrıs'ta iki devletli çözümün tek gerçekçi yol olduğunu vurguladı.",
-   "p": [
-    "MHP Genel Başkanı Devlet Bahçeli, Doğu Akdeniz ve Kıbrıs meselesine ilişkin değerlendirmelerde bulundu. Bahçeli, Doğu Akdeniz'deki gerilimin sadece deniz yetki alanlarıyla ilgili teknik bir hukuk uyuşmazlığı olmadığını, bunun yeni enerji koridorları ve küresel ticaret yolları üzerindeki jeoekonomik bir kuşatma mücadelesi olduğunu ifade etti.",
-    "Türkiye'nin Doğu Akdeniz'deki en uzun ana kara kıyı şeritlerinden birine sahip olduğunu hatırlatan Bahçeli, hukuki bağlayıcılığı bulunmayan maksimalist Sevilla Haritası üzerinden Türkiye'nin Antalya Körfezi'ne hapsedilmek istenmesinin bölgedeki gerilimin temel kaynaklarından biri olduğunu belirtti. Bahçeli, bu tür yaklaşımların kabul edilemez olduğunu vurguladı.",
-    "Fransa'nın Avrupa'nın stratejik özerkliği söylemiyle Doğu Akdeniz'de nüfuzunu genişletmeye çalıştığına dikkat çeken Bahçeli, Fransa'nın Yunanistan ve Güney Kıbrıs Rum Yönetimi (GKRY) ile kurduğu askeri iş birliklerinin bölgedeki silahlanma dinamiklerini beslediğini ifade etti. İsrail'in de Yunanistan ve GKRY ekseninde geliştirdiği enerji ve güvenlik ortaklıklarıyla stratejik hareket alanını genişlettiğini belirtti.",
-    "Türkiye'nin dışarıda bırakıldığı Doğu Akdeniz Gaz Forumu gibi bölgesel yapılanmaların, enerji iş birliğini jeopolitik kamplaşmanın bir aracına dönüştürme riski taşıdığını söyleyen Bahçeli, bu durumun bölge istikrarı için tehlikeli olduğunu dile getirdi.",
-    "Kıbrıs meselesinin Türk milletinin Doğu Akdeniz'deki tarihi varlığı ve güvenliği açısından stratejik bir mesele olduğunu vurgulayan Bahçeli, 1974 Kıbrıs Barış Harekatı'nın Ada'nın güvenlik mimarisinin temel dönüm noktası olduğunu belirtti. Kıbrıs Türk halkının egemen eşitliğinin ve doğal kaynaklar üzerindeki haklarının göz ardı edilmesinin kalıcı çözümün önündeki en büyük engel olduğunu ifade etti.",
-    "Bahçeli, Birleşmiş Milletler'in federasyon temelli yaklaşımı ile Türkiye'nin iki devletli çözüm perspektifi arasındaki farka dikkat çekti. Ayrıca Ada'daki yabancı taşınmaz edinimlerinin mülkiyet ve demografik dengeler üzerindeki uzun vadeli etkilerinin dikkatle takip edilmesi gerektiğini vurguladı.",
-    "Kıbrıs'ta en gerçekçi ve uygulanabilir çözüm yolunun, Kıbrıs Türklüğünün egemen eşitliğine dayanan Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) üzerindeki izolasyonların kaldırılarak iki devletli yapının uluslararası platformda kabul edilmesi olduğunu belirten Bahçeli, sözlerini bu çağrıyla tamamladı."
-   ],
-   "n": [
-    "Doğu Akdeniz'deki enerji koridorları ve jeopolitik rekabetin Türkiye'nin ulusal çıkarları üzerindeki etkilerini ortaya koymaktadır.",
-    "Kıbrıs meselesinde Türkiye'nin iki devletli çözüm ısrarının stratejik gerekçelerini ve bölgedeki demografik değişim endişelerini açıklamaktadır."
-   ],
-   "t": "2026-12-29T18:40:06.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.KWVEvrrULCzuoEAPDhVvTg&pid=News",
-   "gk": "Fotoğraf: CNN Türk",
-   "u": [
-    "1sb9awz"
    ]
   }
  ]
