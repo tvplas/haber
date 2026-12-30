@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-30T18:50:59.766Z",
+ "guncel": "2026-12-30T19:05:44.343Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1jks1kx",
+   "kat": "Güney",
+   "b": "Lefkoşa Üniversitesi'ne siber saldırı: Şifrelerin ele geçirilmiş olabileceği uyarısı yapıldı",
+   "s": "Lefkoşa Üniversitesi'nin sistemlerine yönelik gerçekleştirilen siber saldırı sonrası, Blackboard platformu dahil olmak üzere birçok dijital verinin risk altında olduğu bildirildi.",
+   "p": [
+    "Lefkoşa Üniversitesi, son günlerde ciddi bir siber saldırı girişimiyle karşı karşıya kaldı. Saldırı sonucunda, üniversitenin dijital sistemlerinde kayıtlı olan şifrelerin dijital izlerinin açığa çıkmış olabileceği belirtildi.",
+    "Üniversite bünyesindeki Blackboard platformunun da saldırıdan etkilendiği doğrulandı. Yetkisiz kişilerin üniversite sistemlerine ve verilerine erişim sağladığı resmi olarak teyit edildi.",
+    "Öğrenci grubu Protoporia, sosyal medya hesapları üzerinden bir duyuru yayınlayarak öğrencileri acil önlem almaları konusunda uyardı. Grup, öğrencilerin üniversite hesaplarında kullandıkları şifreleri, aynı şifreleri kullandıkları diğer tüm hesaplarında da vakit kaybetmeden değiştirmelerini istedi.",
+    "Siber güvenlik uzmanları ve öğrenci temsilcileri, her hesap için birbirinden farklı ve güçlü şifreler oluşturulması gerektiğinin altını çiziyor. Ayrıca, mümkün olan tüm platformlarda çok faktörlü kimlik doğrulama sistemlerinin aktif hale getirilmesi tavsiye ediliyor.",
+    "Öğrencilere yönelik yapılan uyarılarda, şüpheli bağlantılara tıklanmaması ve gelen beklenmedik giriş taleplerine karşı dikkatli olunması gerektiği vurgulandı. Üniversite yönetimi ve ilgili birimlerin siber saldırının boyutlarını belirlemek için çalışmalarını sürdürdüğü ifade edildi."
+   ],
+   "n": [
+    "Kişisel verilerin ve akademik bilgilerin korunması açısından kritik bir güvenlik uyarısıdır.",
+    "Aynı şifrelerin farklı platformlarda kullanılması, saldırının yayılma riskini artırdığı için kullanıcıların acil aksiyon alması gerekmektedir."
+   ],
+   "t": "2026-12-30T18:51:26.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/pexels-tima-miroshnichenko-5380603-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1jks1kx"
+   ]
+  },
   {
    "id": "gn-1xzqqne",
    "kat": "Güney",
@@ -5195,30 +5218,6 @@
    "gk": "Fotoğraf: CNN Türk",
    "u": [
     "1sb9awz"
-   ]
-  },
-  {
-   "id": "gh-1py0g0x",
-   "kat": "Kıbrıs",
-   "b": "Başbakan İncirli: 2027 bütçesini ocak ayı sonuna kadar yasalaştırmayı hedefliyoruz",
-   "s": "CTP-TDP koalisyon hükümetinin ilk Bakanlar Kurulu toplantısında konuşan Başbakan İncirli, 2027 bütçesi ve hükümet programı için yoğun bir çalışma takvimi belirlediklerini açıkladı.",
-   "p": [
-    "Cumhuriyetçi Türk Partisi (CTP) ve Toplumcu Demokrasi Partisi (TDP) koalisyon hükümetinin ilk Bakanlar Kurulu toplantısı gerçekleştirildi. Toplantı sonrası açıklamalarda bulunan Başbakan İncirli, Bakanlar Kurulu'nun bundan sonra her çarşamba saat 10.00'da toplanacağını ve her toplantı sonrası halkı bilgilendireceklerini belirtti. İncirli, şeffaflık ilkesi gereği halkın alınan kararları ve gerekçelerini bilmeye hakkı olduğunu vurguladı.",
-    "Hükümet programının yazım sürecine ilişkin bilgi veren İncirli, çalışmaların cumartesi günü tamamlanacağını, pazar günü Devlet Basımevi'nde basılacağını ve 4 Ocak Pazartesi günü Cumhuriyet Meclisi Genel Kurulu'nda okunacağını duyurdu. Bakanlar Kurulu'nun en acil gündem maddelerinden birinin 2027 bütçesi olduğunu belirten İncirli, bütçenin hatasız ve hükümet programıyla uyumlu olması için Maliye Bakanlığı ile koordineli bir çalışma yürüttüklerini ifade etti.",
-    "Bütçe takvimine göre bakanlıkların çalışmalarını 15 Ocak'a kadar tamamlaması hedefleniyor. Meclis komitelerinin kurulmasının ardından Ekonomi, Maliye, Bütçe ve Plan Komitesi'nde görüşülecek olan tasarının, ocak ayı sonunda Genel Kurul'da onaylanması için sıkı bir çalışma yürütüldüğü kaydedildi. Başbakan, bütçedeki gecikmelerin devletin yükümlülüklerini yerine getirmesinde aksaklık yaratabileceği uyarısında bulundu.",
-    "Devralınan mali tablonun en kısa sürede kamuoyuyla paylaşılacağını belirten İncirli, 31 Aralık sonrası için birçok alanda belirsizlikler tespit ettiklerini söyledi. KIB-TEK'in yakıt temini, sigorta primleri, deniz taşımacılığı ve arpa alımı gibi konularda yaşanan sıkıntılara değinen İncirli, sorunları devralıp sürdürmeyeceklerini, paydaşlarla istişare ederek kalıcı ve sürdürülebilir çözümler üreteceklerini vurguladı.",
-    "Gazeteci Sabahattin İsmail'in Türkiye'de tutuklanması konusunu da yakından takip ettiklerini belirten İncirli, Dışişleri Bakanı ve KKTC'nin Ankara Büyükelçisi ile süreçte aktif rol aldıklarını ifade etti. İncirli, \"Sorunları biz çözmek üzere bu ülkenin yönetimine geldik\" diyerek, kamu yararını esas alan bir yönetim anlayışıyla hareket edeceklerini sözlerine ekledi."
-   ],
-   "n": [
-    "Hükümetin 2027 bütçesi için belirlediği ocak sonu hedefi, devletin mali yükümlülüklerinin aksamaması açısından kritik önem taşıyor.",
-    "Hükümet programının 4 Ocak'ta Meclis'e sunulacak olması, ülkenin yeni dönemdeki yönetim vizyonunun netleşmesi adına belirleyici olacak.",
-    "KIB-TEK ve tarım gibi stratejik alanlardaki belirsizliklerin giderilmesine yönelik atılacak adımlar, piyasa istikrarı için yakından takip ediliyor."
-   ],
-   "t": "2026-12-29T18:37:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/1798568323496incirli-ilk-bakanlar-kurulu-aciklama-6.jpg",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "1py0g0x"
    ]
   }
  ]
