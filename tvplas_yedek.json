@@ -1,6 +1,6 @@
 {
- "guncel": "2026-12-31T09:06:26.674Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-31T09:12:17.450Z",
+ "model": "gemini-3.8-flash",
  "haberler": [
   {
    "id": "gn-1v84orj",
@@ -46,6 +46,28 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-lexiyn"
+   ]
+  },
+  {
+   "id": "gn-jhnxxm",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta Yılbaşı Arifesinde Elektrik Kesintileri: Birçok Bölge Enerjisiz Kaldı",
+   "s": "Rum Elektrik İdaresi şebekesinde yılbaşı arifesinde meydana gelen arızalar nedeniyle Lefkoşa'nın güneyi ve Limasol'da elektrik kesintileri yaşandı.",
+   "p": [
+    "Güney Kıbrıs'ta yılbaşı arifesine denk gelen perşembe sabahı, elektrik şebekesinde meydana gelen teknik arızalar nedeniyle geniş çaplı elektrik kesintileri kaydedildi. Kesintilerden özellikle Lefkoşa'nın güneyi ile Limasol kazalarındaki çeşitli yerleşim yerlerinin etkilendiği bildirildi.",
+    "Rum Elektrik İdaresi (AİK) tarafından paylaşılan bilgilere göre, sabah saat 10.27 sıralarında Lefkoşa bölgesindeki dört ayrı noktada elektrik akışı tamamen kesildi. Yetkililer, bu dört bölgedeki arızaların giderilmesi ve şebekeye yeniden elektrik verilebilmesi için çalışmaların sürdüğünü ve enerjinin saat 13.30 sularında sağlanmasının beklendiğini duyurdu.",
+    "Lefkoşa genelinde yaşanan aksaklıklar bununla sınırlı kalmadı. Başkentin Likavittos bölgesinin bir bölümünde sabah saat 09.00'dan itibaren elektrik kesintisi yaşanmaya başladı. Limasol kazasına bağlı Erimi köyünde ise şebekedeki sorun nedeniyle sabah saat 08.40'tan itibaren bölgeye elektrik verilemedi.",
+    "Yetkililer, hem Likavittos hem de Erimi bölgelerinde etkili olan kesintilerin giderilmesi için ekiplerin sahada olduğunu ve elektriğin saat 12.00 civarında verilmesinin planlandığını açıkladı. Öte yandan, Rum Elektrik İdaresi'nin planlı elektrik kesintileri listesinde Evrihu köyünün de yer aldığı, ancak bu bölge için herhangi bir saat aralığı belirtilmediği kaydedildi."
+   ],
+   "n": [
+    "Yılbaşı arifesinde meydana gelen arızalar, kış şartlarında vatandaşların ve esnafın hazırlıklarını olumsuz etkiledi.",
+    "Elektrik kesintilerinin Lefkoşa ve Limasol gibi yoğun nüfuslu iki büyük kazada aynı anda yaşanması mağduriyete yol açtı."
+   ],
+   "t": "2026-12-31T08:56:52.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2024/07/ahk.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-jhnxxm"
    ]
   },
   {
