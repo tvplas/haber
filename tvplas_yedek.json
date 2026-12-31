@@ -1,7 +1,30 @@
 {
- "guncel": "2026-12-31T19:20:38.796Z",
+ "guncel": "2026-12-31T20:04:55.366Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-n2hk1c",
+   "kat": "Güney",
+   "b": "Baf-Limasol otoyolunda yol çalışmaları başlıyor",
+   "s": "Baf-Limasol otoyolunun Geroskipou çıkışı yakınlarında 4-8 Ocak tarihleri arasında yatay işaretleme çalışmaları gerçekleştirilecek.",
+   "p": [
+    "Rum Yönetimi Ulaştırma, İletişim ve Bayındırlık Bakanlığı'na bağlı Baf Bölge Mühendisliği Ofisi, Baf-Limasol otoyolunda yeni bir çalışma takvimi açıkladı. Yapılan duyuruya göre, otoyolun Geroskipou çıkışı yakınlarındaki bölümlerde yatay işaretleme çalışmaları yürütülecek.",
+    "Söz konusu çalışmalar 4 Ocak 2027 Pazartesi günü başlayacak ve 8 Ocak 2027 Cuma gününe kadar devam edecek. Çalışmalar, 6 Ocak'taki Epifani Bayramı tatili haricinde, her gün 08:00 ile 16:00 saatleri arasında gerçekleştirilecek.",
+    "Çalışmalar süresince trafik akışında bazı düzenlemelere gidilecek. Hızlı şeritte çalışma yapıldığı sırada bu şerit kısmi olarak kapatılacak ve trafik yavaş şeride yönlendirilecek. Yavaş şeritte çalışma yapıldığında ise trafik akışı hızlı şeride aktarılacak.",
+    "Bayındırlık Dairesi, çalışmalar nedeniyle yaşanacak kaçınılmaz aksaklıklar için halktan özür diledi. Yetkililer, sürücülerin geçici trafik işaretlerine ve polis ekiplerinin yönlendirmelerine uymalarını, anlayış ve sabır göstermelerini rica etti."
+   ],
+   "n": [
+    "Baf-Limasol otoyolunu kullanan sürücülerin çalışma saatleri konusunda bilgilendirilmesi.",
+    "Trafik düzenlemelerine uyum sağlayarak olası kazaların önlenmesi ve ulaşımda aksama yaşanmaması.",
+    "Alternatif güzergahların değerlendirilmesi için çalışma takviminin dikkate alınması."
+   ],
+   "t": "2026-12-31T19:53:47.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/07/autokinitodromos-peripoliko-1-4.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-n2hk1c"
+   ]
+  },
   {
    "id": "gn-1sbnmdv",
    "kat": "Güney",
@@ -5171,28 +5194,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1idg809"
-   ]
-  },
-  {
-   "id": "gn-1qsy3o7",
-   "kat": "Güney",
-   "b": "Birleşmiş Milletler Güvenlik Konseyi UNFICYP için karar tasarısını 27 Ocak'ta oylayacak",
-   "s": "Birleşmiş Milletler Güvenlik Konseyi, Kıbrıs'taki Barış Gücü'nün görev süresinin uzatılmasına ilişkin karar tasarısını 27 Ocak 2027 tarihinde oylamayı planlıyor.",
-   "p": [
-    "Birleşmiş Milletler Güvenlik Konseyi'nin Ocak ayı için hazırlanan geçici çalışma programına göre, Kıbrıs'taki Birleşmiş Milletler Barış Gücü'nün (UNFICYP) görev süresini belirleyecek olan yeni karar tasarısının 27 Ocak 2027 tarihinde kabul edilmesi öngörülüyor. Söz konusu takvim, Konsey'in önümüzdeki ay gerçekleştireceği diplomatik süreçlerin çerçevesini çiziyor.",
-    "Kıbrıs'taki güncel gelişmelere dair hazırlanan raporların 4 Ocak tarihinde sunulması bekleniyor. Bu raporların ardından, 12 Ocak tarihinde Barış Gücü'ne asker sağlayan ülkelerin temsilcileriyle bir toplantı gerçekleştirilecek. Süreç, 13 Ocak tarihinde Güvenlik Konseyi üyelerinin UNFICYP konusunu ele alacağı kapalı istişare toplantılarıyla devam edecek.",
-    "Karar tasarısının kabul süreci, mevcut görev süresinin sona ermesinden dört gün önce, 27 Ocak tarihinde tamamlanacak. Bu oylama ile Barış Gücü'nün adadaki varlığına ilişkin yeni dönem resmileşmiş olacak.",
-    "Güvenlik Konseyi'nin Ocak ayı gündemi oldukça yoğun görünüyor. Kıbrıs meselesinin yanı sıra Orta Doğu, Suriye, Haiti ve Sudan'daki durumun yanı sıra küresel gıda güvenliği üzerine açık bir tartışma da Konsey'in gündem maddeleri arasında yer alıyor."
-   ],
-   "n": [
-    "UNFICYP'in görev süresinin uzatılması, adadaki statükonun ve güvenlik dengelerinin korunması açısından kritik bir öneme sahiptir.",
-    "Ocak ayında yapılacak görüşmeler, Birleşmiş Milletler'in Kıbrıs'taki barış misyonuna yönelik uluslararası desteğin ve yaklaşımın netleşmesini sağlayacaktır."
-   ],
-   "t": "2026-12-30T17:19:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581808/unfiky.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1qsy3o7"
    ]
   }
  ]
