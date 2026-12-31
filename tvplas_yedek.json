@@ -1,7 +1,33 @@
 {
- "guncel": "2026-12-31T05:55:27.188Z",
- "model": "gemma-4-31b-it",
+ "guncel": "2026-12-31T06:05:43.668Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-4zuugh",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta istihdam ve eğitim programı başarıya ulaştı",
+   "s": "Güney Kıbrıs'ta uzun süreli işsizlere yönelik uygulanan devlet destekli eğitim ve istihdam programı, katılımcıların yüzde 90'ından fazlasının işini korumasını sağladı.",
+   "p": [
+    "İnsan Kaynakları Geliştirme Kurumu (Anad) tarafından yayımlanan değerlendirme raporuna göre, devlet destekli istihdam ve eğitim programını tamamlayan uzun süreli işsizlerin yüzde 90,6'sı, yaklaşık 10 ay sonra hala çalışmaya devam ediyor. Programdan yararlananların büyük bir kısmı, kendilerini ilk işe alan işletmelerde görevlerini sürdürüyor.",
+    "2022-2024 döneminde işletmelerde ve kuruluşlarda uygulanan uzun süreli işsizlere yönelik eğitim programının etkilerini inceleyen çalışma, katılımcılar arasında yüksek istihdam oranları ve hem çalışanlar hem de işletmeler nezdinde güçlü memnuniyet seviyeleri olduğunu ortaya koydu. Program, işletmelere uzun süreli işsizleri işe almaları ve onlara özel olarak hazırlanmış iş yeri eğitimleri sunmaları için finansal teşvikler sağlıyor.",
+    "Değerlendirme sonuçlarına göre, 2022 ile 2024 yılları arasında 202 uzun süreli işsiz, işletmeler tarafından işe alındı ve programdaki katılımlarını başarıyla tamamladı. Programın tamamlanmasından yaklaşık 10 ay sonra katılımcıların yüzde 90,6'sının istihdam ediliyor olması, girişimin iş bulma ve işi koruma becerileri üzerinde olumlu sonuçlar doğurduğunu gösteriyor. İşe yerleşenlerin 10'da sekizi, program aracılığıyla kendilerini işe alan aynı işletmede çalışmaya devam ediyor.",
+    "Araştırma, katılımcıların yüzde 90,2'sinin tam zamanlı ve kalıcı işlerde çalıştığını da saptadı. Bu durum, programın katılımcıların geçici pozisyonlar yerine nispeten daha istikrarlı çalışma düzenlerine geçmelerine yardımcı olduğunu ortaya koyuyor. Katılımcıların yüzde 96,9'u programdan çok memnun veya memnun olduklarını ifade ederek yüksek bir memnuniyet oranı sergiledi.",
+    "Katılımcıların yüzde 90'ından fazlası, programın mesleki gelişimlerine ve istihdam beklentilerine katkısını olumlu olarak değerlendirdi. Özellikle katılımcıların yüzde 91,3'ü programın bilgi ve becerilerini geliştirmeye katkısını iyi veya çok iyi olarak nitelendirirken, yüzde 91,5'i aynı değerlendirmeyi istihdam beklentileri üzerindeki etkisi için yaptı. Katılımcıların neredeyse tamamı, yani yüzde 98,8'i, programı başkalarına tavsiye edeceklerini belirtti.",
+    "Programa katılan işletmeler de yüksek memnuniyet seviyeleri bildirdi; işletmelerin yüzde 97,9'u sürece katılımlarından çok memnun veya memnun olduklarını dile getirdi. Bu olumlu değerlendirme, işletmelerin gelecekte tekrar katılma konusundaki istekliliklerine de yansıdı; yüzde 98,6'sı gelecekte programa tekrar katılacaklarını ifade etti. Ayrıca işletmelerin yüzde 97,8'i diğer işletmeleri de bu girişime katılmaya teşvik edeceklerini belirtti.",
+    "Anad, bu değerlendirmenin faaliyetlerine yönelik sistematik incelemelerin bir parçası olduğunu ve programın istihdam sonuçları ile katılımcıların deneyimleri üzerindeki etkilerini incelemeyi amaçladığını açıkladı. Elde edilen bulgular, girişimin uzun süreli işsizlerin önemli bir kısmının sürekli istihdam sağlamasına yardımcı olduğunu ve eğitim ile iş imkanı sunan işletmelerden güçlü destek gördüğünü gösteriyor."
+   ],
+   "n": [
+    "Uzun süreli işsizlerin iş gücü piyasasına kalıcı olarak entegre edilmesinde devlet destekli teşviklerin başarısını kanıtlıyor.",
+    "İşletmelerin eğitim süreçlerine dahil edilmesinin, çalışan bağlılığı ve istihdamın sürdürülebilirliği üzerindeki olumlu etkisini ortaya koyuyor.",
+    "Programın hem çalışanlar hem de işverenler nezdindeki yüksek memnuniyet oranı, benzer politikaların yaygınlaştırılması için bir referans oluşturuyor."
+   ],
+   "t": "2026-12-31T06:00:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2024/12/cyprus-business-now-startup-office-worker-tech-remote-2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-4zuugh"
+   ]
+  },
   {
    "id": "gn-17mzd6g",
    "kat": "Güney",
@@ -100,6 +126,30 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1hbm402"
+   ]
+  },
+  {
+   "id": "gn-4keeh5",
+   "kat": "Güney",
+   "b": "Limasol'da bir yıldır aranan çalıntı araç kundaklandı",
+   "s": "Limasol'un Ayia Fila bölgesinde park halindeki çalıntı bir araç yanarak kullanılamaz hale geldi. Aracın sahibinin bir yıl önce sınır dışı edildiği ortaya çıktı.",
+   "p": [
+    "Limasol'un Ayia Fila bölgesinde açık bir alanda park halinde bulunan bir otomobilde çarşamba gecesi yangın çıktı. İhbar üzerine bölgeye sevk edilen Rum Polisi ve İtfaiye ekipleri, yangına müdahale ederek söndürme çalışmalarını tamamladı.",
+    "Yetkililer, yangınla ilgili ihbarın saat 23:00 civarında alındığını belirtti. Ekiplerin müdahalesine rağmen araçta meydana gelen hasarın oldukça kapsamlı olduğu ve otomobilin büyük ölçüde zarar gördüğü kaydedildi.",
+    "Olay yerinde yapılan incelemeler sonucunda, yanan aracın 31 Aralık 2025 tarihinde çalıntı olarak rapor edildiği tespit edildi. Aracın bir yıldan uzun süredir kayıp olduğu ve polis tarafından arandığı anlaşıldı.",
+    "Yapılan araştırmalarda, aracın sahibinin 22 yaşında bir şahıs olduğu belirlendi. Söz konusu şahsın 4 Aralık 2026 tarihinde Güney Kıbrıs'tan sınır dışı edildiği bilgisine ulaşıldı.",
+    "Elde edilen ilk bulgulara göre, aracın son dört aydır söz konusu noktada terk edilmiş bir halde bulunduğu saptandı. Olayla ilgili soruşturma Limasol Adli Polis Birimi (TAE) tarafından yürütülüyor.",
+    "Limasol Adli Polis Birimi, yangının çıkış nedenlerini ve olayla bağlantılı olabilecek diğer unsurları aydınlatmak amacıyla detaylı incelemelerine devam ediyor."
+   ],
+   "n": [
+    "Bir yıldır aranan çalıntı bir aracın uzun süre terk edilmiş halde bulunması, bölgedeki güvenlik boşluklarına dikkat çekiyor.",
+    "Sınır dışı edilen bir şahsa ait aracın suç unsuru olarak kullanılıp kullanılmadığı veya kundaklama şüphesi soruşturmanın odak noktasını oluşturuyor."
+   ],
+   "t": "2026-12-31T05:25:40.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/05/fotia-oxima.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-4keeh5"
    ]
   },
   {
@@ -5162,55 +5212,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-uio3f1"
-   ]
-  },
-  {
-   "id": "gn-560cm3",
-   "kat": "Güney",
-   "b": "Airbnb konaklama tercihleri Avrupa genelinde hızla yayılıyor",
-   "s": "Artan yaşam maliyetleri ve enflasyon, turistlerin konaklama tercihlerini değiştirerek Airbnb gibi kısa dönemli kiralama platformlarına yönelmelerine neden oluyor.",
-   "p": [
-    "Hayat pahalılığı ve enflasyon, turistik seyahat alışkanlıklarını kökten değiştiriyor. Enerji maliyetlerindeki artışın bilet fiyatlarına yansıması ve hanehalkı üzerindeki ekonomik baskı, gezginlerin konaklama ve ulaşım tercihlerini yeniden şekillendiriyor. Özellikle Avrupa Birliği ülkelerindeki büyükşehirlerde, konut sıkıntısı çeken aileler ve genç çiftler, turistlere yönelik kısa dönemli kiralamalara karşı protestolar düzenliyor.",
-    "Otelciler ise uzun süredir Airbnb gibi platformların haksız rekabete yol açtığını ve hem kendileri hem de devlet için gelir kaybı yarattığını savunuyor. Ancak bu tür konaklama birimlerindeki hızlı artış, tatilcilerin yanı sıra iş amaçlı seyahat edenlerin de bu seçeneğe yöneldiğini gösteriyor. Gezginler; yemek masraflarından tasarruf etmek, ziyaret edilecek noktalara daha yakın olmak veya otellerde birden fazla oda tutmak yerine tüm ailenin bir arada kalabileceği bir alanı tercih etmek gibi nedenlerle bu platformları kullanıyor.",
-    "Kıbrıs Otelciler Birliği (PASYXE) Genel Direktörü Hristos Angelidis, artan maliyetlerin hanehalkının tatil bütçesini kısıtladığını ve bunun hem Güney Kıbrıs'ta hem de diğer destinasyonlarda ön rezervasyonlarda düşüşe neden olduğunu belirtti. Angelidis, otellerin sadece indirim yapmasının yeterli olmadığını, daha agresif bir pazarlama stratejisi ve reklam çalışmalarına ihtiyaç duyulduğunu vurguladı. Öte yandan Rum Yönetimi Turizm Müsteşarlığı, Denetim Dairesi'nin 2 Temmuz tarihli raporuna yanıt olarak, 2023-2025 dönemini kapsayan çalışmalarla kayıtlı konaklama birimlerinin Nisan 2023'te 4.765 iken, 29 Haziran 2026 itibarıyla yüzde 78 artışla 8.478'e ulaştığını açıkladı.",
-    "Airbnb tipi konaklama birimleri sadece Güney Kıbrıs'ın değil, tüm dünyanın gündeminde yer alıyor. Inside Airbnb'nin Mart 2026 tarihli 'Kısa Dönemli Kiralamaların Konut Üzerindeki Tehdidi' başlıklı raporuna göre, dünya genelindeki 8,35 milyon Airbnb kaydının yüzde 43'ünden fazlası Avrupa'da bulunuyor. Visual Capitalist tarafından analiz edilen verilere göre, en çok Airbnb kaydına sahip ilk 15 ülke arasında sekiz Avrupa devleti yer alıyor.",
-    "Dünya genelinde 1.521.417 kayıtla ABD ilk sırada yer alırken, Fransa 984.262 kayıtla ikinci sırada bulunuyor. Avrupa ülkeleri arasında Fransa, her 10.000 kişiye düşen 148,1 kayıtla oldukça yüksek bir yoğunluğa sahip. Hırvatistan ise 146.712 kayıtla dünya genelinde 12. sırada yer almasına rağmen, her 27 kişiye bir Airbnb kaydı düşen oranıyla nüfusa oranla en yüksek yoğunluğa sahip ülke konumunda bulunuyor.",
-    "Dünyada en çok Airbnb kaydına sahip ilk 15 ülke şu şekilde sıralanıyor: 1. ABD (1.521.417), 2. Fransa (984.262), 3. Brezilya (559.907), 4. İtalya (529.250), 5. İngiltere (379.001), 6. İspanya (366.171), 7. Meksika (290.723), 8. Almanya (251.025), 9. Kanada (176.673), 10. Avustralya (164.886), 11. Yunanistan (156.428), 12. Hırvatistan (146.712), 13. Hindistan (126.537), 14. Portekiz (114.957), 15. Kolombiya (100.981)."
-   ],
-   "n": [
-    "Artan kısa dönemli kiralama seçeneklerinin konut piyasası ve otelcilik sektörü üzerindeki etkilerini anlamak açısından kritik bir veri sunuyor.",
-    "Turizm sektöründeki değişen tüketici davranışlarını ve ekonomik baskıların seyahat tercihlerine yansımasını gözler önüne seriyor."
-   ],
-   "t": "2026-12-30T07:32:04.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2024/01/AIRBNB.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-560cm3"
-   ]
-  },
-  {
-   "id": "gn-1qejblx",
-   "kat": "Güney",
-   "b": "2027 yılına güneşli bir başlangıç: Yağış ve kar ne zaman gelecek?",
-   "s": "Güney Kıbrıs'ta yeni yılın ilk günleri güneşli ve ılıman geçecek, ancak 4 Ocak'tan itibaren yerini soğuk hava dalgası, yağmur ve kara bırakacak.",
-   "p": [
-    "Güney Kıbrıs'ta 2027 yılına güneşli ve mevsim normallerinde bir hava ile girilmesi bekleniyor. Hava durumu analisti Tasos İerodiakonou, son günlerde etkili olan yağışlı havanın yerini yüksek basınç sistemine bıraktığını belirtti.",
-    "Gün içerisinde güneşli bir havanın hakim olması beklenirken, zaman zaman parçalı bulutlu bir gökyüzü görülecek. Sıcaklıkların 16 ile 17 derece civarında seyredeceği, akşam saatlerinde ise serinliğin daha fazla hissedileceği ifade edildi.",
-    "Yılbaşı arifesi ve yeni yılın ilk günü olan 1 Ocak'ta, bölge bir antisiklonun etkisi altında kalmaya devam edecek. Bu durum, 31 Aralık ve 1 Ocak tarihlerinde güneşli bir havanın etkili olacağını ve hava durumunda önemli bir değişiklik beklenmediğini gösteriyor.",
-    "Yeni yılın ilk hafta sonu olan 2 ve 3 Ocak tarihlerinde de benzer hava koşulları sürecek. İç kesimlerde sıcaklıkların 17-18 derece, kıyı kesimlerinde ise 18-19 derece civarında olması beklenirken, bu günlerin dış mekan aktiviteleri için uygun olacağı öngörülüyor.",
-    "Hava durumundaki asıl değişim 4 ve 5 Ocak tarihlerinden itibaren başlayacak. Analizlere göre, Doğu Akdeniz bölgesine doğru soğuk hava kütlelerinin inmesiyle birlikte yağışlı bir döneme girilmesi ve sıcaklıkların hissedilir derecede düşmesi bekleniyor.",
-    "İerodiakonou, bu gelişmenin ardından bölgeye ardışık alçak basınç sistemlerinin geleceğini ve yağmurların yanı sıra kar yağışlarının da görülebileceğini belirtti. Tahminlerin doğrulanması halinde, bölgede önemli miktarda yağış ve kar yağışı kaydedilmesi muhtemel görünüyor.",
-    "Öte yandan, Trodos Dağları'nın yüksek kesimlerinde halihazırda kar bulunduğu bildirildi. Karın özellikle Trodos Meydanı ve üzerindeki noktalarda yoğunlaştığı, ancak sıcaklıkların daha düşük rakımlarda kar yağışına izin verecek kadar düşmediği ifade edildi. Şu an için kayak gibi aktiviteler için yeterli kar miktarı bulunmasa da, ziyaretçilerin bölgedeki karlı manzarayı görmeye gidebileceği belirtildi."
-   ],
-   "n": [
-    "Yeni yıl tatili planlayanlar için hava durumu öngörülerini içerir.",
-    "4 Ocak sonrasında beklenen sert hava değişimleri ve kar yağışı ihtimali hakkında uyarı niteliği taşır."
-   ],
-   "t": "2026-12-30T07:26:36.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/troodos-astynomia-xionia.png",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1qejblx"
    ]
   }
  ]
