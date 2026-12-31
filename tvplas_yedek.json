@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-31T11:51:43.735Z",
+ "guncel": "2026-12-31T12:23:30.713Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-xc0mzs",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta grip salgını erken başladı: Epifani sonrası vaka artışı bekleniyor",
+   "s": "Güney Kıbrıs'ta grip vakalarının beklenenden iki hafta önce artışa geçtiği ve Epifani yortusunun ardından bulaş oranlarının daha da tırmanmasının beklendiği bildirildi.",
+   "p": [
+    "Devlet Sağlık Hizmetleri Örgütü (OKYpY) Sözcüsü Haralambos Harilau, CyBC'ye yaptığı açıklamada, grip dalgasının beklenenden yaklaşık iki hafta önce başladığını belirtti. Harilau, hava sıcaklıklarındaki ani düşüşün insanları virüslerin daha kolay yayıldığı kapalı alanlara yönlendirdiğini ve enfeksiyonların 6 Ocak Epifani yortusundan sonra daha da artmasının öngörüldüğünü kaydetti.",
+    "Mevcut grip hareketliliğinin önceki yıllarla hemen hemen aynı düzeyde seyrettiğini, Kovid-19 aktivitesinin ise biraz daha yüksek olduğunu aktaran Harilau, kronik rahatsızlığı bulunmayan gençlerin ve 50 yaşına kadar olan yetişkinlerin genel olarak hastane tedavisine ihtiyaç duymadığını söyledi. Harilau ayrıca, ateş düşürücü ve diğer soğuk algınlığı ilaçları için eczanelere yoğun bir talep olmasının beklenen bir durum olduğunu ifade etti.",
+    "OKYpY verilerine göre Noel dönemi boyunca kamu hastanelerinin acil servislerine yapılan başvurular önceki günlere kıyasla yaklaşık yüzde 50 oranında arttı. Bu tablonun ardından Harilau, hastalık belirtisi gösteren kişilerin diğer insanlarla temaslarını sınırlandırmaları ve özellikle bakımevlerinde kalan yakınlarından uzak durmaları yönünde çağrıda bulundu.",
+    "Aşı yaptıran kişilerin hastalığı daha hafif semptomlarla geçirdiğini ve hastaneye yatış ihtimallerinin çok daha düşük olduğunu vurgulayan Harilau, \"Tüm dikkatimiz savunmasız gruplara, özellikle yaşlılara ve kronik rahatsızlığı olanlara odaklanmış durumda\" diye konuştu.",
+    "Rum Sağlık Bakanlığı'nın geçen hafta açıkladığı resmî verilere göre, kasım ayının başından bu yana bu iki virüs sebebiyle 16 kişi hayatını kaybetti. Ölümlerin 12'sinin tamamı 65 yaş ve üzeri Kovid-19 hastalarından oluşurken, 4 kişinin ise grip nedeniyle yaşamını yitirdiği bildirildi.",
+    "Hastanelere aynı dönem içinde solunum yolu enfeksiyonları nedeniyle toplam 249 yatış gerçekleşti ve bu hastaların 23'ü yoğun bakımda tedavi gördü. Hastane yatışlarının 119'unun Kovid-19, 117'sinin grip ve 13'ünün göğüs enfeksiyonlarının yaygın bir nedeni olan solunum sinsityal virüsü (RSV) kaynaklı olduğu tespit edildi.",
+    "Avrupa Hastalık Önleme ve Kontrol Merkezi de Avrupa Birliği genelinde grip sezonunda benzer şekilde erken bir yükseliş yaşandığını duyurdu. Kurum, bu sezon uygulanan grip aşılarının tüm yaş gruplarında tıbbi müdahale gerektiren vakaları önlemede yaklaşık yüzde 38 oranında etkili olduğunu öngörüyor."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta grip dalgasının beklenenden iki hafta önce başlaması ve acil servis başvurularının Noel'de yüzde 50 artması sağlık hizmetlerindeki yoğunluğu artırıyor.",
+    "Kasım başından bu yana 16 kişinin hayatını kaybetmesi, virüslerin özellikle 65 yaş üstü ve kronik hastalığı bulunanlar için oluşturduğu riski gözler önüne seriyor.",
+    "Yetkililer, kapalı alan temaslarının artacağı Epifani yortusu sonrasında yeni bir vaka dalgası beklerken aşılanma ve izolasyon çağrısında bulunuyor."
+   ],
+   "t": "2026-12-31T12:11:38.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/Famagusta-general-hospital.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-xc0mzs"
+   ]
+  },
+  {
+   "id": "gn-172ynjg",
+   "kat": "Güney",
+   "b": "Kardiyovasküler Hastalık Kılavuzu Yenilendi: Çocukluktan İtibaren Önlem Çağrısı",
+   "s": "Amerikan Kardiyoloji Koleji ve Amerikan Kalp Derneği, kardiyovasküler hastalıkların önlenmesine yönelik yeni kılavuzunu yayımlayarak risk değerlendirmesini çocukluk çağına kadar genişletti.",
+   "p": [
+    "Amerikan Kardiyoloji Koleji (ACC) ve Amerikan Kalp Derneği (AHA) tarafından hazırlanan yeni klinik kılavuz, kardiyovasküler hastalıkların çocukluk çağından itibaren önlenmesine ve yaşam boyu kişiselleştirilmiş risk değerlendirmesi yapılmasına odaklanıyor. 10 Aralık 2026 tarihinde tanıtılan ve 2019 yılındaki kılavuzun yerini alan yeni düzenleme, ilk kez bu kapsamda çocuk ve ergenlerde kardiyovasküler hastalıkların birincil önlenmesine yönelik özel bir bölüm içeriyor.",
+    "Yeni kılavuz kapsamında çocukluk döneminden itibaren tansiyon takibinin yapılması ve üç yaşından itibaren kan basıncı ölçümlerinin değerlendirilmesi tavsiye ediliyor. Yetişkinlere yönelik bölümde ise koruyucu yaklaşımların tamamen bireyselleştirilmesi gerektiği vurgulanıyor. Özellikle 75 yaş ve üzerindeki bireyler için alınacak tıbbi kararlarda; kırılganlık düzeyi, beklenen yaşam süresi, birbiriyle yarışan diğer sağlık riskleri ve hastanın kişisel tercihlerinin birlikte değerlendirilmesi isteniyor.",
+    "Kardiyovasküler riskin belirlenmesinde kapsam genişletilerek kadınların üreme ve doğum geçmişiyle bağlantılı unsurlar daha ayrıntılı biçimde değerlendirmeye dahil ediliyor. Bunun yanı sıra genetik etkenler ile otoimmün ve iltihabi hastalıklar da risk faktörleri tablosunda daha fazla yer buluyor.",
+    "Yayımlanan ilkeler, birincil koruma amacıyla ayrım gözetilmeksizin rutin aspirin kullanımına başvurulmaması gerektiğini yeniden teyit ediyor. Kılavuzda ayrıca, menopoz semptomlarını hafifletmek için uygulanan hormon tedavisinin, yalnızca kalp hastalıklarını veya felç riskini önlemek amacıyla önerilmediği ve reçete edilmemesi gerektiği hatırlatılıyor."
+   ],
+   "n": [
+    "Kardiyovasküler risklerin izlenmesi ve önleyici adımlar artık yetişkinlik öncesine, çocukluk çağına kadar indirilmiş oldu.",
+    "İleri yaştaki bireyler ile kadınlara yönelik değerlendirmelere yeni sağlık ve geçmiş parametreleri eklenerek kişiselleştirilmiş tedavi yaklaşımı güçlendirildi.",
+    "Aspirin ve hormon tedavilerinin koruma amaçlı bilinçsiz ve genel kullanımına karşı net sınırlamalar yinelendi."
+   ],
+   "t": "2026-12-31T12:10:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/piesi-paidia.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-172ynjg"
+   ]
+  },
+  {
+   "id": "gn-fe1jbs",
+   "kat": "Güney",
+   "b": "Rum Yönetimi'nden BM Genel Sekreteri Guterres'in raporlarına ilişkin değerlendirme",
+   "s": "Rum Hükümet Sözcüsü Konstantinos Hristodulidis, BM Genel Sekreteri'nin Kıbrıs raporlarındaki uzlaşıların korunmasına yönelik vurguyu olumlu bir gelişme olarak niteledi.",
+   "p": [
+    "Rum Hükümet Sözcüsü Konstantinos Hristodulidis, BM Genel Sekreteri'nin Kıbrıs sorununa ilişkin hazırladığı raporlarda, bugüne kadar sağlanan uzlaşıların kaydedilmesi, korunması ve değerlendirilmesi konusunda önceki raporlara kıyasla 'esaslı ve olumlu bir farklılaşma' olduğunu belirtti. Hristodulidis, bu değerlendirmesini Perşembe günü Kıbrıs Haber Ajansı'na (KİPE) yaptığı açıklamalarda dile getirdi.",
+    "BM Genel Sekreteri Antonio Guterres'in on yıllık görev süresinin sona ermesi vesilesiyle konuşan Hristodulidis, Rum yönetiminin Guterres'in Kıbrıs sorununun BM Güvenlik Konseyi kararları temelinde çözülmesine yönelik kişisel bağlılığına büyük değer verdiğini ifade etti. Rum tarafının, müzakerelerin Crans-Montana'da kesildiği noktadan itibaren yeniden başlamasına ve üzerinde mutabık kalınan çerçeve içerisinde bir çözüme ulaşılmasına bağlı olduğunu vurguladı.",
+    "Hristodulidis, Guterres'in halefine bıraktığı mirasın hem sürecin devamlılığını hem de müzakere müktesebatının korunmasını kapsadığını belirtti. Bu konunun New York'taki üçlü görüşmenin ardından da gündeme getirildiğini hatırlatan Sözcü, Rum Yönetimi Başkanı'nın 23 Kasım'da Guterres'e gönderdiği mektupta da uzlaşıların korunması konusuna özel bir vurgu yaptığını kaydetti.",
+    "BM Barış Gücü (UNFICYP) konusuna da değinen Hristodulidis, 1964 tarihli 186 sayılı karar temelinde Barış Gücü'nün görev tanımının tam olarak uygulanması gerektiğini savundu. Sözcü, bu uygulamanın askeri statükonun korunması, ihlallerin sona erdirilmesi ve insani misyonun yerine getirilmesi için şart olduğunu ifade etti.",
+    "Hristodulidis ayrıca, Türkiye'nin Maraş'taki faaliyetlerini tersine çevirmesi, 550 ve 789 sayılı kararlara uyması, Barış Gücü'nün hareket serbestisini sağlaması ve kayıpların akıbetinin belirlenmesi konusundaki sorumluluğunun devam ettiğini belirtti. BM Güvenlik Konseyi üyelerine dağıtılan rapor taslaklarına ilişkin kapsamlı değerlendirmenin, önümüzdeki hafta yapılacak resmi yayın sonrası yapılacağı bildirildi."
+   ],
+   "n": [
+    "BM Genel Sekreteri'nin raporlarındaki yaklaşım değişikliği, müzakere sürecinin geleceği açısından kritik bir gösterge olarak değerlendiriliyor.",
+    "Rum yönetiminin Crans-Montana vurgusu ve BM kararlarına atıf yapması, müzakere masasının yeniden kurulması konusundaki resmi pozisyonunu netleştiriyor.",
+    "UNFICYP'in görev tanımı ve Maraş konusundaki talepler, adadaki askeri ve insani statükonun diplomatik gündemdeki yerini koruduğunu gösteriyor."
+   ],
+   "t": "2026-12-31T12:02:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582052/letimpiotis.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-fe1jbs"
+   ]
+  },
   {
    "id": "gn-12qheta",
    "kat": "Güney",
@@ -5113,77 +5186,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-vi0r3c"
-   ]
-  },
-  {
-   "id": "gn-wmrp1i",
-   "kat": "Güney",
-   "b": "Kuzey Kıbrıs'ta Takata hava yastığı kaynaklı ölüm: Yıllardır beklenen önlemler tartışılıyor",
-   "s": "Lefkoşa'da meydana gelen trafik kazasında 56 yaşındaki Bülent Polat, aracındaki Takata marka hava yastığından fırlayan metal parçası nedeniyle hayatını kaybetti.",
-   "p": [
-    "Lefkoşa'nın kuzeyinde dün gece saatlerinde meydana gelen trafik kazasında 56 yaşındaki Bülent Polat yaşamını yitirdi. Polis raporlarına göre, saat 22:50 sularında Polat'ın kullandığı araç, önünde seyreden başka bir araca çarptı. Olay yerinde hayatını kaybeden Polat, 2026 yılında kuzeyde trafik kazaları sonucu yaşamını yitiren 50'nci kişi olarak kayıtlara geçti.",
-    "Makine Mühendisleri Odası Başkanı Ager Yarkıner, kazanın ardından yaptığı açıklamada, çarpışmanın nedeninin dikkatsiz sürüş olabileceğini ancak ölümün asıl sebebinin Takata hava yastığı olduğunu belirtti. Yarkıner, \"Dikkatsiz sürüş çarpışmanın nedeni olabilir, ölümün nedeni ise Takata'dır\" ifadelerini kullandı.",
-    "Yarkıner, Makine Mühendisleri Odası'nın 2022 yılında ilgili bakanlığı uyardığını ve 2023 yılında alınması gereken önlemleri yazılı olarak sunduklarını hatırlattı. Ayrıca 2025 yılında kuzeye, Takata hava yastıkları nedeniyle risk taşıyan yaklaşık 24 bin aracın ithal edildiğini öne sürdü.",
-    "Oda Başkanı, ithal edilen araçlarda geri çağırma kontrollerinin yapılması gerektiğini vurgulayarak, yeni bakana 24 saat içinde harekete geçmesi çağrısında bulundu. Yarkıner, \"Her ihmal edilişinde bir insan daha ölecek\" diyerek durumun ciddiyetine dikkat çekti.",
-    "Ocak 2026'da dönemin Bayındırlık ve Ulaştırma Bakanı Erhan Arıklı, 2000-2019 yılları arasında üretilen ve hatalı Takata hava yastığına sahip araçların sahiplerine yönelik bir duyuru yapmıştı. Bu duyuruya göre araç sahiplerinin 31 Mart 2026 tarihine kadar çevrimiçi kontrol yapmaları ve 30 Haziran 2027'ye kadar hava yastıklarını değiştirmeleri gerektiği, aksi takdirde araçların trafiğe çıkışının yasaklanacağı bildirilmişti."
-   ],
-   "n": [
-    "Hatalı Takata hava yastıklarının ölümcül riskleri konusunda kamuoyunun bilgilendirilmesi ve araç sahiplerinin gerekli kontrolleri yapması hayati önem taşıyor.",
-    "İthal edilen araçların güvenlik standartlarının denetlenmesi ve geri çağırma süreçlerinin takibi, benzer kazaların önlenmesi için kritik bir adım olarak öne çıkıyor."
-   ],
-   "t": "2026-12-30T10:45:56.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2025/10/takata-aftokinito.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-wmrp1i"
-   ]
-  },
-  {
-   "id": "gn-j62k5c",
-   "kat": "Güney",
-   "b": "Engelli örgütlerinden Gesy bünyesindeki fizyoterapi kısıtlamalarına tepki",
-   "s": "Güney Kıbrıs Engelli Örgütleri Konfederasyonu, Sağlık Sigortası Örgütü'nün fizyoterapi seanslarında yaptığı kesintilerin engelli bireylerin sağlığını tehlikeye attığını belirterek açıklama talep etti.",
-   "p": [
-    "Güney Kıbrıs Engelli Örgütleri Konfederasyonu (Kysoaa), Sağlık Sigortası Örgütü'nden (HIO) Genel Sağlık Sistemi (Gesy) kapsamında karşılanan fizyoterapi seans sayılarında yapılan ciddi indirimlerin gerekçelerini açıklamasını istedi. Konfederasyon, bu kısıtlamaların engelli çocuklar ve yetişkinler ile kronik rahatsızlığı olan bireyleri ihtiyaç duydukları tedaviden mahrum bırakabileceği konusunda uyardı.",
-    "Çarşamba günü yayımlanan açıklamada, altı yaşına kadar olan otizmli çocuklar için yıllık fizyoterapi kapsamının 92 seanstan 24 seansa düşürüldüğü belirtildi. Yetişkinlerde ise çeşitli kas-iskelet sistemi rahatsızlıkları için sağlanan seans hakkı 36'dan dokuza indirildi. Söz konusu kesintilerin nörolojik rahatsızlığı olan hastaları da olumsuz etkilediği ifade edildi.",
-    "Kysoaa, Sağlık Sigortası Örgütü'nün bu değişikliklerin temelinde yatan bilimsel çalışmaları ve klinik kanıtları kamuoyuyla paylaşmasını talep etti. Ayrıca yeni sınırların hangi kriterlere göre belirlendiğinin netleştirilmesi gerektiği vurgulandı. Konfederasyon, ek tedaviye ihtiyaç duyan hastaların onay sürecini nasıl işleteceği ve ne kadar süre beklemek zorunda kalacakları konusunda endişelerini dile getirdi.",
-    "Açıklamada, yıllık 80 veya 90 seansa ihtiyaç duyan otizmli bir çocuğun sadece 24 seansla sınırlandırılmasının yaratacağı mağduriyete dikkat çekildi. Konfederasyon, ergoterapinin hala Gesy kapsamı dışında tutulmasının hastaları hayati rehabilitasyon ve günlük beceriler konusunda destekten mahrum bıraktığını belirtti. Fizyoterapi hizmetlerinde ayrım gözetmeksizin kesinti yapılmaması gerektiği, tasarrufların insanların sağlığı ve hakları pahasına olmaması gerektiği ifade edildi.",
-    "Kysoaa, değişikliklerin arkasındaki kanıtların şeffaf bir şekilde açıklanmasını ve hasta örgütleriyle anlamlı bir istişare süreci yürütülmesini talep ediyor. Sağlık hizmetlerine erişimin kısıtlanmasının engelli bireylerin yaşam kalitesini doğrudan etkilediği vurgulanıyor."
-   ],
-   "n": [
-    "Engelli bireylerin ve kronik hastaların rehabilitasyon süreçlerine erişimindeki kısıtlamaların sağlık üzerindeki etkilerini ortaya koymaktadır.",
-    "Kamu sağlık sistemindeki bütçe düzenlemelerinin hasta hakları ve tedavi standartları ile olan ilişkisini sorgulamaktadır.",
-    "Sağlık politikalarında şeffaflık ve hasta örgütlerinin karar alma süreçlerine katılımının önemini vurgulamaktadır."
-   ],
-   "t": "2026-12-30T10:43:52.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/05/electrostimulation-g7a81a74df_1280.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-j62k5c"
-   ]
-  },
-  {
-   "id": "gn-1yilmz6",
-   "kat": "Güney",
-   "b": "Lefkoşa'da Yeşil Hat'tın çizilmesinin üzerinden 63 yıl geçti",
-   "s": "30 Aralık 1963'te İngiliz komutan Peter Young tarafından harita üzerinde çizilen Yeşil Hat, Lefkoşa'yı ikiye bölerek toplumlar arası çatışmaları durdurmayı hedeflemişti.",
-   "p": [
-    "Bundan 63 yıl önce, 30 Aralık 1963 tarihinde, İngiliz barış gücü komutanı Tümgeneral Peter Young, Lefkoşa'nın surlar içindeki bölgesinde Rum ve Türk toplumlarını birbirinden ayıran Yeşil Hat'tı bir harita üzerinde işaretledi. İngiliz Milletler Topluluğu İlişkileri Bakanı Duncan Sandys'in başkanlığında gerçekleştirilen gece boyu süren görüşmelerin ardından imzalanan bu anlaşma, adadaki kan dökülmesini durdurmayı amaçlıyordu.",
-    "Tümgeneral Young, ateşkes hattını belirlerken bir 'chinagraph' kalem kullandı ve tarafların talepleri doğrultusunda hattı sürekli yeniden çizdi. Daha sonra Birleşmiş Milletler gücünün kurmay başkanı olacak Tuğgeneral Michael Harbottle, bu süreci 'kalemin artık titrememesi' şeklinde tanımladı. Young'ın istihbarat subayı Binbaşı Perrett-Young, yeşil rengin seçilmesinin kasıtlı olduğunu, mavi ve kırmızının Rum ve Türk çağrışımları taşıması nedeniyle yeşilin 'en az tartışmalı' renk olarak görüldüğünü belirtti.",
-    "Lefkoşa'daki çatışmaların kökeni 1950'li yıllara kadar uzanıyordu. Ledra Caddesi, yaşanan çatışmalar ve cinayetler nedeniyle İngilizler tarafından 'Cinayet Yolu' olarak adlandırılmıştı. 1956'da Türklerin polis teşkilatına alınması iki toplum arasındaki gerilimi artırırken, 1958'de Lefkoşa'daki eski Posta Ofisi'nde meydana gelen patlama sonrası Türklerin Rum mahallelerine saldırmasıyla yaz boyu süren cinayetler dönemi başladı. Rauf Denktaş, daha sonra bu olayın etnik şiddeti körüklemek amacıyla yapılmış bir 'yanıltıcı bayrak' operasyonu olduğunu kabul etti.",
-    "1962 yılında Bayraktar ve Ömeriye camilerine düzenlenen bombalı saldırılar, Türk toplumundaki aşırılıkçıların bir eylemi olarak değerlendirildi. Bu olayı araştıran gazeteciler Ayhan Hikmet ve Muzaffer Gürkan, saldırıların kendi toplumları içindeki aşırılıkçılar tarafından gerçekleştirildiğine dair kanıtlar bulduktan sonra öldürüldü. Emekli Türk generali Sabri Yirmibeşoğlu, yıllar sonra özel harpte sabotajların düşmana mal edilerek halk direnişinin artırıldığını belirtmiş ve örnek olarak 'Kıbrıs'taki camileri' göstermişti; ancak Denktaş bu yorumu reddetmişti.",
-    "21 Aralık 1963'te Zeki Halil ve Cemaliye Emirali'nin ölümüyle sonuçlanan olaylar, anayasal düzenin çöküşünü hızlandırdı. Türk bakanların, Başpiskopos Makarios'un anayasa değişikliği önerilerini reddederek hükümetten çekilmesiyle çatışmalar tüm başkente yayıldı. Omorfita bölgesinde Nikos Sampson liderliğindeki Rum güçleri Türk mevzilerini ele geçirirken, Kumsal bölgesinde bir Türk binbaşının eşi ve üç oğlu evlerinin banyosunda öldürüldü.",
-    "29 Aralık'ta İngiliz Yüksek Komiserliği'nde Makarios, Cumhurbaşkanı Yardımcısı Fazıl Küçük, Meclis Başkanı Glafkos Klerides ve Rauf Denktaş'ın katılımıyla bir siyasi irtibat komitesi toplandı. İmzalanan anlaşma, İngiliz liderliğindeki bir ateşkes gücü tarafından devriye gezilecek tarafsız bir bölge oluşturulmasını sağladı."
-   ],
-   "n": [
-    "Lefkoşa'nın bölünmüşlüğünün tarihsel kökenlerini ve Yeşil Hat'tın ortaya çıkış sürecini belgeler.",
-    "1963 olaylarının taraflar üzerindeki etkilerini ve dönemin siyasi aktörlerinin rolünü ortaya koyar."
-   ],
-   "t": "2026-12-30T10:34:48.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/The-barricades-go-up-at-the-bottom-of-LEdra-Street-at-the-end-of-1963.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1yilmz6"
    ]
   }
  ]
