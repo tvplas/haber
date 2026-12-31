@@ -1,7 +1,29 @@
 {
- "guncel": "2026-12-31T20:35:41.650Z",
+ "guncel": "2026-12-31T20:51:31.000Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-zq6ziz",
+   "kat": "Güney",
+   "b": "Sürücülere uyarı: Dağlık bölgelerde buzlanma nedeniyle yollar kayganlaştı",
+   "s": "Güney Kıbrıs'ın dağlık kesimlerinde etkili olan buzlanma, ulaşımda risk oluşturuyor. Yetkililer, sürücülerin bu bölgelerde dikkatli olmaları gerektiğini vurguladı.",
+   "p": [
+    "Güney Kıbrıs'ın yüksek kesimlerinde hava koşullarının etkisiyle oluşan buzlanma, trafik güvenliğini olumsuz yönde etkilemeye başladı. Dağlık bölgelerde seyreden sürücüler için özel bir uyarı yayımlandı.",
+    "Buzlanmanın yarattığı olumsuz hava şartları nedeniyle iki farklı yol güzergahının oldukça kaygan ve tehlikeli bir hale geldiği bildirildi. Bu durum, bölgedeki ulaşım akışında ciddi riskler barındırıyor.",
+    "Söz konusu bölgelerde trafiğe çıkan sürücülerin, araçlarını kullanırken her zamankinden daha dikkatli ve tedbirli olmaları istendi. Özellikle gizli buzlanma ihtimaline karşı hız limitlerine uyulması gerektiği belirtildi.",
+    "Yetkililer, dağlık kesimlerdeki yol durumunun yakından takip edildiğini ve sürücülerin güncel uyarıları dikkate almalarının hayati önem taşıdığını ifade etti."
+   ],
+   "n": [
+    "Dağlık bölgelerde seyahat edecek sürücülerin kaza riskine karşı uyarılması.",
+    "Buzlanma nedeniyle oluşabilecek trafik aksamalarına karşı önceden tedbir alınması."
+   ],
+   "t": "2026-12-31T20:34:48.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2023/05/b_olisthiros_ID_1658112.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-zq6ziz"
+   ]
+  },
   {
    "id": "gn-n0jrcl",
    "kat": "Güney",
@@ -5164,28 +5186,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-es0h6u"
-   ]
-  },
-  {
-   "id": "gh-1dz6wgj",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Türk Yelken, Motor ve Kürek Federasyonu'nda yeni dönem",
-   "s": "Kıbrıs Türk Yelken, Motor ve Kürek Federasyonu'nun Olağan Genel Kurulu'nda yeni yönetim kurulu ve diğer kurullar belirlendi.",
-   "p": [
-    "Kıbrıs Türk Yelken, Motor ve Kürek Federasyonu, 30 Aralık 2026 tarihinde Olağan Genel Kurul toplantısını gerçekleştirdi. Söz konusu toplantıda federasyonun önümüzdeki iki yıllık sürecini yönetecek olan yeni yönetim ve kurulların seçimi yapıldı.",
-    "Federasyon Başkanı Mehmet Salih Havalı, genel kurul sürecine ilişkin detayları paylaştı. Havalı, toplantı kapsamında öncelikle federasyonun geçmiş dönemine ait faaliyet raporlarının ve mali raporların görüşüldüğünü belirtti.",
-    "Yapılan görüşmelerin ardından her iki raporun da genel kurul üyeleri tarafından aklanmasıyla birlikte seçim aşamasına geçildi. Mehmet Salih Havalı, bu süreçle birlikte iki yıllık yeni çalışma döneminin resmi olarak başladığını ifade etti.",
-    "Gerçekleştirilen seçimler sonucunda federasyonun yeni yönetim kurulu ve diğer kurulları belirlenerek görev dağılımı yapıldı. Federasyon yönetimi, önümüzdeki iki yıl boyunca yelken, motor ve kürek sporlarının geliştirilmesi için çalışmalarını sürdürecek."
-   ],
-   "n": [
-    "Federasyonun önümüzdeki iki yıllık stratejik planlaması ve yönetim kadrosu netleşmiş oldu.",
-    "Mali ve idari raporların aklanmasıyla federasyonun yeni dönem faaliyetleri için hukuki ve idari süreç tamamlandı."
-   ],
-   "t": "2026-12-30T18:10:38.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.YYGzLK1WgtO-_FWi8f5lPw&pid=News",
-   "gk": "Fotoğraf: BRT",
-   "u": [
-    "1dz6wgj"
    ]
   }
  ]
