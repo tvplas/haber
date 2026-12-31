@@ -1,7 +1,77 @@
 {
- "guncel": "2026-12-31T10:36:36.005Z",
+ "guncel": "2026-12-31T10:51:29.743Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-30b7k2",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta sanayi üretici fiyatlarında Kasım ayında artış",
+   "s": "Güney Kıbrıs'ta Sanayi Üretici Fiyat Endeksi, Kasım 2026'da bir önceki aya göre yüzde 1,5, geçen yılın aynı ayına göre ise yüzde 8,3 oranında yükseldi.",
+   "p": [
+    "Rum Yönetimi İstatistik Servisi tarafından açıklanan verilere göre, 2021 baz yılı esas alınarak hesaplanan Sanayi Üretici Fiyat Endeksi, Kasım 2026 itibarıyla 132,6 puana ulaştı. Bu rakam, bir önceki ay olan Ekim 2026'ya kıyasla yüzde 1,5'lik bir artışa işaret ediyor.",
+    "Yıllık bazda değerlendirildiğinde ise endeksteki artış oranı yüzde 8,3 olarak kaydedildi. 2026 yılının Ocak-Kasım dönemini kapsayan ilk 11 ayda ise endeks, 2025 yılının aynı dönemine göre yüzde 3,0 oranında yükseliş gösterdi.",
+    "Kasım ayında aylık bazda tüm sektörlerde fiyat artışları gözlemlendi. Elektrik temini yüzde 5,9, madencilik ve taş ocakçılığı yüzde 1,2, su temini ve malzeme geri kazanımı yüzde 0,3 ve imalat sektörü ise yüzde 0,2 oranında artış kaydetti.",
+    "Geçen yılın Kasım ayına kıyasla yıllık bazda da tüm sektörlerde yükseliş yaşandı. Elektrik temini yüzde 27,7 ile en yüksek artışı gösterirken, su temini ve malzeme geri kazanımı yüzde 15,4, imalat yüzde 3,4 ve madencilik ile taş ocakçılığı yüzde 1,9 oranında değer kazandı.",
+    "İmalat sektörü alt dallarında ise en dikkat çekici artışlar, elektronik ve optik ürünler ile elektrikli ekipman imalatında yüzde 16,9 olarak gerçekleşti. Bunu yüzde 6,7 ile temel metaller ve metal ürünleri üretimi, yüzde 4,7 ile mobilya hariç ahşap ve mantar ürünleri imalatı takip etti.",
+    "Ayrıca mobilya imalatı, diğer imalat faaliyetleri ile makine ve ekipmanların onarımı ve kurulumu yüzde 4,6; makine, motorlu taşıt ve diğer ulaşım ekipmanları imalatı yüzde 3,5; diğer metalik olmayan mineral ürünlerin üretimi ise yüzde 3,1 oranında artış kaydetti."
+   ],
+   "n": [
+    "Sanayi üretici fiyatlarındaki artış, üretim maliyetlerinin yükseldiğini göstererek nihai tüketici fiyatlarına yansıyabilecek enflasyonist baskıların habercisi olabilir.",
+    "Elektrik ve su gibi temel hizmet sektörlerindeki yüksek oranlı artışlar, sanayi üretiminin genel maliyet yapısını doğrudan etkilemektedir."
+   ],
+   "t": "2026-12-31T10:50:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582030/biomixania_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-30b7k2"
+   ]
+  },
+  {
+   "id": "gn-119wfxk",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs bankacılık sektörünün 2026 yılı dokuz aylık kârı açıklandı",
+   "s": "Güney Kıbrıs'ta bankacılık sektörünün kârı 2026 yılının ilk dokuz ayında 718 milyon Euro seviyesine ulaşırken, toplam varlıklar 73,7 milyar Euro'ya yükseldi.",
+   "p": [
+    "Güney Kıbrıs Merkez Bankası, 30 Eylül 2026 referans tarihi itibarıyla bankacılık sektörünün kârlılığı, bilançosu ve sermaye yeterliliğine ilişkin güncel verileri kamuoyuyla paylaştı. Yayınlanan verilere göre, sektörün kârlılığı 2026 yılının ilk dokuz ayında bir önceki yılın aynı dönemine kıyasla yüzde 0,3 oranında artış gösterdi.",
+    "2025 yılının aynı döneminde 716 milyon Euro olan bankacılık sektörü kârı, 2026 yılının ilk dokuz ayında 718 milyon Euro seviyesine yükseldi. Bu rakam, sektörün kârlılığında 2 milyon Euro'luk bir artış yaşandığına işaret ediyor.",
+    "Bankacılık sektörünün toplam varlıkları ise 2026 yılının üçüncü çeyreğinde 2 milyar 328 milyon Euro artarak yüzde 3,3 oranında büyüme kaydetti. Haziran 2026'da 71 milyar 378 milyon Euro olan toplam varlıklar, Eylül ayı sonu itibarıyla 73 milyar 706 milyon Euro seviyesine ulaştı.",
+    "Söz konusu varlık artışının temel nedenleri arasında, kredi ve avans hacmindeki yükseliş ile merkez bankalarındaki mevcut bakiyelerin artması gösterildi. Bu veriler, sektörün bilanço büyüklüğündeki genişlemeyi gözler önüne serdi.",
+    "Sermaye yeterliliği tarafında ise Çekirdek Sermaye Oranı (CET1) Eylül 2026 sonu itibarıyla bir önceki çeyreğe göre 0,2 puan düşüşle yüzde 25,3 seviyesine geriledi. Haziran ayı sonunda bu oran yüzde 25,5 seviyesindeydi.",
+    "Merkez Bankası verilerine göre, CET1 oranındaki bu düşüşün temel sebebi, toplam risk ağırlıklı varlıklardaki artışın, Çekirdek Sermaye miktarındaki artıştan daha yüksek gerçekleşmesi oldu."
+   ],
+   "n": [
+    "Bankacılık sektörünün kârlılık ve büyüme verileri, Güney Kıbrıs ekonomisinin genel gidişatı hakkında önemli göstergeler sunmaktadır.",
+    "Sermaye yeterlilik oranlarındaki değişimler, sektörün risk yönetimi ve finansal dayanıklılığı açısından kritik bir öneme sahiptir."
+   ],
+   "t": "2026-12-31T10:45:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582029/banks_new_size_23826.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-119wfxk"
+   ]
+  },
+  {
+   "id": "gn-9pgcfx",
+   "kat": "Güney",
+   "b": "Kuzey Kıbrıs'ta yeni geçiş kapıları ve organize suçla mücadele gündemde",
+   "s": "Kuzey Kıbrıs Başbakanı Sila Usar İncirli, Polis Genel Müdürü Ali Adalıer ile bir araya gelerek güvenlik ve yeni geçiş noktaları üzerine görüşmelerde bulundu.",
+   "p": [
+    "Kuzey Kıbrıs Başbakanı Sila Usar İncirli, Polis Genel Müdürü Ali Adalıer ile makamında bir görüşme gerçekleştirdi. Toplantıda, Kuzey Kıbrıs'taki genel kamu düzeni ve güvenlik durumu detaylı bir şekilde ele alındı.",
+    "Görüşmenin ana gündem maddeleri arasında yolsuzlukla mücadele, trafik güvenliği, organize suçlar ve uyuşturucu ile mücadele konuları yer aldı. İkili, bu alanlarda alınabilecek önlemleri ve yürütülecek çalışmaları değerlendirdi.",
+    "Toplantının önemli bir başlığını ise yeni geçiş noktalarının açılmasına yönelik hazırlıklar oluşturdu. İncirli ve Adalıer, planlanan yeni geçiş kapılarıyla ilgili süreçleri ve bu konuda atılması gereken adımları masaya yatırdı.",
+    "Polis teşkilatının kurumsal kapasitesinin artırılması da görüşülen konular arasındaydı. Kamu güvenliğinin güçlendirilmesi amacıyla ilgili kurumlar arasındaki iş birliğinin geliştirilmesi ve gerekli yasal ile idari düzenlemelerin yapılması kararlaştırıldı."
+   ],
+   "n": [
+    "Kuzey Kıbrıs'ta yeni geçiş kapılarının açılmasına yönelik hazırlıkların başlaması, bölgedeki ulaşım ve geçiş süreçlerini doğrudan etkileyecek bir gelişmedir.",
+    "Organize suçlar ve uyuşturucu ile mücadele konusundaki yeni stratejiler, ada genelindeki güvenlik politikalarının geleceği açısından kritik önem taşımaktadır."
+   ],
+   "t": "2026-12-31T10:43:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582028/screenshot_2025_12_08_at_81515_pm.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-9pgcfx"
+   ]
+  },
   {
    "id": "gn-1b9sboy",
    "kat": "Güney",
@@ -5118,80 +5188,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-bh0jr2"
-   ]
-  },
-  {
-   "id": "gn-1cqo6cj",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta fizik tedavi seanslarına kısıtlama tepkisi",
-   "s": "Kıbrıs Engelli Örgütleri Konfederasyonu (KYSYOA), Sağlık Sigortası Kurumu'nun (OAY) fizik tedavi seanslarında yaptığı kesintilere karşı bilimsel veri ve şeffaflık talep etti.",
-   "p": [
-    "Kıbrıs Engelli Örgütleri Konfederasyonu (KYSYOA), Sağlık Sigortası Kurumu'nun (OAY) Genel Sağlık Sistemi (GeSY) kapsamında karşılanan fizik tedavi seanslarında yaptığı kesintilere tepki gösterdi. Konfederasyon, bu kısıtlamaların arkasındaki bilimsel verilerin ve kriterlerin derhal kamuoyuyla paylaşılmasını istedi. Engelli ve kronik hastalığı olan bireylerin bu durumdan olumsuz etkileneceği vurgulandı.",
-    "Yapılan açıklamaya göre, altı yaşına kadar otizmli çocuklar için yıllık 92 olan fizik tedavi seansı 24'e düşürüldü. Yetişkinlerde ise bir dizi kas-iskelet sistemi hastalığı için yıllık 36 olan seans sayısı dokuza indirildi. Ayrıca nörolojik tanısı olan hastalar için de benzer kesintilerin uygulandığı belirtildi.",
-    "KYSYOA, bu kesintilerin hangi klinik çalışmalarla gerekçelendirildiğini ve yeni seans sayılarının hangi kriterlere göre belirlendiğini sorguladı. Konfederasyon, ek tedavi taleplerinin onaylanma sürecinin ne kadar süreceğinin ve bu konuda bağlayıcı bir takvimin olup olmadığının netleştirilmesini talep etti. Özellikle otizmli bir çocuğun bilimsel değerlendirme sonucu 80-90 seansa ihtiyacı olduğunda, sadece 24 seansın karşılanmasının yarattığı mağduriyete dikkat çekildi.",
-    "Açıklamada, yıllık 24 seansın, yani ayda iki seansın, otizmli bir çocuğun kişiselleştirilmiş rehabilitasyon ihtiyaçlarını karşılamaktan uzak olduğu ifade edildi. Ayrıca, ergoterapi hizmetlerinin hala GeSY kapsamına alınmamış olması eleştirilerek, bunun hastaların rehabilitasyon ve fonksiyonel beceri geliştirme imkanlarına erişimini engellediği belirtildi.",
-    "KYSYOA, \"Fizik tedavi bir lüks veya yatay olarak kesilebilecek bir sayısal gider değildir\" ifadesini kullanarak, \"rasyonalizasyon\" gerekçesinin bilimsel bir dayanak oluşturmadığını savundu. OAY'nin çalışanlar, işverenler ve devlet katkılarıyla oluşan iki milyar avronun üzerinde bir bütçeyi yönettiğini hatırlatan konfederasyon, mali yönetimin vatandaşların sağlık ve rehabilitasyon hakları pahasına yapılamayacağını vurguladı.",
-    "Konfederasyon, kararların dayandığı bilimsel değerlendirmelerin açıklanmasını ve Kıbrıs Hasta Dernekleri Federasyonu (OSAK) ile KYSYOA'nın dahil edileceği anlamlı bir istişare süreci başlatılmasını talep etti. Açıklama, \"Sistem tarafından tanınan seanslar azaldığı için insanların ihtiyaçları otomatik olarak azalmaz\" sözleriyle son buldu."
-   ],
-   "n": [
-    "Sağlık hizmetlerine erişim kısıtlamalarının engelli bireylerin rehabilitasyon süreçleri üzerindeki doğrudan etkisi.",
-    "Kamu sağlık bütçesinin yönetimi ile hasta hakları arasındaki denge tartışması.",
-    "Otizm ve nörolojik rahatsızlıkları olan hastaların tedavi sürekliliğinin tehlikeye girmesi."
-   ],
-   "t": "2026-12-30T09:49:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581647/fisiotherapeia.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1cqo6cj"
-   ]
-  },
-  {
-   "id": "gn-hxztau",
-   "kat": "Güney",
-   "b": "Okuyucuların gözünden geride kalan yılın tartışmaları",
-   "s": "Geride bıraktığımız yıl boyunca yayımlanan haberler, okuyucuların farklı konulara dair görüşlerini dile getirdiği geniş çaplı tartışmalara zemin hazırladı.",
-   "p": [
-    "Gazeteciler günlerini haberleri takip ederek ve olayları anlamlandırarak geçirseler de, bir makale çevrimiçi ortamda yayımlandıktan sonra asıl süreç okuyucuların yorumlarıyla devam ediyor. Geçtiğimiz yıl boyunca yayımlanan haberler, okuyucuların hemfikir olduğu, ayrıştığı ve tartışmaları beklenmedik yönlere taşıdığı bir platform oluşturdu. Yorumları okumak, insanların neye önem verdiğini, neye öfkelendiğini ve bazen neyin onları güldürdüğünü anlamak adına önemli bir pencere sundu.",
-    "Köpek Yasası'ndaki değişikliklerin ardından kısırlaştırılmamış köpek beslemenin maliyeti üzerine yapılan tartışmalar, okuyucuların en çok ilgisini çeken konulardan biri oldu. Bir hayvan refahı örgütünün kontrolsüz üreme ve istenmeyen köpek yavruları konusundaki endişeleri üzerine odaklanan haber, okuyucular tarafından farklı açılardan eleştirildi. Bazı okuyucular ücret artışlarının doğru bir çözüm olup olmadığını sorgularken, bir okuyucu, \"Sizce aynı mantığı insanlar için de uygulayıp kurtulabilir miyiz?\" diyerek konuyu mizahi bir dille eleştirdi.",
-    "Tartışmalar kısa sürede kısırlaştırma konusundan çıkarak avcıların rolü, havlama şikayetleri, sokak köpekleri, hayvan atıkları ve mevcut yasaların uygulanmasındaki başarısızlık gibi daha geniş bir sorumluluk meselesine evrildi. Okuyucular, köpek sahiplerine, yetkililere ve günlük yaşamı etkileyen sorunları çözmekte yetersiz kalan sisteme karşı hayal kırıklıklarını dile getirdi. Bu durum, okuyucuların sadece kısırlaştırma değil, genel bir hesap verebilirlik arayışında olduğunu ortaya koydu.",
-    "Güney Kıbrıs'ın her iki tarafından LGBTQ+ topluluklarını bir araya getiren 'United by Pride' etkinliği de okuyucular arasında farklı bölünmeleri gözler önüne serdi. Bazı okuyucular etkinliği ayrımcılığa karşı bir fırsat olarak görürken, diğerleri organizatörlerin Filistin'in özgürlüğü gibi siyasi konuları dahil etmesini eleştirdi. Din, inanç özgürlüğü ve 'yaşa ve yaşat' yaklaşımı üzerine yapılan tartışmalar, bazen kişisel saldırılara ve hakaretlere dönüşerek konunun özünden uzaklaşmasına neden oldu.",
-    "Kilo verme iğneleri ve yeni Gesy kuralları hakkındaki haber ise kişisel sorumluluk ile tıbbın rolü arasındaki çatışmayı gündeme taşıdı. Mounjaro ve Ozempic gibi ilaçları kullananların deneyimlerini ele alan haber, ilaçların yan etkileri, diyabet ilacının kilo vermedeki rolü ve internet üzerinden denetimsiz satışlar gibi konularda şüpheci yorumları beraberinde getirdi. Birçok okuyucu, ilaç kullanımı yerine daha az yemek yeme ve egzersiz yapma gibi yaşam tarzı değişikliklerini vurguladı.",
-    "Tüm bu tartışmalar, okuyucuların yetkilileri sorguladığını, kurumları zorladığını ve güç sahiplerine karşı genel bir güvensizlik duyduğunu gösteriyor. Okuyucular, haberlerde yer almayan soruları gündeme getirerek gazetecileri konuya farklı açılardan bakmaya zorluyor. Gazeteciler her yoruma katılmasa da, okuyucuların haberleri sorgulama ve kendi bakış açılarını sunma hakları, çevrimiçi yayıncılığın en önemli parçası olmaya devam ediyor."
-   ],
-   "n": [
-    "Okuyucu yorumları, haberlerin sadece bir bilgi aktarımı değil, toplumsal bir tartışma platformu olduğunu kanıtlıyor.",
-    "Okuyucuların eleştirileri ve soruları, gazetecilerin gözden kaçırdığı detayları ortaya çıkararak haberin kapsamını genişletiyor.",
-    "Toplumsal konuların bireysel deneyimlerle nasıl harmanlandığını göstererek, haberlerin okuyucu üzerindeki kişisel etkisini görünür kılıyor."
-   ],
-   "t": "2026-12-30T09:45:27.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/dina-main-Stories-about-dogs-always-spark-debate-from-readers.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-hxztau"
-   ]
-  },
-  {
-   "id": "gn-znriry",
-   "kat": "Güney",
-   "b": "SEK'in 2027 öncelikleri: Maaş artışı, emeklilik reformu ve sosyal adalet",
-   "s": "Güney Kıbrıs'taki işçi sendikası SEK, 2027 yılı için maaşlarda yüzde 3,5 artış, emeklilik sisteminde kapsamlı reform ve çalışma piyasasının yeniden düzenlenmesini talep ediyor.",
-   "p": [
-    "Güney Kıbrıs'ın önde gelen sendikalarından SEK, 2027 yılına dair hedeflerini açıkladığı yeni yıl mesajında, çalışanların yaşam standartlarını iyileştirmeyi ve sosyal adaleti güçlendirmeyi öncelik olarak belirledi. Sendika, Güney Kıbrıs'taki her üç çalışandan birinin 1.500 Euro'nun altında maaş aldığını ve her üç emekliden birinin yoksulluk sınırında yaşadığını vurgulayarak, bu durumun acil düzenlemeler gerektirdiğini ifade etti.",
-    "SEK, 2027 yılında yenilenecek toplu iş sözleşmeleri için yüzde 3,5 oranında maaş artışı talep ediyor. Bu talebin yanı sıra, İhtiyat ve Refah Fonlarına yapılan katkıların artırılması ve haftalık çalışma süresinin 38 saate indirilmesi için düzenleme yapılması hedefleniyor. Sendika, rekabet gücünün maaş kesintileriyle değil, verimli yatırımlar ve çalışanların refahını artıran ücret artışlarıyla sağlanabileceğini savunuyor.",
-    "Emeklilik sistemi konusunda kapsamlı ve sosyal açıdan adil bir reform çağrısında bulunan SEK, mevcut ve gelecekteki emekliler için yeterli maaş güvencesi istiyor. Sendikanın talepleri arasında düşük emekli maaşlarının iyileştirilmesi, 1 Ocak 2018 öncesinde kapsam dışında kalan dul erkeklerin sisteme dahil edilmesi ve 12'lik aktüeryal düzeltme önerisinin hayata geçirilmesi yer alıyor. Ayrıca, tüm çalışanları kapsayacak yatay bir emeklilik fonu oluşturulması öneriliyor.",
-    "Çalışma piyasasındaki düzensizliklere de dikkat çeken sendika, özellikle üçüncü ülkelerden gelen iş gücünün istihdam stratejisinin gözden geçirilmesini istiyor. İşçi kiralama ve taşeronluk sistemlerinin piyasayı olumsuz etkilediğini belirten SEK, toplu iş sözleşmelerinin sektörel veya işletme düzeyinde zorunlu hale getirilmesini talep ediyor. Avrupa Birliği'nin asgari ücret yeterliliği direktifinin iç hukuka bir an önce aktarılması da sendikanın temel beklentileri arasında bulunuyor.",
-    "SEK, 2027 yılını zorluklar ve fırsatlar yılı olarak tanımlarken, Kıbrıs sorununun çözümüne yönelik hedeflerini de yineledi. Sendika, adanın yeniden birleşmesinin vazgeçilmez bir hedef olduğunu belirterek, çözümün Avrupa Birliği değerlerine ve müktesebatına dayanması gerektiğini vurguladı. Ayrıca, yapay zeka ve yeşil dönüşüm gibi yeni teknolojik değişimlere uyum sağlamak adına eğitim sisteminin piyasa ihtiyaçlarıyla eşleştirilmesi ve çalışanlara yönelik yeniden mesleki eğitim programlarının artırılması gerektiği kaydedildi."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki iş gücü piyasasında maaş dengesizlikleri ve yoksulluk sınırındaki emekli oranları, sendikal taleplerin temelini oluşturuyor.",
-    "2027 yılı için planlanan toplu iş sözleşmeleri ve emeklilik reformu, bölgedeki ekonomik istikrar ve sosyal refah üzerinde doğrudan etkili olacak.",
-    "Sendikanın çalışma saatleri ve yabancı iş gücü stratejisine yönelik talepleri, işverenler ile çalışanlar arasındaki yeni dönem müzakerelerinin ana gündem maddelerini belirliyor."
-   ],
-   "t": "2026-12-30T09:43:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581645/sek_new_size.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-znriry"
    ]
   }
  ]
