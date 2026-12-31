@@ -1,7 +1,101 @@
 {
- "guncel": "2026-12-31T04:36:03.774Z",
+ "guncel": "2026-12-31T04:51:35.470Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1hqoivc",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta geniş çaplı polis denetimleri: 229 trafik cezası ve iki tutuklama",
+   "s": "Güney Kıbrıs genelinde düzenlenen kapsamlı polis operasyonlarında çok sayıda trafik ihlali tespit edilirken, yasa dışı ikamet eden iki kişi tutuklandı.",
+   "p": [
+    "Güney Kıbrıs genelinde polis ekipleri, ciddi suçların önlenmesi, kamu düzeninin korunması ve halkın güvenlik duygusunun artırılması amacıyla gece boyunca yoğun bir denetim faaliyeti yürüttü. Şehir merkezlerindeki kritik noktalarda organize devriyeler gerçekleştiren emniyet güçleri, geniş kapsamlı bir operasyonel çalışma sergiledi.",
+    "Gerçekleştirilen önleyici polis operasyonları neticesinde, Güney Kıbrıs topraklarında yasa dışı olarak ikamet ettiği tespit edilen iki kişi tutuklandı. Operasyonlar kapsamında gece boyunca toplam 591 araç durdurularak kontrol edildi ve bu araçlarda bulunan 737 kişinin kimlik denetimi yapıldı.",
+    "Polis ekipleri, suç ve kabahatlerin önlenmesi amacıyla 38 farklı iş yerinde de denetimler gerçekleştirdi. Yapılan bu kontroller sonucunda, söz konusu işletmelerle ilgili üç ayrı şikayet ve rapor tutanağı hazırlandı.",
+    "Trafik denetimleri sırasında ise toplam 229 trafik cezası kesilirken, 14 farklı trafik ihlali vakası hakkında soruşturma başlatıldı. Kesilen cezaların 107 tanesinin hız sınırının aşılması nedeniyle uygulandığı belirtilirken, denetimler sonucunda 16 araca el konularak muhafaza altına alındı.",
+    "Alkol denetimleri kapsamında 193 sürücü teste tabi tutuldu ve 4 sürücü hakkında yasal işlem yapıldı. Ayrıca gerçekleştirilen iki uyuşturucu testinin her ikisi de pozitif sonuç verdi."
+   ],
+   "n": [
+    "Trafik güvenliğini tehdit eden hız ihlalleri ve alkollü araç kullanımı gibi riskli davranışların denetim altına alınması hedeflenmektedir.",
+    "Ülke genelindeki asayiş operasyonları, yasa dışı ikamet ve işletme denetimleri ile kamu düzeninin sürdürülebilirliğini sağlamayı amaçlamaktadır."
+   ],
+   "t": "2026-12-31T04:50:25.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astinomia-2.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1hqoivc"
+   ]
+  },
+  {
+   "id": "gn-8ikhp1",
+   "kat": "Güney",
+   "b": "Larnaka'da 278 gram esrar operasyonunda dördüncü tutuklama",
+   "s": "Larnaka'da ele geçirilen 278 gram esrarla ilgili yürütülen soruşturma kapsamında 28 yaşındaki bir şahıs daha gözaltına alındı.",
+   "p": [
+    "Larnaka'da ele geçirilen 278 gram esrar maddesiyle bağlantılı olarak yürütülen soruşturma kapsamında yeni bir gelişme yaşandı. Rum Yönetimi Narkotik ile Mücadele Birimi (YKAN) ekipleri, Çarşamba günü öğleden sonra 28 yaşındaki bir şahsı tutukladı.",
+    "Polis kaynaklarından edinilen bilgilere göre, 28 yaşındaki şüpheli hakkında daha önceden çıkarılmış bir mahkeme tutuklama emri bulunuyordu. Şahsın, yürütülen soruşturma sürecine yardımcı olması amacıyla gözaltına alındığı belirtildi.",
+    "Söz konusu uyuşturucu davasıyla ilgili olarak daha önce üç kişi daha tutuklanmıştı. Bu üç şahsın halen yedi günlük tutukluluk sürelerinin devam ettiği kaydedildi.",
+    "Rum Yönetimi Narkotik ile Mücadele Birimi (YKAN) tarafından başlatılan soruşturma süreci çok yönlü olarak sürdürülüyor. Ekiplerin olayla ilgili incelemeleri devam ediyor."
+   ],
+   "n": [
+    "Bölgedeki uyuşturucu kaçakçılığı faaliyetlerine yönelik güvenlik güçlerinin yürüttüğü operasyonların kapsamını gösterir.",
+    "Soruşturmanın genişleyerek devam etmesi, olayın bağlantılı olduğu kişi sayısının arttığını ortaya koymaktadır."
+   ],
+   "t": "2026-12-31T04:47:07.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/b_peripoliko.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-8ikhp1"
+   ]
+  },
+  {
+   "id": "gn-dqclzk",
+   "kat": "Güney",
+   "b": "Limasol'un Ayia Fila bölgesinde çalıntı araç ateşe verildi",
+   "s": "Limasol'da açık bir alanda park halindeki çalıntı bir araçta yangın çıktı. Olayda araçta büyük çaplı hasar meydana gelirken, polis soruşturma başlattı.",
+   "p": [
+    "Limasol'un Ayia Fila bölgesinde, açık bir alanda park halinde bulunan bir otomobilde çarşamba akşamı yangın çıktı. İhbar üzerine bölgeye sevk edilen Rum polisi ve itfaiye ekipleri, alevlere müdahale ederek yangını söndürdü.",
+    "Polis ekiplerinin olayla ilgili aldığı ilk bilgilere göre, yangın ihbarı saat 23.00 sularında ulaştı. İtfaiye ekiplerinin müdahalesine rağmen, araçta büyük çaplı maddi hasar meydana geldiği belirtildi.",
+    "Yangın sonrası yapılan incelemelerde, söz konusu aracın 31 Aralık 2025 tarihinde çalıntı olarak rapor edildiği tespit edildi. Aracın sahibi olan 22 yaşındaki şahsın ise 4 Aralık 2026 tarihinde Güney Kıbrıs'tan sınır dışı edildiği öğrenildi.",
+    "Elde edilen mevcut veriler, aracın son dört aydır söz konusu noktada terk edilmiş bir vaziyette durduğunu ortaya koyuyor. Aracın neden ve nasıl ateşe verildiğine dair detaylar henüz netlik kazanmadı.",
+    "Olayla ilgili soruşturma Limasol Polis Müdürlüğü'ne bağlı Adli Şube (TAE) tarafından yürütülüyor. Ekipler, yangının çıkış nedenini ve olayın perde arkasını aydınlatmak için çalışmalarını sürdürüyor."
+   ],
+   "n": [
+    "Bölgede terk edilmiş araçların güvenlik riski oluşturması.",
+    "Çalıntı araçların suç unsuru olarak kullanılmasına dair emniyet zafiyeti.",
+    "Olayın kundaklama şüphesiyle soruşturulması."
+   ],
+   "t": "2026-12-31T04:42:31.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/emprismos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-dqclzk"
+   ]
+  },
+  {
+   "id": "gn-1r54xzi",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta yılbaşı coşkusu: Hafta sonu etkinlik rehberi",
+   "s": "Güney Kıbrıs, 2026'ya veda edip 2027'ye merhaba derken ada genelinde düzenlenen çok sayıda konser, parti ve festivalle yeni yıla giriyor.",
+   "p": [
+    "Güney Kıbrıs'ta 31 Aralık Cuma günü, 2026 yılını uğurlamak için sokak partilerinden otel etkinliklerine ve caz kulüplerine kadar pek çok farklı kutlama düzenleniyor. Lefkoşa'nın güneyindeki Palaia Pineza bar, saat 13.00'te başlayıp 21.00'e kadar sürecek DJ setleri ve kokteyllerle kutlamalara erken bir başlangıç yapacak. Ayrıca Lefkoşa'da Stes Koroues ve Film Etc Creative Space iş birliğiyle saat 20.00'de kapılarını açacak olan 'Paramouni Protoxronias' partisinde Nana, Delladelladella ve Buttercup DJ setlerinin yanı sıra Afroditi canlı performans sergileyecek.",
+    "Sarah’s Jazz Club, 31 Aralık gecesi caz şarkıcısı İoanna Trullidu ve Marios Tumbas grubunun canlı müzik performansı eşliğinde misafirlerini ağırlayacak. Larnaka'daki Savino Live ise saat 22.00'de kapılarını açarak FUSE grubunun sahne alacağı bir yılbaşı partisine ev sahipliği yapacak. Aynı gece Lefkara'daki The Agora Hotel'de Jo’s Pocket grubu neo-soul ve RnB ezgileriyle sahne alırken, Limasol'daki Roe & Bone mekanında Kalopedis Trio saat 22.00 ile 01.00 arasında soul, blues ve caz performansı sunacak.",
+    "Yeni yılın ilk günü olan 1 Ocak'ta kutlamalar hız kesmeden devam ediyor. Agros köyündeki Kaouras Meydanı'nda saat 17.00'de Vasilopitta pastası kesilecek ve ardından Yorgos Yeoryiu ile Antonis Buzikas canlı müzik dinletisi sunacak. Fikardou Noel Köyü'nde ise saat 15.00'ten itibaren Hristiana Haralambus'un müzikleri, atölye çalışmaları ve şarap tadımı gibi etkinlikler gerçekleştirilecek.",
+    "Eğlenceyi sürdürmek isteyenler için The Garrison Bar & Grill, 1 Ocak saat 21.00'de DJ Anthony 642 eşliğinde 80'ler ve 90'lar temalı bir retro partisi düzenliyor. Aynı akşam Savino Live'da Prospectus grubu sahne alırken, Limasol'daki Hangar at ETKO'da İtalyan DJ Deborah De Luca, African Stevenson, Dalton, Paradise X ve Elenkrig ile birlikte elektronik müzik severlerle buluşacak.",
+    "Noel köyleri ve pazarları hafta sonu boyunca etkinliklerine devam ediyor. Lefkara'da 2 ve 3 Ocak tarihlerinde el işi atölyeleri ve müzik dinletileri düzenlenirken, Lofou'da doğa yürüyüşü, tiyatro gösterimi ve film gösterimi gibi aktiviteler yer alıyor. Larnaka'daki Zuhuri Meydanı'nda kurulan Noel Pazarı ise 2, 3 ve 6 Ocak tarihlerinde yerel satıcılar, sokak lezzetleri ve DJ performanslarıyla son kez ziyaretçilerini ağırlayacak.",
+    "Kültürel etkinlikler kapsamında 2 Ocak'ta Limasol'daki Rialto Tiyatrosu'nda Andreas Arauzos, Theodoros Ekonomu ve Stavros Stavru tarafından yeniden yorumlanan 'Külkedisi' müzikal komedisi sahnelenecek. 3 Ocak'ta ise Atien Tiyatrosu'nda Loris Loizidis'in komedi oyunu 'Mia Nixta ston Paradeiso' izleyiciyle buluşacak. Hafta sonunun kapanışı ise Kiklos Musiki Skini'de sahne alacak popüler şarkıcılar Dantis ve Evridiki'nin canlı müzik şovuyla yapılacak."
+   ],
+   "n": [
+    "Ada genelindeki geniş kapsamlı etkinlik takvimi, yılbaşı tatilini değerlendirmek isteyenler için alternatifli seçenekler sunuyor.",
+    "Noel köyleri ve yerel pazarlar, geleneksel kutlamaların yanı sıra kültürel atölyelerle sosyal etkileşimi artırıyor.",
+    "Müzikal ve tiyatro gösterileri, tatil döneminde sanatsal faaliyetlere erişim imkanı sağlıyor."
+   ],
+   "t": "2026-12-31T04:40:00.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/cinderella-1.jpeg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1r54xzi"
+   ]
+  },
   {
    "id": "gn-oxn0i3",
    "kat": "Güney",
@@ -48,6 +142,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1s8vker"
+   ]
+  },
+  {
+   "id": "gn-1ivhyjj",
+   "kat": "Güney",
+   "b": "Yeni yıla girerken hava durumu: Soğuk ve parçalı bulutlu bir başlangıç",
+   "s": "Güney Kıbrıs'ta yılbaşı gecesi hava genel olarak açık geçerken, yeni yılın ilk günlerinde parçalı bulutlu bir hava bekleniyor. Yüksek kesimlerde ise don ve sis etkili olacak.",
+   "p": [
+    "Güney Kıbrıs'ta yılbaşı gecesi hava genel olarak açık bir seyir izleyecek. Yüksek basınç sisteminin etkisi altındaki bölgede, rüzgarların önce hafif ve değişken, ardından güneybatıdan kuzeybatıya doğru 3 ila 4 Beaufort şiddetinde esmesi bekleniyor. Deniz ise genel olarak sakin ile hafif dalgalı arasında olacak.",
+    "Gündüz saatlerinde sıcaklıkların iç kesimlerde 17, doğu kıyılarında 18, diğer kıyı bölgelerinde 19 ve yüksek dağlık kesimlerde 7 derece civarında seyretmesi öngörülüyor. Gece saatlerinde ise iç kesimlerde 3, güneydoğu ve doğu kıyılarında 5, batı ve kuzey kıyılarında 8, yüksek dağlık kesimlerde ise 1 dereceye kadar düşüş yaşanacak.",
+    "Gece ilerleyen saatlerde ve sabahın erken vakitlerinde, özellikle iç kesimlerde ve doğu bölgelerinde yerel sis oluşumu bekleniyor. Dağlık ve yarı dağlık alanların yanı sıra bazı düzlük bölgelerde de don olayı görüleceği tahmin ediliyor. Kıyı şeridinde ise gece boyunca zaman zaman artan bulutlanmalar gözlemlenecek.",
+    "Yeni yılın ilk günü olan Cuma ve ardından Cumartesi günü, hava durumu parçalı ve zaman zaman çok bulutlu bir seyir izleyecek; alçak ve yüksek seviyeli bulutlar etkili olacak. Pazar günü ise havanın tekrar büyük ölçüde açık olması bekleniyor.",
+    "Hava sıcaklıklarında Pazar gününe kadar önemli bir değişiklik beklenmiyor ve değerlerin mevsim normallerinde seyretmeye devam edeceği tahmin ediliyor. Öte yandan, Trodos Dağları'nın en yüksek zirvelerinde ölçülen kar kalınlığı 11 santimetre olarak kaydedildi."
+   ],
+   "n": [
+    "Yılbaşı kutlamaları için dışarı çıkacak vatandaşların, özellikle gece saatlerinde beklenen düşük sıcaklıklar ve don olayına karşı hazırlıklı olmaları gerekiyor.",
+    "Trodos bölgesine seyahat edecek sürücülerin, 11 santimetreyi bulan kar kalınlığı ve oluşabilecek sis nedeniyle dikkatli olmaları önem taşıyor."
+   ],
+   "t": "2026-12-31T04:15:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/581866/synnefia_hlios.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1ivhyjj"
    ]
   },
   {
@@ -5092,129 +5209,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-16yr7u"
-   ]
-  },
-  {
-   "id": "gn-gjq3jl",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs ekonomisinde 2027 beklentileri ve sektörlerden güncel gelişmeler",
-   "s": "Güney Kıbrıs'ta yatırım firmalarında yapay zeka denetimi, bankacılık sektöründe sermaye artırımı ve ekonomik verilerdeki son durum öne çıkıyor.",
-   "p": [
-    "Güney Kıbrıs Menkul Kıymetler ve Borsa Komisyonu (CySEC), 2027 yılı boyunca yatırım firmalarının yapay zeka kullanımını mercek altına alacak. Avrupa Menkul Kıymetler ve Piyasalar Otoritesi (ESMA) öncülüğünde yürütülecek olan bu Avrupa çapındaki denetim girişimi, yatırımcıların korunması, iç kontroller ve teknolojiyle ilişkili risklere odaklanacak. Denetim kapsamında, müşteri iletişimi sağlayan sohbet robotları ve sanal asistanların yanı sıra yatırım ve portföy kararlarını destekleyen yapay zeka araçları da incelenecek.",
-    "Rum İstatistik Servisi (Cystat) tarafından yayımlanan 'Rakamlarla Güney Kıbrıs' raporuna göre, ülke 2026 yılına daha geniş bir iş gücü, düşük işsizlik ve güçlenen kamu maliyesiyle girdi. 2020'den bu yana genişlemeye devam eden ekonomide istihdam, ihracat ve yenilenebilir enerji alanlarında kayda değer kazanımlar elde edildi. Ancak raporda, enerji ithalatına bağımlılık ve araştırma-geliştirme harcamalarının ekonomik çıktıya katkısının sınırlı kalması gibi yapısal zorluklara da dikkat çekildi.",
-    "Güney Kıbrıs Merkez Bankası (CBC), 2026 yılı yıllık değerlendirmesi sonucunda Bank of Cyprus, Eurobank, Alpha Bank Cyprus ve National Bank of Greece (Cyprus) kurumlarını sistemik açıdan önemli olarak belirledi. Bu bankaların finansal şoklara karşı dayanıklılığını artırmak amacıyla 1 Ocak 2027 tarihinden itibaren ek sermaye tutmaları gerekecek. Bank of Cyprus yüzde 2,25, Eurobank yüzde 2, Eurobank, Alpha Bank Cyprus ve National Bank of Greece (Cyprus) ise yüzde 0,5 oranında ek sermaye tamponu bulunduracak.",
-    "Petrolina (Holdings) Public Limited, eWise Cyprus'un entegrasyonu ve uçak yakıt ikmali faaliyetlerinden gelen katkılarla 2026 yılı kârının bir önceki yıla göre önemli ölçüde artmasını bekliyor. Şirket, yılın ikinci yarısındaki kazançların ilk altı ayla benzer seviyelerde kalacağını öngörüyor. Öte yandan, Güney Kıbrıs'taki Noel köyleri bu yıl yabancı turistlerden yoğun ilgi gördü; Fikardou, Kakopetria ve Kalopanayiotis köylerindeki yetkililer, hava koşullarının elverdiği günlerde ziyaretçi sayısında artış yaşandığını belirtti.",
-    "Dijital Güvenlik Otoritesi (DSA), süpermarketlerin kendi denetim yetki alanlarına girmediğini ve kritik altyapı olarak sınıflandırılmadığını açıkladı. Bununla birlikte otorite, süpermarket sektörünün siber güvenliğe gösterdiği artan ilgiyi olumlu karşıladığını vurguladı. Ayrıca yatırım firması Demetra Holdings Plc, hissedarların onayıyla 28 Aralık 2026 tarihinde 1,27 Euro fiyatla 5.610 adet hisse geri alımı gerçekleştirdiğini duyurdu.",
-    "Lefkoşa Bölgesel Turizm Kurulu'nun (Etap) başkanlığına Akis Kelepeşis getirildi. Kelepeşis, Kasım 2020'den bu yana bu görevi yürüten Theodoros Kringou'nun yerini aldı."
-   ],
-   "n": [
-    "Yatırım firmalarında yapay zeka denetimi, finansal piyasalarda güvenliğin artırılması açısından kritik bir adım teşkil ediyor.",
-    "Sistemik öneme sahip bankalar için getirilen ek sermaye zorunluluğu, Güney Kıbrıs finans sisteminin olası krizlere karşı direncini artırmayı hedefliyor.",
-    "Ekonomik verilerdeki yapısal zorluklar, ülkenin orta ve uzun vadeli büyüme stratejileri hakkında önemli ipuçları sunuyor."
-   ],
-   "t": "2026-12-30T05:30:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/09/cyprus-business-now-limassol-photo-image-by-kyriacos-nicolaou-cyprus-mail-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-gjq3jl"
-   ]
-  },
-  {
-   "id": "gh-bgq138",
-   "kat": "Kıbrıs",
-   "b": "Kıbrıs Gazisi Nedim Canbakal Arsin'de Son Yolculuğuna Uğurlandı",
-   "s": "Trabzon'un Arsin ilçesinde yaşayan Kıbrıs gazisi Nedim Canbakal, düzenlenen cenaze töreninin ardından toprağa verildi.",
-   "p": [
-    "Kıbrıs gazisi Nedim Canbakal, Trabzon'un Arsin ilçesinde gerçekleştirilen törenle son yolculuğuna uğurlandı. Canbakal'ın cenaze namazı, Yeşilce Mahallesi'nde yer alan Merkez Ulu Camii'nde öğle namazının ardından kılındı.",
-    "Düzenlenen cenaze törenine çok sayıda asker, gazi ve bölge halkından vatandaşlar katılım sağladı. Tören boyunca hayatını kaybeden Nedim Canbakal için dualar edildi.",
-    "Askerler, Türk bayrağına sarılı olan tabutu omuzlarında taşıyarak cenaze nakline eşlik etti. Kortejin en önünde ise bir asker, gazinin fotoğrafını taşıyarak yürüyüşü gerçekleştirdi.",
-    "Törenin duygusal anları yaşanırken, beraberindeki gaziler Nedim Canbakal'ı asker selamı vererek son yolculuğuna uğurladı."
-   ],
-   "n": [
-    "Kıbrıs gazilerinin anısının ve fedakarlıklarının yaşatılması.",
-    "Vatan savunmasında görev almış bir gaziye gösterilen toplumsal saygı.",
-    "Askeri ve sivil katılımın yüksek olduğu bir veda töreninin gerçekleşmesi."
-   ],
-   "t": "2026-12-30T05:05:36.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.kg9nfKCKO7lTCjR2Nbbcnw&pid=News",
-   "gk": "Fotoğraf: 61SAAT",
-   "u": [
-    "bgq138"
-   ]
-  },
-  {
-   "id": "gn-1f6age6",
-   "kat": "Güney",
-   "b": "Larnaka'da Turist Çifte Saldırı: Cüzdan ve Telefon Gasp Edildi",
-   "s": "Güney Kıbrıs'ın Larnaka kentinde 24 yaşındaki iki genç turistin saldırıya uğradığı gasp olayıyla ilgili polis soruşturma başlattı.",
-   "p": [
-    "Larnaka'da polis ekipleri, 24 yaşındaki iki genç turistin hedef alındığı bir gasp vakasını derinlemesine incelemeye aldı. Yaşanan olayla ilgili olarak resmi soruşturma süreci başlatıldı.",
-    "Soruşturma kapsamında elde edilen verilere göre olay, gece saat 01.20 sularında gerçekleşti. Genç çift, şehrin bir caddesinde yürürken kimliği henüz belirlenemeyen iki şahsın saldırısına uğradı.",
-    "Saldırganların, çiftteki 24 yaşındaki erkeğe fiziksel saldırıda bulunduğu belirtildi. Şahıslar, darp ettikleri gencin cep telefonunu ve cüzdanını zorla gasp ederek olay yerinden kaçtı.",
-    "Olay anında partnerine yardım etmeye çalışan 24 yaşındaki kadın turist ise saldırı sırasında yaralandı. Kadının diz bölgesinde hafif düzeyde yaralanmalar meydana geldiği bildirildi.",
-    "Larnaka'da meydana gelen bu gasp ve saldırı olayıyla ilgili olarak polis tarafından yürütülen tahkikat sürüyor. Emniyet güçleri saldırganların kimliğini belirlemek için çalışmalarını devam ettiriyor."
-   ],
-   "n": [
-    "Turistlerin güvenliğinin tehlikeye girmesi.",
-    "Gece saatlerinde şehir merkezinde yaşanan şiddet olayları.",
-    "Güney Kıbrıs'taki asayiş durumuna dair endişeler."
-   ],
-   "t": "2026-12-30T05:03:00.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/04/astynomia-vradi-e1781783787964.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1f6age6"
-   ]
-  },
-  {
-   "id": "gn-v62ozt",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Bir Gecede 7 Gözaltı ve 179 Trafik Cezası",
-   "s": "Güney Kıbrıs genelinde gerçekleştirilen polis operasyonlarında yedi kişi gözaltına alınırken, çok sayıda araç ve şahıs kontrol edildi.",
-   "p": [
-    "Güney Kıbrıs genelinde yürütülen polislik faaliyetleri kapsamında, şehir merkezlerinin kritik noktalarında organize devriyeler gerçekleştirildi. Bu operasyonların temel amacı, ciddi suç eylemlerini önlemek, kamu düzenini sağlamak ve vatandaşların güvenlik hissini artırmaktı.",
-    "Yürütülen önleyici polislik çalışmaları sonucunda toplam yedi kişi gözaltına alındı. Gözaltına alınan şahısların bıçak taşıma ve yasa dışı ikamet gibi çeşitli suçlarla ilişkilendirildiği belirtildi.",
-    "Gece boyunca gerçekleştirilen denetimlerde toplam 466 araç durdurularak kontrol edildi. Bu kontroller sırasında 595 sürücü ve yolcuya yönelik kimlik ve güvenlik incelemeleri yapıldı.",
-    "Polis ekipleri araç kontrollerinin yanı sıra 27 farklı işletme ve konutta da arama faaliyetleri yürüttü. Yapılan bu mekan kontrolleri sonucunda herhangi bir suç unsuru tespit edilmedi ve herhangi bir ceza kesilmedi.",
-    "Trafik denetimleri sırasında toplam 179 trafik cezası uygulandı. Bu cezaların 90 tanesinin aşırı hız nedeniyle kesildiği kaydedildi.",
-    "Alkol kontrolleri kapsamında 141 sürücüye test yapıldı ve bu testlerin sekizi pozitif sonuç verdi. Ayrıca yürütülen polis incelemeleri neticesinde altı araç trafikten men edilerek muhafaza altına alındı.",
-    "Suçların önlenmesi ve bastırılmasına yönelik polis operasyonlarının, artırılmış polis varlığı ve hedef odaklı kontrollerle her gün devam edeceği açıklandı. Bu çalışmaların temel hedefi, vatandaşların korunması ve kamu düzeninin eksiksiz şekilde sağlanmasıdır."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki güvenlik önlemlerinin ve polis denetimlerinin sıkılaştırıldığını gösteriyor.",
-    "Trafik güvenliği ve özellikle aşırı hız ile alkollü araç kullanımına karşı yürütülen mücadeleyi ortaya koyuyor.",
-    "Yasa dışı ikamet ve silah taşıma gibi suçlarla mücadele kapsamında operasyonların sürdüğünü kanıtlıyor."
-   ],
-   "t": "2026-12-30T05:02:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581521/peripoliko.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-v62ozt"
-   ]
-  },
-  {
-   "id": "gn-89f0lq",
-   "kat": "Güney",
-   "b": "Antonis Liakos: İlerlemeye olan inancımızı kaybettik ve gelecekten korkuyoruz",
-   "s": "Atina Üniversitesi'nden emekli tarih profesörü Antonis Liakos, Batı'nın tarih üzerindeki belirleyici gücünü yitirdiğini ve dünyanın yeni bir belirsizlik dönemine girdiğini savunuyor.",
-   "p": [
-    "İki yüzyıl boyunca Batı, sadece jeopolitik bir güç merkezi olmakla kalmadı, aynı zamanda dünyanın geri kalanı için ilerleme, modernite ve uygarlık kavramlarının ölçütü oldu. Ancak bugün, Batı'nın bu tartışmasız üstünlüğü sorgulanıyor ve dünya çok merkezli bir yapıya doğru evriliyor. Bu yeni dönem, dünyanın daha adil veya demokratik olacağını garanti etmiyor; aksine, ortak bir tarihsel ufkun sarsıldığı ve geleceğin yönünün belirsizleştiği bir süreci işaret ediyor.",
-    "Atina Üniversitesi'nde modern tarih alanında emekli profesör olan Antonis Liakos, yeni yayımlanan 'Batı Tarih Kanonunun Yükselişi ve Düşüşü' adlı kitabında bu değişimi bir tarihsel bilinç krizi olarak ele alıyor. Liakos, eserde gelecek korkusu, hafıza politikaları, milliyetçiliklerin geri dönüşü ve yapay zeka gibi konuları inceleyerek, kolektif bir vizyon arayışını irdeliyor. Yazar, Batı'nın diğer halkların tarihini kendi aynasında yansıtma gücünün artık çöktüğünü belirtiyor.",
-    "Liakos, Batı'nın evrensel değerler iddiasının artık küresel bir geçerliliğinin kalmadığını ifade ediyor. 'Örneğin Rubio Atina'ya geldiğinde Akropolis'in önünde tam anlamıyla bir kanondan bahsetti. Benzer şekilde, Le Pen ve Meloni İtalya'da buluştuklarında, Akdeniz kökenli bir Batı kanonundan söz ettiler' diyen Liakos, bu kanonların artık tüm ülkeler tarafından paylaşılan evrensel bir nitelik taşımadığını vurguluyor.",
-    "Geleceğe dair umudun yerini neden korkunun aldığı sorusuna yanıt veren Liakos, ütopyaların tarih boyunca bir itici güç olduğunu ancak uygulamaya konulduklarında distopyalara dönüştüklerini belirtiyor. Sadece komünist distopyalardan değil, aynı zamanda klonlama ve DNA müdahaleleri gibi teknolojilerle şekillenen refah ve uzun yaşam ütopyalarının da olumsuz sonuçlarına dikkat çekiyor. Çevresel krizler ve ekonomik çatışmaların, tüketim toplumunun vaatlerini çürüttüğünü ifade ediyor.",
-    "Modernitenin artık Batı'dan bağımsızlaştığını savunan Liakos, ilerleme kavramının tarihsel gelişimi anlamlandırmadaki gücünü yitirdiğini belirtiyor. Günümüzde tarihsel anlatıların yerini gelecek korkuları ve çevresel ya da demografik krizler gibi acil sorunların aldığını ifade eden yazar, Avrupa tarihinin tüm insanlığın geleceğinin bir öncüsü olduğu fikrinin artık geçerli olmadığını savunuyor. Yeni ortaya çıkan kültür-devletlerin kendi kurallarını oluşturduğunu ancak bu durumun her zaman özgürleşme anlamına gelmediğini, aksine otoriter yapıları besleyebileceğini ekliyor.",
-    "Liakos, Batı hegemonyasının zayıflamasının otomatik olarak demokrasiyi güçlendirmediğini, ancak Batı'nın kendi hegemonyası döneminde de demokrasi ve insan hakları kavramlarını defalarca ihlal ettiğini hatırlatıyor. Batı karşıtı görünen rejimlerin, Batı'nın modernleşme ve teknolojik gelişim modellerini benimsemesinin, modernitenin Batı'dan kopuşunun bir kanıtı olduğunu vurguluyor. Yazar, her kültürün kendi özgünlüklerini dikkate alan bir tarihsel bakış açısına ihtiyaç duyulduğunu belirtiyor."
-   ],
-   "n": [
-    "Batı merkezli dünya düzeninin sona ermesinin küresel siyasi dengeler üzerindeki etkilerini anlamak için önemlidir.",
-    "Modernite ve ilerleme kavramlarının yeniden tanımlandığı bir dönemde, toplumsal gelecek algısının nasıl değiştiğini kavramaya yardımcı olur.",
-    "Farklı kültür-devletlerin yükselişiyle şekillenen yeni çok merkezli dünyanın, demokrasi ve insan hakları üzerindeki olası risklerini analiz eder."
-   ],
-   "t": "2026-12-30T05:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Antonis-Liakos-2.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-89f0lq"
    ]
   }
  ]
