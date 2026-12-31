@@ -1,7 +1,54 @@
 {
- "guncel": "2026-12-31T08:32:24.718Z",
- "model": "gemini-flash-latest",
+ "guncel": "2026-12-31T08:39:17.712Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1b1avvi",
+   "kat": "Güney",
+   "b": "Larnaka'da uyuşturucu şebekesine operasyon: 15 yaşında çocuk da gözaltında",
+   "s": "Larnaka'nın Livadia bölgesinde 278 gram kenevir ele geçirilen operasyonda, aralarında 15 yaşında bir çocuğun da bulunduğu dört kişi tutuklandı.",
+   "p": [
+    "Larnaka'nın Livadia bölgesinde gerçekleştirilen operasyonda, uyuşturucu ticareti yaptığı iddia edilen bir suç şebekesi çökertildi. Ele geçirilen 278 gram kenevirle bağlantılı olarak dört Kıbrıslı Rum tutuklandı. Tutuklananlar arasında 15 yaşında bir öğrencinin de bulunması dikkat çekerken, bu çocuğun uyuşturucu dağıtımında aktif rol oynadığına dair bilgiler mevcut.",
+    "Gözaltına alınan diğer üç şüpheli, Organize Suçlarla Mücadele Birimi'nin uzun süredir takibinde olan ve polis tarafından yakından tanınan isimlerden oluşuyor. Geçtiğimiz pazartesi günü 19 ve 30 yaşlarındaki iki kişi tutuklanırken, aranan 28 yaşındaki şüpheli ise çarşamba günü polise teslim oldu. 30 yaşındaki şüphelinin daha önce ciddi organize suç dosyalarıyla gündeme geldiği ancak yargılanmadığı, ayrıca geçmişte bir uyuşturucu davasından hüküm giyip tanık koruma programına alındığı belirtildi.",
+    "Larnaka Bölge Mahkemesi, perşembe sabahı (31 Aralık) 28 yaşındaki şüphelinin sekiz gün süreyle tutuklu kalmasına karar verdi. Diğer üç şüpheli için ise yedi günlük tutukluluk süresi belirlendi. Şüphelilerin polise ifade vermediği ve soruşturma sürecinde iş birliği yapmadıkları kaydedildi.",
+    "Organize Suçlarla Mücadele ve Narkotik Birimi, şebekeyi bir süredir izlemekteydi. Pazartesi günü Livadia'da 19 yaşındaki sürücü ve 15 yaşındaki yolcunun bulunduğu araç durduruldu. Yapılan aramada 98,5 gram kenevir, uyuşturucu kalıntıları bulunan iki hassas terazi ve az miktarda kokain ele geçirildi.",
+    "Polis ekipleri, şüphelilerin daha önce görüldüğü bölgede yaptıkları incelemede, 19 yaşındaki gencin sakladığı 180 gram kenevir içeren bir paket daha buldu. Olay yerinde bulunan 30 yaşındaki şüpheli gözaltına alınırken, onu bölgeye getirdiği belirlenen 28 yaşındaki kişi hakkında da tutuklama emri çıkarıldı. Yetkililer, şebekeye başka kişilerin dahil olup olmadığını ve gizlenmiş daha büyük miktarlarda uyuşturucu bulunup bulunmadığını belirlemek için soruşturmayı sürdürüyor."
+   ],
+   "n": [
+    "Uyuşturucu şebekelerinin çocukları suç faaliyetlerinde kullanması, bölgedeki güvenlik risklerinin arttığını gösteriyor.",
+    "Daha önce tanık koruma programına alınmış bir ismin tekrar uyuşturucu ticaretine karışması, suçla mücadele süreçlerindeki zafiyetleri ortaya koyuyor."
+   ],
+   "t": "2026-12-31T08:34:18.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/08/astinomia-2.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1b1avvi"
+   ]
+  },
+  {
+   "id": "gn-s2b8yj",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta havalimanı yolcu trafiği ilk 11 ayda yüzde 3,1 geriledi",
+   "s": "Güney Kıbrıs'taki havalimanlarına 2026 yılının ilk 11 ayında gelen yolcu sayısı, bir önceki yılın aynı dönemine kıyasla yüzde 3,1 oranında azalarak 12,6 milyona düştü.",
+   "p": [
+    "Güney Kıbrıs'taki havalimanlarına 2026 yılının ilk 11 aylık döneminde gelen toplam yolcu sayısı 12,6 milyon olarak kayıtlara geçti. Bu rakam, bir önceki yılın aynı zaman dilimiyle karşılaştırıldığında yolcu trafiğinde yüzde 3,1'lik bir düşüş yaşandığını ortaya koydu.",
+    "Adaya gelen yolcuların büyük bir çoğunluğu Larnaka Havalimanı'nı tercih etti. Toplam yolcuların 8,85 milyonu Larnaka Havalimanı üzerinden giriş yaparken, 3,75 milyon ziyaretçi ise adaya Baf Havalimanı aracılığıyla ulaştı.",
+    "Yıl boyunca en yoğun hareketliliğin yaşandığı dönem yine yaz ayları oldu. Yıl genelinde en fazla varışın kaydedildiği aylar sırasıyla temmuz ve ağustos olarak belirlendi.",
+    "Temmuz ayında Larnaka Havalimanı'na toplam 1,15 milyon ziyaretçi giriş yaptı. Baf Havalimanı ise aynı ay içerisinde 485 bin 690 yolcu varışı kaydetti.",
+    "Ağustos ayı yolcu trafiği açısından temmuzdan daha da güçlü rakamlara ulaştı. Bu dönemde Larnaka Havalimanı'na gelen yolcu sayısı 1,25 milyonu bulurken, Baf Havalimanı'na ise 525 bin 939 ziyaretçi ulaştı.",
+    "Yılın ilk çeyreğini kapsayan ocak ve mart ayları arasındaki dönem, her iki havalimanında da en düşük varış sayılarının görüldüğü zaman dilimi oldu. Bu çerçevede ocak ayında Larnaka Havalimanı'na 451 bin 529 yolcu gelirken, Baf Havalimanı'na iniş yapan yolcu sayısı 173 bin 3 olarak gerçekleşti."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın hava ulaşımı ve turizm hareketliliğinde bir önceki yıla göre yüzde 3,1'lik gerileme yaşandı.",
+    "Larnaka Havalimanı toplam 8,85 milyon yolcuyla adanın ana giriş kapısı olmayı sürdürürken, hareketlilik temmuz ve ağustos aylarında zirve yaptı."
+   ],
+   "t": "2026-12-31T08:27:48.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/06/Larnaca-airport-Israel-repatriation-Johanna-Pauls-photo-2.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-s2b8yj"
+   ]
+  },
   {
    "id": "gn-1qk5hls",
    "kat": "Güney",
