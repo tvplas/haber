@@ -1,7 +1,80 @@
 {
- "guncel": "2026-12-31T07:36:05.221Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-31T07:57:00.332Z",
+ "model": "gemma-4-31b-it",
  "haberler": [
+  {
+   "id": "gn-1xgav5h",
+   "kat": "Güney",
+   "b": "Avrupa Komisyonu'nun Türkiye'nin SEPA üyeliği konusundaki çelişkili tutumu",
+   "s": "Avrupa Komisyonu, Türkiye'yi SEPA'ya katılmaya teşvik ederken, aynı zamanda kara para aklama ve veri koruma konusundaki ciddi eksikliklerini raporlarında vurguluyor.",
+   "p": [
+    "Avrupa Komisyonu, Türkiye'yi Tek Euro Ödeme Alanı'na (SEPA) katılım için teşvik ederken, kendi hazırladığı raporlarda Türkiye'nin kara para aklama, para transferleri ve kişisel verilerin korunması konularındaki ciddi eksikliklerini kaydetmeye devam ediyor. Bu çelişki, 4 Kasım 2026 tarihli en son Komisyon raporunda açıkça görülüyor. Konu, Komisyon Üyesi Maria Luis Albuquerque'nin, Rum milletvekili Mihalis Hacipantelas'a gönderdiği ikinci yanıt mektubuyla daha da belirginleşti.",
+    "Albuquerque, yanıtını Türkiye'nin katılımını öneren Genişlemeden Sorumlu Komisyon Üyesi Marta Kos ile 'uyum içinde' hazırladığını belirtti. Ancak mektupta, Türkiye'nin Kıbrıs Cumhuriyeti'ni tanımaması gibi AB karşısındaki temel yükümlülükleri ve Komisyon'un kendi bulgularıyla bu siyasi teşvikin nasıl bağdaştığına dair bir açıklama yer almadı. Komisyon raporunda, Türkiye'nin geçen yılki tavsiyeleri sadece kısmen uyguladığı ve Avrupa müktesebatına uyum sağlaması gerektiği vurgulanıyor.",
+    "Mali Eylem Görev Gücü (FATF) değerlendirmelerine göre, Türkiye 40 uluslararası tavsiyenin 38'ine yasal uyum sağlasa da, uygulamada ciddi zayıflıklar bulunuyor. Kontrollerin etkinliği 11 kategoriden sadece üçünde 'esaslı', sekizinde ise 'orta' düzeyde değerlendiriliyor. Ayrıca, Türkiye'deki kişisel verilerin korunmasına ilişkin yasal çerçevenin yetersiz olduğu ve ilgili Türk kurumunun Avrupa standartlarını karşılamadığı belirtiliyor.",
+    "Türkiye'nin SEPA'ya katılımı, 41 ülkenin dahil olduğu ve daha hızlı, ucuz bankacılık işlemleri sağlayan bir sistem olduğu için kritik önem taşıyor. Avrupa Ödemeler Konseyi (EPC), aday ülkelerin Avrupa kurallarını fiilen uygulamasını şart koşuyor. Komisyon'un Türkiye'yi teşvik etmesi, bu eksiklikler giderilmeden önce soru işaretleri yaratıyor.",
+    "Öte yandan, 30 Haziran'da Marta Kos, Kaja Kallas ve Magnus Brunner, Türk Dışişleri Bakanı Hakan Fidan ile Türkiye'nin SEPA'ya katılımının 'faydalı olacağı' konusunda mutabık kalmıştı. Ancak Albuquerque, Hacipantelas'a verdiği yanıtta bu girişimlerden hiç bahsetmedi. Sadece 16 Aralık itibarıyla resmi bir başvuru olmadığını ve sürecin işleyişini açıklamakla yetindi; ancak EPC'nin nihai karardan önce Komisyon'un görüşünü alması gerektiğini netleştirdi.",
+    "Kuzey Kıbrıs'taki bankacılık işlemleri de endişeleri artırıyor. 19 Kasım'da bankacı Bülent Berkay, İngiliz Barclays'in artık Kuzey Kıbrıs'taki bankalardan VakıfBank aracılığıyla yapılan Euro ve Sterlin transferlerini gerçekleştirmeyeceğini açıkladı. Kuzey Kıbrıs'taki 'Banka Birlikleri' başkanı Olgun Önal ise uluslararası transferlerin yüzde 70'inin SEPA ve Birleşik Krallık bankalarına yönlendirildiğini belirtti. Kıbrıs Bankalar Birliği, bu işlemlere dair endişelerini Avrupa Ödemeler Konseyi'ne iletti."
+   ],
+   "n": [
+    "Türkiye'nin SEPA'ya olası katılımı, kara para aklama ve denetim eksiklikleri nedeniyle finansal güvenlik riskleri taşıyor.",
+    "Kuzey Kıbrıs üzerinden yapılan bankacılık işlemlerinin uluslararası sisteme entegrasyonu, Rum Yönetimi tarafından egemenlik ve güvenlik açısından yakından takip ediliyor.",
+    "Avrupa Komisyonu'nun Türkiye'ye yönelik çelişkili politikaları, AB'nin genişleme ve standart uygulama süreçlerindeki tutarlılığını sorgulatıyor."
+   ],
+   "t": "2026-12-31T07:47:41.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/sepa.jpeg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1xgav5h"
+   ]
+  },
+  {
+   "id": "gh-ffvpqw",
+   "kat": "Kıbrıs",
+   "b": "İskele Belediyesi çalışanları yeni yıl yemeğinde bir araya geldi",
+   "s": "İskele Belediyesi'nin düzenlediği yeni yıl yemeğinde, belediye çalışanları ve meclis üyeleri buluştu. Etkinlikte konuşan Başkan Sermet Nereli emek vurgusu yaptı.",
+   "p": [
+    "İskele Belediyesi çalışanları, yeni yıl vesilesiyle organize edilen yemekli etkinlikte bir araya geldi. İskele Belediye Başkanı Sermet Nereli’nin ev sahipliğini yaptığı bu buluşmaya belediye meclis üyeleri de iştirak etti. Program, personelin moral bulması ve yeni yıla birlikte girmesi amacıyla gerçekleştirildi.",
+    "Gerçekleştirilen etkinlikte bir konuşma yapan İskele Belediye Başkanı Sermet Nereli, belediye tarafından hayata geçirilen tüm hizmetlerde çalışanların çok büyük bir payı olduğunu vurguladı. Nereli konuşmasında, “Bugüne kadar hayata geçirilen her hizmette önce sizlerin emeği ve özverisi var. Hepinize ayrı ayrı teşekkür ediyorum.” ifadelerini kullandı.",
+    "Başkan Nereli, çocukların mutlulukla büyüdüğü, kadınların kendilerini güçlü ve güvende hissettiği, yaşlıların ise huzur içerisinde yaşam sürdüğü bir İskele için çalışmaya devam edeceklerinin altını çizdi. Yeni dönemde birlik ve dayanışmanın önemine dikkat çeken belediye başkanı, hedeflerine bu anlayışla ulaşacaklarını belirtti.",
+    "Konuşmasının devamında Nereli, tüm belediye çalışanlarının ve ailelerinin yeni yılını kutlayarak sağlık, huzur ve mutluluk dileklerini iletti. Gecede, kurum içerisindeki uyumun ve ortak çalışmanın önemi bir kez daha hatırlatıldı.",
+    "Etkinliğin ilerleyen bölümlerinde müzikli eğlenceye yer verildi. Belediye çalışanları Birkan Bedensel ve İbrahim Kurşiniler’in yanı sıra Belediye Meclis Üyesi Cengiz Er ve eski meclis üyesi Kubilay Aşık da sahnede yer alarak şarkılar seslendirdi ve katılımcılara keyifli anlar yaşattı.",
+    "Program kapsamında renkli anların yaşandığı bir de çekiliş düzenlendi. Yapılan çekiliş sonucunda belediye personeline çeşitli hediyeler takdim edildi."
+   ],
+   "n": [
+    "Yerel yönetim çalışanlarının motivasyonunu artıran etkinliklerin sosyal bağları güçlendirmesi.",
+    "Belediye yönetiminin personelin emeğine verdiği değerin ve dayanışmanın kamuoyuna aktarılması."
+   ],
+   "t": "2026-12-31T07:37:00.000Z",
+   "g": "https://topuzgazetesicom.teimg.com/crop/1280x720/topuzgazetesi-com/uploads/2026/12/iskele-yeni-yil-web.png",
+   "gk": "Fotoğraf: Topuz Gazetesi",
+   "u": [
+    "ffvpqw"
+   ]
+  },
+  {
+   "id": "gn-pskkma",
+   "kat": "Güney",
+   "b": "Ekim ayında turist harcamaları arttı",
+   "s": "Ekim ayında turist gelişlerinde düşüş yaşanmasına rağmen günlük ve kişi başı harcamalardaki artış turizm gelirlerini yükseltti ve on aylık dönemin kayıplarını azalttı.",
+   "p": [
+    "Güney Kıbrıs'ta ekim ayında turist sayısındaki düşüşe ve ortalama kalış süresindeki küçük değişime rağmen, günlük ve kişi başı harcamalardaki artış turizm gelirlerinin yukarı yönlü seyrinde belirleyici bir rol oynadı. Bu durum, 2026 yılının ilk on ayındaki toplam kayıpların azalmasına da katkı sağladı. Rum İstatistik Servisi tarafından açıklanan verilere göre, ekim ayındaki turizm gelirleri geçen yılın aynı ayındaki 458,6 milyon avroya kıyasla yüzde 2,7 oranında bir artış göstererek 470,8 milyon avroya ulaştı.",
+    "Ocak-Ekim 2026 dönemi için turizm gelirleri, 2025 yılındaki 3,43 milyar avroluk rakama karşılık yaklaşık 3,34 milyar avro olarak hesaplandı ve yüzde 2,5'lik bir düşüş kaydedildi. Daha önce eylül ayında da benzer bir hareketlilik yaşanmış, eylül 2026 gelirleri 554,1 milyon avroya yükselerek geçen yılın aynı ayına göre yüzde 10,8 artış göstermişti. Ocak-Eylül 2026 döneminde ise turizm gelirleri 2,873 milyar avro olarak hesaplanırken, 2025 yılının aynı dönemindeki 2,972 milyar avroya kıyasla yüzde 3,3'lük bir düşüş kaydetmişti.",
+    "İstatistik Servisi verilerindeki en dikkat çekici unsur, geçen yılın aynı ayına göre ekim ayında kişi başı ve günlük harcamalarda görülen belirgin artış oldu. Bu durum, daha az turist gelişine rağmen ve ortalama kalış süresi büyük bir etkiye uğramadan gerçekleşti. Örnek vermek gerekirse, ekim 2025'te turist gelişleri 537.744 seviyesindeyken, bu yılın aynı ayında 508.301'e geriledi. Ortalama kalış süresi geçen yılın ekim ayında 8,2 gün iken bu yıl 7,8 güne düştü; bu veriler ışığında gelirlerdeki artış, içinden geçilen zorlu yılda son derece olumlu bir gelişme olarak değerlendirildi.",
+    "Güney Kıbrıs'ın büyük turizm pazarları incelendiğinde, ekim 2025'te Alman turistlerin 8,6 gün kalış süresiyle 961,40 avro kişi başı harcama yaptığı, ekim 2026'da ise tam olarak aynı kalış süresiyle kişi başı harcamanın 1.044 avroya yükseldiği görülüyor. Günlük harcama ise geçen yılın ekim ayındaki 111,79 avrodan bu yıl 121,43 avroya çıktı. Birleşik Krallık'tan gelen ziyaretçilerin geçen yıl ekim ayında ortalama kalış süresi 9,2 gün ve kişi başı harcaması 997,49 avro iken, bu yılın ekim ayında bu rakam 1.134 avroya yükseldi; günlük harcama ise 108,42 avrodan 124,67 avroya çıktı.",
+    "İsrailli turistler geçen yıl sadece 4,8 gün kalış süresine sahipken kişi başı harcamaları 634,19 avro olarak gerçekleşmişti, bu yıl ise daha kısa bir kalış süresiyle (4,6 gün) kişi başı harcama 643,71 avroya ulaştı. Günlük harcama geçen yıl 132,12 avro iken bu yıl 139,94 avro oldu. En büyük dört pazarı tamamlayan Polonyalılar ise 2025 yılında 6,9 gün kalış süresiyle 704,24 avro kişi başı harcama yaparken, bu yıl 6,7 gün kalış süresiyle 658,33 avro harcadı; günlük harcama 102,06 avrodan 98,26 avroya geriledi. Bütün bu denkleme, bu yıl yakıt fiyatlarının artışına bağlı olarak yaşanan pahalılık olgusunun da eklenmesi gerekiyor. Dolayısıyla harcamalardaki artış, belirli bir ölçüde ürün ve hizmet fiyatlarındaki artışlardan da kaynaklanmış olabilir."
+   ],
+   "n": [
+    "Turist sayısındaki azalmaya rağmen harcama artışının turizm gelirlerini desteklemesi,",
+    "Ana pazarlardaki kişi başı ve günlük harcama eğilimlerinin ekonomiye etkileri,",
+    "Yıl boyunca yaşanan zorluklar ve artan maliyetlerin turizm bilançosuna yansımaları."
+   ],
+   "t": "2026-12-31T07:35:45.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/07/tourismos-ergodotes.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-pskkma"
+   ]
+  },
   {
    "id": "gn-1tre26q",
    "kat": "Güney",
@@ -23,6 +96,30 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1tre26q"
+   ]
+  },
+  {
+   "id": "gh-1f2cq3f",
+   "kat": "Kıbrıs",
+   "b": "KKTC yeni yıla hazırlanıyor: Polis ve belediyeler teyakkuzda",
+   "s": "KKTC'de yeni yıl kutlamaları öncesinde emniyet tedbirleri artırıldı ve belediyeler tatil boyunca kesintisiz hizmet için nöbetçi ekipler oluşturdu.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti, bu gece 2026 yılını geride bırakarak 2027 yılına girmeye hazırlanırken, ülke genelinde güvenlik ve belediye hizmetlerine yönelik tüm hazırlıklar tamamlandı. Yılbaşını evlerinde ya da dışarıdaki mekanlarda geçirecek vatandaşların herhangi bir mağduriyet yaşamaması adına Polis Genel Müdürlüğü ile belediyeler geniş çaplı önlemler aldı.",
+    "Polis Genel Müdürlüğü, kutlamaların huzur ve güven ortamında sürmesi için tüm emniyet ile trafik tedbirlerinin alındığını duyurarak ekiplerin 24 saat kesintisiz görev yapacağını bildirdi. Sürücülere alkollü araç kullanmamaları, sürat yapmamaları, direksiyon başında cep telefonuyla ilgilenmemeleri ve emniyet kemeri takmaları yönünde hatırlatmalarda bulunuldu. Ayrıca motosiklet, ATV ve benzeri araçları kullanacak sürücü ile yolcuların koruyucu kask takmasının zorunluluğuna dikkat çekildi.",
+    "Yeni yıl kutlamalarında ateşli silahların kesinlikle kullanılmaması gerektiği vurgulanırken, havaya ateş açmanın yaşam ve mal güvenliğini tehlikeye atacağı belirtilerek yasa dışı silahsızlanma ve kullanıma karşı sıfır tolerans uygulanacağı ifade edildi. Evlerinden ayrılacak kişilerin kapı pencerelerini kilitlemesi, güvenlik kamera ve sistemlerini kontrol etmesi tavsiye edilirken, Polis İmdat 155, Narkotik 156 ve İtfaiye 199 hatlarının kesintisiz hizmet vereceği aktarıldı. Yeni yıl tatili sürecinde Lefkoşa, Gazimağusa, Girne, Güzelyurt, İskele ve Lefke belediyeleri de halkın temel hizmetlerden mahrum kalmaması için önlemlerini hayata geçirdi.",
+    "Lefkoşa'da Alo 185 Çözüm Hattı 7 gün 24 saat çalışacak olup, temizlik, halk sağlığı ve acil müdahale ekipleri sahada görev yapacak, Belediye Pazarı ise 1 Ocak tarihinde kapalı tutulacak. Gazimağusa'da su, temizlik, cenaze ve acil müdahale hizmetleri aralıksız sürdürülecek, Perşembe Pazarı yarın açık bulundurulacak ve acil durumlarda Alo 185 ile 0548 816 60 02 numaraları aranabilecek. Girne'de su, temizlik, kanalizasyon, sağlık, cenaze ve kent güvenliği birimleri tatil boyunca görev başında kalacak.",
+    "Güzelyurt belediye sınırlarında su ve temizlik hizmetleri normal akışında devam ederken olası arıza ve acil durumlar için nöbetçi ekipler hazır bekletilecek. İskele'de temizlik, su ve defin hizmetleri 1 Ocak günü de kesintisiz sürecek olup genel aksaklıklar için 0548 810 11 77 numaralı hat aranabilecek. Lefke'de de temizlik, defin ve su hizmetleri yürütülmeye devam edilecek ve acil durumlarda nöbetçi hatlar kullanılacak."
+   ],
+   "n": [
+    "Yılbaşı gecesi güvenliğin sağlanması ve acil durumlara anında müdahale edilmesi açısından polisin ve belediyelerin aldığı tedbirler hayati önem taşıyor.",
+    "Trafik kurallarına uyulması ve silahsız kutlama çağrıları, olası kazaların ve yaralanmaların önlenmesi için rehber niteliği arzediyor.",
+    "Belediyelerin nöbetçi hatları sayesinde vatandaşlar tatil boyunca su, temizlik ve acil durumlarda muhatap bulabiliyor."
+   ],
+   "t": "2026-12-31T07:30:58.000Z",
+   "g": "https://www.diyaloggazetesi.com/images/haberler/2026/12/kktc_yeni_yila_hazir_h123188_03e66.jpg",
+   "gk": "Fotoğraf: Diyalog",
+   "u": [
+    "1f2cq3f"
    ]
   },
   {
@@ -48,6 +145,30 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-19oo1z5"
+   ]
+  },
+  {
+   "id": "gh-1y6l8h8",
+   "kat": "Kıbrıs",
+   "b": "Üstel: Doğru adımlarda yeni hükümetin yanında olacağız",
+   "s": "UBP Genel Başkanı Ünal Üstel yayımladığı yeni yıl mesajında, 2026'nın acı bir yıl olduğunu belirterek 2027 için temennilerini paylaştı ve yeni hükümete başarılar diledi.",
+   "p": [
+    "Ulusal Birlik Partisi (UBP) Genel Başkanı Ünal Üstel, sosyal medya hesabı üzerinden yeni yıl dolayısıyla bir mesaj yayımlayarak 2026 yılına dair değerlendirmelerde bulundu ve 2027 yılına yönelik temennilerini kamuoyuyla paylaştı. Mesajında ilk olarak Filo Jet faciasına değinen Üstel, olayda hayatını kaybeden 28 kişiyi rahmetle anarak yaşanan büyük acının ne tarifinin ne de telafisinin bulunduğunu ifade etti.",
+    "Kazanın ardından yakınlarını kaybeden ailelerin acılarını paylaşmak, onlara destek vermek ve her koşulda yanlarında durmak için büyük bir gayret gösterdiklerini belirten Üstel, felakette yaşamını yitirenlere Allah’tan rahmet dilerken kederli ailelerine ve tüm sevenlerine başsağlığı dileklerini iletti.",
+    "2026 yılının aynı zamanda UBP-DP-YDP koalisyon hükümetinin iktidardaki son yılı olduğuna dikkat çeken Üstel, dört buçuk yılı aşkın bir süre boyunca koalisyon ortaklarıyla birlikte ülkeyi daha çağdaş, demokratik ve refah seviyesi yüksek bir noktaya ulaştırmak adına yoğun bir çalışma yürüttüklerini kaydetti. Üstel, geçmiş hükümet döneminde hayata geçirilen yatırımlara ilişkin olarak, \"Bilinmesini isterim ki, bu süreçte gerek bizim, gerekse de Anavatan Türkiye Cumhuriyeti ile birlikte hayata geçirdiğimiz birçok icraatın değeri önümüzdeki 5-6 yıl içerisinde çok daha iyi anlaşılacaktır\" değerlendirmesinde bulundu.",
+    "Başbakan Sıla Usar İncirli liderliğinde kurulan yeni hükümete yeni dönemi için başarılar dileyen UBP Genel Başkanı Üstel, ana muhalefet sürecinde izleyecekleri politik duruşa dair de net mesajlar verdi. Üstel, \"Ülkemiz ve halkımız adına atacakları her doğru adımda yanlarında olacağız. Yanlış gördüğümüz uygulamaların ise karşısında durmaktan çekinmeyeceğiz\" diyerek yeni döneme ilişkin tutumlarını özetledi.",
+    "UBP olarak her zaman sorumlu, yapıcı ve ülke çıkarlarını her şeyin önünde tutan bir siyaset anlayışıyla mücadelelerini kararlılıkla sürdüreceklerini vurgulayan Üstel, yeni yılda ülkede huzurun, refahın, adaletin ve demokrasinin daha da güçlenmesini temenni etti. Mesajının devamında 2027 yılının başta Gazze olmak üzere dünyanın dört bir yanına barış, kardeşlik ve umut getirmesini dileyen Üstel, Türkiye Cumhuriyeti’nin garantörlüğünün Kıbrıs Türk halkının güvenliği ve geleceği açısından hayati bir önem taşıdığının altını çizerek tüm vatandaşların yeni yılını kutladı."
+   ],
+   "n": [
+    "Üstel'in yeni hükümete karşı yapıcı muhalefet ve doğru adımlarda destek verme sözü siyasi denge açısından önem taşıyor.",
+    "Filo Jet faciasında hayatını kaybedenlerin anılması ve ailelerine verilen destek vurgulandı.",
+    "Türkiye'nin garantörlüğünün önemi ve 2027 yılına dair barış temennileri kamuoyuyla paylaşıldı."
+   ],
+   "t": "2026-12-31T07:19:00.000Z",
+   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/11/unal-ustel-13.jpeg",
+   "gk": "Fotoğraf: Kıbrıs Gerçek",
+   "u": [
+    "1y6l8h8"
    ]
   },
   {
@@ -100,6 +221,36 @@
    ]
   },
   {
+   "id": "gh-1cajtxo",
+   "kat": "Kıbrıs",
+   "b": "Guterres'ten halefine mesaj: Canlı bir süreç bırakıyorum",
+   "s": "Birleşmiş Milletler Genel Sekreteri Antonio Guterres, görev süresinin dolmasına günler kala Kıbrıs sorununda halefine canlı bir süreç bıraktığını ve sürecin ilerleyeceği konusunda umutlu olduğunu belirtti.",
+   "p": [
+    "Görevinin 12’nci gününde Kıbrıs Konferansı’na başkanlık eden Birleşmiş Milletler Genel Sekreteri Antonio Guterres, 10 yıllık görev süresinin dolmasına günler kala halefine canlı bir süreç bırakacağını söyledi. Guterres 10 yıllık görev süresinde 3 KKTC Cumhurbaşkanı ve 2 Kıbrıs Cumhuriyeti Cumhurbaşkanı ile çalıştı. Diplomasi tarihinin en uzun soluklu müzakere süreçlerinden biri olan Kıbrıs sorununda çözüm arayışları 58 yılı geride bıraktı, 7’nci BM Genel Sekreteri Guterres de sonuca ulaşamadı. Kıbrıs konusu, ilk kez ikinci Genel Sekreter Dag Hammarskjöld döneminde, 1954’te Yunanistan’ın başvurusuyla BM Genel Kurulu gündemine geldi.",
+    "Birleşmiş Milletler Genel Sekreteri Antonio Guterres, 1 Ocak 2017’de BM Genel Sekreterliği görevini, Kıbrıs sorununda çözüme en fazla yaklaşılan dönemlerden birinde devraldı. Görevinin henüz 12’nci gününde Kıbrıs Konferansı’na başkanlık eden Guterres, 10 yıllık görev süresinde Kıbrıs Türk tarafında sırasıyla Mustafa Akıncı, Ersin Tatar ve Tufan Erhürman’la, Rum tarafında ise Nikos Anastasiadis ve Nikos Hristodulidis’le çalıştı. Portekizli diplomat, görevinin ilk altı ayında başarısızlıkla sonuçlanan müzakerelerin, görev süresinin geri kalan dokuz buçuk yılında yeniden başlatılması için çaba harcadı. Diplomasi tarihinin en uzun soluklu müzakere süreçlerinden biri olan Kıbrıs sorununda çözüm arayışları 58 yılı geride bıraktı.",
+    "Rauf Denktaş ile Glafkos Klerides, Kıbrıs sorununa çözüm aramak üzere Haziran 1968’de Beyrut’ta bir araya geldiğinde, mevcut liderler henüz doğmamış, Portekizli Antonio Guterres ise henüz 19 yaşındaydı. Bugün 77 yaşında olan Guterres, toplumlar arası görüşmelerin başladığı 1968’den bu yana görev yapan yedinci Birleşmiş Milletler Genel Sekreteri oldu. İkinci beş yıllık görev süresi 31 Aralık’ta dolacak Guterres de kendisinden önceki altı genel sekreter gibi Kıbrıs dosyasını halefine devretmeye hazırlanıyor. Kıbrıs konusu, ilk kez ikinci Genel Sekreter Dag Hammarskjöld döneminde, 1954’te Yunanistan’ın başvurusuyla BM Genel Kurulu gündemine geldi.",
+    "Yunanistan, ada nüfusunun büyük çoğunluğunun Yunanistan’la birleşmek istediğini savunarak, BM Şartı’nda yer alan halkların kendi kaderini tayin hakkının Kıbrıs’a da uygulanmasını talep etti. Kıbrıslı Türkler ise buna karşı çıkıyordu. 1959’da varılan Zürih ve Londra Anlaşmaları’yla, 16 Ağustos 1960’ta Kıbrıslıtürklerle Kıbrıslırumların ortaklığına dayanan Kıbrıs Cumhuriyeti kuruldu. İngiltere, Türkiye ve Yunanistan garantör ülke oldu. Ancak ortaklık üç yıl sürdü. 21 Aralık 1963’te başlayan toplumlar arası çatışmalarla ortaklık yönetimi fiilen sona erdi.",
+    "BM Genel Sekreteri U Thant döneminde, BM Güvenlik Konseyi’nin 4 Mart 1964 tarihli 186 sayılı kararıyla, çatışmaların tekrarlanmasını önlemek ve kamu düzeninin yeniden sağlanmasına yardımcı olmak amacıyla BM Barış Gücü oluşturuldu ve adada göreve başladı. Dört yıl sonra, Haziran 1968’de, U Thant’ın Kıbrıs’taki özel temsilcisi Bibiano Osorio-Tafall’ın girişimleriyle Rauf Raif Denktaş ve Glafkos Klerides, Kıbrıs sorununa barışçıl bir çözüm aramak üzere Beyrut’ta buluştu. Aynı ay Lefkoşa’ya taşınan toplumlar arası görüşmeler, zaman zaman kesintiye uğrasa da 15 Temmuz 1974’te Makarios’a karşı yapılan darbeye kadar sürdü.",
+    "1974’teki Yunan subayların komutasındaki Rum Milli Muhafız Ordusu’nun ve EOKA-B’nin darbesi ve Türkiye’nin askeri müdahalesinin ardından adaya gelen BM Genel Sekreteri Kurt Waldheim’ın girişimleriyle Denktaş ve Klerides, insani konuları ele almak üzere yeniden bir araya geldi. Kıbrıslıtürklerin 13 Şubat 1975’te Kıbrıs Türk Federe Devleti’ni ilan etmesinin ardından Rum lider Makarios, mevcut koşullarda yapıcı müzakerelerin mümkün olmadığını açıkladı. BM Güvenlik Konseyi, 12 Mart 1975’te kabul ettiği 367 sayılı kararla, toplumlar arası müzakerelerin yeniden başlamasını ve ilerlemesini sağlamak amacıyla BM Genel Sekreteri’ne yeni bir iyi niyet görevi verdi.",
+    "Waldheim, bu görev çerçevesinde 28 Nisan 1975’te Denktaş ve Klerides’i Viyana’da bir araya getirdi. Görüşmelerin üçüncü turunda, 2 Ağustos’ta Nüfus Mübadelesi Anlaşması’na varıldı. 1977’de Denktaş ile Makarios, 1979’da ise Denktaş ile Spiros Kipriyanu arasında varılan Doruk Anlaşmaları, BM himayesinde yürütülen federal çözüm müzakerelerinin temel dayanakları arasında yer aldı. 1975’te adaya özel temsilci olarak atanan Perulu diplomat Javier Perez de Cuellar, 1982’de Kıbrıs dosyasını bu kez BM Genel Sekreteri olarak devraldı.",
+    "Kıbrıs Türk Federe Devleti Meclisi, 17 Haziran 1983’te Kıbrıs Türk halkının kendi kaderini tayin hakkını ilan etti. Beş ay sonra, 15 Kasım 1983’te oy birliğiyle KKTC’nin kuruluşunu ilan etti. Denktaş, Cuellar’ın özel temsilcisi Hugo Gobbi’ye teslim ettiği ve KKTC’nin ilanını bildirdiği mektupta, müzakerelere her zaman ve her yerde yeniden başlamaya hazır olduklarını kaydetti; Genel Sekreter’in iyi niyet görevini sürdürmesini istedi. BM Güvenlik Konseyi, 18 Kasım 1983’te kabul ettiği 541 sayılı kararla bağımsızlık ilanını hukuken geçersiz saydı. Cuellar’ın girişimleriyle başlayan görüşmelerin ardından 1986’da sunduğu Çerçeve Anlaşması Taslağı üzerinde uzlaşı sağlanamadı.",
+    "Halefi Butros Gali ise, 1992’de Denktaş ile Yorgo Vasiliu’yu New York’ta bir araya getirdi. Gali’nin Fikirler Dizisi ve Türk tarafına yüzde 28,2 oranında toprak bırakan haritası da çözüm getirmedi. Şubat 1993’te Kıbrıs Rum tarafında yapılan başkanlık seçimlerini Glafkos Klerides’in kazanmasıyla, toplumlar arası görüşmeleri 1968’de başlatan iki isim yeniden müzakere masasına oturdu. BM Genel Sekreteri Butros Gali’nin girişimleriyle 1993 ve 1994 yıllarında yürütülen görüşmelerde, kapalı Maraş’ın ve Lefkoşa Uluslararası Havalimanı’nın BM yönetiminde yeniden açılmasını öngören güven yaratıcı önlemler paketi ön plana çıktı ama uygulanması konusunda uzlaşı sağlanamadı.",
+    "BM Genel Sekreteri Kofi Annan döneminde ilk kez kapsamlı bir çözüm planı iki toplumun doğrudan oyuna sunuldu. 2001’de Lefkoşa’da bir araya gelen Denktaş ile Klerides, 16 Ocak 2002’de BM himayesinde doğrudan görüşmelere başladı. Görüşmelerde uzlaşı sağlanamayınca Annan, kendi adıyla anılacak çözüm planının ilk taslağını 11 Kasım 2002’de taraflara ve üç garantör ülkeye sundu. 26 Şubat 2003’te adaya gelen Annan, planın son taslağını taraflara sundu. 10-11 Mart’ta Lahey’de yapılan görüşmelerde ise Denktaş ile Rum tarafında Klerides’in yerini alan Tasos Papadopulos, planın referanduma sunulması konusunda anlaşamadı.",
+    "23 Nisan 2003’te Ledra Palace ve Beyarmudu kapıları karşılıklı geçişlere açıldı; 29 yıl aradan sonra serbest geçişlere başlandı. Akyar kapısı 26 Nisan’da, Metehan kapısı ise 10 Mayıs’ta geçişlere açıldı. Yeniden müzakerelerin başlamasıyla son halini alan Annan Planı, eşit statüde iki kurucu devletten oluşan Birleşik Kıbrıs Cumhuriyeti’nin kurulmasını öngörüyordu. 24 Nisan 2004’te eş zamanlı yapılan referandumlarda Kıbrıslı Türklerin yüzde 64,91’i Annan Planı’na evet, Kıbrıslı Rumların yüzde 75,83’ü hayır dedi. 1 Ocak 2007’de görevi Annan’dan devralan Ban Ki-moon döneminde Lokmacı kapısı, geçişlere açıldı."
+   ],
+   "n": [
+    "BM Genel Sekreteri Guterres'in 10 yıllık görev süresinin ardından Kıbrıs sürecine dair değerlendirmelerini ortaya koymaktadır.",
+    "Kıbrıs müzakerelerinin 1954'ten günümüze kadar geçirdiği kritik aşamaları ve tarihi dönüm noktalarını derli toplu özetlemektedir.",
+    "Geçmişten bu yana görev yapan BM genel sekreterlerinin süreçteki rollerini ve liderler arasındaki temasları aktarmaktadır."
+   ],
+   "t": "2026-12-31T07:02:07.000Z",
+   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/ozgur_gazete_kibris_bm_genel_sekreteri_guterres_gorev_suresi.jpg",
+   "gk": "Fotoğraf: Özgür Gazete",
+   "u": [
+    "1cajtxo"
+   ]
+  },
+  {
    "id": "gn-2qjpsw",
    "kat": "Güney",
    "b": "Rum Denizcilik Bakanı Marina Hristodulidis'ten sektörün geleceğine dair değerlendirmeler",
@@ -121,6 +272,31 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-2qjpsw"
+   ]
+  },
+  {
+   "id": "gh-14fk5x8",
+   "kat": "Kıbrıs",
+   "b": "Ünal Üstel'den Yeni Yıl Mesajı ve Yeni Hükümete Başarı Dilekleri",
+   "s": "Eski Başbakan ve UBP Genel Başkanı Ünal Üstel, İtalya'da geçirdiği tatil sırasında paylaştığı mesajla 2026 yılını değerlendirerek yeni hükümete başarılar diledi.",
+   "p": [
+    "Görev süresi boyunca rüşvet, yolsuzluk ve usulsüzlük iddialarıyla gündeme gelen eski Başbakan ve UBP Genel Başkanı Ünal Üstel, ailesiyle birlikte İtalya'da tatil yapıyor. Gazeteci Sabahattin İsmail'in Türkiye'de tutuklatılmasıyla ilgili skandallar sürerken ve rüşvet suçlamasıyla tutuklanan ikinci müsteşarı Berhan Ongan'ın mahkemeye çıkarılacağı gün Üstel, sosyal medyadan bir fotoğraf paylaştı.",
+    "Başbakanlık devir teslim törenine katılmayan Üstel, yaptığı açıklamada yeni hükümete başarılar diledi. Hakkındaki iddialar sebebiyle dokunulmazlığının kaldırılıp kaldırılmayacağının konuşulduğu süreçte, görev süresi boyunca ülkeye sunduğu katkıların değerinin 5-6 yıl içerisinde daha iyi anlaşılacağını iddia etti.",
+    "Yeni yıl mesajında tüm halka sağlık, mutluluk, huzur ve başarı dileyen Üstel, 2026 yılının Filo Jet faciasında kaybedilen 28 can nedeniyle acı ve karanlık bir yıl olarak hatırlanacağını belirtti. Yaşanan acının tarifinin ve telafisinin olmadığını ifade eden Üstel, hayatını kaybedenlere Allah'tan rahmet, yakınlarına ise başsağlığı diledi.",
+    "Üstel, UBP-DP-YDP koalisyonunun ülkenin en uzun soluklu hükümeti olarak iktidardaki son yılını tamamladığını hatırlattı. Dört buçuk yılı aşkın süre boyunca koalisyon ortaklarıyla birlikte ülkeyi daha refah, demokratik ve çağdaş bir noktaya taşımak için ellerinden gelenin en iyisini yapmaya çalıştıklarını savundu.",
+    "Anavatan Türkiye Cumhuriyeti ile birlikte gerçekleştirilen birçok icraatın öneminin önümüzdeki 5-6 yıl içinde daha net görüleceğini belirten Üstel, Sıla Usar İncirli Başbakanlığında kurulan yeni hükümete başarılar diledi. Atılacak doğru adımlarda yanlarında olacaklarını ancak yanlış gördükleri uygulamaların karşısında durmaktan çekinmeyeceklerini vurguladı.",
+    "Ulusal Birlik Partisi olarak ülke çıkarlarını önceleyen, yapıcı ve sorumlu bir siyaset anlayışıyla mücadeleye devam edeceklerini kaydeden Üstel, 2027 yılının Gazze başta olmak üzere dünyaya barış, kardeşlik ve umut getirmesini diledi. Ayrıca Türkiye Cumhuriyeti'nin garantörlüğünün Kıbrıs Türk Halkı'nın geleceği ve güvenliği için hayati önem taşıdığının altını çizdi."
+   ],
+   "n": [
+    "Eski Başbakan Üstel'in yolsuzluk ve tutuklama iddiaları sürerken yeni yıl mesajı yayınlaması.",
+    "Sıla Usar İncirli liderliğindeki yeni hükümet dönemine geçiş ve UBP'nin yeni siyasi tutumu.",
+    "Türkiye'nin garantörlüğünün Kıbrıs Türk Halkı için öneminin yeniden vurgulanması."
+   ],
+   "t": "2026-12-31T06:58:05.000Z",
+   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/ozgur_gazete_kibris_unal_ustel_italya_.jpg",
+   "gk": "Fotoğraf: Özgür Gazete",
+   "u": [
+    "14fk5x8"
    ]
   },
   {
@@ -146,6 +322,29 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1xma5es"
+   ]
+  },
+  {
+   "id": "gh-1ato8gc",
+   "kat": "Kıbrıs",
+   "b": "UBP Genel Başkanı Ünal Üstel'den yeni yıl mesajı",
+   "s": "Ulusal Birlik Partisi Genel Başkanı Ünal Üstel, yeni yıl mesajında tüm halka iyi dileklerini iletirken 2026 yılının yaşanan acılarla hatırlanacağını belirtti.",
+   "p": [
+    "Ulusal Birlik Partisi (UBP) Genel Başkanı Ünal Üstel, yeni yılın gelişiyle birlikte bir mesaj yayımladı. Üstel, mesajında tüm halka sağlık, mutluluk, huzur ve başarılarla dolu bir yıl geçirmelerini diledi.",
+    "Mesajında 2026 yılına değinen Üstel, bu yılın hafızalarda derin izler bıraktığını ifade etti. Genel Başkan, yılın özellikle bazı olaylar nedeniyle karanlık bir dönem olarak anılacağını vurguladı.",
+    "Üstel, 2026 yılının acı bir yıl olarak yer almasının temel nedeni olarak Filo Jet faciasını gösterdi. Söz konusu olayla ilgili üzüntülerini dile getirdi.",
+    "Yaşanan facia sonucunda 28 kişinin hayatını kaybettiğini hatırlatan Ünal Üstel, bu kaybın yarattığı derin üzüntüye dikkat çekti."
+   ],
+   "n": [
+    "UBP liderinin yeni yıl temennilerinin paylaşılması.",
+    "Filo Jet faciasında hayatını kaybeden 28 kişinin anılması.",
+    "2026 yılının toplumsal hafızadaki yerinin vurgulanması."
+   ],
+   "t": "2026-12-31T06:43:24.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.NUHrPs40EE-XKIH26lqKiA&pid=News",
+   "gk": "Fotoğraf: BRT",
+   "u": [
+    "1ato8gc"
    ]
   },
   {
@@ -5014,202 +5213,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-ou38zh"
-   ]
-  },
-  {
-   "id": "gn-ygvxyf",
-   "kat": "Güney",
-   "b": "ΚΕΒΕ: Büyük bahis 2027'de ekonominin rekabet gücü – İşletmelere baskılar",
-   "s": "KEBE Başkanı Mihalis Musiuttas, 2027 yılında Güney Kıbrıs ekonomisinin en büyük mücadelesinin rekabet gücü olduğunu belirterek yüksek enerji maliyetleri, işçilik maliyetleri, bürokrasi ve personel eksikliklerine dikkat çekti.",
-   "p": [
-    "Kıbrıs Ticaret ve Sanayi Odası (KEBE) Başkanı Mihalis Musiuttas, 2027 yılı için Kıbrıs ekonomisinin rekabet gücünü muhtemelen en büyük meydan okuma olarak öne çıkararak; yüksek enerji maliyeti, işçilik maliyeti, bürokrasi ve personel eksikliklerini merkeze koydu ve bunların işletmeler üzerindeki baskıları yoğunlaştırdığını vurguladı.",
-    "\"Ekonomide 2027'de Yeni Vizyon\" başlıklı yeni yıl mesajında KEBE başkanı, iş dünyasının sorunlarıyla başa çıkmak için reformların hızlandırılmasını, devletin modernize edilmesini ve belirli politikaların benimsenmesini talep etti.",
-    "Kıbrıs ekonomisinin potansiyeline duyduğu iyimserliği ve güveni ifade eden Musiuttas, yeni yılın Kıbrıs'ı önemli zorlukların yanı sıra özlü fırsatlarla da karşı karşıya bıraktığına işaret etti.",
-    "Jeopolitik çalkantıların, ekonomik belirsizliğin, enerji baskılarının ve hızlı teknolojik gelişmelerin yaşandığı uluslararası bir ortamda Kıbrıs'ın kalkınma dinamizmini koruması ve rekabet gücünü güçlendirmesi bekleniyor.",
-    "KEBE başkanı, son yıllardaki olumlu ekonomik performansların ülkenin gelecekteki kalkınması için önemli bir temel oluşturduğunu vurgularken, ancak bunların bir rahatsızlık durumu yaratmaması gerektiği konusunda uyardı.",
-    "Özel bir simgecilik kazanan yeni yıl, KEBE için kuruluşunun 100. yılını tamamlayacağı 2027 yılı olması nedeniyle önem taşıyor ve Musiuttas'a göre bir asırlık katkı sorumluluk mirası oluşturuyor.",
-    "Sözlerini tamamlarken sağlık, kişisel ve ailevi mutluluk, profesyonel başarı ve yaratıcılık dileklerinde bulunan Musiuttas, 2027 yılında Kıbrıs sorununun çözümüne yönelik istişarelerin ilerlemesini ve yeni yılın barış, istikrar ve ilerleme getirmesini temenni etti."
-   ],
-   "n": [
-    "Yüksek enerji ve işçilik maliyetlerinin işletmeler üzerindeki baskıları ele alınıyor.",
-    "2027 yılı için rekabet gücü ve reform ihtiyaçları vurgulanıyor.",
-    "KEBE'nin yüzüncü yılı vesilesiyle ekonomik vizyon ve hedefler ortaya konuyor."
-   ],
-   "t": "2026-12-30T09:28:17.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/moushiouttas-1920x1080-1.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-ygvxyf"
-   ]
-  },
-  {
-   "id": "gn-1pyzmm4",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta organize suçun finans kaynaklarına darbe: El konulan varlıklar %122 arttı",
-   "s": "Güney Kıbrıs polisi, organize suç örgütlerinin finansal kaynaklarını kesmeye yönelik stratejisi kapsamında 2026 yılında el konulan varlıkların değerini 1,25 milyon Euro seviyesine çıkardı.",
-   "p": [
-    "Güney Kıbrıs'ta polis teşkilatı, 2026 yılı içerisinde el konulan varlıkların değerinde 2025 yılına kıyasla yüzde 122 oranında bir artış yaşandığını duyurdu. Bu rakam, 2020 yılından bu yana kaydedilen en yüksek seviye olarak kayıtlara geçti. Organize suç ağlarının finansman kaynaklarının kesilmesi, polisin suçla mücadele stratejisinin merkezinde yer alıyor.",
-    "Polis tarafından 30 Kasım tarihinde kamuoyuyla paylaşılan ekonomik verilere göre, 12 Kasım 2026 tarihine kadar toplam 1.248.729 Euro değerinde varlığa el konuldu. Bu veriler, Organize Suçlarla Mücadele Müdürlüğü'nün (DAOE) faaliyetlerine ilişkin bilgilendirme kapsamında açıklandı.",
-    "El konulan varlıkların değerindeki artışta, Limasol'da gerçekleştirilen iki koordineli polis operasyonu belirleyici bir rol oynadı. Kara para aklama suçlamalarıyla ilgili yürütülen soruşturmalar kapsamında düzenlenen bu iki operasyonda üç kişi tutuklanırken, 420.000 Euro'nun üzerinde varlığa el konuldu.",
-    "Söz konusu operasyonlara ek olarak, 'Plegma' kod adlı operasyon çerçevesinde de yaklaşık 500.000 Euro değerinde varlık donduruldu. Bu operasyonlar, polisin suç örgütlerinin ekonomik gücünü kırmaya yönelik yürüttüğü kararlı mücadelenin bir parçası olarak değerlendiriliyor.",
-    "2026 yılı içerisinde polis teşkilatı adına en önemli gelişmelerden biri, Organize Suçlarla Mücadele Müdürlüğü'nün operasyonel olarak faaliyete geçmesi oldu. Müdürlüğün temel görevi, suç ağlarının faaliyetlerini sistematik bir şekilde araştırmak ve bu ağların ekonomik bağlantılarını çökertmek olarak belirlendi.",
-    "Yeni müdürlük, ilgili birimler arasındaki iş birliğini güçlendirmek, ekonomik suçları derinlemesine araştırmak ve yasal süreçler çerçevesinde istihbarat bilgilerini en verimli şekilde kullanmakla görevlendirildi. Organize suçlarla mücadele kapasitesinin artırılması, hükümetin kamu güvenliği politikasındaki en temel önceliklerden biri olmaya devam ediyor."
-   ],
-   "n": [
-    "Organize suç örgütlerinin finansal gücünün zayıflatılması, suç faaliyetlerinin sürdürülebilirliğini engellemek açısından kritik bir öneme sahip.",
-    "Polisin el koyma operasyonlarındaki yüksek artış, kara para aklama ve yasa dışı kazançla mücadelede daha etkin bir denetim mekanizmasının devreye girdiğini gösteriyor."
-   ],
-   "t": "2026-12-30T09:28:02.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/astynomia-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1pyzmm4"
-   ]
-  },
-  {
-   "id": "gn-1y9gnxl",
-   "kat": "Güney",
-   "b": "17 yaşındaki gencin ölümüyle ilgili toksikoloji sonuçları netlik kazandırmadı",
-   "s": "Kasım ayında okul gezisi sırasında hayatını kaybeden 17 yaşındaki Kiriaki Anastasiou'nun ölümüne ilişkin yürütülen soruşturmada, devlet laboratuvarından gelen ilk toksikoloji sonuçları şüpheli bir bulguya işaret etmedi.",
-   "p": [
-    "Polis yetkilileri, Kasım ayında okul gezisi sırasında yaşamını yitiren 17 yaşındaki öğrencinin ölümüyle ilgili yürütülen soruşturmanın devam ettiğini açıkladı. Devlet laboratuvarı tarafından gerçekleştirilen ilk toksikoloji testlerinde herhangi bir şüpheli duruma rastlanmadığı belirtilirken, yurt dışındaki laboratuvarlardan gelecek sonuçların beklendiği ifade edildi.",
-    "Limasollu 17 yaşındaki Kiriaki Anastasiou, okul arkadaşlarıyla birlikte Kakopetria'da bulunduğu sırada otel odasında bilinci kapalı bir şekilde bulunmuştu. Olay yerine çağrılan ambulans ekipleri genci hayata döndürmek için müdahalede bulunsa da çabalar sonuçsuz kalmış ve öğrencinin hayatını kaybettiği açıklanmıştı.",
-    "Olayın ardından yetkililerin olay yerine adli tıp uzmanı göndermeme kararı aldığına dair iddialar kamuoyunda tartışmalara yol açtı. Polis, adli tıp birimi başkanının ortak bir kararla olay yerine gidilmediği yönündeki açıklamalarını reddederek, görevli memurun adli tıp uzmanını arayarak olay yerine gelmesi gerektiğini bildirdiğini savundu. Ancak adli tıp uzmanının çeşitli sorular sorduktan sonra olay yerine gitmeyeceğini belirttiği kaydedildi.",
-    "Polis kaynakları, olay yeri incelemesinin önemine vurgu yaparak, adli tıp uzmanının olay yerini görmeden nasıl kesin sonuçlara varabildiğini sorguladı. Daha sonra adli tıp uzmanları Angeliki Papetta ve Ortodoksos Ortodoksu tarafından gerçekleştirilen otopsi işleminden de kesin bir sonuca ulaşılamadı.",
-    "Rum Sağlık Bakanlığı, görevli adli tıp uzmanının olay yerine gitmemesi durumunda herhangi bir kural ihlali yaşanmadığını savundu; ancak vakaya yaklaşımda daha fazla hassasiyet gösterilmesi gerektiğini kabul etti. Yaşanan bu durum, yetkilileri yeni bir plan hazırlamaya sevk etti.",
-    "Adalet Bakanı Kostas Fitiris, 'İstor' adı verilen operasyonel plan kapsamında, ani veya şüpheli ölümlerde adli tıp uzmanının olay yerine gidip gitmeyeceğine dair son kararı üst düzey bir polis memurunun vereceğini duyurdu. Bu yeni kuralın, polis ile adli tıp birimi arasında görüş ayrılığı yaşandığı durumlarda uygulanacağı ve görevlerin koordinasyonunu sağlayarak gecikmelerin önüne geçilmesinin hedeflendiği belirtildi."
-   ],
-   "n": [
-    "Genç bir öğrencinin şüpheli ölümü sonrası adli tıp süreçlerindeki koordinasyon eksiklikleri kamuoyunda tartışma yarattı.",
-    "Olay sonrası devreye alınan yeni 'İstor' planı, şüpheli ölümlerdeki prosedürlerin yeniden düzenlenmesi açısından önem taşıyor.",
-    "Adli tıp incelemelerinin şeffaflığı ve olay yeri incelemesinin gerekliliği, yargı sürecinin sağlıklı işlemesi için kritik bir konu haline geldi."
-   ],
-   "t": "2026-12-30T09:24:25.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/11/girl-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1y9gnxl"
-   ]
-  },
-  {
-   "id": "gn-yaftug",
-   "kat": "Güney",
-   "b": "Takata hava yastığı patlaması bir kişinin ölümüne yol açtı",
-   "s": "Lefkoşa-Gazimağusa yolunda meydana gelen trafik kazasında, hatalı Takata hava yastığının patlaması sonucu 56 yaşındaki Bülent Polat hayatını kaybetti.",
-   "p": [
-    "Adli tıp uzmanı İdris Deniz, Salı gecesi meydana gelen trafik kazasında 56 yaşındaki Bülent Polat'ın, aracının direksiyonundaki hava yastığının patlaması sonucu yaşamını yitirdiğini açıkladı. Kaza, Lefkoşa ile Gazimağusa'yı birbirine bağlayan otoyol üzerindeki, Küçük Kaymaklı ile Hamitköy banliyöleri arasında bulunan ve 'Honda ışıkları' olarak bilinen kavşakta gerçekleşti.",
-    "Polat'ın kullandığı kamyonet, 27 yaşındaki Ömer Faruk Eroğlu yönetimindeki kiralık bir aracın arka kısmına çarptı. İdris Deniz, Polat'ın ölümüne, artık faaliyet göstermeyen Japon şirketi Takata tarafından üretilen hava yastığının çarpışma sonrası patlamasının neden olduğunu belirtti.",
-    "Takata hava yastıkları, yüksek ısı veya neme maruz kaldıklarında hatalı çalışma riski taşıyor ve bu koşullar altında açıldıklarında patlama eğilimi gösteriyorlar. Bu patlama, hava yastığının metal şişiricisini, koruması gereken kişinin üzerine doğru fırlatarak ciddi yaralanmalara ve ölümlere yol açabiliyor.",
-    "Güney Kıbrıs'ta, dönemin Ulaştırma Bakanı Aleksis Vafeades, geçen yılın Şubat ayında ölümcül risk taşıyan Takata hava yastıklarına sahip 80 binden fazla aracın geri çağrılmasına karar vermişti. Bu süreçte 276 aracın trafiğe çıkışı derhal yasaklanmış, yol vergileri ve muayene belgeleri iptal edilmişti.",
-    "Geçen yılın Temmuz ayında, en az iki kişinin ölümüne yol açtığı düşünülen bu hataya karşı yavaş müdahale edildiği gerekçesiyle kurulan özel bir komite, üç kişi hakkında cezai işlem başlatılmasını tavsiye etti. Başsavcı Yorgos Savvidis ise bu yılın Ekim ayında, hatalı hava yastıklarının geçmişi ve ülkeye ithalatı ile ilgili polis soruşturma dosyasının en kısa sürede değerlendirileceğini açıklamıştı.",
-    "Kıbrıs Türk Makine Mühendisleri Odası Başkanı Ayer Yarkiner, geçen yılın Şubat ayında yetkilileri uyararak kaybedecek zaman olmadığını belirtmişti. Dönemin 'Ulaştırma Bakanı' Erhan Arıklı'ya, araç kullanıcılarına sorumluluk yükleyecek bir yasa çıkarılması ve hatalı hava yastığına sahip araçların trafikten men edilmesi gerektiğini iletmişti.",
-    "Yarkiner, Takata hava yastıklarındaki sorunun ilk olarak 2004 yılında tespit edildiğini hatırlatarak, acilen bir denetim mekanizması kurulması çağrısında bulundu. Kuzey Kıbrıs'ta kayıtlı 24 bin kadar aracın hatalı Takata hava yastığına sahip olabileceğini belirten Yarkiner, Salı sabahı göreve başlayan yeni 'Ulaştırma Bakanı' Ongun Talat'ın 24 saat içinde harekete geçmesi gerektiğini, aksi takdirde her ihmalin yeni ölümlere davetiye çıkaracağını ifade etti."
-   ],
-   "n": [
-    "Hatalı Takata hava yastıkları, dünya genelinde milyonlarca aracı etkileyen ve ölümcül sonuçlar doğurabilen küresel bir güvenlik sorunudur.",
-    "Kıbrıs genelinde binlerce aracın bu riskli donanıma sahip olması, sürücülerin araçlarının güvenlik durumunu kontrol etmesini zorunlu kılmaktadır.",
-    "Resmi makamların denetim mekanizmalarını işletmesi ve hatalı araçların trafikten çekilmesi, benzer trajedilerin önlenmesi için kritik bir öneme sahiptir."
-   ],
-   "t": "2026-12-30T09:15:12.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2024/08/north-health-photo.webp",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-yaftug"
-   ]
-  },
-  {
-   "id": "gn-e4vvug",
-   "kat": "Güney",
-   "b": "KEBE Başkanı Misiutis'ten 2027 için yeni ekonomik vizyon çağrısı",
-   "s": "Güney Kıbrıs Ticaret ve Sanayi Odası (KEBE) Başkanı Mihalis Misiutis, yeni yıl mesajında 2027 yılı için rekabetçilik, reform ve yatırım odaklı yeni bir ekonomik vizyon çağrısında bulundu.",
-   "p": [
-    "KEBE Başkanı Mihalis Misiutis, yeni yıl mesajında Güney Kıbrıs ekonomisinin karşı karşıya olduğu jeopolitik çalkantılar, ekonomik belirsizlikler, enerji baskıları ve teknolojik gelişmelere dikkat çekti. Misiutis, mevcut büyüme dinamiklerinin korunması ve ekonominin rekabet gücünün artırılması gerektiğini vurgulayarak, geçmiş yıllardaki olumlu performansın rehavete yol açmaması gerektiğini belirtti.",
-    "İş dünyasının karşılaştığı temel zorluklar arasında yüksek enerji maliyetleri, iş gücü maliyetleri, bürokrasi ve kalifiye personel eksikliği öne çıkıyor. Misiutis, bu sorunların aşılması için devletin daha esnek, dijitalleşmiş ve iş dünyasıyla bir engel değil, bir ortak gibi çalışan bir yapıya kavuşturulması gerektiğini ifade etti. Ayrıca, reformların hızlandırılması ve iş dostu bir ortamın oluşturulması çağrısında bulundu.",
-    "Enerji alanında maliyetlerin düşürülmesi, yenilenebilir enerji kaynaklarının kullanımı ve depolama altyapılarının geliştirilmesi, işletmeler ve haneler için kritik öncelikler olarak tanımlandı. 2027 yılının inovasyon, yapay zeka, dijital dönüşüm ve insan kaynağının yetkinliklerinin artırılmasına yönelik yatırımların yılı olması gerektiğini belirten Misiutis, Güney Kıbrıs'ın dışa dönüklüğünü güçlendirerek kaliteli yatırımları çekmesi gerektiğini kaydetti.",
-    "Küçük ve orta ölçekli işletmeleri (KOBİ) Güney Kıbrıs ekonomisinin omurgası olarak nitelendiren Misiutis, bu işletmelerin finansmana erişiminin kolaylaştırılması ve sağlıklı rekabet koşullarının sağlanmasının önemine değindi. KEBE'nin, iş dünyasının güçlü ve sorumlu sesi olmaya devam edeceğini belirten Misiutis, kurumun 100. kuruluş yıl dönümü olan 2027'nin yeni bir vizyon ve kolektif bir çalışma dönemi olacağını ifade etti.",
-    "Misiutis, \"Kıbrıs'ın, dönemin gerekliliklerine yanıt verebilecek potansiyele, insan kaynağına ve girişimcilik yaratıcılığına sahip olduğuna yürekten inanıyorum\" diyerek iş birliği ve kararlılık vurgusu yaptı. Mesajında ayrıca 2027 yılının Kıbrıs sorununun çözümüne yönelik müzakerelerin ilerlediği, barış, istikrar ve ilerlemenin sağlandığı bir yıl olması temennisinde bulundu."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın en büyük iş örgütü olan KEBE'nin 2027 stratejik önceliklerini belirlemesi, bölgedeki yatırım iklimi ve ekonomik politikalar hakkında önemli ipuçları sunuyor.",
-    "İş dünyasının enerji maliyetleri ve bürokrasiye yönelik çözüm beklentileri, Güney Kıbrıs'taki ekonomik reform sürecinin yönünü belirleyecek temel faktörler arasında yer alıyor."
-   ],
-   "t": "2026-12-30T09:15:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581634/michalis_moushiouttas_new_size_media.JPG",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-e4vvug"
-   ]
-  },
-  {
-   "id": "gn-11943cu",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta otizmli çocuklar için fizik tedavi seanslarında büyük kesinti",
-   "s": "Genel Sağlık Sistemi (GeSY) kapsamında otizmli çocuklar için yıllık fizik tedavi seans sayısı 92'den 24'e düşürüldü. Kıbrıs Engelli Örgütleri Konfederasyonu (KYSOUA) karara sert tepki gösterdi.",
-   "p": [
-    "Güney Kıbrıs'ta 1 Ocak itibarıyla Genel Sağlık Sistemi (GeSY) kapsamında, altı yaşına kadar olan otizmli çocuklar için karşılanan yıllık fizik tedavi seans sayısı 92'den 24'e indirildi. Sadece otizmli çocuklar değil, engelli bireyler ve kronik rahatsızlığı olan diğer çocuk ve yetişkin hastalar için de seans sayılarında benzer kısıtlamalara gidildiği kaydedildi.",
-    "Kıbrıs Engelli Örgütleri Konfederasyonu (KYSOUA), Sağlık Sigortası Kurumu'ndan (OAY) bu kararların arkasındaki bilimsel gerekçeleri talep etti. Konfederasyon, hastaların tedavi süreçlerinin kesintisiz devam etmesinin nasıl güvence altına alınacağını sorguladı. KYSOUA, yetişkinlere yönelik bir dizi kas-iskelet sistemi hastalığı için de seansların 36'dan 9'a düşürüldüğünü belirtti.",
-    "KYSOUA, hastaların ihtiyaçlarının belirlenen yeni sınırları aşması durumunda ek fizik tedavi taleplerinin onay süreciyle ilgili ciddi endişelerini dile getirdi. Kurumun, ek seans taleplerinin değerlendirilmesi ve onaylanması için ne kadar süreye ihtiyaç duyulacağını ve belirli zaman çizelgelerine uyulup uyulmayacağını açıklaması istendi. Konfederasyon, yıllık 24 seanslık bir kısıtlamanın ayda sadece iki randevuya denk geldiğini ve bunun bilimsel olarak yetersiz olduğunu vurguladı.",
-    "Konfederasyon, OAY'nin fizik tedavilerde kesintiye giderken, ergoterapi hizmetlerinin hala GeSY kapsamı dışında tutulmasını eleştirdi. OAY'nin 'rasyonelleştirme' adı altında yaptığı kesintilerin bilimsel bir temeli olmadığını savunan KYSOUA, 2 milyar Euro'yu aşan bir bütçeyi yöneten kurumun, finansal dengeyi hastaların tedavi haklarını kısıtlayarak sağlamaması gerektiğini ifade etti.",
-    "KYSOUA, OAY'nin kararlarının dayandığı bilimsel değerlendirmelerin ve kriterlerin derhal kamuoyuna açıklanmasını talep etti. Ayrıca, Kıbrıs Hasta Dernekleri Federasyonu ile birlikte anlamlı bir istişare süreci yürütülmesi çağrısında bulunuldu. Konfederasyon, 'Sistem tarafından tanınan seanslar azaltıldığı için insanların ihtiyaçları otomatik olarak azalmaz' açıklamasında bulundu."
-   ],
-   "n": [
-    "Otizmli çocuklar ve kronik hastalar için kritik öneme sahip fizik tedavi hizmetlerine erişim kısıtlanıyor.",
-    "Sağlık bütçesindeki tasarruf önlemlerinin, engelli bireylerin tedavi hakları üzerindeki olumsuz etkileri tartışılıyor.",
-    "Hastaların ek tedavi taleplerindeki bürokratik süreçlerin belirsizliği, tedavi sürekliliği açısından risk oluşturuyor."
-   ],
-   "t": "2026-12-30T09:10:37.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/fysiotherapeia-paidi.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-11943cu"
-   ]
-  },
-  {
-   "id": "gn-baxi7p",
-   "kat": "Güney",
-   "b": "Atriyal fibrilasyon takibinde ilk 48 saat yeterli değil",
-   "s": "JAMA Cardiology dergisinde yayımlanan yeni bir araştırma, açık oval foramen (PFO) kapatma işlemi sonrası atriyal fibrilasyon takibinin süresi ve yöntemleri hakkında önemli bulgular ortaya koyuyor.",
-   "p": [
-    "23 Aralık 2026 tarihinde JAMA Cardiology adlı bilimsel dergide yayımlanan yeni bir çalışma, açık oval foramen (PFO) kapatma işlemi sonrasında atriyal fibrilasyonun görülme sıklığı ve gelişimi hakkında güncel veriler sunuyor. PFO-AF adı verilen bu prospektif ve çok merkezli araştırma, Fransa'daki beş farklı hastanede gerçekleştirildi. Çalışma kapsamında hastaların kalp ritimleri, vücuda yerleştirilen izleme cihazları aracılığıyla sürekli olarak takip edildi.",
-    "Araştırmanın dikkat çeken bir diğer noktası ise operasyon öncesi süreçte yaşandı. Hazırlık aşamasındaki izlemeler sırasında üç hastada daha önce teşhis edilmemiş atriyal fibrilasyon tespit edildi. Bu bulgu üzerine, söz konusu hastaların planlanan PFO kapatma operasyonları iptal edildi.",
-    "Operasyonu başarıyla tamamlanan 238 hasta ise iki yıl boyunca düzenli olarak takip edildi. Elde edilen bulgular, erken dönemde görülen ve genellikle geçici olan ritim bozuklukları ile tekrarlayan aritmiler arasında belirgin farklılıklar olduğunu ortaya koydu. Uzmanlar, bu iki durumun klinik açıdan farklı tedavi yaklaşımları gerektirebileceğine dikkat çekiyor.",
-    "Araştırma sonuçları, tüm hastalara rutin olarak antikoagülan tedavi uygulanması veya sürekli izleme cihazı takılması yönünde genel bir zorunluluk olduğunu kanıtlamıyor. Çalışmanın bir gözlem araştırması olduğu ve farklı tedavi stratejilerini karşılaştıran randomize bir deneme olmadığı vurgulanıyor. Araştırmacılar, elde edilen verilerin ışığında uzun vadeli klinik etkilerin daha detaylı incelenmesi gerektiğini belirtiyor."
-   ],
-   "n": [
-    "PFO kapatma operasyonu geçiren hastaların uzun vadeli kalp ritmi takibinin önemini vurgular.",
-    "Erken dönemdeki geçici aritmiler ile kronikleşebilecek ritim bozukluklarının ayırt edilmesinin tedavi başarısı için kritik olduğunu gösterir.",
-    "Kardiyolojik müdahalelerde operasyon öncesi taramaların hayati rolüne dikkat çeker."
-   ],
-   "t": "2026-12-30T09:10:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/kardiologika.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-baxi7p"
-   ]
-  },
-  {
-   "id": "gn-1ti2bwm",
-   "kat": "Güney",
-   "b": "PEO'dan 2027 yılı için maaş ve sosyal koruma mücadelesi çağrısı",
-   "s": "Güney Kıbrıs'taki işçi federasyonu PEO, 2027 yılı için hayat pahalılığıyla mücadele, toplu iş sözleşmeleri ve adil bir emeklilik reformu taleplerini önceliklendirdi.",
-   "p": [
-    "Güney Kıbrıs'taki işçi federasyonu PEO, 2027 yılına girerken Kıbrıslı ve göçmen çalışanlara yönelik bir dayanışma ve mücadele mesajı yayımladı. Federasyon, ekonomik büyüme verilerinin ardında işçi sınıfı için 'sert bir gerçeklik' bulunduğunu belirterek, temel tüketim maddelerindeki fiyat artışları, yüksek konut maliyetleri ve şirket karları ile maaşlar arasındaki açılmanın birçok haneyi yoksulluk sınırına ittiği uyarısında bulundu.",
-    "PEO, 2027 yılı için reel maaşlarda ciddi artışlar, saatlik bazda yeterli bir asgari ücret ve sektörel toplu iş sözleşmelerinin evrensel düzeyde uygulanması için kurumsal adımlar atılmasını talep ediyor. Federasyon ayrıca hayat pahalılığını hafifletecek acil önlemler, sosyal konut imkanlarının genişletilmesi, düşük ve orta gelir grupları için daha adil bir vergi politikası ve toplumsal cinsiyet eşitliğinin iş hayatında teşvik edilmesini istiyor.",
-    "Hükümetin sunduğu emeklilik reformu önerisini yetersiz bulan PEO, bu planın emeklilerin yüzde 39'unun yoksulluk sınırının altında yaşadığı gerçeğini çözmediğini savundu. Federasyon, 63 yaşında emekli olanlara uygulanan yüzde 12'lik kesintiye adil bir çözüm getirilmemesini ve 2018 öncesi eşlerini kaybeden erkeklere dul maaşı ödenmemesini eleştirdi.",
-    "Emeklilik sistemindeki mevcut düzenlemelerin 63 yaşında emekliliği zorlaştırdığını ve gelecekteki emeklileri mağdur edeceğini vurgulayan PEO, gerçek yoksulluk sınırına dayalı, devlet destekli ve sosyal açıdan adil bir reform talep ediyor. Federasyon, düşük gelirli emeklilere yönelik planların devlet tarafından daha fazla desteklenmesi gerektiğini savunuyor.",
-    "Kıbrıs sorunu konusunda ise PEO, liderlerin BM Genel Sekreteri gözetimindeki temaslarına ve yeni geçiş noktalarının açılmasına rağmen çözüm yolunun hala uzun olduğunu belirtti. Federasyon, görüşmelerin Crans-Montana'da kesildiği noktadan, siyasi eşitliğe dayalı, iki bölgeli iki toplumlu federasyon temelinde ve müzakere müktesebatının korunarak yeniden başlatılmasını talep ederek, Kıbrıslı Türk ve Rum çalışanların ortak mücadelesinin önemine dikkat çekti.",
-    "Federasyon ayrıca savaşlar, göç ve yoksullukla boğuşan halklara destek vererek militarizmi ve silahlanma yarışını kınadı. PEO, Küba halkıyla dayanışma mesajı göndererek ABD'nin uyguladığı ambargonun derhal kaldırılmasını ve ülkenin bağımsızlığı ile egemenliğine saygı gösterilmesini istedi."
-   ],
-   "n": [
-    "PEO'nun talepleri, Güney Kıbrıs'taki işçi sınıfının alım gücünü ve çalışma koşullarını doğrudan etkileyen ekonomik politikaların seyrini belirleyebilir.",
-    "Emeklilik reformu ve toplu iş sözleşmeleri üzerindeki tartışmalar, sendikalar ile Rum Yönetimi arasındaki sosyal diyalog sürecinin 2027'deki en önemli gündem maddelerinden biri olacağını gösteriyor.",
-    "Federasyonun Kıbrıs sorununa ilişkin vurguları, iki toplum arasındaki iş birliği ve çözüm arayışlarının sendikal düzeydeki yansımasını ortaya koyuyor."
-   ],
-   "t": "2026-12-30T09:06:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581621/peo_new_size.png",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1ti2bwm"
    ]
   }
  ]
