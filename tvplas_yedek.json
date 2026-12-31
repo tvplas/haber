@@ -1,7 +1,127 @@
 {
- "guncel": "2026-12-31T11:23:12.870Z",
+ "guncel": "2026-12-31T11:37:52.837Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1wphjjh",
+   "kat": "Güney",
+   "b": "Lefkoşa Üniversitesi'ne siber saldırı: Dijital Güvenlik Kurumu devreye girdi",
+   "s": "Lefkoşa Üniversitesi'nin bilişim sistemlerine yönelik düzenlenen siber saldırının ardından, Dijital Güvenlik Kurumu özel bir ekip kurarak müdahale başlattı.",
+   "p": [
+    "Lefkoşa Üniversitesi'nin bilişim sistemlerine yönelik gerçekleştirilen siber saldırı sonrası, Rum Yönetimi Dijital Güvenlik Kurumu (AÇA) harekete geçti. Üniversite yetkilileriyle kurulan iletişimin ardından, saldırının etkilerini bertaraf etmek ve sistemleri korumak amacıyla özel bir ekip oluşturuldu.",
+    "İletişim Komiseri Marios Pieri, konuya ilişkin yaptığı açıklamada, üniversitenin Dijital Güvenlik Kurumu tarafından denetlenen bir kurum olmamasına rağmen yardım sağlama kararının alındığını belirtti. Pieri, bu tür daha küçük ölçekli kurumların, bilgisayar korsanları tarafından daha büyük hedeflere yönelik saldırılarda basamak olarak kullanılabildiğine dikkat çekti.",
+    "Pieri, konunun önemini vurgulamak adına ABD'deki büyük kuruluşlara yönelik gerçekleştirilen siber saldırıların birçoğunun üniversitelere yapılan saldırılarla başladığını hatırlattı. Üniversitelerin, daha büyük organizasyonlara yapılacak saldırılarda 'vekil sunucu' (proxy server) olarak kullanılma riski taşıdığını ifade etti.",
+    "İletişim Komiseri ile üniversite yönetimi arasında gerçekleşen telefon görüşmesinin ardından, Dijital Güvenlik Kurumu derhal aksiyon planını devreye soktu. Kurulan özel ekip, saldırının yarattığı tehditleri ortadan kaldırmak için çalışmalarına başladı.",
+    "Marios Pieri, bu müdahalenin temel amacının sadece üniversiteyi korumak değil, aynı zamanda daha büyük yapıların güvenliğini de sağlamak olduğunu belirtti. Pieri, büyük ölçekli kuruluşların korunmasının Dijital Güvenlik Kurumu için birincil öncelik olduğunu sözlerine ekledi."
+   ],
+   "n": [
+    "Üniversite gibi eğitim kurumlarının siber saldırganlar tarafından daha büyük hedeflere ulaşmak için birer sıçrama tahtası olarak kullanılabileceğini gösteriyor.",
+    "Dijital Güvenlik Kurumu'nun denetim alanı dışında kalan kurumlara dahi müdahale etmesi, siber güvenlikte zincirleme bir savunma stratejisinin önemini ortaya koyuyor."
+   ],
+   "t": "2026-12-31T11:29:14.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/UNIC.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1wphjjh"
+   ]
+  },
+  {
+   "id": "gn-7t0eje",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ın 2027 enerji takvimi: Dört yatak ve yeni lisanslama süreci",
+   "s": "Rum Yönetimi Enerji Bakanı Mihalis Damianos, 2027 yılı için enerji programındaki hedefleri ve ABD ile stratejik iş birliğinin önemini açıkladı.",
+   "p": [
+    "Rum Yönetimi, 2027 yılında enerji programını hızlandırmayı hedefliyor. Bu kapsamda 'Kronos' yatağının geliştirilmesi, 'Afrodit' yatağı için nihai yatırım kararının alınması ve 'Glaukos' ile 'Pegasos' yataklarındaki gelişmeler öne çıkıyor. Ayrıca, Güney Kıbrıs'ın Münhasır Ekonomik Bölgesi'nde (MEB) dördüncü lisanslama turunun başlatılması planlanıyor.",
+    "Rum Yönetimi Enerji Bakanı Mihalis Damianos, 'Kronos' yatağından çıkarılacak ilk doğal gazın 2028 yılının ilk yarısında Mısır'ın Damietta kentine ulaştırılmasının hedeflendiğini belirtti. 2027 yılı içerisinde 'Afrodit' yatağının geliştirilmesine yönelik nihai yatırım kararının verilmesi beklenirken, 10. parseldeki 'Glaukos' ve 'Pegasos' keşifleri için de sondaj programları ve sözleşmesel yükümlülükler çerçevesinde ilerleme kaydedilecek.",
+    "Yeni lisanslama süreçleri kapsamında, 4 ve 10A parsellerinin ExxonMobil ve QatarEnergy konsorsiyumuna devredilmesine ilişkin anlaşmaların 2027 yılının Şubat veya en geç Mart ayında imzalanması öngörülüyor. Bakan Damianos, 2027 yılının sonlarına doğru ise Güney Kıbrıs'ın MEB'inde henüz lisanslanmamış tüm parselleri kapsayan dördüncü lisanslama turunun başlatılacağını duyurdu. Bu sürecin tamamlanması ve yeni şirketlerle anlaşma imzalanması için yaklaşık bir yıllık bir süreye ihtiyaç duyulabileceği ifade edildi.",
+    "Bakan Damianos, ABD Başkanı tarafından imzalanan Doğu Akdeniz yasasının önemine vurgu yaparak, bu gelişmenin Güney Kıbrıs ile ABD arasındaki kurumsal ilişkileri güçlendirdiğini belirtti. Kıbrıs, Yunanistan, İsrail ve ABD arasındaki '3+1' iş birliği mekanizmasının bu yasa ile ek bir yasal dayanak kazandığını ifade eden Damianos, stratejik iş birliğinin enerji planlarının hayata geçirilmesinde kilit rol oynadığını kaydetti.",
+    "Bölgedeki Türk faaliyetlerine ilişkin soruları yanıtlayan Damianos, Rum Yönetimi'nin enerji programını uluslararası hukuk ve yasallık çerçevesinde sürdürdüğünü vurguladı. Öte yandan Bakan, Kıbrıs Enerji Düzenleme Kurumu (RAEK) başkanının istifa ettiğine dair çıkan haberleri yalanladı."
+   ],
+   "n": [
+    "Güney Kıbrıs'ın enerji yataklarını geliştirme takvimi, Doğu Akdeniz'deki enerji arzı ve jeopolitik dengeler açısından kritik önem taşıyor.",
+    "ABD'nin bölgedeki yasal ve stratejik desteğinin artması, Güney Kıbrıs'ın enerji projelerine olan uluslararası ilgiyi ve güvenliği doğrudan etkiliyor.",
+    "2028 yılına hedeflenen ilk doğal gaz sevkiyatı, bölgedeki enerji ticaretinin geleceği için önemli bir dönüm noktası olarak görülüyor."
+   ],
+   "t": "2026-12-31T11:24:17.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/11/damianos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-7t0eje"
+   ]
+  },
+  {
+   "id": "gn-1xbfump",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hasta federasyonundan Gesy fizyoterapi düzenlemelerine tepki",
+   "s": "Güney Kıbrıs Hasta Federasyonu (Osak), Genel Sağlık Sistemi (Gesy) kapsamındaki fizyoterapi seanslarında yapılan kısıtlamaların askıya alınmasını talep etti.",
+   "p": [
+    "Güney Kıbrıs Hasta Federasyonu (Osak), Perşembe günü yaptığı açıklamada, Genel Sağlık Sistemi (Gesy) kapsamında karşılanan fizyoterapi seans sayılarında yapılan değişikliklerin derhal askıya alınması çağrısında bulundu. Federasyon, Sağlık Sigortası Örgütü'nü (HIO), hasta temsilcileri ve ilgili paydaşlarla kapsamlı ve anlamlı istişare süreçleri başlatmaya davet etti.",
+    "Federasyon, sağlık kayıtlarının güncellenmesi ve sunulan hizmetlerin yeniden değerlendirilmesinin meşru ve gerekli prosedürler olduğunu kabul ettiğini belirtti. Ancak, hastaların tedavilerini, işlevselliklerini, özerkliklerini ve yaşam kalitelerini doğrudan etkileyen kararların, anlamlı bir istişare süreci yürütülmeden alınmasını kabul edilemez bulduklarını vurguladı.",
+    "Osak, \"Nihai hale getirilmiş bir planın görüş bildirmek için çok kısıtlı bir süreyle paylaşılması istişare anlamına gelmez; paydaşların sadece bilgilendirilmesi de onay verdikleri şeklinde yorumlanamaz\" ifadelerini kullandı. Federasyon, özellikle nörolojik ve diğer kronik rahatsızlıkları olan çocuk ve yetişkinlere sunulan seans sayılarındaki ciddi düşüşlerin yaratacağı sonuçlardan duyduğu endişeyi dile getirdi.",
+    "Fizyoterapinin bu hastalar için tedavinin ayrılmaz bir parçası olduğunu belirten federasyon, bu seansların hastaların işlevselliğini korumasına, durumlarının kötüleşmesini önlemesine ve bağımsızlıklarını sürdürmelerine yardımcı olduğunu hatırlattı. Osak, Gesy bünyesinde \"iki kademeli bir hasta sistemi\" oluşması riskine karşı uyarılarda bulunarak, kararların hastaların ek tedavi ihtiyaçlarını özel yollarla karşılayabileceği varsayımına dayandırılamayacağını belirtti.",
+    "Bu tür bir yaklaşımın, Gesy'nin finansal durumdan bağımsız olarak sağlık hizmetlerine eşit erişimi garanti eden temel felsefesiyle çeliştiği ifade edildi. Ayrıca, hastalara ek seans talep etme imkanı tanıyan düzenlemenin; net kriterler, başvuru değerlendirmeleri için belirli zaman dilimleri ve kesintisiz tedavi garantileri içermediği sürece yetersiz kalacağı vurgulandı.",
+    "Federasyon, Sağlık Sigortası Örgütü'nden (HIO) istişareler tamamlanana kadar mevcut hakların korunmasını ve önerilen değişikliklerin derinlemesine incelenmesi için yeterli zaman tanınmasını talep etti. Ayrıca, kararların temelini oluşturan bilimsel kanıtların ve kriterlerin açıklanması, değişikliklerin hastaların gerçek tedavi ihtiyaçlarına göre yeniden değerlendirilmesi çağrısında bulunuldu.",
+    "Osak, Gesy kaynaklarının ihtiyatlı yönetilmesi gerekliliğine karşı olmadıklarını, ancak şeffaflık, yeterli bilimsel gerekçelendirme ve hastaların karar alma süreçlerine anlamlı katılımı konusunda ısrarcı olduklarını belirtti. Federasyon, bilimsel olarak gerekli görülen durumlarda ek seanslara kesintisiz ve zamanında erişim sağlanması gerektiğini de sözlerine ekledi."
+   ],
+   "n": [
+    "Gesy kapsamındaki fizyoterapi seanslarının kısıtlanması, kronik hastaların tedavi süreçlerini ve yaşam kalitelerini doğrudan etkileme riski taşıyor.",
+    "Hasta hakları savunucuları, sağlık politikalarında şeffaflık ve hasta katılımının, sistemin temel ilkelerini korumak için kritik olduğunu savunuyor."
+   ],
+   "t": "2026-12-31T11:23:43.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2025/10/pexels-kampus-6111599.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1xbfump"
+   ]
+  },
+  {
+   "id": "gn-1jl88o8",
+   "kat": "Güney",
+   "b": "Baf'ın Tala köyündeki Ayios Efraim Kilisesi'nde özel kutlama programı",
+   "s": "Baf'ın Tala köyünde bulunan Ayios Efraim Kilisesi, tamamlanan restorasyon çalışmalarının ardından 2-3 Ocak tarihlerinde düzenlenecek dini törenlere hazırlanıyor.",
+   "p": [
+    "Güney Kıbrıs'ın Baf bölgesine bağlı Tala köyünde yer alan Ayios Efraim Kilisesi'nde, kilisenin iç mekanındaki ikonografi çalışmalarının ve avlu zeminindeki taş döşeme işlemlerinin tamamlanmasıyla birlikte özel dini kutlamalar gerçekleştirilecek. İki gün sürecek olan etkinlikler, 2 Ocak Cumartesi ve 3 Ocak Pazar günleri halkın katılımıyla yapılacak.",
+    "Kutlamalar kapsamında 2 Ocak Cumartesi günü saat 16.30'da Büyük Panigirikos (Şölen) Akşam Duası düzenlenecek. Bu özel ayini, Hitron Piskoposu ve Ayios Neofitos Manastırı Başrahibi Leontios yönetecek.",
+    "Dini programın ikinci günü olan 3 Ocak Pazar günü ise sabah saat 06.00'da sabah duası (Orthros) ve ardından İlahi Litürji gerçekleştirilecek. Aynı günün akşamında, saat 16.30'da Ayios Efraim'e ithafen bir kutsama duası (Paraklesi) daha yapılacak.",
+    "İki gün sürecek olan anma etkinlikleri boyunca, kilisede kutsal emanetlerin parçaları ziyarete açılacak. Ziyaretçiler; Ayios Efraim, Muzaffer Ayios Yeoryios, Hekim Ayios Lukas, Cüzzamlı Ayios Nikiforos, Ayios Antonios, Ayios Rafael, Ayios Nikolaos ve Ayia İrini'ye ait kutsal emanetleri görme ve dua etme imkanı bulacak.",
+    "Yapılan resmi duyuruya göre, kilise söz konusu tarihlerde ziyaretçilerini ağırlamak üzere kapılarını açık tutacak. İnanlılar, 2 ve 3 Ocak günlerinde sabah saat 09.00 ile akşam saat 20.00 arasında kiliseyi ziyaret edebilecekler."
+   ],
+   "n": [
+    "Baf bölgesindeki dini turizm ve kültürel mirasın korunması açısından önem taşıyor.",
+    "Restorasyonu tamamlanan kilisenin bölge halkı için yeniden tam kapasiteyle ibadete açılmasını simgeliyor.",
+    "Kutsal emanetlerin sergilenmesi, bölgedeki inanç turizmi ve dini ziyaretler için dikkat çekici bir etkinlik oluşturuyor."
+   ],
+   "t": "2026-12-31T11:23:02.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/αgios-efrraim-talas.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1jl88o8"
+   ]
+  },
+  {
+   "id": "gn-1rw27zb",
+   "kat": "Güney",
+   "b": "Photo Papis & Sons düğün sinematografisinde dünya üçüncüsü oldu",
+   "s": "Photo Papis & Sons, uluslararası WEVSY yarışmasında elde ettiği beş farklı dereceyle düğün sinematografisi alanındaki başarısını dünya çapında tescilledi.",
+   "p": [
+    "Photo Papis & Sons, Wedding & Event Videographers Society (WEVSY) tarafından düzenlenen uluslararası yarışmada beş önemli ödül kazanarak dünyanın önde gelen düğün filmi yapımcıları arasındaki yerini bir kez daha kanıtladı. Şirket, bu prestijli yarışmada elde ettiği derecelerle hem Avrupa hem de dünya genelinde büyük bir başarıya imza attı.",
+    "Şirketin kazandığı en dikkat çekici başarı, 'Best Showreel' kategorisinde dünya üçüncülüğü oldu. Bu ödül, kurumun başarısının Yunanistan ve Avrupa sınırlarını aşarak küresel bir boyuta ulaştığını gösterdi. Ayrıca şirket, WEVSY Avrupa kategorisinde 'Best Showreel' ve 'Best Video Editor' dallarında Avrupa ikinciliği elde etti.",
+    "Yarışmanın Yunanistan ayağında da başarılı sonuçlar alan ekip, 'Best Love Story' kategorisinde dördüncü, 'Best Video Editor' kategorisinde ise beşinci sırada yer aldı. Toplamda beş farklı dalda gelen bu ödüller, firmanın teknik ve yaratıcı alandaki uzmanlığını pekiştirdi.",
+    "1982 yılından bu yana faaliyet gösteren bu köklü aile işletmesi, düğün sinematografisi alanındaki yolculuğuna kararlılıkla devam ediyor. Chris, Harry ve Raphael isimli aile üyeleri, ortak bir vizyon ve yaratma tutkusuyla aile mirasını geliştirerek dünyanın dört bir yanına ulaşan özgün aşk hikayeleri çekmeyi sürdürüyor.",
+    "Photo Papis & Sons, bu başarıların ardından tüm iş ortaklarına, kendilerine güvenen çiftlere ve destekçilerine teşekkürlerini iletti. Şirket yetkilileri, bu güven ve sevginin kendileri için sürekli bir ilham kaynağı olduğunu vurguladı.",
+    "Beş önemli ödülle 2026 yılını geride bırakan ve 2027 yılına giren Photo Papis & Sons, Yunanistan'ı uluslararası sahnede başarıyla temsil etmeye devam ediyor."
+   ],
+   "n": [
+    "Düğün sinematografisi alanında küresel standartların belirlendiği bir yarışmada elde edilen başarı, sektördeki yaratıcı trendleri takip etmek isteyenler için referans niteliği taşıyor.",
+    "Aile işletmesi modelinin, profesyonel bir vizyonla birleştiğinde uluslararası düzeyde nasıl rekabetçi bir yapıya dönüşebileceğini göstermesi açısından önem arz ediyor."
+   ],
+   "t": "2026-12-31T11:22:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582046/fb_img_1798715621775.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1rw27zb"
+   ]
+  },
   {
    "id": "gn-izqywo",
    "kat": "Güney",
@@ -5067,124 +5187,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-1itcysq"
-   ]
-  },
-  {
-   "id": "gn-yaphki",
-   "kat": "Güney",
-   "b": "Ekysy'den bakım evleri ve emeklilik hakları için reform çağrısı",
-   "s": "Emekliler birliği Ekysy, bakım evlerindeki yasal düzenlemelerin modernleştirilmesini ve emekli maaşlarındaki adaletsizliklerin giderilmesini talep etti.",
-   "p": [
-    "Emekliler birliği Ekysy, Çarşamba günü yaptığı açıklamada bakım evlerini düzenleyen yasalarda reform yapılması çağrısında bulundu. Birlik, mevcut kurumsal çerçevenin yaşlıların yüksek kaliteli bakım, güvenlik ve saygınlık haklarını güvence altına alacak şekilde modernize edilmesi gerektiğini vurguladı.",
-    "Yaşlılara yönelik istismar vakalarının kabul edilemez olduğunu belirten Ekysy, bu durumun derhal ele alınması gerektiğini ifade etti. Ayrıca hükümetten, sosyal yardımların sağlanması, sağlık kurulu değerlendirmeleri ve sağlık hizmetlerine erişim süreçlerindeki bürokrasi ile gecikmelerin azaltılmasını talep etti.",
-    "Ekysy, onurlu bir yaşamın sosyalleşme, yaratıcı uğraşlar, spor ve tatil yapma hakkını da kapsadığını belirterek yaşlıların kültürel, sportif ve sosyal faaliyetlere katılımını teşvik ettiklerini açıkladı. Birlik, daha fazla emeklinin yararlanabilmesi için devlet tarafından sübvanse edilen tatil ödeneklerinin artırılmasını savundu.",
-    "Emekli maaşlarının yetersizliğinden yakınan birlik, ekonomik büyümeye rağmen binlerce emeklinin hayat pahalılığı ve düşük maaşlar nedeniyle zorluk çektiğini belirtti. Ekysy, ekonomik büyüme ile övünürken yaşlıların temel ihtiyaçlarını karşılayamamasına tepki göstererek, hükümetin sorumluluk alması ve emeklileri toplumun dışına itmemesi gerektiğini vurguladı.",
-    "Hükümetin planladığı emeklilik reformu konusunda ise Ekysy, maaşlarda, özellikle alt gelir grubundakiler için önemli artışlar öngören kapsamlı ve ilerici bir reformu savunmaya devam edeceğini duyurdu. Birlik, erken emeklilikte uygulanan yüzde 12'lik kesintinin haksız olduğunu belirterek bu cezanın kaldırılmasını talep ediyor.",
-    "Rum Çalışma Bakanı Marinos Musiouttas, kesinti oranını yüzde 8'e düşürmeyi kabul etse de bu uygulamanın tamamen kaldırılmasına karşı çıkıyor. Ayrıca Ekysy, eşleri 1 Ocak 2018'den önce vefat eden dul erkeklerin maaş alamaması şeklindeki adaletsizliğin de reform paketiyle düzeltilmesini istiyor; ancak hükümet henüz bu yönde bir adım atmadı.",
-    "Bakan Musiouttas, reform paketinin bu hafta Bakanlar Kurulu'na sunulacağını ve ardından tasarıların parlamentoya gönderileceğini belirtmişti. Ancak sendika liderleri, tasarıların aceleye getirilmemesi konusunda hükümeti uyararak, paydaşlar arasındaki diyaloğun tamamlanmasının parlamentodaki tartışmaları hızlandıracağını savundu."
-   ],
-   "n": [
-    "Bakım evlerindeki standartların yükseltilmesi ve yaşlıların yaşam kalitesinin artırılmasına yönelik talepleri içerir.",
-    "Erken emeklilik kesintileri ve dul maaşı gibi emeklilerin doğrudan gelirini etkileyen kritik yasal düzenlemelerin güncel durumunu yansıtır.",
-    "Ekonomik büyüme ile emeklilerin alım gücü arasındaki uçuruma dikkat çekerek sosyal refah politikalarını sorgular."
-   ],
-   "t": "2026-12-30T10:20:21.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2022/05/feature-gina-The-restrictive-measures-may-aim-to-protect-them-from-illness-but-loneliness-depression-and-stress-may-also-kill-a-vulnerable-elder-person-expert-says-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-yaphki"
-   ]
-  },
-  {
-   "id": "gn-17exg7y",
-   "kat": "Güney",
-   "b": "RMMO Komutan Yardımcılığına Tümgeneral Haris Yeoryiu atandı",
-   "s": "Rum Milli Muhafız Ordusu'nun yeni Komutan Yardımcısı Tümgeneral Haris Yeoryiu, Rum Başkanlık Sarayı'nda düzenlenen törenle görev teyidinde bulundu. Görevi 1 Ocak 2027 itibarıyla devralacak olan Yeoryiu, sürekli teyakkuz ve hazırlık halinde olma mesajı verdi.",
-   "p": [
-    "Rum Milli Muhafız Ordusu (RMMO) Komutan Yardımcılığı görevine getirilen Tümgeneral Haris Yeoryiu, Rum Başkanlık Sarayı'nda resmi görev teyidini gerçekleştirdi. Yeoryiu, 1 Ocak 2027 tarihi itibarıyla Korgeneral Neofitos Pahulidis'in yerine göreve resmen başlayacak. Törende konuşan Rum Yönetimi Başkanı Nikos Hristodulidis, yeni komutan yardımcısına hitaben görevlerini layıkıyla yerine getireceğinden şüphe duymadığını ifade etti.",
-    "Törende konuşan yeni Komutan Yardımcısı Tümgeneral Haris Yeoryiu, vatana, devlete ve halka karşı büyük bir sorumluluk üstlendiğini belirtti. Yeoryiu, devam eden Türk işgalinin rehavete kapılmaya izin vermediğini ve kendilerine daimi bir teyakkuz ve hazırlık hali şart koştuğunu vurguladı. Atama kararı Rum Bakanlar Kurulu tarafından 29 Ağustos 2026 tarihinde alınırken, aynı toplantıda Neofitos Pahulidis'in görev süresi 31 Aralık 2026'ya kadar uzatılmıştı. Ağustos 2024'te Korgeneral Lukas Hacimihail'den görevi devralan Pahulidis, iki yılı aşkın bir sürenin ardından emekliye ayrılıyor.",
-    "Rum Savunma Bakanlığı tarafından yayımlanan özgeçmişe göre 1968 yılında Poli Hrisohu'da doğan Haris Yeoryiu, 1985 yılında girdiği Evelpidon Askeri Okulu'ndan 1989'da Topçu Teğmen olarak mezun oldu. Topçu sınıfı eğitimini Yunanistan ve Fransa'daki okullarda tamamlayan Yeoryiu; 1999'da Kurmay Okulu'ndan, 2000'de Paraşütçü Okulu'ndan, 2002'de Yunanistan Yüksek Harp Okulu'ndan ve 2013'te Paris'teki Fransa Ulusal Savunma Yüksek Araştırmalar Enstitüsü'nden (IHEDN) mezuniyet derecesi aldı. Ayrıca Avrupa Güvenlik ve Savunma Koleji'nin programlarını tamamlayan Yeoryiu, 2016 yılında Lefkoşa Üniversitesi'nde işletme alanında yüksek lisans (MBA) yaptı.",
-    "Askeri kariyeri boyunca topçu birlikleri komutanlığı ve RMMO Genelkurmay Başkanlığı bünyesinde çeşitli kurmay kademelerinde bulunan Yeoryiu, 2008-2013 yılları arasında Paris'te Savunma Ataşesi olarak hizmet verdi. 2015-2019 yıllarında Rum Savunma Bakanlığı Savunma Diplomasisi ve Uluslararası İlişkiler Dairesi Başkanlığı, 2020-2022 döneminde RMMO Genelkurmayı Harekât Dairesi ve A Şubesi Direktörlüğü, 2022-2023 arasında ise 6'ncı Mekanize Piyade Tugayı Komutanlığı görevlerini yürüttü. 2023 ile 2026 yılları arasında Savunma Bakanı Özel Kalem Müdürü ve Bakanlık bünyesindeki Ulusal Güvenlik Otoritesi Direktörü olarak görev yaptı.",
-    "Yeoryiu, Savunma Bakanlığı Özel Kalem Müdürlüğü görevi sırasında Güney Kıbrıs ile Amerika Birleşik Devletleri arasındaki savunma ilişkilerinin geliştirilmesinde aktif rol oynadı. Haziran 2023 ve Eylül 2024'te gerçekleştirilen Kıbrıs-ABD İkili Savunma ve Güvenlik Diyaloğu toplantılarında heyet başkanlığı yaptı. Ocak 2025'te Baf'taki Andreas Papandreu Hava Üssü'nün modernizasyonu için Amerikan Hava Kuvvetleri yetkilileriyle görüşmelere katılan Yeoryiu, Mayıs ayında İsrail'e acil durum yönetimi üzerine bir çalışma ziyareti yaptı ve Aralık başında ABD Avrupa Komutanlığı Karargahı'nda Tümgeneral Curtis D. Taylor ile bir araya geldi. Fransa tarafından Ulusal Liyakat Nişanı Şövalyesi unvanına layık görülen, evli ve üç çocuk babası Yeoryiu için devir teslim töreni 4 Ocak 2027 Pazartesi günü Kornos'taki Stavros Stilianidis Kışlası'nda düzenlenecek."
-   ],
-   "n": [
-    "Rum Milli Muhafız Ordusu'nun iki numaralı komuta kademesinde görev değişimi gerçekleşti.",
-    "Yeni komutan yardımcısının Fransa ve ABD ile yürütülen savunma ve güvenlik projelerindeki etkin rolü dikkat çekiyor.",
-    "RMMO komuta kademesindeki devir teslim töreni 4 Ocak 2027'de Kornos'taki askeri kışlada icra edilecek."
-   ],
-   "t": "2026-12-30T10:19:38.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/39A8632-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-17exg7y"
-   ]
-  },
-  {
-   "id": "gn-pc2g58",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta endüstriyel üretimde düşüş",
-   "s": "Güney Kıbrıs'ta endüstriyel üretim endeksi, Ekim 2026'da bir önceki yılın aynı ayına göre yüzde 2,5 oranında geriledi.",
-   "p": [
-    "Rum İstatistik Servisi tarafından açıklanan verilere göre, Ekim 2026 döneminde endüstriyel üretim endeksi 115,4 puana ulaştı. Bu rakam, 2025 yılının Ekim ayı ile kıyaslandığında yüzde 2,5'lik bir düşüşe işaret ediyor.",
-    "Sektörel bazda incelendiğinde, imalat sektöründe yüzde 3,3 oranında bir azalma kaydedilirken, madencilik ve taş ocakçılığı sektöründe ise yüzde 8,4'lük daha belirgin bir düşüş yaşandı. Buna karşılık, su temini ve malzeme geri kazanımı faaliyetlerinde yüzde 2,9, elektrik temini sektöründe ise yüzde 2,0 oranında artış gözlemlendi.",
-    "İmalat sektörü içerisindeki alt kırılımlarda en dikkat çekici düşüşler; petrol rafinasyonu, kimyasal ürünler ve ilaç üretimi faaliyetlerinde yüzde 27,1 ile yaşandı. Ayrıca makine, ekipman, motorlu taşıtlar ve diğer ulaşım araçlarının imalatında da yüzde 8,0 oranında bir gerileme kaydedildi.",
-    "Buna karşın, elektronik ve optik ürünler ile elektrikli ekipman imalatı faaliyetlerinde yüzde 27,0 oranında önemli bir artış görüldü. Ahşap ve mantar ürünleri imalatı (mobilya hariç) sektöründe ise yüzde 6,3 oranında bir büyüme kaydedildi.",
-    "Yılın ilk on ayına bakıldığında, yani Ocak-Ekim 2026 döneminde endüstriyel üretim endeksi, bir önceki yılın aynı dönemine göre genel toplamda yüzde 0,6 oranında bir artış göstermiş oldu."
-   ],
-   "n": [
-    "Endüstriyel üretim verileri, Güney Kıbrıs ekonomisinin genel gidişatı ve üretim kapasitesi hakkında önemli bir gösterge sunmaktadır.",
-    "Sektörel bazdaki değişimler, imalat ve enerji alanındaki ekonomik eğilimleri anlamak açısından kritik veriler içermektedir."
-   ],
-   "t": "2026-12-30T10:10:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581657/biomixania_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-pc2g58"
-   ]
-  },
-  {
-   "id": "gn-1mwlf4",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta turizm gelirlerinde ekim ayında artış",
-   "s": "Güney Kıbrıs'ta turizm gelirleri ekim ayında geçen yılın aynı dönemine göre yüzde 2,7 oranında artış gösterdi.",
-   "p": [
-    "Güney Kıbrıs İstatistik Servisi tarafından açıklanan verilere göre, ekim ayında turizm gelirleri 470,8 milyon Euro seviyesine ulaştı. Geçtiğimiz yılın aynı ayında bu rakam 458,6 milyon Euro olarak kaydedilmişti. Bu veriler, turizm sektöründe yıllık bazda yüzde 2,7 oranında bir büyüme yaşandığını ortaya koyuyor.",
-    "Turistlerin kişi başı harcamalarında da belirgin bir yükseliş gözlemlendi. Ekim 2025'te 852,80 Euro olan kişi başı harcama, Ekim 2026'da yüzde 8,6'lık bir artışla 926,14 Euro'ya çıktı.",
-    "Ekim 2026 verilerine göre, toplam turistlerin yüzde 32,4'ünü oluşturan İngiliz turistler günlük ortalama 124,67 Euro harcama yaptı. İkinci sırada yer alan İsrailli turistler ise yüzde 9,7'lik payları ile günlük ortalama 139,94 Euro harcadı. Üçüncü büyük pazar olan Alman turistler ise günlük 121,43 Euro harcama gerçekleştirdi.",
-    "Yılın ilk on ayını kapsayan Ocak-Ekim 2026 döneminde ise turizm gelirleri toplamda 3,3 milyar Euro olarak hesaplandı. 2025 yılının aynı döneminde bu rakam 3,4 milyar Euro seviyesindeydi. Bu veriler, yılın ilk on ayında turizm gelirlerinde yüzde 2,5 oranında bir düşüş yaşandığını gösteriyor."
-   ],
-   "n": [
-    "Turizm gelirleri, Güney Kıbrıs ekonomisinin en önemli döviz girdilerinden birini oluşturmaktadır.",
-    "Kişi başı harcamalardaki artış, turizm sektörünün verimliliği açısından kritik bir göstergedir.",
-    "On aylık veriler, yıl genelindeki ekonomik gidişatın turizm sektörü üzerindeki etkisini yansıtmaktadır."
-   ],
-   "t": "2026-12-30T10:03:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/581655/tourism_income_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1mwlf4"
-   ]
-  },
-  {
-   "id": "gn-1dedi8e",
-   "kat": "Güney",
-   "b": "Limasol'un İpsona bölgesinde su kesintisi yaşanıyor",
-   "s": "Limasol'daki İpsona belediye bölgesinde meydana gelen şebeke arızası nedeniyle 250'den fazla mahallede su kesintisi uygulanıyor.",
-   "p": [
-    "Limasol Bölgesel Özyönetim Örgütü tarafından yapılan açıklamaya göre, İpsona belediye bölgesinin büyük bir kısmında su kesintisi meydana geldi. Kesintinin, su şebekesinde oluşan bir arızadan kaynaklandığı belirtildi.",
-    "Limasol Bölgesel Özyönetim Örgütü, arızanın bölgedeki çok sayıda cadde ve sokağı etkilediğini duyurdu. Örgüte bağlı teknik ekiplerin arızanın giderilmesi için olay yerinde çalışmalarını sürdürdüğü ifade edildi.",
-    "Yapılan açıklamada, su akışının yeniden sağlanmasının bugün, 30 Aralık 2026 Çarşamba günü saat 15.00 civarında tamamlanmasının öngörüldüğü kaydedildi.",
-    "Limasol Bölgesel Özyönetim Örgütü, etkilenen bölge sakinlerine onarım çalışmaları tamamlanana kadar geçici su kesintisini dikkate almaları çağrısında bulundu."
-   ],
-   "n": [
-    "İpsona bölgesinde yaşayan vatandaşların günlük su ihtiyaçlarını planlamaları için önem arz etmektedir.",
-    "Arızanın giderilmesiyle birlikte suyun tekrar şebekeye verilmesi planlanan saat konusunda halkın bilgilendirilmesi hedeflenmektedir."
-   ],
-   "t": "2026-12-30T10:01:22.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/06/leipsydria-anomvria-nero.webp",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1dedi8e"
    ]
   }
  ]
