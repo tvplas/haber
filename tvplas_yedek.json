@@ -1,7 +1,51 @@
 {
- "guncel": "2026-12-31T17:49:46.817Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2026-12-31T18:07:45.748Z",
+ "model": "gemini-flash-lite-latest",
  "haberler": [
+  {
+   "id": "gn-8jdmcj",
+   "kat": "Güney",
+   "b": "Politis gazetesinden yeni yıl mesajı",
+   "s": "Politis gazetesi yönetimi ve çalışanları, okuyucularının yeni yılını kutlayarak yayın takvimi hakkında bilgilendirme yaptı.",
+   "p": [
+    "Politis gazetesinin yönetimi, editör kadrosu ve tüm personeli, okuyucularına mutlu, huzurlu ve barış dolu bir 2027 yılı diledi. Gazete çalışanları, herkese ayrı ayrı sağlık ve refah temennisinde bulundu.",
+    "Yılbaşı tatili nedeniyle Politis gazetesi, diğer tüm gazetelerde olduğu gibi 2 Ocak 2027 Cumartesi günü basılı olarak yayımlanmayacak. Gazetenin bir sonraki sayısı 3 Ocak Pazar günü okuyucularla buluşacak.",
+    "Gazete yönetimi, güncel haberlerin takibi için okuyucularını politis.com.cy internet sitesine yönlendirdi. İnternet sitesi üzerinden yayın akışının kesintisiz devam edeceği belirtildi.",
+    "Politis internet sitesinin sahipleri, hakaret veya küfür içeren, nefret söylemi veya ırkçılığı teşvik eden ya da yasaları ihlal eden okuyucu yorumlarını silme hakkını saklı tutmaktadır. Bu tür yorumları paylaşan yazarlar, içeriklerinden şahsen sorumlu tutulmaktadır.",
+    "Yorumu silinen bir okuyucu, içeriğinin doğruluğunu kanıtlayacak verileri bulunması durumunda, inceleme yapılması için site yönetimine gönderebilir. Ayrıca okuyuculardan, kuralları ihlal ettiğini düşündükleri yorumları bildirmeleri (report/flag) istenmektedir.",
+    "İnternet sitesi kuralları gereği, herhangi bir sayfaya yönlendiren URL veya bağlantı içeren yorumlar otomatik olarak yayınlanmamaktadır."
+   ],
+   "n": [
+    "Gazetenin yılbaşı nedeniyle basılı yayın yapmayacağı günlerin öğrenilmesi.",
+    "İnternet sitesindeki yorum politikaları ve moderasyon kuralları hakkında bilgilendirme."
+   ],
+   "t": "2026-12-31T17:55:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582110/kali_khronia_2027_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-8jdmcj"
+   ]
+  },
+  {
+   "id": "gn-4zz1af",
+   "kat": "Güney",
+   "b": "Ksilofagu'da depo ve tamirhanede yangın çıktı",
+   "s": "Ksilofagu köyünde bulunan bir depo ve tamirhanede henüz belirlenemeyen bir nedenle yangın çıktı; olay yerine itki ekipleri sevk edildi.",
+   "p": [
+    "Güney Kıbrıs'ın Ksilofagu köyünde yer alan bir depo ve tamirhane binasında yangın çıktı. İlk gelen bilgiler, alevlerin kısa süre içerisinde yayıldığı yönünde oldu.",
+    "Yangını kontrol altına almak ve söndürmek amacıyla bölgeye acil müdahale ekipleri sevk edildi. Bu kapsamda, Amasgostu İtfaiye İstasyonu ile Ksilofagu Kırsal İstasyonu'ndan toplam üç adet tam teçhizatlı itfaiye aracı görevlendirildi."
+   ],
+   "n": [
+    "Ksilofagu'da bulunan bir iş yerinde çıkan yangının yayılma eğilimi göstermesi bölgede endişe yarattı.",
+    "İtfaiye ekiplerinin ve İngiliz Üsleri'ne ait takviye araçların müdahalesi yangının kontrol altına alınması açısından önem taşıyor."
+   ],
+   "t": "2026-12-31T17:47:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582217/pyrosbestikh.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-4zz1af"
+   ]
+  },
   {
    "id": "gn-31y2rz",
    "kat": "Güney",
@@ -5147,51 +5191,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-9jfjvv"
-   ]
-  },
-  {
-   "id": "gh-1cxqwq3",
-   "kat": "Kıbrıs",
-   "b": "Ersin Tatar'dan Sabahattin İsmail'in tutuklanmasına tepki",
-   "s": "5'inci Cumhurbaşkanı Ersin Tatar, gazeteci Sabahattin İsmail'in KKTC'deki yazıları nedeniyle Türkiye'de tutuklanmasını eleştirerek serbest bırakılması çağrısında bulundu.",
-   "p": [
-    "5'inci Cumhurbaşkanı Ersin Tatar, yaptığı yazılı açıklamada gazeteci Sabahattin İsmail'in Türkiye'de tutuklanmasıyla ilgili değerlendirmelerde bulundu. Tatar, İsmail'in zaman zaman kendisini çok ağır ifadelerle eleştirdiğini hatırlatarak, buna rağmen yaşanan tutuklama olayından derin üzüntü duyduğunu belirtti.",
-    "KKTC'nin kendi anayasası, yasaları ve bağımsız yargısı bulunan egemen bir devlet olduğunu vurgulayan Tatar, Türkiye'nin de bu yapıyı tanıdığını ifade etti. Mahkemelerin halkın en çok güvendiği kurumların başında geldiğini kaydeden Tatar, KKTC'nin bağımsız ve saygın yargı organları mevcutken, İsmail'in KKTC'deki yayınları nedeniyle Türkiye'de yargılanıp tutuklanmasını doğru bulmadığını dile getirdi.",
-    "İfade ve basın özgürlüğünün demokratik hukuk devletlerinin vazgeçilmez unsurları olduğunu belirten Tatar, gazetecilerin yasalar çerçevesinde düşüncelerini özgürce ifade edebilmeleri ve eleştirilerini dile getirebilmeleri gerektiğini savundu. Kendisine yönelik eleştiriler ne kadar ağır olursa olsun, bu temel ilkenin korunması gerektiğine inandığını vurguladı.",
-    "Yargı bağımsızlığına duyduğu saygıyı yineleyen Tatar, tutuklamanın istisnai bir tedbir olduğunu hatırlattı. Bu kapsamda, İsmail'in avukatının tutukluluğa ilişkin yaptığı itirazın olumlu değerlendirilmesini temenni eden Tatar, gazetecinin tutuksuz yargılanmasının sağlanması gerektiğini belirtti. Tatar, açıklamasını \"Sabahattin İsmail bir an önce özgürlüğüne kavuşmalıdır\" sözleriyle noktaladı."
-   ],
-   "n": [
-    "KKTC ve Türkiye arasındaki yargı yetkisi ve basın özgürlüğü tartışmalarına dair üst düzey bir siyasi görüşü yansıtıyor.",
-    "Gazetecilerin ifade özgürlüğü sınırları ve tutuksuz yargılama prensibinin önemi konusunda kamuoyu gündemini etkiliyor."
-   ],
-   "t": "2026-12-30T16:12:14.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/tatar-sabahattin-ismail-bir-an-once-ozgurlugune-kavusmalidir.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "1cxqwq3"
-   ]
-  },
-  {
-   "id": "gh-arqigu",
-   "kat": "Kıbrıs",
-   "b": "Başbakan İncirli, Polis Genel Müdürü Adalıer ile bir araya geldi",
-   "s": "Başbakan Sıla Usar İncirli, Polis Genel Müdürü Ali Adalıer’i kabul ederek ülkenin güvenlik gündemini ve teşkilatın ihtiyaçlarını görüştü.",
-   "p": [
-    "Başbakan Sıla Usar İncirli, Polis Genel Müdürü Ali Adalıer’i makamında kabul ederek bir görüşme gerçekleştirdi. Başbakanlık tarafından yapılan açıklamada, söz konusu toplantıda ülkenin genel asayiş ve güvenlik durumunun detaylı bir şekilde masaya yatırıldığı belirtildi.",
-    "Görüşmenin ana gündem maddeleri arasında yolsuzlukla mücadele, trafik güvenliği, organize suçlar ve uyuşturucuyla mücadele konuları yer aldı. Bu alanlarda yürütülen çalışmaların yanı sıra, açılması planlanan yeni geçiş noktalarına yönelik hazırlık süreci de değerlendirildi.",
-    "Toplantıda polis teşkilatının kurumsal kapasitesinin güçlendirilmesi konusu da ele alındı. Teşkilatın daha etkin hizmet verebilmesi adına atılması gereken adımlar üzerinde duruldu.",
-    "Kamu güvenliğinin artırılması hedefi doğrultusunda, ilgili kurumlar arasındaki iş birliğinin geliştirilmesi gerektiği vurgulandı. Ayrıca, bu hedeflere ulaşmak için yapılması gereken yasal ve idari düzenlemeler hakkında kapsamlı değerlendirmeler yapıldı."
-   ],
-   "n": [
-    "Ülkenin güvenlik politikaları ve asayiş stratejileri hakkında güncel bilgileri içerir.",
-    "Polis teşkilatının kurumsal kapasitesinin artırılmasına yönelik planlanan adımları ortaya koyar.",
-    "Kamu güvenliği ve kurumlar arası iş birliği süreçlerinin geleceğine dair önemli ipuçları sunar."
-   ],
-   "t": "2026-12-30T16:06:14.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/basbakan-incirli-polis-genel-muduru-adalieri-kabul-etti.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "arqigu"
    ]
   }
  ]
