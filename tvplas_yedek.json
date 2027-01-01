@@ -1,7 +1,32 @@
 {
- "guncel": "2027-01-01T08:12:16.451Z",
- "model": "gemini-3.8-flash",
+ "guncel": "2027-01-01T08:26:35.610Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-1popwei",
+   "kat": "Güney",
+   "b": "Uçaklarda powerbank taşıma kuralları değişti: Yolcu başına sınır ve saklama şartları belirlendi",
+   "s": "Uçak seyahatlerinde taşınabilir şarj cihazlarının taşınmasına yönelik yeni kısıtlamalar 1 Ocak 2027 itibarıyla yürürlüğe girdi. Yolcuların havalimanlarında aksaklık yaşamaması için belirlenen kapasite sınırlarına ve kabin içi taşıma kurallarına uyması gerekiyor.",
+   "p": [
+    "Uçak yolculuklarında taşınabilir şarj cihazlarının (powerbank) taşınmasına ilişkin yeni düzenlemeler 1 Ocak 2027 tarihi itibarıyla uygulanmaya başlandı. Yetkililer, seyahat öncesinde yolcuların gerekli kontrolleri yapmalarının havalimanlarında yaşanabilecek olumsuz sürprizlerin ve mağduriyetlerin önüne geçmesi açısından büyük önem taşıdığını belirtiyor.",
+    "Tüketiciler Derneği Hukuk Danışmanı Virginia Hristu, konuya ilişkin yaptığı açıklamada kısıtlamaların yeni bir mesele olmadığını, daha önce uçaklarda taşınabilir şarj cihazlarından kaynaklanan aşırı ısınma ve yangın olaylarının ardından bu adımların gündeme geldiğini kaydetti. Hristu, bahse konu güvenlik riskleri doğrultusunda Uluslararası Hava Taşımacılığı Birliği'nin (IATA) ortak güvenlik kuralları oluşturmak amacıyla havayolu şirketlerine yönelik kılavuz ilkeler yayımladığını aktardı.",
+    "Yürürlüğe giren kurallar çerçevesinde yolcuların uçuşlarda yanlarına en fazla iki adet taşınabilir şarj cihazı almasına izin veriliyor. Bununla birlikte taşınacak her bir cihazın kapasitesinin en fazla 100 Wh (Watt-saat) olabileceği vurgulanıyor. Tüketicilerin uçuşa geçmeden önce cihazlarının teknik özelliklerini kontrol ederek bu sınırın aşılmadığından emin olmaları tavsiye ediliyor.",
+    "Virginia Hristu, ölçü birimi konusunda da uyarılarda bulunarak piyasadaki birçok taşınabilir şarj cihazının üzerinde kapasite bilgisinin Wh yerine mAh (miliamper-saat) cinsinden yer aldığına dikkat çekti. Bu sebeple yolcuların yalnızca cihazın üzerindeki rakama aldanmaması, ürünün teknik detaylarını inceleyerek izin verilen sınırlar içinde kalındığını teyit etmesi gerektiği ifade edildi.",
+    "Düzenlemenin en kritik kurallarından birini ise cihazların nerede taşınacağı oluşturuyor. Powerbank'lerin biniş öncesinde check-in sırasında teslim edilen ve uçağın kargo bölümüne giden kayıtlı valizlere konulması kesinlikle yasaklandı. Cihazların mutlaka kabin içine alınarak yolcunun kişisel eşyalarının yanında taşınması zorunlu kılınırken, Hristu tüketicilere yolculuktan önce ilgili havayolu şirketiyle iletişime geçmelerini tavsiye etti.",
+    "Bazı havayolu şirketlerinin genel kurallardan daha sıkı tedbirler uygulayabildiğine işaret eden Hristu, kimi şirketlerin uçuş sırasında cihazların görünür bir noktada tutulmasını şart koştuğunu söyledi. Olası bir aksilik durumunda kabin ekibinin hemen müdahale edebilmesi amacıyla cihazların koltuk tepsisi gibi açık alanlarda bulundurulmasının istenebildiğini hatırlatan Hristu, güvenlik kontrolü ve biniş aşamalarında sorun yaşamamak için kurallara eksiksiz uyulması gerektiğini vurguladı."
+   ],
+   "n": [
+    "Taşınabilir şarj cihazlarında meydana gelebilecek aşırı ısınma ve yangın risklerini önleyerek uçuş emniyetini artırmak hedefleniyor.",
+    "Yolcuların kayıtlı bagajda taşınması yasaklanan cihazları yalnızca kabin bagajında ve en fazla 100 Wh kapasiteli iki adetle sınırlı tutması gerekiyor.",
+    "Havayolu şirketlerinin ek güvenlik tedbirleri uygulayabilmesi nedeniyle seyahat öncesinde firma kurallarının kontrol edilmesi önem taşıyor."
+   ],
+   "t": "2027-01-01T08:07:07.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/12/power-bank-virginia-christou-scaled.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1popwei"
+   ]
+  },
   {
    "id": "gn-sapah8",
    "kat": "Güney",
@@ -1049,101 +1074,6 @@
    ]
   },
   {
-   "id": "gh-g7oyw1",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa Türk Belediyesi'nden çocuklara ve gençlere yeni yıl sürprizi",
-   "s": "Lefkoşa Türk Belediyesi Başkanı Mehmet Harmancı, yeni yıl kutlamaları kapsamında El Ele Kreşi ve Yeni Dünya Engelsiz Aktivite Merkezi'ni ziyaret etti.",
-   "p": [
-    "Lefkoşa Türk Belediyesi (LTB), yeni yılın gelişini çocuklara ve gençlere yönelik düzenlenen renkli etkinliklerle karşıladı. LTB Başkanı Mehmet Harmancı, bu kapsamda El Ele Kreşi ve Yeni Dünya Engelsiz Aktivite Merkezi'ne bir dizi ziyaret gerçekleştirdi.",
-    "Ziyaretler sırasında yeni yıl coşkusu hep birlikte paylaşıldı. Etkinliklerde dans gösterileri yapıldı, pasta kesildi ve çocuklarla gençlere çeşitli hediyeler takdim edildi.",
-    "Başkan Harmancı, programına ilk olarak El Ele Kreşi'ni ziyaret ederek başladı. Burada çocukların yeni yıl sevincine ortak olan Harmancı, onlarla birlikte dans etti ve pasta kesti.",
-    "Kreş ziyareti sırasında öğretmenlerle de bir araya gelen Mehmet Harmancı, eğitimcilerin yeni yılını kutladı. Çocukların neşesine eşlik eden Harmancı, kreşteki atmosferin tadını çıkardı.",
-    "El Ele Kreşi'ndeki temaslarının ardından Yeni Dünya Engelsiz Aktivite Merkezi'ne geçen Harmancı, burada gençlerle buluştu. Gençlerle yakından ilgilenen Harmancı, onlarla sohbet ederek yeni yıl dileklerini paylaştı.",
-    "Ziyaretin sonunda gençlere hediyelerini veren LTB Başkanı Mehmet Harmancı, herkesin yeni yılını kutladı. Harmancı, gençlere sağlıklı, mutlu ve güzel bir yıl geçirmeleri temennisinde bulundu."
-   ],
-   "n": [
-    "Yerel yönetimlerin sosyal tesislerdeki çocuk ve gençlerle kurduğu bağı güçlendirmesi açısından önem taşıyor.",
-    "Özel gereksinimli bireylerin ve kreş çağındaki çocukların toplumsal etkinliklere katılımının teşvik edilmesini sağlıyor."
-   ],
-   "t": "2026-12-31T23:01:39.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2027/01/yeni_yil_surprizi_h123206_c8e95.jpg",
-   "gk": "Fotoğraf: Diyalog",
-   "u": [
-    "g7oyw1"
-   ]
-  },
-  {
-   "id": "gh-1uz2c2y",
-   "kat": "Kıbrıs",
-   "b": "Başbakan İncirli'den yeni yıl mesajı: 2027 yoğun bir çalışma yılı olacak",
-   "s": "Başbakan Dr. Sıla Usar İncirli, Başbakanlık personeliyle bir araya gelerek yeni yılı kutladı ve 2027 yılı için yoğun çalışma mesajı verdi.",
-   "p": [
-    "Başbakan Dr. Sıla Usar İncirli, yeni yıl kutlamaları kapsamında Başbakanlık personeli ve Başbakanlığa bağlı dairelerde görev yapan çalışanlarla buluştu. Gerçekleştirilen etkinlikte personelle bir araya gelen İncirli, çalışanlarla sohbet ederek yeni yıl dileklerini iletti.",
-    "Kamu hizmetlerinin yürütülmesinde görev alan tüm personele teşekkürlerini sunan Başbakan İncirli, çalışanların ve ailelerinin yeni yılını kutladı. İncirli, yeni yılın herkese sağlık, mutluluk, huzur ve başarı getirmesini temenni etti.",
-    "Kamu hizmetlerinin kesintisiz ve etkin bir şekilde sürdürülmesinde personelin üstlendiği sorumluluğun altını çizen İncirli, çalışanların ortaya koyduğu emek ve katkıların büyük önem taşıdığını ifade etti. Kamu hizmetlerinde verimliliğin artırılması konusundaki kararlılığını vurgulayan Başbakan, bu hedefe ulaşmada personelin rolüne dikkat çekti.",
-    "2027 yılına dair beklentilerini de paylaşan İncirli, önümüzdeki dönemde yoğun bir çalışma temposunun kendilerini beklediğini belirtti. Başbakan İncirli, “2027 yılı, kamu hizmetlerinin daha etkin ve verimli bir şekilde yürütülmesi açısından yoğun ve özverili bir çalışma yılı olacaktır” değerlendirmesinde bulundu."
-   ],
-   "n": [
-    "Başbakanlık personelinin yeni dönemdeki çalışma hedefleri ve beklentileri hakkında bilgi veriyor.",
-    "Kamu hizmetlerinde verimlilik ve etkinlik odaklı yeni yıl vizyonunu ortaya koyuyor."
-   ],
-   "t": "2026-12-31T22:58:49.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2027/01/yogun_gececek_h123204_afa1f.jpg",
-   "gk": "Fotoğraf: Diyalog",
-   "u": [
-    "1uz2c2y"
-   ]
-  },
-  {
-   "id": "gh-entszm",
-   "kat": "Kıbrıs",
-   "b": "Erzurum'da tur otobüsü uçuruma yuvarlandı: 24 ölü, 25 yaralı",
-   "s": "Diyarbakır'dan Tiflis'e giden tur otobüsünün Erzurum'da şarampole devrilmesi sonucu 24 kişi hayatını kaybetti, 25 kişi yaralandı.",
-   "p": [
-    "Diyarbakır'dan Gürcistan'ın başkenti Tiflis'e hareket eden Ömer Akın yönetimindeki 41 ASS 044 plakalı tur otobüsü, Erzurum-Tortum kara yolunun Taşbaşı mevkiinde kontrolden çıkarak yaklaşık 50 metrelik uçuruma yuvarlandı. Yılın son gününde meydana gelen feci kazanın ardından bölgeye polis, jandarma, AFAD, sağlık ve itfaiye ekipleri sevk edildi.",
-    "Kazada hayatını kaybedenler arasında KKTC vatandaşı Kader Caner Şenkan da bulunuyor. Aynı kazada Emin Şenkan ise yaralandı. Hayatını kaybeden diğer isimler arasında tur firması sahibi Ahmet Aslan, Mardin Midyat Devlet Hastanesi çalışanları Ceylan Başboğa ve Songül Beken, Hani İlçe Emniyet Müdürlüğü'nde görevli Başkomiser Gökhan Güven ve eşi Selime Güven, Dicle Üniversitesi Hastanesi personeli Adnan Gökhaner, Siirt Toplum Sağlığı Merkezi'nde görevli ebe Selma Şahhoca ve Silopi'de eczacılık yapan Amine Çevik yer alıyor.",
-    "İçişleri Bakanı Mustafa Çiftçi, kazanın aşırı hız nedeniyle meydana gelmiş olabileceğini belirtti. Görgü tanıklarının, yolcuların şoförü yavaş gitmesi konusunda uyardığına dair ifadeleri olduğunu aktaran Çiftçi, şoförün 31 ayrı trafik cezası bulunduğu iddialarının araştırıldığını ifade etti. Ayrıca yaralı yolcular, takograf kayıtlarındaki ehliyet sahibi ile aracı kullanan kişinin aynı kişi olmadığı yönünde beyanlarda bulundu.",
-    "Erzurum Cumhuriyet Başsavcılığı olayla ilgili geniş çaplı bir soruşturma başlattı ve süreci yürütmek üzere iki Cumhuriyet Başsavcıvekili ile beş Cumhuriyet savcısını görevlendirdi. İçişleri Bakanlığı da idari soruşturma kapsamında bir Mülkiye Müfettişi, iki Polis Başmüfettişi ve iki Jandarma Başmüfettişi görevlendirdi. Türkiye Cumhurbaşkanı Recep Tayyip Erdoğan, kazanın tüm yönleriyle aydınlatılacağını ve soruşturmaların titizlikle yürütüleceğini vurguladı.",
-    "KKTC Cumhurbaşkanı Tufan Erhürman ve Başbakan Sıla Usar İncirli, Türkiye yetkilileriyle temasa geçerek taziye ve geçmiş olsun dileklerini iletti. Başbakan İncirli, Kader Caner Şenkan'ın vefatından duyduğu derin üzüntüyü dile getirerek, KKTC Ankara Büyükelçiliği ve Trabzon Başkonsolosluğu'nun süreci yakından takip ettiğini belirtti. Ayrıca Türkiye Cumhurbaşkanı Yardımcısı Cevdet Yılmaz ile bir telefon görüşmesi gerçekleştiren İncirli, yaralı Emin Şenkan için de acil şifa temennisinde bulundu.",
-    "Yaşanan acı olay üzerine KKTC Turizm Bakanı Fazilet Özdenefe, İçişleri Bakanı Ürün Solyalı, Sağlık Bakanı Filiz Besim ve Çalışma ve Sosyal Güvenlik Bakanı Zeki Çeler de taziye mesajları yayımladı. Kazada hayatını kaybedenler için başsağlığı, yaralılar için ise acil şifa dilekleri paylaşıldı."
-   ],
-   "n": [
-    "Kazada bir KKTC vatandaşının hayatını kaybetmesi ve bir diğerinin yaralanması, adada büyük bir üzüntüye yol açarak diplomatik düzeyde temasları beraberinde getirdi.",
-    "Otobüs şoförünün geçmiş trafik cezaları ve ehliyet bilgileriyle ilgili iddialar, yolcu güvenliği ve denetim mekanizmalarının önemini bir kez daha gündeme taşıdı."
-   ],
-   "t": "2026-12-31T22:48:03.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2027/01/katliam_gibi_kaza_h123203_1bab9.jpg",
-   "gk": "Fotoğraf: Diyalog",
-   "u": [
-    "entszm"
-   ]
-  },
-  {
-   "id": "gh-5fhmbp",
-   "kat": "Kıbrıs",
-   "b": "Kuzey Kıbrıs Türk Cumhuriyeti yeni yıla merhaba dedi",
-   "s": "KKTC genelinde vatandaşlar 2027 yılını sevdikleriyle birlikte karşıladı. Yeni yılın sağlık, huzur ve barış getirmesi temenni edildi.",
-   "p": [
-    "Kıbrıs’ta saatlerin 00.00’ı göstermesiyle birlikte takvimler 2027 yılına giriş yaptı. Bir yılı daha geride bırakan Kuzey Kıbrıs Türk Cumhuriyeti’nde vatandaşlar, yeni yılın gelişini sevdikleriyle bir arada kutladı.",
-    "Yeni yıl coşkusunu yaşamak isteyenlerin bir kısmı tercihlerini evlerinde aileleriyle vakit geçirmekten yana kullanırken, bir kısmı ise eğlence mekanlarında ve düzenlenen çeşitli etkinliklerde bir araya geldi. 2027 yılı, yeni umutlar, hayaller ve beklentilerle karşılandı.",
-    "Yeni yıl kutlamalarının huzur ve güven içerisinde geçmesi adına ülke genelinde kapsamlı tedbirler alındı. Polis Genel Müdürlüğü, halkın güvenliğini sağlamak amacıyla 24 saat boyunca kesintisiz görev başında olacağını duyurdu.",
-    "Polis ekipleri, vatandaşlara yeni yıl kutlamaları sırasında alkollü ve süratli araç kullanmamaları konusunda önemli uyarılarda bulundu. Trafik güvenliğinin sağlanması için denetimlerin önemi vurgulandı.",
-    "Lefkoşa, Gazimağusa, Girne, Güzelyurt, İskele ve Lefke belediyelerinin güvenlik birimleri de yeni yıl dolayısıyla tam kadro görev başında yer aldı. Ayrıca belediyelerin temizlik, su ve defin hizmetlerinin de kesintisiz bir şekilde devam ettiği belirtildi.",
-    "2027 yılının tüm dünyaya ve ülkeye sağlık, huzur, mutluluk, bereket ve barış getirmesi temennileriyle kutlamalar tamamlandı."
-   ],
-   "n": [
-    "Ülke genelinde alınan güvenlik önlemleri sayesinde vatandaşların yeni yılı huzurlu bir ortamda karşılaması sağlandı.",
-    "Belediyelerin sunduğu temel hizmetlerin kesintisiz devam etmesi, sosyal yaşamın aksamadan sürmesine olanak tanıdı.",
-    "Polis Genel Müdürlüğü'nün trafik uyarıları, yeni yıl kutlamalarında yaşanabilecek olası kazaların önlenmesi açısından kritik önem taşıdı."
-   ],
-   "t": "2026-12-31T22:01:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2027/01/2027-yilbasi-kutlamasi-maytap-isiltili-bokeh-arkaplan.webp",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "5fhmbp"
-   ]
-  },
-  {
    "id": "gn-1cxh6yg",
    "kat": "Güney",
    "b": "Fileleftheros gazetesinden yeni yıl mesajı",
@@ -1163,53 +1093,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1cxh6yg"
-   ]
-  },
-  {
-   "id": "gh-1cbhq82",
-   "kat": "Kıbrıs",
-   "b": "İncirli'den yeni yıl mesajı: Ortak geleceğimizi birlikte kuracağız",
-   "s": "Yeni yıla yeni bir başlangıç ve yeni bir hükümetle girdiklerini belirten İncirli, toplumsal refahı yükseltme ve sorunlara kalıcı çözümler üretme sözü verdi.",
-   "p": [
-    "İncirli, yeni yıl dolayısıyla yayımladığı mesajda geride kalan yılın herkes için farklı anlamlar taşıdığını vurguladı. Bazı vatandaşların güzel anılar biriktirdiğini, bazılarının ise sevdiklerini kaybettiğini veya hayatın zorluklarıyla mücadele ettiğini belirten İncirli, ülkenin ekonomik sıkıntılar, hayat pahalılığı ve günlük yaşamı etkileyen sorunlarla dolu zorlu bir süreçten geçtiğini ifade etti.",
-    "Toplum olarak yaşanan acı kayıplara ve ortak üzüntülere değinen İncirli, farklılıklar olsa da halkı birbirine bağlayan ortak anıların, acıların, umutların ve hayallerin bulunduğunu kaydetti. Tarih boyunca pek çok zorluğun üstesinden gelindiğini hatırlatan İncirli, birbirine güvenerek ve dayanışma içinde hareket ederek geleceğin beraber kurulacağını belirtti.",
-    "Hükümet olarak temel görevlerinin her yurttaşın hakkını gözetmek, güçlü hizmetler sunmak, kamu kaynaklarını korumak ve toplumsal refahı artırmak olduğunu dile getiren İncirli, yaşanan acıların ve karşılaşılan güçlüklerin tekrarlanmaması adına gerekli önlemlerin alınacağını vurguladı. Sorunlara kalıcı çözümler üretmenin hükümetin sorumluluğunda olduğunu yineledi.",
-    "Mesajında yılbaşı akşamı görev başında olanlara da değinen İncirli, sağlık ve güvenlik için fedakârca çalışanlara teşekkürlerini iletti. Ailelerinden uzak kalan bu kişilerin emeklerinin kıymetli olduğunu belirten İncirli, kalbinin özellikle yalnız olan, zor günlerden geçen ve desteğe ihtiyaç duyan vatandaşlarla birlikte olduğunu ifade etti.",
-    "2027 yılının ülkeye güven, huzur ve refah, tüm insanlığa ise barış getirmesini temenni eden İncirli, yeni bir yıla yeni bir başlangıç ve yeni bir hükümetle girildiğini hatırlattı. İncirli, tüm halkın yeni yılını kutlayarak mesajını sonlandırdı."
-   ],
-   "n": [
-    "Yeni hükümetin öncelikli hedeflerini ve toplumsal sorunlara bakış açısını ortaya koymaktadır.",
-    "Ekonomik zorluklar ve hayat pahalılığı gibi güncel meselelere dair hükümetin çözüm iradesini yansıtmaktadır.",
-    "Toplumsal dayanışma ve birlik mesajları vererek yeni yıl beklentilerini şekillendirmektedir."
-   ],
-   "t": "2026-12-31T21:18:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/v2ulabarnewyorkta-16-1798713140.webp",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "1cbhq82"
-   ]
-  },
-  {
-   "id": "gh-196gvlr",
-   "kat": "Kıbrıs",
-   "b": "Türkiye 2027 yılına giriş yaptı",
-   "s": "Türkiye genelinde vatandaşlar 2026 yılını geride bırakarak 2027 yılına büyük bir coşkuyla adım attı.",
-   "p": [
-    "Türkiye'de saatlerin 00.00'ı göstermesiyle birlikte takvimler 2027 yılını işaret etti. Ülke genelinde vatandaşlar yeni yıla girmenin heyecanını ve sevincini yaşadı.",
-    "Geride bırakılan 2026 yılının ardından Türkiye, yeni umutlar, beklentiler ve hayallerle 2027 yılına merhaba dedi. Kutlamalar sırasında yeni yılın tüm dünyaya ve ülkeye sağlık, huzur, mutluluk ve barış getirmesi temenni edildi.",
-    "Türkiye ile Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) arasındaki bir saatlik zaman farkı nedeniyle, Türkiye yeni yıla giriş yaparken KKTC'de 2027'nin karşılanmasına henüz bir saatlik bir süre bulunuyordu.",
-    "Yeni yılın gelişiyle birlikte TE Bilişim, kullanıcılarına Elegant temasını tanıttı. Modernizm ile sadeliği bir araya getiren bu yeni tema, şatafattan uzak durarak okuyuculara haber takibi yapabilecekleri bir altyapı sunmayı hedefliyor."
-   ],
-   "n": [
-    "Yeni bir takvim yılına geçişin toplumsal beklentiler ve umutlar üzerindeki etkisi.",
-    "Türkiye ve KKTC arasındaki zaman farkının yeni yıl kutlamalarındaki yansıması.",
-    "Dijital yayıncılıkta modern ve sade tasarım anlayışının benimsenmesi."
-   ],
-   "t": "2026-12-31T21:00:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/images-1.jpeg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "196gvlr"
    ]
   },
   {
@@ -1485,28 +1368,6 @@
    ]
   },
   {
-   "id": "gh-91pq9m",
-   "kat": "Kıbrıs",
-   "b": "Başbakan Sıla Usar İncirli'den taziye mesajı",
-   "s": "Başbakan Sıla Usar İncirli, Erzurum-Tortum karayolunda yaşanan trafik kazasında hayatını kaybeden KKTC vatandaşı Kader Caner Şenkan için taziye mesajı yayımladı.",
-   "p": [
-    "Başbakan Sıla Usar İncirli, Erzurum ile Tortum arasındaki karayolunda gerçekleşen ve bir KKTC vatandaşının yaşamını yitirmesine neden olan trafik kazasıyla ilgili bir açıklama yaptı. Kazada hayatını kaybeden Kader Caner Şenkan için başsağlığı dileklerini ileten İncirli, olayın üzüntüsünü paylaştı.",
-    "İncirli mesajında, “Hayatını kaybeden Kader Caner Şenkan’a Allah’tan rahmet; başta ailesi olmak üzere tüm sevenlerine sabır, metanet ve başsağlığı diliyorum. Yaralı olan vatandaşımız Emin Şenkan’a da acil şifalar diliyorum.” ifadelerine yer verdi.",
-    "Kazanın yarattığı derin üzüntüye vurgu yapan Başbakan, yaşanan bu elim olayın tüm toplumu sarstığını belirtti. İncirli, “Bu acı kaybımız ve kazada yaşanan kayıplar hepimizi derinden sarsmış ve üzmüştür.” değerlendirmesinde bulundu.",
-    "Kıbrıs Türk halkının merhumenin ailesi ve yakınlarıyla dayanışma içinde olduğunu ifade eden İncirli, “Kıbrıs Türk halkı olarak merhumenin ailesinin ve yakınlarının acısını yürekten paylaşıyor, kendilerine bu zor günlerinde güç ve sabır diliyorum. Mekanı cennet olsun.” diyerek sözlerini tamamladı."
-   ],
-   "n": [
-    "KKTC vatandaşlarının yurt dışında yaşadığı elim olaylara karşı devletin resmi tutumunu yansıtmaktadır.",
-    "Kazada hayatını kaybeden vatandaşın ailesine yönelik taziye ve yaralı vatandaşa acil şifa dileklerini içermektedir."
-   ],
-   "t": "2026-12-31T18:52:14.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/basbakan-sila-usar-incirliden-bassagligi-mesaji.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "91pq9m"
-   ]
-  },
-  {
    "id": "gn-l399iy",
    "kat": "Güney",
    "b": "Ofis ortamında 5 dakikalık egzersiz sağlığı ve verimliliği artırıyor",
@@ -1621,30 +1482,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-bp9hi"
-   ]
-  },
-  {
-   "id": "gh-8ydtd7",
-   "kat": "Kıbrıs",
-   "b": "31 Aralık 2026 KKTC nöbetçi eczaneler listesi",
-   "s": "KKTC genelinde 31 Aralık 2026 tarihinde hizmet verecek olan nöbetçi eczanelerin adres ve iletişim bilgileri açıklandı.",
-   "p": [
-    "Lefkoşa bölgesinde hizmet verecek olan eczanelerden ilki Atatürk Caddesi No: 17/A, Yenişehir adresinde (1001 Çeşit yanı) bulunuyor. Bu eczaneye (0392) 228 09 09 numaralı telefondan 08.00 – 00.00 saatleri arasında ulaşılabilir. Bir diğer nöbetçi eczane ise Nazım Hikmet Caddesi No: 124/4, Metehan Çemberi, yeni külliye karşısı, Kermiya adresinde yer alıyor ve (0392) 330 10 36 numaralı telefondan 08.00 – 00.00 saatleri arasında hizmet veriyor. Gönyeli bölgesinde ise Belediye Bulvarı No: 3713 adresindeki eczane, (0392) 224 09 88 numaralı telefondan 08.00 – 00.00 saatleri arasında açık olacak.",
-    "Girne bölgesinde nöbetçi olan eczanelerden biri Karaoğlanoğlu Caddesi Yayla Mahallesi No: 149, Alsancak adresinde bulunuyor ve (0542) 855 31 14 numaralı telefondan 08.00 – 00.00 saatleri arasında hizmet veriyor. Mete Adanır Caddesi Yukarı Girne No: 1 1/A, Kozan Döviz yanı adresindeki eczaneye (0533) 849 09 74 numarasından, Uğur Mumcu Caddesi No: 22 B, Karakum, Albank yanı adresindeki eczaneye ise (0533) 845 37 37 numarasından 08.00 – 00.00 saatleri arasında ulaşılabilir.",
-    "Gazimağusa'da nöbetçi eczanelerden biri Mağusa Tıp Merkezi Hastanesi (Cyprus Central Hospital) Acil Servis giriş karşısı, Sivil Savunma yanı adresinde yer alıyor ve (0392) 365 24 24 numaralı telefondan 08.00 – 00.00 saatleri arasında hizmet veriyor. Diğer eczane ise Gülseren Yolu, Reflex Plaza 5, Dükkan 4, Lancet Laboratuvarı, eski Pınar Market ve Puzzle Travel yanı, Karakol bölgesi adresinde bulunuyor ve (0533) 870 37 88 numaralı telefondan 08.00 – 00.00 saatleri arasında açık olacak.",
-    "Güzelyurt'ta Şehit Raşit Osman Sokak No: 2/E adresindeki eczane (0392) 714 48 94 numarasından 08.00 – 00.00 saatleri arasında hizmet verirken, Lefke'de Belediye Dükkanları No: 18, Gemikonağı adresindeki eczane (0392) 727 82 40 numarasından 08.00 – 22.00 saatleri arasında açık olacak. Cihangir'de Özgürlük Caddesi No: 11/B adresindeki eczane (0533) 855 06 04 numarasından 08.00 – 19.00 saatleri arasında, Akdoğan'da Şehit Ulus Ülfet Sokak No: 33 adresindeki eczane ise (0548) 822 76 70 numarasından 08.00 – 19.00 saatleri arasında hizmet verecek.",
-    "İskele bölgesinde Dt. Temel Zeki Caddesi Arken B2 Apt. No: 3 adresindeki eczane (0392) 371 22 24 numarasından 08.00 – 22.00 saatleri arasında açık olacak. Yenierenköy'de Şehit Mustafa H. Akdeniz Sokak No: 4 adresindeki eczaneye (0539) 112 38 02 numarasından 08.00 – 20.00 saatleri arasında, Mehmetçik'te Öztürk Caddesi No: 10 adresindeki eczaneye ise (0392) 375 53 66 numarasından 08.00 – 20.00 saatleri arasında ulaşılabilir.",
-    "Nöbetçi eczanelerin çalışma saatleri bölgelere göre farklılık göstermektedir. Bu nedenle vatandaşların eczanelere gitmeden önce ilgili telefon numaraları üzerinden bilgi almaları tavsiye edilmektedir."
-   ],
-   "n": [
-    "31 Aralık 2026 tarihinde ilaç ihtiyacı olan vatandaşların nöbetçi eczanelere erişimini kolaylaştırır.",
-    "Bölgelere göre değişen çalışma saatleri konusunda önceden bilgi edinilmesini sağlar."
-   ],
-   "t": "2026-12-31T17:55:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/05/eczanelerde-yaz-mesaisi-basladi-yeni-saatler-aciklandi.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "8ydtd7"
    ]
   },
   {
@@ -1827,31 +1664,6 @@
    ]
   },
   {
-   "id": "gh-d3ddsb",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de kadına yönelik şiddet ve şüpheli ölümler 2026'da da gündemden düşmedi",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nde 2025 ve 2026 yıllarında yaşanan kadın cinayetleri, şüpheli ölümler ve artış gösteren cinsel taciz vakaları, şiddetle mücadele mekanizmalarının etkinliğini sorgulatıyor.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti'nde kadın cinayetleri, şüpheli kadın ölümleri, cinsel taciz, tecavüz ve fiziksel şiddet olayları 2026 yılında da toplumun en önemli gündem maddelerinden biri olmaya devam etti. 2025 yılındaki şüpheli ölümlerin ardından 2026'da Saliha Özkol ve Rukiye Tunçer'in öldürülmesi, kadına yönelik şiddetle mücadelede alınan önlemlerin yeterliliğine dair ciddi soru işaretleri yarattı.",
-    "2025 yılı içerisinde Girne'de evinde ölü bulunan Ala Sholeh'in ölümü cinayet şüphesiyle soruşturulurken, Alayköy'deki bir gece kulübünde ölü bulunan kadınla ilgili polis intihar açıklaması yaptı; ancak kadın örgütleri olayın insan ticareti ve cinsel sömürü boyutunun araştırılmasını talep etti. Ayrıca Gazimağusa'da Silver Beach sahilinde ölü bulunan Ahsen Nur Kilitçioğlu ve Paşaköy'deki askeri lojmanlarda vurulmuş halde bulunan 28 yaşındaki İlayda Yıldırım'ın ölümleri, kamuoyunda şüpheli kadın ölümleri tartışmalarını derinleştirdi.",
-    "2026 yılında ise İskele'ye bağlı Aygün'de 61 yaşındaki Saliha Özkol, eski eşinin saldırısı sonucu yaşamını yitirdi. Özkol hakkında daha önce koruma kararları alınmış olması, koruma mekanizmalarının etkinliği konusunda büyük tepki topladı. Bu olaydan sadece beş gün sonra, 35 yaşındaki Rukiye Tunçer, Güzelyurt-Lefkoşa ana yolu üzerinde eşi tarafından öldürüldü.",
-    "Kadına yönelik şiddet yalnızca cinayetlerle sınırlı kalmayıp; cinsel taciz, tecavüz, darp, tehdit ve özel hayatın gizliliğinin ihlali gibi suçlarla da kendini gösterdi. Polis Genel Müdürlüğü verilerine göre, 2025 yılının ilk 10 ayında 6 olarak kaydedilen cinsel taciz vakaları, 2026 yılının aynı döneminde 25'e yükselerek yüzde 316,7 oranında bir artış gösterdi. Özel hayatın gizliliğini ihlal vakaları ise 9'dan 16'ya çıktı.",
-    "2025 ve 2026 yıllarının ilk 10 aylık dönemleri karşılaştırıldığında, kadına yönelik suç teşkil eden şikâyetlerde genel olarak yüzde 4,78 oranında bir düşüş kaydedilse de, bu rakamlar şiddete maruz kalan tüm kadınları yansıtmıyor. Bildirilmeyen olayların boyutu ise belirsizliğini koruyor. Kadınların şiddete uğramadan önce korunabilmesi, sığınma evlerinin yaygınlaştırılması ve şiddet önleme merkezlerinin güçlendirilmesi, çözüm için hayati önem taşıyor.",
-    "Yeni bir yıla girerken, hayatını kaybeden kadınların ardında kalan yarım kalmış hayaller ve dinmeyen acılar toplumun vicdanını yaralamaya devam ediyor. Kadınların korkmadan ve şiddete maruz kalmadan yaşaması temel bir insan hakkı olarak tanımlanırken, 2027 yılında benzer haberlerin yazılmaması için çok daha etkili ve somut önlemlerin alınması bekleniyor."
-   ],
-   "n": [
-    "Kadına yönelik şiddet ve cinayet vakalarındaki artışın, mevcut koruma mekanizmalarının yetersizliğini ortaya koyması.",
-    "Cinsel taciz gibi belirli suç türlerinde yaşanan yüksek oranlı artışların toplumsal güvenlik açısından yarattığı riskler.",
-    "Şiddet mağduru kadınların korunması ve şiddetin önlenmesi için yasal ve kurumsal düzenlemelerin hayati bir zorunluluk haline gelmesi."
-   ],
-   "t": "2026-12-31T17:00:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/3311.jpeg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "d3ddsb"
-   ]
-  },
-  {
    "id": "gn-vg71uc",
    "kat": "Güney",
    "b": "Rum Yönetimi Başkanı Hristodulidis'ten yeni yıl mesajı: Geleceğimiz ortak",
@@ -1923,50 +1735,6 @@
    ]
   },
   {
-   "id": "gh-z2j8co",
-   "kat": "Kıbrıs",
-   "b": "Devlet Piyangosu yılbaşı özel çekilişinde büyük ikramiye Lefkoşa'ya isabet etti",
-   "s": "31 Aralık 2026 tarihli Devlet Piyangosu Yılbaşı Özel Çekilişi'nde 10 milyon TL'lik büyük ikramiyeyi kazanan bilet numarası belli oldu.",
-   "p": [
-    "Piyangolar Birimi tarafından organize edilen 31 Aralık 2026 tarihli Devlet Piyangosu Yılbaşı Özel Çekilişi sonuçlandı. Yapılan çekiliş neticesinde 10 milyon TL değerindeki büyük ikramiye, 121062 numaralı bilete isabet etti.",
-    "Büyük ikramiyeyi kazandıran şanslı biletin Lefkoşa bölgesindeki bayi Eser Mankır tarafından satıldığı açıklandı. Talihli biletin satışı, bölgedeki piyango heyecanını zirveye taşıdı.",
-    "Yılbaşı özel çekilişinin ardından gözler 2027 yılının ilk çekilişine çevrildi. 15 Ocak 2027 tarihinde gerçekleştirilecek olan yılın ilk çekilişinde büyük ikramiye tutarı 5 milyon TL olarak belirlendi.",
-    "Yeni yılın ilk çekilişi, \"Çıkana kadar çekiliş\" konseptiyle düzenlenecek. Söz konusu çekiliş için bilet fiyatı 400 TL olarak saptanırken, biletlerin 2 Ocak 2027 tarihinden itibaren satışa sunulacağı duyuruldu."
-   ],
-   "n": [
-    "Devlet Piyangosu'nun büyük ikramiye kazanan biletinin hangi bölgeye çıktığı ve çekiliş detayları kamuoyu tarafından yakından takip ediliyor.",
-    "2027 yılının ilk büyük ikramiye çekilişinin tarihleri ve bilet fiyatları, piyango katılımcıları için önemli bir bilgilendirme niteliği taşıyor."
-   ],
-   "t": "2026-12-31T16:55:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/12/982504595-1834865090906814-6332226584874258070-n.jpg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "z2j8co"
-   ]
-  },
-  {
-   "id": "gh-1ile1qu",
-   "kat": "Kıbrıs",
-   "b": "10 Milyon TL'lik yılbaşı ikramiyesi 121062 numaralı bilete çıktı",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti Piyangolar Birimi tarafından düzenlenen 31 Aralık Yılbaşı Özel Çekilişi sonuçlandı. Büyük ikramiye, Lefkoşa'da satılan bilete isabet etti.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti Piyangolar Birimi, 31 Aralık 2026 tarihli Devlet Piyangosu çekilişini gerçekleştirdi. Yılbaşı Özel Çekilişi kapsamında belirlenen 10 Milyon TL değerindeki büyük ikramiyenin talihlisi belli oldu.",
-    "Yapılan resmi açıklamaya göre, büyük ikramiye 121062 numaralı bilete isabet etti. Şanslı numaranın sahibi, yılın son gününde büyük bir sürpriz yaşadı.",
-    "Büyük ikramiyeyi kazandıran biletin satış noktası da açıklandı. Söz konusu bilet, Lefkoşa bayisi Eser Mankır tarafından satıldı.",
-    "31 Aralık 2026 tarihinde düzenlenen çekiliş, vatandaşlar tarafından büyük bir ilgiyle takip edildi. Piyangolar Birimi, çekiliş sonuçlarının tüm detaylarını kamuoyuyla paylaştı."
-   ],
-   "n": [
-    "Yılbaşı Özel Çekilişi'nde büyük ikramiyenin hangi numaraya ve hangi bayiden satılan bilete çıktığını duyurur.",
-    "Devlet Piyangosu'nun 2026 yılı son çekilişine dair resmi sonuçları kayıt altına alır."
-   ],
-   "t": "2026-12-31T16:54:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155851.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1ile1qu"
-   ]
-  },
-  {
    "id": "gn-8pmtst",
    "kat": "Güney",
    "b": "Deftera bölgesinde elektrik kesintisi sona erdi",
@@ -2031,30 +1799,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1ftapzu"
-   ]
-  },
-  {
-   "id": "gh-1g5sn69",
-   "kat": "Kıbrıs",
-   "b": "Başbakan Sıla Usar İncirli'den yeni yıl mesajı: Ortak geleceğimizi birlikte kuracağız",
-   "s": "Başbakan Sıla Usar İncirli, yeni yıl mesajında toplumsal dayanışma vurgusu yaparak, hükümetin sorunlara kalıcı çözümler üretme sorumluluğunu hatırlattı.",
-   "p": [
-    "Başbakan Sıla Usar İncirli, 2026 yılının sona ermesi dolayısıyla bir mesaj yayımladı. İncirli, geride kalan yılın herkes için farklı anlamlar taşıdığını belirterek, kimilerinin güzel anılar biriktirdiğini, kimilerinin ise sevdiklerini kaybettiğini veya hayatın zorluklarıyla mücadele ettiğini ifade etti.",
-    "Ülke açısından 2026 yılının önemli zorluklarla geçtiğine dikkat çeken İncirli, ekonomik sıkıntılar, hayat pahalılığı ve günlük yaşamı etkileyen sorunların yaşandığını belirtti. Toplum olarak ortak üzüntülerin paylaşıldığı ve acı kayıpların yaşandığı bir yılın geride bırakıldığını vurguladı.",
-    "Farklılıklara rağmen halkı birbirine bağlayan ortak anılar, acılar, umutlar ve hayaller olduğunu belirten Başbakan, \"Bizler tarihimiz boyunca pek çok zorluğun üstesinden gelmiş bir halkız. Bundan sonra da birbirimize dayanarak ve birbirimize güvenerek zorlukların üstesinden geleceğiz. Ortak geleceğimizi beraber kuracağız\" ifadelerini kullandı.",
-    "Hükümetin görevlerini hatırlatan İncirli, her yurttaşın hakkını gözetmenin, güçlü hizmetler sunmanın, kamu kaynaklarını korumanın ve toplumsal refahı yükseltmenin temel sorumlulukları olduğunu kaydetti. Yaşanan acıların ve güçlüklerin tekrarlanmaması adına gerekli önlemlerin alınacağını ve sorunlara kalıcı çözümler üretileceğini belirtti.",
-    "Yeni yıl gecesinde sağlık ve güvenlik için görev başında olanlara teşekkür eden İncirli, ailelerinden uzak kalan bu kişilerin fedakarlıklarına dikkat çekti. Kalbinin özellikle yalnız olan, zor günlerden geçen ve desteğe ihtiyaç duyan vatandaşlarla olduğunu ifade eden Başbakan, 2027 yılının ülkeye güven, huzur ve refah, tüm insanlığa ise barış getirmesini diledi.",
-    "Mesajında yeni bir yıla yeni bir başlangıç ve yeni bir hükümetle girildiğini vurgulayan İncirli, tüm vatandaşların yeni yılını kutladı."
-   ],
-   "n": [
-    "Hükümetin 2027 yılı için belirlediği öncelikleri ve çözüm odaklı yaklaşımını ortaya koymaktadır.",
-    "Toplumsal dayanışma ve birlik mesajı vererek, ekonomik zorluklar karşısında izlenecek yol haritasına dair ipuçları sunmaktadır."
-   ],
-   "t": "2026-12-31T16:42:13.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/basbakan-incirli-yeni-yil-dolayisiyla-mesaj-yayimladi-ortak-gelecegimizi-birlikt.jpg",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "1g5sn69"
    ]
   },
   {
@@ -2124,29 +1868,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-khu18k"
-   ]
-  },
-  {
-   "id": "gh-9cvl0d",
-   "kat": "Kıbrıs",
-   "b": "İrem Derici Kıbrıs'ta yaşadığı sağlık krizini anlattı",
-   "s": "İrem Derici, aralık ayında Kıbrıs'ta geçirdiği nöbetler sırasında yaşadığı kritik anları ve sağlık ekibinin müdahalesini ilk kez paylaştı.",
-   "p": [
-    "Şarkıcı İrem Derici, aralık ayının başında Kıbrıs'ta geçirdiği nöbetlerin ardından kaldırıldığı yoğun bakım sürecinde yaşadıklarını detaylarıyla aktardı. Danla Bilic'in sunduğu DanlaCast programının yılbaşı özel bölümüne konuk olan Derici, son nöbeti sırasında hareket edemediğini ancak bilincinin açık olduğunu belirtti. Şarkıcı, bu esnada sağlık ekibinin kendi aralarında \"Hastayı kaybediyoruz\" dediklerini duyduğunu ifade etti.",
-    "Derici'nin açıklamalarına göre, ilk nöbet 3 Aralık tarihinde halka kapalı bir etkinlikte sahneye çıkmasına dakikalar kala meydana geldi. Kendine geldiğinde yaşananları hatırlamayan şarkıcı, buna rağmen sahneye çıkmak için ısrarcı olduğunu dile getirdi. Ekibi ise konseri iptal ederek Derici'yi İstanbul'daki nöroloğuna götürme kararı aldı.",
-    "Ancak havalimanında ikinci kez nöbet geçiren İrem Derici, Kıbrıs'ta hastaneye kaldırıldı. 12 saatlik süre zarfında üçüncü nöbetini de geçiren şarkıcı, bu sırada tansiyonunun 18'e 13 seviyesine çıktığını ve ateşinin 41 dereceye ulaştığını belirtti. Nefes almadığını fark eden kişinin ise genç bir hemşire olduğunu söyleyen Derici, o anları \"Bomboş gidiyorum\" ifadeleriyle tanımladı.",
-    "Şarkıcı, o dönemde entübe edildiğine dair çıkan haberlerin henüz böyle bir tıbbi işlem yapılmadan yayıldığını açıkladı. Yakınlarının, 70 yaşındaki annesini endişelendirmemek adına bu haberleri yalanladığını belirtti. Girne'de rahatsızlanarak hastaneye kaldırılan ve 5 Aralık tarihinde taburcu edilen Derici, yeni evine taşınması ve yıl sonu paylaşımlarıyla da gündeme gelmişti.",
-    "Programda yeni yıldan beklentilerini de dile getiren İrem Derici, sağlığına vurgu yaptı. \"Ben mutlu mutlu yaşamak istiyorum. Hastalık istemiyorum\" diyen şarkıcı, yaşadığı zorlu süreci geride bırakarak huzurlu bir yıl geçirmeyi hedeflediğini ifade etti."
-   ],
-   "n": [
-    "Ünlü bir ismin yaşadığı ciddi sağlık sorununun perde arkasını ve hastane sürecindeki kritik anları birinci ağızdan aktarıyor.",
-    "Medya organlarında çıkan entübe haberlerinin doğruluğu ve ailenin bu süreçteki hassasiyeti hakkında bilgi veriyor."
-   ],
-   "t": "2026-12-31T16:21:00.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.wTL2hkrFEv_MVhStHsGoiw&pid=News",
-   "gk": "Fotoğraf: Haberler.com",
-   "u": [
-    "9cvl0d"
    ]
   },
   {
@@ -2459,53 +2180,6 @@
    ]
   },
   {
-   "id": "gh-1cxkf8p",
-   "kat": "Kıbrıs",
-   "b": "RES-BİR Başkanı Cemal Gülercan'dan yeni yıl mesajı",
-   "s": "Kuzey Kıbrıs Restorancılar Birliği Başkanı Cemal Gülercan, yeni yıl dolayısıyla yayımladığı mesajda huzur ve bereket temennisinde bulundu.",
-   "p": [
-    "Kuzey Kıbrıs Restorancılar Birliği (RES-BİR) Başkanı Cemal Gülercan, 31 Aralık 2026 tarihinde bir kutlama mesajı yayımlayarak tüm halkın yeni yılını tebrik etti. Gülercan, mesajında 2027 yılının ülke genelinde huzur ve bereket getirmesini temenni etti.",
-    "Yeni yıl mesajında bireysel dileklerine de yer veren Cemal Gülercan, her haneye sağlık ve mutluluk diledi. Gülercan, yeni yılın tüm vatandaşlar için esenlik dolu geçmesi yönündeki temennilerini paylaştı.",
-    "Mesajında yeni kurulan hükümete de değinen RES-BİR Başkanı, hükümet yetkililerine görevlerinde başarılar diledi. Gülercan, halkın refah seviyesinin artması ve ülkenin kalkınması adına atılacak her türlü adımı desteklediklerini belirtti.",
-    "Sektörel iş birliğine vurgu yapan Gülercan, RES-BİR olarak üyelerinin sahip olduğu deneyim ve önerileri hükümet ile paylaşmaya hazır olduklarını ifade etti. Sektörün ihtiyaç duyduğu konularda ortak çözüm üretme konusundaki kararlılıklarını yineledi.",
-    "Cemal Gülercan, mesajını dayanışma vurgusuyla sonlandırdı. Yeni yılda toplumsal dayanışmanın daha da güçlenmesi dileğinde bulunan Gülercan, herkese mutlu yıllar diledi."
-   ],
-   "n": [
-    "Sektör temsilcilerinin yeni hükümetle iş birliği yapma konusundaki yaklaşımını ortaya koymaktadır.",
-    "Restorancılar Birliği'nin ülke ekonomisinin gelişimi ve refahı konusundaki beklentilerini yansıtmaktadır."
-   ],
-   "t": "2026-12-31T15:19:14.000Z",
-   "g": "https://www.havadiskibris.com/wp-content/uploads/2026/12/res-bir-baskani-gulercan-tum-halkin-yeni-yilini-kutladi.webp",
-   "gk": "Fotoğraf: Havadis",
-   "u": [
-    "1cxkf8p"
-   ]
-  },
-  {
-   "id": "gh-htvik4",
-   "kat": "Kıbrıs",
-   "b": "Üstel: Eleştiriye her zaman açık oldum, basın özgürlüğüne saygı duydum",
-   "s": "Dört buçuk yılı aşkın süredir Başbakanlık görevini yürüten Üstel, basın özgürlüğünü desteklediğini ancak ailesine yönelik asılsız iddiaların gazetecilik faaliyeti sayılamayacağını belirtti.",
-   "p": [
-    "Dört buçuk yılı aşkın süredir Başbakanlık görevini yürüten Üstel, uzun yıllar siyasette yer almış biri olarak bu sorumluluğun ağırlığını bildiğini ifade etti. Görev süresi boyunca kendisine ve hükümetine yönelik en sert eleştirileri dahi saygıyla karşıladığını belirten Üstel, bu eleştirileri hiçbir zaman yok saymadığını, aksine kendisi için bir ders çıkarma vesilesi olarak gördüğünü dile getirdi. Üstel, siyasetçinin görevinin sadece kendi bildiğini okumak değil, halkın menfaatleri doğrultusunda gerektiğinde geri adım atabilmek ve özeleştiri yapabilmek olduğunu vurguladı.",
-    "Basın ve ifade özgürlüğüne büyük önem verdiğini kaydeden Üstel, bugüne kadar hakkında yapılan mizahi içeriklere veya kendisine yönelik ağır eleştirilere karşı hiçbir gazeteci hakkında şikâyetçi olmadığını belirtti. Basın örgütlerine ve gerçek gazetecilere seslenen Üstel, \"Lütfen mesleğinize sahip çıkınız\" çağrısında bulundu. Kendisinin itirazının gazetecilik faaliyetine değil, \"gazetecilik kisvesi altında yürütülen tetikçilik faaliyetine\" yönelik olduğunu ifade eden Üstel, bu ayrımı en iyi gazetecilerin bildiğine inandığını söyledi.",
-    "Şahsı, eşi ve çocukları hakkında ortaya atılan asılsız iddialar karşısında sessiz kalmasının, ailesinin onurunu ve çocuklarının psikolojisini hiçe saymak anlamına geleceğini belirten Üstel, bu duruma kayıtsız kalamayacağını vurguladı. Söz konusu kişiyle tartışmaya girmenin gerçek gazetecilere haksızlık olacağını düşündüğü için sürekli açıklama yapmaktan kaçındığını belirten Üstel, iddiaların yargı önünde ispatlanması için KKTC'deki yetkili mercilere defalarca başvurduğunu ancak sonuç alamadığını ifade etti. Bu nedenle Türkiye'de de şikâyette bulunduğunu belirten Üstel, iki ülke vatandaşı olan bu kişinin iddialarını yargı önünde kanıtlamasına imkân tanımak istediğini kaydetti.",
-    "Amacının kimsenin tutuklanması veya cezalandırılması olmadığını, tek isteğinin iddiaların belgeleriyle ispatlanması olduğunu yineleyen Üstel, aksi takdirde tüm şikâyetlerini geri çekmeye hazır olduğunu belirtti. Gazetecilik ile kişisel saldırı, eleştiri ile iftira arasındaki farkın gözetilmesi gerektiğini ifade eden Üstel, gazetecilerden kendilerini ailesinin yerine koyarak empati yapmalarını istedi. Görev süresi boyunca hataları olabileceğini kabul eden Üstel, hiçbir hatanın karşılığının ailenin ve çocukların hedef alınması olamayacağını vurguladı.",
-    "Basın özgürlüğünün arkasına sığınılarak ailesinin onuruna ve çocuklarının psikolojisine zarar verilmesini kabul etmeyeceğini belirten Üstel, \"Çünkü bunun adı gazetecilik değildir\" dedi. Eleştiriye her zaman açık olduğunu ve basın özgürlüğüne saygı duymaya devam edeceğini yineleyen Üstel, bu konudaki kararlı duruşunu bir kez daha ortaya koydu."
-   ],
-   "n": [
-    "Siyasetçilerin basın özgürlüğü ve kişisel haklar arasındaki dengeye dair bakış açısını yansıtmaktadır.",
-    "Gazetecilik etiği ile tetikçilik arasındaki sınırın, bir devlet yetkilisinin gözünden nasıl tanımlandığını göstermektedir.",
-    "Yargı süreçlerinin işleyişi ve iddiaların ispat yükümlülüğü konusundaki hukuki beklentileri özetlemektedir."
-   ],
-   "t": "2026-12-31T15:15:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/17987230810431790094700848basbakan-unal-ustel-3.jpg",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "htvik4"
-   ]
-  },
-  {
    "id": "gn-dvo2cs",
    "kat": "Güney",
    "b": "Tufan Erhurman'dan 2027 yılı için değişim ve umut çağrısı",
@@ -2663,30 +2337,6 @@
    "gk": "Fotoğraf: Kıbrıs Haberci",
    "u": [
     "124js5o"
-   ]
-  },
-  {
-   "id": "gh-dhlir5",
-   "kat": "Kıbrıs",
-   "b": "KKTC'de 2026 yılı: Ekonomik kriz, toplumsal eylemler ve seçim süreci",
-   "s": "KKTC'de 2026 yılı; hayat pahalılığı, sendikal eylemler, Filo Jet faciası ve yıl sonunda gerçekleşen seçimlerle siyasi ve ekonomik açıdan hareketli geçti.",
-   "p": [
-    "KKTC'de 2026 yılı, yoğun ekonomik sorunlar ve siyasi gerilimlerle başladı. 9 Ocak'ta net 52 bin 738 TL, brüt 60 bin 618 TL olarak belirlenen asgari ücret, yüzde 18,39'luk artış oranıyla sendikaların tepkisini çekti. Hükümetin sadece KKTC vatandaşı çalışanlara yönelik 12 bin TL'lik destek planı ise kapsamı nedeniyle eleştirildi. Aynı dönemde İsias Otel faciasına ilişkin adalet arayışı ve kamu görevlilerinin yargılandığı dava süreci yakından takip edildi.",
-    "Şubat ayında Türkiye ile imzalanan fiber optik altyapı protokolü, Meclis'te 19 saat süren tartışmalara neden oldu. Muhalefet ve sendikalar dijital egemenlik endişelerini dile getirirken, protokol 23 Şubat'ta 27 kabul ve 20 ret oyuyla yasalaştı. Mart sonunda hükümetin hayat pahalılığı ödeneğine dair yasa gücünde kararname çıkarması, sendikalarla hükümet arasında büyük bir gerilime yol açtı. 6 Nisan'da binlerce kişi Meclis'e yürürken, 7 Nisan'da yaşanan arbede sonrası oturumlar güvenlik gerekçesiyle kesintiye uğradı.",
-    "Nisan ayında hükümetin liman ve gümrüklerdeki grevleri 60 gün süreyle ertelemesi sendikal haklar tartışmasını alevlendirdi. Aynı günlerde Cumhurbaşkanı Tufan Erhürman ile Rum Yönetimi Başkanı Nikos Hristodulidis, BM himayesinde güven artırıcı önlemleri görüşmek üzere bir araya geldi. Mayıs ayında ise 20,7 milyar TL hibe ve 2,3 milyar TL kredi desteği içeren 2026 İktisadi ve Mali İşbirliği Anlaşması Resmî Gazete'de yayımlanarak yürürlüğe girdi.",
-    "Yılın ikinci yarısında kamu maliyesindeki dengesizlikler öne çıktı. Merkez Bankası verilerine göre, yılın ilk çeyreğinde bütçe gelirleri yüzde 31,7 artarken, giderlerdeki artış yüzde 35,1 seviyesinde gerçekleşti. 30 Ağustos'ta Girne açıklarında meydana gelen Filo Jet faciası ise sekiz kişinin hayatını kaybetmesiyle ülkeyi yasa boğdu. Olayla ilgili dokuz kişi tutuklanırken, deniz ulaşımındaki güvenlik standartları ve denetim mekanizmaları sorgulanmaya başlandı.",
-    "Eylül ayında Cumhuriyet Meclisi, milletvekilliği erken genel seçimi ile yerel seçimlerin 6 Aralık 2026'da yapılmasına karar verdi. Seçim yasasında yapılan değişiklikle karma oy sistemi kaldırıldı. Ekim ayında EL-SEN'in KIB-TEK'teki grevi hükümet tarafından 60 gün süreyle ertelenirken, emeklilere 40 bin TL ödeme ve vergi borçlarının yapılandırılması gibi seçim öncesi ekonomik kararlar açıklandı. Kasım ayı ise seçim kampanyalarının hız kazandığı bir dönem oldu."
-   ],
-   "n": [
-    "Ekonomik göstergeler ve asgari ücret düzenlemelerinin hane halkı üzerindeki etkilerini anlamak için kritiktir.",
-    "Siyasi krizlerin ve seçim süreçlerinin KKTC'nin idari yapısına olan yansımalarını özetler.",
-    "Toplumsal olayların ve sendikal haklar üzerindeki kısıtlamaların kronolojik takibini sağlar."
-   ],
-   "t": "2026-12-31T14:40:00.000Z",
-   "g": "https://kibrisgercekcom.teimg.com/crop/1280x720/kibrisgercek-com/uploads/2026/12/kktcde-2026-yilinin-bilancosu-eylemler-ekonomik-kriz-secimler-ve-siyasi-degisim-2.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gerçek",
-   "u": [
-    "dhlir5"
    ]
   },
   {
@@ -2850,52 +2500,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-jrjp6p"
-   ]
-  },
-  {
-   "id": "gh-1cx46rq",
-   "kat": "Kıbrıs",
-   "b": "Ünal Üstel'den basın özgürlüğü ve aile vurgulu açıklama",
-   "s": "Eski Başbakan Ünal Üstel, eleştiriye açık olduğunu ancak gazetecilik kisvesi altında ailesinin hedef alınmasını kabul etmeyeceğini belirtti.",
-   "p": [
-    "Eski Başbakan ve Ulusal Birlik Partisi (UBP) Genel Başkanı Ünal Üstel, yaptığı yazılı açıklamada basın özgürlüğüne duyduğu saygıyı yineledi. Üstel, dört buçuk yılı aşkın süredir yürüttüğü Başbakanlık görevi boyunca kendisine ve hükümetine yönelik en ağır eleştirileri dahi saygıyla karşıladığını ifade etti. Eleştirileri hiçbir zaman yok saymadığını belirten Üstel, bu geri bildirimlerden ders çıkardığını ve gerektiğinde geri adım atmanın siyasetçinin sorumluluğu olduğunu vurguladı.",
-    "Hakkında hazırlanan mizahi içeriklere veya kendisine yönelik sert eleştirilere bugüne kadar hiçbir gazeteci hakkında şikayetçi olmayı düşünmediğini belirten Üstel, basın örgütlerine meslek ilkelerine sahip çıkmaları çağrısında bulundu. Üstel, asıl itirazının gazetecilik faaliyetine değil, bu meslek kisvesi altında yürütülen tetikçilik faaliyetine olduğunu dile getirdi. Gazetecilik etiğiyle bağdaşmayan asılsız iddialar karşısında sessiz kalmasının, ailesinin onurunu ve çocuklarının psikolojisini hiçe saymak anlamına geleceğini ifade etti.",
-    "Üstel, söz konusu kişiyle ilgili iddialarını yargı önünde ispatlaması için KKTC'deki yetkili mercilere defalarca şikayette bulunduğunu ancak dosyaların ilerlemesi konusunda beklediği sonucu alamadığını belirtti. İddiaların hem KKTC hem de Türkiye medyasında yer alması nedeniyle Türkiye'de de hukuki süreç başlattığını kaydeden Üstel, amacının kimsenin cezalandırılması değil, ortaya atılan iddiaların belgeleriyle yargı önünde kanıtlanması olduğunu söyledi. Üstel, iddiaların gazetecilik faaliyeti kapsamında olduğunun kabul edilmesi halinde tüm şikayetlerini geri çekmeye hazır olduğunu ifade etti.",
-    "Gazetecilik ile kişisel saldırı, eleştiri ile iftira arasındaki farkın doğru değerlendirilmesi gerektiğini savunan Üstel, basın mensuplarından kendisini ve ailesini yerine koyarak empati yapmalarını istedi. Görev süresi boyunca hataları ve eksikleri olabileceğini kabul eden Üstel, bunların eleştirilmesinin doğal bir hak olduğunu ancak hiçbir hatanın karşılığının ailenin hedef haline getirilmesi olamayacağını vurguladı. Üstel, basın özgürlüğünün arkasına sığınılarak ailesinin onuruna zarar verilmesini kabul etmeyeceğini yineleyerek, bunun gazetecilikle bağdaşmadığını belirtti."
-   ],
-   "n": [
-    "Siyasetçilerin eleştiriye bakış açısı ve sınırları konusunda önemli bir örnek teşkil ediyor.",
-    "Basın özgürlüğü ile kişilik hakları arasındaki dengenin nasıl kurulması gerektiğine dair tartışmaları gündeme getiriyor.",
-    "Yargı süreçlerinin işleyişi ve gazetecilik etiği üzerine bir tartışma zemini sunuyor."
-   ],
-   "t": "2026-12-31T14:11:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155848.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1cx46rq"
-   ]
-  },
-  {
-   "id": "gh-11rhywp",
-   "kat": "Kıbrıs",
-   "b": "Taçoy'dan yeni yıl mesajı: 2027 barış ve huzur yılı olsun",
-   "s": "Yeni yıl dolayısıyla bir mesaj yayımlayan Taçoy, 2027 yılının savaşların gölgesinden kurtulduğu, barışın ve toplumsal huzurun hakim olduğu bir yıl olmasını diledi.",
-   "p": [
-    "Yeni yılın gelişi vesilesiyle bir mesaj yayımlayan Taçoy, hayattaki en büyük zenginliğin sağlık olduğunu hatırlattı. Taçoy, tüm vatandaşların yeni yılı sevdikleriyle birlikte güzel anılar biriktirerek karşılamalarını temenni etti.",
-    "2027 yılına dair en büyük beklentisinin barış olduğunu ifade eden Taçoy, dünyanın çeşitli bölgelerinde süregelen savaşların ve yaşanan insani acıların artık son bulması çağrısında bulundu. Taçoy, “2027, dünyamızın savaşların gölgesinden kurtulduğu bir yıl olsun. Silahların sustuğu, acıların ve gözyaşının son bulduğu, hiçbir çocuğun korkuyla büyümediği, diplomasinin, vicdanın ve insanlığın konuştuğu bir yıl olsun” ifadeleriyle barış vurgusu yaptı.",
-    "Ülkenin yeni siyasi parametreler ışığında farklı bir döneme girdiğine dikkat çeken Taçoy, görüş farklılıklarının demokrasinin bir zenginliği olduğunu belirtti. Farklı fikirlerin ayrışmaya neden olmaması gerektiğini savunan Taçoy, toplumsal huzurun korunması için birlik ve beraberliğin önemine vurgu yaptı. Ortak akılla hareket etmenin ve karşılıklı saygının toplumsal yaşamdaki gerekliliğine işaret etti.",
-    "Gençlerin hayallerine sıkı sıkıya tutunduğu, üreticilerin ekonomik olarak güçlendiği ve ailelerin refaha kavuştuğu bir yıl dileyen Taçoy, toplumsal dayanışma ile güvenin artması temennisinde bulundu. Geride kalan yılın yorgunluklarının ve kırgınlıklarının bir kenara bırakılması gerektiğini ifade etti.",
-    "Yeni yıla daha güçlü umutlar ve kararlılıkla girilmesi gerektiğini belirten Taçoy, 2027 yılının ülkeye, Türkiye’ye ve tüm dünyaya sağlık, mutluluk, huzur, bereket ve barış getirmesini diledi."
-   ],
-   "n": [
-    "Siyasi liderlerin yeni yıl mesajları, ülkenin gelecek dönemdeki toplumsal ve siyasi beklentilerini yansıtması açısından önem taşır.",
-    "Taçoy'un barış ve toplumsal uzlaşı vurgusu, bölgesel ve yerel gerilimlerin azaltılması konusundaki siyasi yaklaşımı ortaya koymaktadır."
-   ],
-   "t": "2026-12-31T14:10:00.000Z",
-   "g": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/11/whatsapp-image-2026-11-01-at-155448.jpeg",
-   "gk": "Fotoğraf: Gündem Kıbrıs",
-   "u": [
-    "11rhywp"
    ]
   },
   {
@@ -3092,30 +2696,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1a0vj16"
-   ]
-  },
-  {
-   "id": "gh-1vomwoc",
-   "kat": "Kıbrıs",
-   "b": "Bakan Zeki Çeler'den yeni yıl mesajı: Gençler kendi ülkelerinde gelecek kurabilmeli",
-   "s": "Başbakan Yardımcısı ve Çalışma ve Sosyal Güvenlik Bakanı Zeki Çeler, 2027 yılı için umut dolu bir mesaj yayımlayarak toplumsal refah ve gençlerin geleceğine vurgu yaptı.",
-   "p": [
-    "Başbakan Yardımcısı ve Çalışma ve Sosyal Güvenlik Bakanı Zeki Çeler, 2027 yılına girerken yayımladığı mesajda, yeni yılın tüm bireyler için güvence ve huzur getirmesini diledi. Çeler, hiç kimsenin kendisini yalnız hissetmediği, çocukların umutla geleceğe odaklandığı ve emekçilerin haklarının korunduğu bir yıl temennisinde bulundu.",
-    "Yeni yıla daha güzel yarınlara olan inançla girildiğini belirten Bakan Çeler, 2027 yılının ülkeye istikrar, refah ve huzur getirmesini temenni etti. Halkın sağlık, mutluluk ve esenlik içinde bir yıl geçirmesi dileklerini ileten Çeler, geride bırakılan sürecin toplumsal dayanışmanın ve ortak değerler etrafında birleşmenin önemini kanıtladığını ifade etti.",
-    "Mesajında insan odaklı bir çalışma anlayışının önemine dikkat çeken Zeki Çeler, emeğe değer veren, sosyal adaleti ve fırsat eşitliğini gözeten bir yaklaşımın yeni yılda da sürdürülmesi gerektiğini vurguladı. Çeler, bu anlayışla çalışmaya devam etmenin toplumsal gelişim için kritik bir öneme sahip olduğuna inandığını belirtti.",
-    "Gençlerin kendi ülkelerinde gelecek kurabilmelerinin önemine değinen Bakan Çeler, tüm vatandaşların daha iyi yaşam koşullarına kavuşmasının en büyük arzusu olduğunu dile getirdi. Çeler, mesajında şu ifadelere yer verdi: “Gençlerimizin kendi ülkelerinde gelecek kurabildiği, emekçilerimizin haklarının korunduğu ve tüm vatandaşlarımızın daha iyi yaşam koşullarına kavuştuğu bir yıl olması en büyük temennimdir.”",
-    "Bakan Çeler, mesajının sonunda halkın, çalışma hayatındaki tüm paydaşların ve mesai arkadaşlarının yeni yılını kutladı. 2027 yılının hem ülke hem de tüm insanlık için sağlık, barış ve güzelliklerle dolu bir yıl olmasını dileyerek sözlerini noktaladı."
-   ],
-   "n": [
-    "Çalışma hayatındaki paydaşlar için bakanlığın öncelikli hedeflerini ve vizyonunu yansıtır.",
-    "Gençlerin ülkede kalması ve istihdam edilmesi konusundaki devlet politikası beklentilerini özetler.",
-    "Sosyal adalet ve fırsat eşitliği gibi toplumsal refahı ilgilendiren temel konulardaki resmi yaklaşımı ortaya koyar."
-   ],
-   "t": "2026-12-31T13:35:00.000Z",
-   "g": "https://d.yeniduzen.com/news/155846.jpg",
-   "gk": "Fotoğraf: Yenidüzen",
-   "u": [
-    "1vomwoc"
    ]
   },
   {
