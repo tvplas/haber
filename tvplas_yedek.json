@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-01T03:34:40.377Z",
+ "guncel": "2027-01-01T03:49:45.917Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1hsgzk8",
+   "kat": "Güney",
+   "b": "2027 yılına bulutlu ve soğuk bir başlangıç: Sıcaklıklar sıfıra düşüyor",
+   "s": "Güney Kıbrıs'ta 2027 yılı parçalı bulutlu ve soğuk bir hava ile başlıyor; yüksek kesimlerde gece saatlerinde don olayı bekleniyor.",
+   "p": [
+    "Güney Kıbrıs genelinde bölgeyi etkisi altına alan yüksek basınç sistemi nedeniyle hava durumu değişkenlik gösteriyor. Bugün gün boyunca aralıklarla artan bulutluluk gözlemlenecek. Rüzgarların başlangıçta değişken ve hafif, 3 Beaufort şiddetinde esmesi, ilerleyen saatlerde ise güneybatıdan kuzeybatıya dönerek 3 ila 4 Beaufort şiddetinde esmesi bekleniyor. Deniz durumu ise sakin ile hafif dalgalı arasında seyredecek.",
+    "Günün en yüksek sıcaklık değerleri iç kesimlerde 17, güneydoğu kıyılarında 19, diğer kıyı bölgelerinde 18 ve yüksek dağlık kesimlerde 8 derece civarında ölçülecek. Gece saatlerinde ise hava parçalı bulutlu olacak. Sabahın erken saatlerinde özellikle doğu bölgelerinde yer yer hafif sis oluşumu tahmin ediliyor.",
+    "Gece rüzgarların 2 ila 3 Beaufort şiddetinde değişken yönlerden esmesi beklenirken, deniz durumu sakinliğini koruyacak. Sıcaklıklar iç kesimlerde 4, kıyılarda 8 dereceye kadar düşecek. Yüksek dağlık kesimlerde ise termometreler sıfır dereceyi gösterecek; dağlık ve yarı dağlık bölgelerde yerel olarak don olayı yaşanması öngörülüyor.",
+    "Hafta sonu ve takip eden günlerde hava durumu parçalı bulutlu seyretmeye devam edecek. Cumartesi günü parçalı bulutlu bir hava hakim olurken, Pazar günü genel olarak açık bir hava bekleniyor; ancak batı kesimlerde ve dağlarda yer yer bulutlanmalar görülebilir. Pazartesi günü öğleden sonra artan bulutlulukla birlikte, özellikle batı bölgelerinde münferit yağış ihtimali bulunuyor.",
+    "Pazartesi gününe kadar sıcaklıklarda önemli bir değişiklik beklenmiyor ve değerlerin mevsim normalleri civarında seyretmesi öngörülüyor. Meteorolojik bültenin yayınlandığı saat itibarıyla, Trodos Dağları'nın en yüksek zirvelerinde kar kalınlığı 11 santimetre olarak kaydedildi."
+   ],
+   "n": [
+    "Yüksek kesimlerde beklenen don olayı nedeniyle sürücülerin ve bölge sakinlerinin dikkatli olması gerekiyor.",
+    "Hafta sonu planlamaları için parçalı bulutlu hava ve Pazartesi günü beklenen yerel yağışlar önem taşıyor."
+   ],
+   "t": "2027-01-01T03:49:30.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2025/12/vroxes-1-scaled.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1hsgzk8"
+   ]
+  },
   {
    "id": "gn-ubtp4",
    "kat": "Güney",
@@ -5162,28 +5185,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-16yfcod"
-   ]
-  },
-  {
-   "id": "gh-ywua8d",
-   "kat": "Kıbrıs",
-   "b": "30 Aralık 2026 tarihli gazete manşetlerinde dikkat çeken başlık",
-   "s": "30 Aralık 2026 tarihinde yayınlanan gazete manşetlerinde yer alan ve kamuoyunun dikkatini çeken gelişme gündeme geldi.",
-   "p": [
-    "30 Aralık 2026 tarihinde yayınlanan gazete manşetleri, günün önemli gelişmelerini okuyucularıyla paylaştı. Söz konusu tarihte basında yer alan haberler arasında dikkat çeken bir başlık öne çıktı.",
-    "Gazete manşetlerine yansıyan bu gelişme, 30 Aralık 2026 günü saat 23:59 itibarıyla kamuoyunun bilgisine sunuldu. Haberin detayları, günün gazete manşetleri kategorisi altında okuyucularla buluşturuldu.",
-    "Söz konusu haber, 2026 yılının son günlerinde basında yer alan önemli gündem maddelerinden biri olarak kaydedildi. Haberin içeriği, gazete manşetleri üzerinden takip edilebilecek şekilde düzenlendi.",
-    "TVplas Haber platformu üzerinden de erişilebilen bu içerik, günün önemli başlıklarını bir araya getirdi. 30 Aralık 2026 tarihli bu özel haber, okuyucuların dikkatine sunulan bilgiler arasında yer aldı."
-   ],
-   "n": [
-    "30 Aralık 2026 tarihindeki güncel gelişmeleri takip etmek isteyenler için önemli bir referans noktasıdır.",
-    "Yılın son günlerinde basına yansıyan manşetlerin genel eğilimini anlamaya yardımcı olur."
-   ],
-   "t": "2026-12-30T20:59:43.000Z",
-   "g": "https://ozgurgazetekibris.com/wp-content/uploads/2026/12/55-15.jpg",
-   "gk": "Fotoğraf: Özgür Gazete",
-   "u": [
-    "ywua8d"
    ]
   }
  ]
