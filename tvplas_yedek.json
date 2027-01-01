@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-01T13:36:09.698Z",
+ "guncel": "2027-01-01T14:06:14.514Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-5omq5s",
+   "kat": "Güney",
+   "b": "Baf'ta bir evde elektrikli cihaz kaynaklı yangın çıktı",
+   "s": "Baf'ta bir konutun mutfağında elektrikli cihazdan kaynaklanan yangın, itfaiye ekiplerinin müdahalesiyle söndürüldü.",
+   "p": [
+    "Baf'ta yılbaşı gecesi özel bir konutta yangın meydana geldi. İtfaiye Sözcüsü Andreas Kettis'in sosyal medya hesabından yaptığı açıklamaya göre, yangının çıkış sebebi bir elektrikli cihazdaki arıza olarak belirlendi.",
+    "Olay, konutun mutfağında bulunan bulaşık makinesinde başladı. İtfaiye ekiplerine saat 22:19'da gelen ihbar üzerine bölgeye derhal bir itfaiye aracı sevk edildi.",
+    "Yangın ve yüksek ısı nedeniyle bulaşık makinesi ile mutfaktaki diğer ekipmanlar zarar gördü. İtfaiye ekipleri, su hortumları ve solunum cihazları kullanarak yangını kontrol altına alıp söndürdü.",
+    "Yapılan incelemeler sonucunda yangının, evdeki cihazın elektrik aksamında meydana gelen bir sorundan kaynaklandığı kesinleşti.",
+    "İtfaiye Teşkilatı'nın paylaştığı verilere göre, son 24 saat içerisinde toplam 32 olaya müdahale edildi. Bu olayların 20'sini yangınlar, yedisini özel hizmetler ve beşini ise asılsız ihbarlar oluşturdu."
+   ],
+   "n": [
+    "Evlerde kullanılan elektrikli cihazların periyodik bakımlarının hayati önem taşıdığını hatırlatır.",
+    "Elektrik kaynaklı yangınların önlenmesi için cihazların çalışma esnasında gözetimsiz bırakılmaması gerektiğine dikkat çeker."
+   ],
+   "t": "2027-01-01T14:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582319/pirosvestiki_aghnooymenos_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-5omq5s"
+   ]
+  },
   {
    "id": "gn-1s8gwxf",
    "kat": "Güney",
@@ -5136,29 +5159,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-pskkma"
-   ]
-  },
-  {
-   "id": "gn-1tre26q",
-   "kat": "Güney",
-   "b": "Rum Yönetimi Vergi Dairesi'nden denetim: Her on işletmeden altısına uyarı",
-   "s": "Güney Kıbrıs genelinde gerçekleştirilen vergi denetimlerinde, incelenen işletmelerin yüzde 59,5'inin fiş veya fatura kesmediği tespit edildi.",
-   "p": [
-    "Rum Yönetimi Vergi Dairesi tarafından yürütülen yoğunlaştırılmış denetimler kapsamında, özellikle berberler, kuaförler ve güzellik uzmanları mercek altına alındı. Haziran ayından bu yana uygulanan vergi reformu ve işletmelerin mühürlenmesi tedbiri çerçevesinde, ülke genelinde toplam 2 bin 100 işletme denetlendi. Yapılan incelemelerde, bu işletmelerin yüzde 59,5'ine tekabül eden 1.250 işletmenin müşterilerine fiş veya fatura düzenlemediği belirlendi.",
-    "Vergi Dairesi yetkilileri, denetimler sırasında tabletler aracılığıyla verileri doğrudan elektronik sisteme kaydederek planlı bir şekilde hareket ediyor. İlk aşamada fiş kesmeyen ve kredi kartı kabul etmeyen 1.400 işletmeye uyarı tebligatı yapıldı. On beş gün sonra yapılan ikinci kontrollerde, işletmelerin büyük çoğunluğunun uyum sağladığı görülse de, az sayıda işletmenin yasalara aykırı faaliyetlerine devam ettiği tespit edildi.",
-    "Güzellik sektöründe faaliyet gösteren 25 işletmeye ikinci uyarı mektubu gönderildi. Normal şartlarda üçüncü bir uyarı süreci bulunmasına rağmen, Vergi Dairesi bu işletmelere, tüm işlemleri kaydeden elektronik işaretleme cihazlarını (FHMS) temin etmeleri için birkaç aylık ek süre tanıdı. Vergi Dairesi yetkilileri, 3 ila 6 aylık bu sürenin sonunda uyum sağlamayan işletmelerin derhal mühürleneceğini vurguladı.",
-    "Yasal düzenlemelere göre, sistemli bir şekilde fiş veya fatura düzenlemeyen işletmelere yönelik aşamalı bir yaptırım süreci uygulanıyor. İlk uyarıdan sonra 15 gün, ikinci uyarıdan sonra tekrar 15 gün ve son aşamada 5 günlük ek süre tanınıyor. Tüm bu sürelerin sonunda uyum sağlamayan işletmelerin faaliyetleri, Vergi Dairesi Müdürü'nün kararıyla geçici olarak durduruluyor ve iş yerleri mühürleniyor. Mühürleme işlemi, işletme sahibi yasal yükümlülüklerini yerine getirip ilgili sertifikayı alana kadar devam ediyor; aksi takdirde iş yeri 20 güne kadar kapalı tutulabiliyor.",
-    "Vergi Dairesi, yeni yılda denetimlerin yanı sıra 1 milyon Euro'nun üzerinde vergi borcu bulunan 500 mükellefe odaklanacak. Bu listede bahis şirketleri, süpermarketler, yat ve otomobil satışı yapan firmalar gibi çeşitli tüzel kişilikler yer alıyor. Söz konusu işletmeler de mühürleme yasası kapsamına girerken, bazı firmaların şimdiden vergi uzlaşma süreçlerine başladığı bildirildi."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta vergi kaçakçılığına karşı uygulanan yeni mühürleme yaptırımlarının işleyişini ve yasal süreçleri ortaya koymaktadır.",
-    "İşletmelerin elektronik kayıt sistemlerine geçiş zorunluluğu ve vergi borçlarına yönelik yeni denetim stratejileri hakkında bilgi vermektedir."
-   ],
-   "t": "2026-12-31T07:33:01.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/07/forologia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1tre26q"
    ]
   }
  ]
