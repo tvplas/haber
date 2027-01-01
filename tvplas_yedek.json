@@ -1,7 +1,29 @@
 {
- "guncel": "2027-01-01T13:25:17.191Z",
+ "guncel": "2027-01-01T13:36:09.698Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1s8gwxf",
+   "kat": "Güney",
+   "b": "Limasol'da 2027 yılının ilk bebeği dünyaya geldi",
+   "s": "Limasol'da yeni yılın ilk saatlerinde dünyaya gelen erkek bebek ve annesinin sağlık durumunun iyi olduğu bildirildi.",
+   "p": [
+    "Güney Kıbrıs'ın Limasol kentinde 2027 yılının ilk bebeği dünyaya geldi. Yeni yılın başlamasından kısa bir süre sonra gerçekleşen doğumla birlikte bir aile, 2027 yılına bir erkek çocukla giriş yaptı.",
+    "Bebek, yılbaşı gecesi saat 02.00'den kısa bir süre önce Limasol'daki bir klinikte dünyaya geldi. Doğumun normal yollarla gerçekleştiği belirtildi.",
+    "Yaklaşık 3,5 kilogram ağırlığında doğan erkek bebeğin genel sağlık durumunun oldukça iyi olduğu ifade edildi. Doğumu gerçekleştiren annenin de sağlık durumunun yerinde olduğu kaydedildi.",
+    "Yeni yılın ilk saatlerinde yaşanan bu doğum, Limasol'da 2027 yılının ilk bebek haberi olarak kayıtlara geçti."
+   ],
+   "n": [
+    "Limasol bölgesindeki ilk doğumun detaylarını içerir.",
+    "Yeni yılın ilk bebeği ve annesinin sağlık durumu hakkında bilgi verir."
+   ],
+   "t": "2027-01-01T13:27:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582303/shutterstock_2458736423.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1s8gwxf"
+   ]
+  },
   {
    "id": "gn-1vatn1g",
    "kat": "Güney",
@@ -5137,31 +5159,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1tre26q"
-   ]
-  },
-  {
-   "id": "gn-19oo1z5",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kısa dönemli kiralık konut piyasasında arz artarken talep yavaşladı",
-   "s": "Güney Kıbrıs'ta kısa dönemli kiralık konut arzı 2026'da rekor seviyeye ulaşırken, talepteki düşüş ve doluluk oranlarındaki azalma dikkat çekti.",
-   "p": [
-    "Kısa dönemli kiralama veri platformu AirDNA tarafından hazırlanan analize göre, Güney Kıbrıs'ta kısa dönemli kiralama pazarı 2026 yılında genişlemeye devam etse de talep yumuşadı, doluluk oranları düştü ve büyüme kış aylarına kaydı. Kasım 2026'ya kadar olan 12 aylık dönemde mevcut ilan sayısı yıllık yüzde 6,4 artışla ortalama 19 bin 800 seviyesine ulaştı. Bu büyüme oranı, 2024 ve 2025 yıllarında kaydedilen artışların yaklaşık yarısı seviyesinde kaldı.",
-    "Büyümedeki yavaşlamaya rağmen arz, pandemi öncesi dönemi de geride bırakarak analiz edilen dönemdeki en yüksek seviyesine ulaştı ve 2019'un yüzde 22,8 üzerine çıktı. 2019'da 16 bin 100 olan ilan sayısı, 2023 yılına kadar her yıl düşerek 14 bin 400'e gerilemişti. 2024'te yüzde 14,2'lik bir artışla 16 bin 500'e, 2025'te ise yüzde 13'lük bir artışla 18 bin 600'e yükselen arz, 2026'da 19 bin 800 seviyesine ulaştı.",
-    "Güney Kıbrıs'ta ilanların büyük çoğunluğunu bir ile üç yatak odalı küçük evler oluşturmaya devam etti. Bir yatak odalı evler, 2019'da yüzde 23,1 olan payını 2026'da yüzde 34,3'e çıkararak en güçlü büyümeyi kaydetti. Buna karşılık, dört yatak odalı konutların ilan sayısı yüzde 2,5 oranında düşüş gösterdi.",
-    "Kasım 2026'ya kadar olan 12 ayda talep, 2025'e göre yüzde 1,5 azalarak 2,35 milyon gecelemeye geriledi. Ancak bu rakam, 2019'un yüzde 55,8, 2024'ün ise yüzde 16,3 üzerinde kalarak güçlü bir seyir izledi. Veriler, büyümenin ana kaynağının kış ayları olduğunu ortaya koydu; Aralık, Ocak ve Şubat aylarında talep bir önceki yıla göre yüzde 15,9 oranında artış gösterdi.",
-    "Artan arz ve zayıflayan talep, doluluk oranlarını bir önceki yıla göre 3,4 puan düşürerek yüzde 57,9'a çekti. Buna karşın, ortalama günlük fiyatlar (ADR) yüzde 7,2 artışla 121,30 Euro'ya yükseldi ve enflasyonun üzerinde bir performans sergiledi. Bu fiyat artışı, oda başına düşen gelirin (RevPAR) yüzde 1,2 artarak 70,30 Euro'ya çıkmasını sağladı.",
-    "En büyük 10 pazar arasında Protaras, 258,80 Euro ile en yüksek günlük fiyatı ve 156,70 Euro ile en yüksek oda başına geliri kaydeden bölge oldu. Protaras'ı Pernera, Ayia Napa ve Peyia takip ederken, Lefkoşa 66,10 Euro günlük fiyat ve 38,80 Euro oda başına gelir ile en düşük rakamlara sahip bölge olarak kaydedildi. Protaras, yüksek fiyatlarına rağmen talep gecelerinde yüzde 14'lük düşüşle en büyük kaybı yaşayan bölge oldu."
-   ],
-   "n": [
-    "Kısa dönemli kiralama piyasasındaki arz fazlası, konut sahipleri için rekabetin arttığını ve doluluk oranlarının düştüğünü gösteriyor.",
-    "Fiyatlardaki artışa rağmen talebin kış aylarına kayması, turizm sezonunun yıl geneline yayılma eğiliminde olduğunu ortaya koyuyor.",
-    "Protaras gibi popüler bölgelerdeki talep düşüşü, yüksek fiyatlı lüks konutlara olan ilginin değişebileceğine işaret ediyor."
-   ],
-   "t": "2026-12-31T07:30:00.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/airbnb-tourist-apartment-holiday-tourism-flat-short-term-rental-short-term.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-19oo1z5"
    ]
   }
  ]
