@@ -1,7 +1,31 @@
 {
- "guncel": "2027-01-01T15:23:06.435Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2027-01-01T16:22:23.108Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-125eq6g",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta iltica başvurusu yapanların yüzde 89'unun Yeşil Hat'tan geçtiği açıklandı",
+   "s": "Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in son raporuna göre, geçen yılın ilk dokuz ayında Güney Kıbrıs'a iltica başvurusunda bulunanların büyük çoğunluğunun ara bölgeyi geçerek geldiği bildirildi.",
+   "p": [
+    "Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in Kıbrıs'taki BM Barış Gücü'nün faaliyetlerine ilişkin hazırladığı son raporda, Güney Kıbrıs'taki sığınma başvurularına dair çarpıcı veriler paylaşıldı. Raporda aktarılan bilgilere göre, geçen yılın ocak ayı başı ile eylül ayı sonu arasındaki dokuz aylık dönemde Güney Kıbrıs'ta 1.347 kişi yeni iltica başvurusunda bulundu. Bu kişilerin yüzde 89'una denk gelen 1.199'unun adadaki Yeşil Hat'tı ve ara bölgeyi geçerek başvuru yaptığı kaydedildi.",
+    "Rum İltica Dairesi'nin kamuya açık istatistikleri yalnızca 2025 yılına kadar olan verileri içerirken, söz konusu dönemde toplam 2 bin 835 yeni iltica talebinde bulunulduğu görülüyor. Ancak kurum, sığınmacıların Güney Kıbrıs'a hangi yollarla ulaştığını kamuoyuyla paylaşmıyor. 2025 yılındaki yeni başvuru sayısı, 6 bin 679 başvurunun kayıtlara geçtiği 2024 yılındaki rakamın yarısından daha az bir seviyeye gerilemiş durumda bulunuyor.",
+    "Rum Göç Müsteşarı Nikolas Yoannidis, geçtiğimiz yılın temmuz ayında yaptığı açıklamada yaklaşık 30 bin kişinin uluslararası koruma ve sığınma statüsüne sahip olduğunu, 13 bin 500 dolayında başvurunun ise karara bağlanmak üzere beklemede olduğunu ifade etmişti. Öte yandan Avrupa Birliği üye ülkeleri geçtiğimiz ay Güney Kıbrıs'ı \"göç baskısı altında\" bulunan bir ülke olarak tanımlama konusunda mutabakata vardı.",
+    "Bu karar doğrultusunda Güney Kıbrıs; Yunanistan, İtalya ve İspanya ile birlikte, bloğun dayanışma havuzu kapsamında sığınmacıları diğer AB üyesi ülkelere yerleştirme imkanına kavuştu. Sığınmacı kabul etmeyi taahhüt eden dört ülkeden Almanya 5 bin, Fransa 4 bin 753, Romanya 949 ve Malta 20 kişilik kontenjan ayırdı. Gelecek yıl için vadedilen toplam 10 bin 732 kişilik yerleştirme kontenjanı, Avrupa Komisyonu'nun bu yıl ulaşmayı hedeflediği 30 bin hedefinin oldukça gerisinde kaldı.",
+    "Üye ülkelerin ayrıca 139 milyon avronun hemen altında doğrudan mali katkı ve 17,8 milyon avro tutarında alternatif dayanışma önlemi taahhüt ettiği, fakat bu miktarın da hedeflenen 600 milyon avronun altında kaldığı belirtildi. Mali yardımları almaktan feragat eden Rum Yönetimi, bunun yerine sığınmacıları diğer Avrupa ülkelerine nakletmeyi seçti ve dayanışma havuzu çerçevesinde sığınmacı nakleden tek ülke oldu. Söz konusu dayanışma mekanizması, AB'nin yeni göç paktının geri kalanıyla birlikte geçen yıl 12 Haziran'da resmen yürürlüğe girmişti."
+   ],
+   "n": [
+    "Güney Kıbrıs'a yapılan yeni iltica başvurularının ezici çoğunluğunun Yeşil Hat üzerinden gerçekleştiği BM verileriyle belgelendi.",
+    "Avrupa Birliği'nin dayanışma havuzu kapsamında belirlediği sığınmacı kabul kotaları ve mali yardım taahhütleri hedeflenen rakamların altında kaldı.",
+    "Rum Yönetimi, doğrudan mali destek almak yerine sığınmacıları diğer AB ülkelerine yeniden yerleştirme mekanizmasını kullandı."
+   ],
+   "t": "2027-01-01T16:15:15.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2022/10/2022-10-28T121405Z_1414431052_RC2BAX9W56OY_RTRMADP_3_EUROPE-MIGRANTS-CYPRUS-CLASHES.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-125eq6g"
+   ]
+  },
   {
    "id": "gn-q30tws",
    "kat": "Güney",
@@ -5135,28 +5159,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-s2b8yj"
-   ]
-  },
-  {
-   "id": "gn-epno88",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta Larnaka polisi 42 yaşındaki zanlıyı arıyor",
-   "s": "Larnaka'da ciddi suçlar işlediği şüphesiyle 42 yaşındaki İran uyruklu Saeed Mohammadi hakkında arama kararı çıkarıldı. Rum polisi şahsın bulunması için kamuoyundan yardım talep etti.",
-   "p": [
-    "Larnaka bölgesinde işlenen ciddi suçların soruşturulması kapsamında bir kişi hakkında arama emri çıkarıldı. Yürütülen tahkikatın kolaylaştırılması amacıyla aranan şahsın 42 yaşındaki İran vatandaşı Saeed Mohammadi olduğu bildirildi.",
-    "Söz konusu suçların Ekim 2025 ile 22 Kasım 2026 tarihleri arasındaki dönemde Larnaka kazası sınırları içerisinde işlendiği açıklandı. Polis birimleri zanlının yerinin tespiti ve yakalanması için geniş çaplı bir çalışma yürütüyor.",
-    "Olayla ilgili bilgisi olan ya da zanlının yerini tespit etmeye yardımcı olabilecek kişilere yetkililerle iletişim kurmaları çağrısında bulunuldu. Görgü tanıklarının veya bilgi sahibi yurttaşların güvenlik güçlerine destek olması istendi.",
-    "Yetkililer, aranan şahıs hakkında bilgi sahibi olanların 24-804096 veya 24-804065 numaralı hatlardan Larnaka Adli Soruşturma Şubesi ile irtibata geçebileceğini belirtti. Ayrıca vatandaşların 1460 numaralı Vatandaş Hattı'nı arayabileceği veya en yakın polis karakoluna başvurabileceği duyuruldu."
-   ],
-   "n": [
-    "Larnaka bölgesinde işlenen ciddi suçlarla bağlantılı olarak aranan bir şahsın tespiti için kamuoyu bilgilendirildi.",
-    "Zanlının yakalanması amacıyla güvenlik birimlerine doğrudan ulaşılabilecek iletişim kanalları paylaşıldı."
-   ],
-   "t": "2026-12-31T08:24:50.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/02/astynomia-listeia-ilikiomeni.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-epno88"
    ]
   }
  ]
