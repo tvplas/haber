@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-01T09:06:25.073Z",
- "model": "gemini-flash-latest",
+ "guncel": "2027-01-01T09:24:15.546Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1f3wbcc",
+   "kat": "Güney",
+   "b": "Limasol'a bağlı Pirgos köyündeki ihtiyar heyeti binasında patlama meydana geldi",
+   "s": "Limasol kazasındaki Pirgos köyü ihtiyar heyeti binasında gece saatlerinde el yapımı plastik patlayıcıyla gerçekleştirilen saldırı hasara yol açtı.",
+   "p": [
+    "Limasol kazasına bağlı Pirgos köyündeki ihtiyar heyeti binası, perşembe gecesi meydana gelen bir patlama neticesinde hasar gördü. Olayla ilgili resmi açıklama cuma günü polis yetkilileri tarafından yapıldı.",
+    "Polisin aktardığı bilgilere göre, şiddetli patlama gece saat 23.15 sıralarında meydana geldi. Patlamanın etkisiyle köy meclisi olarak kullanılan resmi binada tahribat oluştu.",
+    "Olay yerinde yapılan ilk incelemelerde, patlamanın doğrudan binanın giriş kapısına ve zemin kaplamasının bir kısmına zarar verdiği kaydedildi.",
+    "Güvenlik güçlerinin yürüttüğü soruşturma kapsamında, patlamaya el yapımı plastik patlayıcı bir düzeneğin neden olduğu tespit edildi."
+   ],
+   "n": [
+    "Güney Kıbrıs'ta yerel yönetim binalarına yönelik şiddet ve sabotaj eylemlerini göstermektedir.",
+    "Kullanılan patlayıcının plastik ve el yapımı olması olayın boyutunu ortaya koymaktadır.",
+    "Bölgedeki güvenlik ve asayiş önlemleri açısından önem taşımaktadır."
+   ],
+   "t": "2027-01-01T09:09:53.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2027/01/IMG_0148.jpeg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1f3wbcc"
+   ]
+  },
   {
    "id": "gn-103mrgd",
    "kat": "Güney",
@@ -70,6 +93,28 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1s6k5eu"
+   ]
+  },
+  {
+   "id": "gn-1f843sp",
+   "kat": "Güney",
+   "b": "Limasol'da patlama: Pirgos Köy Meclisi binasında hasar oluştu",
+   "s": "Limasol'un Pirgos köyünde bulunan Köy Meclisi binasının girişinde gece saatlerinde patlama meydana geldi. Olayla ilgili soruşturma başlatılırken, güvenlik kamerası kayıtları inceleniyor.",
+   "p": [
+    "Limasol bölgesindeki Pirgos Köy Meclisi binasının girişinde, el yapımı bir patlayıcının infilak etmesi sonucu olayla ilgili geniş çaplı bir soruşturma başlatıldı. Patlama, binanın giriş kısmında ciddi hasara yol açtı.",
+    "Olayın ardından bölgeye intikal eden güvenlik güçleri, faillerin kimliğini tespit etmek amacıyla çalışmalarını sürdürüyor. Binada bulunan güvenlik kamerası kayıtlarının emniyet birimleri tarafından teslim alınarak detaylı bir şekilde incelenmesi bekleniyor.",
+    "Patlamanın saat 23:15 civarında kimliği belirsiz kişi veya kişiler tarafından gerçekleştirildiği belirtildi. Patlayıcının infilak etmesi neticesinde binanın giriş kapısında ve zemininde maddi hasar meydana geldiği kaydedildi.",
+    "Yurt dışında bulunan Pirgos Köyü Muhtarı, konuyla ilgili yaptığı değerlendirmede kimseyle herhangi bir husumeti olmadığını ifade etti. Muhtar, olayın arkasında gençlerin olabileceği ihtimali üzerinde durduğunu belirtti."
+   ],
+   "n": [
+    "Kamu binasına yönelik gerçekleştirilen saldırının güvenlik zafiyeti yaratıp yaratmadığı merak ediliyor.",
+    "Bölge halkı, faillerin kısa sürede yakalanarak olayın aydınlatılmasını bekliyor."
+   ],
+   "t": "2027-01-01T08:52:39.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2027/01/5fdfca78-51db-40b1-a478-aea2a1ac0868-1.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1f843sp"
    ]
   },
   {
