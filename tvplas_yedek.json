@@ -1,7 +1,31 @@
 {
- "guncel": "2027-01-02T08:39:18.982Z",
- "model": "gemini-flash-latest",
+ "guncel": "2027-01-02T08:56:22.267Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1y61mcv",
+   "kat": "Güney",
+   "b": "Yunanistan'dan Güney Kıbrıs'a fırkateyn takviyesi",
+   "s": "Orta Doğu'daki gerilimin tırmanması ve Limasol çevresindeki tehditler üzerine Yunanistan, Nearchos fırkateynini bölgeye gönderme kararı aldı.",
+   "p": [
+    "Yunanistan Başbakanı Kiriakos Miçotakis, Cumartesi günü yaptığı açıklamada, Orta Doğu'da tırmanan çatışmaların ortasında Limasol ve çevresinde kısa süreli iki \"tehdit\" ilan edilmesinin ardından, Yunan donanmasına ait Nearchos fırkateyninin Güney Kıbrıs açıklarına konuşlandırılacağını duyurdu.",
+    "Miçotakis, bu kararı almadan önce Rum Yönetimi Başkanı Nikos Hristodulidis ile görüştüğünü ve Yunanistan Savunma Bakanı Nikos Dendias ile Yunanistan Genelkurmay Başkanı Dimitrios Hupis ile koordinasyon sağladıklarını belirtti. Ortak bir değerlendirme sonucunda fırkateynin bölgeye gönderilmesi kararlaştırıldı.",
+    "Yunanistan Savunma Bakanı Dendias ise Rum Savunma Bakanı Vasilis Palmas ile bir telefon görüşmesi gerçekleştirdiğini açıkladı. Dendias, görüşmede Palmas'a \"Yunan donanması ve hava kuvvetlerinin, Güney Kıbrıs'a yardım sağlamak amacıyla hazır durumda olduğunu\" bildirdiğini ifade etti.",
+    "Söz konusu konuşlandırma, geçen yılın Mart ayında yaşanan gelişmeleri akıllara getirdi. O dönemde, Limasol yakınlarındaki İngiliz Ağrotur Hava Üssü'nün İran yapımı bir insansız hava aracı tarafından vurulmasının ardından Yunanistan, Kimon ve Psara adlı iki fırkateyn ile dört adet F-16 savaş uçağını adaya ve çevresine göndermişti.",
+    "Yunanistan Dışişleri Bakanı Yorgos Gerapetritis, Eylül ayında yaptığı bir değerlendirmede, \"Bir ülkenin tehlikelerle başa çıkabilmesi için güçlü bir savunmaya sahip olması gerektiğini\" vurgulamıştı. Gerapetritis, küresel ölçekte birçok tehlikenin belirdiğini belirterek, güç gösterisinin önemine dikkat çekmişti.",
+    "Gerapetritis, \"Güç gösterisi de çok önemlidir. Gücünüzü nasıl gösterirsiniz? Yunanistan'ın Körfez ülkelerinde sağladığı savunma güvenliği ile son altı ayda yaptığı güç gösterisini hatırlayalım\" ifadelerini kullanmıştı. Bakan ayrıca, \"Güney Kıbrıs'ta, her şeyden önce fırkateyn ve modernize edilmiş F-16'larla yapılan güç gösterisi, Yunanistan'ın nasıl temel bir güvenlik ihracatçısı olduğu konusundaki günlük tartışmamızın bir parçası olmalıdır\" şeklinde konuşmuştu."
+   ],
+   "n": [
+    "Orta Doğu'daki çatışmaların Güney Kıbrıs'ın güvenliği üzerindeki doğrudan etkisini göstermektedir.",
+    "Yunanistan'ın bölgedeki askeri varlığını artırarak güvenlik sağlayıcı rolünü pekiştirme stratejisini ortaya koymaktadır."
+   ],
+   "t": "2027-01-02T08:46:45.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2027/01/mitsotakis-aboard-the-nearchos.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1y61mcv"
+   ]
+  },
   {
    "id": "gn-g66zye",
    "kat": "Güney",
@@ -5136,30 +5160,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-zs6dpx"
-   ]
-  },
-  {
-   "id": "gn-1bn8ntb",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta akaryakıt fiyatlarında düşüş beklentisi sürüyor",
-   "s": "Güney Kıbrıs'ta akaryakıt fiyatlarının yılbaşı tatili döneminde ve yeni yılın ilk haftalarında düşmeye devam etmesi bekleniyor.",
-   "p": [
-    "Petrol İstasyonu Sahipleri Birliği Başkan Yardımcısı Hristodulos Hristodulu, perşembe günü yaptığı açıklamada akaryakıt fiyatlarındaki düşüş eğiliminin süreceğini belirtti. Hristodulu, özellikle soğuk hava şartlarının etkili olduğu bu dönemde ısınma amaçlı kullanılan yakıt fiyatlarındaki 20 sentlik düşüşün memnuniyet verici olduğunu ifade etti.",
-    "Yapılan güncel değerlendirmelere göre, motorin fiyatlarında litre başına 12 sent, 95 oktan kurşunsuz benzin fiyatlarında ise 10 sentlik bir gerileme kaydedildi. Hristodulu, benzin ve motorin fiyatlarında önümüzdeki süreçte yeni indirimlerin beklendiğini ancak bu indirimlerin oranını şimdiden kestirmenin zor olduğunu vurguladı.",
-    "Hristodulu, \"Bir yüzde hesaplayamıyoruz ancak geçen yılki seviyelere inmeyi isteriz\" şeklinde konuşarak, fiyatların bir ay içerisinde geçen yılki seviyelere yaklaşabileceği öngörüsünde bulundu. Akaryakıt Fiyat Gözlemevi verilerine göre, perşembe günü itibarıyla motorinin ortalama fiyatı 1,755 Euro, 95 oktan kurşunsuz benzinin ortalama fiyatı 1,455 Euro ve ısınma amaçlı yakıtın ortalama fiyatı ise 1,191 Euro olarak kaydedildi.",
-    "Ülke genelindeki fiyat aralıklarına bakıldığında motorin 1,515 ile 1,942 Euro, 95 oktan benzin 1,389 ile 1,613 Euro, ısınma yakıtı ise 1,129 ile 1,530 Euro arasında değişiyor. Hristodulu, fiyat düşüşlerinin ardından tüketimde bir artış gözlemlendiğini ancak ısınma yakıtı konusunda hane halkının geçen yıla kıyasla hala yüksek olan fiyatlar nedeniyle temkinli davrandığını belirtti.",
-    "Tatil döneminde araç trafiğinin yoğunlaştığına dikkat çeken Hristodulu, insanların uygun hava koşulları ve tatil nedeniyle daha fazla seyahat ettiğini ve bu durumun motorlu taşıt yakıtı tüketimini artırdığını söyledi. Buna rağmen, mevcut fiyatlar geçen yılın aynı dönemiyle kıyaslandığında hala oldukça yüksek seviyelerde seyrediyor.",
-    "Geçen yılın aynı döneminde 95 oktan benzinin litresi yaklaşık 1,33 Euro iken, bu yıl 1,44 Euro seviyesinde bulunuyor. Motorin fiyatı geçen yıl 1,37 Euro iken şu an 1,73 Euro, ısınma yakıtı ise 0,98 Euro iken 1,20 Euro civarında seyrediyor. Hristodulu, piyasa koşullarında fiyatların daha da düşmesi için hala alan bulunduğunu sözlerine ekledi."
-   ],
-   "n": [
-    "Akaryakıt fiyatlarındaki değişimler hane halkının ısınma ve ulaşım bütçelerini doğrudan etkiliyor.",
-    "Fiyatların geçen yılki seviyelere yaklaşıp yaklaşmayacağı, tüketicilerin ekonomik beklentileri açısından önem taşıyor."
-   ],
-   "t": "2026-12-31T13:11:28.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/05/petrol-stations.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-1bn8ntb"
    ]
   }
  ]
