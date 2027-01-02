@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-01T21:34:51.829Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2027-01-02T03:34:57.999Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-1e077c1",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 2 Ocak Cumartesi günü görev yapacak nöbetçi diş hekimleri açıklandı",
+   "s": "Güney Kıbrıs'ta yılbaşı tatili dönemi kapsamında 2 Ocak Cumartesi günü hizmet verecek nöbetçi diş hekimlerinin listesi ve iletişim numaraları paylaşıldı. Acil diş tedavisi ihtiyacı olan vatandaşların Lefkoşa, Limasol ve Baf'taki görevli hekimlere ulaşabileceği bildirildi.",
+   "p": [
+    "Güney Kıbrıs'ta yılbaşı tatilini kapsayan üç günlük dönem doğrultusunda 2 Ocak Cumartesi günü görev yapacak nöbetçi diş hekimlerinin listesi kamuoyuyla paylaşıldı. Yayımlanan bilgilere göre acil diş sağlığı hizmeti sunacak diş hekimleri ve irtibat numaraları belirlendi.",
+    "Lefkoşa'nın güneyinde acil diş tedavisine ihtiyaç duyan kişilerin Stavros Sofokleus'a başvurabileceği kaydedildi. Sofokleus'a 99437361 numaralı telefon üzerinden ulaşılabileceği belirtildi.",
+    "Limasol bölgesinde nöbetçi diş hekimi olarak Mihalis Haralambus görev yapacak. Haralambus'un acil durumlar için paylaşılan iletişim numarasının 99034049 olduğu aktarıldı.",
+    "Baf bölgesinde ise nöbetçi diş hekimliği hizmetini Mihaela Kiriaku üstlenecek. Kiriaku'ya acil sağlık talepleri için 97716320 numaralı telefondan erişilebileceği ifade edildi. Üç günlük nöbet çizelgesinde Lefkoşa için günlük bir farklılık belirtilmezken, diğer kazalar için listede herhangi bir kaydın yer almadığı bildirildi."
+   ],
+   "n": [
+    "Yılbaşı tatilinde acil diş problemi yaşayan vatandaşların doğrudan ulaşabileceği nöbetçi hekimler ve telefon numaraları netleşti.",
+    "Lefkoşa, Limasol ve Baf bölgelerinde kesintisiz diş sağlığı hizmeti sağlanması amaçlanıyor.",
+    "Diğer kazalarda kayıtlı nöbetçi hekim bulunmazken, Lefkoşa için nöbetçi listesinde günlük bir değişiklik yapılmadığı açıklandı."
+   ],
+   "t": "2027-01-02T03:34:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/odontiatroi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1e077c1"
+   ]
+  },
   {
    "id": "gn-k72xa9",
    "kat": "Güney",
@@ -5143,29 +5166,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1tjojjx"
-   ]
-  },
-  {
-   "id": "gn-1v84orj",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta fizik tedavi kısıtlamalarına tepki",
-   "s": "Kıbrıs Hasta Dernekleri Federasyonu (OSAK), Genel Sağlık Sistemi (GeSY) kapsamındaki fizik tedavi seanslarında yapılan kısıtlamaların hastaları iki sınıfa ayıracağını belirterek kararın dondurulmasını istedi.",
-   "p": [
-    "Kıbrıs Hasta Dernekleri Federasyonu (OSAK), Genel Sağlık Sistemi (GeSY) bünyesinde fizik tedavi hizmetlerinde yapılan değişikliklerin hastalar arasında iki farklı sınıf yaratma riski taşıdığı konusunda uyarıda bulundu. Federasyon, Sağlık Sigortası Kurumu'nu (OAY) aldığı kararları derhal askıya almaya ve ilgili hastalarla kapsamlı bir istişare süreci tamamlanana kadar mevcut hizmetleri sürdürmeye çağırdı.",
-    "Örgütlü hasta temsilcileri, OAY'nin kararlarının vatandaşların ek tedavi masraflarını kendi ceplerinden karşılayabilecekleri varsayımı üzerine inşa edilemeyeceğini vurguladı. OSAK, \"Böyle bir yaklaşım, GeSY'nin felsefesine ve temel ilkelerine yabancıdır\" açıklamasını yaparak, sistemin vatandaşların ekonomik durumuna bakılmaksızın sağlık hizmetlerine eşit erişimini sağlamak amacıyla kurulduğunu hatırlattı.",
-    "Federasyon, aksi takdirde tedavi masraflarını karşılayabilenler ile bu imkana sahip olmayan ve tedaviden mahrum kalanlar şeklinde iki farklı hasta grubu oluşacağı uyarısında bulundu. OSAK, yapılan değişikliklerin bildirilme sürecini de eleştirerek, tamamlanmış bir planın çok kısa bir süre içinde sunulmasının gerçek bir istişare anlamına gelmediğini belirtti. \"Hasta temsilcilerinin bilgilendirilmesi, onların onay verdiği anlamına gelmez\" ifadesiyle tepkilerini dile getirdi.",
-    "OSAK, geniş kapsamlı tanı listelerini incelediklerinde önemli farklılıklar tespit ettiklerini ve özellikle nörolojik veya kronik rahatsızlıkları olan çocuk ve yetişkinlerin seans sayılarındaki düşüşten endişe duyduklarını belirtti. Bu hastalar için fizik tedavinin geçici bir ihtiyaç değil, fonksiyonelliği korumak, durumun kötüleşmesini önlemek ve bağımsızlığı sağlamak için vazgeçilmez bir tedavi parçası olduğu vurgulandı.",
-    "Federasyon, ek seans taleplerinin değerlendirilmesi için net kriterler, belirli zaman çizelgeleri ve tedavinin kesintisiz devamını sağlayacak mekanizmaların oluşturulması gerektiğini savundu. Bu unsurlar olmadan ek talep hakkının yeterli bir çözüm sunmadığını belirten OSAK, GeSY kaynaklarının rasyonel yönetimine karşı olmadıklarını ancak kararların şeffaflık, bilimsel gerekçeler ve hasta katılımıyla alınması gerektiğini ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'taki sağlık sisteminde fizik tedaviye erişim kısıtlamalarının hastalar üzerindeki olası olumsuz etkilerini ortaya koymaktadır.",
-    "Sağlık hizmetlerinde eşitlik ilkesinin korunması ve hasta haklarının savunulması açısından kritik bir tartışmayı yansıtmaktadır."
-   ],
-   "t": "2026-12-31T09:02:20.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Physiotherapist-.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1v84orj"
    ]
   }
  ]
