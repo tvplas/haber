@@ -1,7 +1,128 @@
 {
- "guncel": "2027-01-02T03:34:57.999Z",
- "model": "gemini-flash-latest",
+ "guncel": "2027-01-02T04:07:34.556Z",
+ "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1xddmop",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta zehirlenme vakaları için yeni dönem: 1401 hattı devreye girdi",
+   "s": "Güney Kıbrıs'ta zehirlenme şüphesi durumunda vatandaşların 7/24 arayabileceği 1401 Ulusal Zehirlenme Merkezi hizmete girdi.",
+   "p": [
+    "Güney Kıbrıs'ta zehirlenme vakalarına karşı yeni bir dönem başladı. Yılbaşından itibaren vatandaşlar, ilaç, temizlik malzemesi, tarım ilacı, bitki veya mantar zehirlenmeleri ile kimyasal maddelere maruz kalma veya zehirli hayvan ısırıkları gibi durumlarda 1401 numaralı Ulusal Zehirlenme Merkezi'ni arayarak uzman desteği alabiliyor.",
+    "Merkez, Rum Sağlık Bakanlığı'na bağlı Ulusal Ambulans Teşkilatı bünyesinde 7 gün 24 saat esasıyla hizmet veriyor. Dr. Haris Satrazami'nin liderliğinde yürütülen bu hizmet, hem vatandaşlara hem de sağlık profesyonellerine yönelik uzmanlaşmış toksikolojik rehberlik sağlıyor. Zehirlenme şüphesi olan durumlarda, semptomların ortaya çıkması beklenmeden merkezin aranması tavsiye ediliyor.",
+    "Özellikle çocukların ilaç kutularıyla teması gibi durumlarda, ebeveynlerin vakit kaybetmeden 1401'i araması gerektiği vurgulanıyor. Merkez personeli, gerekli bilgileri topladıktan sonra risk değerlendirmesi yaparak vatandaşı evde takip veya en yakın acil servise (TAEP) başvuru konusunda yönlendiriyor. Hayati tehlike arz eden durumlarda ise aynı merkezde bulunan Koordinasyon Merkezi aracılığıyla ambulans sevki sağlanıyor.",
+    "Merkezin hedefleri arasında, tüm Güney Kıbrıs genelinde panzehirlerin (antidot) nerede, ne miktarda bulunduğunu gösteren elektronik bir veri tabanı oluşturmak yer alıyor. Bu sayede, hastanın ihtiyaç duyduğu panzehire en kısa sürede ulaşılması ve zaman kaybının önlenmesi amaçlanıyor. Ayrıca, acil servislerdeki gereksiz yoğunluğun azaltılması ve hastane kaynaklarının daha verimli kullanılması hedefleniyor.",
+    "Merkez, sağlık personeline de tedavi süreçleri, gerekli testler ve panzehir uygulamaları konusunda uzman desteği sunuyor. Acil servislerle ortak bir iletişim protokolü üzerinden çalışacak olan merkez, vakaların klinik seyrini takip ederek risk değerlendirmelerini güncelleyecek. Tedaviye ilişkin nihai karar ise yine hastayı takip eden hekime ait olacak.",
+    "Sistematik veri toplama çalışmalarıyla Güney Kıbrıs'taki zehirlenme nedenlerini incelemeyi hedefleyen merkez, tekrarlayan riskleri belirleyerek önleyici tedbirler geliştirmeyi planlıyor. Bu yapı, aynı zamanda kimyasal ve toksikolojik risklere karşı ulusal hazırlık kapasitesini güçlendiren bir referans noktası olma özelliği taşıyor."
+   ],
+   "n": [
+    "Zehirlenme şüphesi durumunda vakit kaybetmeden 1401 hattı üzerinden uzman görüşü alınması, hayati risklerin erken tespiti için kritik önem taşıyor.",
+    "Merkezin sunduğu panzehir takip sistemi, hastaların doğru tedaviye en hızlı şekilde ulaşmasını sağlayarak tedavi sürecini iyileştiriyor.",
+    "Acil servislerdeki gereksiz başvuruların azaltılması, sağlık sisteminin daha verimli çalışmasına katkı sağlıyor."
+   ],
+   "t": "2027-01-02T04:02:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/1401-Call-.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1xddmop"
+   ]
+  },
+  {
+   "id": "gn-tcsqhk",
+   "kat": "Güney",
+   "b": "Yapay zeka ile iş süreçlerinde verimlilik dönemi",
+   "s": "Güney Kıbrıs'ta bir hizmet grubunda uygulanan yapay zeka destekli otomasyon, dört haftada 236 saatlik iş gücü tasarrufu sağladı.",
+   "p": [
+    "Güney Kıbrıs'ta faaliyet gösteren bir hizmet grubu, iş süreçlerinden sadece birini otomatize ederek dört haftalık bir sürede 236 saatlik iş gücü tasarrufu elde etti. Bir teklif hazırlama sürecinde sağlanan 20 dakikalık zaman kazancı, ayda yüzlerce kez tekrarlanan işlemlerle birleştiğinde toplamda yaklaşık 30 tam iş gününe denk gelen bir verimlilik artışına dönüştü. Söz konusu örnek, yapay zekanın (AI) ve otomasyonun, özellikle tekrarlayan ve personelin vaktini alan işlerdeki potansiyelini gözler önüne seriyor.",
+    "Quantum AI Services kurucusu ve kurumsal kaynak planlama (ERP) danışmanı Panayotis Dionisiu, otomasyona uygun süreçlerin belirlenmesindeki ilk adımın, o işi fiilen yapan çalışanlarla görüşmek olduğunu belirtiyor. Dionisiu, 'Çalışanlara hangi işleri tekrarladıklarını, günde kaç kez yaptıklarını ve her seferinde ne kadar süre harcadıklarını soruyoruz' diyerek, tek başına küçük görünen ancak toplamda büyük maliyet yaratan zaman kayıplarının bu şekilde tespit edildiğini ifade ediyor.",
+    "Başarılı bir otomasyon süreci için teknolojik yetkinlik ile işletme yönetiminin nasıl işlediğine dair derin bilginin birleştirilmesi gerektiğini vurgulayan Dionisiu, Quantum AI Services ekibinin bilişim, yönetim, iş süreci analizi ve ERP sistemleri alanında 20 yılı aşkın deneyime sahip olduğunu belirtiyor. Şirketlerin mevcut sistemlerini değiştirmeden veya yenilemeden otomasyona geçebileceğini savunan Dionisiu, onay mekanizmaları ve iç denetim süreçlerinin korunduğunu, sistem güvenliği ve veri gizliliğinin ise öncelikli olduğunu kaydediyor.",
+    "Dionisiu, otomasyon çözümlerini uygulamak isteyen işletmelerin, sistemin günlük işleyişte neleri değiştirdiğini görmek için mevcut kullanıcılarla doğrudan iletişime geçebileceklerini ifade ediyor. Yapay zeka ve otomasyon olanaklarını keşfetmek isteyen işletmelere, zaman ve maliyet kaybına neden olan tek bir süreçten başlamalarını öneren Dionisiu, kendi sistemleri ve verileri üzerinde beş gün içerisinde pratik sonuçlar sunabildiklerini belirtiyor.",
+    "İşletmeler, 99 491575 numaralı telefondan, pdionysiou@quantumaiservices.co e-posta adresinden veya quantumaiservices.co web sitesi üzerinden Quantum AI Services ile iletişime geçerek süreçlerini optimize etme konusunda destek alabiliyor."
+   ],
+   "n": [
+    "Tekrarlayan iş süreçlerinin otomatize edilmesi, işletmelerde ciddi oranda zaman ve maliyet tasarrufu sağlıyor.",
+    "Mevcut teknolojik altyapıyı değiştirmeden yapay zeka entegrasyonu yapmak, işletmeler için düşük riskli ve hızlı bir dönüşüm imkanı sunuyor.",
+    "Çalışanların günlük iş yükünü hafifleten otomasyon çözümleri, operasyonel verimliliği artırarak iş süreçlerini daha profesyonel hale getiriyor."
+   ],
+   "t": "2027-01-02T04:01:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/1797078738816_ai-maths-shutterstock2572112657.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-tcsqhk"
+   ]
+  },
+  {
+   "id": "gn-font1",
+   "kat": "Güney",
+   "b": "2027 yılında seyahat planlarında yapay zeka dönemi",
+   "s": "Shiji Insights tarafından yapılan araştırmaya göre, 2027 yılında gezginlerin büyük çoğunluğu yapay zekayı planlama aşamasında kullanacak ancak otel seçiminde insan faktörü ve kişiselleştirilmiş hizmet ön planda kalmaya devam edecek.",
+   "p": [
+    "Shiji Insights’ın '2027 Gezgini: Keşifte Dijital, Deneyimle İnsani' başlıklı raporu, GHA DISCOVERY sadakat programına üye 9 bin kişinin katılımıyla gerçekleştirilen araştırmanın sonuçlarını ortaya koydu. Araştırmaya göre, katılımcıların yüzde 80'i seyahat etmeyi kişisel kimliklerinin ayrılmaz bir parçası olarak görüyor. Bu durum, otel işletmelerinin dijital teknolojileri benimserken kişisel hizmet kalitesinden ödün vermemesi gerektiğini gösteriyor.",
+    "Araştırma verilerine göre, 2027 yılında gezginlerin yüzde 81'i seyahatlerini planlarken yapay zeka araçlarından faydalanmayı hedefliyor. Ancak bu teknolojik eğilime rağmen, yapay zekaya duyulan güven sınırlı kalıyor. Katılımcıların sadece yüzde 37'si otel önerileri konusunda yapay zekaya güvenirken, rezervasyon işlemini tamamen yapay zekaya bırakacakların oranı ise sadece yüzde 4 seviyesinde bulunuyor.",
+    "Teknoloji ve karar verme süreci arasındaki bu boşluk, otellerin sunduğu bilgilerin şeffaflığını daha önemli hale getiriyor. Tesis olanakları, oda tipleri, yeme-içme seçenekleri, aile hizmetleri, erişilebilirlik, konum ve iptal politikaları gibi bilgilerin eksiksiz ve güncel olması bekleniyor. Ayrıca, misafirlerin sunduğu gerçek deneyim yorumları, reklam içerikli tanıtımlardan çok daha güvenilir bir kalite göstergesi olarak kabul ediliyor.",
+    "Sadakat programları, otel seçiminde etkili bir faktör olmaya devam ediyor ancak beklentiler değişiyor. Katılımcıların yüzde 91'i güçlü bir sadakat programının otel seçimini etkilediğini belirtirken, yüzde 70'i puan biriktirmek yerine oda yükseltme gibi anlık ayrıcalıkları tercih ediyor. Yüzde 62'lik bir kesim ise geleneksel ödüllerden ziyade kişiselleştirilmiş tanınma ve özel muameleyi önemsiyor.",
+    "Seyahat başarısında otelin rolü oldukça kritik; katılımcıların yüzde 84'ü otelin seyahatin başarısını belirlediğini düşünüyor. Yüzde 76'lık bir kesim, özel bir deneyim için daha fazla ödeme yapmaya hazır olduğunu ifade ederken, yüzde 73'ü standartlaşmış hizmetler yerine kendine has kişiliği olan tesisleri tercih ediyor. Lüks kavramı da değişerek, yüzde 52 oranında yüksek kalite ve detaylara verilen önemle tanımlanıyor.",
+    "Yeme-içme deneyimleri de otel seçiminde belirleyici bir rol oynuyor. Gezginlerin yaklaşık yüzde 40'ı otel bünyesindeki yemek seçeneklerinin tercihlerini etkilediğini belirtiyor. Otelde yemek yeme kararında yüzde 50 ile 'mükemmel kahvaltı' ilk sırada yer alırken, bunu yüzde 36 ile otantik yerel mutfak ve yüzde 24 ile özgün kimliğe sahip restoranlar takip ediyor."
+   ],
+   "n": [
+    "Yapay zekanın seyahat planlamasındaki rolünün artması, otellerin dijitalleşme stratejilerini yeniden şekillendirmesini zorunlu kılıyor.",
+    "Gezginlerin kişiselleştirilmiş hizmet ve özel deneyimlere verdiği değer, otelcilik sektöründe rekabetin odak noktasını değiştiriyor.",
+    "Sadakat programlarının puan odaklı yapıdan, misafir tanıma ve ayrıcalıklı hizmet odaklı yapıya geçişinin önemi vurgulanıyor."
+   ],
+   "t": "2027-01-02T04:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582157/ai_new_size_1127.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-font1"
+   ]
+  },
+  {
+   "id": "gn-g3rniq",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta 2027 yargı takvimi yoğun geçecek",
+   "s": "Güney Kıbrıs'ta 2027 yılı, hem devam eden kritik davaların karara bağlanacağı hem de yeni ceza davalarının gündeme geleceği yoğun bir yargı süreciyle başlıyor.",
+   "p": [
+    "Güney Kıbrıs'ta 2027 yılı, yargı gündeminin oldukça yoğun olduğu bir yıl olarak öne çıkıyor. Yılın ilk aylarından itibaren birçok önemli davanın karara bağlanması veya duruşmaların yeni tanık ifadeleriyle devam etmesi bekleniyor. Hukuk Dairesi'nin bazı dosyalarla ilgili ceza davası açılıp açılmayacağına dair vereceği kararlar da yakından takip ediliyor.",
+    "Yargı takvimindeki ilk önemli gelişmenin Şubat ayı başına kadar yaşanması bekleniyor. Bu kapsamda, 15 kilogram kokain davasında yargılanan Yorgos Hristodulu (Zavrantonas) hakkındaki kararın açıklanması öngörülüyor. Ayrıca iki göz doktorunun alacağı cezalar da yine bu dönemde netleşecek.",
+    "Yıl boyunca devam edecek olan diğer önemli davalar arasında Faidonas'ın yargılandığı süreçler ve cezaeviyle ilgili gizli belgelerin yer aldığı dosyalar bulunuyor. Altın pasaport skandalı, planlı bir cinayet girişimi, tanığı etkilemeye teşebbüs, Thanasis Nikolaou'nun ölümü, Avvakum Manastırı'ndaki olaylar ve Yorgos Kumas ile ilgili davalar da 2027'nin başlıca gündem maddeleri arasında yer alıyor.",
+    "Hukuk Dairesi'nin önündeki dosyalar arasında, Takata hava yastıklarıyla ilgili iddialar ve Sizo-pulos davası da bulunuyor. Bu dosyalarla ilgili yapılacak incelemeler sonucunda, ceza davası açılıp açılmayacağına ve iddianamelerin mahkemelere sunulup sunulmayacağına karar verilecek. Yargı süreci, yılın ilk günlerinden itibaren bu dosyalarla hareketli bir seyir izleyecek."
+   ],
+   "n": [
+    "Toplumu yakından ilgilendiren yolsuzluk, cinayet ve uyuşturucu gibi ciddi suçların yargı süreçleri hakkında bilgi sağlar.",
+    "Hukuk Dairesi'nin alacağı kararların, kamuoyunun merakla beklediği davaların geleceğini belirleyecek olması açısından önem taşır."
+   ],
+   "t": "2027-01-02T04:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582170/shutterstock_1022832448.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-g3rniq"
+   ]
+  },
+  {
+   "id": "gn-vupfur",
+   "kat": "Güney",
+   "b": "Cyprus Seeds: Araştırma laboratuvarlarından pazara uzanan başarı hikayeleri",
+   "s": "Cyprus Seeds, 2026 yılında desteklediği projelerin ticarileşme süreçlerinde önemli mesafe kat ederken, 2027 hedefleri doğrultusunda girişimcilere yönelik yeni destek programlarını duyurdu.",
+   "p": [
+    "Cyprus Seeds bünyesinde 2026 yılında yürütülen dördüncü dönem çalışmaları, araştırmaların ticari değere dönüştürülmesi noktasında somut başarılar getirdi. Program kapsamında desteklenen ekipler; Güney Kıbrıs ve ABD'de müşteri edinme, köprü ve stadyumlarda drone testleri gerçekleştirme ve kanser hastalarının tedaviye yanıtını öngören yapay zeka yazılımları geliştirme gibi önemli aşamaları geride bıraktı.",
+    "Cyprus Seeds Kurucusu ve CEO'su Maria Markidu Yeorgiadu, 2026 yılını oldukça başarılı bir dönem olarak nitelendirerek, 2027 yılında yeni katılımcılar ve iş birlikleriyle etkinin daha da artacağını belirtti. Organizasyon, Avrupa kaynaklı fonlarla finanse edilecek bir dizi proje üzerinde çalışmaya devam ederken, inovasyon alanında iş ortağı arayanlara da çağrıda bulunuyor.",
+    "Dördüncü dönemde yer alan altı projeden biri olan CAT-BRAIN, klinik doktorlarla yaptığı iş birliği sayesinde hem Güney Kıbrıs'ta hem de ABD'de ilk müşterilerine ulaştı. RustAlert ekibi drone teknolojilerini köprü ve stadyumlarda test ederek endüstriyel pilot uygulamalara başlarken, M3Phantom hastanelerle lisans anlaşmaları yapmak üzere görüşmelerini yoğunlaştırdı. Prognostic projesi ise kanser tedavisine yanıtı öngören yapay zeka yazılımını geliştirmek için yeni finansman kaynakları sağladı.",
+    "Avrupa Birliği, BRAINN projesinin uzun COVID etkileri üzerine yaptığı araştırmanın önemini tescil ederek, Avrupa Komisyonu'nun CORDIS portalında bu çalışmayı bir başarı örneği olarak öne çıkardı. Ayrıca, CAT-BRAIN projesinin ticarileşme sürecindeki ilerleyişi de Cyprus Seeds'in inovasyon ekosistemine katkısı olarak vurgulandı. Organizasyon, 23 Kasım'da Londra'da düzenlenen bir etkinlikte, Güney Kıbrıs'ta kayıtlı ve yıkıcı iş modellerine sahip erken aşama girişimcileri destekleyecek beşinci dönemi başlattığını duyurdu.",
+    "Cyprus Seeds, 2026 yılı boyunca PHAETHON ile inovasyon ortağı olarak üç yıllık iş birliğini tamamladı. Nisan ayında MIT Girişimcilik Mentorluk Hizmeti metodolojisine dayanan 'PHAETHON Mentoring of Mentors' programı hayata geçirilirken, Eylül ayında yenilenebilir enerji araştırmacılarına yönelik yoğun bir girişimcilik programı düzenlendi. Ayrıca, genç girişimcileri ve akademisyenleri bir araya getiren 'EMMENA Next Generation Energy Action' girişimi de başarıyla tamamlandı.",
+    "Organizasyon, Kıbrıs Enstitüsü liderliğindeki konsorsiyum tarafından yürütülen ve Eylül ayında tamamlanan Digital Innovation Hub Cyprus (DiGiNN) projesinde de aktif rol oynadı. Güney Kıbrıs'ın ilk Avrupa Dijital İnovasyon Merkezi'nin kurulmasına katkı sağlayan Cyprus Seeds, dört yıllık süreçte girişimleri ve KOBİ'leri yatırımcılarla buluşturdu. Ekim ayında başlayan DiGiNN 2.0 sürecinde de tam katılımla yer alan organizasyon, bağışçılarına ve sponsorlarına sağladıkları destek için teşekkürlerini iletti."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki akademik araştırmaların ticarileşerek ekonomiye kazandırılması sürecini hızlandırıyor.",
+    "Erken aşama girişimciler için mentorluk ve yatırımcı erişimi sağlayarak inovasyon ekosistemini güçlendiriyor.",
+    "Avrupa Birliği fonları ve uluslararası iş birlikleriyle yerel projelerin küresel pazarlara açılmasına olanak tanıyor."
+   ],
+   "t": "2027-01-02T04:00:00.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/Cyprus-robotics-reaches-industry.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-vupfur"
+   ]
+  },
   {
    "id": "gn-1e077c1",
    "kat": "Güney",
@@ -5052,120 +5173,6 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-f2ywsk"
-   ]
-  },
-  {
-   "id": "gn-184dyf2",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta marketlerde bayram alışverişi beklentileri aşıyor",
-   "s": "Güney Kıbrıs'taki marketlerde bayram dönemi hareketliliği geçen yılın seviyelerini yakalarken, yeni indirimlerin yolda olduğu belirtildi.",
-   "p": [
-    "Güney Kıbrıs'ta bayram dönemi alışveriş hareketliliği, marketlerin beklentilerini karşılamaya devam ediyor. Tüketicilerin önümüzdeki günlerdeki alışveriş eğilimine bağlı olarak, piyasadaki hareketliliğin geçen yılki seviyeleri aşması ihtimali üzerinde duruluyor.",
-    "Kıbrıs Marketler Birliği (PASYPE) İcra Sekreteri Hacıadamu, piyasanın genel görünümünün geçen yılın aynı dönemine kıyasla daha iyi olabileceğini öngördüklerini ifade etti. Birlik üyelerinin, tüketicilere sunulan ürünlerin kalitesini ve yeterliliğini sağlamak için son yıllarda sistematik çaba gösterdiğini belirten Hacıadamu, fiyatların da rekabetçi seviyelerde tutulduğunu vurguladı.",
-    "Marketlerin yıl boyunca uyguladığı indirimlere ek olarak, bayram dönemine özel yeni promosyonel faaliyetler de devreye alınıyor. Hacıadamu, bu promosyonların önümüzdeki günlerde daha da artırılabileceğini belirtti. Ayrıca, tedarik zincirinde herhangi bir aksama yaşanmadığı ve ürün yeterliliği konusunda bir sorun bulunmadığı teyit edildi.",
-    "Gıda güvenliği ve hijyen konularına da değinen Hacıadamu, marketlerin gerekli tüm sistemlere sahip olduğunu ve ürünlerin uygunluğunu sağlamak adına yetkili makamlarla iş birliği içinde denetimler yapıldığını kaydetti. Bu süreçlerin, tüketicilerin güvenle alışveriş yapabilmesi için titizlikle yürütüldüğü ifade edildi.",
-    "Yurt dışındaki büyük mağaza zincirlerini hedef alan siber saldırıların ardından, Güney Kıbrıs'taki marketlerin gündeminde siber güvenlik konusu da yer alıyor. Birlik üyeleri, sistemlerini korumak ve olası saldırılara karşı önlem almak amacıyla geçtiğimiz hafta bir dizi görüşme gerçekleştirdi.",
-    "Hacıadamu, \"Hazırlıklı olmak için elimizdeki tüm araçları kullanıyoruz\" diyerek, son yıllarda ileri teknolojilerin benimsendiğini belirtti. Her işletmenin, yetkili makamlarla istişare içinde, siber güvenlik korumasını güçlendirmek için iş ortaklarıyla birlikte mevcut araçları değerlendirdiği açıklandı."
-   ],
-   "n": [
-    "Bayram dönemindeki tüketici eğilimleri ve piyasa hareketliliği, Güney Kıbrıs ekonomisinin genel durumu hakkında önemli veriler sunuyor.",
-    "Marketlerin siber güvenlik önlemlerini artırması, dijital çağda perakende sektörünün güvenliği açısından kritik bir gelişme olarak öne çıkıyor."
-   ],
-   "t": "2026-12-31T09:40:51.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2023/04/iperagores_ID_1331314.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-184dyf2"
-   ]
-  },
-  {
-   "id": "gn-1wp3os4",
-   "kat": "Güney",
-   "b": "Kuzey Kıbrıs'ta rüşvetle suçlanan Başbakanlık Müsteşarı serbest bırakıldı",
-   "s": "Rüşvet ve görevi kötüye kullanma suçlamalarıyla 18 Aralık'ta tutuklanan Başbakanlık Müsteşarı Berhan Ongan, mahkeme kararıyla şartlı tahliye edildi.",
-   "p": [
-    "Kuzey Kıbrıs'ta rüşvet alma ve görevi kötüye kullanma iddialarıyla yürütülen soruşturma kapsamında 18 Aralık tarihinde tutuklanan Başbakanlık Müsteşarı Berhan Ongan, mahkeme tarafından şartlı olarak serbest bırakıldı. Ongan'ın tutukluluk süreci, soruşturmanın selameti açısından mahkeme kararıyla devam ediyordu.",
-    "Serbest bırakılma koşulları kapsamında Ongan'ın 750 bin Türk Lirası (yaklaşık 13 bin 636 Euro) nakit teminat yatırmasına karar verildi. Ayrıca, 5 farklı kişinin imzaladığı 1,5 milyon Türk Lirası (yaklaşık 27 bin 270 Euro) değerinde şahsi kefalet senedi sunuldu.",
-    "Mahkeme, Berhan Ongan hakkında yurt dışına çıkış yasağı getirdi. Sanığın ayrıca haftada bir kez en yakın polis karakoluna giderek imza atması ve adli kontrol şartlarına uyması kararlaştırıldı.",
-    "Berhan Ongan, 18 Aralık'ta gözaltına alınmasının ardından 19 Aralık'ta mahkemeye çıkarılmış ve soruşturma tamamlanana kadar tutuklu kalmasına hükmedilmişti. Ongan'a yöneltilen suçlamalar arasında rüşvet alma, görevi kötüye kullanma, haksız kazanç sağlama (şantaj), kara para aklama ve kamu görevlisi olarak hediye kabul etme gibi ciddi başlıklar yer alıyor.",
-    "Polis tarafından yürütülen soruşturmada, Ongan'ın 2020-2022 yılları arasında Çalışma Bakanlığı'nda görev yaptığı dönemde usulsüzlükler yaptığı iddia edildi. İddialara göre Ongan, bu süreçte 80 bin Türk Lirası (1.454 Euro) ve 4 bin Euro tutarında rüşvet aldı. Ayrıca, rüşvet karşılığında evine klima taktırıldığı da soruşturma dosyasına giren detaylar arasında bulunuyor."
-   ],
-   "n": [
-    "Kamu görevlilerinin karıştığı yolsuzluk iddialarının yargı sürecindeki seyri hakkında bilgi vermektedir.",
-    "Üst düzey bir bürokratın rüşvet ve görevi kötüye kullanma suçlamalarıyla yargılanması, idari şeffaflık açısından önem taşımaktadır."
-   ],
-   "t": "2026-12-31T09:29:52.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/11/AP25297380856251-scaled.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-1wp3os4"
-   ]
-  },
-  {
-   "id": "gn-4nwgum",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta yılbaşı arifesinde Lefkoşa ve Limasol'da elektrik kesintileri yaşandı",
-   "s": "Lefkoşa'nın güneyi ve Limasol'un çeşitli bölgelerinde perşembe sabahı meydana gelen arızalar nedeniyle elektrik kesintileri yaşandı. Bazı bölgelere elektriğin saat 13.30'a kadar verilemeyeceği bildirildi.",
-   "p": [
-    "Güney Kıbrıs'ta perşembe sabahı Lefkoşa ve Limasol'un bazı bölgelerinde elektrik kesintileri meydana geldi. Yaşanan kesintiler nedeniyle bazı evlerin yaklaşık saat 13.30'a kadar yeniden şebekeye bağlanamayacağı kaydedildi.",
-    "Meydana gelen en uzun süreli kesintinin Lefkoşa'nın banliyölerini etkilediği bildirildi. Rum Elektrik İdaresi (EAC) şebekesinde oluşan hasar sebebiyle bu bölgelere sağlanan elektrik akışı saat 10.27 itibarıyla kesildi.",
-    "Kesintiden etkilenen bölgeler arasında Aya Trimitya, Aşağı Deftera ile Lakatamya'ya bağlı Arhangelos ve Antupolis yerleşimleri yer alıyor. Rum Elektrik İdaresi, bu noktalara elektriğin yaklaşık saat 13.30 civarında yeniden verileceğini tahmin ediyor.",
-    "Lefkoşa'da bulunan Likavitos bölgesinin bir kısmı da sabah saat 09.00'dan itibaren elektriksiz kaldı. Limasol'daki Erimi bölgesinde ise saat 08.40'ta ayrı bir arıza meydana geldiği ve buradaki kesintinin öğle saatlerine kadar giderilmesinin beklendiği aktarıldı."
-   ],
-   "n": [
-    "Yılbaşı arifesinde Lefkoşa ve Limasol'daki birçok bölgede yaşanan elektrik kesintileri günlük yaşamı olumsuz etkiledi.",
-    "Rum Elektrik İdaresi şebekesindeki teknik hasarlar nedeniyle bazı yerleşimlerde kesintilerin saat 13.30'a kadar sürmesi öngörülüyor."
-   ],
-   "t": "2026-12-31T09:29:27.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2023/07/EAC.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-4nwgum"
-   ]
-  },
-  {
-   "id": "gn-9gxu90",
-   "kat": "Güney",
-   "b": "Rüşvet soruşturması kapsamında tutuklanan müsteşar serbest bırakıldı",
-   "s": "KKTC'de rüşvet ve görevi kötüye kullanma suçlamalarıyla 18 Aralık'ta tutuklanan Başbakanlık Müsteşarı Berhan Ongan, kefaletle serbest bırakıldı.",
-   "p": [
-    "KKTC'de rüşvet ve görevi kötüye kullanma iddialarıyla yürütülen soruşturma kapsamında 18 Aralık tarihinde gözaltına alınan Başbakanlık Müsteşarı Berhan Ongan, yargı süreci devam ederken şartlı tahliye edildi. Ongan, 19 Aralık'ta çıkarıldığı mahkeme tarafından soruşturma süresince tutuklu kalmasına karar verilmesinin ardından, belirlenen kefalet şartlarını yerine getirerek serbest kaldı.",
-    "Mahkeme tarafından belirlenen şartlar uyarınca Ongan, 750 bin Türk Lirası (yaklaşık 13 bin 636 Euro) nakit teminat yatırdı. Ayrıca beş kişinin kefaletiyle 1,5 milyon Türk Lirası (yaklaşık 27 bin 270 Euro) tutarında şahsi kefalet senedi imzalandı. Serbest bırakılan müsteşara yurt dışına çıkış yasağı getirilirken, haftada bir kez en yakın polis merkezine giderek imza atma zorunluluğu getirildi.",
-    "Berhan Ongan'a yöneltilen suçlamalar arasında rüşvet alma, görevi kötüye kullanma, haksız kazanç sağlama, şantaj, kara para aklama ve kamu görevlisi olarak hediye kabul etme gibi ciddi başlıklar yer alıyor. Polis ekipleri tarafından yürütülen soruşturmada, Ongan'ın 2020-2022 yılları arasında Çalışma Bakanlığı'nda görev yaptığı dönemde usulsüz işlemlere karıştığı öne sürülüyor.",
-    "Polis makamlarının iddialarına göre, Ongan'ın söz konusu dönemde toplamda 80 bin Türk Lirası (1.454 Euro) ve 4 bin Euro tutarında rüşvet aldığı belirtiliyor. Ayrıca, rüşvet karşılığında evine klima sistemi kurulmasını sağladığı da soruşturma dosyasına giren detaylar arasında bulunuyor."
-   ],
-   "n": [
-    "Üst düzey bir bürokratın rüşvet ve yolsuzluk iddialarıyla yargılanması kamuoyunda dikkat çekiyor.",
-    "Soruşturmanın kapsamı, geçmiş dönemdeki bakanlık faaliyetlerine yönelik denetimlerin ciddiyetini gösteriyor."
-   ],
-   "t": "2026-12-31T09:28:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/582006/katexomenh_lefkosia_dikasthrio_katexomena.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-9gxu90"
-   ]
-  },
-  {
-   "id": "gn-1tjojjx",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta 'Putin'in gölge filosu' ile bağlantılı olduğu iddia edilen iş insanı davası",
-   "s": "Güney Kıbrıs'ta faaliyet gösteren Avestra Group Holding ile bağlantılı bir iş insanı, Rusya'ya yönelik AB yaptırımlarını delmekle suçlanıyor.",
-   "p": [
-    "Güney Kıbrıs mahkemelerinde görülen bir dava, Avestra Group Holding isimli şirket üzerinden Avrupa Birliği'nin Rusya'ya yönelik yaptırımlarının ihlal edildiği iddialarını gündeme taşıdı. Şirketin hissedarlarından biri olan ve Yunanistan pasaportu taşıyan Rus iş insanı Roman Spiridonov, Rusya'nın Ukrayna'yı işgalinin ardından uygulanan yaptırımları aşmak amacıyla kurulan şirketler ve tankerlerle bağlantılı olmakla suçlanıyor.",
-    "Dava süreci, şirketin hissedarlarından İgor Berezin'in, diğer yatırımcıların mali çıkarlarına zarar verecek şekilde varlık transferi planladıkları gerekçesiyle yaptığı tasfiye başvurusuyla başladı. Berezin, başvurusunda Avrupa Birliği yaptırımlarının ihlal edildiğine dair ciddi iddialarda bulundu. Mahkeme tarafından atanan kayyum Konstantinos İoannu, hazırladığı raporda Avestra şirketinin yaptırımlara tabi kimyasal ürünlerin sistematik alım ve sevkiyatında yer aldığını ve Avrupa yaptırımlarını ciddi şekilde ihlal ettiğini belirtti.",
-    "Mahkemeye sunulan ve polise de iletilen raporda, Spiridonov'a ait olduğu iddia edilen Dubai merkezli Petroruss DMCC şirketi üzerinde duruluyor. İngiliz basınında yer alan gümrük verilerine göre, bu şirket aracılığıyla 2022 ile 2025 yılları arasında yaklaşık 3,1 milyar sterlin değerinde Rus menşeli petrol ithalatı gerçekleştirildi. Ayrıca, 'Duke of Peace', 'The Sauce', 'Ursus Arctos' ve 'Baltic Star' isimli tankerlerin de iş insanı ile bağlantılı olduğu öne sürülüyor.",
-    "Spiridonov'un mal varlığı ve lüks yaşamı da dikkat çekiyor. 2015 yılında İngiltere'nin Surrey bölgesinde 7,7 milyon sterline on yatak odalı bir malikane satın alan iş insanı, Rusya'nın Ukrayna'yı işgalinden beş ay sonra bu mülkü eşi Elena'ya devretti. Çiftin ayrıca Londra'da, Karayipler'deki Saint Barthelemy adasında ve Monako'daki Palais de la Plage kompleksinde lüks konutlarla bağlantıları olduğu belirtiliyor.",
-    "Roman Spiridonov ve şirketin diğer iki hissedarı, tasfiye talebine karşı çıkarak İgor Berezin'in iddialarını reddediyor. Konuyla ilgili olarak iş insanının avukatları ve Berezin herhangi bir yorum yapmaktan kaçındı. Güney Kıbrıs mahkemelerinde devam eden süreçte henüz iş insanı hakkında kesinleşmiş bir cezai hüküm bulunmuyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta kayıtlı şirketlerin uluslararası yaptırımları delmek için kullanıldığına dair iddiaların yargıya taşınması, ülkenin finansal denetim mekanizmalarının önemini ortaya koyuyor.",
-    "Rusya'ya yönelik yaptırımların uygulanması ve 'gölge filo' faaliyetlerinin takibi, Avrupa Birliği'nin yaptırım politikalarının etkinliği açısından kritik bir örnek teşkil ediyor."
-   ],
-   "t": "2026-12-31T09:20:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/582004/roman_spirintonof.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1tjojjx"
    ]
   }
  ]
