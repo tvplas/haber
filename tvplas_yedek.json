@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-02T18:06:37.151Z",
+ "guncel": "2027-01-02T18:20:27.513Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-py6m0f",
+   "kat": "Güney",
+   "b": "Orta Doğu'daki gelişmeler Baf Havalimanı'ndaki uçuşları etkiledi",
+   "s": "Orta Doğu'da tırmanan gerilim nedeniyle Baf Havalimanı'nda bazı uçuşlar iptal edilirken, Larnaka Havalimanı'ndaki uçuş programı normal seyrinde devam ediyor.",
+   "p": [
+    "Orta Doğu'da yaşanan son gelişmeler, ABD ve İsrail'in İran'a yönelik gerçekleştirdiği bombardımanlar ve Tahran'ın buna verdiği karşılıklar Güney Kıbrıs'taki havalimanlarını etkiledi. Baf Havalimanı'nda bazı uçuşlarda iptaller ve aksamalar yaşanırken, Larnaka Havalimanı'ndaki uçuş programının büyük ölçüde normal seyrinde sürdüğü bildirildi.",
+    "Baf Havalimanı'nda Air Haifa hava yolu şirketinin Hayfa'dan yapılması planlanan uçuşu iptal edildi. Söz konusu uçağın saat 14:35'te iniş yapması, saat 15:15'te ise geri dönüş seferini gerçekleştirmesi bekleniyordu ancak her iki uçuş da gerçekleştirilemedi.",
+    "Baf Havalimanı'ndaki aksamalar sadece Air Haifa ile sınırlı kalmadı. İngiltere'ye gidiş-dönüş seferleri düzenleyen easyJet'in üç uçuşu ile Almanya'dan gelen bir TUI uçuşu da yaşanan gelişmelerden etkilendi. Şu ana kadar Baf Havalimanı'na yönelik başka bir uçuş iptali veya aksaması kaydedilmediği belirtildi.",
+    "Larnaka Havalimanı'nda ise akşam saatlerinde kısa süreli ve münferit aksamalar yaşandı. Yetkili kaynaklar, bu aksamaların saat 17:45 ile 18:00 arasındaki zaman dilimiyle sınırlı kaldığını açıkladı. Havalimanının genel uçuş programında herhangi bir olumsuzluk yaşanmadığı ve operasyonların normal şekilde devam ettiği vurgulandı.",
+    "Baf'taki hava üssünde ise önleyici tedbirler artırıldı. Üsse konuşlandırılan Yunan savaş uçaklarının mürettebatı ve hava savunma birimleri, olası gelişmelere karşı teyakkuz ve hazırlık durumuna geçirildi. Yetkili güçler, Orta Doğu'daki çatışmaların tırmanması nedeniyle bölgedeki gelişmeleri yakından takip etmeye devam ediyor."
+   ],
+   "n": [
+    "Orta Doğu'daki çatışmaların Güney Kıbrıs'taki hava trafiği üzerindeki doğrudan etkilerini ortaya koymaktadır.",
+    "Bölgedeki güvenlik durumu nedeniyle Baf Havalimanı'ndaki operasyonel aksamaların ve alınan askeri önlemlerin güncel durumunu göstermektedir."
+   ],
+   "t": "2027-01-02T18:08:51.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/12/maketa-aeroplano1.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-py6m0f"
+   ]
+  },
   {
    "id": "gn-vtzl8",
    "kat": "Güney",
@@ -5138,32 +5161,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-1gkngy1"
-   ]
-  },
-  {
-   "id": "gh-1vuad42",
-   "kat": "Kıbrıs",
-   "b": "Sibel Siber'den 2027 değerlendirmesi: Zorlu bir dönem bizi bekliyor",
-   "s": "Meclis eski Başkanı Sibel Siber, 2026 yılını acı olaylar ve toplumsal travmalarla geride bırakırken, 2027 yılı için şeffaflık, liyakat ve yasama kalitesinin artırılması çağrısında bulundu.",
-   "p": [
-    "Meclis eski Başkanı Sibel Siber, 2026 yılının olumsuzlukların gölgesinde geçtiğini belirterek, özellikle Filo Jet olayının toplumda derin bir keder ve telafisi imkansız yaralar açtığını ifade etti. Siber, bu kazanın önlenebilir olduğu düşüncesinin yarattığı travmanın yanı sıra, yıl boyunca gündemi meşgul eden usulsüzlük ve yolsuzluk iddialarının toplumsal vicdanı zedelediğini vurguladı.",
-    "2026 yılının son ayındaki erken seçimle değişen iktidarın toplumda yeni bir umut yarattığını belirten Siber, şeffaflık ve hesap verebilirlik ilkelerinin önemine dikkat çekti. Kendi başbakanlığı dönemindeki Bakanlar Kurulu kararlarını kamuoyuyla paylaşma uygulamasını hatırlatan Siber, yeni hükümetin de benzer bir şeffaflık anlayışını sürdürmesinin toplumsal güvenin yeniden tesisi için kritik olduğunu belirtti.",
-    "Kamuda liyakatin önemine değinen Siber, müdür kadrolarının üçlü kararname uygulaması dışında tutulması için yasal düzenleme yapılmasını önerdi. Siyasi tercihlerle yapılan atamaların kurumsal hafızayı yok ettiğini savunan Siber, bu durumun doğrudan yurttaşların yaşam kalitesini ve güvenliğini olumsuz etkilediğini ifade etti.",
-    "Ekonomik göstergelerin 2027 yılının hükümet için zorlu geçeceğine işaret ettiğini söyleyen Siber, kamuda tasarruf tedbirlerinin hayata geçirilmesi gerektiğini belirtti. Halkın alım gücünü yükseltmek ve yaşam maliyetini düşürmek adına uzman isimlerle kapsamlı çalışmalar yürütülmesinin elzem olduğunu dile getirdi.",
-    "Siber, parlamentodaki kadın temsilinin artışından duyduğu memnuniyeti dile getirerek, 2013 yılında Siyasal Partiler Yasası'na eklenen cinsiyet kotasının başarısına dikkat çekti. Kadın milletvekili sayısının 4'ten 14'e yükseldiğini, CTP'deki kadın vekil oranının ise yüzde 44'e ulaştığını belirten Siber, bu gelişmenin yasal düzenlemelerin siyasetteki etkisini kanıtladığını söyledi.",
-    "Yasama kalitesini artırmak için uzmanlardan oluşacak bir Hukuk Komisyonu kurulması gerektiğini yineleyen Siber, Meclis Başkanlığı döneminde hazırlanan ancak yasalaşmayan önerinin yeniden gündeme alınması çağrısında bulundu. Siber, bu komisyonun yasa tasarılarını Anayasa ve evrensel hukuk ilkeleri çerçevesinde inceleyerek yasama sürecine büyük katkı sağlayacağını ifade etti.",
-    "Dünya genelinde savaşların devam etmesi ve uluslararası hukuka olan güvenin sarsılmasına da değinen Siber, 2027 yılı için barış, adalet ve huzur temennisinde bulundu. Siber, tüm halkın yeni yılını kutlayarak sağlık ve mutluluk dileklerini iletti."
-   ],
-   "n": [
-    "Yeni hükümetin şeffaflık ve hesap verebilirlik ilkelerine uyumunun toplumsal güven üzerindeki etkisi.",
-    "Kamuda liyakat ve kurumsal hafızanın korunmasının hizmet kalitesi açısından önemi.",
-    "Yasama kalitesini artıracak Hukuk Komisyonu gibi yapısal reformların hukuk devleti için gerekliliği."
-   ],
-   "t": "2026-12-31T23:11:27.000Z",
-   "g": "https://www.diyaloggazetesi.com/images/haberler/2027/01/2026da_neler_yasandi_2027de_neler_bekliyoruz_h123211_b2f3f.jpg",
-   "gk": "Fotoğraf: Diyalog",
-   "u": [
-    "1vuad42"
    ]
   }
  ]
