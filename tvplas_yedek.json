@@ -1,7 +1,75 @@
 {
- "guncel": "2027-01-02T09:51:50.010Z",
- "model": "gemini-3.1-flash-lite",
+ "guncel": "2027-01-02T10:07:07.962Z",
+ "model": "gemini-flash-latest",
  "haberler": [
+  {
+   "id": "gn-1muu2l2",
+   "kat": "Güney",
+   "b": "Hristodulidis: Güney Kıbrıs askeri çatışmanın hiçbir şekilde parçası değil",
+   "s": "Rum Yönetimi Başkanı Nikos Hristodulidis, bölgedeki askeri çatışmaya hiçbir biçimde dahil olmadıklarını ve birincil hedeflerinin vatandaşların güvenliği olduğunu açıkladı.",
+   "p": [
+    "Rum Yönetimi Başkanı Nikos Hristodulidis, bölgede tırmanan gerilim üzerine toplanan Ulusal Güvenlik Konseyi'nin açılış konuşmasında açıklamalarda bulundu. Hristodulidis, Güney Kıbrıs'ın bölgede süregelen askeri çatışmaya hiçbir surette ve hiçbir biçimde müdahil olmadığını vurguladı.",
+    "Toplantının amacına değinen Hristodulidis, gelişmeleri ve ilk andan itibaren yürürlüğe koydukları tedbirleri değerlendirmek üzere bir araya geldiklerini belirtti. Diplomatik temasların sürdüğünü ifade eden Hristodulidis, kendisinin yabancı liderlerle, Rum Dışişleri Bakanı'nın ise mevkidaşlarıyla sürekli irtibat halinde olduğunu kaydetti.",
+    "Kamuoyunun bilgilendirilmesi konusuna dikkat çeken Hristodulidis, halkın CY-Alert acil uyarı sistemi de dahil olmak üzere yalnızca resmi kaynaklar aracılığıyla düzenli olarak bilgilendirileceğini söyledi. En temel ve öncelikli hedeflerinin toplumun güvenliği ve korunması olduğunu ifade etti.",
+    "Ciddi dezenformasyon ve yanıltıcı bilgi vakaları tespit ettiklerini belirten Rum lider, bu duruma karşı ilk andan itibaren Avrupa Birliği ile temas halinde olduklarını sözlerine ekledi."
+   ],
+   "n": [
+    "Bölgede süren çatışmalar karşısında Güney Kıbrıs'ın tarafsızlık ve müdahil olmama tutumu en üst düzeyde yinelendi.",
+    "Halkın panik yaşamasını önlemek amacıyla yalnızca resmi kanalların ve CY-Alert sisteminin takip edilmesi istendi.",
+    "Tespit edilen yanıltıcı bilgiler ve bilgi kirliliğiyle mücadele için Avrupa Birliği ile koordinasyon sağlandığı açıklandı."
+   ],
+   "t": "2027-01-02T09:57:19.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2027/01/proedriko-nikos-xristodoulidis.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-1muu2l2"
+   ]
+  },
+  {
+   "id": "gn-162rens",
+   "kat": "Güney",
+   "b": "Kombos ile Yerapetritis telefonda görüştü: Fırkateyn teşekkürü",
+   "s": "Rum Dışişleri Bakanı Konstantinos Kombos, Yunan mevkidaşı Yorgo Yerapetritis ile bölgedeki güvenlik durumunu ele alan bir telefon görüşmesi gerçekleştirdi. Kombos, Atina'nın gönderdiği fırkateyn ve gösterdiği dayanışma için teşekkür etti.",
+   "p": [
+    "Rum Dışişleri Bakanı Konstantinos Kombos, Yunanistan Dışişleri Bakanı Yorgo Yerapetritis ile bir telefon görüşmesi gerçekleştirdi. Görüşmede, bölgedeki son gelişmeler ve bölgenin güvenlik durumu kapsamlı biçimde ele alındı.",
+    "Kombos, kişisel sosyal medya hesabı X üzerinden yaptığı paylaşımda, Yunanistan'ın Güney Kıbrıs ile sergilediği tam dayanışma için teşekkürlerini iletti. Bakan, özellikle 'Nearhos' fırkateyninin bölgeye gönderilmesinden duyduğu memnuniyeti kaydetti.",
+    "Yunanistan Dışişleri Bakanlığı tarafından aktarılan bilgilere göre ise Yunanistan Dışişleri Bakanı Yorgo Yerapetritis, görüşme esnasında Güney Kıbrıs'a yönelik eksiksiz dayanışmalarını vurguladı.",
+    "Yerapetritis ayrıca, bahse konu dayanışmanın bir göstergesi olarak görevlendirilen 'Nearhos' fırkateyninin intikali ve misyonu hakkında mevkidaşına doğrudan bilgilendirmede bulundu."
+   ],
+   "n": [
+    "Yunanistan, Doğu Akdeniz'deki güvenlik gelişmeleri doğrultusunda Güney Kıbrıs'a 'Nearhos' fırkateynini konuşlandırarak askerî desteğini gösterdi.",
+    "İki ülkenin dışişleri bakanları bölgedeki son durum ve güvenlik risklerine karşı ortak diplomasi ve koordinasyonu sürdürüyor."
+   ],
+   "t": "2027-01-02T09:51:57.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2027/01/kompos.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-162rens"
+   ]
+  },
+  {
+   "id": "gn-f8vyij",
+   "kat": "Güney",
+   "b": "Larnaka'da güvenlik önlemleri artırıldı: Devriyeler ve sabit nöbetler sıklaştırıldı",
+   "s": "Rum Polisi, organize suç ve terör tehditlerine karşı Larnaka genelinde sabit nöbetler ve artırılmış devriyelerle güvenlik seviyesini yükseltti.",
+   "p": [
+    "Güney Kıbrıs'ın Larnaka kentinde Rum Polisi yüksek alarm durumuna geçti. Güvenlik güçleri, organize suçların önlenmesi ve terörle mücadele hedefleri doğrultusunda kapsamlı tedbirler uygulamaya başladı.",
+    "Alınan güvenlik kararları çerçevesinde hem sabit nöbet noktaları devreye sokuldu hem de bölgedeki motorize devriye sayıları belirgin biçimde artırıldı. Ekipler stratejik noktalarda denetimlerini sıklaştırdı.",
+    "Larnaka kent merkezinin yanı sıra kazanın kırsal ve çevre bölgelerinde de devriye faaliyetleri takviye edildi. Güvenlik birimlerinin sahadaki varlığı hem sabit hem de hareketli ekiplerle güçlendirildi.",
+    "Yürürlüğe konulan bu tedbirlerin, olası tehditlerin erkenden önlenmesini ve bertaraf edilmesini amaçladığı bildirildi. Önlemler kapsamında bölgedeki yabancı çıkarlar ile kritik altyapı tesislerinin güvenliğine özel önem veriliyor."
+   ],
+   "n": [
+    "Larnaka genelinde organize suç ve olası terör tehditlerine karşı güvenlik alarmı verildi.",
+    "Kritik altyapı tesisleri ile yabancı çıkarların bulunduğu noktalar koruma altına alındı.",
+    "Kentte ve kazaya bağlı bölgelerde polis devriyeleri takviye edilerek denetimler artırıldı."
+   ],
+   "t": "2027-01-02T09:44:43.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/07/astinomia-peripoliko.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-f8vyij"
+   ]
+  },
   {
    "id": "gn-u90vdx",
    "kat": "Güney",
@@ -5075,80 +5143,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-6a9j61"
-   ]
-  },
-  {
-   "id": "gh-1tvl5bk",
-   "kat": "Kıbrıs",
-   "b": "Lefkoşa'daki ölümlü trafik kazasında sürücüye 6 gün ek tutukluluk",
-   "s": "Lefkoşa'da meydana gelen ölümlü kazanın ardından mahkemeye çıkarılan sürücü Ö.F.E. hakkında 6 günlük tutukluluk kararı verildi.",
-   "p": [
-    "Lefkoşa'da Dr. Fazıl Küçük Bulvarı üzerinde meydana gelen ve bir kişinin hayatını kaybettiği trafik kazasıyla ilgili soruşturma devam ediyor. Kazanın ardından gözaltına alınan sürücü Ö.F.E., bugün hakim karşısına çıkarıldı.",
-    "Mahkemede olayla ilgili detayları aktaran polis memuru Habib Çoktan, 29 Aralık 2026 tarihinde saat 22.50 sıralarında yaşanan kazayı anlattı. Bülent Polat yönetimindeki JJ 118 plakalı pickup aracın, doğu istikametine seyrettiği sırada Honda Kavşağı Trafik Işıklarına geldiğinde, önünde seyreden Ö.F.E. yönetimindeki ZVM 895 plakalı araca çarptığı belirtildi.",
-    "Çarpışma sonucunda JJ 118 plakalı araç sürücüsü 56 yaşındaki Bülent Polat'ın olay yerinde yaşamını yitirdiği ifade edildi. Polis, 30 Aralık tarihinde incelenen kamera görüntülerinde, zanlı Ö.F.E.'nin trafik ışıklarında yeşil ışık yanmasına rağmen akışa uyum sağlamayarak trafiği tehlikeye attığının tespit edildiğini vurguladı.",
-    "Bülent Polat'ın yapılan otopsisinde ölüm nedeninin trafik kazasına bağlı hava yastığı kapsülünün yaralanması, büyük damar yaralanması ve dış kanama olduğu belirlendi. Polis memuru, kazaya karışan araçtaki hava yastığının Takata marka olduğunun Makine Mühendisleri Odası tarafından doğrulandığını kaydetti.",
-    "Soruşturmanın henüz tamamlanmadığını belirten polis, incelenmesi gereken kamera kayıtları olduğunu, zanlının göz muayenesinden geçirileceğini ve gönüllü ifadesinin alınacağını bildirdi. Ayrıca iki araç arasındaki mesafenin tespiti ve iz incelemeleri için zaman gerektiğini ifade eden polis, zanlının 6 gün süreyle tutuklu kalmasını talep etti.",
-    "Huzurundaki şahadeti değerlendiren Yargıç Gizem Erciyas, soruşturmanın selameti açısından zanlı Ö.F.E.'nin 6 gün süreyle poliste tutuklu kalmasına emir verdi."
-   ],
-   "n": [
-    "Trafik kazasında hayatını kaybeden Bülent Polat'ın ölümüne ilişkin hukuki süreç başlatıldı.",
-    "Kaza sonrası yapılan incelemelerde, araçtaki hava yastığı markasının (Takata) teknik detayları soruşturma dosyasına girdi.",
-    "Zanlının trafik ışıklarındaki sürüş davranışının kazadaki rolü yargı sürecinde kritik bir delil olarak değerlendiriliyor."
-   ],
-   "t": "2026-12-31T14:09:00.000Z",
-   "g": "https://kibrismansetcom.teimg.com/crop/1280x720/kibrismanset-com/uploads/2026/12/mahkeme-takata-kaza-3.JPG",
-   "gk": "Fotoğraf: Kıbrıs Manşet",
-   "u": [
-    "1tvl5bk"
-   ]
-  },
-  {
-   "id": "gh-18fno7e",
-   "kat": "Kıbrıs",
-   "b": "Şahali'den yeni yıl mesajı: Siyasi eşitlik ve kalıcı barış vurgusu",
-   "s": "Şahali, yeni yılda Kıbrıs Türk halkının haklarını koruma ve bölgede barışı tesis etme konusundaki kararlılıklarını yineledi.",
-   "p": [
-    "Küresel çapta derinleşen siyasi, ekonomik ve insani krizlerin yanı sıra bölgesel çatışmaların uluslararası istikrarı tehdit ettiğine dikkat çeken Şahali, diplomasinin ve uluslararası hukukun önemine vurgu yaptı. Çok taraflı iş birliklerinin bu süreçteki kritik rolünün bir kez daha belirginleştiğini ifade etti.",
-    "Yeni yılda Kıbrıs Türk halkının çıkarlarını korumak ve uluslararası alandaki konumunu güçlendirmek için çalışacaklarını belirten Şahali, dünyayla bütünleşmenin önündeki engelleri aşma hedeflerini yineledi. Kıbrıs meselesinde siyasi eşitliği temel alan, adil, kapsamlı ve kalıcı bir çözüme ulaşma iradesini kararlılıkla sürdüreceklerini kaydetti.",
-    "Şahali, Kıbrıs ve Doğu Akdeniz bölgesinin bir gerilim alanı olmaktan çıkarılıp barış, güvenlik ve karşılıklı saygıya dayalı bir iş birliği coğrafyasına dönüşmesi için diplomasinin tüm imkanlarını kullanacaklarını belirtti. Hak ve çıkarların kesintisiz bir çabayla savunulacağını vurgulayan Şahali, uluslararası gelişmeleri doğru okuyan, diyalog kanallarını açık tutan, ilkeli ve tutarlı bir duruş sergileyeceklerini ifade etti.",
-    "Kıbrıs Türk halkının uluslararası toplumun eşit ve saygın bir parçası olarak hak ettiği yeri almasının tarihsel bir sorumluluk olduğunu belirten Şahali, 2027 yılında da halkın geleceğini güvence altına almak için çalışacaklarını söyledi. Uluslararası ilişkileri geliştirmek ve küresel barışa katkı sağlamak öncelikli hedefleri arasında yer alıyor.",
-    "Yeni yılın savaşların ve çatışmaların sona erdiği, insan onurunun ve hukukun üstünlüğünün gözetildiği bir yıl olması temennisinde bulunan Şahali, halklar arasında diyalog ve dayanışmanın güçlenmesini diledi. Şahali, Kıbrıs Türk halkının, adadaki tüm insanların ve dünya halklarının yeni yılını kutlayarak sağlık, huzur, refah ve barış dileklerini iletti."
-   ],
-   "n": [
-    "Kıbrıs Türk tarafının çözüm sürecindeki güncel diplomatik duruşunu ve önceliklerini yansıtmaktadır.",
-    "Bölgesel istikrar ve Doğu Akdeniz'deki gerilimin yönetilmesine dair stratejik bir bakış açısı sunmaktadır.",
-    "Uluslararası hukuk ve siyasi eşitlik temelinde yürütülecek dış politika hedeflerine dair önemli ipuçları içermektedir."
-   ],
-   "t": "2026-12-31T13:59:00.000Z",
-   "g": "https://www.kibrishaberci.com/wp-content/uploads/2026/12/c71adf8e-4731-4b1a-8c1e-e2c4a4ab7881.png",
-   "gk": "Fotoğraf: Kıbrıs Haberci",
-   "u": [
-    "18fno7e"
-   ]
-  },
-  {
-   "id": "gn-c964z1",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs merkezli şirket Rusya'ya yönelik yaptırımları delmekle suçlanıyor",
-   "s": "Limasol merkezli Avestra Group Holding Ltd'nin ortaklarından Roman Spiridonov'un, Rusya'nın 'gölge filosu' aracılığıyla AB yaptırımlarını ihlal ettiği iddia ediliyor.",
-   "p": [
-    "Güney Kıbrıs'ta faaliyet gösteren Avestra Group Holding Ltd isimli şirket, Avrupa Birliği yaptırımlarının delinmesiyle ilgili ciddi iddiaların merkezinde yer alıyor. Limasol'da kayıtlı olan ve dört eşit hissedarı bulunan şirketin ortaklarından Rus iş insanı Roman Spiridonov, Rusya'nın 'gölge filosu' üzerinden uluslararası yaptırımları aşarak petrol ve kimyasal ürün ihracatının devamlılığını sağlamakla suçlanıyor.",
-    "Mahkeme tarafından atanan kayyum Konstantinos İoannu, şirketin faaliyetlerine ilişkin yürüttüğü incelemeler sonucunda hazırladığı raporda, Avestra'nın 'AB yaptırımlarının çok sayıda, ciddi ve kasıtlı ihlallerine' karıştığı sonucuna vardı. Güney Kıbrıs mahkemesine sunulan ve polise de iletilen bu raporda, Rusya kaynaklı kısıtlı kimyasal ürünlerin sistematik bir şekilde satın alınması ve taşınması süreçlerine dair iddialar yer alıyor.",
-    "Söz konusu hukuki süreç, şirket hissedarları arasındaki bir anlaşmazlık üzerine başladı. Diğer ortaklardan İgor Berezin, diğer yatırımcıların kendi finansal payını zayıflatacak şekilde varlıkları kaçırmayı planladığını öne sürerek şirketin tasfiye edilmesini talep etti. Berezin ayrıca, şirketin AB yaptırımlarını ihlal ettiğini de iddialarına ekledi.",
-    "Yunanistan vatandaşlığı da bulunan Roman Spiridonov ve diğer iki hissedar, tasfiye talebine karşı çıkarak kendilerine yöneltilen tüm suçlamaları reddediyor. Şu an için Spiridonov hakkında kesinleşmiş bir ceza hükmü bulunmuyor; hukuki süreç Güney Kıbrıs mahkemelerinde devam ediyor ve taraflar arasındaki anlaşmazlık çözülmeyi bekliyor.",
-    "Soruşturma kapsamında incelenen nakliye kayıtları, Spiridonov'u Dubai merkezli bir ticaret şirketi olan Petroruss Dmcc ile de ilişkilendiriyor. Gümrük kayıtlarına göre, Petroruss şirketinin 2022 ile 2025 yılları arasında yaklaşık 3,1 milyar sterlin (3,72 milyar avro) değerinde Rus menşeli petrol ithalatı gerçekleştirdiği belirtiliyor.",
-    "Rusya'nın 'gölge filosu', G7 ülkeleri ve AB'nin 2022'de Ukrayna'nın işgali sonrasında uygulamaya koyduğu ham petrol fiyat tavanı yaptırımlarını aşmak için kurduğu yüzlerce gemilik bir ağdan oluşuyor. Bu ağ, karmaşık mülkiyet yapıları, kolay bayrak kullanımı, gemiden gemiye transferler ve transponder cihazlarının kapatılması gibi yöntemlerle kargonun menşeini gizleyerek yaptırımlardan kaçınmayı hedefliyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın uluslararası yaptırımların uygulanmasındaki rolüne dair önemli bir hukuki süreci temsil ediyor.",
-    "Rusya'nın yaptırımları aşmak için kullandığı 'gölge filo' yöntemlerinin işleyişine dair somut veriler sunuyor.",
-    "AB yaptırımlarının ihlali durumunda şirketlerin ve hissedarların karşılaşabileceği hukuki riskleri gözler önüne seriyor."
-   ],
-   "t": "2026-12-31T13:57:27.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/10/Limassol-port-where-plans-to-introduce-shore-side-electricity-for-berthed-vessels-are-progressing-through-technical-studies-while-grid-connection-and-construction-funding-remain-outstanding.jpeg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-c964z1"
    ]
   }
  ]
