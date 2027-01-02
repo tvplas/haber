@@ -1,7 +1,82 @@
 {
- "guncel": "2027-01-02T11:51:50.936Z",
+ "guncel": "2027-01-02T12:08:15.167Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-gwtv5m",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'tan İsrail ve BAE'deki vatandaşlarına güvenlik uyarısı",
+   "s": "Güney Kıbrıs'ın Tel Aviv ve Abu Dabi büyükelçilikleri, bölgedeki güvenlik durumu nedeniyle vatandaşlarına seyahat kısıtlamaları ve dikkatli olma çağrısında bulundu.",
+   "p": [
+    "Güney Kıbrıs'ın Tel Aviv ve Abu Dabi'deki büyükelçilikleri, Orta Doğu ve Körfez bölgesindeki güvenlik durumu nedeniyle bölgede bulunan Kıbrıslı vatandaşlar için yeni güvenlik talimatları yayımladı. Her iki temsilcilik de vatandaşlara artan risklere karşı dikkatli olmalarını ve hareketlerini kısıtlamalarını tavsiye etti.",
+    "Tel Aviv'deki Büyükelçilik, İsrail'deki vatandaşlarını tetikte olmaya, zorunlu olmayan seyahatlerden kaçınmaya ve her an bir sığınağa veya güvenli alana erişim sağlayabilecek şekilde hareket etmeye çağırdı. Vatandaşların İsrailli yetkililerin ve 'Home Front Command' biriminin oref.org.il/eng adresindeki talimatlarına harfiyen uymaları gerektiği vurgulandı.",
+    "Dışişleri Bakanlığı'nın İsrail'e yönelik tüm seyahatlerin önlenmesine dair mevcut uyarısını hatırlatan büyükelçilik, ülkede bulunan veya geçici olarak kalan vatandaşların connect2cy.gov.cy adresi üzerinden 'Connect2CY' platformuna kayıt yaptırmalarını veya bilgilerini güncellemelerini istedi. Acil durumlarda mesai saatleri içerisinde +972 3 927 3007 ve +972 3 927 3000, mesai saatleri dışında ise +972 54 8608603, +972 54 6770221 ve +972 54 8874433 numaralı hatlardan iletişime geçilebileceği belirtildi.",
+    "Abu Dabi'deki Büyükelçilik ise Birleşik Arap Emirlikleri'nde bulunan vatandaşlarına, bölgedeki gerilimin tırmanması nedeniyle ülkeye yönelik tüm seyahatlerden kaçınmaları tavsiyesinde bulundu. Halihazırda BAE'de bulunan vatandaşların yerel makamların talimatlarına uymaları, kapalı alanlarda kalmaları ve resmi kaynakları takip etmeleri istendi.",
+    "Vatandaşların hareketlerini sadece zorunlu hallerle sınırlandırmaları, askeri tesislerden, hassas altyapılardan ve kalabalık yerlerden uzak durmaları gerektiği ifade edildi. Uçuşlarla ilgili değişiklik veya iptaller için doğrudan havayolu şirketleriyle iletişime geçilmesi ve güvenlik olaylarına dair fotoğraf veya video paylaşılmaması konusunda uyarı yapıldı.",
+    "Abu Dabi Büyükelçiliği ile iletişime geçmek isteyen vatandaşların abudhabiconsulate@mfa.gov.cy ve abudhabiembassy@mfa.gov.cy e-posta adreslerini kullanabilecekleri bildirildi. Büyükelçilikler, gelişmeleri yakından takip ettiklerini ve gerektiğinde yeni bilgilendirmeler yapacaklarını duyurdu."
+   ],
+   "n": [
+    "Bölgedeki güvenlik risklerinin artması nedeniyle Kıbrıslı vatandaşların can güvenliğini korumayı amaçlayan resmi bir uyarıdır.",
+    "Vatandaşların acil durumlarda ulaşabilecekleri iletişim kanalları ve uymaları gereken güvenlik protokolleri hakkında güncel bilgiler içermektedir."
+   ],
+   "t": "2027-01-02T12:04:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582551/ypeks_1.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-gwtv5m"
+   ]
+  },
+  {
+   "id": "gn-1s8tgck",
+   "kat": "Güney",
+   "b": "Akrotiri üzerinde savaş uçağı hareketliliği",
+   "s": "Cumartesi günü öğle saatlerinde Akrotiri üzerinde uçan bir savaş uçağı İngiliz Üsleri'ne iniş yaptı. Bölgedeki hareketlilik, sabah saatlerinde yaşanan füze tehdidi alarmlarının ardından arttı.",
+   "p": [
+    "Cumartesi günü öğle saatlerinde bir savaş uçağı Akrotiri üzerinde uçuş gerçekleştirdi ve ardından İngiliz Üsleri'ne iniş yaptı. Bu uçuş, sabah saatlerinde yaşanan üç ayrı alarmın ardından bölgede gözlenen yoğun hareketliliğin bir parçası olarak kaydedildi.",
+    "Sabah saatlerinde İngiliz Üsleri'nde çalışan personele füze tehdidi ve hava saldırısı uyarıları içeren mesajlar iletildi. Ayrıca Limasol'da yaşayan vatandaşlara iki adet Cy-Alert (Kıbrıs Uyarı Sistemi) mesajı gönderildi.",
+    "Yaşanan alarm durumunun, üç İran füzesinin tespit edilmesinden kaynaklandığı belirtildi. Füzelerin hedefinin Güney Kıbrıs olmadığı değerlendirilirken, batı yönüne doğru hareket ettikleri ve ikisinin denize düştüğü, üçüncüsünün ise havada imha edildiği açıklandı.",
+    "Orta Doğu'daki gerilimin tırmanması üzerine Milli Güvenlik Konseyi toplandı. Toplantı sonrası açıklama yapan Rum Savunma Bakanı Vasilis Palmas, hükümetin gerekli görülen yerlerde güvenlik önlemlerini artıracağını duyurdu.",
+    "Bakan Palmas, Akrotiri'deki İngiliz Üsleri çevresinde yaşayan halkın endişe duymasının normal olduğunu ifade etti. Palmas, \"İngiliz Üsleri ile sürekli temas ve koordinasyon halindeyiz; çevremizde neler olup bittiğini anlamak için en üst düzeyde bilgi alışverişinde bulunmaya çalışıyoruz\" dedi.",
+    "Konuya ilişkin değerlendirmelerde bulunan Kostas Fitiris ise iç güvenlik önlemlerinin alındığını belirtti. Fitiris, \"Polis, daha fazla gözetim ve hazırlıklı olmak adına tüm önlemleri aldı; ancak önceki seferde olduğu gibi riski şu an için yüksek olarak değerlendirmiyoruz. Şu anda yaptığımız çalışmalar bu yöndedir\" şeklinde konuştu."
+   ],
+   "n": [
+    "Bölgedeki füze hareketliliği ve hava savunma alarmlarının halk üzerindeki güvenlik etkisini yansıtmaktadır.",
+    "Rum Yönetimi'nin İngiliz Üsleri ile yürüttüğü koordinasyon ve güvenlik stratejisi hakkında bilgi vermektedir.",
+    "Orta Doğu'daki çatışmaların Güney Kıbrıs'ın güvenlik algısı üzerindeki yansımalarını ortaya koymaktadır."
+   ],
+   "t": "2027-01-02T11:52:17.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2027/01/Screenshot-2027-01-02-134815.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1s8tgck"
+   ]
+  },
+  {
+   "id": "gn-1sju5qt",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs yakınlarında üç balistik füze tespit edildi",
+   "s": "Rum Yönetimi Savunma Bakanı Vasilis Palmas, İran'dan ateşlenen üç balistik füzenin Güney Kıbrıs yakınlarındaki genel bölgede tespit edildiğini açıkladı.",
+   "p": [
+    "Rum Yönetimi Savunma Bakanı Vasilis Palmas, Cumartesi günü yaptığı açıklamada, İran'dan batı yönüne doğru ateşlenen toplam üç balistik füzenin Güney Kıbrıs yakınlarındaki genel bölgede tespit edildiğini doğruladı. Bu açıklama, günün erken saatlerinde Limasol'da yayınlanan güvenlik uyarılarının temel nedenini de netleştirmiş oldu.",
+    "Ulusal Güvenlik Konseyi'nin acil toplantısının ardından konuşan Palmas, \"Genel bölgede üç balistik füze olduğuna dair bilgi vardı. Gelen bilgilere göre, füzelerden ikisinin denize düştüğü, birinin ise engellendiği ortaya çıktı\" ifadelerini kullandı. Bakan, bu gelişmenin ardından güvenlik önlemlerinin alındığını belirtti.",
+    "Adalet Bakanı Kostas Fitiris ise bir füzenin batıya doğru ilerlemesinin, Güney Kıbrıs'ın hedef alındığı anlamına gelmediğini vurguladı. Fitiris, \"Ancak tedbirli olmak gerekiyor ve İngiliz üsleri, Güney Kıbrıs'ın hedef olduğu doğrulanmamış olsa da gerekli önlemleri aldı\" şeklinde konuştu.",
+    "Güney Kıbrıs'ta risk seviyesinin düşük olduğuna inandığını belirten Fitiris, buna rağmen iç güvenlik konusunda gerekli tüm tedbirlerin alındığını kaydetti. Savunma Bakanı Palmas da olumsuz bir durum yaşanmaması temennisinde bulunarak, güvenliği en üst düzeyde sağlamak için proaktif davranma görevleri olduğunu dile getirdi.",
+    "Rum hükümetinin İngiliz üsleriyle sürekli iletişim ve koordinasyon halinde olduğunu belirten Palmas, \"Başkanın da dahil olduğu çok üst düzeyde bilgi alışverişinde bulunuyoruz. Çevremizde neler olup bittiğinin farkındayız\" dedi. Cumartesi sabahı Limasol ve çevresindeki vatandaşlara, bölgedeki gerilim nedeniyle iki farklı elektronik uyarı gönderilmişti.",
+    "İlk uyarı, sabah saat 06.30'dan kısa bir süre önce Rum Yönetimi'nin CY Alert sistemi aracılığıyla \"güvenlik tehdidi\" gerekçesiyle yapıldı. Yaklaşık üç saat sonra ise İngiliz üslerinin uyarı sistemi, Ağrotur bölgesi için \"gelen füze\" uyarısı yayınladı; her iki uyarının ardından kısa süre içinde \"tehlike geçti\" mesajı paylaşıldı.",
+    "Kıbrıs Türk lideri Tufan Erhürman ise Türk kuvvetlerinden aldığı bilgiler doğrultusunda, adaya yönelik herhangi bir saldırı olmadığını belirtti. Erhürman, \"Askeri makamlarımızla iletişim halindeyiz. Şu ana kadar adaya yönelik herhangi bir hava saldırısı rapor edilmedi. Şu an için bir tehdit bulunmuyor\" açıklamasında bulundu."
+   ],
+   "n": [
+    "Bölgedeki füze hareketliliği, Güney Kıbrıs'taki güvenlik protokollerinin devreye girmesine ve halkın uyarılmasına neden oldu.",
+    "Rum Yönetimi ve İngiliz üsleri arasındaki koordinasyon, adanın güvenlik stratejisi açısından kritik bir öneme sahip.",
+    "Resmi makamların açıklamaları, bölgedeki gerilimin ada üzerindeki olası etkilerine dair kamuoyunu bilgilendirme amacı taşıyor."
+   ],
+   "t": "2027-01-02T11:52:06.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/06/palmas-44.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1sju5qt"
+   ]
+  },
   {
    "id": "gn-1rukzj8",
    "kat": "Güney",
@@ -5077,76 +5152,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-hbgco1"
-   ]
-  },
-  {
-   "id": "gn-1ojh0p7",
-   "kat": "Güney",
-   "b": "Tufan Erhürman'dan 2027 mesajı: Sorunları değil çözümleri konuşmalıyız",
-   "s": "Tufan Erhürman, 2027 yılının Kıbrıslı Türkler için bilimden ekonomiye her alanda bir yeniden doğuş yılı olması temennisinde bulundu.",
-   "p": [
-    "Tufan Erhürman, yeni yıl vesilesiyle yayımladığı mesajında 2027 yılının Kıbrıslı Türkler için bilim, kültür, sanat, spor ve ekonomi gibi pek çok alanda bir \"yeniden doğuş\" dönemi başlatmasını diledi. Erhürman, toplumsal ilerlemenin ancak kolektif bir çabayla mümkün olabileceğini vurguladı.",
-    "Mesajında karamsar görüşlerin terk edilmesi gerektiğini belirten Erhürman, \"Bu ülkede hiçbir şey değişmez\" veya \"yapamayız\" gibi anlayışların geride bırakılması gerektiğini ifade etti. \"Yapabiliriz ve daha da önemlisi, birçok şeyi değiştirmek zorundayız. Başka yolumuz yok\" diyerek değişimin bir zorunluluk olduğunu dile getirdi.",
-    "Erhürman, hedeflenen değişimin kolay olmayacağını ve engellerin bir günde aşılamayacağını kabul etti. Bu sürecin sabır, soğukkanlılık, dayanışma ve kararlılık gerektirdiğini belirten Erhürman, karşılaşılan her türlü zorluğun bu ilkelerle tek tek aşılması gerektiğini vurguladı.",
-    "Geçmiş nesillere karşı bir borç, çocuklara ve gençlere karşı ise bir sorumluluk taşıdıklarını hatırlatan Erhürman, öfke veya nefret yerine sevgiyle hareket edeceklerini belirtti. \"Bu topraklara, çocuklarımıza ve bu ülkenin insanlarına duyduğumuz derin sevgiyle beslenmeye devam edeceğiz\" ifadelerini kullandı.",
-    "2027 yılının gençlerin dünyayla buluştuğu, çatışma yerine barış yolunun döşendiği bir yıl olmasını dileyen Erhürman, sadece temennilerin yeterli olmadığını belirtti. Erhürman, \"2027'de hep birlikte daha fazla çalışacağız\" diyerek kolektif mücadele çağrısını yineledi."
-   ],
-   "n": [
-    "Siyasetin geleceğe yönelik vizyonunu ve toplumsal beklentileri yansıtması açısından önem taşımaktadır.",
-    "Kıbrıs Türk toplumunun ekonomik ve sosyal kalkınma hedeflerine dair bir perspektif sunmaktadır."
-   ],
-   "t": "2026-12-31T15:39:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/582178/toyfan_erkhioyrman.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1ojh0p7"
-   ]
-  },
-  {
-   "id": "gn-11rz9m",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta hava durumu: Yüksek kesimlerde sıcaklık sıfıra düşüyor",
-   "s": "Güney Kıbrıs'ta etkili olan yüksek basınç sistemi nedeniyle yılbaşı gecesi dağlık bölgelerde sıcaklık sıfır dereceye kadar gerileyecek.",
-   "p": [
-    "Güney Kıbrıs genelinde etkisini sürdüren yüksek basınç sistemi, hava koşullarını belirlemeye devam ediyor. Bu gece hava genel olarak açık seyredecek olsa da yer yer geçici bulutlanmalar görülecek. Rüzgarların kademeli olarak hafifleyerek 3 bofor şiddetinde esmesi beklenirken, denizlerin sakin ile hafif dalgalı bir yapıda olacağı tahmin ediliyor.",
-    "Sıcaklıklar gece saatlerinde iç kesimlerde 3, güney ve doğu kıyılarında 5, diğer kıyı bölgelerinde ise 7 derece civarında seyredecek. Yüksek dağlık kesimlerde ise termometreler sıfır dereceyi gösterecek. Özellikle dağlık, yarı dağlık ve bazı düzlük alanlarda buzlanma riski bulunduğu konusunda uyarı yapıldı.",
-    "Yeni yılın ilk gününde hava başlangıçta açık olacak, ancak gün ilerledikçe bulutlanma artacak. Rüzgarlar güneybatı ve kuzeybatı yönlerden, başlangıçta değişken olmak üzere 3 ile 4 bofor şiddetinde esecek. Deniz durumu sakin ile hafif dalgalı kalmaya devam edecek.",
-    "Yarın gündüz saatlerinde sıcaklıklar iç kesimlerde 16, kıyı şeridinde 18, yüksek dağlık bölgelerde ise 7 dereceye kadar yükselecek. Yarın gece saatlerinde ise hava genel olarak açık kalacak, ancak batı bölgelerde bulutlanma artışı gözlemlenecek. Rüzgarların 3 bofor şiddetinde hafif esmesi bekleniyor.",
-    "Hafta sonu ve takip eden günlerde hava durumu değişkenlik gösterecek. Cumartesi günü aralıklarla bulutlu bir hava beklenirken, Pazar günü genel olarak açık bir gökyüzü hakim olacak. Pazartesi günü ise yerel olarak artan bulutlanmalar görülecek.",
-    "Pazartesi gününe kadar sıcaklıklarda önemli bir değişiklik beklenmiyor. Hava sıcaklıklarının mevsim normalleri civarında seyretmeye devam edeceği öngörülüyor."
-   ],
-   "n": [
-    "Yüksek kesimlerde beklenen sıfır derece sıcaklık ve buzlanma riski, sürücülerin ve bölge sakinlerinin dikkatli olması gerektiğini gösteriyor.",
-    "Yılbaşı tatili ve hafta sonu planları için hava tahminleri, açık ve mevsim normallerinde bir hava beklentisiyle seyahat edecekler için önemli veriler sunuyor."
-   ],
-   "t": "2026-12-31T15:31:53.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/kairos.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-11rz9m"
-   ]
-  },
-  {
-   "id": "gn-dvo2cs",
-   "kat": "Güney",
-   "b": "Tufan Erhurman'dan 2027 yılı için değişim ve umut çağrısı",
-   "s": "Kıbrıslı Türk lider Tufan Erhurman, yeni yıla girerken karamsar tutumların terk edilmesi ve çözüm odaklı bir çalışma disiplinine geçilmesi gerektiğini vurguladı.",
-   "p": [
-    "Kıbrıslı Türk lider Tufan Erhurman, perşembe günü yaptığı açıklamada, Kıbrıslı Türkleri yeni yılda 'yapamayız' şeklindeki karamsar tutumu ve 'bu ülkeden bir şey olmaz' inancını geride bırakmaya davet etti. Erhurman, bu tür söylemleri sürekli tekrarlamanın veya bunları bir alışkanlık haline getirmenin kimseye bir fayda sağlamadığını belirtti.",
-    "Söz konusu karamsar yaklaşımların dönüştürücü olduğu yönündeki inancın yanlış olduğunu ifade eden Erhurman, 'Bunu yapabiliriz ve daha da önemlisi bunu yapmak zorundayız. Pek çok şeyi değiştirmemiz gerekiyor, başka bir yol yok' değerlendirmesinde bulundu. Lider, daha iyi bir gelecek için çabalamanın hem kaybedilenlere karşı bir borç hem de çocuklara ve gençlere karşı ciddi bir sorumluluk olduğunu dile getirdi.",
-    "Önlerinde zorlu bir süreç olduğunu kabul eden Erhurman, 'Güllerle dolu, dikensiz bir yolda yürümüyoruz. Sabır, metanet, dayanışma ve kararlılıkla engelleri aşmalıyız; bunu bir günde değil, tek tek yapmalıyız' ifadelerini kullandı. Güçlerini öfke veya nefretten değil, bu topraklara, ülkenin çocuklarına ve insanına duyulan derin sevgiden alacaklarını vurguladı.",
-    "Erhurman, 2027 yılının Kıbrıslı Türkler için bilim, kültür, sanat, spor ve ekonomi alanlarında bir rönesans dönemi olmasını diledi. Gençlerin dünyayla bağ kuracağı, sorunlar yerine çözümlere odaklanılacağı ve çatışma yerine barışın temellerinin atılacağı bir yıl temennisinde bulundu.",
-    "Sadece dileklerde bulunmanın yeterli olmadığını belirten Erhurman, bu hedeflere ulaşmanın sıkı çalışma ve iş birliği gerektirdiğini hatırlattı. Lider, '2027 yılında hep birlikte daha çok çalışacağız' diyerek sözlerini tamamladı."
-   ],
-   "n": [
-    "Kıbrıslı Türk liderin toplumsal motivasyonu artırmaya yönelik vizyonunu yansıtmaktadır.",
-    "2027 yılı için belirlenen kalkınma ve barış odaklı hedeflerin kamuoyuyla paylaşılması açısından önem taşımaktadır."
-   ],
-   "t": "2026-12-31T15:09:34.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/12/erhurman-1.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-dvo2cs"
    ]
   }
  ]
