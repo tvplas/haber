@@ -1,7 +1,76 @@
 {
- "guncel": "2027-01-02T16:51:08.506Z",
+ "guncel": "2027-01-02T17:06:26.304Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1jvhq1e",
+   "kat": "Güney",
+   "b": "Akrotiri bölgesinde tahliye operasyonu: 1.000'den fazla kişi güvenli bölgeye alındı",
+   "s": "Güney Kıbrıs'ın Akrotiri bölgesinde gerçekleştirilen önleyici tahliye çalışmaları kapsamında 1.005 kişi güvenli bir şekilde bölgeden uzaklaştırıldı.",
+   "p": [
+    "Güney Kıbrıs'ta bulunan Akrotiri bölgesinde organize bir önleyici tahliye süreci yürütülüyor. Sivil Savunma Teşkilatı tarafından yapılan resmi açıklamaya göre, şu ana kadar 1.005 bölge sakini güvenli bir şekilde tahliye edildi.",
+    "Sivil Savunma Teşkilatı, tahliye edilen vatandaşların geçici barınma ihtiyaçlarının karşılanması için gerekli tüm düzenlemelerin yapıldığını duyurdu. Bölge sakinlerinin temel ihtiyaçlarının giderilmesi konusunda da çalışmaların sürdüğü belirtildi.",
+    "Tahliye süreciyle ilgili yardıma ihtiyaç duyan veya geçici barınma alanları hakkında bilgi almak isteyen Akrotiri sakinleri için bir destek hattı oluşturuldu. Sivil Savunma Teşkilatı Operasyon Kontrol Merkezi'ne ait 22 403 451 numaralı telefon hattının 24 saat esasına göre hizmet verdiği açıklandı.",
+    "Yetkililer, bölge halkına sükunetlerini korumaları çağrısında bulundu. Vatandaşların görevli makamlarla tam bir iş birliği içinde hareket etmeleri ve verilen talimatlara harfiyen uymaları istendi.",
+    "Sivil Savunma Teşkilatı ayrıca kamuoyuna, sadece resmi kanallar aracılığıyla yapılan bilgilendirmeleri dikkate almaları uyarısında bulundu. Doğrulanmamış bilgilerin yayılmasından kaçınılması gerektiği vurgulanırken, gelişmelerle ilgili resmi açıklamaların devam edeceği teminatı verildi."
+   ],
+   "n": [
+    "Bölgedeki tahliye sürecinin kapsamı ve güvenli tahliye edilen kişi sayısı hakkında güncel bilgi sağlar.",
+    "Tahliye edilen vatandaşların barınma ve yardım ihtiyaçları için başvurmaları gereken resmi iletişim kanallarını duyurur.",
+    "Resmi makamların yönlendirmelerine uyulması ve dezenformasyondan kaçınılması konusunda kamuoyunu bilgilendirir."
+   ],
+   "t": "2027-01-02T17:01:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582728/image.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1jvhq1e"
+   ]
+  },
+  {
+   "id": "gn-p743yo",
+   "kat": "Güney",
+   "b": "İran basınından Akrotiri'deki İngiliz üssüne saldırı iddiası",
+   "s": "İran Devrim Muhafızları'nın Güney Kıbrıs'taki İngiliz hava üssünü hedef aldığı iddia edildi; Rum makamları ise bölgedeki iki hava tehdidinin etkisiz hale getirildiğini açıkladı.",
+   "p": [
+    "İran basınında yer alan haberlere göre, İran Devrim Muhafızları Güney Kıbrıs'ta bulunan İngiliz hava üssü Akrotiri'yi hedef alarak vurdu. Bu saldırının, Tahran'ın ABD ve İsrail'in İran'a yönelik gerçekleştirdiği yeni askeri operasyonlara karşı bir misilleme olduğu öne sürüldü.",
+    "Söz konusu saldırı iddiası henüz bağımsız kaynaklar tarafından doğrulanmadı. Rum makamlarından ise konuyla ilgili şu ana kadar resmi bir teyit gelmedi.",
+    "Olayların yaşandığı süreçte Rum yetkililer, hava sahasına yönelik iki ayrı tehdidin tespit edildiğini ve bunların başarıyla engellendiğini duyurdu. Güvenlik önlemleri kapsamında İngiliz üssü yakınlarındaki bazı bölgelerin tahliye edilmesi için talimat verildi.",
+    "Güney Kıbrıs makamları tarafından yapılan resmi açıklamalarda, tespit edilen tüm hava tehditlerinin etkisiz hale getirildiği vurgulandı. Bölgedeki hareketliliğin ardından yetkililerin durumu yakından takip ettiği belirtiliyor."
+   ],
+   "n": [
+    "Bölgedeki askeri gerilimin Güney Kıbrıs'taki İngiliz üslerini de kapsayacak şekilde genişlemesi güvenlik endişelerini artırıyor.",
+    "Rum makamlarının hava tehditlerine yönelik müdahalesi, adanın bölgesel çatışmaların merkezinde yer alma riskini gözler önüne seriyor."
+   ],
+   "t": "2027-01-02T16:59:08.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2026/03/iran_frouroi.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-p743yo"
+   ]
+  },
+  {
+   "id": "gn-1dka51r",
+   "kat": "Güney",
+   "b": "İran Devrim Muhafızları'ndan Akrotiri Üssü'ne saldırı iddiası",
+   "s": "İran Devrim Muhafızları, ABD ve İsrail saldırılarına misilleme olarak İngiliz Akrotiri Üssü'nü vurduklarını öne sürdü; Güney Kıbrıs'tan ise resmi bir doğrulama gelmedi.",
+   "p": [
+    "İran basınında yer alan haberlere göre, İran Devrim Muhafızları, ABD ve İsrail'in gerçekleştirdiği yeni saldırılara misilleme olarak Güney Kıbrıs'taki İngiliz Akrotiri Üssü'ne bir saldırı düzenlediklerini iddia etti. İran tarafı, söz konusu üssü bir 'Amerikan tesisi' olarak nitelendirerek hedef aldıklarını savundu. Ancak bu iddialar, Güney Kıbrıs makamları tarafından henüz resmi olarak doğrulanmadı.",
+    "İngiltere hükümeti, Akrotiri Üssü'nün İran'a yönelik saldırılarda kullanılmadığına dair güvenceler vermeye devam ediyor. İngiltere Başbakanı Andy Burnham, ülkesinin ABD ve İsrail'in yürüttüğü askeri operasyonlara ne katıldığını ne de bu operasyonlara destek verdiğini açıkça belirtti. Londra, üssün statüsü ve kullanımı konusundaki tutumunu koruyor.",
+    "Güney Kıbrıs Hükümet Sözcüsü Konstantinos Letimbiotis, bölgede duyulan patlamaların ardından yaptığı açıklamada, herhangi bir yaralanma veya maddi hasar bulgusuna rastlanmadığını ifade etti. Patlamaların bir hava savunma sistemi tarafından gerçekleştirilen önleme faaliyetinden kaynaklanmış olabileceği ihtimali üzerinde duruluyor. Yetkililer, durumun detaylı bir şekilde araştırıldığını belirtti.",
+    "Güvenlik gerekçesiyle Akrotiri köyünün organize bir şekilde tahliye edilmesine karar verildi. Güney Kıbrıs yönetimi, tahliye edilen ve geçici barınma ihtiyacı duyan bölge sakinlerinin konaklama masraflarını üstlenerek gerekli desteği sağlıyor. Tahliye süreci, olası risklere karşı önleyici bir tedbir olarak yürütülüyor."
+   ],
+   "n": [
+    "Bölgedeki askeri hareketliliğin Güney Kıbrıs'ın güvenliği üzerindeki doğrudan etkileri.",
+    "İngiliz üslerinin statüsü ve bölgesel gerilimlerdeki rolüne dair tartışmaların yeniden alevlenmesi.",
+    "Tahliye kararı alınan bölgedeki sivil halkın güvenlik durumu ve insani ihtiyaçları."
+   ],
+   "t": "2027-01-02T16:51:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582722/froyroi_tis_epanastasis_resized.png",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1dka51r"
+   ]
+  },
   {
    "id": "gn-17poajp",
    "kat": "Güney",
@@ -5091,73 +5160,6 @@
    "gk": "Fotoğraf: Alpha News",
    "u": [
     "gn-n0jrcl"
-   ]
-  },
-  {
-   "id": "gn-hx1itt",
-   "kat": "Güney",
-   "b": "Joker çekilişi sonuçlandı: 7.200.000 Euro kazandıran numaralar belli oldu",
-   "s": "31 Aralık 2026 tarihinde gerçekleştirilen Joker çekilişinde 7.200.000 Euro'luk büyük ikramiyeyi kazandıran şanslı numaralar açıklandı.",
-   "p": [
-    "Güney Kıbrıs'ta büyük bir heyecanla beklenen Joker çekilişi, 31 Aralık 2026 Perşembe akşamı gerçekleştirildi. Yapılan çekiliş sonucunda, birinci kategoride dağıtılan toplam ikramiye tutarı 7.200.000 Euro olarak belirlendi.",
-    "Düzenlenen çekilişte belirlenen şanslı numaralar 19, 29, 12, 36 ve 32 olarak açıklandı. Joker numarası ise 6 olarak kayıtlara geçti.",
-    "Söz konusu çekiliş, yılın son gününde büyük ikramiye umuduyla bilet alan vatandaşlar tarafından yakından takip edildi. 7.200.000 Euro'luk ödül, çekilişin birinci kategorisindeki talihli ya da talihlileri bekliyor.",
-    "Daha önceki çekilişlerde de benzer şekilde yüksek ikramiyeler verilmişti. 27 Aralık 2026 tarihindeki çekilişte 6.200.000 Euro, 22 Aralık 2026 tarihindeki çekilişte ise 5.400.000 Euro'luk ikramiyeler gündeme gelmişti."
-   ],
-   "n": [
-    "Joker çekilişi, Güney Kıbrıs'ta geniş kitlelerin katılım gösterdiği ve yüksek ikramiyeleriyle dikkat çeken bir şans oyunudur.",
-    "Açıklanan numaralar, bilet sahiplerinin ikramiye kazanıp kazanmadıklarını kontrol etmeleri için resmi sonuç niteliği taşımaktadır."
-   ],
-   "t": "2026-12-31T20:06:25.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2026/03/tzoker-nea-klirosi.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-hx1itt"
-   ]
-  },
-  {
-   "id": "gn-1ppcbob",
-   "kat": "Güney",
-   "b": "Joker çekilişinde büyük ikramiye heyecanı: 7.200.000 Euro kazandıran numaralar belli oldu",
-   "s": "Allwyn OPAP tarafından düzenlenen Joker çekilişinde 7.200.000 Euro değerindeki büyük ikramiye için şanslı numaralar belirlendi.",
-   "p": [
-    "31 Aralık 2026 Perşembe akşamı gerçekleştirilen Allwyn OPAP Joker çekilişi, büyük bir heyecana sahne oldu. Yapılan çekiliş sonucunda, bir veya birden fazla talihlinin paylaşacağı toplam 7.200.000 Euro değerindeki büyük ikramiye için numaralar belirlendi.",
-    "Çekilişte kazandıran şanslı numaralar 19, 29, 12, 36 ve 32 olarak açıklandı. Bu numaraları doğru tahmin eden kişi ya da kişiler, yılın son büyük ikramiyesinin sahibi olma hakkını elde etti.",
-    "Allwyn OPAP bünyesinde gerçekleştirilen Joker çekilişleri, düzenli olarak haftada üç kez yapılıyor. Şans oyunu tutkunları, çekilişleri her hafta Salı, Perşembe ve Pazar günleri saat 22:00'de takip edebiliyor.",
-    "Geride bıraktığımız günlerde de Joker çekilişlerinde önemli ikramiyeler dağıtılmıştı. 30 Aralık 2026 tarihinde yapılan çekilişte iki talihli 100.000'er Euro kazanırken, 28 Aralık 2026 tarihindeki çekilişte ise Güney Kıbrıs'ta bir kişi 100.000 Euro'luk ikramiyenin sahibi olmuştu."
-   ],
-   "n": [
-    "Joker çekilişi, 7.200.000 Euro gibi yüksek bir ikramiye tutarıyla yılın son gününde büyük ilgi gördü.",
-    "Düzenli olarak gerçekleştirilen bu çekilişler, şans oyunu katılımcıları için önemli bir ekonomik beklenti oluşturuyor."
-   ],
-   "t": "2026-12-31T20:06:11.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/07/tzoker-deltia.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1ppcbob"
-   ]
-  },
-  {
-   "id": "gh-nm9137",
-   "kat": "Kıbrıs",
-   "b": "Devlet Piyangosu yılbaşı özel çekilişi sonuçlandı: 10 milyon TL Lefkoşa'ya gitti",
-   "s": "Piyangolar Birimi tarafından düzenlenen 31 Aralık 2026 tarihli yılbaşı özel çekilişinde 10 milyon TL değerindeki büyük ikramiye sahibini buldu.",
-   "p": [
-    "Piyangolar Birimi, 31 Aralık 2026 tarihinde merakla beklenen Devlet Piyangosu Yılbaşı Özel Çekilişi'ni gerçekleştirdi. Yapılan çekiliş sonucunda 10 milyon TL tutarındaki büyük ikramiyenin isabet ettiği numara 121062 olarak belirlendi.",
-    "Şanslı biletin satış noktasıyla ilgili bilgiler de paylaşıldı. Büyük ikramiyeyi kazandıran biletin, Lefkoşa'da faaliyet gösteren bayi Eser Mankır tarafından satıldığı açıklandı.",
-    "Yılbaşı özel çekilişinin ardından gözler yeni yılın ilk çekilişine çevrildi. 15 Ocak 2027 tarihinde düzenlenecek olan yılın ilk çekilişinde büyük ikramiye tutarı 5 milyon TL olarak duyuruldu.",
-    "Yeni çekiliş dönemi için hazırlıklar da başladı. 15 Ocak'taki çekilişin \"çıkana kadar çekiliş\" konseptiyle organize edileceği belirtildi.",
-    "Söz konusu çekiliş için bilet fiyatı 400 TL olarak kararlaştırıldı. Biletlerin 2 Ocak 2027 tarihinden itibaren satışa sunulacağı bilgisi verildi."
-   ],
-   "n": [
-    "Devlet Piyangosu'nun yılbaşı özel çekilişinin sonuçları, ikramiyenin hangi numaraya ve hangi bölgeye çıktığını öğrenmek isteyen vatandaşlar için önem taşıyor.",
-    "Ocak ayında yapılacak yeni çekilişin tarihleri ve bilet fiyatları, piyango katılımcıları için planlama yapma imkanı sunuyor."
-   ],
-   "t": "2026-12-31T19:56:11.000Z",
-   "g": "http://www.bing.com/th?id=ONUT.TxRiPpu5yQ4EM7eECS55pg&pid=News",
-   "gk": "Fotoğraf: Mağusa Haber Ajansı",
-   "u": [
-    "nm9137"
    ]
   }
  ]
