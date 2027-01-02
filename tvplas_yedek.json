@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-02T17:50:35.834Z",
+ "guncel": "2027-01-02T18:06:37.151Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-vtzl8",
+   "kat": "Güney",
+   "b": "Baf Havalimanı'nda uçuşlar aksadı",
+   "s": "ABD ve İran arasındaki hava saldırıları nedeniyle Baf Havalimanı'nda beş uçuş iptal edildi.",
+   "p": [
+    "ABD'nin gerçekleştirdiği yeni hava bombardımanları ve İran'ın buna karşılık verdiği saldırıların ardından, Baf Havalimanı'nda şu ana kadar beş uçuşun iptal edildiği bildirildi. Bölgedeki gerginliğin havacılık faaliyetleri üzerindeki etkisi net bir şekilde hissedilmeye başlandı.",
+    "Air Haifa hava yolu şirketi, Hayfa'dan Baf'a yapılması planlanan ve saat 14:35'te iniş yapması beklenen uçuşunu iptal etti. Aynı şirketin Baf'tan Hayfa'ya saat 15:15'te gerçekleşmesi planlanan dönüş seferi de iptal edilen uçuşlar arasında yer aldı.",
+    "İptaller bunlarla sınırlı kalmadı; easyJet şirketine ait İngiltere bağlantılı üç uçuş da yaşanan gelişmelerden etkilendi. Ayrıca TUI şirketinin Almanya'dan gerçekleştireceği bir geliş seferi de iptal edildi.",
+    "Şu ana kadar elde edilen verilere göre, Orta Doğu bölgesindeki gelişmelerin yarattığı huzursuzluğa rağmen Baf Havalimanı'na yönelik başka herhangi bir uçuşta aksama yaşanmadı. Yetkililer durumu yakından takip etmeye devam ediyor.",
+    "Baf Hava Üssü'nde de eş zamanlı olarak önleyici tedbirler hayata geçirildi. Üste konuşlu bulunan Yunan savaş uçaklarının mürettebatı ve uçaksavar birimleri, bölgedeki gerilimin tırmanması nedeniyle teyakkuz durumuna geçirildi."
+   ],
+   "n": [
+    "Orta Doğu'daki askeri hareketliliğin Güney Kıbrıs'taki hava trafiğine doğrudan etkisini göstermektedir.",
+    "Baf Hava Üssü'ndeki askeri hazırlık seviyesinin artırılması, bölgedeki güvenlik risklerinin ciddiyetini ortaya koymaktadır."
+   ],
+   "t": "2027-01-02T18:01:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582770/aerodromio_pafoy.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-vtzl8"
+   ]
+  },
   {
    "id": "gn-y6cl4q",
    "kat": "Güney",
@@ -5141,28 +5164,6 @@
    "gk": "Fotoğraf: Diyalog",
    "u": [
     "1vuad42"
-   ]
-  },
-  {
-   "id": "gn-1cxh6yg",
-   "kat": "Güney",
-   "b": "Fileleftheros gazetesinden yeni yıl mesajı",
-   "s": "Fileleftheros gazetesi, okuyucularının yeni yılını kutlayarak 2027 yılı için iyi dileklerini paylaştı.",
-   "p": [
-    "Fileleftheros gazetesi, 31 Aralık 2026 tarihinde yayımladığı mesajla okuyucularının yeni yılını kutladı. Gazete, tüm okuyucularına mutluluk dileyerek, hedeflerine ve arzularına ulaşmaları temennisinde bulundu.",
-    "Gazetenin yeni yıl mesajında, 2027 yılının tüm Kıbrıs'a sağlık, sevgi ve mutluluk getirmesi dilendi. Mesajda ayrıca, Kıbrıs için en önemli beklentinin \"vatanımızda özlenen özgürlük\" olduğu vurgulandı.",
-    "Fileleftheros yönetimi, okuyucularına yönelik verdiği taahhüdü de yineledi. Gazete, bundan sonraki süreçte de okuyucularını doğru ve zamanında bilgilendirmek için çalışmaya devam edeceğini belirtti.",
-    "Yayımlanan bu yeni yıl mesajı, gazetenin yayın politikası ve okuyucu kitlesiyle olan bağına dair bir hatırlatma niteliği taşıyor. Gazete, 2027 yılı boyunca da haber akışını sürdürme kararlılığını ifade etti."
-   ],
-   "n": [
-    "Güney Kıbrıs'ın önde gelen medya kuruluşlarından birinin yeni yıl beklentilerini ve yayın ilkelerini yansıtmaktadır.",
-    "Kıbrıs'ın genel durumu ve geleceğine dair toplumsal beklentilerin medya üzerindeki yansımasını göstermektedir."
-   ],
-   "t": "2026-12-31T22:00:00.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2027/01/NEW-YEAR2027.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1cxh6yg"
    ]
   }
  ]
