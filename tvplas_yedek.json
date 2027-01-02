@@ -1,7 +1,29 @@
 {
- "guncel": "2027-01-02T05:06:17.603Z",
+ "guncel": "2027-01-02T05:21:13.520Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-jp4fyq",
+   "kat": "Güney",
+   "b": "Moody’s raporuna göre Güney Kıbrıs bankacılık sektöründe yüksek yoğunlaşma",
+   "s": "Uluslararası kredi derecelendirme kuruluşu Moody’s, Güney Kıbrıs bankacılık sistemindeki varlıkların yüzde 80'inden fazlasının iki büyük bankanın kontrolünde olduğunu açıkladı.",
+   "p": [
+    "Kredi derecelendirme kuruluşu Moody’s, 17 Aralık 2026 tarihli raporunda Güney Kıbrıs bankacılık sistemindeki yoğunlaşma seviyesine dikkat çekti. Son on yılda yaşanan önemli birleşmelerin ardından, sistemdeki toplam varlıkların yüzde 80'inden fazlası artık sadece iki büyük banka tarafından yönetiliyor.",
+    "Kuruluşun Aralık 2025 verilerine dayandırdığı bilgilere göre, Eurobank toplam konsolide varlıkların yüzde 41,5'ine sahip durumda. Kıbrıs Bankası (Bank of Cyprus) ise yüzde 40,9'luk bir pay ile bu iki dev kurum arasında yer alıyor. Üçüncü sırada ise yüzde 9,7'lik payı ile Alpha Bank Kıbrıs bulunuyor.",
+    "Moody’s raporunda, bu yüksek yoğunlaşma düzeyinin bankaların fiyatlandırma gücünü artırdığı belirtiliyor. Ancak bu durumun beraberinde bazı yapısal riskleri de getirdiği vurgulanıyor.",
+    "Rapora göre, Güney Kıbrıs'taki bankaların küçük ölçekli olmaları, pazarın doygunluğa ulaşması ve aşırı borçluluk oranları, kredi genişleme olanaklarını kısıtlıyor. Bu faktörlerin bankaların iş modelleri üzerinde ek riskler oluşturduğu ifade ediliyor."
+   ],
+   "n": [
+    "Bankacılık sektöründeki yüksek yoğunlaşmanın piyasadaki rekabet ve kredi maliyetleri üzerindeki etkilerini ortaya koymaktadır.",
+    "Sektördeki aşırı borçluluk ve pazar doygunluğu gibi risk faktörlerinin finansal istikrar açısından önemini vurgulamaktadır."
+   ],
+   "t": "2027-01-02T05:00:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582372/moodys_new_size.jpg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-jp4fyq"
+   ]
+  },
   {
    "id": "gn-mw8jyx",
    "kat": "Güney",
@@ -45,6 +67,30 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1y07fjn"
+   ]
+  },
+  {
+   "id": "gn-1cg1v6b",
+   "kat": "Güney",
+   "b": "Limasol'da güvenlik alarmı: Cy-Alert üzerinden acil durum uyarısı verildi",
+   "s": "Orta Doğu'da yaşanan hareketliliğin gölgesinde, Limasol'da Cy-Alert sistemi üzerinden güvenlik tehdidi uyarısı yapıldı.",
+   "p": [
+    "Güney Kıbrıs'ta bulunan Limasol kentinde, Orta Doğu'daki yeni gerilimlerin tırmandığı bir dönemde acil durum alarmı verildi. Bölge sakinlerinin cep telefonlarına Cy-Alert sistemi aracılığıyla bir güvenlik uyarısı gönderildi.",
+    "Yerel saatle 06:30 sularında devreye giren sistem, vatandaşlara bir güvenlik tehdidinin devam etmekte olduğunu bildirdi. Mesajda, halkın dikkatli olması gerektiği vurgulandı.",
+    "Cy-Alert üzerinden gönderilen uyarı metninde, \"Lütfen kapalı alanlarda kalın, pencerelerden uzak durun ve dayanıklı mobilyaların arkasına veya altına sığının. Lütfen daha fazla talimat bekleyin\" ifadeleri yer aldı.",
+    "Yaşanan bu güvenlik alarmı yaklaşık 10 dakika sürdü. Kısa bir süre sonra sistem üzerinden yeni bir bildirim daha gönderilerek durumun sona erdiği duyuruldu.",
+    "İkinci mesajda, \"Mevcut güvenlik olayı sona ermiştir. Hareket kısıtlamaları kaldırılmıştır\" denilerek bölge halkına normalleşme bilgisi verildi."
+   ],
+   "n": [
+    "Bölgedeki güvenlik tehditlerine karşı kullanılan Cy-Alert sisteminin işleyişi hakkında bilgi sağlar.",
+    "Orta Doğu'daki gerilimlerin Güney Kıbrıs üzerindeki olası yansımalarına dair bir örnek teşkil eder.",
+    "Acil durumlarda halkın alması gereken güvenlik önlemlerini hatırlatır."
+   ],
+   "t": "2027-01-02T04:56:13.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2025/05/kinito.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-1cg1v6b"
    ]
   },
   {
@@ -5121,54 +5167,6 @@
    "gk": "Fotoğraf: Cyprus Mail",
    "u": [
     "gn-7pevl9"
-   ]
-  },
-  {
-   "id": "gn-30b7k2",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta sanayi üretici fiyatlarında Kasım ayında artış",
-   "s": "Güney Kıbrıs'ta Sanayi Üretici Fiyat Endeksi, Kasım 2026'da bir önceki aya göre yüzde 1,5, geçen yılın aynı ayına göre ise yüzde 8,3 oranında yükseldi.",
-   "p": [
-    "Rum Yönetimi İstatistik Servisi tarafından açıklanan verilere göre, 2021 baz yılı esas alınarak hesaplanan Sanayi Üretici Fiyat Endeksi, Kasım 2026 itibarıyla 132,6 puana ulaştı. Bu rakam, bir önceki ay olan Ekim 2026'ya kıyasla yüzde 1,5'lik bir artışa işaret ediyor.",
-    "Yıllık bazda değerlendirildiğinde ise endeksteki artış oranı yüzde 8,3 olarak kaydedildi. 2026 yılının Ocak-Kasım dönemini kapsayan ilk 11 ayda ise endeks, 2025 yılının aynı dönemine göre yüzde 3,0 oranında yükseliş gösterdi.",
-    "Kasım ayında aylık bazda tüm sektörlerde fiyat artışları gözlemlendi. Elektrik temini yüzde 5,9, madencilik ve taş ocakçılığı yüzde 1,2, su temini ve malzeme geri kazanımı yüzde 0,3 ve imalat sektörü ise yüzde 0,2 oranında artış kaydetti.",
-    "Geçen yılın Kasım ayına kıyasla yıllık bazda da tüm sektörlerde yükseliş yaşandı. Elektrik temini yüzde 27,7 ile en yüksek artışı gösterirken, su temini ve malzeme geri kazanımı yüzde 15,4, imalat yüzde 3,4 ve madencilik ile taş ocakçılığı yüzde 1,9 oranında değer kazandı.",
-    "İmalat sektörü alt dallarında ise en dikkat çekici artışlar, elektronik ve optik ürünler ile elektrikli ekipman imalatında yüzde 16,9 olarak gerçekleşti. Bunu yüzde 6,7 ile temel metaller ve metal ürünleri üretimi, yüzde 4,7 ile mobilya hariç ahşap ve mantar ürünleri imalatı takip etti.",
-    "Ayrıca mobilya imalatı, diğer imalat faaliyetleri ile makine ve ekipmanların onarımı ve kurulumu yüzde 4,6; makine, motorlu taşıt ve diğer ulaşım ekipmanları imalatı yüzde 3,5; diğer metalik olmayan mineral ürünlerin üretimi ise yüzde 3,1 oranında artış kaydetti."
-   ],
-   "n": [
-    "Sanayi üretici fiyatlarındaki artış, üretim maliyetlerinin yükseldiğini göstererek nihai tüketici fiyatlarına yansıyabilecek enflasyonist baskıların habercisi olabilir.",
-    "Elektrik ve su gibi temel hizmet sektörlerindeki yüksek oranlı artışlar, sanayi üretiminin genel maliyet yapısını doğrudan etkilemektedir."
-   ],
-   "t": "2026-12-31T10:50:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/582030/biomixania_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-30b7k2"
-   ]
-  },
-  {
-   "id": "gn-119wfxk",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs bankacılık sektörünün 2026 yılı dokuz aylık kârı açıklandı",
-   "s": "Güney Kıbrıs'ta bankacılık sektörünün kârı 2026 yılının ilk dokuz ayında 718 milyon Euro seviyesine ulaşırken, toplam varlıklar 73,7 milyar Euro'ya yükseldi.",
-   "p": [
-    "Güney Kıbrıs Merkez Bankası, 30 Eylül 2026 referans tarihi itibarıyla bankacılık sektörünün kârlılığı, bilançosu ve sermaye yeterliliğine ilişkin güncel verileri kamuoyuyla paylaştı. Yayınlanan verilere göre, sektörün kârlılığı 2026 yılının ilk dokuz ayında bir önceki yılın aynı dönemine kıyasla yüzde 0,3 oranında artış gösterdi.",
-    "2025 yılının aynı döneminde 716 milyon Euro olan bankacılık sektörü kârı, 2026 yılının ilk dokuz ayında 718 milyon Euro seviyesine yükseldi. Bu rakam, sektörün kârlılığında 2 milyon Euro'luk bir artış yaşandığına işaret ediyor.",
-    "Bankacılık sektörünün toplam varlıkları ise 2026 yılının üçüncü çeyreğinde 2 milyar 328 milyon Euro artarak yüzde 3,3 oranında büyüme kaydetti. Haziran 2026'da 71 milyar 378 milyon Euro olan toplam varlıklar, Eylül ayı sonu itibarıyla 73 milyar 706 milyon Euro seviyesine ulaştı.",
-    "Söz konusu varlık artışının temel nedenleri arasında, kredi ve avans hacmindeki yükseliş ile merkez bankalarındaki mevcut bakiyelerin artması gösterildi. Bu veriler, sektörün bilanço büyüklüğündeki genişlemeyi gözler önüne serdi.",
-    "Sermaye yeterliliği tarafında ise Çekirdek Sermaye Oranı (CET1) Eylül 2026 sonu itibarıyla bir önceki çeyreğe göre 0,2 puan düşüşle yüzde 25,3 seviyesine geriledi. Haziran ayı sonunda bu oran yüzde 25,5 seviyesindeydi.",
-    "Merkez Bankası verilerine göre, CET1 oranındaki bu düşüşün temel sebebi, toplam risk ağırlıklı varlıklardaki artışın, Çekirdek Sermaye miktarındaki artıştan daha yüksek gerçekleşmesi oldu."
-   ],
-   "n": [
-    "Bankacılık sektörünün kârlılık ve büyüme verileri, Güney Kıbrıs ekonomisinin genel gidişatı hakkında önemli göstergeler sunmaktadır.",
-    "Sermaye yeterlilik oranlarındaki değişimler, sektörün risk yönetimi ve finansal dayanıklılığı açısından kritik bir öneme sahiptir."
-   ],
-   "t": "2026-12-31T10:45:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/582029/banks_new_size_23826.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-119wfxk"
    ]
   }
  ]
