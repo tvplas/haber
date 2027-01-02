@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-02T06:36:19.196Z",
+ "guncel": "2027-01-02T06:51:29.409Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-xn0uyq",
+   "kat": "Güney",
+   "b": "Güney Kıbrıs'ta hava durumu değişiyor: Yağış ve fırtına uyarısı",
+   "s": "Bölgeyi etkisi altına alan yüksek basınç sistemi yerini yağışlı bir havaya bırakmaya hazırlanıyor.",
+   "p": [
+    "Güney Kıbrıs genelinde etkili olan yüksek basınç sistemi nedeniyle hava bugün parçalı bulutlu seyrediyor. Rüzgarların başlangıçta değişken ve hafif, 3 bofor şiddetinde esmesi, ilerleyen saatlerde ise kuzeydoğudan güneydoğuya dönerek hafif ile orta kuvvette, 3 ila 4 bofor şiddetinde esmesi bekleniyor. Deniz durumu ise hafif dalgalı olarak öngörülüyor.",
+    "Gün içerisinde hava sıcaklıklarının iç kesimlerde 16, kıyı şeridinde 18, yüksek dağlık kesimlerde ise 7 derece civarında olması tahmin ediliyor. Gece saatlerinde hava parçalı bulutlu olacak ve rüzgarlar kuzeydoğu ile güneydoğu yönlerinden hafif, 3 bofor şiddetinde, rüzgara açık bölgelerde ise zaman zaman orta kuvvette, 4 bofor şiddetinde esecek.",
+    "Gece sıcaklıkları iç kesimlerde 7, kıyı bölgelerinde 10, yüksek dağlık kesimlerde ise 1 dereceye kadar düşecek. Yüksek kesimlerde gece saatlerinde don olayı yaşanması beklenirken, deniz durumu hafif dalgalı kalmaya devam edecek. Pazar günü ise hava genel olarak açık olacak ancak zaman zaman artan bulutlanmalar görülecek.",
+    "Pazartesi günü başlangıçta hava açık seyretse de öğleden sonra bulutların artmasıyla birlikte, özellikle batı kesimlerde ve dağlık bölgelerde münferit yağışlar bekleniyor. Salı günü ise hava genel olarak bulutlu olacak ve aralıklarla yerel yağışlar ile münferit fırtınalar görülecek.",
+    "Hava sıcaklıkları önümüzdeki üç gün boyunca önemli bir değişiklik göstermeyerek mevsim normalleri civarında seyretmeye devam edecek. Meteoroloji bülteninin yayınlandığı saat itibarıyla, Trodos Dağları'nın en yüksek zirvelerinde kar kalınlığının 10 santimetre olduğu kaydedildi."
+   ],
+   "n": [
+    "Hafta başından itibaren beklenen yağışlı hava nedeniyle ulaşımda yaşanabilecek aksaklıklara karşı dikkatli olunması gerekiyor.",
+    "Yüksek kesimlerde beklenen don olayı ve kar kalınlığı, bölgeye seyahat edecek sürücülerin tedbirli olmasını zorunlu kılıyor."
+   ],
+   "t": "2027-01-02T06:38:52.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2027/01/b_bvroxes.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-xn0uyq"
+   ]
+  },
   {
    "id": "gn-nzr6xo",
    "kat": "Güney",
@@ -5140,32 +5163,6 @@
    "gk": "Fotoğraf: Memurlar.Net",
    "u": [
     "htbghx"
-   ]
-  },
-  {
-   "id": "gn-xc0mzs",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta grip salgını erken başladı: Epifani sonrası vaka artışı bekleniyor",
-   "s": "Güney Kıbrıs'ta grip vakalarının beklenenden iki hafta önce artışa geçtiği ve Epifani yortusunun ardından bulaş oranlarının daha da tırmanmasının beklendiği bildirildi.",
-   "p": [
-    "Devlet Sağlık Hizmetleri Örgütü (OKYpY) Sözcüsü Haralambos Harilau, CyBC'ye yaptığı açıklamada, grip dalgasının beklenenden yaklaşık iki hafta önce başladığını belirtti. Harilau, hava sıcaklıklarındaki ani düşüşün insanları virüslerin daha kolay yayıldığı kapalı alanlara yönlendirdiğini ve enfeksiyonların 6 Ocak Epifani yortusundan sonra daha da artmasının öngörüldüğünü kaydetti.",
-    "Mevcut grip hareketliliğinin önceki yıllarla hemen hemen aynı düzeyde seyrettiğini, Kovid-19 aktivitesinin ise biraz daha yüksek olduğunu aktaran Harilau, kronik rahatsızlığı bulunmayan gençlerin ve 50 yaşına kadar olan yetişkinlerin genel olarak hastane tedavisine ihtiyaç duymadığını söyledi. Harilau ayrıca, ateş düşürücü ve diğer soğuk algınlığı ilaçları için eczanelere yoğun bir talep olmasının beklenen bir durum olduğunu ifade etti.",
-    "OKYpY verilerine göre Noel dönemi boyunca kamu hastanelerinin acil servislerine yapılan başvurular önceki günlere kıyasla yaklaşık yüzde 50 oranında arttı. Bu tablonun ardından Harilau, hastalık belirtisi gösteren kişilerin diğer insanlarla temaslarını sınırlandırmaları ve özellikle bakımevlerinde kalan yakınlarından uzak durmaları yönünde çağrıda bulundu.",
-    "Aşı yaptıran kişilerin hastalığı daha hafif semptomlarla geçirdiğini ve hastaneye yatış ihtimallerinin çok daha düşük olduğunu vurgulayan Harilau, \"Tüm dikkatimiz savunmasız gruplara, özellikle yaşlılara ve kronik rahatsızlığı olanlara odaklanmış durumda\" diye konuştu.",
-    "Rum Sağlık Bakanlığı'nın geçen hafta açıkladığı resmî verilere göre, kasım ayının başından bu yana bu iki virüs sebebiyle 16 kişi hayatını kaybetti. Ölümlerin 12'sinin tamamı 65 yaş ve üzeri Kovid-19 hastalarından oluşurken, 4 kişinin ise grip nedeniyle yaşamını yitirdiği bildirildi.",
-    "Hastanelere aynı dönem içinde solunum yolu enfeksiyonları nedeniyle toplam 249 yatış gerçekleşti ve bu hastaların 23'ü yoğun bakımda tedavi gördü. Hastane yatışlarının 119'unun Kovid-19, 117'sinin grip ve 13'ünün göğüs enfeksiyonlarının yaygın bir nedeni olan solunum sinsityal virüsü (RSV) kaynaklı olduğu tespit edildi.",
-    "Avrupa Hastalık Önleme ve Kontrol Merkezi de Avrupa Birliği genelinde grip sezonunda benzer şekilde erken bir yükseliş yaşandığını duyurdu. Kurum, bu sezon uygulanan grip aşılarının tüm yaş gruplarında tıbbi müdahale gerektiren vakaları önlemede yaklaşık yüzde 38 oranında etkili olduğunu öngörüyor."
-   ],
-   "n": [
-    "Güney Kıbrıs'ta grip dalgasının beklenenden iki hafta önce başlaması ve acil servis başvurularının Noel'de yüzde 50 artması sağlık hizmetlerindeki yoğunluğu artırıyor.",
-    "Kasım başından bu yana 16 kişinin hayatını kaybetmesi, virüslerin özellikle 65 yaş üstü ve kronik hastalığı bulunanlar için oluşturduğu riski gözler önüne seriyor.",
-    "Yetkililer, kapalı alan temaslarının artacağı Epifani yortusu sonrasında yeni bir vaka dalgası beklerken aşılanma ve izolasyon çağrısında bulunuyor."
-   ],
-   "t": "2026-12-31T12:11:38.000Z",
-   "g": "https://cyprus-mail.com/wp-content/uploads/2026/07/Famagusta-general-hospital.jpg",
-   "gk": "Fotoğraf: Cyprus Mail",
-   "u": [
-    "gn-xc0mzs"
    ]
   }
  ]
