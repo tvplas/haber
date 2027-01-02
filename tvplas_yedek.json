@@ -1,7 +1,53 @@
 {
- "guncel": "2027-01-02T13:36:08.889Z",
+ "guncel": "2027-01-02T13:50:59.338Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-1u52aez",
+   "kat": "Güney",
+   "b": "Ağrotur'daki İngiliz üssünde yeni füze tehdidi alarmı",
+   "s": "Güney Kıbrıs'taki İngiliz Hava Üssü Ağrotur'da ikinci kez füze tehdidi ilan edildi. Bölge sakinlerine sığınmaları yönünde talimat verildi.",
+   "p": [
+    "Güney Kıbrıs'ta bulunan İngiliz Kraliyet Hava Kuvvetleri'ne (RAF) ait Ağrotur Hava Üssü'nde yeni bir güvenlik alarmı yaşandı. Cumartesi günü saat 15.40 sularında üs çevresinde bir \"füze tehdidi\" olduğu duyuruldu.",
+    "Bölgede yaşayan vatandaşlar için daha önce tahliye kararı alınmıştı. Ancak yeni gelişmeyle birlikte, bölgeden henüz ayrılmamış olan yerel sakinlere \"derhal sığınaklara girin\" talimatı verildi.",
+    "İngiliz üssü yetkilileri tarafından yapılan bu uyarı, bölgedeki güvenlik endişelerini yeniden tırmandırdı. Olayın detaylarına ilişkin resmi makamlardan henüz kapsamlı bir açıklama yapılmadı.",
+    "2 Ocak 2027 tarihinde gerçekleşen bu olay, üs çevresindeki hareketliliğin artmasına neden oldu. Güvenlik güçlerinin bölgedeki denetimlerini sıkılaştırdığı gözlemlendi.",
+    "Ağrotur'daki üs, stratejik konumu nedeniyle bölgedeki askeri faaliyetlerin merkezlerinden biri olarak biliniyor. Yaşanan bu tehdit durumu, hem yerel halk hem de bölge güvenliği açısından kritik bir gelişme olarak kaydedildi."
+   ],
+   "n": [
+    "İngiliz üssü çevresindeki güvenlik durumunun bölge halkı için doğrudan bir risk oluşturması.",
+    "Bölgedeki askeri hareketliliğin sivil yaşam üzerindeki etkilerinin artması.",
+    "Güney Kıbrıs'taki stratejik tesislerin güvenlik protokollerinin güncelliği."
+   ],
+   "t": "2027-01-02T13:43:03.000Z",
+   "g": "https://cyprus-mail.com/wp-content/uploads/2026/03/akrotire.jpg",
+   "gk": "Fotoğraf: Cyprus Mail",
+   "u": [
+    "gn-1u52aez"
+   ]
+  },
+  {
+   "id": "gn-1nu4e1v",
+   "kat": "Güney",
+   "b": "Dışişleri Bakanı Kombos, AB Yüksek Temsilcisi Kallas ile görüştü",
+   "s": "Rum Dışişleri Bakanı Konstantinos Kombos, bölgedeki hızlı gelişmeler nedeniyle AB Dış İlişkiler ve Güvenlik Politikası Yüksek Temsilcisi Kaya Kallas ile telefon görüşmesi gerçekleştirdi.",
+   "p": [
+    "Rum Dışişleri Bakanı Konstantinos Kombos, Avrupa Birliği Dış İlişkiler ve Güvenlik Politikası Yüksek Temsilcisi Kaya Kallas ile bir telefon görüşmesi gerçekleştirdi. Görüşme, bölgede yaşanan hızlı değişimler ve gelişmeler ışığında yapıldı.",
+    "Bakan Kombos, sosyal medya platformu X üzerinden yaptığı paylaşımda, Kallas ile yakın temas halinde olduğunu belirtti. Kombos, bölgedeki durumun hızla değiştiğine dikkat çekerek bu iletişimin önemini vurguladı.",
+    "Görüşmenin ana gündem maddelerini diyalog ve diplomasi süreçleri oluşturdu. Kombos, bölgedeki istikrarın korunması ve vatandaşların güvenliğinin sağlanması için bu kanalların işletilmesinin şart olduğunu ifade etti.",
+    "Kombos, yaptığı açıklamada, \"Diyalog ve diplomasi ihtiyacına, ayrıca vatandaşlarımızın güvenliğine ve bölgenin genel istikrarına odaklanıyoruz\" ifadelerini kullandı. Görüşme, Güney Kıbrıs'ın Avrupa Birliği nezdindeki diplomatik girişimlerinin bir parçası olarak değerlendiriliyor."
+   ],
+   "n": [
+    "Bölgesel güvenlik ve istikrarın korunması açısından AB ile yürütülen diplomatik koordinasyonun güncel durumunu yansıtmaktadır.",
+    "Kıbrıs'ın bölgesel krizlerdeki dış politika önceliklerini ve AB ile olan iş birliği düzeyini göstermektedir."
+   ],
+   "t": "2027-01-02T13:40:00.000Z",
+   "g": "https://cdn.politis.com.cy/thumbnails/582617/konstantinos_kompos.jpeg",
+   "gk": "Fotoğraf: Politis",
+   "u": [
+    "gn-1nu4e1v"
+   ]
+  },
   {
    "id": "gn-kjw3c3",
    "kat": "Güney",
@@ -5101,50 +5147,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-nz2qtr"
-   ]
-  },
-  {
-   "id": "gn-8pmtst",
-   "kat": "Güney",
-   "b": "Deftera bölgesinde elektrik kesintisi sona erdi",
-   "s": "Güney Kıbrıs'ın Deftera bölgesinde yaşanan elektrik kesintisi giderildi. Arıza, geçici jeneratör kurulumuna gerek kalmadan ekiplerin hızlı müdahalesiyle çözüldü.",
-   "p": [
-    "Güney Kıbrıs'ta Deftera bölgesinde meydana gelen elektrik kesintisi, 31 Aralık 2026 tarihinde saat 16:00 itibarıyla tamamen giderildi. Konuyla ilgili açıklama, Rum Elektrik Kurumu (AHK) Basın Sözcüsü Hristina Papadopulu tarafından yapıldı.",
-    "Arızanın giderilmesi sürecinde AHK ekipleri yoğun bir çalışma yürüttü. Papadopulu, ekiplerin arızayı onarmak için çok hızlı bir şekilde hareket ettiğini belirtti.",
-    "Daha önce planlanan geçici jeneratörlerin bölgeye taşınması ve kurulumu süreci, arızanın kısa sürede onarılması nedeniyle iptal edildi. Papadopulu, \"Artık herhangi bir geçici jeneratör kurulumuna ihtiyaç duyulmayacak\" ifadesini kullandı.",
-    "Papadopulu'ya Deftera dışında başka bölgelerin etkilenip etkilenmediği de soruldu. Sözcü, Deftera haricindeki diğer bölgelerde de elektrik akışının tamamen normale döndüğünü doğruladı."
-   ],
-   "n": [
-    "Bölge sakinlerinin yaşadığı enerji kesintisi sorununun çözüme kavuşturulması.",
-    "Arızanın geçici çözümlere gerek kalmadan kalıcı olarak giderilmesiyle enerji arzının normale dönmesi."
-   ],
-   "t": "2026-12-31T16:53:29.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2025/09/DROMOS-LIVE-U-FANARI_frame_17578.jpeg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-8pmtst"
-   ]
-  },
-  {
-   "id": "gn-1isgfvc",
-   "kat": "Güney",
-   "b": "Kaja Kallas'tan BM Genel Sekreteri Guterres'e veda mesajı",
-   "s": "AB Dış İlişkiler Yüksek Temsilcisi Kaja Kallas, on yıllık görev süresini tamamlayan BM Genel Sekreteri Antonio Guterres'e hizmetlerinden dolayı teşekkür etti.",
-   "p": [
-    "Avrupa Birliği Dış İlişkiler Yüksek Temsilcisi Kaja Kallas, Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in on yıllık görev süresinin sona ermesi nedeniyle bir açıklama yayımladı. Kallas, Guterres'in görev süresi boyunca gösterdiği özveri ve katkılarından dolayı kendisine teşekkürlerini iletti.",
-    "Kallas, yaptığı açıklamada BM Şartı'nın, uluslararası hukukun ve uluslararası insancıl hukukun günümüzde giderek artan bir baskı altında olduğunu vurguladı. Bu temel ilkelerin korunmasının, Genel Sekreterlik makamının görev tanımının merkezinde yer alması gerektiğini ifade etti.",
-    "Avrupa Birliği'nin yeni Genel Sekreterin belirlenmesi sürecinin zamanında tamamlanmasını beklediğini belirten Kallas, seçilecek yeni ismin bu ilkelere sahip çıkmasını temenni etti. Yeni Genel Sekreterin BM'nin üç temel ayağı olan barış ve güvenlik, sürdürülebilir kalkınma ve insan haklarını ilerletmesi beklentisi dile getirildi.",
-    "Kallas, BM'nin merkezinde yer aldığı etkili bir çok taraflılığın her zamankinden daha gerekli olduğunu belirtti. Avrupa Birliği'nin uluslararası hukukun kararlı bir savunucusu ve Birleşmiş Milletler'in istikrarlı bir ortağı olmaya devam edeceğinin altı çizildi."
-   ],
-   "n": [
-    "BM Genel Sekreterliği makamının küresel krizler karşısındaki rolüne dair AB'nin beklentilerini ortaya koymaktadır.",
-    "Uluslararası hukuk ve BM Şartı'nın korunması konusunda Avrupa Birliği'nin önceliklerini yansıtmaktadır."
-   ],
-   "t": "2026-12-31T16:51:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/582206/kaghia_kalas.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1isgfvc"
    ]
   }
  ]
