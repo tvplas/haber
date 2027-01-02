@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-02T13:21:28.205Z",
+ "guncel": "2027-01-02T13:36:08.889Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-kjw3c3",
+   "kat": "Güney",
+   "b": "Rum Adalet Bakanı Fytiris: Tüm operasyon merkezleri teyakkuzda",
+   "s": "Rum Adalet ve Kamu Düzeni Bakanı Konstantinos Fytiris, tüm operasyon merkezlerinin tam teyakkuz halinde olduğunu belirterek vatandaşlara sükunet çağrısında bulundu.",
+   "p": [
+    "Rum Adalet ve Kamu Düzeni Bakanı Konstantinos Fytiris, Güney Kıbrıs'taki tüm operasyon merkezlerinin tam bir hazırlık içerisinde olduğunu açıkladı. İlgili birimlerin sürekli iletişim halinde kalarak bilgi alışverişinde bulunduğunu belirten Fytiris, güvenlik süreçlerinin titizlikle yürütüldüğünü ifade etti.",
+    "Bakan Fytiris, İngiliz Üsleri ile yürütülen iş birliğine de değindi. İngiliz Üslerinin kendi operasyonel protokollerine göre hareket ettiğini vurgulayan Fytiris, buna rağmen Rum Polisi ve diğer yetkili birimlerle yakın bir koordinasyon içinde çalışıldığını kaydetti.",
+    "Güvenlik önlemlerinin yanı sıra vatandaşların soğukkanlılığını korumasının önemine dikkat çeken Bakan, bu durumun temel öncelikleri arasında yer aldığını vurguladı. Kamuoyunun sakin kalması, yürütülen güvenlik stratejisinin en önemli parçalarından biri olarak değerlendiriliyor.",
+    "Güney Kıbrıs güvenlik makamları, bölgedeki gelişmeleri yakından takip etmek amacıyla dış istihbarat servisleriyle de temas halinde. Bu kapsamda, İsrail istihbarat servisi dahil olmak üzere çeşitli uluslararası güvenlik birimleriyle sürekli bilgi paylaşımı ve değerlendirme yapıldığı bilgisi paylaşıldı."
+   ],
+   "n": [
+    "Güney Kıbrıs'taki güvenlik birimlerinin operasyonel hazırlık durumunu ve koordinasyon seviyesini ortaya koymaktadır.",
+    "Bölgesel gelişmeler ışığında Rum yönetiminin uluslararası istihbarat iş birliklerine verdiği önemi göstermektedir.",
+    "Vatandaşlara yönelik sükunet çağrısı, bölgedeki güvenlik algısı ve toplumsal huzurun korunması açısından kritik bir mesaj içermektedir."
+   ],
+   "t": "2027-01-02T13:33:15.000Z",
+   "g": "https://www.philenews.com/wp-content/uploads/2027/01/fitiris.jpg",
+   "gk": "Fotoğraf: Phileleftheros",
+   "u": [
+    "gn-kjw3c3"
+   ]
+  },
   {
    "id": "gn-1m9w8vt",
    "kat": "Güney",
@@ -47,6 +70,29 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1erextz"
+   ]
+  },
+  {
+   "id": "gn-4wm5uk",
+   "kat": "Güney",
+   "b": "Akrotiri için tahliye kararı: Dört toplanma noktası belirlendi",
+   "s": "Güney Kıbrıs'ta yetkili makamlar, Akrotiri bölgesinde önleyici tahliye kararı aldı. Bölge sakinlerinin güvenliği için dört farklı toplanma noktası oluşturuldu.",
+   "p": [
+    "Güney Kıbrıs'taki yetkili makamlar, Akrotiri bölgesinde önleyici bir tahliye kararı alınmasına hükmetti. Rum Yönetimi Sözcüsü Konstantinos Letimbiotis, bu kararın alınmasındaki temel önceliğin bölge sakinlerinin güvenliği olduğunu vurguladı.",
+    "Konuyla ilgili açıklamalarda bulunan Letimbiotis, \"Kıbrıs Cumhuriyeti, talep eden tüm vatandaşların geçici barınma ihtiyaçlarının karşılanması için gerekli önlemleri alacaktır\" ifadelerini kullandı. Hükümet, tahliye sürecinin düzenli bir şekilde işlemesi için çalışmalarını sürdürüyor.",
+    "Kuriu Belediyesi de bölge sakinlerine yönelik acil bir çağrıda bulundu. Belediye yetkilileri, tüm vatandaşların belirlenen dört farklı toplanma noktasına intikal etmeleri gerektiğini duyurdu.",
+    "Vatandaşların toplanma noktalarına ulaştıktan sonra Sivil Savunma ekiplerinden gelecek talimatları beklemeleri istendi. Tahliye sürecinin güvenli bir şekilde tamamlanması için bölge halkının yönlendirmelere uyması önem arz ediyor."
+   ],
+   "n": [
+    "Bölge sakinlerinin can güvenliğinin sağlanması adına atılan kritik bir adım olması.",
+    "Tahliye sürecinde devletin geçici barınma desteği sunacağını taahhüt etmesi.",
+    "Sivil Savunma ekiplerinin koordinasyonunda yürütülen bir güvenlik operasyonu olması."
+   ],
+   "t": "2027-01-02T13:06:18.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2026/10/politiki-amyna-katafygia-akrotiri-epta-mines-meta.jpg",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-4wm5uk"
    ]
   },
   {
@@ -5099,52 +5145,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-1isgfvc"
-   ]
-  },
-  {
-   "id": "gn-1ftapzu",
-   "kat": "Güney",
-   "b": "Kıbrıs Menkul Kıymetler Borsası 2026 yılını yüzde 11,38 artışla kapattı",
-   "s": "Kıbrıs Menkul Kıymetler Borsası (KMB), 2026 yılını yıllık bazda yüzde 11,38'lik bir büyüme ile tamamlarken, yılın son işlem gününde Genel Endeks 309,49 puana ulaştı.",
-   "p": [
-    "Kıbrıs Menkul Kıymetler Borsası (KMB), 2026 yılının son işlem gününü, haftasını ve ayını sınırlı bir yükselişle geride bıraktı. Yıl genelinde gösterdiği performansla dikkat çeken borsa, 2026 yılını yüzde 11,38 oranında, yani 31,61 puanlık bir artışla tamamlamayı başardı.",
-    "Yılın son gününde Genel Endeks yüzde 0,31 oranında değer kazanarak 309,49 puandan kapandı. Aylık bazda bakıldığında borsa yüzde 1,6'lık (5,01 puan) bir düşüş kaydederken, haftalık bazda yüzde 0,28'lik (0,86 puan) bir yükseliş sergiledi. Gün içerisindeki toplam işlem hacmi ise 165.616,90 Euro olarak gerçekleşti.",
-    "Sektörel endekslerde karışık bir seyir izlendi. Ana Pazar yüzde 0,52 oranında değer kazanırken, Alternatif Pazar yüzde 0,58 ve Otelcilik endeksi yüzde 0,47 oranında düşüş yaşadı. Yatırım endeksi ise günü herhangi bir değişim göstermeden kapattı. FTSE/CySE 20 endeksi ise yüzde 0,30 artışla 181,84 puana yükseldi.",
-    "Yatırımcıların en çok ilgi gösterdiği hisselerin başında Kıbrıs Bankası geldi. 53.655,17 Euro işlem hacmine ulaşan Kıbrıs Bankası hisseleri, yüzde 2,14 artışla 10,49 Euro seviyesinden kapandı. Petrolina (Holdings) 48.879,10 Euro işlem hacmiyle yüzde 0,81 düşüş kaydederek 1,22 Euro'dan, Demetra Holdings ise 17.920,89 Euro işlem hacmiyle değişim göstermeyerek 1,25 Euro'dan işlem gördü.",
-    "Diğer önemli hisseler arasında yer alan Louis, 17.693,16 Euro işlem hacmiyle yüzde 1,44 düşüşle 0,14 Euro'ya gerilerken, Logicom 6.178,20 Euro işlem hacmiyle yüzde 0,77 düşüşle 2,58 Euro seviyesine indi. Toplamda 118 işlemin gerçekleştiği günde, sekiz hisse değer kazanırken yedi hisse değer kaybetti, dört hisse ise sabit kaldı."
-   ],
-   "n": [
-    "Kıbrıs Menkul Kıymetler Borsası'nın yıllık performans verileri, Güney Kıbrıs'taki ekonomik gidişat ve yatırımcı güveni hakkında önemli bir gösterge sunmaktadır.",
-    "Borsa verileri, özellikle Kıbrıs Bankası gibi büyük kurumların piyasa üzerindeki etkisini ve yatırımcıların yıl sonu tercihlerini yansıtması açısından kritik öneme sahiptir."
-   ],
-   "t": "2026-12-31T16:45:00.000Z",
-   "g": "https://cdn.politis.com.cy/thumbnails/582203/xak_new_size.jpg",
-   "gk": "Fotoğraf: Politis",
-   "u": [
-    "gn-1ftapzu"
-   ]
-  },
-  {
-   "id": "gh-1r7nztj",
-   "kat": "Kıbrıs",
-   "b": "Devlet Piyangosu'nda 10 milyon TL'lik büyük ikramiye sahibini buldu",
-   "s": "Kuzey Kıbrıs Türk Cumhuriyeti Piyangolar Birimi tarafından düzenlenen 31 Aralık 2026 tarihli çekilişte büyük ikramiye 121062 numaralı bilete isabet etti.",
-   "p": [
-    "Kuzey Kıbrıs Türk Cumhuriyeti Piyangolar Birimi, 31 Aralık 2026 tarihinde gerçekleştirdiği özel çekilişle yılın son büyük ikramiyesini sahibine kavuşturdu. Yapılan resmi açıklamaya göre, 10 milyon TL değerindeki büyük ödülün kazanan numarası 121062 olarak belirlendi.",
-    "Şanslı biletin satış noktasıyla ilgili detaylar da paylaşıldı. 10 milyon TL kazandıran biletin, Lefkoşa bölgesinde faaliyet gösteren bayi Eser Mankır tarafından satıldığı açıklandı.",
-    "Piyangolar Birimi, yeni yılın ilk çekilişine dair planlamalarını da kamuoyuyla paylaştı. 15 Ocak 2027 tarihinde gerçekleştirilecek olan bir sonraki çekilişte büyük ikramiye tutarı 5 milyon TL olarak duyuruldu.",
-    "Yeni çekiliş dönemi için farklı bir strateji izlenecek. 'Çıkana kadar çekiliş' konseptiyle düzenlenecek olan bu özel çekilişin bilet fiyatı 400 TL olarak belirlendi.",
-    "Vatandaşlar, 15 Ocak'taki çekiliş için biletlerini 2 Ocak 2027 tarihinden itibaren temin edebilecekler."
-   ],
-   "n": [
-    "KKTC Devlet Piyangosu'nun yıl sonu çekiliş sonuçlarını ve kazanan numara bilgisini içerir.",
-    "2027 yılının ilk büyük ikramiye çekilişine dair tarih, tutar ve bilet satış detaylarını duyurur."
-   ],
-   "t": "2026-12-31T16:38:39.000Z",
-   "g": "https://kibrisgazetesi.com/wp-content/uploads/2026/12/post-1798735115-2867-1.jpg",
-   "gk": "Fotoğraf: Kıbrıs Gazetesi",
-   "u": [
-    "1r7nztj"
    ]
   }
  ]
