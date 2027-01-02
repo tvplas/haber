@@ -1,7 +1,30 @@
 {
- "guncel": "2027-01-02T20:51:35.829Z",
+ "guncel": "2027-01-02T21:05:38.433Z",
  "model": "gemini-3.1-flash-lite",
  "haberler": [
+  {
+   "id": "gn-ibastn",
+   "kat": "Güney",
+   "b": "Akrotiri'de füze paniği: Balıkçılar dehşeti saniye saniye kaydetti",
+   "s": "Güney Kıbrıs'ın Akrotiri bölgesinde İran'a ait bir füzenin havada imha edildiği anlar, bölgede avlanan balıkçılar tarafından görüntülendi.",
+   "p": [
+    "Güney Kıbrıs'ın Akrotiri bölgesinde Cumartesi günü yaşanan olay, bölge sakinlerine korku dolu anlar yaşattı. İran'a ait bir füzenin havada imha edilmesi sırasında sirenler çalarken, vatandaşlara evlerinden çıkmamaları yönünde uyarı yapıldı.",
+    "Bölgede avlanan Kıbrıslı balıkçılar, füzenin imha edildiği noktaya oldukça yakın bir mesafede bulunuyordu. Olay anı, balıkçıların cep telefonu kamerasıyla saniye saniye kaydedildi.",
+    "Limasol muhabiri Erika Kavazi'nin aktardığı bilgilere göre, görüntülerde füzenin imha edilmesiyle birlikte denizin üzerinde büyük bir duman bulutunun yükseldiği görülüyor. Patlamanın şiddeti ve ardından yaşananlar balıkçılar arasında büyük bir panik ve korkuya neden oldu.",
+    "Füze parçalarının balıkçı teknesinin çok yakınındaki denize düşmesi, olayın vahametini gözler önüne serdi. Yaşanan bu tehlikeli gelişme, bölgedeki güvenlik endişelerini bir kez daha tırmandırdı.",
+    "Öte yandan, bölgedeki gerginlik nedeniyle Güney Kıbrıs'taki havalimanlarında uçuş iptalleri ve gecikmeler yaşandığı bildirildi."
+   ],
+   "n": [
+    "Bölgedeki güvenlik risklerinin sivil halk ve balıkçılar üzerindeki doğrudan etkisini göstermesi açısından önemlidir.",
+    "Hava savunma sistemlerinin devreye girdiği anlarda yaşanan çevresel tehlikeleri ve uçuş trafiğine olan yansımalarını ortaya koymaktadır."
+   ],
+   "t": "2027-01-02T20:49:48.000Z",
+   "g": "https://www.alphanews.live/wp-content/uploads/2027/01/Screenshot-2027-01-02-224819.png",
+   "gk": "Fotoğraf: Alpha News",
+   "u": [
+    "gn-ibastn"
+   ]
+  },
   {
    "id": "gn-14n1trt",
    "kat": "Güney",
@@ -396,6 +419,51 @@
    "gk": "Fotoğraf: Phileleftheros",
    "u": [
     "gn-1xti01q"
+   ]
+  },
+  {
+   "id": "gh-1r08v0x",
+   "kat": "Kıbrıs",
+   "b": "Cumhurbaşkanı Erhürman'dan bölgedeki gelişmelere ilişkin açıklama",
+   "s": "KKTC Cumhurbaşkanı Erhürman, bölgedeki son durumu yakından takip ettiklerini belirterek, şu an için ciddi bir endişe kaynağı bulunmadığını açıkladı.",
+   "p": [
+    "KKTC Cumhurbaşkanı Erhürman, bölgede yaşanan gelişmeleri askeri makamlar, Sivil Savunma Teşkilat Başkanlığı ve hükümet ile tam bir koordinasyon içerisinde izlediklerini ifade etti. Sürecin titizlikle takip edildiğini vurgulayan Erhürman, olası risklerin kapsamlı bir şekilde değerlendirildiğini belirtti.",
+    "Yapılan değerlendirmeler sonucunda mevcut durumun panik yaratacak bir boyutta olmadığını kaydeden Cumhurbaşkanı, halkın huzurunu bozacak bir tabloyla karşı karşıya olmadıklarını dile getirdi.",
+    "Konuya ilişkin açıklamalarda bulunan Cumhurbaşkanı Erhürman, \"Bölgedeki riskleri ve her ihtimali elbette dikkate alıyor ancak an itibarıyla ciddi bir endişe kaynağı bulunduğunu değerlendirmiyoruz\" ifadelerini kullandı.",
+    "Vatandaşlara çağrıda bulunan Erhürman, yetkili makamlar tarafından teyit edilmemiş olan bilgilere itibar edilmemesi gerektiğinin altını çizdi. Bilgi kirliliğinin önlenmesi adına resmi kanalların takip edilmesinin önemine dikkat çekti.",
+    "Cumhurbaşkanı Erhürman, süreçle ilgili yeni bir gelişme yaşanması durumunda kamuoyunun düzenli olarak bilgilendirilmeye devam edileceğini sözlerine ekledi."
+   ],
+   "n": [
+    "Bölgedeki güvenlik durumu hakkında devletin en üst makamından resmi bilgilendirme yapılması, halkın doğru bilgiye ulaşmasını sağlar.",
+    "Yetkili makamların koordineli çalışması ve panik havasından uzak durulması, toplumsal huzurun korunması açısından kritik önem taşır."
+   ],
+   "t": "2027-01-02T18:14:00.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.gnL8jBbo4gX4VxbCCCv5Ag&pid=News",
+   "gk": "Fotoğraf: Gerçek Haberci",
+   "u": [
+    "1r08v0x"
+   ]
+  },
+  {
+   "id": "gh-1piu631",
+   "kat": "Kıbrıs",
+   "b": "KKTC Cumhurbaşkanı Erhürman'dan hava saldırısı iddialarına ilişkin açıklama",
+   "s": "KKTC Cumhurbaşkanı Erhürman, Ada'ya yönelik herhangi bir hava saldırısı tespit edilmediğini duyurdu.",
+   "p": [
+    "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Cumhurbaşkanı Erhürman, gündemdeki güvenlik endişelerine ilişkin önemli bir açıklamada bulundu. Erhürman, Ada üzerinde herhangi bir hava saldırısı girişimi veya tehdidi tespit edilmediğini belirtti.",
+    "Bölgedeki güvenlik durumunu yakından takip ettiklerini ifade eden Erhürman, kamuoyunda oluşan endişeleri gidermek adına bu bilgilendirmeyi yapma gereği duyduklarını kaydetti. Yetkili birimlerin radar ve hava savunma sistemleri üzerinden sürekli tarama yaptığını vurguladı.",
+    "Yapılan incelemeler sonucunda, Ada'nın hava sahasına yönelik herhangi bir saldırı veya ihlal tespit edilmediği net bir şekilde ifade edildi. Cumhurbaşkanı, vatandaşların resmi makamlar dışındaki bilgilere itibar etmemesi gerektiğini hatırlattı.",
+    "KKTC yönetimi olarak güvenlik konusundaki hassasiyetlerinin en üst seviyede olduğunu belirten Erhürman, gelişmelerin anlık olarak izlenmeye devam edeceğini sözlerine ekledi. Ada genelinde huzur ve güven ortamının korunması için gerekli tüm önlemlerin alındığı vurgulandı."
+   ],
+   "n": [
+    "Bölgesel güvenlik durumu ve Ada üzerindeki hava sahası güvenliği hakkında resmi bilgi sağlar.",
+    "Kamuoyunda oluşabilecek dezenformasyonun ve paniğin önüne geçilmesine yardımcı olur."
+   ],
+   "t": "2027-01-02T18:12:33.000Z",
+   "g": "http://www.bing.com/th?id=ONUT.ea_hofx9Vs_06nJu9QgK7A&pid=News",
+   "gk": "Fotoğraf: İlke Haber Ajansı",
+   "u": [
+    "1piu631"
    ]
   },
   {
@@ -5083,78 +5151,6 @@
    "gk": "Fotoğraf: Politis",
    "u": [
     "gn-nrrwgq"
-   ]
-  },
-  {
-   "id": "gn-knqikx",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta alkollü sürücülerden kaynaklanan üç ayrı trafik kazası",
-   "s": "Lefkoşa ve Larnaka bölgelerinde alkollü araç kullanan sürücülerin karıştığı üç ayrı trafik kazası meydana geldi, iki sürücü hastaneye kaldırıldı.",
-   "p": [
-    "Güney Kıbrıs'ta Lefkoşa ve Larnaka bölgelerinde, alkol testinde pozitif çıkan sürücülerin karıştığı üç farklı trafik kazası polis tarafından soruşturuluyor. Yaşanan bu üç kazada herhangi bir ciddi yaralanma meydana gelmedi. Ancak olaylar, alkollü araç kullanmanın beraberinde getirdiği büyük riskleri bir kez daha gözler önüne serdi.",
-    "İlk kaza dün akşam saat 19.00 sularında Larnaka'daki Stadiu Caddesi'nde gerçekleşti. Henüz araştırılmakta olan koşullar altında, 31 yaşındaki bir sürücünün kullandığı araç ile 44 yaşındaki bir kadın sürücünün kullandığı araç çarpıştı. Kazada herhangi bir yaralanma olmazken, yapılan alkol testinde 44 yaşındaki sürücünün alkolsüz olduğu, 31 yaşındaki sürücünün ise 22 mikrogram yerine 111 mikrogram alkollü olduğu tespit edildi.",
-    "İkinci kaza ise bugün gece yarısından kısa bir süre sonra Karvuna-Kakopetria yolunda meydana geldi. 33 yaşındaki bir sürücü, aracının kontrolünü kaybederek önce Kıbrıs Elektrik Kurumu'na (AHK) ait bir ahşap direğe çarptı, ardından bir ağaca çarparak durabildi. Lefkoşa Genel Hastanesi'ne kaldırılan sürücünün yapılan muayenesinde ciddi bir yaralanması olmadığı belirlendi ve alkol testinde 22 mikrogram yerine 102 mikrogram alkollü olduğu saptandı.",
-    "Üçüncü kaza ise bugün sabaha karşı saat 01.20 sularında Akaki'deki Kalimnu Caddesi'nde yaşandı. 40 yaşındaki bir sürücünün kullandığı araç, henüz belirlenemeyen nedenlerle AHK'ya ait direklere art arda çarptı. Lefkoşa'daki özel bir hastaneye kaldırılan sürücü, ilk yardım müdahalesinin ardından taburcu edildi ve yapılan testte 22 mikrogram yerine 47 mikrogram alkollü olduğu görüldü.",
-    "Polis, alkol tüketiminin sürüş yeteneğini olumsuz etkilediğini ve trafik kazası riskini önemli ölçüde artırdığını hatırlattı. Sürücülere, alkol aldıktan sonra direksiyon başına geçmemeleri ve güvenli ulaşım alternatiflerini tercih etmeleri çağrısında bulunuldu. Larnaka Trafik Şubesi, Kakopetria Polis Karakolu ve Peristerona Polis Karakolu, söz konusu üç kazanın nedenlerini araştırmaya devam ediyor."
-   ],
-   "n": [
-    "Alkollü araç kullanımının yarattığı hayati risklere dikkat çekmektedir.",
-    "Trafik güvenliği konusunda sürücülerin sorumluluklarını hatırlatmaktadır.",
-    "Kamu malına (elektrik direkleri) verilen zararların trafik güvenliği üzerindeki etkisini göstermektedir."
-   ],
-   "t": "2027-01-01T06:54:49.000Z",
-   "g": "https://www.alphanews.live/wp-content/uploads/2023/02/alkool-odegese-1.jpg",
-   "gk": "Fotoğraf: Alpha News",
-   "u": [
-    "gn-knqikx"
-   ]
-  },
-  {
-   "id": "gn-yy86ck",
-   "kat": "Güney",
-   "b": "Yılbaşı gecesi alkollü sürücülerin karıştığı üç trafik kazası",
-   "s": "Güney Kıbrıs'ta yılbaşı gecesi ve sabahın ilk saatlerinde alkollü araç kullanan üç sürücü kaza yaptı; sürücülerden birinin yasal sınırın beş katı alkollü olduğu tespit edildi.",
-   "p": [
-    "Güney Kıbrıs'ta Lefkoşa ve Larnaka bölgelerinde, yılbaşı gecesi ile yeni yılın ilk saatleri arasında alkol etkisi altında araç kullanan sürücülerin karıştığı üç ayrı trafik kazası meydana geldi. Polis ekiplerinin verdiği bilgilere göre, kazalarda ciddi bir yaralanma yaşanmazken, sürücülerden ikisi hastaneye kaldırıldı.",
-    "İlk kaza, yılbaşı akşamı saat 19:00 sularında Larnaka'daki Stadiu Caddesi'nde gerçekleşti. 31 yaşındaki bir sürücünün kullandığı araç, 44 yaşındaki bir kadının yönetimindeki araçla çarpıştı. Kazada kimse yaralanmazken, yapılan kontrollerde 44 yaşındaki sürücünün alkolsüz olduğu, 31 yaşındaki sürücünün ise yasal sınır olan 22 mikrogramın beş katından fazla, yani 111 mikrogram alkollü olduğu belirlendi.",
-    "İkinci kaza, yeni yıla girilmesinden dakikalar sonra Karvuna-Kakopetria yolunda meydana geldi. 33 yaşındaki bir sürücü, direksiyon hakimiyetini kaybederek yol kenarındaki bir elektrik idaresi (AHK) direğine çarptı ve ardından bir ağaca çarparak durabildi. Lefkoşa Genel Hastanesi'ne kaldırılan sürücünün ciddi bir yarasının olmadığı tespit edilirken, yapılan testte 102 mikrogram alkollü olduğu ortaya çıktı.",
-    "Üçüncü kaza ise saat 01:20 sularında Akaki bölgesindeki Kalimnu Caddesi'nde yaşandı. 40 yaşındaki bir sürücünün kullandığı araç, yol kenarındaki elektrik idaresi (AHK) direklerine çarptı. Lefkoşa'daki özel bir hastaneye kaldırılan sürücü, ilk müdahalenin ardından taburcu edildi. Yapılan alkol testinde sürücünün yasal sınırın iki katından fazla, yani 47 mikrogram alkollü olduğu saptandı.",
-    "Polis teşkilatı, yaşanan bu üç olay üzerine alkol tüketiminin sürüş yeteneğini olumsuz etkilediğini ve kaza riskini ciddi oranda artırdığını hatırlattı. Sürücülere güvenli ulaşım yöntemlerini tercih etmeleri çağrısında bulunuldu. Kazaların nedenlerine ilişkin soruşturmalar Larnaka Trafik Şubesi ile Kakopetria ve Peristerona polis karakolları tarafından yürütülüyor."
-   ],
-   "n": [
-    "Alkollü araç kullanımının yılbaşı gibi özel günlerde trafik güvenliğini nasıl tehlikeye attığını gözler önüne seriyor.",
-    "Yasal sınırın beş katına varan alkol oranları, sürücülerin hem kendi hem de başkalarının can güvenliğini hiçe saydığını gösteriyor.",
-    "Elektrik direklerine çarpma gibi maddi hasarlı kazaların, kamu altyapısına ve trafik akışına verdiği zararların boyutuna dikkat çekiyor."
-   ],
-   "t": "2027-01-01T06:45:01.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/146484614_l-scaled.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-yy86ck"
-   ]
-  },
-  {
-   "id": "gn-1h0mm06",
-   "kat": "Güney",
-   "b": "Güney Kıbrıs'ta kayıt dışı istihdam cezaları için uzlaşı arayışı",
-   "s": "Güney Kıbrıs'ta kayıt dışı istihdam nedeniyle biriken 64,3 milyon avroluk ceza borçlarının silinmesi için Rum siyasi partileri ve Çalışma Bakanlığı arasında zorlu bir pazarlık süreci başladı.",
-   "p": [
-    "Rum siyasi partileri, kayıt dışı istihdam nedeniyle oluşan 64,3 milyon avroluk borç yükünün silinmesine yönelik nihai formülü belirlemek üzere önümüzdeki haftadan itibaren çalışmalara başlayacak. 2017 yılında kesilen ilk idari para cezaları yaklaşık 9 milyon avro seviyesindeyken, işverenlerin ödemediği cezalar ve günlük 50 avroluk ek yükümlülükler nedeniyle toplam borç 64,3 milyon avroya ulaştı. Kayıt dışı istihdamla ilgili toplam ceza ve ek yükümlülük miktarı 73 milyon avroyu bulurken, bu borç 706 işveren ve kendi hesabına çalışan kişiyi kapsıyor.",
-    "Rum Çalışma Bakanı Marinos Musiuttas, hükümetin hazırladığı tasarının reddedilmesini önlemek amacıyla parlamentodaki Çalışma Komitesi üyelerine 706 borçlunun isim listesini sundu. Bakan, borçluların altı ay içinde orijinal idari cezanın iki katını ödemeleri durumunda geri kalan borçların silinmesini öngören bir karşı teklif sundu. Ayrıca, gelecekteki cezaların orijinal tutarın iki katını aşmayacağına dair yeni bir yasal düzenleme yapılması planlanıyor.",
-    "Siyasi partiler bu teklifi tam olarak yeterli bulmayarak çeşitli değişiklik önergeleri hazırladı. DİSİ ve AKEL tarafından sunulan önergelerin, tüm tarafları memnun edecek şekilde birleştirilmesi bekleniyor. DİSİ, borçluların orijinal cezanın üç katını ödemesi durumunda kalan borçların silinmesini ve yasalara uymayan işverenlerin kamu ihalelerinden men edilmesini öneriyor. Ayrıca, bu kişilere yabancı işçi çalıştırma izni verilmemesi de DİSİ'nin teklifleri arasında yer alıyor.",
-    "AKEL ise borçların silinmesine karşı çıkarak, ceza üst sınırının geriye dönük uygulanmamasını ve borçların 54 eşit taksitte ödenmesini savunuyor. AKEL, sosyal sigorta prim borçlarında uygulanan modele benzer bir yapılandırma önerirken, kurallara uymayanların kamu ihalelerinden dışlanması ve üçüncü ülke vatandaşı işçi çalıştırma izinlerinin iptal edilmesi gerektiğini vurguluyor. Nihai kararın Ocak ayı içerisinde Rum Temsilciler Meclisi Çalışma Komitesi tarafından verilmesi bekleniyor.",
-    "Çalışma Bakanlığı tarafından sunulan listede 111 kendi hesabına çalışan kişi ile 595 işveren ve işletme yer alıyor. Bakanlık verilerine göre, 658 işveren veya kendi hesabına çalışan kişi kesilen idari cezaların hiçbirini ödemezken, 136 kişi ise sadece orijinal ceza tutarını ödedi. Kurallara uymayan işletmelerin büyük çoğunluğunun inşaat ve yeme-içme sektörlerinde faaliyet gösterdiği belirtiliyor."
-   ],
-   "n": [
-    "Kayıt dışı istihdamla mücadele kapsamında biriken devasa ceza borçlarının tahsilatı için devletin izleyeceği yol haritasını belirlemektedir.",
-    "İş dünyasını yakından ilgilendiren kamu ihalelerine katılım ve yabancı işçi çalıştırma izinleri gibi konularda yeni yasal kısıtlamaların getirilmesi tartışılmaktadır.",
-    "Hükümetin bütçe gelirlerini artırma çabası ile siyasi partilerin borç yapılandırma modelleri arasındaki uzlaşma süreci, ekonomik disiplin açısından önem taşımaktadır."
-   ],
-   "t": "2027-01-01T06:19:26.000Z",
-   "g": "https://www.philenews.com/wp-content/uploads/2026/11/ypourgeio-ergasias.jpg",
-   "gk": "Fotoğraf: Phileleftheros",
-   "u": [
-    "gn-1h0mm06"
    ]
   }
  ]
